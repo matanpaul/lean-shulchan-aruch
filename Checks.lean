@@ -1,0 +1,23 @@
+import ShulchanAruch
+
+open ShulchanAruch
+
+-- Regression checks at the end of each volume and at the empty numbering slot.
+example : resolves .oc 697 1 ∧ ¬resolves .oc 698 1 := by decide +kernel
+example : resolves .yd 403 1 ∧ ¬resolves .yd 404 1 := by decide +kernel
+example : resolves .eh 178 1 ∧ ¬resolves .eh 179 1 := by decide +kernel
+example : resolves .cm 427 1 ∧ ¬resolves .cm 428 1 := by decide +kernel
+example : read? .yd 169 1 = none := by decide +kernel
+example : read? .cm 41 5 = none := by decide +kernel
+example : read? .cm 306 1 = some (readCitation Artisan.CM.artisanSource) := by
+  decide +kernel
+example : Books.oc001.refs.map (fun r => (r.siman, r.seif)) = [(47, some 13)] := by
+  decide +kernel
+
+-- These are positions in the list of references, not seif numbers.
+example : Books.yd160.misses.length = 1 := by decide +kernel
+example : Books.oc515.misses.length = 1 := by decide +kernel
+
+#print axioms resolves_iff_read
+#print axioms Artisan.exactly_one_agrees
+#print axioms Foundations.referral_iff

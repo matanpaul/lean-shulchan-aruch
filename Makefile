@@ -1,0 +1,12 @@
+.PHONY: check generate
+
+check:
+	python3 tools/generate.py
+	python3 -m unittest discover -s tools
+	lake build
+	lake env lean --run Read.lean oc 1 6
+	lake env lean Checks.lean
+	python3 tools/check.py
+
+generate:
+	python3 tools/generate.py --write

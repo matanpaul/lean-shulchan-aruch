@@ -1,0 +1,6 @@
+name = "lean-shulchan-aruch"
+version = "0.1.0"
+defaultTargets = ["ShulchanAruch"]
+
+[[lean_lib]]
+name = "ShulchanAruch"
