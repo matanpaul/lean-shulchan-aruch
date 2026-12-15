@@ -1,5 +1,6 @@
 """Compare every compiled UTF-8 string and one-based address against its original JSON."""
 import csv
+import hashlib
 import re
 import subprocess
 import sys
@@ -21,6 +22,32 @@ class Reader(HTMLParser):
 
     def handle_data(self, data):
         self.chunks.append(data)
+
+
+def check_orach(texts):
+    run = subprocess.run(["lake", "env", "lean", "--run", "Orach.lean", "dump"],
+                         cwd=ROOT, stdout=subprocess.PIPE, check=True)
+    actual = run.stdout.decode("utf-8").splitlines()
+    with (ROOT / "results/orach.csv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    expected = {addr for addr in texts if addr[0] == "oc"}
+    seen = {}
+    for row, line in zip_longest(rows, actual):
+        if row is None or line is None:
+            sys.exit("Orach Chayim rule count mismatch")
+        addr = ("oc", int(row["siman"]), int(row["seif"]))
+        seen[addr] = seen.get(addr, 0) + 1
+        if int(row["variant"]) != seen[addr] or texts[addr] != row["text"]:
+            sys.exit(f"Mismatched source or variant at {addr}")
+        if hashlib.sha256(texts[addr].encode()).hexdigest() != row["source_sha256"]:
+            sys.exit(f"Wrong source digest at {addr}")
+        # The position in the compiled book and the declared siman must agree.
+        if line.split("\t") != [row[key] for key in
+                ("siman", "siman", "seif", "kind", "inputs", "effect")]:
+            sys.exit(f"Compiled rule mismatch at {addr} variant {seen[addr]}")
+    if set(seen) != expected:
+        sys.exit(f"Rule coverage mismatch: {set(seen) ^ expected}")
+    print(f"All {len(rows):,} Lean readings agree with the index and all {len(seen):,} OC source addresses.")
 
 
 def check():
@@ -53,6 +80,7 @@ def check():
         if r["status"] != ("resolved" if hit else "review"):
             sys.exit(f"Wrong resolution: {r}")
     print(f"All {len(refs):,} citation spans and target statuses checked.")
+    check_orach(texts)
     for path in (ROOT / "ShulchanAruch").rglob("*.lean"):
         if re.search(r"\b(?:sorry|admit|axiom|native_decide)\b", path.read_text(encoding="utf-8")):
             sys.exit(f"Review proof bypass in {path}")

@@ -24,3 +24,9 @@ example : ((Books.eh169.refs.find? (fun r => r.fromSeif == 12)).bind
 #print axioms resolves_iff_read
 #print axioms Artisan.exactly_one_agrees
 #print axioms Foundations.referral_iff
+#print axioms Audit.audit_checked
+#print axioms Orach.conclusion_iff
+#print axioms Orach.conclusion_iff_holds
+#print axioms Orach.all_answered
+#print axioms Orach.Cases.one_response
+#print axioms Orach.Cases.small_dimensions_iff
