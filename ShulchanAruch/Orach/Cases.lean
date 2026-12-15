@@ -113,4 +113,74 @@ example :
     infer oc516 2 (("מספר נושאים", .amount 3) :: facts) = ["לא ישלח כך"] := by
   decide +kernel
 
+/-- OC 55:16. The small courtyard is open across its entire width and
+    the larger one retains two wall remnants. Only listed splits are modeled. -/
+def courtyards (large small : Nat) : List String :=
+  infer oc055 16 [("חצר קטנה שנפרצה במילואה לגדולה", .yes), ("פסים בגדולה", .yes),
+    ("מניין בגדולה", .amount large), ("מניין בקטנה", .amount small)]
+
+theorem placement_matters :
+    courtyards 9 1 = ["מצטרפים"] ∧ courtyards 1 9 = ["אין מצטרפים"] ∧
+    courtyards 5 5 = ["אין מצטרפים"] ∧ courtyards 6 4 = [] := by decide +kernel
+
+/-- OC 137:3. One skipped verse, with the weekday read as Monday or Thursday.
+    The same ten-verse count on Shabbat morning has a different result. -/
+def skippedVerse (shabbatMorning : Bool) (count : Nat) : List String :=
+  infer oc137 3 [("דילג פסוק", .yes),
+    ("שני או חמישי", if shabbatMorning then .no else .yes),
+    ("שבת בשחרית", if shabbatMorning then .yes else .no),
+    ("פסוקים שנקראו", .amount count)]
+
+theorem reading_day_matters :
+    skippedVerse false 9 = ["חוזר וקורא"] ∧ skippedVerse false 10 = ["אינו חוזר"] ∧
+    skippedVerse true 10 = ["חוזר וקורא"] := by decide +kernel
+
+/-- OC 363:21. For the two opposing beams in this passage, in whole tefachim. -/
+def beamGap (gap : Nat) : List String :=
+  infer oc363 21 [("שתי קורות ממול", .yes), ("רווח בטפחים", .amount gap)]
+
+theorem gap_threshold (gap : Nat) :
+    beamGap gap = if gap < 3 then ["כשרה"] else ["פסולה"] := by
+  by_cases h : gap < 3
+  · have hn := Nat.not_le.mpr h
+    simp [beamGap, infer, oc363, Rule.conclusion?, Rule.assess, combine,
+      Test.label, Test.eval, Op.eval, List.lookup, h, hn]
+  · have hn := Nat.le_of_not_lt h
+    simp [beamGap, infer, oc363, Rule.conclusion?, Rule.assess, combine,
+      Test.label, Test.eval, Op.eval, List.lookup, h, hn]
+
+/-- OC 437:1. The lease was acquired. Which side of the start of the
+    fourteenth did the key transfer occur on? No implicit default. -/
+def chametzSearch (keyBefore : Option Bool) : List String :=
+  infer oc437 1 [("שכירות נקנתה", .yes),
+    ("המפתח נמסר לפני כניסת י״ד", if keyBefore = some true then .yes else .missing),
+    ("י״ד חל לפני מסירת המפתח", if keyBefore = some false then .yes else .missing)]
+
+theorem key_transfer :
+    chametzSearch (some true) = ["השוכר בודק"] ∧
+    chametzSearch (some false) = ["המשכיר בודק"] ∧ chametzSearch none = [] := by
+  decide +kernel
+
+/-- OC 205:2 distinguishes two cooking liquids and leaves missing facts open. -/
+def vegetableBroth (meat : Option Bool) : List String :=
+  infer oc205 2 [("מי בישול ירקות", .yes),
+    ("התבשלו עם בשר", if meat = some true then .yes else .missing),
+    ("התבשלו בלי בשר", if meat = some false then .yes else .missing)]
+
+example : vegetableBroth (some true) = ["שהכל"] ∧
+    vegetableBroth (some false) = ["ברכת המים כברכת הירקות"] ∧
+    vegetableBroth none = [] := by decide +kernel
+
+example : infer oc008 15 [("הטלית נפלה שלא במתכוון", .yes), ("חוזר ומתעטף", .yes),
+      ("נפלה רק מקצתה", .yes)] = ["אין צריך לברך"] ∧
+    infer oc008 15 [("הטלית נפלה שלא במתכוון", .yes), ("חוזר ומתעטף", .yes),
+      ("נפלה כולה", .yes)] = ["צריך לברך"] := by decide +kernel
+
+example : infer oc690 12 [("קורא מתנמנם", .yes), ("לא נרדם", .yes)] = ["יצא"] ∧
+    infer oc690 12 [("שומע מתנמנם", .yes)] = ["לא יצא"] := by decide +kernel
+
+example : infer oc694 1 [("מתנות לאביונים", .yes), ("מקבלים עניים", .amount 2)] = [] ∧
+    infer oc694 1 [("מתנות לאביונים", .yes), ("מקבלים עניים", .amount 2),
+      ("מתנה נפרדת לכל מקבל", .yes)] = ["הגיע לשיעור המספרי"] := by decide +kernel
+
 end ShulchanAruch.Orach.Cases

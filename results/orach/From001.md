@@ -2,11 +2,11 @@
 
 [חזרה למפתח](README.md) · [מקרא והרצה](../../README.md)
 
-הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. טיוטות הן הצעות פענוח בלבד.
+הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. כל חלופה נבדקת בנפרד.
 
 ## סימן 1
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L11) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L9) | קימה לעבודת הבורא | יתגבר לקום ולעורר את השחר |
 | [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L12) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L10) | משכים לתחנונים | יכוון לזמני חילופי המשמרות |
@@ -20,7 +20,7 @@
 
 ## סימן 2
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L31) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L22) | לבישת חלוק | לא ילבש מיושב |
 | [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L32) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L23) | אדם בחדרי חדרים | אל יאמר מי רואני |
@@ -31,470 +31,488 @@
 
 ## סימן 3
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L46) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L32) | כניסה לבית הכיסא<br>המנהג המאוחר שבסעיף | אין אומרים התכבדו מכובדים |
 | [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L47) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L33) | טרם ישב בבית הכיסא | ישמור על כיסויו |
 | [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L48) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L34) | משמוש בצרור או בקיסם המתואר בסעיף | זמנו לפני הישיבה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L49) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L35) | נושא הבדיקה — יגלה עצמו כי אם מלאחריו טפח ומלפניו טפחיים ואשה מאחריה טפח ומלפניה ולא כלום | לא |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L50) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L36) | אם נפנה במקום מגולה שאין בו מחיצות | יכוין שיהיו פניו לדרום ואחוריו לצפון או איפכא אבל בין מזרח למערב אסור: (ולהטיל מים בכל ענין שרי) (ב"י בשם הרמב"ם) |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L49) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L35) | אשה הנפנית | מגלה טפח מאחור וכלום מלפנים |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L50) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L36) | נפנה במקום מגולה שאין בו מחיצות | יכוין שיהיו פניו לדרום ואחוריו לצפון או איפכא |
 | [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L51) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L37) | אשתו עמו<br>כיוון מיטה מזרח מערב | אסור לפי הסעיף |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L52) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L38) | המטיל מים מן הצופים ולפנים (פי' מקום שיכולים משם לראות הר הבית ומשם והלאה אין יכולים לראות רש"י) (לא) | ישב ופניו כלפי הקודש (אלא לצפון או לדרום) או יסלק הקודש לצדדין |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L52) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L38) | המטיל מים מן הצופים ולפנים | לא ישב ופניו כלפי הקודש |
 | [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L53) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L39) | מאחורי גדר בשדה | רשאי להיפנות שם |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L54) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L40) | נושא הבדיקה — ישב במהרה ובחוזק ולא יאנוס לדחוק עצמו יותר מדאי שלא ינתק שיני הכרכשתא | לא |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L54) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L40) | נפנה | לא ישב במהרה ובחוזק |
 | [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L55) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L41) | קינוח | לא ביד ימין |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L56) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L42) | נושא הבדיקה — יקנח בחרס משום כשפים ולא בעשבים יבשים שהמקנח בדבר שהאור שולט שיניו התחתונות נושרות ולא בצרור שקנח בו חבירו מפני שמביא את האדם לידי תחתוניות: הגה ועכשיו שבתי כסאות שלנו אינן בשדה נהגו לקנח (בחרס וכן נהגו לקנח) בדבר שהאור שולט בו ואינו מזיק ופוק חזי מאי עמא דבר. (חדושי אגודה פרק המוציא) | לא |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L56) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L42) | קינוח בחרס | אסור |
 | [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L57) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L43) | לילה | אותה צניעות כביום |
-| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L58) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L44) | נושא הבדיקה — ישתין מעומד מפני ניצוצות הניתזין על רגליו אם לא שיעמוד במקום גבוה או שישתין לתוך עפר תחוח (פירוש קרקע שאינה בתולה אלא כגון של ארץ חרושה) | לא |
+| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L58) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L44) | הטלת מים<br>קרקע קשה<br>אינו בגובה | לא מעומד |
 | [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L59) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L45) | נשוי | מוזכר סייג לאיסור שבסעיף |
-| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L60) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L46) | אפי' מי שאינו נשוי | מותר לסייע בבצים |
-| [16](../../ShulchanAruch/Books/OrachChayim/From001.lean#L61) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L47) | נושא הבדיקה — הותר לנשוי לאחוז באמה אלא להשתין אבל להתחכך לא | לא |
-| [17](../../ShulchanAruch/Books/OrachChayim/From001.lean#L62) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L48) | המשהה נקביו | עובר משום בל תשקצו |
+| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L60) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L46) | אפי' מי שאינו נשוי | מותר לסייע בבצים |
+| [16](../../ShulchanAruch/Books/OrachChayim/From001.lean#L61) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L47) | נשוי<br>אחיזה לשם חיכוך | אסורה |
+| [17](../../ShulchanAruch/Books/OrachChayim/From001.lean#L62) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L48) | המשהה נקביו | עובר משום בל תשקצו |
 
 ## סימן 4
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L72) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L53) | נטילת ידיים בשחרית | יברך על נטילת ידיים |
 | [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L73) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L54) | נטילת שחרית | ידקדק בשלוש שפיכות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L74) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L55) | נושא הבדיקה — יגע בידו קודם נטילה לפה ולא לחוטם ולא לאזנים ולא לעינים | לא |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L75) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L56) | אפילו מי שנטל ידיו | לא ימשמש בפי הטבעת תמיד מפני שמביאתו לידי תחתוניות ולא יגע במקום הקזה שמשמוש היד מזיק לחבורה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L76) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L57) | נושא הבדיקה — יגע בגיגית שכר שמשמוש היד מפסיד השכר | לא |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L77) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L58) | נושא הבדיקה — רביעית לנטילת ידים לתפלה | אין צריך |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L78) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L59) | נושא הבדיקה — להקפיד בנטילת ידים שחרית בכל הדברים המעכבים בנטילת ידים לסעודה (הגה מיהו אינו מעכב לא כלי ולא כח גברא ושאר דברים הפוסלים בנטילת הסעודה (מרדכי ריש פ' אלו דברים תשובת רשב"א סימן קצ"א) | טוב |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L79) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L60) | נטילת ידים שחרית | אין נוטלין ע"ג קרקע אלא לתוך כלי |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L80) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L61) | מים של נט"י שחרית | אסור ליהנות מהם ולא ישפכם בבית ולא במקום שעוברים שם בני אדם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L74) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L55) | קודם נטילה | לא יגע ביד בפה בחוטם באוזניים או בעיניים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L75) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L56) | מי שנטל ידיו | לא ימשמש בפי הטבעת תמיד |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L76) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L57) | גיגית שכר | לא יגע בה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L77) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L58) | נטילת ידיים לתפילה | אין צורך ברביעית |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L78) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L59) | נטילת שחרית | טוב להקפיד בנטילת ידים שחרית בכל הדברים המעכבים בנטילת ידים לסעודה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L79) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L60) | נטילת ידים שחרית | אין נוטלין ע"ג קרקע אלא לתוך כלי |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L80) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L61) | מים של נט"י שחרית | אסור ליהנות מהם ולא ישפכם בבית |
 | [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L81) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L62) | נטילת שחרית | מערה על הימין קודם |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L82) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L63) | נושא הבדיקה — יטול ממי שלא נטל ידיו שחרית | לא |
-| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L83) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L64) | אם שכשך ידיו לתוך כלי של מים עלתה לו נטילה לק"ש ולתפלה אבל לא לרוח רעה שעליהם אם שכשך ידיו בשלש מימות מחולפים | יש להסתפק אם עלתה לו להעביר רוח רעה שעליהם |
-| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L84) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L65) | אם היה נעור כל הלילה | יש להסתפק אם צריך ליטול ידיו שחרית להתפלל ולהעביר רוח רעה מידיו: הגה (ויטלם בלא ברכה) (הרא"ש כלל ד' ורשב"א סי' קצ"א) |
-| [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L85) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L66) | השכים קודם עמוד השחר ונטל ידיו | יש להסתפק אם צריך ליטול ידיו פעם אחרת כשיאור היום להעביר רוח רעה השורה על הידים: הגה ויטלם בלא ברכ' |
-| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L86) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L67) | ישן ביום | יש להסתפק אם צריך לערות מים עליהן ג' פעמים (ויטלם בלא ברכה) |
-| [16](../../ShulchanAruch/Books/OrachChayim/From001.lean#L87) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L68) | מנהג דוד | נזהר משינה של שישים נשימות |
-| [17](../../ShulchanAruch/Books/OrachChayim/From001.lean#L88) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L69) | נושא הבדיקה — לרחוץ פיהם שחרית מפני הרירין שבתוך הפה | יש נוהגין |
-| [18](../../ShulchanAruch/Books/OrachChayim/From001.lean#L89) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L70) | אלו דברים | צריך נטילה במים. הקם מהמטה והיוצא מבית הכסא. ומבית המרחץ. והנוטל צפורניו. והחולץ מנעליו. והנוגע ברגליו. והחופף ראשו וי"א אף ההולך בין המתים. ומי שנגע במת. ומי שמפליא כליו. והמשמש מטתו. והנוגע בכנה. והנוגע בגופו בידו. ומי שעשה אחת מכל אלו ולא נטל אם ת"ח הוא תלמודו משתכח. ואם אינו ת"ח יוצא מדעתו |
-| [19](../../ShulchanAruch/Books/OrachChayim/From001.lean#L90) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L71) | גילוח ללא נטילה | הסעיף מונה שלושה ימים |
-| [20](../../ShulchanAruch/Books/OrachChayim/From001.lean#L91) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L72) | רחיצת פנים בלי ניגוב היטב | הסעיף מביא אזהרה היסטורית |
-| [21](../../ShulchanAruch/Books/OrachChayim/From001.lean#L92) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L73) | נושא הבדיקה — לזהר בתפלה או באכילה (וע"ל סי' צ"ב ס"ז וסי' קס"ד) שלא ליגע בשוק וירך ובמקומות המכוסים באדם לפי שיש שם מלמולי זיעה. מלמולי זיעה פ' זוהמא כעין שעורים קטנים) וכן שלא לחכך בראשו אבל מקומו' המגולי' בראשו ובפניו ומקו' המגולה שבזרועותיו אין להקפיד | צריך |
-| [22](../../ShulchanAruch/Books/OrachChayim/From001.lean#L93) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L74) | אין מים לנטילת שחרית | ברכת על נקיות ידיים לאחר ניקוי לפי המחבר |
-| [23](../../ShulchanAruch/Books/OrachChayim/From001.lean#L94) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L75) | נושא הבדיקה — תקנו נטילת ידים אלא לק"ש ולתפלה אבל ברכות דשחרית יכול לברך קודם נטילה<br>לא מתקיים — הוא ישן על מטתו ערום שאז אסור להזכיר את השם עד שינקה אותם | לא |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L82) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L63) | נטילת שחרית<br>הנותן לא נטל | לא יטול ממנו |
+| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L83) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L64) | שכשך ידיו לתוך כלי של מים | עלתה לו נטילה לק"ש ולתפלה |
+| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L84) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L65) | היה נעור כל הלילה<br>מחבר | ספק אם טעון נטילת שחרית לתפילה ולהעברת רוח רעה |
+| [13 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L84) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L66) | היה נעור כל הלילה<br>הגהה | יטול בלי ברכה |
+| [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L85) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L67) | השכים קודם עמוד השחר<br>נטל ידיו<br>מחבר | ספק אם צריך ליטול ידיו שנית כשיאור היום |
+| [14 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L85) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L68) | השכים קודם עמוד השחר<br>נטל ידיו<br>הגהה | יטול שנית בלי ברכה |
+| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L86) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L69) | ישן ביום | ספק אם צריך לערות מים על הידיים שלוש פעמים |
+| [15 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L86) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L70) | ישן ביום<br>לפי התוספת בסוגריים | יטול בלי ברכה |
+| [16](../../ShulchanAruch/Books/OrachChayim/From001.lean#L87) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L71) | מנהג דוד | נזהר משינה של שישים נשימות |
+| [17](../../ShulchanAruch/Books/OrachChayim/From001.lean#L88) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L72) | רחיצת הפה בשחרית | יש נוהגים |
+| [18](../../ShulchanAruch/Books/OrachChayim/From001.lean#L89) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L73) | הקם מהמיטה | צריך נטילה במים |
+| [18 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L89) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L74) | חולץ מנעליו | צריך נטילה במים |
+| [19](../../ShulchanAruch/Books/OrachChayim/From001.lean#L90) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L75) | גילוח ללא נטילה | הסעיף מונה שלושה ימים |
+| [20](../../ShulchanAruch/Books/OrachChayim/From001.lean#L91) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L76) | רחיצת פנים בלי ניגוב היטב | הסעיף מביא אזהרה היסטורית |
+| [21](../../ShulchanAruch/Books/OrachChayim/From001.lean#L92) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L77) | תפילה או אכילה | יזהר ממגע במקומות המכוסים |
+| [22](../../ShulchanAruch/Books/OrachChayim/From001.lean#L93) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L78) | אין מים לנטילת שחרית | ברכת על נקיות ידיים לאחר ניקוי לפי המחבר |
+| [23](../../ShulchanAruch/Books/OrachChayim/From001.lean#L94) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L79) | ברכות השחר<br>לא ישן ערום | יכול לברך קודם נטילה |
 
 ## סימן 5
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L107) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L80) | מברך | יכוון לפירוש המילים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L107) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L84) | מברך | יכוון לפירוש המילים |
 
 ## סימן 6
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L117) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L85) | כשיצא מבית הכסא | יברך אשר יצר את האדם בחכמה שבריאת האדם היא בחכמה נפלאה וי"מ על שם שהגוף דומה לנוד מלא רוח והוא מלא נקבים כדלקמן בסמוך וי"מ בחכמה שהתקין מזונותיו של אדם הראשון ואח"כ בראו וברא בו נקבים נקבים חלולים חלולים פירוש נקבים רבים כגון פה וחוטם ופי טבעת וגם ברא בו אברים רבים חלולים כמו לב וכרס ומעים. שאם יסתם אחד מהם כלומר שבנקבים יש נקב א' שהוא הפה כשהוא במעי אמו הוא סתום וכשיוצא לאויר העולם הוא נפתח ואם כשיוצא לאויר העולם היה נשאר סתום לא היה אפשר להתקיים אפי' שעה אחת והאברים החלולים אם היה נפתח אחד מהם לא היה אפשר להתקיים אפי' שעה אחת. ועוד יש לפרש שגבול יש לאדם שיכולין נקביו ליסתם ולא ימות וכיון שעבר אותו הגבול אי אפשר להתקיים אפילו שעה אחת וכיון שבכלל הנקבים הם פי הטבעת ופי האמה ובכלל האברים החלולים שאם יפתח אחד מהם אי אפשר להתקיים הם כרס ומעים שפיר הוי שבח זה מענין עשיית צרכיו ואפשר עוד שמאחר שאם יוצא לנקביו ביותר עד שאם עבר הגבול ימות בכלל שאם יפתח אחד מהם הוא. והוי שאם יפתח אחד מהם נמי מענין עשיית צרכיו ממש. רופא חולי כל בשר ע"ש הנקבים שברא בו והוציא פסולת מאכלו כי אם יתעפש בבטן ימות והוצאתו הוא רפואה. ומפליא לעשות מפני שהאדם דומה לנוד מלא רוח ואם יעשה אדם בנוד נקב כחודה של מחט הרוח יוצא והאדם מלא נקבים ורוחו משתמרת בתוכו הרי זה פלא ועוד יש לפרש על שם שבורר טוב המאכל ודוחה הפסולת: הגה ועוד יש לפרש שמפליא לעשות במה ששומר רוח האדם בקרבו וקושר דבר רוחני בדבר גשמי והכל הוא ע"י שהוא רופא כל בשר כי אז האדם בקו הבריאות ונשמתו משתמרת בקרבו (דברי עצמו) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L118) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L86) | נוהג להמתין לבית הכנסת | שם מברך על נטילת ידיים |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L119) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L87) | ברכת אלהי נשמה | אינה פותחת בברוך מפני שהיא ברכת ההודאה וברכת ההודאות אין פותחת בברוך כמו שמצינו בברכת הגשמים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L120) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L88) | נושא הבדיקה — שאחר שבירך א' ברכת השחר וענו אחריו אמן חוזר א' מהעונים אמן ומברך ועונין אחריו אמן וכסדר הזה עושין כל אותם שענו אמן תחלה ואין לערער עליהם ולומר שכבר יצאו באמן שענו תחלה מפני שהמברך אינו מכוין להוציא אחרים ואפילו אם היה המברך מכוין להוציא אחרים הם מכונים שלא לצאת בברכתו | יש נוהגין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L117) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L89) | כשיצא מבית הכסא | יברך אשר יצר את האדם בחכמה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L118) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L90) | נוהג להמתין לבית הכנסת | שם מברך על נטילת ידיים |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L119) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L91) | ברכת אלהי נשמה | אינה פותחת בברוך |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L120) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L92) | ענה אמן בברכות השחר<br>התכוון שלא לצאת<br>לפי המנהג המובא | מברך בעצמו |
 
 ## סימן 7
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L130) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L93) | כל היום כשעושה צרכיו בין קטנים בין גדולים | מברך אשר יצר ולא על נטילת ידים אף אם רוצה ללמוד או להתפלל מיד: הגה היו ידיו מלוכלכות ששפשף בהן א"ה אינו מברך על נטילת ידים: (סמ"ג סי' כ"ז מ"ט) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L131) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L94) | הטיל מים ולא שפשף אע"פ שצריך לברך אשר יצר | אין צריך ליטול ידיו אלא משום נקיות או משום הכון |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L132) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L95) | הטיל מים<br>הסיח דעתו<br>נמלך והטיל שוב | שתי ברכות אשר יצר לפי המחבר |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L133) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L96) | נושא הבדיקה — שיעור להשתין מים כי אפילו לטפה אחת חייב לברך שאם יסתם הנקב מלהוציא הטפה ההיא היה קשה לו וחייב להודות | אין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L130) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L97) | כל היום כשעושה צרכיו בין קטנים בין גדולים | מברך אשר יצר ולא על נטילת ידים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L131) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L98) | הטיל מים<br>ולא שפשף | אין צריך נטילה אלא לנקיות או משום הכון |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L132) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L99) | הטיל מים<br>הסיח דעתו<br>נמלך והטיל שוב | שתי ברכות אשר יצר לפי המחבר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L133) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L100) | הטיל טיפה אחת | חייב לברך |
 
 ## סימן 8
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L143) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L101) | מתעטף בציצית | יברך מעומד |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L144) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L102) | מתעטף בטלית | נכון לכסות ראשו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L145) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L103) | טליתות קטנים שלנו שאנו | נוהגים ללבוש אף על פי שאין בהם עיטוף יוצאים בהם ידי חובת ציצית וטוב להניח אותו על ראשו רחבו לקומתו ולהתעטף בו ויעמוד כך מעוטף לפחות כדי הלוך ד"א ואח"כ ימשכנו מעל ראשו וילבישנו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L146) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L104) | עיטוף | שתי ציציות לפניו ושתיים מאחוריו |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L147) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L105) | ברכת העיטוף | להתעטף בציצית |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L148) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L106) | על טלית קטן | יכול לברך להתעטף אע"פ שאינו מתעטף אלא לובשו. הגה וי"א שמברכין עליו על מצות ציצית וכן נוהגין ואין לשנות: (כל בו סי' כ"ב ונ"י בה"ק דף פ"ו ט"ב) |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L149) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L107) | נושא הבדיקה — להפריד חוטי הציצית זה מזה | צריך |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L150) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L108) | עיטוף בציצית | יכוון לזכירת המצוות |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L151) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L109) | קודם שיברך יעיין בחוטי הציצית אם הם | כשרים כדי שלא יברך לבטלה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L152) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L110) | אם לובש טלית קטן בעוד שאין ידיו נקיות ילבישנו בלא ברכה וכשיטול ידיו ימשמש בציצית ויברך עליו או כשילבש טלית אחר | יברך עליו ויכוין לפטור גם את זה ואין צריך למשמש בציצית של ראשון |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L153) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L111) | טלית קטנה | עיקר המצווה על הבגדים |
-| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L154) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L112) | אם יש לו כמה בגדים של ארבע כנפות כלם | חייבים בציצית ואם לבשם כלם בלא הפסק והיה דעתו מתחלה על כלם לא יברך אלא ברכה אחת ואם מפסיק ביניהם צריך לברך על כל אחת ואחת וה"ה אם לא היה בדעתו מתחלה על כלם הוי כמפסיק ביניהם: הגה וכן אם פשט הראשון קודם שלבש השני צריך לחזור ולברך (ת"ה סי' מ"ה) |
-| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L155) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L113) | הלובש טלית קטן ומברך עליו כשהולך לבהכ"נ ומתעטף בטלית גדול | צריך לברך עליו דהליכה מביתו לבהכ"נ חשיבה הפסק ואם מתפלל בתוך ביתו אם היה דעתו מתחל' גם על טלית גדול ולא הפסיק בינתים בשיחה או בדברים אחרי' אינו צריך לחזור ולברך |
-| [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L156) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L114) | ואם פשט טליתו אפי' היה דעתו לחזור ולהתעטף בו מיד | צריך לברך כשיחזור ויתעטף בו: הגה וי"א שאין מברכין אם היה דעתו לחזור ולהתעטף בו [אגור סימן ל"ה] וי"א דוקא כשנשאר עליו טלית קטן והכי נוהגין [שם] [עיין לקמן סימן כ"ה סעיף י"ב] |
-| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L157) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L115) | אם נפלה טליתו שלא במתכוין וחוזר ומתעטף | צריך לברך והוא שנפלה כולה אבל אם לא נפלה כולה אע"פ שנפלה רובו א"צ לברך |
-| [16](../../ShulchanAruch/Books/OrachChayim/From001.lean#L158) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L116) | הלן בטליתו בלילה | צריך לברך עליו בבקר אף אם לא פשטו וטוב למשמש בו בשעת ברכה: וכן יעשה מי שלובש טליתו קודם שיאור היום: [הגמ"יי בשם ספר התרומה וסמ"ג וסמ"ק והמרדכי בהלכו' תפילין] |
-| [17](../../ShulchanAruch/Books/OrachChayim/From001.lean#L159) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L117) | התכסה בבגד חייב<br>בלי ציצית | ביטל המצווה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L143) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L105) | מתעטף בציצית | יברך מעומד |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L144) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L106) | מתעטף בטלית | נכון לכסות ראשו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L145) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L107) | טליתות קטנים שלנו שאנו נוהגים ללבוש<br>אף על פי שאין בהם עיטוף | יוצאים בהם ידי חובת ציצית |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L146) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L108) | עיטוף | שתי ציציות לפניו ושתיים מאחוריו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L147) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L109) | ברכת העיטוף | להתעטף בציצית |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L148) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L110) | על טלית קטן<br>מחבר | יכול לברך להתעטף |
+| [6 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L148) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L111) | טלית קטן<br>מנהג הרמ״א | על מצות ציצית |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L149) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L112) | להפריד חוטי הציצית זה מזה | נדרש |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L150) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L113) | עיטוף בציצית | יכוון לזכירת המצוות |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L151) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L114) | קודם שיברך | יעיין בחוטי הציצית אם הם כשרים |
+| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L152) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L115) | לובש טלית קטן<br>בעוד שאין ידיו נקיות | ילבישנו בלא ברכה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L153) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L116) | טלית קטנה | עיקר המצווה על הבגדים |
+| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L154) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L117) | יש לו כמה בגדים של ארבע כנפות | כלם חייבים בציצית |
+| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L155) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L118) | הלובש טלית קטן ומברך עליו<br>כשהולך לבהכ"נ<br>ומתעטף בטלית גדול | צריך לברך עליו |
+| [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L156) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L119) | פשט טליתו<br>אפי' היה דעתו לחזור ולהתעטף בו מיד<br>מחבר | צריך לברך כשיחזור ויתעטף בו |
+| [14 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L156) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L120) | פשט טליתו<br>דעתו לחזור ולהתעטף<br>דעה בהגהה | אינו מברך |
+| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L157) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L121) | הטלית נפלה שלא במתכוון<br>חוזר ומתעטף<br>נפלה כולה | צריך לברך |
+| [15 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L157) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L122) | הטלית נפלה שלא במתכוון<br>חוזר ומתעטף<br>נפלה רק מקצתה | אין צריך לברך |
+| [16](../../ShulchanAruch/Books/OrachChayim/From001.lean#L158) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L123) | הלן בטליתו בלילה | צריך לברך עליו בבקר אף אם לא פשטו |
+| [17](../../ShulchanAruch/Books/OrachChayim/From001.lean#L159) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L124) | התכסה בבגד חייב<br>בלי ציצית | ביטל המצווה |
 
 ## סימן 9
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L171) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L122) | נושא הבדיקה — חייב בציצית מן התורה אלא בגד פשתים או של צמר רחלים אבל בגדי שאר מינים אין חייבים בציצית אלא מדרבנן [וי"א דכולהו חייבים מדאורייתא והכי הלכתא] [תוספות דף ל"ט והרא"ש סמ"ג ומרדכי] | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L172) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L123) | חוטי צמר רחלים<br>בגד שאינו פשתן | פוטרים מצד המין |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L173) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L124) | ציצית של שאר מינים | אין פוטרים אלא במינם כגון משי לבגד משי וצמר גפן לצמר גפן אבל שלא במינם אין פוטרין |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L174) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L125) | אם הטיל בטלית של שאר מינים קצת ציצי' ממינו וקצת מצמר או פשתים | יש להסתפק בו |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L175) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L126) | לדעה המובאת<br>בחירת צבע ציצית | כצבע הטלית |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L176) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L127) | לפי הנוסח — י"א ש<br>נושא הבדיקה — לעשות טלית של פשתן אף על פי שאין הלכה כן ירא שמים יצא את כולם ועושה טלית של צמר רחלים שהוא חייב בציצית מן התורה בלי פקפוק: הגה ומיהו אם אי אפשר רק בטלית של פשתן מוטב שיעשה טלית של פשתן וציצית של פשתן משיתבטל מצות ציצית: [תשו' הרא"ש כלל ב'] | אין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L171) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L129) | בגד פשתים או צמר רחלים | חייב בציצית מן התורה |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L171) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L130) | בגד ממין אחר<br>מחבר | חייב מדרבנן |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L172) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L131) | חוטי צמר רחלים<br>בגד שאינו פשתן | פוטרים מצד המין |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L173) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L132) | ציצית של שאר מינים | אין פוטרים אלא במינם |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L174) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L133) | הטיל בטלית של שאר מינים<br>קצת ציצי' ממינו וקצת מצמר או פשתים | יש להסתפק בו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L175) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L134) | לדעה המובאת<br>בחירת צבע ציצית | כצבע הטלית |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L176) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L135) | טלית פשתן<br>לפי יש אומרים | אין לעשותה |
 
 ## סימן 10
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L186) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L132) | טלית שאין לה ד' כנפו' | פטורה יש לה יותר מארבע חייבת ועושה לה ארבע ציציות בארבע כנפו' המרוחקות זו מזו יותר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L187) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L133) | יש לה ארבע וחתך א' באלכסון ועשהו שנים | הרי נעשית בעלת ה' וחייבת |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L188) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L134) | קיפל כנפות וקשרן | הטלית לא נפטרה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L189) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L135) | טלית של בגד וכנפיה של עור | חייבת היא של עור וכנפיה של בגד פטורה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L190) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L136) | היו לה ג' כנפו' ועשה בהם ג' ציציות ושוב עשה לה כנף ד' ועשה גם בו ציצי' | פסולה משום תעשה ולא מן העשוי |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L191) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L137) | נושא הבדיקה — כופלין את הטלית ומטילים ציצי' על כנפיה כמו שהיא כפולה [הגה אבל צריך להטיל בד' כנפיה הפשוטים] [בית יוסף] אא"כ תפרה כולה ואפי' מרוח אחת: [הגה וי"א דחייבין אפי' בלא תפיר' וטוב לעשו' לה ציצית אבל לא לברך עליה [הרי"ף והרא"ש והטור]: הטיל ציצית על ציצית אם נתכוין לבטל הראשונה חותך הראשונה וכשרה ואם נתכוין להוסיף אע"פ שחתך אחת משתיהן פסולה: [הגה ויש מכשירים בכל ענין וכן עיקר] [טור בשם הרא"ש ורבי' ירוחם ני"ח ח"ג] וקודם שחתך מראשונה פסול בכל ענין [ב"י] | אין |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L192) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L138) | מלבושים שהם פתוחים מן הצדדין למטה ויש להם ד' כנפות לצד מטה ולמעלה הם סתומים אם רובו סתום | פטור ואם רובו פתוח חייב ואם חציו סתום וחציו פתוח מטילין אותו לחומרא וחייב בציצית ואין יוצאין בו בשבת |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L193) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L139) | קאפ"ה שהיא פתוחה בענין שיש לה ד' כנפות אם יקבעו בה אשטרינג"ה לעשותה כסתומה כדי לפוטרה מציצית | אינו מועיל תיקון זה אם לא תהיה קבוע מחצי ארכה למטה לכל הפחות וגם שתהיה קבוע למטה מהחגור למען יהיה הרוב הסתום רוב הנראה לעינים דאל"כ יאסר משום מראית העין |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L194) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L140) | כנפי בגד לציצית | מרובעות ולא עגולות |
-| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L195) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L141) | מצנפת | פטורה אפי' של ארצות המערב שב' ראשיה מושלכים על כתפיהם וגופם ואע"פ שמתכסה בה ראשו ורובו פטור כיון שעיקרה לכסות הראש דכסותך אמר רחמנא ולא כסות הראש |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L196) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L142) | סודר שנותנין על הצואר במלכות א"י שנקרא בערבי שי"ד וכן ביק"א שהיו נותנין בספרד על כתפיהם | פטורים |
-| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L197) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L143) | מלבושים שבמצרים הנקראים גוח"ש וכן מינטי"ני ודולאפאני"ש וקפטאני"ש ופידוני"ש שבתורגמה אע"פ שיש להם ד' כנפים | פטורים: (הגה וה"ה מלבושים של גלילות בני אשכנז וספרד הואיל ואין כנפיהם עשוין שיהיו ב' לפניהם וב' לאחריהם מכוונים זו כנגד זו (פטורים) (בית יוסף לפי סברת מהרי"ק |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L186) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From001.lean#L140) | טלית<br>כנפות&lt;4 | פטורה |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L186) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From001.lean#L141) | טלית<br>כנפות≥5 | חייבת בארבע ציציות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L187) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L142) | יש לה ארבע<br>וחתך א' באלכסון ועשהו שנים | הרי נעשית בעלת ה' וחייבת |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L188) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L143) | קיפל כנפות וקשרן | הטלית לא נפטרה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L189) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L144) | טלית של בגד<br>וכנפיה של עור | חייבת |
+| [4 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L189) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L145) | טלית עור<br>כנפות בד | פטורה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L190) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L146) | היו לה ג' כנפו'<br>ועשה בהם ג' ציציות<br>ושוב עשה לה כנף ד'<br>ועשה גם בו ציצי' | פסולה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L191) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L147) | טלית כפולה<br>לא נתפרה<br>מחבר | אין מטילים בכנפות הכפל |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L192) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L148) | בגד פתוח למטה כמבואר<br>רובו סתום | פטור |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L193) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L149) | קאפ"ה שהיא פתוחה בענין שיש לה ד' כנפות<br>יקבעו בה אשטרינג"ה לעשותה כסתומה כדי לפוטרה מציצית | אינו מועיל |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L194) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L150) | כנפי בגד לציצית | מרובעות ולא עגולות |
+| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L195) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L151) | מצנפת | פטורה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L196) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L152) | סודר שנותנין על הצואר במלכות א"י שנקרא בערבי שי"ד וכן ביק"א שהיו נותנין בספרד על כתפיהם | פטורים |
+| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L197) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L153) | מלבושים שבמצרים הנקראים גוח"ש וכן מינטי"ני ודולאפאני"ש וקפטאני"ש ופידוני"ש שבתורגמה<br>אע"פ שיש להם ד' כנפים | פטורים |
 
 ## סימן 11
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L207) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L148) | טוויית חוטי ציצית | צריכה להיות לשמה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L208) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L149) | טוואן עכו"ם וישראל עומד על גבו ואומר שיעשה לשמה להרמב"ם | פסול להרא"ש כשר: הגה ונוהגין שיסייע הישראל מעט וכדאיתא לקמן סימן ל"ב סעיף ט' ובי"ד סימן רע"א גבי תפילין וספר תורה: וצריכין שזירה ושיהיו שזורין לשמן |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L209) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L150) | אם נתפרקו משזירתן ונעשו י"ו | כשרים והוא שישתייר בשזור כדי עניבה: [הגה ולכתחילה טוב לקשור החוטין למטה כדלקמן בסעיף י"ד בסימן זה: [ב"י בשם הרוקח] |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L210) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L151) | אורך החטים השמנה | אין פחות מארבע גודלים וי"א י"ב גודלים וכן נוהגין ולמעלה אין להם שיעור: [הגה ואם עשאו ארוך יותר מדאי יכול לקצרו ואין בזה משום תעשה ולא מן העשוי] [מרדכי בה"ק] א' מהחוטים יהיה יותר ארוך כדי שיכרך בו הגדיל היינו החלק מהציצית שאינו ארוג: הגה ושיעור הנזכר יהיה בציצית לאחר שנקשר מלבד מה שמונח על קרן הבגד: (סבר' ב"י) |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L211) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L152) | נושא הבדיקה — עושין הציציות מהצמר הנאחז בקוצים כשהצאן רובצים ביניהם ולא מהנימין הנתלשים מהבהמה ולא משיורי שתי שהאורג משייר בסוף הבגד והטעם משום ביזוי מצוה | אין |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L212) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L153) | אם עשאם מצמר גזול | פסולים דכתיב ועשו להם משלה': הגה ודוקא שגזל החוטין אבל אם גזל צמר ועשאן חוטים כשרים מיהו לכתחלה אסור לעשותן [ב"י בשם נימוקי יוסף בהלכות ציצית] [ולענין ברכה עיין לקמן ריש סי' תרמ"ט]: ע' מ"ש ר"ס ט"ו |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L213) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L154) | חוטי ציצית שאולים שאינם חוזרים בעינם | נחשבים שלו |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L214) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L155) | המשתחוה לבהמה צמרה | פסול לציצית המשתחוה לפשתן נטוע כשר לציצית שהרי נשתנ' |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L215) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L156) | נקב בטלית<br>מרחק באגודלים≥4 | מעל הגבול |
-| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L216) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L157) | אם היה רחוק מהכנף מלא קשר גודל ונתקו מחוטי הערב עד שלא נשאר בו כשיעור | כשר כיון שהיו בו כשיעור בשעה שהטיל בו ציצית זה: הגה ונוהגין לעשות אימרא סביב הנקב שלא ינתק שם ויהיה פחות מכשיעור וכן עושין אימרא בשפת הבגד למטה מהאי טעמא (ב"י בשם סמ"ק וכל בו) י"א שבתוך רוחב הבגד אין לו שיעור וי"א שדין רוחב הבגד כדין האורך ונראין דבריהם |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L217) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L158) | אם הגדיל שקורין אוריליי"ו הוא רחב | לא יטיל בו הציציות ואם הטיל בו פסול דעל כנפי בגדיהם כתיב וזה אינו נחשב מהבגד אבל עולה הוא לשיעור מלא קשר גודל ולהרחקת ג' אצבעות כיון שהנקב בתוך הבגד: הגה וטוב שימדוד שיעור קשר גודל בלא הגדיל ויהיה תוך ג' אצבעות עם הגדיל (ב"י בשם רש"י ורשב"א) |
-| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L218) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L159) | כנף ציצית | ארבעה חוטים כפולים |
-| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L219) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L160) | יזהר לחתוך ראשי החוטין לעשותם ח' קודם שיכרך שאם כרך אפי' חוליא אחד (פי' החלק מהציצית שבין קשר לקשר) וקשר אפי' קשר אחד ואח"כ חתכן | פסול משום תעשה ולא מן העשוי שהרי בפיסול עשאם |
-| [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L220) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L161) | יקח ד' חוטים מצד זה וד' מצד זה ויקשור שני פעמים זה על גב זה ואח"כ יכרוך חוט הארוך סביב השבעה קצת כריכות וקושר שני פעמים זה על גב זה וחוזר וכורך וכן | יעשה עד שישלים לחמשה קשרים כפולים וארבעה אוירים ביניהם מלאים כריכות אין שיעור לכריכות רק שיהי' כל הכרוך והקשרים רוחב ארבעה גודלים והענף שמנה גודלים: (הגה ואם האריך הציצית יראה ששלישיתו יהיה גדיל וב' חלקים ענף) (רמב"ם פ"א) נוהגים לכרוך באויר ראשון ז' כריכות ובשני ט' ובשלישי י"א וברביעי י"ג שעולים כלם ארבעים כמנין ה' אחד שעולים ל"ט ועם השם הם ארבעים נהגו לעשות בסוף כל חוט קשר כדי שיעמוד בשזירתו |
-| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L221) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L162) | לפי הנוסח — י"א ש<br>נושא הבדיקה — לדקדק שיתלה הציצית לאורך הטלית דבעינן שתהא נוטפות על הקרן (פירוש תלוי על הקרן) ואם היה ברחבו לא היה נוטף שהרי כלפי קרקע היה תלוי. י"א שאין לתת שום בגד בנקבי הטלית שמכניסים בהם הציציות ויש מתירין וכן נהגו | צריך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L207) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L158) | טוויית חוטי ציצית | צריכה להיות לשמה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L208) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L159) | טוואן עכו"ם<br>וישראל עומד על גבו<br>ואומר שיעשה לשמה<br>לרמב״ם | פסול |
+| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L208) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L160) | טוואן עכו"ם<br>וישראל עומד על גבו<br>ואומר שיעשה לשמה<br>לרא״ש | כשר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L209) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L161) | נתפרקו משזירתן ונעשו י"ו<br>נשאר בשזור כדי עניבה | כשרים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L210) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From001.lean#L162) | חוטי ציצית<br>אורך בגודלים&lt;4 | מתחת לשיעור הראשון |
+| [4 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L210) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From001.lean#L163) | חוטי ציצית<br>מנהג הסעיף<br>אורך בגודלים&lt;12 | פחות מהשיעור |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L211) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L164) | עשיית ציצית מצמר הנאחז בקוצים | אסורה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L212) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L165) | גזל חוטים<br>עשה בהם ציצית | פסולים |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L213) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L166) | חוטי ציצית שאולים שאינם חוזרים בעינם | נחשבים שלו |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L214) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L167) | המשתחוה לבהמה | צמרה פסול לציצית |
+| [8 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L214) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L168) | השתחווה לפשתן נטוע | כשר לציצית |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L215) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From001.lean#L169) | נקב בטלית<br>מרחק באגודלים≥4 | מעל הגבול |
+| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L216) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L170) | היה רחוק מהכנף מלא קשר גודל<br>ונתקו מחוטי הערב עד שלא נשאר בו כשיעור | כשר |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L217) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L171) | הגדיל שקורין אוריליי"ו הוא רחב | לא יטיל בו הציציות |
+| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L218) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L172) | כנף ציצית | ארבעה חוטים כפולים |
+| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L219) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L173) | הכנת חוטי ציצית | יזהר לחתוך ראשי החוטין לעשותם ח' קודם שיכרך |
+| [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L220) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L174) | קשירת ציצית | יקח ד' חוטים מצד זה וד' מצד זה ויקשור שני פעמים זה על גב זה |
+| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L221) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L175) | תליית הציצית<br>לדעה המובאת | לאורך הטלית |
 
 ## סימן 12
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L236) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L167) | אם נפסקו כל חוטי הכנף ונשתייר בהם כדי עניבת כל החוטים הפסוקים ביחד | כשר ואם לא נשאר כדי עניבה אפילו בחוט אחד שנפסק כולו פסול הלכך כיון שכל אחד כפול לשנים אם נפסקו שני ראשים פסול שמא נפסק חוט אחד ולפי מה שאנו נוהגים לדקדק בעת עשיית הציצית לתת סימן בד' ראשים בענין שלעולם הד' ראשים הם מצד אחד של הקשר והד' ראשים מצד האח' אם נפסקו שני ראשים מצד אחד כשר דודאי שני חוטין הם והרי נשתייר מכל אחד הראש השני שהוא יותר מכדי עניבה ולרבינו תם לא מכשירים אלא בנשתיירו ב' חוטין שלמים דהיינו ארבע ראשים שכל א' מהראשים ארוך י"ב גודלים אז מכשירים כשנתפסקו השני חוטין אחרים אם נשתייר בהם כדי עניבה אבל אם נפסקו ג' חוטין אע"פ שנשתייר בהם כדי עניבה פסולים ומפני כך כשנחתכו ג' ראשים אם לא דקדק בעת עשיית הציצית שיהיו ניכרים הד' ראשים שמצד אחד של הקשר חיישינן שמא כל ראש הוא מחוט א' ונמצא שאין כאן אלא חוט א' שלם הלכך מספיקא פסול הגה וכל שכן אם דקדק שיהיו ניכרין הד' ראשים שבצד אחד ונפסקו ג' ראשים בצד אח' דפסול דאז ודאי נפסקו ג' חוטין ואם נפסקו בב' צדדין נמי פסול שמא שלשה חוטין הם (ב"י בשם בן חביב) אבל אם לא נחתכו אלא ב' ראשים מכשרינן בכדי עניבה והלכה כסברא ראשונה מיהו היכא דאפשר טוב לחוש לסברת רבינו תם: הגה ונוהגין כר"ת (אגודה סימן ט"ו) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L237) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L168) | חוטים עבים<br>די לעניבה בעובי בינוני | כשר אף שאינו יכול לענוב בפועל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L238) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L169) | כדי עניבה לרש"י מן הענף ולר"י אפי' נחתך כל הענף ולא נשאר כדי עניבה אלא מן הגדיל | כשר ומנהג העולם כרש"י והיכא דלא אפשר יש לסמוך על ר"י |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L236) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L180) | נפסקו כל חוטי הכנף<br>ונשתייר בהם כדי עניבת כל החוטים הפסוקים ביחד | כשר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L237) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L181) | חוטים עבים<br>די לעניבה בעובי בינוני | כשר אף שאינו יכול לענוב בפועל |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L238) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L182) | שיעור עניבה<br>רש״י | מן הענף |
 
 ## סימן 13
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L248) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L174) | ארבע ציציות מעכבין זה את זה שכל זמן שאין בה כל הארבע אינה מצוייצת כהלכתה והיוצא בה לרשות הרבים בשבת | חייב חטאת: (עיין לקמן סי' ש"א סעיף ל"ח) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L249) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L175) | טלית<br>מצויצת כהלכתה | מותר לצאת בה לרשות הרבים |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L250) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L176) | אם נודע לו בשבת כשהוא בכרמלית שהטלית שעליו | פסול לא יסירנו מעליו עד שיגיע לביתו דגדול כבוד הבריות: הגה אפילו טלית קטן שתחת בגדיו א"צ לפשוט והוא הדין אם נפסק אחד מן הציציות ומתבייש לישב בלא טלית דיוכל ללובשו בלא ברכה מכח כבוד הבריות (ב"י בשם התשובה) ודוקא בשבת דאסור לעשות ציצית אבל בחול כהאי גוונא אסור (מרדכי פ"ק דף צ"א) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L248) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From001.lean#L187) | טלית טעונה ציצית<br>ציציות&lt;4 | אינה מצויצת כהלכה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L249) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L188) | טלית<br>מצויצת כהלכתה | מותר לצאת בה לרשות הרבים |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L250) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L189) | נודע לו בשבת כשהוא בכרמלית<br>שהטלית שעליו פסול | לא יסירנו מעליו עד שיגיע לביתו |
 
 ## סימן 14
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L262) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L181) | ציצית שעשאו עכו"ם | פסול דכתיב דבר אל בני ישראל לאפוקי עכו"ם האשה כשרה לעשותן: הגה ויש מחמירין להצריך אנשים שיעשו אותן וטוב לעשות כן לכתחלה (מרדכי ה"ק) והגהות מיימון מהלכות ציצית ותוס' דף מ"ב |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L263) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L182) | הטיל ישראל ציציות בבגד בלא כוונה אם אין ציציות אחרים (מצוים) להכשירו | יש לסמוך על הרמב"ם שמכשיר אבל לא יברך עליו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L264) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L183) | השואל מחבירו טלית שאינה מצוייצת | פטור מלהטיל בה ציצית כל ל' יום דכתיב כסותך ולא של אחרים אבל אחר שלשים יום חייב מדרבנן מפני שנראית כשלו: הגה ואם החזירו תוך שלשים יום וחזר ולקחו אינו מצטרף רק בעינן ל' יום רצופים (נמוקי יוסף הלכות ציצית): שאלה כשהיא מצוייצת מברך עליה מיד |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L265) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L184) | נושא הבדיקה — ליטול טלית חבירו ולברך עליה ובלבד שיקפל אותה אם מצאה מקופלת: הגה וה"ה בתפילין (נ"י פרק הספינה) אבל אסור ללמוד מספרים של חבירו בלא דעתו דחיישינן שמא יקרע אותם בלמודו נ"י הלכות קטנות | מותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L266) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L185) | טלית של שותפים | חייבת בציצית |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L262) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L194) | ציצית שעשאו עכו"ם | פסול |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L263) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L195) | הטיל ישראל ציציות בבגד בלא כוונה<br>אין ציציות אחרות להכשירו | אפשר לסמוך על הרמב״ם בלא ברכה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L264) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From001.lean#L196) | השואל מחבירו טלית שאינה מצוייצת<br>ימי שאילה≤30 | פטור מלהטיל בה ציצית |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L265) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L197) | נטילת טלית חבירו<br>יקפל אם מצאה מקופלת | מותר ליטול טלית חבירו ולברך עליה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L266) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L198) | טלית של שותפים | חייבת בציצית |
 
 ## סימן 15
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L276) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L190) | מתיר ציציות<br>מעבירן לטלית אחרת | מותר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L277) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L191) | העברת כנף עם הציצית לבגד אחר | אין לתפור כך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L278) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L192) | טלית מצויצת כהלכתה שחלקוה לשתים ובכל חלק יש בו כשיעור להתעטף ונשאר לכל אחת מהם ציצית אחת או שתים | אין בו משום תעשה ולא מן העשוי |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L279) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L193) | נקרע הטלית תוך ג' אצבעות סמוך לשפת הכנף | אינו רשאי לתופרו ופירש"י דחיישינן שישתייר מחוט התפירה ויניחנו ויוסיף עליו שבעה חוטין לשם ציצית ולטעם זה אפילו נקרע כל שהוא לא יתפור. ולפי זה טלית של צמר שנקרעה תוך שלשה מותר לתפור האידנא דאין דרך לתפור בחוטי צמר ורב עמרם פירש דטעמא משום דנקרע תוך שלשה לית ביה תורת בגד וכמאן דליתיה דמי ואע"ג דתפריה כמאן דפסיק חשוב ואי עביד ביה ציצית לא פטרה לטלית ולפירוש זה אם נקרע ונשתייר כל שהוא כשר וי"א דלרב עמרם לא נפסל אלא ציצית שהיו בו בעת שתפרו אבל אם אחר שתפרו הטיל בו ציצי' כשר וירא שמים יצא את כולם היכא דאפשר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L280) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L194) | אם נקרע מנקב שהציצית תלוי בו ולמטה אם קדם הטלת ציצית לקרע שאותו ציצית היה שם בשעת הקרע | כשר ואם נקרע ונשתייר ממנו כל שהוא ותפרו ואח"כ הטיל בו ציצית אם הוא של צמר כשר לכ"ע ואם הוא של שאר מינים שדרך לתפור בחוטין של אותו המין לא יתפור לדעת רש"י ואם נקרע ותפרו ואח"כ הטיל בו ציצית איכא לספוקי |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L281) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L195) | התופר חתיכת בגד בכנפי הטלית וכן מה שנוהגים לתפור סביב הנקב שהציצית בו אם הטלית של משי ותפרו בחוט משי לבן | יש לחוש בדבר לדעת רש"י שלא תהא שום תפירה למטה מג' ולמעלה מקשר גודל: הגה וה"ה בכל מקום שתופר בחוט שהוא מין הציצית דחיישינן שמא יקח אותו חוט לחוט הציצית (ת"ה סי' מ"ו בשם הגהות מיימוני) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L276) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L203) | מתיר ציציות<br>מעבירן לטלית אחרת | מותר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L277) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L204) | העברת כנף עם הציצית לבגד אחר | אין לתפור כך |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L278) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L205) | טלית מצויצת כהלכתה שחלקוה לשתים<br>ובכל חלק יש בו כשיעור להתעטף<br>נשארו בכל חלק ציצית אחת או שתיים | אין משום תעשה ולא מן העשוי |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L279) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L206) | נקרע הטלית תוך ג' אצבעות סמוך לשפת הכנף<br>לפי הרישא | אינו רשאי לתופרו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L280) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L207) | נקרע מנקב שהציצית תלוי בו ולמטה<br>הטלת הציצית קדמה לקרע | כשרה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L281) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L208) | התופר חתיכת בגד בכנפי הטלית<br>חוט משי לבן בטלית משי<br>רש״י | חוששים לתפירה באזור הציצית |
 
 ## סימן 16
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L291) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L200) | בדיקת שיעור טלית לקטן המתהלך לבדו | נדרש כיסוי ראשו ורובו באורך וברוחב |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L291) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L213) | בדיקת שיעור טלית לקטן המתהלך לבדו | נדרש כיסוי ראשו ורובו באורך וברוחב |
 
 ## סימן 17
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L301) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L205) | אע"ג דכתיב וראיתם אותו סומא | חייב בציצי' מפני שנתרבה מאשר תכסה בה וקרא דוראיתם אותו איצטרך למעט כסות לילה (ע"ל סי' י"ח) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L302) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L206) | נשים ועבדים | פטורים מפני שהיא מצות עשה שהזמן גרמא: הגה ומ"מ אם רוצים לעטפו ולברך עליו הרשות בידם כמו בשאר מצות עשה שהזמן גרמא [תוס' והרא"ש והר"ן פ"ב דר"ה ופ"ק דקידושין] אך מחזי כיוהרא לכן אין להן ללבוש ציצית הואיל ואינו חובת גברא [אגור סי' כ"ז] פי' אינו חייב לקנות לו טלית כדי שיתחייב בציצית. ולקמן בסימן י"ט אמר כשיש לו טלית מארבע כנפות ולובשו] טומטום ואנדרוגינוס חייבין מספק ויתעטפו בלא ברכה: [פי' טומטום לא נודע אם הוא זכר או נקיבה ואנדרוגינוס יש לו זכרות ונקבות] [הגה ולפי מה שנהגו נשים לברך במצות עשה שהזמן גרמא גם הם יברכו] [דברי עצמו] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L303) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L207) | קטן<br>יודע להתעטף | על אביו לקנות לו ציצית לחינוך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L301) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L218) | סומא | חייב בציצית |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L302) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L219) | נשים ועבדים | פטורים מציצית |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L303) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L220) | קטן<br>יודע להתעטף | על אביו לקנות לו ציצית לחינוך |
 
 ## סימן 18
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L316) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L212) | לילה לאו זמן ציצית הוא דאמעיט מוראיתם אותו להרמב"ם כל מה שלובש בלילה | פטור אפי' הוא מיוחד ליום ומה שלובש ביום חייב אפי' מיוחד ללילה ולהרא"ש כסות המיוחד לליל' פטור אפי' לובשו ביום וכסות המיוחד ליום או ליום ולילה חייב אפי' לובשו בלילה: הגה וספק ברכות להקל ע"כ אין לברך עליו אלא כשלובשו ביום והוא מיוחד ג"כ ליום [הגהות מיימוני] ואחר תפלת ערבית אע"פ שעדיין יום הוא אין לברך עליו [פסקי מהרא"י סי' קכ"א] ובליל יו"כ יתעטף בעוד יום וברך עליו [תשבץ] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L317) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L213) | סדין<br>ישן בו גם בבוקר | אין מטילים בו ציצית |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L318) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L214) | מאימתי | מברך על הציצית בשחר משיכיר בין תכלת שבה ללבן שבה: ואם לובשו מעלות השחר ואילך י"א דמברך עליו וכן נוהגין [מרדכי פ"ב דמגילה] ואם לבשו קודם לכן כגון בסליחות לא יברך עליו וכשיאיר היום ימשמש בו ויברך [תשב"ץ] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L316) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L225) | לבישה בלילה<br>רמב״ם | פטור אפילו בבגד יום |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L317) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L226) | סדין<br>ישן בו גם בבוקר | אין מטילים בו ציצית |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L318) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L227) | מכיר בין תכלת ללבן בשחר | הגיע זמן ברכת ציצית |
 
 ## סימן 19
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L328) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L219) | ציצית חובת גברא הוא ולא חובת מנא שכל זמן שאינו לובש הטלית | פטור מציצית ולפיכך אינו מברך על עשיית הציצית שאין מצוה אלא בלבישתו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L329) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L220) | טלית לתכריכים<br>לובש לפעמים בחייו | פטור |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L328) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L232) | אינו לובש טלית | פטור מציצית |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L329) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L233) | טלית לתכריכים<br>לובש לפעמים בחייו | פטור |
 
 ## סימן 20
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L339) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L225) | הלוקח טלית מצוייצת מישראל או מתגר עכו"ם [ואומר שלקחן מישראל נאמן] [נ"י הלכות ציצית] | כשר דכיון דתגר הוא חזקה שלקחה מישראל דלא מרע נפשיה אבל אם לקח מעכו"ם שאינו תגר פסול' |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L340) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L226) | טלית מצויצת<br>מכירה לעכו״ם | אסורה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L339) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L238) | הלוקח טלית מצוייצת מישראל או מתגר עכו"ם | כשר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L340) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L239) | טלית מצויצת<br>מכירה לעכו״ם | אסורה |
 
 ## סימן 21
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L350) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L231) | חוטי ציציות שנפסקו יכול לזורקן לאשפה מפני שהוא מצוה שאין בגופה קדושה אבל כל זמן שהם קבועים בטלית | אסור להשתמש בהם כגון לקשור בהם שום דבר וכיוצא בזה משום ביזוי מצוה [וי"א דאף לאחר שנפסקו אין לנהוג בהם מנהג בזיון לזורקן במקום מגונה אלא שאינן צריכין גניזה [כל בו הלכות שבת] ויש מדקדקין לגונזן והמחמיר ומדקדק במצות תע"ב [מהרי"ל הלכות ציצית] [וע"ל סי' תרס"ד סעיף ח' ט'] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L351) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L232) | טליתות של מצוה שבלו אדם בודל עצמו מהם ואינו | מותר לקנח עצמו בהם ולא לייחד אותם לתשמיש המגונה אלא זורקן והם כלים |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L352) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L233) | ציצית<br>כניסה לבית הכיסא | מותר |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L353) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L234) | נושא הבדיקה — כשאדם לובש טלית שלא יגרור ציציותיו | יש ליזהר |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L350) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L244) | חוטי ציציות שנפסקו<br>מחבר | יכול לזורקן לאשפה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L351) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L245) | טליתות של מצוה שבלו | אדם בודל עצמו מהם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L352) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L246) | ציצית<br>כניסה לבית הכיסא | מותר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L353) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L247) | לובש טלית | יזהר שלא יגרור ציציותיו |
 
 ## סימן 22
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L365) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L239) | קנה טלית<br>עשה בה ציצית | מברך שהחיינו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L365) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L252) | קנה טלית<br>עשה בה ציצית | מברך שהחיינו |
 
 ## סימן 23
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L375) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L244) | נושא הבדיקה — לכנס בבית הקברות והוא לבוש ציצית והוא שלא יהא נגרר על הקברות אבל אם הוא נגרר על הקברות אסור משום לועג לרש במה דברים אמורים בימיהם שהיו מטילים ציצית במלבוש שלובשים לצורך עצמם אבל אנו שאין אנו מכוונים בהם אלא לשם מצוה אסור אפילו אינם נגררים וה"מ כשהציציות מגולי' אבל אם הם מכסים מותר | מותר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L376) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L245) | לפי הנוסח — יש נוהגים | לקשור ב' ציציות שבשני כנפים זה עם זה כשנכנסים לבי' הקברו' ולא הועילו כלום בתקנתן |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L377) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L246) | בתוך ארבע אמות של מת או קבר | כדין הנכנס לבית הקברות |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L378) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L247) | מסירים ציצית מהמת בבית<br>כתפים עם ציצית | חשש לועג לרש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L375) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L257) | בית הקברות<br>ציציות מכוסות | מותר להיכנס |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L375) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L258) | בית הקברות<br>ציציות גלויות לשם מצווה | אסור אף כשאינן נגררות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L376) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L259) | קשירת שתי ציציות יחד בכניסה לבית הקברות | אין בה תועלת |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L377) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L260) | בתוך ארבע אמות של מת או קבר | כדין הנכנס לבית הקברות |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L378) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L261) | מסירים ציצית מהמת בבית<br>כתפים עם ציצית | חשש לועג לרש |
 
 ## סימן 24
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L388) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L252) | אם אין אדם לובש טלית בת ארבע כנפות | אינו חייב בציצית וטוב ונכון להיות כל אדם זהיר ללבוש טלית קטן כל היום כדי שיזכיר המצות בכל רגע וע"כ יש בו חמשה קשרים כנגד חמשה חומשי תורה וארבע כנפים שבכל צד שיפנה יזכור ונכון ללובשו על המלבושים. לפחות יזהר שיהי' לבוש ציצית בשעת התפל' |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L389) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L253) | נושא הבדיקה — לאחוז הציצית ביד שמאלית כנגד לבו בשעת קריאת שמע רמז לדבר והיו הדברים האלה וגו' על לבבך | מצוה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L390) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L254) | מתעטף ומברך | טוב להסתכל בציצית |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L391) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L255) | נושא הבדיקה — להסתכל בציצית כשמגיעים לוראיתם אותו וליתן אותם על העינים ומנהג יפה הוא וחבובי מצוה: הגה גם נוהגים קצת לנשק הציצית בשעה שרואה בם והכל הוא חבוב מצוה [ב"י] | יש נוהגין |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L392) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L256) | הסתכלות בציציות | בשתיים הקדמיות |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L393) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L257) | מבטל מצוות ציצית | הסעיף מחמיר בעונשו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L388) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L266) | אין אדם לובש טלית בת ארבע כנפות | אינו חייב בציצית |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L389) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L267) | קריאת שמע | מצוה לאחוז הציצית ביד שמאלית כנגד לבו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L390) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L268) | מתעטף ומברך | טוב להסתכל בציצית |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L391) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L269) | הגיע לוראיתם אותו | יש נוהגים להסתכל בציצית |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L392) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L270) | הסתכלות בציציות | בשתיים הקדמיות |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L393) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L271) | מבטל מצוות ציצית | הסעיף מחמיר בעונשו |
 
 ## סימן 25
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L403) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L262) | אחר שלבש טלית מצוייץ | יניח תפילין שמעלין בקדש והמניחים כיס התפילין והטלית לתוך כיס אחת צריכין ליזהר שלא יניחו כיס התפילין למעלה כדי שלא יפגע בהם תחלה ויצטרך להניחם קודם הטלית כדי שלא יעבור על המצו': הגה מיהו אם תפילין מזומנים בידו ואין לו ציצית אין צריך להמתין על הציצית אלא מניח תפילין וכשמביאים טלית מעטפו [דברי עצמו] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L404) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L263) | זהיר בטלית קטן | מניח תפילין בביתו קודם יציאתו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L405) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L264) | סדר הרא״ש | תפילין לפני עוטר ישראל |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L406) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L265) | קריאת שמע או תפילה | תפילין עליו |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L407) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L266) | יכוין בהנחתם שצונו הקב"ה להניח ארבע פרשיות אלו שיש בהם יחוד שמו ויציאת מצרים על הזרוע כנגד הלב ועל הראש כנגד המוח כדי שנזכור ניסים ונפלאות שעש' עמנו שהם מורים על יחודו ואשר לו הכח והממשלה בעליונים ובתחתונים לעשות בהם כרצונו וישעבד להקב"ה הנשמה שהיא במוח וגם הלב שהוא עיקר התאות והמחשבות ובזה יזכור הבור' וימעיט הנאותיו ויניח של יד תחלה ויברך להניח תפילין ואח"כ | יניח של ראש ולא יברך כי אם ברכה אחת לשתיהם: הגה וי"א לברך על של ראש על מצות תפילין אפי' לא הפסיק בנתים [הרא"ש הל' תפילין] [וכן פשט המנהג בבני אשכנז שמברכין ב' ברכות] וטוב לומר תמיד אחר הברכה השניה ברוך שם כבוד מלכותו לעולם ועד [מהר"י בן חביב אגור סי' ל"ח] |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L408) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L267) | אם פגע בשל ראש תחלה | צריך להעביר על אותה מצוה ויניח של יד תחלה ואח"כ של ראש |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L409) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L268) | ברכת להניח | ה״א בקמץ |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L410) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L269) | כל המצות | מברך עליהם עובר לעשייתן [פירוש קודם. ויעבור את הכושי פירושו רץ והקדים לפניו] לפיכך צריך לברך על התפלה של יד אחר הנחה על הקיבורת קודם קשירתם שקשירתם זו היא עשייתן [הגה וכן בשל ראש קודם שמהדקן בראשו. טור] |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L411) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L270) | נושא הבדיקה — להפסיק בדיבור בין תפלה של יד לתפל' של ראש ואם הפסיק מברך על של ראש על מצות תפילין: הגה ולדידן דנוהגין לברך ב' ברכות אף אם לא הפסיק צריך לחזור ולברך על של ראש להניח וגם על מצות [ד"ע] | אסור |
-| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L412) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L271) | אם סח לצורך תפילין | אינו חוזר ומברך אם שמע קדיש או קדושה בין תפלה של יד לתפלה של ראש לא יפסיק לענות עמהם אלא שותק ושומע ומכון למה שאומרים |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L413) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L272) | אחר שקשר של יד על הזרוע | יניח של ראש קודם שיכרוך הרצועה סביב הזרוע ויש מי שאומר שאסור להוציא תפלה של ראש מהתיק עד שתהא תפלה של יד מונחת: הגה ואף אם שניהם לפניו חוץ לתיק לא יתקן לפתוח התפלה של ראש עד אחר הנחה של יד [מהרי"א ומהר"י בן חביב] יש מי שכ' להניח של יד מיושב ושל ראש מעומד [אגור בשם הזוהר סי' פ"ד] ובמדינות אלו לא נהגו כן אלא שתיהן מעומד |
-| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L414) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L273) | אם מניח תפילין כמה פעמים ביום | צריך לברך עליהם בכל פעם נשמטו ממקומם וממשמש בהם להחזירן למקומן צריך לברך: הגה ואם מחזיר אחת מהם מברך כמי שמניח תפלה אחת כדלקמן סי' כ"ו [דברי עצמו] הזיזם ממקומם אדעתא להחזירם מיד צריך לברך. הגה וי"א שלא לברך [טור סי' ח'] והכי נהוג וכבר נתבאר לעיל סי' ח' סעיף י"ד מי שמניח תפילין של יד ובירך ובתחלת ההדוק נפסק הקשר של יד והוצרך לעשות קשר אחר אמנם לא הסיח דעתו אינו צריך לחזור ולברך אם הותר של יד קודם הנחה של ראש מהדקן ואין צריך לחזור ולברך אבל אם הניח של ראש ואחר כך הותר של יד מהדק ומברך. מותר לברך על תפילין שאולין ולא על גזולין |
-| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L415) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L274) | נושא הבדיקה — העולם שלא לחלוץ תפילין עד אחר קדושת ובא לציון [ויש מי שכתב על צד הקבלה שלא לחלוץ תפילין עד שאמר בהם שלש קדושות וארבע קדישים דהיינו לאחר ק"י והכי נוהגים המדקדקים] [פתח עינים ס' המוסר פ"ד] וביום שיש בו ס"ת נוהגים שלא לחלצם עד שיחזירו ספר תורה ויניחוהו בהיכל: הגה והיינו במקום שמכניסין התורה לאחר ובא לציון גואל אבל לפי מנהג מדינות אלו שמכניסים התורה מיד לאחר הקריאה אין לחלצם רק כמו בשאר ימים [דברי עצמו] וביום ראש חודש חולצים אותם קודם תפלת מוסף: הגה וה"ה בחוה"מ ודוקא במקום שאומרים במוסף קדושת כתר. מיהו נוהגים לסלקם קודם מוסף בכל מקום [ב"י] | נהגו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L403) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L276) | אחר שלבש טלית מצוייץ | יניח תפילין |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L404) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L277) | זהיר בטלית קטן | מניח תפילין בביתו קודם יציאתו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L405) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L278) | סדר הרא״ש | תפילין לפני עוטר ישראל |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L406) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L279) | קריאת שמע או תפילה | תפילין עליו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L407) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L280) | הנחת תפילין | יכוון לייחוד השם וליציאת מצרים |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L408) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L281) | פגע בשל ראש תחלה | יקדים של יד בכל זאת |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L409) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L282) | ברכת להניח | ה״א בקמץ |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L410) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L283) | ברכת תפילין של יד | אחרי הנחה ולפני קשירה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L411) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L284) | להפסיק בדיבור בין תפלה של יד לתפל' של ראש<br>שלא לצורך | אסור |
+| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L412) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L285) | סח לצורך תפילין | אינו חוזר ומברך |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L413) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L286) | אחר שקשר של יד על הזרוע | יניח של ראש קודם שיכרוך הרצועה סביב הזרוע |
+| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L414) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L287) | מניח תפילין כמה פעמים ביום<br>לדעת המחבר | צריך לברך עליהם בכל פעם |
+| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L415) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L288) | חליצת תפילין<br>המנהג המובא | אחרי קדושת ובא לציון |
 
 ## סימן 26
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L428) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L279) | אם אין לו אלא תפלה אחת | מניח אותה שיש לו ומברך עליה שכל אחת מצוה בפני עצמה והוא הדין אם יש לו שתיהם ויש לו שום אונס שאינו יכול להניח אלא אחת מניח אותה שיכול |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L429) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L280) | רק תפילין של ראש<br>שיטת המחבר | מברך על מצוות תפילין בלבד |
-| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L429) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L281) | רק תפילין של ראש<br>מנהג הרמ״א | מברך שתי ברכות |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L428) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L293) | אין לו אלא תפלה אחת | מניח אותה שיש לו ומברך עליה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L429) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L294) | רק תפילין של ראש<br>שיטת המחבר | מברך על מצוות תפילין בלבד |
+| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L429) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L295) | רק תפילין של ראש<br>מנהג הרמ״א | מברך שתי ברכות |
 
 ## סימן 27
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L439) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L286) | תפילין של יד<br>ימני | בזרוע שמאל |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L440) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L287) | המנהג הנכון שיהא היו"ד של קשר תפלה של יד לצד הלב והתפלה עליו לצד חוץ. | יש ליזהר שלא תזוז יוד של הקשר מהתפלה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L441) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L288) | תפילין של יד | מעברתא לכיוון הכתף |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L442) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L289) | תפילין<br>חציצה בין הבית לבשר | יש להסירה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L443) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L290) | נאלץ להניח על כובע דק במקרה שבסעיף | יכסה מפני הרואים |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L444) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L291) | ואיטר יד ימינו אם עושה כל מלאכתו בשמאלו | מניח בשמאלו שהוא ימין של כל אדם ואם שולט בשתי ידיו מניח בשמאל כל אדם ואם כותב בימינו ושאר כל מעשיו עוש' בשמאלו או כותב בשמאל ושא' כל מעשיו עושה בימין י"א שיניח תפילין ביד שתש כח דבעינן יד כהה וי"א שהיד שכותב בה היא חשיבה ימין לענין זה ומניח תפילין ביד שכנגדה: הגה [והכי נהוג] |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L445) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L292) | אע"פ שיש לאדם מכה במקום הנחת תפילין | יניח תפילין כי מקום יש בזרוע להניח שתי תפילין כי העצם הסמוך לבית השחי מחציו עד הקובד"ו היא מקום הנחת תפילין |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L446) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L293) | רצועת יד | נדרשת הגעה לאצבע אמצעית |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L447) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L294) | בית של ראש | תחילת המקום בשורשי השיער |
-| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L448) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L295) | נושא הבדיקה — שיהיה הקשר מאחורי הראש למעלה בעורף צריך לכוין הקציצה שתהא באמצע כדי שתהא כנגד בין העינים וגם הקשר יהיה באמצע העורף ולא יטה לכאן או לכאן וצריך שיהא המקו' שבקשר שנראה כעין דל"ת לצד חוץ: הגה וה"ה בקשר של יד צריך ליזהר שלא יתהפך [מרדכי דף צ"ו] | צריך |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L449) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L296) | נושא הבדיקה — שיהיה השחור שברצועות לצד חוץ ולא יתהפכו בין בשל יד בין של ראש ישלשל הרצועות שיהיו תלוים לפניו ויגיעו עד הטבור או למעלה ממנו מעט רוחב הרצועות של יד ושל ראש כאורך שעורה לפחות. אם פיחת משיעור אורך הרצועות ורחבן אם אינו מוצא אחרות מניחן כמות שהן עד שימצא אחרות כשיעור. תפילין של ראש טוב להיותם גלוים ונראים אבל תלמיד בפני רבו אין דרך ארץ לגלות תפילין בפניו: הגה ובשל יד אין להקפיד אם הם גלוים או מכוסים [מרדכי שם] ונראה לי דעכשיו שאין מניחים אלא בזמן קריאת שמע ותפלה אפי' תלמיד בפני רבו יכול לגלות אף בשל ראש וכן המנהג שלא ליזהר: [דברי עצמו] | צריך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L439) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L300) | תפילין של יד<br>ימני | בזרוע שמאל |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L440) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L301) | קשר של יד | היו״ד לצד הלב |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L441) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L302) | תפילין של יד | מעברתא לכיוון הכתף |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L442) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L303) | תפילין<br>חציצה בין הבית לבשר | יש להסירה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L443) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L304) | נאלץ להניח על כובע דק במקרה שבסעיף | יכסה מפני הרואים |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L444) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L305) | ואיטר יד ימינו<br>עושה כל מלאכתו בשמאלו | מניח בשמאלו שהוא ימין של כל אדם |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L445) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L306) | אע"פ שיש לאדם מכה במקום הנחת תפילין<br>נותר מקום להנחה | יניח תפילין |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L446) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L307) | רצועת יד | נדרשת הגעה לאצבע אמצעית |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L447) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L308) | בית של ראש | תחילת המקום בשורשי השיער |
+| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L448) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L309) | קשר של ראש | צריך שיהיה הקשר מאחורי הראש למעלה בעורף |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L449) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L310) | רצועות תפילין | הצד השחור כלפי חוץ |
 
 ## סימן 28
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L459) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L301) | נושא הבדיקה — אדם למשמש בתפילין בכל שעה שלא יסיח דעתו מהם וימשמש בשל יד תחל' וכשיאמר וקשרתם לאות על ידך ימשמש בשל יד וכשיאמר והיו לטוטפות בין עיניך ימשמש בשל ראש | חייב |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L460) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L302) | תפילין של ראש חולץ תחילה משום דכתיב והיו לטוטפות בין עיניך כל זמן שבין עיניך יהיו שתים. | צריך לחלוץ תפילין של ראש מעומד יניח בתיק של ראש ועליו של יד כדי שכשיבא להניחם יפגע בשל יד תחילה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L461) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L303) | הנחת תפילין או חליצתן | מנהג החכמים לנשקן |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L459) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L315) | לבוש תפילין | חייב אדם למשמש בתפילין בכל שעה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L460) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L316) | חליצת תפילין | של ראש תחילה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L461) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L317) | הנחת תפילין או חליצתן | מנהג החכמים לנשקן |
 
 ## סימן 29
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L471) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L308) | חליצת תפילין | אין ברכה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L471) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L322) | חליצת תפילין | אין ברכה |
 
 ## סימן 30
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L481) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L313) | בוקר<br>מכיר מכר חלקי במרחק ארבע אמות | הגיע זמן הנחת תפילין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L482) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L314) | נושא הבדיקה — להניח תפילין בלילה שמא ישכחם וישן בהם. אם הניחם קודם שתשקע החמה וחשכה עליו אפילו הם עליו כל הלילה מותר ואין מורין כן. אם לא חלץ תפילין מששקעה חמה מפני שלא היה מקום לשמרן ונמצאו עליו כדי לשמרן מותר ומורין כן | אסור |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L483) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L315) | היה רוצה לצאת לדרך בהשכמה מניחם וכשיגיע זמנם ימשמש בהם ויברך דליכא למיחש שמא | יישן בהם כיון שהשכים ויצא לדרך |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L484) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L316) | היה בא בדרך ותפילין בראשו ושקעה עליו חמה או שהיה יושב בבית המדרש ותפילין בראשו וקדש עליו היום | יניח ידו עליהם עד שיגיע לבית ואם יש בית קרוב לחומה שמשתמרין שם חולצן ומניחם שם |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L485) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L317) | לפי הנוסח — יש מי שאומר ש<br>אם התפלל תפל' ערבית מבעוד יום עד שלא הניח תפילין | אין לו להניחם אחר כך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L481) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L327) | בוקר<br>מכיר מכר חלקי במרחק ארבע אמות | הגיע זמן הנחת תפילין |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L482) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L328) | להניח תפילין בלילה | אסור |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L483) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L329) | היה רוצה לצאת לדרך בהשכמה | מניחם וכשיגיע זמנם ימשמש בהם ויברך |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L484) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L330) | היה בא בדרך<br>ותפילין בראשו<br>ושקעה עליו חמה<br>אין בית שמור קרוב | יניח ידו עליהן עד הבית |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L485) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L331) | התפלל ערבית מבעוד יום<br>טרם הניח תפילין<br>לדעה המובאת | לא יניח אחר כך |
 
 ## סימן 31
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L495) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L322) | בשבת ויו"ט | אסור להניח תפילין מפני שהם עצמם אות ואם מניחים בהם אות אחר היה זלזול לאות שלהם |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L496) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L323) | חול המועד<br>שיטת המחבר | אסור להניח תפילין |
-| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L496) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L324) | חול המועד<br>מנהג הרמ״א | מניחים תפילין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L495) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L336) | בשבת ויו"ט | אסור להניח תפילין |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L496) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L337) | חול המועד<br>שיטת המחבר | אסור להניח תפילין |
+| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L496) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L338) | חול המועד<br>מנהג הרמ״א | מניחים תפילין |
 
 ## סימן 32
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L506) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L329) | שינה את סדר כתיבת הפרשיות<br>לפי ההגהה | פסול |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L507) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L330) | בשל ראש | יכתוב כל אחת בקלף לבדה ושל יד כותב כולם בקלף אחד |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L508) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L331) | כתיבת תפילין | דיו שחור |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L509) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L332) | נושא הבדיקה — שלא תדבק שום אות בחברתה אלא כל אות תהיה מוקפת גויל: הגה ויכתוב כתיבה תמה שלא יחסר אפי' קוצו של יו"ד ויהא מתוייג כהלכתו [טור א"ח] ולכתחלה יכתוב כתיבה גסה קצת שלא יהיו נמחקים מהרה וכן מצוה ליפותן מבחוץ ומבפנים: [דברי מרדכי] | צריך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L510) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L333) | נושא הבדיקה — שיכתוב בימינו אפילו אם הוא שולט בשני ידיו ואם כתב בשמאל פסול אם אפשר למצוא אחרים כתובים בימין ואיטר יד שמאל דידיה הוה ימין | צריך |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L511) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L334) | נושא הבדיקה — (צריך) לשרטט כי אם שטה עליונה ואם אינו יודע ליישר השטה בלא שרטוט ישרטט כל השורות ולא ישרטט בעופרת מפני שמקו' השרטוט נשאר צבוע: הגה וי"א שצריך לשרטט תמיד למעלה ולמטה ומן הצדדים אע"פ שיודע לכתוב בלא שרטוט וכן נוהגין. [ברוך שאמר מרדכי וספר תרומה וסמ"ג] | אין |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L512) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L335) | הלכה למשה מסיני תפילין על הקלף ולא על הדוכסוסטוס ולא על הגויל. | כותבין על הקלף במקום בשר ואם שינה פסול מהו קלף ומהו דוכסוסטוס העור בשעת עיבודו חולקין אותו לשני' והחלק החיצון שהוא לצד השער נקרא קלף והפנימי הדבוק לבשר נקרא דוכסוסטוס לפי זה כי אמרינן כותבים על הקלף במקום בשר היינו מקום היותר קרוב לבשר דהיינו במקום חבורו כשהוא דבוק לדוכסוסטוס וקלפים שלנו שאין חולקים אותם יש להם דין קלף וכותבים עליהם לצד בשר שמה שמגררים קליפתו העליונה שבמקום שער אינו אלא כדי מה שצריך לתקנו להחליקו ואפילו אם היו חולקים העור לשנים היה צריך לגרר ממנו כך ומצד הבשר גוררים הרבה עד שאין נשאר אלא הקלף בלבד |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L513) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L336) | נושא הבדיקה — הקלף להיות מעובד בעפצים או בסיד וצריך שיהי' מעובד לשמו טוב להוציא בשפתיו בתחלת העבוד שהוא מעבדו לשם תפילין או לשם ס"ת אבל אם עיבדו לשם מזוזה פסול | צריך |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L514) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L337) | אם עיבדו עכו"ם להרמב"ם | פסול אפי' א"ל ישראל לעבדו לשמו ולהרא"ש כשר אם ישראל עומד על גבו וסייעו: [הגה קצת בעיבודה] [ב"י בשם הרא"ש וכן נוהגין ועיין לעיל סימן י"א סעיף ב'] |
-| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L515) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L338) | כשמסמנין הנקבים במרצע כעין אותיו' אע"פ שנקל לעכו"ם לזייף | אין חוששין משום דמרתת כותי פן יכיר ישראל בטביעות עין |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L339) | עיבוד שלא לשמו | בירור התיקון בטור יורה דעה רע״א |
-| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L517) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L340) | עור ממין טהור שנעשה נבלה | כשר לקלף מצד המין |
-| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L518) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L341) | יהיה הקלף שלם שלא יהא בו נקבים שאין הדיו | עובר עליו דהיינו שלא תהא האות נראית בו חלוקה לשתים |
-| [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L519) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L342) | שיטת הסופרים הזריזים | שמע על הקלף העבה |
-| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L520) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L343) | אם לאחר שנכתב ניקב בתוך הה"א או המ"ם | כשר אפילו ניקב כל תוכו שהנקב ממלא כל החלל אבל בירושלמי משמע שגם בפני' צריך שיהא מוקף קלף. ניקב רגל פנימי של ה"א אפי' לא נשאר ממנו אלא כל שהוא כשר להרא"ש: הגה אבל שאר פוסקי' מצריכין כמלא אות קטנה והכי הלכתא [ב"י] ניקב רגל הימני אם נשתייר ממנו מלא אות קטנה כשר ואם לאו פסול |
-| [16](../../ShulchanAruch/Books/OrachChayim/From001.lean#L521) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L344) | אות איבדה צורתה<br>הגהת הרמ״א | קריאת תינוק אינה מכשירה |
-| [17](../../ShulchanAruch/Books/OrachChayim/From001.lean#L522) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L345) | אם נפלה טפת דיו לתוך האות ואינה ניכרת האות | אין תקנה לגרור הדיו וע"י כך יהיה ניכר האות דהוי חק תוכות ופסול משום דבעינן וכתב ולא וחקק וה"ה אם טעה וכתב דלי"ת במקום רי"ש או בי"ת במקום כ"ף אין תקנה למחוק התג לתקן האות משום דהוי כחק תוכות |
-| [18](../../ShulchanAruch/Books/OrachChayim/From001.lean#L523) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L346) | מ"ם פתוחה שנדבק פתיחתה ונסתמה אין מועיל לגרור הדבק ולפתחה משום דהוי כחק תוכות ומה תקנתה שיגרור כל החרטום ותשאר כצורת נו"ן כפופה ואח"כ יכתוב מה שגרר ורי"ש שעשאה כמין דלי"ת יש להחמיר ולומר דלא סגי כשיגרור הירך לבד או הגג לבד ויחזור ויכתבנו כמין רי"ש משום דבין הגג בין הירך נעשו בפיסול הלכך | צריך לגרור שניהם אם נדבקה אות לאו' בין קודם שתגמר בין אחר שנגמרה פסול ואם גרר והפרידה כשר ולא מיקרי חק תוכות מאחר שהאו' עצמה היתה כתובה כתקנה אם נגעו רגלי הה"א והקו"ף בגג יגרר הרגל ויחזור ויכתבנו ואין צריך לגרור כל האות כי הגג כדין נכתב. אם נגע רגל האל"ף בגג האל"ף או פני האל"ף בפנים בגג שתחתיה פסול ואין תקנה בגרירה להפרידה דהוי כחק תוכות אלא יגרור כל מה שנעשה בפיסול ויחזור ויכתבנו: הגה וכן הדין ביו"די השי"ן והצד"י והעי"ן והפ"א אם נגעו בגוף האות יותר ממקום דבוקה: [בית יוסף] |
-| [19](../../ShulchanAruch/Books/OrachChayim/From001.lean#L524) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L347) | בתחלת הכתיבה | יאמר בפיו אני כותב לשם קדוש' תפילין ומלבד זה בכל פעם שכותב אזכרה צריך לומר שכותבה לשם קדושת השם: הגה וי"א דסגי כשמחשב שכותב האזכרות לשמן הואיל והוציא בתחלת הכתיבה בפיו סגי בהכי [הרא"ש ה"ת וס"ת וטור יורה דעה וא"ח] [ויש להקל בדיעבד וכשבא לנמנם לא יכתוב דאינו כותב אז בכונה] [א"ז] |
-| [20](../../ShulchanAruch/Books/OrachChayim/From001.lean#L525) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L348) | נושא הבדיקה — לדקדק בחסרו' ויתרות שאם חסר או יתר אות אחת פסולים ונמצאו המניחים אותם מברכים בכל יום ברכה לבטלה וגם שרוי בכל יום בלא מצו' תפילין ונמצא עונש הסופר מרובה לכן צריך להיות מאד ירא שמים וחרד לדבר השם המתעסק בכתיב' תפילין ותיקונן | צריך |
-| [21](../../ShulchanAruch/Books/OrachChayim/From001.lean#L526) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L349) | פרשה שנכתבה | יש לקרוא בדקדוק ולחזור לפני הכנסה |
-| [22](../../ShulchanAruch/Books/OrachChayim/From001.lean#L527) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L350) | נושא הבדיקה — לנסות הקולמוס קודם שיתחיל לכתוב הפרשה שלא יהא עליו דיו יותר מדאי ויפסיד וכן יזהר קודם שיכתוב כל שם לקרות כל מה שכתב כדי שלא יבואו לידי גניזה על ידו | טוב |
-| [23](../../ShulchanAruch/Books/OrachChayim/From001.lean#L528) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L351) | אם מצא שחסר אות אחת | אין לו תקנה שאם כן היו כתובין שלא כסדרן ופסולין משום דכתיב והיו בהווייתן יהו ואם יתר אות אחת יש לו תקנה ע"י שיגרור אותה אם היא בסוף תיבה או בתחלתה אבל אם היא באמצע תיבה לא משום דכשיגרור יהיה נראה כשתי תיבו' |
-| [24](../../ShulchanAruch/Books/OrachChayim/From001.lean#L529) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L352) | נושא הבדיקה — לכתוב על מקום הגרר ועל מקום המחק אפילו אזכרה ולא ימחק בעודו לח אלא ייבשנו יפה כי אז יגרר בקל ולא ישאר לו שום רושם | מותר |
-| [25](../../ShulchanAruch/Books/OrachChayim/From001.lean#L530) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L353) | כל אות שהיא כתובה שלא כתקנה ואין צורתה עליה כגון נגע רגל האל"ף בגג האל"ף או פני האל"ף בפנים בגג שתחתי' או שהיה רגל הה"א או רגל הקו"ף נוגעים או שהיתה אות אחת חלוקה לשתי אותיות כגון צד"י שכתב יו"ד נו"ן או שי"ן שכתב עי"ן יו"ד או חי"ת שני זייני"ן ואחר שכתב לפניו חזר ותקנם הוי שלא כסדרן ופסולין אבל להפריד האותיו' הדבוקו' אחר שכתב לפניהם שפיר דמי דכיון שהאות צורתה עליה כשמפרידה מחבירתה לא הוי ככותב וה"ה שאם לא היו מקצת יודי"ן שעל האל"פין והשיני"ן והעייני"ן ורגלי התוי"ן נוגעים בגוף האות והתינוק דלא חכים ולא טפש מכירם שאע"פ שכתב לפניהם | יכול לחזור ולתקנם דכיון דצורת האות היתה ניכרת ליכא משום כתבן שלא כסדרן. ויש מי שאומר דה"ה אם חוטרא דחי"ת למעלה אין נוגעים זה לזה אך אין ניכר להדיא פרידתן אע"פ שהתינוק קורא שני זייני"ן מותר להדביקם |
-| [26](../../ShulchanAruch/Books/OrachChayim/From001.lean#L531) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L354) | אם אותיות של שם דבוקות | יכול להפרידם |
-| [27](../../ShulchanAruch/Books/OrachChayim/From001.lean#L532) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L355) | אותיו' ותיבות שנמחקו קצת אם רישומן ניכר כל כך שתינוק דלא חכים ולא טיפש יכול לקרותם | מותר להעביר קולמוס עליה להטיב הכתב ולחדש ולא הוי שלא כסדרן |
-| [28](../../ShulchanAruch/Books/OrachChayim/From001.lean#L533) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L356) | נושא הבדיקה — שלא יכנס ראש הלמ"ד באויר הה"א או החי"ת אפי' בלא נגיעה | יש ליזהר |
-| [29](../../ShulchanAruch/Books/OrachChayim/From001.lean#L534) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L357) | אם אין הפרשיות שגורו' בפיו | צריך שיכתוב מתוך הכתב |
-| [30](../../ShulchanAruch/Books/OrachChayim/From001.lean#L535) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L358) | נושא הבדיקה — לכתוב<br>לא מתקיים — יודע לקרות | אינו רשאי |
-| [31](../../ShulchanAruch/Books/OrachChayim/From001.lean#L536) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L359) | אם אינו כותב מתוך הכתב לא יכתוב על פה שמקרא אותו אחר אא"כ | יחזור הוא ויקרא בפיו |
-| [32](../../ShulchanAruch/Books/OrachChayim/From001.lean#L537) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L360) | נושא הבדיקה — להניח חלק למעלה כדי גגה של למ"ד: [הגה שיהיו גם הם מוקפים גויל] [תשובת מהרי"ל סי' קל"ד וב"ש] ולמטה כשיעור כ"ף ונו"ן פשוטה ובתחילתן וסופן אין צריך להניח כלל: הגה מיהו נהגו הסופרים להניח קצת בתחלה וסוף [אגור רוקח] וצריך להניח בין כל תיבה ותיבה כמלא אות וכן בין השיטים כמלא שיטה ובין כל אות כמלא חוט השערה כמו בספר תורה וכמו שיתבאר בטור י"ד גם צריך להניח מעט חלק בין פסוק לפסוק | צריך |
-| [33](../../ShulchanAruch/Books/OrachChayim/From001.lean#L538) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L361) | יעשה השורו' שוות שלא תהא אחת נכנסת ואחת יוצאת ולפחו' | יזהר שלא יכתוב ג' אותיו' חוץ לשיטה ואם כתבם לא פסל |
-| [34](../../ShulchanAruch/Books/OrachChayim/From001.lean#L539) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L362) | ב' אותיות שהם תיבה אחת | לא יכתוב חוץ לשיטה |
-| [35](../../ShulchanAruch/Books/OrachChayim/From001.lean#L540) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L363) | אותיו' השם | צריך שיהיו כלם בתוך הדף ולא יצא מהם כלל חוץ לדף |
-| [36](../../ShulchanAruch/Books/OrachChayim/From001.lean#L541) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L364) | והיה אם שמוע<br>דעת המחבר | סתומה |
-| [37](../../ShulchanAruch/Books/OrachChayim/From001.lean#L542) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L365) | עור הבתים | צריך להיות מעור בהמה חיה ועוף הטהורים אפילו מנבלה או טרפה שלהם ורשאי לעשו' מקלף או מעור שליל: הגה וכן הרצועות יכול לעשותן מקלף ועור שליל [מרדכי דף צ"ד] צריך שיהיה מעובד לשמו היכא דאפשר |
-| [38](../../ShulchanAruch/Books/OrachChayim/From001.lean#L543) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L366) | תפילין של ראש | ארבעה בתים מעור אחד |
-| [39](../../ShulchanAruch/Books/OrachChayim/From001.lean#L544) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L367) | תפילין של יד | ריבוע בתפר ובאלכסון |
-| [40](../../ShulchanAruch/Books/OrachChayim/From001.lean#L545) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L368) | עור הבתים מצוה לעשותו שחור [וע"ל סימן ל"ג] חריץ שבין בית לבית | צריך שיגיע עד התפר ואם לא הגיע כשרה והוא שיהיה ניכר החריץ כדי שיהיו ד' ראשיה נראין לכל |
-| [41](../../ShulchanAruch/Books/OrachChayim/From001.lean#L546) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L369) | אורך ורחב הבתים וגובהן | אין לו שיעור |
-| [42](../../ShulchanAruch/Books/OrachChayim/From001.lean#L547) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L370) | בתי ראש | שי״ן בולטת בעור |
-| [43](../../ShulchanAruch/Books/OrachChayim/From001.lean#L548) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L371) | חוד השי״ן | יגיע לתפר |
-| [44](../../ShulchanAruch/Books/OrachChayim/From001.lean#L549) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L372) | תיתורא דתפילין הלכה למשה מסיני והיינו שישים עור למטה לכסות פי הבתים ונראה כעין דף של גשר הנקרא תיתורא מעברתא דתפילין הלכה למשה מסיני והיינו שיעור התיתורא יהא ארוך מצד אחד ויעשה בו המעברתא כיצד יחתכנו משני צדדים שלא תהא רחבה כמו רוחב התיתורא כדי שיהא ניכר ריבוע התיתורא ובאותה מעברתא עוברת הרצועה ועל שם כך נקראת מעברתא. גם בתפילין של יד | יעשה תיתורא ומעברתא. יגלגל כל פרשה מסופה לתחלתה וכורכם בקלף קטן ויש מקפידין מלכורכן אלא בקלף כשר והלכה למשה מסיני שיכרוך עליה שער בהמה או חיה הטהורים: הגה ונוהגין לכרוך שער על הפרשה ואח"כ כורכין עליו קלף כשר וחוזרים וכורכים עליו שער [אגור סי' מ"ה] ונהגו שיהיה שער זה של עגל ואם לא מצא של עגל כורך בשל פרה או של שור ורוחץ השער היטב בתחלה עד שיהא נקי קצת שער זה צריך שיראה חוץ לבתים |
-| [45](../../ShulchanAruch/Books/OrachChayim/From001.lean#L550) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L373) | הכנסת פרשה | זקופה בביתה |
-| [46](../../ShulchanAruch/Books/OrachChayim/From001.lean#L551) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L374) | הכנסת פרשה | גיליון תחתון לפתח הבית |
-| [47](../../ShulchanAruch/Books/OrachChayim/From001.lean#L552) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L375) | אם כתב כל הארבע פרשיות בקלף אחד | כשרים אפילו אין ריוח ביניהם ובלבד שיהא חוט או משיחה בין כל בית ובית של יד כותב הארבעה פרשיות בקלף אחד וגולל אותן מסופן לתחלתן וכורך קלף עליהם ושער עגל ומכניסם בביתם כמו של ראש אם כתבם על ארבע קלפים והניחם בארבעה בתים יצא והוא שיטלה [פי' יכסה] עור על הארבעה בתים שיהיו נראים כבית אחד הגה והמנהג לדבקם בדבק שיהא הכל כקלף אחד ויזהרו ליטול דבק כשר [ברוך שאמר ואגור סי' נ"ז] |
-| [48](../../ShulchanAruch/Books/OrachChayim/From001.lean#L553) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L376) | אם צפה הבתים בזהב או בעור בהמ' טמא' | פסולים |
-| [49](../../ShulchanAruch/Books/OrachChayim/From001.lean#L554) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L377) | תפירת תפילין | בגידי מין טהור |
-| [50](../../ShulchanAruch/Books/OrachChayim/From001.lean#L555) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L378) | נושא הבדיקה — לקנות גידים מעכו"ם משום דחיישינן שמא של בהמה טמאה הם מקום שאין גידים מצוים תופרים בטאליאדוראש שעושים מן הקלף עד שיזדמנו להם גידים | אין |
-| [51](../../ShulchanAruch/Books/OrachChayim/From001.lean#L556) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L379) | יתפור שלשה תפירו' בכל צד וחוט התפירה | יהיה סובב משתי רוחות ויעביר חוט התפירה בין כל בית ובית: הגה מיהו אם לא עשה רק י' תפירות או פחות מזה אינו נפסל [מרדכי] ויש מי שאומר שי"ב תפירות אלו יהיו בחוט אחד |
-| [52](../../ShulchanAruch/Books/OrachChayim/From001.lean#L557) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L380) | קשר של ראש | כמין דל״ת |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L506) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L343) | שינה את סדר כתיבת הפרשיות<br>לפי ההגהה | פסול |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L507) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L344) | בשל ראש | יכתוב כל אחת בקלף לבדה |
+| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L507) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L345) | תפילין של יד | כל הפרשיות בקלף אחד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L508) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L346) | כתיבת תפילין | דיו שחור |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L509) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L347) | כתיבת תפילין | צריך שלא תדבק שום אות בחברתה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L510) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L348) | שולט בשתי ידיו | צריך שיכתוב בימינו |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L511) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L349) | מיישר השורות ללא שרטוט | מספיק שרטוט שורה עליונה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L512) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L350) | תפילין | נכתבות על קלף ולא על דוכסוסטוס או גוויל |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L513) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L351) | עיבוד הקלף | צריך לשמו |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L514) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L352) | עיבדו עכו"ם<br>לרמב״ם | פסול |
+| [9 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L514) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L353) | עיבדו עכו"ם<br>ישראל עומד על גבו ומסייע<br>לרא״ש | כשר |
+| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L515) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L354) | כשמסמנין הנקבים במרצע כעין אותיו' | אין חוששים לזיוף |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L355) | עיבוד שלא לשמו | בירור התיקון בטור יורה דעה רע״א |
+| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L517) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L356) | עור ממין טהור שנעשה נבלה | כשר לקלף מצד המין |
+| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L518) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L357) | קלף תפילין | לא יהיו נקבים המחלקים אות לשתיים |
+| [14](../../ShulchanAruch/Books/OrachChayim/From001.lean#L519) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L358) | שיטת הסופרים הזריזים | שמע על הקלף העבה |
+| [15](../../ShulchanAruch/Books/OrachChayim/From001.lean#L520) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L359) | לאחר שנכתב<br>ניקב בתוך הה"א או המ"ם<br>דעה ראשונה | כשר |
+| [16](../../ShulchanAruch/Books/OrachChayim/From001.lean#L521) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L360) | אות איבדה צורתה<br>הגהת הרמ״א | קריאת תינוק אינה מכשירה |
+| [17](../../ShulchanAruch/Books/OrachChayim/From001.lean#L522) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L361) | נפלה טפת דיו לתוך האות<br>ואינה ניכרת האות | אין תקנה לגרור הדיו וע"י כך יהיה ניכר האות |
+| [18](../../ShulchanAruch/Books/OrachChayim/From001.lean#L523) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L362) | מ"ם פתוחה שנדבק פתיחתה ונסתמה | אין מועיל לגרור הדבק ולפתחה |
+| [19](../../ShulchanAruch/Books/OrachChayim/From001.lean#L524) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L363) | בתחלת הכתיבה | יאמר בפיו אני כותב לשם קדוש' תפילין |
+| [20](../../ShulchanAruch/Books/OrachChayim/From001.lean#L525) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L364) | חסרה או יתרה אות אחת | פסולים |
+| [21](../../ShulchanAruch/Books/OrachChayim/From001.lean#L526) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L365) | פרשה שנכתבה | יש לקרוא בדקדוק ולחזור לפני הכנסה |
+| [22](../../ShulchanAruch/Books/OrachChayim/From001.lean#L527) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L366) | לנסות הקולמוס קודם שיתחיל לכתוב הפרשה | ראוי |
+| [23](../../ShulchanAruch/Books/OrachChayim/From001.lean#L528) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L367) | מצא שחסר אות אחת | אין לו תקנה |
+| [24](../../ShulchanAruch/Books/OrachChayim/From001.lean#L529) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L368) | לכתוב על מקום הגרר ועל מקום המחק אפילו אזכרה | מותר |
+| [25](../../ShulchanAruch/Books/OrachChayim/From001.lean#L530) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L369) | כל אות שהיא כתובה שלא כתקנה ואין צורתה עליה<br>תיקן לאחר שכתב הלאה | פסול משום שלא כסדרן |
+| [26](../../ShulchanAruch/Books/OrachChayim/From001.lean#L531) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L370) | אותיות של שם דבוקות | יכול להפרידם |
+| [27](../../ShulchanAruch/Books/OrachChayim/From001.lean#L532) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L371) | אותיו' ותיבות שנמחקו קצת<br>תינוק בינוני קורא אותן | מותר לחדש בקולמוס |
+| [28](../../ShulchanAruch/Books/OrachChayim/From001.lean#L533) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L372) | כתיבה | יש ליזהר שלא יכנס ראש הלמ"ד באויר הה"א או החי"ת |
+| [29](../../ShulchanAruch/Books/OrachChayim/From001.lean#L534) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L373) | אין הפרשיות שגורו' בפיו | צריך שיכתוב מתוך הכתב |
+| [30](../../ShulchanAruch/Books/OrachChayim/From001.lean#L535) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L374) | אינו יודע לקרות | אינו רשאי לכתוב |
+| [31](../../ShulchanAruch/Books/OrachChayim/From001.lean#L536) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L375) | כותב מפי מקריא<br>אינו חוזר וקורא בעצמו | לא יכתוב כך |
+| [32](../../ShulchanAruch/Books/OrachChayim/From001.lean#L537) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L376) | שול עליון | צריך להניח חלק למעלה כדי גגה של למ"ד |
+| [33](../../ShulchanAruch/Books/OrachChayim/From001.lean#L538) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L377) | כתיבה | יעשה שורות שוות שלא תהא אחת נכנסת ואחת יוצאת |
+| [34](../../ShulchanAruch/Books/OrachChayim/From001.lean#L539) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L378) | ב' אותיות שהם תיבה אחת | לא יכתוב חוץ לשיטה |
+| [35](../../ShulchanAruch/Books/OrachChayim/From001.lean#L540) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L379) | אותיו' השם | צריך שיהיו כלם בתוך הדף |
+| [36](../../ShulchanAruch/Books/OrachChayim/From001.lean#L541) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L380) | והיה אם שמוע<br>דעת המחבר | סתומה |
+| [37](../../ShulchanAruch/Books/OrachChayim/From001.lean#L542) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L381) | עור הבתים | צריך להיות מעור בהמה חיה ועוף הטהורים אפילו מנבלה |
+| [38](../../ShulchanAruch/Books/OrachChayim/From001.lean#L543) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L382) | תפילין של ראש | ארבעה בתים מעור אחד |
+| [39](../../ShulchanAruch/Books/OrachChayim/From001.lean#L544) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L383) | תפילין של יד | ריבוע בתפר ובאלכסון |
+| [40](../../ShulchanAruch/Books/OrachChayim/From001.lean#L545) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L384) | עור הבתים | מצוה לעשותו שחור |
+| [41](../../ShulchanAruch/Books/OrachChayim/From001.lean#L546) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L385) | אורך ורחב הבתים וגובהן | אין לו שיעור |
+| [42](../../ShulchanAruch/Books/OrachChayim/From001.lean#L547) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L386) | בתי ראש | שי״ן בולטת בעור |
+| [43](../../ShulchanAruch/Books/OrachChayim/From001.lean#L548) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L387) | חוד השי״ן | יגיע לתפר |
+| [44](../../ShulchanAruch/Books/OrachChayim/From001.lean#L549) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L388) | תיתורא דתפילין | יכסה בעור את תחתית הבתים |
+| [45](../../ShulchanAruch/Books/OrachChayim/From001.lean#L550) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L389) | הכנסת פרשה | זקופה בביתה |
+| [46](../../ShulchanAruch/Books/OrachChayim/From001.lean#L551) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L390) | הכנסת פרשה | גיליון תחתון לפתח הבית |
+| [47](../../ShulchanAruch/Books/OrachChayim/From001.lean#L552) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L391) | כתב כל הארבע פרשיות בקלף אחד<br>של ראש<br>חוט או משיחה בין הבתים | כשרים |
+| [48](../../ShulchanAruch/Books/OrachChayim/From001.lean#L553) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L392) | צפה הבתים בזהב או בעור בהמ' טמא' | פסולים |
+| [49](../../ShulchanAruch/Books/OrachChayim/From001.lean#L554) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L393) | תפירת תפילין | בגידי מין טהור |
+| [50](../../ShulchanAruch/Books/OrachChayim/From001.lean#L555) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L394) | קניית גידים מעכו״ם | אסורה |
+| [51](../../ShulchanAruch/Books/OrachChayim/From001.lean#L556) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L395) | תפירת הבתים | יתפור שלשה תפירו' בכל צד |
+| [52](../../ShulchanAruch/Books/OrachChayim/From001.lean#L557) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L396) | קשר של ראש | כמין דל״ת |
 
 ## סימן 33
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L571) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L385) | אם נתקלקל עור של שני בתים מבתי הראש זה אצל זה אם התפילין ישנים | פסולים ואם הם חדשים כשרים כל זמן שעור מושב הבתים קיים: הגה גם הבתים צריכין להיות קיימים אלא שנקרעו קצת [ב"י] וי"א להפך בישנים כשרים ובחדשים פסולים [רש"י והרא"ש] ונ"ל דיש להחמיר לפסול בשניהם ואלו הם חדשים כל זמן שאם היו מושכים אותו ברצועות הבית מתפשט ונפתח נקרא חדש ואם אינו נפתח נקרא ישן ואם נתקלקלו שנים זה שלא כנגד זה ראשון ושלישי כשרים אפי' הם ישנים ואם נתקלקלו ג' בתים בכל ענין פסולים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L572) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L386) | אם נפסקו תפירות התפילין להרמב"ם אם היו שתי התפירו' זו בצד זו או שנפסקו ג' תפירו' אפי' זו שלא כנגד זו הרי אלו | פסולים בד"א בישנים אבל בחדשים כל זמן שעור מושב הבתים קיים כשרים. ואלו הם חדשים כל שאוחזין מקצת העור שנקרע תפרו ותולין בו התפילין והוא חזק ואינו נפסק ואם אין ראוי לתלו' בו אלא הוא נפסק הרי אלו ישנו': הגה וי"א דבחדשים פסולים ובישנים כשרים [רש"י והטור והרא"ש] וטוב לחוש לשתי סברות כנ"ל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L573) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L387) | עור הרצועו' | צריך שיהיה מעור בהמה חיה ועוף הטהורים וצריך שיהיה מעובד לשמו רצועו' בין מעור בין מקלף כשרות הלכה למשה מסיני שיהו הרצועו' שחורות מבחוץ אבל מצד פנים יעשה מאיזה צבע שירצה חוץ מאדום שמא יאמרו שמדם חטטיו נצבעו והאדימו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L574) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L388) | השחרת רצועות | טוב שישראל ישחירן לשמן |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L575) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L389) | נפסקה רצועה<br>דעה ראשונה | אפשר לתפור מבפנים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L571) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L401) | נתקלקל עור של שני בתים מבתי הראש<br>זה אצל זה<br>התפילין ישנים | פסולים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L572) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From001.lean#L402) | תפילין ישנות<br>לרמב״ם<br>תפירות שנפסקו≥3 | פסולות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L573) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L403) | עור הרצועו' | צריך שיהיה מעור בהמה חיה ועוף הטהורים וצריך שיהיה מעובד לשמו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L574) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L404) | השחרת רצועות | טוב שישראל ישחירן לשמן |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L575) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L405) | נפסקה רצועה<br>דעה ראשונה | אפשר לתפור מבפנים |
 
 ## סימן 34
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L585) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L394) | שיטת רבנו תם | שמע בבית הרביעי |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L586) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L395) | ירא שמים | יצא ידי שניהם ויעש' שתי זוגות תפילין ויניח שניהם ויכוין בהנחתן באותם שהם אליבא דהלכת' אני יוצא ידי חובתי והשאר הם כרצועות בעלמא כי מקום יש בראש להניח שני תפילין וכן בזרוע ואם אינו יודע לכוין המקום ולהניח שניהם יחד יניח כדברי האחד של יד ושל ראש (ויסלקם מיד) ויניח האחרים על סמך ברכה ראשונ' (וי"א שאם) לא יוכל להניח בבת אחת יניח של רש"י ויברך עליהם ויהיו עליו בשעת ק"ש ותפלה ואחר התפלה יניח של רבינו תם בלא ברכ' ויקרא בהם שמע והיה אם שמוע |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L587) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L396) | נושא הבדיקה — יעשה כן אלא מי שמוחזק ומפורסם בחסידו' | לא |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L588) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L397) | נושא הבדיקה — יניח ב' הזוגות בכיס אחד שהאחד מהם הוא חול ואסור להניחו בכיס תפילין אלא יעשה שני כיסין וסימן לכל כיס שלא יתן של זה בזה | לא |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L585) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L410) | שיטת רבנו תם | שמע בבית הרביעי |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L586) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L411) | ירא שמים<br>יכול לכוון כמבואר | יצא ידי שניהם ויעש' שתי זוגות תפילין ויניח שניהם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L587) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L412) | אינו מפורסם בחסידות | לא יניח שני זוגות |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L588) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L413) | שני הזוגות | לא יניח ב' הזוגות בכיס אחד |
 
 ## סימן 35
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L598) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L402) | תפילין של יד<br>לפי המנהג | שבע שורות בכל פרשה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L598) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L418) | תפילין של יד<br>לפי המנהג | שבע שורות בכל פרשה |
 
 ## סימן 36
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L608) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L407) | כתיבת אותיות | יש להקפיד שלא תידמה אות לאחרת |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L609) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L408) | כל אות צריכ' להיות גולם אחד לכך | צריך ליזהר בנקוד' שעל האלף שיהא כמין יו"ד ובנקוד' שתחתיה וביוד"י השי"ן ועי"ן ואחורי צד"י שיהו נוגעו' באות ובאחת שאינה נוגע' פסולין וכן בשאר אותיו' חוץ מה"א וקו"ף שאין ליגע הרגל בגג ואם נגע פסול |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L610) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L409) | נושא הבדיקה — לתייג שעטנ"ז ג"ץ והסופרים נהגו לתייג אותיו' אחרות (ואם לא תייג) אפילו שעטנ"ז ג"ץ לא פסל | צריך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L608) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L423) | כתיבת אותיות | יש להקפיד שלא תידמה אות לאחרת |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L609) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L424) | כל אות | צריכ' להיות גולם אחד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L610) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L425) | לתייג שעטנ"ז ג"ץ | נדרש |
 
 ## סימן 37
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L620) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L414) | נמנע מהנחת תפילין | נכלל בגדר שבסעיף |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L621) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L415) | מצותן להיותם עליו כל היום אבל מפני שצריכי' גוף נקי שלא יפיח בהם ושלא יסיח דעתו מהם ואין כל אדם יכול ליזהר בהם נהגו שלא להניחם כל היום ומ"מ | צריך כל אדם ליזהר בהם להיותם עליו בשעת ק"ש ותפלה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L622) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L416) | קטן<br>יודע לשמור תפילין בטהרה<br>לפי הדעה הראשונה | אביו חייב לקנות לו תפילין לחינוך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L620) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L430) | נמנע מהנחת תפילין | נכלל בגדר שבסעיף |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L621) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L431) | קריאת שמע ותפילה | יש להקפיד על הנחת תפילין |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L622) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L432) | קטן<br>יודע לשמור תפילין בטהרה<br>לפי הדעה הראשונה | אביו חייב לקנות לו תפילין לחינוך |
 
 ## סימן 38
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L632) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L421) | חולה מעיים | פטור מתפילין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L633) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L422) | מי שברי לו שאינו | יכול להתפלל בלא הפחה מוטב שיעבור זמן התפל' ממה שיתפלל בלא גוף נקי [וע"ל סי' פ'] ואם יראה לו שיוכל להעמיד עצמו בגוף נקי בשעת ק"ש יניח תפילין בין אהבה לקריאת שמע ויברך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L634) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L423) | נשים ועבדים | פטורים מתפילין מפני שהוא מצות עשה שהזמן גרמא: הגה ואם הנשים רוצים להחמיר על עצמן מוחין בידם [כל בו] |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L635) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L424) | המניח תפילין | צריך ליזהר מהרהור תאות אשה: הגה ואם א"א לו בלא הרהורים מוטב שלא להניחם: [כל בו וא"ח] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L636) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L425) | אבל ביום ראשון | אסור להניח תפילין מכאן ואילך חייב אפי' באו פנים חדשו' |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L637) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L426) | תשעה באב | יש חיוב תפילין בכפוף לתקנ״ה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L638) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L427) | חתן ושושביניו (פירוש רעיו השמחים עמו) וכל בני חופה | פטורין משום דשכיח שכרות וקלות ראש |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L639) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L428) | כותבי תפילין ומזוזות הם ותגריהם ותגרי תגריהם וכל העוסקים במלאכת שמים | פטורין מהנחת תפילין כל היום זולת בשעת ק"ש ותפלה: הגה ואם היו צריכים לעשות מלאכתן בשעת ק"ש ותפלה אז פטורין מק"ש ומתפלה ומתפילין דכל העוסק במצוה פטור ממצוה אחרת אם צריך לטרוח אחר האחרת אבל אם יכול לעשות שתיהן כאחת בלא טורח יעשה שתיהן (הגהות אשירי בשם א"ז ור"ן פ' הישן) |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L640) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L429) | מצטער ומי שאין דעתו מיושבת עליו ונכונה | פטור מפני שאסור להסיח דעתו מהם |
-| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L641) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L430) | הקורא בתורה | פטור מהנחת תפילין כל היום זולת בשעת ק"ש ותפלה |
-| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L642) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L431) | נושא הבדיקה — יחלוץ תפילין בפני רבו אלא יפנה לצד אחר מפני אימתו ויחלוץ שלא בפניו | לא |
-| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L643) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L432) | צריך מזוזה ותפילין<br>משגת ידו רק לאחד | תפילין קודמות |
-| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L644) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L433) | מנודה ומצורע | אסורים להניח תפילין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L632) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L437) | חולה מעיים | פטור מתפילין |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L633) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L438) | מי שברי לו שאינו יכול להתפלל בלא הפחה | מוטב שיעבור זמן תפילה משיתפלל בלי גוף נקי |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L634) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L439) | נשים ועבדים | פטורים מתפילין |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L635) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L440) | המניח תפילין | צריך ליזהר מהרהור תאות אשה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L636) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L441) | אבל ביום ראשון | אסור להניח תפילין |
+| [5 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L636) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L442) | אבל לאחר יום ראשון | חייב בתפילין |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L637) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L443) | תשעה באב | יש חיוב תפילין בכפוף לתקנ״ה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L638) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L444) | חתן ושושביניו וכל בני חופה | פטורים מתפילין |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L639) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L445) | כותבי תפילין בעיסוקם | פטורים מהנחה כל היום |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L640) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L446) | מצטער ומי שאין דעתו מיושבת עליו ונכונה | פטור מתפילין |
+| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L641) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L447) | הקורא בתורה<br>מחוץ לקריאת שמע ותפילה | פטור מהנחת תפילין |
+| [11](../../ShulchanAruch/Books/OrachChayim/From001.lean#L642) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L448) | חולץ תפילין בפני רבו | יפנה לצד אחר |
+| [12](../../ShulchanAruch/Books/OrachChayim/From001.lean#L643) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L449) | צריך מזוזה ותפילין<br>משגת ידו רק לאחד | תפילין קודמות |
+| [13](../../ShulchanAruch/Books/OrachChayim/From001.lean#L644) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L450) | מנודה ומצורע | אסורים להניח תפילין |
 
 ## סימן 39
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L657) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L438) | תפילין שכתבן עבד או אשה או קטן אפילו הגיע לחינוך (או עכו"ם) או כותי או מומר לע"א או מוסר | פסולים משום דכתיב וקשרתם וכתבתם כל שאינו בקשירה או אינו מאמין בה אינו בכתיבה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L658) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L439) | פסול לכתיבת תפילין | פסול גם לתיקון עשייתן |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L659) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L440) | גר שחזר לדתו מחמת יראה | כשר לכתוב תפילין |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L660) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L441) | כתיבת אפיקורס<br>דעה שנייה | גניזה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L661) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L442) | ביד אפיקורס<br>לא ידוע הכותב | גניזה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L662) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L443) | נמצאו ביד עכו"ם ואין יודע מי כתבם | כשרים |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L663) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L444) | נושא הבדיקה — לוקחין תפילין ומזוזות וספרים מן העכו"ם יותר מכדי דמיהן הרבה כדי שלא להרגיל לגנבן ולגוזלן | אין |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L664) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From001.lean#L445) | נושא הבדיקה — נקחין אלא מן המומחה שבקי בחסירות ויתרות | אין |
-| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L665) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L446) | לקח ממי שאינו מומחה | צריך לבדקן לקח ממנו מאה קציצות בודק מהם שלשה קציצות שתים של ראש וא' של יד או שתים של יד וא' של ראש אם מצאן כשרים הוחזק זה האיש והרי כולם כשרים ואין השאר צריך בדיקה ואם לקחן צבתים צבתים חזקתן מאנשים הרבה הם לקוחים לפיכך בודק מכל צבת ב' של ראש וא' של יד או ב' של יד וא' של ראש המוכר תפילין ואמר שהיו של אדם גדול נאמן ואינם צריכים בדיקה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L666) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L447) | תפילין שהוחזקו בכשרות אינם | צריכים בדיקה לעולם ואם אינו מניחן אלא לפרקים צריכים בדיקה פעמים בשבוע: הגה ואם אין לו מי שיוכל לבדוק ולחזור ולתופרן יניחם כך בלא בדיקה: (ב"י בשם אורחת חיים) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L657) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L455) | תפילין שכתבן קטן<br>הגיע לחינוך | פסולות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L658) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L456) | פסול לכתיבת תפילין | פסול גם לתיקון עשייתן |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L659) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L457) | גר שחזר לדתו מחמת יראה | כשר לכתוב תפילין |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L660) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L458) | כתיבת אפיקורס<br>דעה שנייה | גניזה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L661) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L459) | ביד אפיקורס<br>לא ידוע הכותב | גניזה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L662) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L460) | נמצאו ביד עכו"ם<br>ואין יודע מי כתבם | כשרים |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L663) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L461) | קניית תפילין מעכו״ם<br>מחיר מופרז מאוד | אסורה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L664) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L462) | רכישת תפילין | רק ממומחה בחסרות ויתרות |
+| [9](../../ShulchanAruch/Books/OrachChayim/From001.lean#L665) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L463) | לקח ממי שאינו מומחה | צריך לבדקן |
+| [10](../../ShulchanAruch/Books/OrachChayim/From001.lean#L666) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L464) | תפילין שהוחזקו בכשרות<br>מניח בקביעות | אינם צריכים בדיקה לעולם |
+| [10 (2)](../../ShulchanAruch/Books/OrachChayim/From001.lean#L666) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L465) | תפילין שהוחזקו בכשרות<br>מניח לפרקים | צריך בדיקה פעמיים בשבע שנים |
 
 ## סימן 40
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L676) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L452) | תליית תפילין בכיסן | מותר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L677) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L453) | בית שיש בו תפילין | אסור לשמש בו מטתו עד שיוציאם או שיניחם בכלי תוך כלי והוא שאין השני מיוחד להם שאם הוא מיוחד אפי' מאה חשובים כא': הגה ואם שניהם אינן מיוחדים להם או שהפנימי אינו מיוחד להם והחיצון מיוחד להם מותר וע"ל סי' ר"מ ס"ו'. (ב"י) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L678) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L454) | אפילו להניח בכלי בתוך כלי | אסור להניחם תחת מרגלותיו וכן אסור להניחם תחת מראשותיו כנגד ראשו אפילו בכלי תוך כלי ואפי' אין אשתו עמו אבל שלא כנגד ראשו אם אין אשתו עמו מותר ואם אשתו עמו צריך כלי בתוך כלי |
-| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L679) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L455) | אשתו עמו במטה ואינו רוצה לשמש מקרי | אין אשתו עמו |
-| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L680) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L456) | תפילין בצד גופו במיטה | כדין תחת מרגלותיו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L681) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L457) | שכח ושמש מטתו בתפילין | לא יאחוז לא בבתים ולא ברצועה עד שיטול ידיו מפני שהידים עסקניות הן ושמא נגעו במקום הטנופת |
-| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L682) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L458) | ישן בהם וראה קרי | לא יאחוז בבתים אלא יאחוז ברצועה ומסיר אותם עד שיקנח הקרי מעליו ויטול ידיו (ב"י) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L683) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From001.lean#L459) | הנכנס לסעוד' קבע חולצן ומניחן על השלחן עד זמן ברכ' וחוזר ומניחן אבל לאכילת עראי | אין צריך לחלצן |
+| [1](../../ShulchanAruch/Books/OrachChayim/From001.lean#L676) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L470) | תליית תפילין בכיסן | מותר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From001.lean#L677) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L471) | בית שיש בו תפילין<br>ללא כיסוי כפול כדין | אסור לשמש בו מטתו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From001.lean#L678) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L472) | תפילין בכלי בתוך כלי | אסור להניחן תחת מרגלותיו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From001.lean#L679) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L473) | אשתו עמו במטה<br>ואינו רוצה לשמש | מקרי אין אשתו עמו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From001.lean#L680) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L474) | תפילין בצד גופו במיטה | כדין תחת מרגלותיו |
+| [6](../../ShulchanAruch/Books/OrachChayim/From001.lean#L681) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L475) | שכח ושמש מטתו בתפילין | לא יאחוז לא בבתים ולא ברצועה עד שיטול ידיו |
+| [7](../../ShulchanAruch/Books/OrachChayim/From001.lean#L682) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L476) | ישן בהם<br>וראה קרי | לא יאחוז בבתים אלא יאחוז ברצועה ומסיר אותם |
+| [8](../../ShulchanAruch/Books/OrachChayim/From001.lean#L683) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From001.lean#L477) | הנכנס לסעוד' קבע | חולצן ומניחן על השלחן |

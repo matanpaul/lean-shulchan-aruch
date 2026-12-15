@@ -36,6 +36,8 @@ def check_orach(texts):
         if row is None or line is None:
             sys.exit("Orach Chayim rule count mismatch")
         addr = ("oc", int(row["siman"]), int(row["seif"]))
+        if row["kind"] != "selected":
+            sys.exit(f"Non-executable reading in OC at {addr}")
         seen[addr] = seen.get(addr, 0) + 1
         if int(row["variant"]) != seen[addr] or texts[addr] != row["text"]:
             sys.exit(f"Mismatched source or variant at {addr}")

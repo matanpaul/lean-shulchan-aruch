@@ -2,455 +2,461 @@
 
 [חזרה למפתח](README.md) · [מקרא והרצה](../../README.md)
 
-הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. טיוטות הן הצעות פענוח בלבד.
+הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. כל חלופה נבדקת בנפרד.
 
 ## סימן 361
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L11) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L9) | גג בתוך עשרה לרשות הרבים<br>מעל עשרה לחצר<br>רבים משתמשים | כרשות הרבים |
 | [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L12) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L10) | חצר פרוצה במלואה לרשות הרבים | מקום המחיצה כרמלית |
 
 ## סימן 362
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L22) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L15) | כל מחיצה שלא נעשית לדור בתוכה אלא לצניעות או לשמור מה שיתנו בתוכה או לישב בה כדי לשמור השדות היא מחיצה לטלטל מה שבתוכה אבל אינה מחיצה לעשות מה שבתוכה מוקף לדירה אם הוא יותר מב' סאתים הילכך אילן שענפיו | יורדין למטה אם אינם גבוהים שלשה מן הארץ ועיקרן במקום שמחוברים לאילן הוא גבוה עשרה חשיב מחיצה ומותר לטלטל בכולו והוא שימלא האויר שבין הענפים בעצים או בקש ויקשור הענפים שלא ינידם הרוח שכל מחיצה שאינה יכולה לעמוד ברוח מצויה אינה מחיצה ודוקא עד בית סאתים אבל יותר מבית סאתים לא אפי' נטעו לכך כיון שאינו עשוי לדור בתוכו אלא להסתופף בצלו לשמור השדות |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L22) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L15) | מחיצה לצניעות בלבד | אינה הופכת את המקום למוקף לדירה |
 | [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L23) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L16) | תל חמישה טפחים<br>מחיצה חמישה עליו | מחיצה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L24) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L17) | מחיצה העומדת מאליה דהיינו שלא נעשית לשם מחיצה כשירה מחיצה שנעשית בשבת | כשרה והני מילי שנעשית בשבת בשוגג אבל במזיד הויא מחיצה להחמיר לחייב הזורק מרשות הרבים לתוכה אבל לא להתיר לטלטל בתוכה והני מילי שלא היה שם מחיצה תחלה אבל היתה שם והסירה וחזרה ונעשית אפי' במזיד חזרה להתירה הראשון כגון שנים או שלשה שהקיפו במחצלאות סביבותיהם ברשות הרבים והבדילו גם ביניהם במחצלאות ועירבו יחד מותרים לטלטל מזה לזה נגללו המחצלאות נאסרו חזרו ונתפרשו אפי' במזיד חזרו להתירן הראשון |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L25) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L18) | ספינה | מותר לטלטל בכולה אפילו היא יותר מבית סאתים דחשיב' מוקפת לדירה (וע"ל סי' שס"ו וסוף סימן שפ"ב) כפאה לדור תחתיה הוי רה"י אף עליה כפאה לזופתה אין מטלטלין בה אלא בד' אמות אם היא יותר מסאתים |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L26) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L19) | מחיצת קנים<br>הרווח בין קנים בטפחים≥3 | אין היתר מכוח לבוד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L24) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L17) | מחיצה העומדת מאליה | כשרה למחיצה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L25) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L18) | ספינה המוקפת לדירה | מטלטלים בכולה אף ביותר מסאתיים |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L26) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L19) | מחיצת קנים<br>הרווח בין קנים בטפחים≥3 | אין היתר מכוח לבוד |
 | [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L27) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L20) | מחיצת אנשים<br>תחילה לא ידעו<br>אחר כך הרגישו | אין לחוש |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L28) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L21) | לפי הנוסח — יש מי שאומר ש<br>נושא הבדיקה — יעמיד אותם אדם שהוא רוצה להשתמש במחיצה זו אלא יעמיד אותם אחר שלא לדעתו: הגה ואין לעשות מחיצה של בני אדם רק בשעת הצורך ובשעת הדחק ואם שכח דבר אחד ברשות הרבים יותר עדיף להוליך שם תינוקות שיביאו הדבר בלא מחיצה מלעשות מחיצה של בני אדם ושיביאנו גדול (ב"י בשם שבולי הלקט וסמ"ג וס"ה) | לא |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L29) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L22) | פרוץ מרובה על העומד | אסור אלא אם כן כל פרצה מהם פחותה מג' טפחים |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L30) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L23) | פרוץ כעומד | מותר בין בשתי בין בערב ובלבד שלא יהא במקום א' פרוץ יותר מעשר אבל עד עשר אמות מותר מפני שהיא כפתח |
-| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L31) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L24) | אם עשה צורת פתח אפי' לפירצה יתירה מעשר | מותר ואפי' לא נעץ אלא ארבע קונדיסין בארבע רוחות ועשה צורת פתח על גביהן מותר והני מילי בחצר ומבוי שיש בהם דיורין אבל בבקעה לא מהני בשכל הרוחות על ידי צורת פתח ולהרמב"ם אין צורת הפתח מועיל לפרצה יותר מעשר אלא אם כן עומד מרובה על הפרוץ (אז מהני אפי' בבקעה בכל הרוחות) (ב"י בשם סמ"ג וסמ"ק) |
-| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L32) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L25) | מהו צורת פתח קנה מכאן וקנה מכאן וקנה על גביהן אפי' | אינו נוגע בהן אלא שיש ביניהם כמה אמות ובלבד שיהא גובה הקנים שמכאן ומכאן י"ט ויהיו מכוונים כנגד קנה העליון ואם חיבר הקנה העליון לשני הקנים או לא' מהן מן הצד לא מהני וצריך שיהיו הקנים שבצדדים חזקים לקבל דלת כל שהוא אפילו של קש או של קנים אבל קנה שעל גביהן סגי בכל שהוא ואפילו גמי מהני |
-| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L33) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L26) | כיפה (פי' שער העשוי ככיפה. רש"י) אם יש ברגליה דהיינו קודם שהתחיל להתעגל י' טפחים | מותרת משום צורת פתח |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L28) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L21) | מחיצת בני אדם<br>לפי הדעה המובאת | המשתמש בה לא יעמידם בעצמו |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L29) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L22) | פרוץ מרובה על העומד<br>אין לבוד ואין צורת פתח | אסור |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L30) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L23) | פרוץ כעומד<br>אין פרצה מעל עשר אמות | מותר |
+| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L31) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L24) | צורת פתח<br>פרצה מעל עשר<br>עומד מרובה בתנאי הסעיף | מותר לפי הדעה הראשונה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L32) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L25) | צורת הפתח | קנה מכל צד וקנה על גביהם |
+| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L33) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L26) | כיפה<br>גובה הרגליים בטפחים≥10 | צורת פתח |
 
 ## סימן 363
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L45) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L31) | מקום שיש לו ג' מחיצות | אסרו חכמים לטלטל בו עד שיעשה שום תיקון ברביעית |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L45) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L31) | מקום שיש לו ג' מחיצות | אסרו חכמים לטלטל בו עד שיעשה שום תיקון ברביעית |
 | [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L46) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L32) | חצר פרוצה במלואה עד עשר אמות | פס ארבעה בצד אחד מועיל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L47) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L33) | מבוי שיש לו ג' מחיצות ופרוץ בצד רביעי התירו בלחי (פי' תרגום הקרש האחד לוחא חדא) שעביו ורחבו כל שהוא שיעמידנו בפתח המבוי ויהיה גבהו י"ט ומכל דבר שיעשנה | כשר אפילו מבעלי חיים ובלבד שיקשרנו שם בחבלים לכותלי המבוי ביתדות שיוצאים מן הכתלים בענין שאינו יכול לרבוץ כדי שלא יתמעט גבהו מי' טפחים: ואפילו קשר שם אדם נמי הוי לחי (א"ז) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L48) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L34) | שייר כותל ברוח רביעית<br>רוחב בטפחים≥1 | עולה משום לחי |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L47) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L33) | מבוי שיש לו ג' מחיצות<br>ופרוץ בצד רביעי | ניתר בלחי בתנאי מבוי |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L48) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L34) | שייר כותל ברוח רביעית<br>רוחב בטפחים≥1 | עולה משום לחי |
 | [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L49) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L35) | לחי שאינו עומד ברוח | אינו לחי |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L50) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L36) | נושא הבדיקה — שלא יהא הלחי רחוק מן הכותל ג' טפחים | צריך |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L51) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L37) | לחי אפילו שברים ושברי שברים | כשרים בו: הגה ולכן עושין לחי מסיד טחוי בכותל ובלבד שיזהר שלא יתמחה יותר משלש לארץ: (תה"ד סי' ט"ו) |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L50) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L36) | לחי<br>מרחק מהכותל בטפחים≥3 | פסול |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L51) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L37) | לחי משברי שברים | כשר |
 | [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L52) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L38) | לחי מעצי אשרה | כשר |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L53) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L39) | בין שנראית בליטת הלחי לעומדים בתוך המבוי ואינה נראית לעומדים בחוץ בין שנראית לעומדים בחוץ נגד חלל המבוי (תוס' והרא"ש פ"ק דעירובין) ואינה נראית לעומדים בפנים | כשר |
-| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L54) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L40) | הרחיקו מהכותל שלש או שהגביהו מהארץ שלש | פסול ואם הגביהו פחות משלש אע"פ שאין בו אלא שבע ומשהו כשר |
-| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L55) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L41) | אפילו לא עשאו לשם לחי אלא שנזדמן לו שם מאליו | כשר ובלבד שיסמכו עליו מערב שבת אבל לא סמכו עליו מערב שבת כגון שהיה שם לחי אחר ונפל בשבת ובאים עכשיו לסמוך על זה לא: (אבל לא היה שם לחי אחר מערב שבת כאלו סמכו עליו דמי) (ב"י בשם רש"י והגהות אשירי והמגיד פי"ו) |
-| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L56) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L42) | לחי העומד מאליו אפי' סמכו עליו מערב שבת אם המבוי רחב יותר משמונה אמות אם הלחי בולט לתוכו ד' אמות | אינו נדון משום לחי וצריך לחי אחר להתירו ויעמידנו ברוח שכנגדו ואם ירצה להעמידו אצלו יעשנו מעט עב או דק יותר מהבליטה כדי שיהא ניכר שהוא לשם לחי: הגה ואם העמידו לשם לחי דאית ליה קלא שתקנו לחי למבוי זה אפי' רחב ארבע אמות הוי לחי |
-| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L57) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L43) | לחי המושך עם דפנו של מבוי שהעמיד חודו כנגד עובי הכותל דשוה מבפנים ונראה מבחוץ שאין חודו של לחי מכס' כל עובי הדופן פחות מד' אמות נידון משום לחי ומשתמש עם חודו הפנימי ד' אמות נידון משום מבוי ואסור להשתמש בכל המבוי שהרי | אין כאן לחי |
-| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L58) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L44) | מבוי מתאים לקורה | מקום הקורה בראש המבוי |
-| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L59) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L45) | נושא הבדיקה — שיניחנה כדי להתיר המבוי אבל אם לא נעשית לשם כך אפילו סמכה עליה מערב שבת פסולה | וצריך |
-| [16](../../ShulchanAruch/Books/OrachChayim/From361.lean#L60) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L46) | קורה זה שאמרנו | צריכה שיעור ולפיכך אם עשאה מעצי אשרה פסולה דכיון דלשריפה קיימא כתותי מכתת שיעורה |
-| [17](../../ShulchanAruch/Books/OrachChayim/From361.lean#L61) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L47) | קורה<br>רוחב בטפחים&lt;1 | חסר השיעור |
-| [18](../../ShulchanAruch/Books/OrachChayim/From361.lean#L62) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L48) | מעמידים דהיינו אם היא נסמכת על יתדות היוצאות מן הכותל שאין ברחבן טפח ולא בארכן שלש | יש אומרים שצריך שיהיו חזקים לקבלם ולקבל חצי לבנה וי"א שאין צריך שיהיו חזקים אלא כדי לקבלה בלבד |
-| [19](../../ShulchanAruch/Books/OrachChayim/From361.lean#L63) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L49) | אם היתה הקורה עגולה | צריך שיהיה בהקיפה ג' טפחים שאז יש ברחבה טפח |
-| [20](../../ShulchanAruch/Books/OrachChayim/From361.lean#L64) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L50) | היתה עקומה ועקמימותה נוטה חוץ למבוי או למעלה מעשרים או למטה מעשרה רואים כל שאלו ינטל העקמימות ואין בין זה לזה שלשה | כשרה ואם לאו פסולה |
-| [21](../../ShulchanAruch/Books/OrachChayim/From361.lean#L65) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L51) | היתה יוצאה מכותל זה ואינה נוגעת בכותל זה כגון שסמכה על עמודים וכן שתי קורות א' יוצא מכותל זה וא' יוצא מכותל זה ופגעו זו בזו באמצע המבוי אם אין ביניהם שלשה | כשרה יש ביניהם שלשה פסולה |
-| [22](../../ShulchanAruch/Books/OrachChayim/From361.lean#L66) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L52) | הניח שתי קורות זו בצד זו לא בזו לקבל אריח ולא בזו לקבל אריח אם יש בשתיהן כדי לקבל אריח לרחבו דהיינו טפח ואין בין זו לזו שלשה טפחים | אינו צריך להביא קורה אחרת ואם לאו צריך להביא קורה אחרת ויש אומרים שצריך שיהו קרובות זו לזו בתוך טפח |
-| [23](../../ShulchanAruch/Books/OrachChayim/From361.lean#L67) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L53) | שתי קורות זו מעל זו<br>העליונה מעל עשרים אמה | אין לצרף בהיתר המתואר |
-| [24](../../ShulchanAruch/Books/OrachChayim/From361.lean#L68) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L54) | מחצלת מכסה הקורה<br>מרחק מהקרקע בטפחים≥3 | פסולה |
-| [25](../../ShulchanAruch/Books/OrachChayim/From361.lean#L69) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L55) | נעץ שתי יתדות עקומות על שני כתלי המבוי ועקמימותיה נוטה לתוך המבוי ונתן הקורה עליהם ואין ביתידות טפח שהוא שיעור קורה להיות נחשבים כקורה אם אינם גבוהים מכתלי המבוי שלש' ואין בנטייתם שלשה | כשרה שאנו רואים כאלו הם על כתלי המבוי ואם יש בגבהן או בנטייתן שלשה פסולה |
-| [26](../../ShulchanAruch/Books/OrachChayim/From361.lean#L70) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L56) | מבוי נמוך מעשרה טפחים מרווחים | לא ניתר בלחי או קורה |
-| [27](../../ShulchanAruch/Books/OrachChayim/From361.lean#L71) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L57) | חצר שארכו יותר על רחבו | דינו כמבוי וניתר בלחי או קורה: הגה אע"פ שאין חצירות ובתים פתוחין לתוכו הואיל ואינו קרוב לר"ה אלא פתוח למבוי והמבוי פתוח לר"ה: (ב"י בשם תשובת מהרי"א בשם סמ"ק) |
-| [28](../../ShulchanAruch/Books/OrachChayim/From361.lean#L72) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L58) | מבוי שאין ברחבו ג"ט | אינו צריך שום תיקון שהוא כסתום וי"א דכל שאין בו ד"ט אין צריך שום תיקון |
-| [29](../../ShulchanAruch/Books/OrachChayim/From361.lean#L73) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L59) | מבוי שצדו אחד כלה לים וצדו אח' כלה לאשפה של רבים | אין צריך כלום שאשפה של רבים אינה עשויה להתפנות ואין חוששין שמא יעלה הים שירטון (פי' יובש כעין אי שנדחו המים ממנו שנעשה ראוי לזריעה): הגה ויש חולקים וסוברים דחיישינן שמא יעלה שירטון ואין כאן מחיצה (הרא"ש ורש"י וטור והמגיד) |
-| [30](../../ShulchanAruch/Books/OrachChayim/From361.lean#L74) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L60) | מבוי שצדו א' ארוך וא' קצר אפי' | אין צד הארוך עודף על הקצר ד' אמות אינו מניח הקורה אלא כנגד הקצר אבל אם ירצה יעשה שם צורת פתח באלכסון ותוך המבוי יכול להניח הקורה באלכסון ומשתמש בקצר כנגד הקצר ובארוך כנגד הארוך |
-| [31](../../ShulchanAruch/Books/OrachChayim/From361.lean#L75) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L61) | לחי באמצע המבוי<br>חצר חיצונה ולחי חיצוני<br>לא עירבו יחד | אוסרים אלו על אלו |
-| [32](../../ShulchanAruch/Books/OrachChayim/From361.lean#L76) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L62) | זה שהכשרנו להעמיד לחי באמצע המבוי הוא הדין להעמיד קורה באמצע המבוי וכל זה ביש באותו חצר מבוי המוכשר תורת מבוי שלא יהא ארכו פחות מד' אמות ושיהא ארכו יתר על רחבו ושיהיו בתים וחצרות פתוחים לתוכו הא לאו הכי | צריך פס משהו מכאן ופס משהו מכאן או פס ארבעה בצד אחד |
-| [33](../../ShulchanAruch/Books/OrachChayim/From361.lean#L77) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L63) | מבוי שהוא רחב כ' אמות עושה פס רחב ד' אמות ומעמידו באמצע וחשוב כל צד מצדי הפס כמבוי בפני עצמו כיון שאורך הפס ד' אמות ויתן קורה בראשו וצריך ליזהר שתהא הקורה מונחת על הפס או תוך ג"ט וצריך שיהא בכל מבוי משני אלו שהפס | מפסיק ביניהם בתים וחצרות פתוחים לתוכו וכל תנאי (מבוי) ומה שמן הפס עד כותל האמצעי של מבוי יש לו דין מבוי עקום שהרי אלו שני המבואות מתעקמים ובאמצע פתוחים בשני ראשיהן לרשות הרבים: הגה ויש אומרים דאין לו דין מבוי עקום אא"כ יש מן הפס עד כותל האמצעי יותר מעשר אמות (הרא"ש ור' ירוחם וטור) |
-| [34](../../ShulchanAruch/Books/OrachChayim/From361.lean#L78) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L64) | עוד אפשר לעשות תיקון אחר למבוי שהוא רחב כ' אמות שירחיק ב' אמות מהכותל ויעשה פס רחב שלש אמות ויעשה כן גם בצד השני וישאר פתח רחב עשר אמות או ירחיק אמה ויעשה פס אמה ומחצה וירחיק אמה ויעשה פס אמה ומחצה וכן | יעשה בצד השני או ירחיק שתי אמות ושני טפחים ויעשה פס שתי אמות וד' טפחים וכן יעשה בצד השני וכן כל כיוצא בזה ובלבד שהפס יהא יתר על האויר שבינו לכותל דאם לא כן אתי אוירא דהאי גיסא ודהאי גיסא ומבטל ליה וצריך ליזהר דלא לשביק פתחא רבא ועייל בזוטא שאם עשה כן בטל תיקון המבוי אלא אם עשה צורת פתח לזוטא |
-| [35](../../ShulchanAruch/Books/OrachChayim/From361.lean#L79) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L65) | פס למיעוט המבוי<br>קנים במרווח פחות משלושה | אין צריך פס שלם |
-| [36](../../ShulchanAruch/Books/OrachChayim/From361.lean#L80) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L66) | מבוי ששוה מתוכו ומדרון (פי' מקום משופע) לרה"ר או ששוה לרה"ר ומדרון לתוכו אם הולך ומתלקט מעט מעט עד שמגביה י' מתוך ד' אמות | הרי הוא כאלו זקוף כולו וא"צ שום תיקון (ובזה התל הוי כמחיצה) (ב"י) |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L53) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L39) | לחי נראה מבפנים בלבד | כשר |
+| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L54) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L40) | לחי<br>גובה מעל הארץ בטפחים≥3 | פסול |
+| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L55) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L41) | לחי שעמד מאליו<br>סמכו עליו מערב שבת<br>עומד בשיעורים | כשר |
+| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L56) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L42) | לחי מאליו<br>רוחב המבוי מעל שמונה אמות<br>בליטה באמות=4 | צריך לחי אחר |
+| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L57) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L43) | לחי נמשך עם הכותל כמתואר<br>אורך באמות&lt;4 | נדון כלחי |
+| [13 (2)](../../ShulchanAruch/Books/OrachChayim/From361.lean#L57) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L44) | לחי נמשך עם הכותל כמתואר<br>אורך באמות=4 | נדון כמבוי |
+| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L58) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L45) | מבוי מתאים לקורה | מקום הקורה בראש המבוי |
+| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L59) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L46) | קורה שלא הונחה לשם היתר המבוי | אינה מתירה |
+| [16](../../ShulchanAruch/Books/OrachChayim/From361.lean#L60) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L47) | קורה מעצי אשרה | פסולה |
+| [17](../../ShulchanAruch/Books/OrachChayim/From361.lean#L61) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L48) | קורה<br>רוחב בטפחים&lt;1 | חסר השיעור |
+| [18](../../ShulchanAruch/Books/OrachChayim/From361.lean#L62) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L49) | מעמידי הקורה המתוארים<br>דעה ראשונה | צריכים לשאת קורה וחצי לבנה |
+| [19](../../ShulchanAruch/Books/OrachChayim/From361.lean#L63) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L50) | קורה עגולה<br>היקף בטפחים&lt;3 | חסר השיעור |
+| [20](../../ShulchanAruch/Books/OrachChayim/From361.lean#L64) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L51) | קורה עקומה כמתואר<br>רווח לאחר הסרת העיקום בטפחים&lt;3 | כשרה |
+| [21](../../ShulchanAruch/Books/OrachChayim/From361.lean#L65) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L52) | שתי קורות ממול<br>רווח בטפחים&lt;3 | כשרה |
+| [21 (2)](../../ShulchanAruch/Books/OrachChayim/From361.lean#L65) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L53) | שתי קורות ממול<br>רווח בטפחים≥3 | פסולה |
+| [22](../../ShulchanAruch/Books/OrachChayim/From361.lean#L66) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L54) | שתי קורות סמוכות<br>יחד מחזיקות אריח לרוחבו<br>רווח בטפחים&lt;3<br>דעה ראשונה | אין צורך בקורה נוספת |
+| [23](../../ShulchanAruch/Books/OrachChayim/From361.lean#L67) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L55) | שתי קורות זו מעל זו<br>העליונה מעל עשרים אמה | אין לצרף בהיתר המתואר |
+| [24](../../ShulchanAruch/Books/OrachChayim/From361.lean#L68) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L56) | מחצלת מכסה הקורה<br>מרחק מהקרקע בטפחים≥3 | פסולה |
+| [25](../../ShulchanAruch/Books/OrachChayim/From361.lean#L69) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L57) | יתדות עקומות כמפורט<br>גובה בטפחים&lt;3<br>נטייה בטפחים&lt;3 | הקורה כשרה |
+| [26](../../ShulchanAruch/Books/OrachChayim/From361.lean#L70) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L58) | מבוי נמוך מעשרה טפחים מרווחים | לא ניתר בלחי או קורה |
+| [27](../../ShulchanAruch/Books/OrachChayim/From361.lean#L71) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L59) | חצר שארכו יותר על רחבו<br>בתנאים המפורטים בסעיף | דינו כמבוי וניתר בלחי או קורה |
+| [28](../../ShulchanAruch/Books/OrachChayim/From361.lean#L72) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L60) | מבוי<br>רוחב בטפחים&lt;3 | אינו צריך תיקון |
+| [29](../../ShulchanAruch/Books/OrachChayim/From361.lean#L73) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L61) | מבוי שצדו אחד כלה לים<br>וצדו אח' כלה לאשפה של רבים<br>לפי הרישא | אין צריך כלום |
+| [30](../../ShulchanAruch/Books/OrachChayim/From361.lean#L74) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L62) | מבוי שצדו א' ארוך וא' קצר | קורה בפתח כנגד הצד הקצר |
+| [31](../../ShulchanAruch/Books/OrachChayim/From361.lean#L75) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L63) | לחי באמצע המבוי<br>חצר חיצונה ולחי חיצוני<br>לא עירבו יחד | אוסרים אלו על אלו |
+| [32](../../ShulchanAruch/Books/OrachChayim/From361.lean#L76) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L64) | חלק פנימי שדינו כמבוי<br>אורך באמות≥4<br>ארוך מרוחבו<br>בתים וחצרות פתוחים לו | ניתר בקורה באמצע |
+| [33](../../ShulchanAruch/Books/OrachChayim/From361.lean#L77) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L65) | מבוי<br>רוחב באמות=20 | פס ארבע אמות באמצע מחלקו |
+| [34](../../ShulchanAruch/Books/OrachChayim/From361.lean#L78) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L66) | מבוי<br>רוחב באמות=20<br>פס שלוש במרחק שתיים מכל צד | נותר פתח עשר אמות |
+| [35](../../ShulchanAruch/Books/OrachChayim/From361.lean#L79) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L67) | פס למיעוט המבוי<br>קנים במרווח פחות משלושה | אין צריך פס שלם |
+| [36](../../ShulchanAruch/Books/OrachChayim/From361.lean#L80) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L68) | מבוי במדרון<br>עלייה של עשרה טפחים בתוך ארבע אמות | נחשב מחיצה |
 
 ## סימן 364
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L92) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L71) | מבוי מפולש בשני ראשיו לרשות הרבים<br>שאר תנאי המבוי מתקיימים | צורת הפתח מכאן ולחי או קורה מכאן |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L93) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L72) | רשות הרבים עצמה | אינה ניתרת אלא בדלתות והוא שננעלות בלילה ויש אומרים אע"פ שאינן ננעלות אבל צריך שיהו ראויות לינעל שאם משוקעות בעפר מפנה אותן ומתקנן שיהיו ראויות לינעל ואחר שעשה לה תיקון דלתות חשיבא כולה כחצר אחד ואין מבואותיה צריכים תיקון |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L94) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L73) | מבוי עקום כמין דלי"ת | דינו כאילו היה מפולש בעקמימות וצריך צורת פתח בעקמימותו ובשני ראשיו לכל א' לחי או קורה או צורת פתח בכל א' משני ראשיו ולחי או קורה בעקמימות ואם עשוי כמין חי"ת צריך צורת פתח בשני עקמימותו ולחי או קורה בשני ראשיו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L95) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L74) | מבואות הפתוחי' אלו לאלו ואין העיקום של א' מהם נוטה לרה"ר כיון שפתיחת המבוי החיצון לר"ה | הרי אותו מבוי שפתוח אליו בעקמימותו חשיב כפתוח לרשות הרבים וכן מבוי הפתוח לאותו מבוי וכן כולם |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L96) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L75) | מבוי העשוי כנדל דהיינו מבוי גדול שהרבה מבואות קטנים פתוחים לו וראשי השניים פתוחים לרה"ר אפילו | אין פתחי הקטנים שמכאן ומכאן מכוונים זה כנגד זה עושה לכל א' במקום פתיחתו למבוי גדול צורת פתח ובראשו השני הפתוח לרה"ר לחי או קורה ובמבוי הגדול אם הוא מפולש עושה צורת פתח מצד א' ומצד השני לחי או קורה ואם הוא סתום עושה לחי או קורה בראשו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L92) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L73) | מבוי מפולש בשני ראשיו לרשות הרבים<br>שאר תנאי המבוי מתקיימים | צורת הפתח מכאן ולחי או קורה מכאן |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L93) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L74) | רשות הרבים עצמה<br>דעה ראשונה | דורשת דלתות הננעלות בלילה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L94) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L75) | מבוי עקום כמין דלי"ת | דינו כאילו היה מפולש בעקמימות וצריך צורת פתח בעקמימותו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L95) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L76) | מבואות פתוחים זה לזה בעיקול<br>החיצון פתוח לרשות הרבים | גם הפנימי נחשב פתוח אליה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L96) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L77) | מבוי כנדל כמתואר | צורת פתח לכל קטן בכניסתו לגדול |
 
 ## סימן 365
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L108) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L80) | מבוי שנפרץ בו פירצה מצידו כלפי ראשו אם נשאר עומד בראשו פס רחב ארבעה טפחים | מותר והוא שלא תהא הפרצה יתר על י' ואם לא נשאר פס ד' אסור אלא אם כן היתה הפרצה פחות מג"ט |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L109) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L81) | נפרץ מצדו שלא כלפי ראשו | שיעורו בעשרה אפי' לא נשתייר מן הכותל ביסוד כלום והוא דלא בקעי בה רבים (אבל אי בקעי בה רבים אפילו לא נפרץ רק ד"ט צריך לתקנו שם) (הרי"ף והרא"ש וטור) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L110) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L82) | מבוי שנפרץ במילואו לחצר ונפרץ החצר מצד השני לרה"ר אם לא עירבו בני חצר עם בני המבוי חצר | מותר ואפי' נפרץ נגד פרצת המבוי ואפילו בקעי בה רבים ובלבד שלא יהא יותר מעשר ומבוי אסור אפי' אינו כנגד פרצת החצר דכיון שלא עירבו עם המבוי אוסרת עליו וכגון שנכנסו כתלי המבוי בחצר בענין שאין הגיפופין שנשארו בחצר נראין למי שעומד במבוי אבל אם נראים עולים לו משום לחי ומותר ואם עירבו בני החצר עם בני המבוי והפרצה שבמבוי לחצר אינה מצד החצר ופרצת החצר מצד השני אינן מכוונות כנגד פרצת המבוי והחצר של רבים גם המבוי מותר אבל אם לא עירבו או אפילו עירבו ופרצת החצר למבוי מצדו או אפילו באמצע החצר ופרצת החצר מצד השני כנגדה או אפי' אינה כנגדה והחצר הוא של יחיד אסור ואם נפרץ לרחבה פחותה מסאתים או יותר על סאתים והוקף לדירה דינו כאלו נפרץ לחצר אבל אם יתירה על סאתים ולא הוקפה לדירה הוי כאלו נפרץ לכרמלית וצריך תיקון |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L111) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L83) | נושא הבדיקה — להשתמש תחת הקורה כנגד הלחי והני מילי בפתוח לרה"ר אבל בפתוח לכרמלית אסור בין תחת הקורה ובין כנגד הלחי מפני שמצטרף לכרמלית שאצלו שמצא מין את מינו וניעור | מותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L112) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L84) | אע"פ שמותר להשתמש תחת הקורה לא ישב אדם בראש המבוי וחפץ בידו שמא יתגלגל החפץ מידו לרה"ר ויביאנו אליו כיון שאין היכר בינו לרה"ר אבל על פתח החצר | מותר בין פתוח לרה"ר בין פתוח לכרמלית שיש בו הכירא |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L113) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L85) | נשים בפתח המבוי וכדיהן בידן במקרה שבסעיף | אין מוחים |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L114) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L86) | מבוי שנפלו קורותיו או לחייו בשבת אף על פי שהותר למקצת שבת | אסור משם ואילך בין פתוח לרה"ר בין פתוח לכרמלית ויש מי שאומר דהני מילי בעיר שאינה מוקפת חומ' אבל בעיר מוקפת חומה מותר: הגה ויש לסמוך על זה להתיר וכל זה שהיה ראוי לעמוד כל השבת אבל אם היה עומד לסתור מע"ש אסור לאחר שנסתר ואם ספק אם נסתר מע"ש או לא אזלינן לקולא: (תה"ד סימן ע"ג) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L115) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L87) | מבוי שנשתתפו בו ונשברה הקורה אותו חצר שהעירוב מונח בו וחצרות הפתוחות לו | מותרות אבל חצרות שאין פתוחות לאותו חצר אסורות |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L108) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L82) | מבוי שנפרץ בו פירצה מצידו כלפי ראשו<br>פס בראש בטפחים≥4<br>רוחב הפרצה באמות≤10 | מותר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L109) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L83) | נפרץ מצדו שלא כלפי ראשו<br>אין בקיעת רבים<br>רוחב הפרצה באמות≤10 | מותר מצד הפרצה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L110) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L84) | מבוי שנפרץ במילואו לחצר<br>ונפרץ החצר מצד השני לרה"ר<br>לא עירבו<br>פרצת החצר באמות≤10 | חצר מותרת ומבוי אסור |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L111) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L85) | פתח לרשות הרבים | מותר להשתמש תחת הקורה |
+| [4 (2)](../../ShulchanAruch/Books/OrachChayim/From361.lean#L111) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L86) | פתח לכרמלית | אסור להשתמש תחת הקורה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L112) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L87) | שימוש בראש המבוי | אין לשבת שם וחפץ בידו |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L113) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L88) | נשים בפתח המבוי וכדיהן בידן במקרה שבסעיף | אין מוחים |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L114) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L89) | מבוי שנפלו קורותיו או לחייו<br>בשבת | נאסר מכאן ואילך לפי הרישא |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L115) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L90) | מבוי שנשתתפו בו<br>ונשברה הקורה | חצר העירוב והפתוחות אליה מותרות כמפורט |
 
 ## סימן 366
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L125) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L92) | חצר שהרבה בתים פתוחים לתוכו | אסרו חכמים לטלטל מבתיהם לחצר עד שיערבו דהיינו שגובים פת מכל בית ובית ונותנים אותו בא' מבתי החצרות שע"י כך אנו רואים כאלו כולם דרים באותו בית וכאלו כל החצר מיוחד לאותו בית |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L126) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L93) | יושבי אהלים או סוכות או מחנה שהקיפוהו מחיצה | אין מטלטלין מאהל לאהל עד שיערבו כולם אבל שיירא שהקיפוה מחיצה אין צריכים לערב לפי שכולם מעורבים ואין אותם אהלים קבועים להם: הגה בתים שבספינה צריכים עירוב אע"פ שיש לספינה מחיצות ואם אין לספינה מחיצות אסור לטלטל בספינה רק בארבע אמות (ב"י בשם שבולי לקט) (ועיין לקמן סוף סי' שפ"ב וסי' ת"ה סעיף ז') |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L127) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L94) | בית הנחת העירוב | פטור מנתינת פת |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L128) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L95) | נושא הבדיקה — ליתן כל העירוב בכלי א' ואם חלקו ונתנו בשני כלים אינו עירוב אלא אם נתמלא הא' ואז מותר והוא שיהיו שני הכלים בבית א' | צריך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L129) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L96) | נושא הבדיקה — שלא יקפיד שום א' מהם על עירובו אם יאכלנו חבירו ואם מקפיד אינו עירוב לכך צריך ליזהר שלא לערב בדבר שתיקן לצורך השבת | צריך |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L130) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L97) | נושא הבדיקה — מערבין בפרוסה אפי' היא גדולה הרבה אבל בשלימה אפי' קטנה מאוד מערבין ובלבד שיהא בהם כל כך שיהא בהם כשיעור ומיהו אם ניטל ממנו כדי חלת נחתום שהוא א' ממ"ח מערבין בה אפי' לא היתה טבולה לחלה ואם נפרסה וחיברה בקיסם שהכניס הקצה הא' בתוך הפת והקצה השני בתוך הפרוסה אם אינו ניכר שנפרסה מערבים בה: הגה ויש שפירשו הא דאין מערבין רק בפת שלם היינו שכל העירוב ביחד יהיה פת שלם ולכן נהגו לקבוץ מכל בית ובית מעט קמח ועושין חלה אחת שלימה ומערבין בה (המגיד והגהות הראב"ד פ"א מהל' עירובין) וכן המנהג פשוט בכל מדינות אלו וצריך ליזהר שיהא בחלה כשיעור המפורש לקמן סי' שס"ח סעיף ג' ואע"פ שנשתייר מן הקמח ולא נעשה מכולו חלה אפ"ה הוי עירוב דלא גרע מאילו אחד מזכה לכולם ואדעתא דהכי נתנו קמחם מתחלה כן נראה לי | אין |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L131) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L98) | אם אחד מזכה לכולם | יכול לערב בפרוסה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L132) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L99) | פת דוחן | אין מערבים בה |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L133) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L100) | אחד נותן פת לכולם<br>זיכה כדין על ידי אחר | מועיל |
-| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L134) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L101) | כשמזכה להם ע"י אחר | לא יזכה על ידי בנו ובתו הקטנים אפילו אם אינם סמוכים על שלחנו ולא ע"י עבדו ושפחתו הכנענים אבל מזכה הוא ע"י בנו ובתו הגדולים אפי' סמוכים על שלחנו וע"י עבדו ושפחתו העברים אפי' הם קטנים וע"י אשתו אף על פי שהוא מעלה לה מזונו' ואפילו אין לה בית בחצר ויש אומרים שאינו מזכה ע"י בנו ובתו הסמוכים על שלחנו אפילו הם גדולים ולא ע"י בתו אפילו אינה סמוכה על שלחנו כל זמן שלא בגרה ולא ע"י אשתו שמעלה לה מזונות או שאמר לה צאי מעשה ידיך במזונותיך ואפי' יש לה בית בחצר אבל מזכה ע"י בנו שאינו סמוך על שלחנו אפי' הוא קטן וע"י בתו שבגרה ואינה סמוכה על שלחנו וע"י אשתו שאינה מעלה לה מזונות אפילו אין לה בית בחצר ולכתחלה טוב לחוש לדברי שניהם היכא דאפשר: הגה ובדיעבד סומכין על דברי המיקל בעירוב וכן גדול שיש לו אשה אע"פ שסמוך על שלחן אביו מזכה על ידו (הגהות אשירי והגהות סמ"ג וכל בו) אפילו לכתחלה ואינו צריך להודיע לאותם שזיכה להם קודם השבת אלא אם מודיעם בשבת מותר לטלטל. (כל בו) |
-| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L135) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L102) | מסובים שקדש עליהם היום<br>פת השולחן בתנאי הסעיף | סומכים עליה לעירוב |
-| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L136) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L103) | אפוטרופוס של קטן | יכול לערב בעדו |
-| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L137) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L104) | נושא הבדיקה — לחזור אחר עירובי חצרות | מצוה |
-| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L138) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L105) | עירוב חצרות | מברך על מצוות עירוב |
-| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L139) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L106) | אימתי מברך בשעה שמקבץ אותו מבני החצר או בשעה שמזכה להם ואומר בהדין עירובא | יהא שרי לן לאפוקי ולעיולי מן הבתים לחצר ומן החצר לבתים ומבית לבית לכל הבתים שבחצר ואם גבו העירוב ולא ברכו עליו אין הברכה מעכבת ומותרים לטלטל |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L125) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L95) | חצר שהרבה בתים פתוחים לתוכו<br>טרם עירבו | אין מטלטלים מבית לחצר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L126) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L96) | אוהלים במחנה קבע מוקף מחיצה<br>לא עירבו | אין מטלטלים מאוהל לאוהל |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L127) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L97) | בית הנחת העירוב | פטור מנתינת פת |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L128) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L98) | חילק העירוב בין שני כלים<br>הראשון יכול להכיל הכל | אינו עירוב |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L129) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L99) | אחד המשתתפים מקפיד שלא יאכלו מעירובו | אינו עירוב |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L130) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L100) | עירוב חצרות בגבייה מכל אחד<br>פרוסה | אין מערבים בה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L131) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L101) | אחד מזכה לכולם | יכול לערב בפרוסה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L132) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L102) | פת דוחן | אין מערבים בה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L133) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L103) | אחד נותן פת לכולם<br>זיכה כדין על ידי אחר | מועיל |
+| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L134) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L104) | מזכה עירוב על ידי אחר<br>בנו הקטן | לא יזכה על ידו |
+| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L135) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L105) | מסובים שקדש עליהם היום<br>פת השולחן בתנאי הסעיף | סומכים עליה לעירוב |
+| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L136) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L106) | אפוטרופוס של קטן | יכול לערב בעדו |
+| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L137) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L107) | עירוב חצרות | מצווה לחזר אחריו |
+| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L138) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L108) | עירוב חצרות | מברך על מצוות עירוב |
+| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L139) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L109) | קיבוץ העירוב מבני החצר | זמן ברכת העירוב |
 
 ## סימן 367
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L153) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L111) | הבית פתוח רק לחצר זו<br>אוסר עליהם | אשתו מערבת עבורו שלא מדעתו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L153) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L114) | הבית פתוח רק לחצר זו<br>אוסר עליהם | אשתו מערבת עבורו שלא מדעתו |
 
 ## סימן 368
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L163) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L116) | מתקן עירוב ממין ראשון | אין צורך להודיע אף אם כלה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L164) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L117) | נתוספו דיורים בחצר אם הבית פתוח לשתי חצרות | צריך להודיעם מפני שאולי אינם רוצים לערב עם אלו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L165) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L118) | כמה הוא שיעור העירוב בתחלתו בזמן שהם שמונה עשרה או פחות | שיעורו כגרוגרות לכל א' ואם הם יותר משמונ' עשרה אפילו הם אלף או יותר שיעורו מזון שתי סעודות שהם שמונ' עשרה גרוגרות שהם כששה ביצים וי"א שהם כשמונה ביצים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L166) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L119) | התמעט העירוב אחרי כניסת שבת ראשונה<br>נשאר כלשהו | כשר לשבתות נוספות |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L167) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L120) | פת העירוב התעפשה<br>נפסלה לאכילה | צריך לערב מחדש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L163) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L119) | מתקן עירוב ממין ראשון | אין צורך להודיע אף אם כלה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L164) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L120) | נתוספו דיורים בחצר<br>הבית פתוח לשתי חצרות | צריך להודיעם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L165) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L121) | עירוב בתחילתו<br>משתתפים≤18 | כגרוגרת לכל אחד |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L166) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L122) | התמעט העירוב אחרי כניסת שבת ראשונה<br>נשאר כלשהו | כשר לשבתות נוספות |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L167) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L123) | פת העירוב התעפשה<br>נפסלה לאכילה | צריך לערב מחדש |
 
 ## סימן 369
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L179) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L125) | שילם לנחתום<br>אמר ערב לי | קנה עירוב |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L179) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L128) | שילם לנחתום<br>אמר ערב לי | קנה עירוב |
 
 ## סימן 370
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L189) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L130) | דר בבית שער החצר | אינו אוסר על בני החצר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L190) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L131) | בעל הבי' שיש לו הרבה בתים בחצר והשאילן או השכירן לאחרים ויש לו בכל א' מהם דברים שאינם ניטלים בשב' מחמ' כבדן או מחמ' איסור שהם דברים שאסור לטלטלם אפי' לצורך מקומו אין הדרים בהם אוסרים עליו לפי שנעשו כולם כאורחים אצלו לפיכך גם הם | מותרים להוציא מבתיהם לחצר אע"פ שלא נתנו עירוב ואם אין הבתים שלו לא קנויות ולא שכירות אע"פ שיש לו בהם דברים שאסור לטלטלם אוסרים זה על זה: הגה ויש אומרים דכל זה כשאין דיורים בחצר אלא הם אבל כשיש דיורים אחרים ומוליכים ערובן אצלן צריכים כל אחד לערב (הר"ר יהונתן פרק כיצד משתתפין) אחד ששכר בית מן העכו"ם והשכיר אחד מן הבירה לחבירו אם מתחלה לא שכרה אדעתא דהכי הוה ליה כאלו כל הבירה שלו והשכיר אחד מן הבתים לחבירו אבל אם שכרה מתחלה אדעתא דהכי הוה ליה שני בתים ולא מהני אע"פ שיש לאחד מהם תפיסת יד בבית חבירו (מהרי"ק שורש מ"א) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L191) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L132) | חמש חבורות ששבתו בטרקלין וחלקוהו במחיצות אם עוברים כולם זה על זה שאין פתח לחצר אלא החיצון וכולם עוברים דרך עליו | אין צריכים ליתן בעירוב אלא שנים הפנימיים וכל האחרים חשובים כבית שער להם ואם היה לכל א' פתח פתוח לחצר: הגה או שאין עוברים זה על זה רק כל אחד יש לו פתח פתוח לבית שער שלפניהם והבית שער פתוח לחצר (ב"י) אם המחיצות מגיעות לתקרה בתוך ג"ט דהוי כל א' חדר בפני עצמו אפילו הן של יריעות אם בני החצר נותנים העירוב בא' משאר בתי החצר צריך כל אחת ואחת מחבורות שבטרקלין ליתן עירוב אבל אם נתנו העירוב בזה הטרקלין אין צריכין ליתן עירוב כלל שכולם דרים בבית זה ובית שמניחים בו העירוב אין צריך ליתן עירוב וכן אם אין דיורין אחרים בחצר אינם צריכים עירוב חלקוהו במחיצות שאין נוגעות לתקר' (אפי') אם בני החצר נותנים עירובן בא' משאר בתי החצר די בעירוב א' לכל החמש חבורות: הגה אם מקצתן עשו מחיצות ומקצתן לא עשו אותן שעשו הם מחולקים ואותם שלא עשו הם כמשותפין. (המגיד פרק ד') ואם היו דיורין בעליות ממש אפילו נתנו בני החצר העירוב בטרקלין צריכה כל חבורה וחבורה לתת עירוב אבל מי שיש לו מלמד או סופר בביתו וכן תלמידים הלומדים בפני הרב ודרים בביתו כל א' בחדרו אפילו יש לכל א' פתח פתוח לחצר ואוכל וישן בחדרו אינם אוסרים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L192) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L133) | אנשי חצר שהיו כולם אוכלים על שלחן אחד אע"פ שכל א' יש לו בית בפני עצמו אינם | צריכים עירוב מפני שהם כאנשי בית א' ואם הוצרכו לעשות עירוב עם אנשי חצר אחרת עירוב אחד (לכולן) ופת אחד בלבד מוליכין לאותו מקום שמערבין עמו ואם היה עירוב בא אצלם אינם צריכים לתת עירוב כדין בית שמניחים בו עירוב שכל אלו הבתים כבית אחת הם חשובים: הגה וכן אם הרבה בעלי בתים אוכלים בחדר אחד כל אחד על שלחנו אע"פ שכל א' ישן בחדר בפני עצמו עירוב א' לכולם הואיל ואין מחיצה מפסקת בין מקום אכילתן הוי כחמשה ששבתו בטרקלין וכו' ואע"פ שפורסין לפעמים וילון לפניהם לצניעות לא מיקרי מחיצה הואיל ולא הוי שם בקביעות (ר' ירוחם חט"ו) |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L193) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L134) | מי שאוכל במקום א' וישן במקום אחר מקום אכילתו הוא העיקר ושם הוא אוסר הילכך האחים שאוכלים בבית אביהם וישנים בבתיהם | אינם אוסרים ואם נותן להם פרס ואוכלים בבתיהם אוסרים והני מילי כשנותנים בני שאר החצר עירובן במקום אח' אבל אם היו בני שאר החצר נותנים העירוב בא' מבתים אלו או שאין עמהם דיורים בחצר אינם צריכים לערב |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L194) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L135) | מי שיש לו חמשה נשים וחמש' עבדים מקבלים ממנו פרס וכל א' אוכל בביתו וכן תלמיד המקבל פרס מרבו ואוכל בביתו | אינם אוסרים זה על זה אם אין עמהם דיורין בחצר או אם העירוב בא אצלם |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L195) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L136) | עשרה בתים זה לפנים מזה וכולם עוברים זה לזה ויוצאים דרך החיצון לחצר שנים הפנימיים לבד | צריכים ליתן בעירוב והשאר פטורים שחשובים כולם כבית שער |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L196) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L137) | המתארח בחצר אפי' נתארח בבית בפני עצמו אם לא נתארח דרך קבע אלא לשלשים יום או פחות אינו אוסר על בני החצר והוא והם | מותרים בין בביתו בין בביתם: הגה ואפילו אם האורחים רבים ובעל הבית א' ודוקא בדאיכא בעל הבית א' קבוע דאז האורחים בטלים לגביה אבל אורחים ביחד אוסרים זע"ז מיד [תה"ד סי' ע"ו מגמ' סוף דף ע'] ועיין לקמן ס"ס שצ"א: [ועכו"ם המתארח ע"ל סי' שפ"ד] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L189) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L133) | דר בבית שער החצר | אינו אוסר על בני החצר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L190) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L134) | בעל הבית השכיר בתי חצרו<br>בכל אחד חפצים שלו שאינם ניטלים כמבואר | הדיירים אינם אוסרים עליו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L191) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L135) | חמש חבורות ששבתו בטרקלין<br>וחלקוהו במחיצות<br>פתח יחיד דרך החיצון | רק שתי הפנימיות נותנות בעירוב |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L192) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L136) | אנשי חצר שהיו כולם אוכלים על שלחן אחד | נחשבים כחבורה אחת |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L193) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L137) | מי שאוכל במקום א'<br>וישן במקום אחר | מקום אכילתו הוא העיקר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L194) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L138) | מקבלי פרס כאמור<br>אוכלים בנפרד<br>אין דיורים נוספים | אינם אוסרים זה על זה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L195) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L139) | עשרה בתים זה לפנים מזה<br>יציאה דרך החיצון | רק שני הפנימיים נותנים בעירוב |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L196) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L140) | אורח דרך עראי<br>ימי אירוח≤30 | אינו אוסר בתנאי הסעיף |
 
 ## סימן 371
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L208) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L142) | א' מבני חצר שהניח ביתו והלך ושבת בחצר אחר' אפי' היתה סמוכה לחצרו אם הסיח מלבו ואין דעתו לחזור לביתו בשב' | הרי זה אינו אוסר עליהם במה דברים אמורים בישראל אבל בעכו"ם אפי' הלך לשבו' בעיר אחר' אוסר עליהם עד שישכרו ממנו מקומו אם היא קרוב מהלך יום א' שהרי אפשר שיבא בשב' אבל אם רחוק יותר אינו אוסר וי"א שגם עכו"ם אם הלך לשבו' בחצר אחר' אינו אוסר [וכן נראה עיקר] [ואם בא העכו"ם בשבת ע"ל סי' שפ"ג] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L209) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L143) | שבת בחצר אחרת<br>לא התכוון לחזור<br>נמלך וחזר בשבת | אינו אוסר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L210) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L144) | א' מן השוק שהי' לו בית בחצר ומת והניח רשותו לא' מבני החצר אם מת מבעוד יום | אין הזוכה אוסר שהעירוב שמערב על ביתו מתיר גם מה שירש ואם מת משחשיכה אוסר אע"פ שעירב הזוכה עמהם אינו מועיל למה שירש אח"כ בשב' |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L211) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L145) | א' מן החצר שמת בשב' אם עירב אפי' ירשו א' מבני השוק | אינו אוסר ואם לא עירב אם ירשו א' מן השוק כל זמן שאינו בא לדור עמהם אינו אוסר בא לדור בשב' בבית מורישו אוסר ואם יורשו א' מבני החצר אם עירב היורש והיה דר עם המוריש בבי' אינו אוסר אע"פ שלא עירב המוריש ואם לא היה דר עם המוריש אלא בבי' אחר שבחצר אוסר אע"פ שעירב היורש כיון שלא עירב המוריש ואם מבעוד יום מת ויורשו אחד מן השוק הרי זה אוסר והוא שבא היורש בבי' מורישו בשב' |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L212) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L146) | ישראל וגר שהיו דרים בחצר ומת הגר מבעוד יום והחזיק ישראל אחר בנכסיו אפי' לא החזיק עד שחשיכה אוסר עד שיבטל רשותו כשאר יורש מת משחשיכה | אין המחזיק אוסר שבהיתר הראשון עומד |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L213) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L147) | א' מבני חצר שהיה גוסס אף על פי שאינו | יכול לחיות בו ביום אוסר עד שיזכו לו בפת ויערבו עליו וכן קטן אוסר אע"פ שאינו יכול לאכול כזית אבל האורח אינו אוסר כמו שנתבאר בסי' ש"ע |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L208) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L145) | ישראל ששבת בחצר אחרת<br>הסיח דעתו מחזרה בשבת | אינו אוסר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L209) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L146) | שבת בחצר אחרת<br>לא התכוון לחזור<br>נמלך וחזר בשבת | אינו אוסר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L210) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L147) | בן השוק הוריש בית בחצר לבן החצר<br>מת מבעוד יום<br>היורש עירב | אינו אוסר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L211) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L148) | בן החצר מת בשבת<br>עירב | אינו אוסר אף ביורש מן השוק |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L212) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L149) | גר מת מבעוד יום<br>אחר החזיק בנכסיו בחצר המשותפת | אוסר עד ביטול רשות |
+| [5 (2)](../../ShulchanAruch/Books/OrachChayim/From361.lean#L212) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L150) | גר מת משחשכה<br>אחר החזיק בנכסיו | אין המחזיק אוסר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L213) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L151) | בן חצר גוסס<br>לא עירב | אוסר כל עוד חי |
 
 ## סימן 372
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L226) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L152) | גגין וחצירו' וקרפיפו' כולן רשות א' הם לכלים ששבתו בתוכה שמותר לטלטלם מזה לזה אפי' הם של בעלים הרב' ולא עירבו יחד | מותר לטלטל מחצר לחצר אחר' או לגג או לראש כותל שביניהם ומגג לגג אחר הסמוך לו אפי' גבוה ממנו הרבה ומהגג לקרפף שאינו יותר מסאתים או שהוקף לדירה אפי' הוא יותר מסאתים או למבוי שמתוקן בלחי או קורה אפי' לא עירבו בו ואע"פ שעירבו בני חצר לעצמן דשכיחי מאני דבתים בחצר מותר לטלטל כלים ששבתו בחצר זו לחצר אחר' ולא חיישינן שמא יטלטל גם כלים ששבתו בבית לחצר אחרת או לגג וקרפף |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L227) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L153) | קרפף מעל סאתיים<br>לא הוקף לדירה | כרמלית |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L228) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L154) | שתי חצרות שרוצים לערב יחד להתיר אף כלים ששבתו בבתים | אין צריכו' עירוב אחר אלא העירוב שעשו כבר יוליכנו א' מבני החצר בשביל כולם ויתננו בא' מבתי חצר שניה ואם ירצה יוליך שם אפי' פת משלו וכולם מותרים: הגה והוא שעירבו בני חצירו עמו תחלה [תשובת הרא"ש סי"ו] או שאין צריכים לערב כמו שנתבאר סימן ש"ע [ב"י] והוא שעירבו בני חצר השנייה לעצמה ואין בני חצר שניה צריכים פת אחר אלא העירוב שעשו כבר מתירן |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L229) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L155) | נושא הבדיקה — שתי חצרות יכולות לערב יחד אא"כ יהא פתח ביניהם או חלון שיש בו ד' על ד' טפחים ויהי' קצתו בתוך י"ט הנמוכים לארץ ואז אם רצו מערבין יחד ואם רצו מערבין כל א' לעצמו (ועיין לקמן סי' שפ"ו סעיף ב' ישראלים הדרים בב' וג' מקומות כיצד יערבו) | אין |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L230) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L156) | חלון שבין שני בתים אפילו הוא למעלה מעשרה אם רצו | מערבין יחד וה"ה לארובה שבין בית לעלייה שאפילו היא למעלה מי' אם רצו מערבין יחד ואפילו אין שם סולם לעלות בו: הגה ומכל מקום בעינן שיהא רחבו ארבעה על ארבעה (ב"י) ואם עשו סריגה לפני החלון בטל ליה מתורת חלון: (המגיד פ"ג) |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L231) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L157) | בית שבין שתי חצרו' והוא פתוח לשניהם ועירב עם שתיהם אבל החצרו' לא עירבו זה עם זה | אין לטלטל כלים ששבתו בבתים מחצר לחצר ע"י בית זה שביניהם היה בין שתי חצרו' כותל גבוה י"ט או שהיה קרקעה של א' מהחצרו' גבוה מחבירו ה' טפחים ועשה עליו מחיצה חמשה להשלימו לעשרה אין יכולים לערב יחד ואם היה הכותל גבוה לשניהם עשרה והיו בראשו פירו' בני שתי החצרו' יכולים להורידם לחצרו' וכן להעלו' עליו מפירו' ששבתו בחצירו' ולהורידם ממנו לחצר אחר' בין שהכותל רחב ד' או אינו רחב ד' אבל פירות ששבתו בבית אם הכותל רחב ד' אסור להעלות לו ולא להוריד ממנו ואם אינו רחב ד' מותר (ובלבד שלא יחליפו כדלעיל סי' שמ"ו ס"א) ואם היה הכותל גבוה לאחת מהחצרות עשרה ולשניה אינו גבוה עשרה כגון שקרקעו של א' גבוה משל חבירו מי שאינו גבוה לו עשרה מותר להשתמש בו אף בכלים ששבתו בבי' והשני אסור להשתמש בו אף בכלים ששבתו בחצר והוא שיהא הכותל רחב ד' אבל אם אינו רחב ד' מותר לשתיהן להשתמש בו אף מן הבתים אפילו עירבו כל אחת לעצמה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L232) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L158) | נפרץ הכותל עד עשר אמות | הרי הוא כפתח והוא שלא יהא נפרץ במילואו ואם נפרץ ביותר מעשר חשוב כחצר אחת וצריכים לערב יחד (וכל שכן אם אין ביניהם מחיצה גבוה י' דצריכין לערב יחד) (הר"ר יהונתן פרק חלון) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L233) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L159) | כותל שבין ב' חצרו' גבוה עשרה לשניהם והעמיד אצל הכותל סולם רחב ד' וכן כנגדו בחצר השני' אפי' | אין הסולמו' זה כנגד זה אם אין ביניהם שלשה חשיבי כפתח היו מופלגים זה מכנגד זה שלשה אם הכותל רחב ד' עדיין חשובים כפתח ואם אינו רחב ד' לא חשיבי כפתח באיזה סולם אמרו כשיש בו ארבע שליבו' אבל פחו' מכאן לא אא"כ זרועותיו ושליבותיו כבדות שאז כובדו קובעו ואם אין הכותל גבוה אלא עשרה וזוקף סולם גבוה שבעה ומשהו במשך ד' אצל הכותל מתירו בין להשתמש עליו בין לערב יחד כיון שלא נשאר שלשה עד ראש הכותל עקר חוליא מראש הכותל למעטו מגובה עשרה אם יש בה משך ארבע מהני בין לעשותו כפתח לערב יחד בין לענין שיכול להשתמש בכל הכותל ואם אין בו ארבע אינו חשוב כפתח לערב יחד וכן אינו מועיל להשתמש בכל הכותל שאינו משתמש אלא כנגד המקום שנתמעט |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L234) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L160) | אצטבה למיעוט הכותל<br>ארבעה לאורך וארבעה בבליטה | מועילה בתנאי הסעיף |
-| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L235) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L161) | מיעוט באמצעות ספל ארבעה על ארבעה<br>מחובר כנדרש<br>גובה שנותר בטפחים&lt;10 | מותר להשתמש כנגד המיעוט |
-| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L236) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L162) | אצטבה תחתונה ארבעה על ארבעה | מועיל לשימוש אך אינו פתח לעירוב |
-| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L237) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L163) | זיז ארבעה על ארבעה<br>סולם עליו | מועיל לשימוש בכותל בתנאי הסעיף |
-| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L238) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L164) | העמיד שני סולמות זה בצד זה ולא היה בשניהם משך ארבע' והרחיקם זה מזה כדי שיהא בשניהם ארבע' ומילא האויר שביניהם בקש | אינו מועיל לא להתירו להשתמש עליו ולא לערב יחד שמקום מעמד הרגלים הוא באמצע הסולם ואין ראוי לעלות בקש ואם העמיד הסולם באמצע והקש מן הצד מהני בין להתירו להשתמש עליו בין לערב יחד |
-| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L239) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L165) | נושא הבדיקה — הסולם רחב ארבע' וחקק אצלו בכותל להשלימו לארבע' די לו שיחוק בגובה עשרה ואם לא העמיד סולם כלל אלא חקק בכותל כמין שליבו' של סולם לעלות בו צריך שיחוק בכל גובה הכותל ומועיל בין להתיר תשמיש בין לערב יחד | אין |
-| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L240) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L166) | היה אילן בצד הכותל ועשהו סולם לכותל אם רצו | מערבין א' אבל אם עשה אשרה סולם לכותל אין מערבין א' מפני שאסור לעלות עליה מן התורה שהרי אסורה בהנאה והרא"ש ז"ל כתב בהיפך דאילן אינו מועיל ואשרה מועלת והוא שתהא יבשה |
-| [16](../../ShulchanAruch/Books/OrachChayim/From361.lean#L241) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L167) | חריץ שבין שתי חצירו' עמוק עשרה ורחב ארבעה | אין יכולין לערב יחד אפילו מלא תבן וקש כל זמן שלא בטלו ואם היה מלא עפר וצרורו' אפילו סתמא שלא בטלו צריכים לערב יחד (וע"ל סי' שנ"ח סעיף ב'): הגה י"א דאם מלאם בפרות סתמא בטלו לה דדרכן לעשותו שם אוצר (הגהות אשירי) |
-| [17](../../ShulchanAruch/Books/OrachChayim/From361.lean#L242) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L168) | נסר מגשר על חריץ<br>רוחב בטפחים≥4 | חשוב פתח |
-| [18](../../ShulchanAruch/Books/OrachChayim/From361.lean#L243) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L169) | אם החריץ עמוק לא' עשרה ולשני | אינו עמוק עשרה או שהוא שוה לשניהם דינו ככותל |
-| [19](../../ShulchanAruch/Books/OrachChayim/From361.lean#L244) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L170) | גדיש של תבן שבין שתי חצרו' אם הוא גבוה עשרה כל א' מערב לעצמו נתמעט בחול מי' | צריכים לערב ביחד ובעוד שלא נתמעט אסור לשום א' מהן ליתן מן התבן לתוך קופתו בשבת להאכילה לבהמתו ואפי' להעמיד' שם שתאכל אסורה אבל אם יוכל לעמוד בפניה כדי שלא יהא לה דרך לנטו' אלא לשם ולהרא"ש אפי' בחול אסור ליתן ממנו לקופתו וכן להעמיד הבהמ' בידים במה דברים אמורים בגדיש שבין ב' חצרו' אבל גדיש שבין שני בתים מותר להאכיל בהמתו ממנו בידים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L226) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L156) | כלים ששבתו בחצר<br>חצרות המותרות בטלטול | מותר להעביר מחצר לחצר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L227) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L157) | קרפף מעל סאתיים<br>לא הוקף לדירה | כרמלית |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L228) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L158) | שתי חצרות<br>עירבו יחד כדין | אין צורך בעירוב נוסף לכל חצר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L229) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L159) | שתי חצרות<br>אין פתח או חלון כשר ביניהן | אין מערבים יחד |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L230) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L160) | חלון כשיעור בין בתים<br>מעל עשרה טפחים | יכולים לערב יחד |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L231) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L161) | בית שבין שתי חצרו' והוא פתוח לשניהם<br>ועירב עם שתיהם<br>החצרות לא עירבו זו עם זו | אין מעבירים דרך הבית כלי בית מחצר לחצר |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L232) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L162) | פרצה בכותל<br>רוחב באמות≤10<br>לא נפרץ במלואו | נחשבת פתח |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L233) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L163) | סולמות כשיעור משני צדי הכותל<br>הפרש בטפחים&lt;3 | נחשבים פתח |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L234) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L164) | אצטבה למיעוט הכותל<br>ארבעה לאורך וארבעה בבליטה | מועילה בתנאי הסעיף |
+| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L235) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L165) | מיעוט באמצעות ספל ארבעה על ארבעה<br>מחובר כנדרש<br>גובה שנותר בטפחים&lt;10 | מותר להשתמש כנגד המיעוט |
+| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L236) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L166) | אצטבה תחתונה ארבעה על ארבעה | מועיל לשימוש אך אינו פתח לעירוב |
+| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L237) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L167) | זיז ארבעה על ארבעה<br>סולם עליו | מועיל לשימוש בכותל בתנאי הסעיף |
+| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L238) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L168) | שני סולמות צרים<br>השלמת הרוחב בקש ביניהם | אין מועילה לעירוב |
+| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L239) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L169) | סולם צר מארבעה<br>חקק להשלימו לארבעה | די בחקיקה לגובה עשרה |
+| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L240) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L170) | היה אילן בצד הכותל<br>ועשהו סולם לכותל | אם רצו מערבין א' |
+| [16](../../ShulchanAruch/Books/OrachChayim/From361.lean#L241) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L171) | חריץ בין חצרות<br>עומק בטפחים≥10<br>רוחב בטפחים≥4<br>אין מעבר מתיר | אין מערבים יחד |
+| [17](../../ShulchanAruch/Books/OrachChayim/From361.lean#L242) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L172) | נסר מגשר על חריץ<br>רוחב בטפחים≥4 | חשוב פתח |
+| [18](../../ShulchanAruch/Books/OrachChayim/From361.lean#L243) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L173) | החריץ עמוק לא' עשרה<br>ולשני אינו עמוק עשרה | דינו ככותל |
+| [19](../../ShulchanAruch/Books/OrachChayim/From361.lean#L244) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L174) | גדיש של תבן שבין שתי חצרו'<br>גובה בטפחים≥10 | כל חצר מערבת לעצמה |
 
 ## סימן 373
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L259) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L175) | גזוזטראות זו כנגד זו<br>נסר מקשר<br>רוחבו בטפחים≥4 | כפתח ומערבים יחד |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L259) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L179) | גזוזטראות זו כנגד זו<br>נסר מקשר<br>רוחבו בטפחים≥4 | כפתח ומערבים יחד |
 
 ## סימן 374
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L269) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L180) | ערבו דרך חלון או פתח שביניהם ונסתם בשבת | מותרים להשתמש דרך גובה הכותל וחוריו ואפי' אם עירב לשנה ונסתם הפתח בחול ונפתח בשבת (ואפילו סתמה במזיד) (אגור) חזר העירוב להתירו ולהרמב"ם אין מותר לטלטל אלא כל אחת לעצמה אבל מזו לזו לא |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L270) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L181) | שתי חצרות עירבו בנפרד<br>הכותל נפרץ בשבת | כל אחת מותרת בחצרה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L271) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L182) | חצר קטנה שנפרצ' קודם שבת במילוא' לגדול' ואין בפרצה יותר מי' אמו' גדול' | מותרת להוציא כלי' ששבתו בבית לחצרה אם עירבה לעצמה וקטנה אסור' להוציא כלים ששבתו בבית לחצירה אלא אם כן עירבו יחד והיינו כשנכנסין כותלי קטנה לגדולה וכשכתלי קטנה מופלגים ג"ט מכותלי אורך הגדולה דאם לא כן היתה קטנה ניתרת ע"י נראה מבחוץ ושוה מבפנים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L272) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L183) | גג קטן שנפרץ קודם שבת במילואו לגג גדול קטן | אסור להעלות עליו כלים ששבתו בבית וגדול מותר והוא שיהו מחיצות הבית ניכרות למי שעומד על הגג אבל אם אינם ניכרות כגון שהגג בולט עליהם הוי כרמלית אלא אם כן פתוח לו מהבית חלון ארבע על ארבע |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L269) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L184) | ערבו דרך חלון או פתח שביניהם<br>ונסתם בשבת | מותרים להשתמש דרך גובה הכותל |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L270) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L185) | שתי חצרות עירבו בנפרד<br>הכותל נפרץ בשבת | כל אחת מותרת בחצרה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L271) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L186) | חצר קטנה שנפרצ' קודם שבת במילוא' לגדול'<br>רוחב הפרצה באמות≤10<br>לא עירבו יחד | הגדולה מותרת והקטנה אסורה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L272) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L187) | גג קטן שנפרץ קודם שבת במילואו לגג גדול | הקטן אסור להעלאת כלי הבית |
 
 ## סימן 375
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L282) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L188) | מרפסת שהוא דרך לעליות הפתוחים לה ועומדת בחצר ועולים לה בסולם ובני העליות יורדים ממנה לחצר ועוברים לרשות הרבים | אינם אוסרים על בני החצר דסולם תורת פתח עליו והוי כשתי חצרות ופתח ביניהם שאם רצו מערבים יחד ואם רצו כל א' מערב לעצמו ובלבד שיערבו כל בני מרפסת לעצמן כדי שתהא רגל המותרת במקומה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L283) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L189) | אם לא עירבו יחד ויש בחצר תל או עמוד שהוא משותף בין שניהם אם אינם גבוהים י"ט הרי אלו נחשבי' בין החצר ובין המרפסת ושניהם | אסורים להוציא שם כלים שבבתים ואם הם גבוהים מקרקעית החצר י"ט (ובתוך עשרה למרפסת (טור) והם בתוך ד' טפחים למרפסת בני מרפסת מותרים לפי שתשמישו (להם) בנחת מלבני החצר ואם היו רחוקים מהמרפס' ד"ט או יותר אע"פ שגבוהים עשרה (מן החצר לתוך עשרה למרפסת) (טור) הרי אלו בכלל החצר והמרפס' לפי ששניהם אפשר להשתמש בהם על ידי זריקה לפיכך שניהם אסורים להוציא שם כלים ששבתו בבתים עד שיערבו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L284) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L190) | מצבה ארבעה טפחים לפני המרפסת | המרפסת אינה אוסרת על החצר |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L285) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L191) | זיזים היוצאים מהכתלים כל שהוא למטה מעשרה טפחים הרי זה נחשב מהחצר ובני החצר משתמשין בו וכל שהוא בתוך י"ט העליונים הסמוכים לעלייה אנשי עלייה משתמשין בו והנשאר בין י' התחתונים עד התחלת י' העליונים מן הזיזין היוצאים שניהם | אסורים בו ואין משתמשין בהם בכלים ששבתו בבתים אלא אם כן עירבו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L282) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L192) | מרפסת בסולם כמתואר<br>מעבר בני העליות בחצר | אינם אוסרים על בני החצר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L283) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L193) | לא עירבו<br>עמוד משותף<br>גובה בטפחים&lt;10 | שניהם אסורים להוציא אליו כלי בתים |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L284) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L194) | מצבה ארבעה טפחים לפני המרפסת | המרפסת אינה אוסרת על החצר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L285) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L195) | זיזי הכתלים<br>גובה בטפחים&lt;10 | נחשבים מהחצר |
 
 ## סימן 376
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L295) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L196) | בור שבין שתי חצרות ואין ביניהם פתח או חלון שיוכלו לערב או שיש ביניהם ולא עירבו | אין ממלאים ממנו בשבת אלא אם כן עשו מחיצה עשרה למעלה מן המים וצריך שיהיה טפח מן המחיצה יורד בתוך המים ואם הית' המחיצ' כולה בתוך המים צריך שיהי' טפח יוצא ממנה למעלה מן המים כדי שתהי' ניכרת רשות זה מרשות זה וכן אם עשו על פי הבור קורה רחבה ד"ט זה ממלא מצד הקורה וזה ממלא מצד האחר: הגה ודוקא אם בא למלאות בכלים של בית אבל בכלים של חצר לא בעינן שום תיקון דהא חצירות רשות אחת הן כדלעיל סי' שע"ב (הג"מ פט"ו) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L296) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L197) | באר שבאמצע השביל בין שני כותלי חצירות אע"פ שהיא מופלגת מכותל זה ד"ט ומכותל זה ד"ט שניהם ממלאים ממנה ואינם | צריכים זיזים על גבן שאין אדם אוסר על חבירו דרך אויר: הגה ודוקא כשאין חצרות פתוחות בשביל רק בחלונות (טור והמגיד פ"ג מה' עירובין) וי"א דאם אינן מופלגים ארבעה אוסרים אפילו בכה"ג (ב"י בשם רש"י) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L297) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L198) | שתי חצרות וביניהם ג' חורבות כל א' | מותר באותה שאצלו להשתמש בה דרך חלונות על ידי זריקה והאמצעי' מותרת לשניהם ואם היו שלשתן סמוכי' לבתים שהיתה האמצעי' כנגד השתים כשלשה ראשי קנקן כל א' מותר בחורבה שאצלו והשלישי' הקרובה לשתי החצירו' אסורה לשתיהן |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L298) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L199) | בית כיסא משותף לשני בתים<br>לא עירבו יחד | אסורים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L295) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L200) | בור שבין שתי חצרות<br>לא עירבו<br>אין מחיצה כנדרש | אין ממלאים בשבת |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L296) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L201) | באר בשביל בין חצרות כמתואר<br>אין פתחי חצר לשביל | שניהם ממלאים בלי זיזים |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L297) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L202) | שתי חצרות וביניהם ג' חורבות | כל חצר מותרת בחורבה הסמוכה לה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L298) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L203) | בית כיסא משותף לשני בתים<br>לא עירבו יחד | אסורים |
 
 ## סימן 377
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L311) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L204) | עליות זו כנגד זו<br>גומה לאחת<br>עירבו יחד | שתיהן רשאיות לשפוך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L311) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L208) | עליות זו כנגד זו<br>גומה לאחת<br>עירבו יחד | שתיהן רשאיות לשפוך |
 
 ## סימן 378
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L321) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L209) | שלש חצירו' פתוחות זו לזו ופתוחות לרשות הרבים ועירבה כל אחת מהחיצונות עם האמצעי' והחיצונו' לא עירבו יחד החיצונות | אסורות זו עם זו והאמצעי' מותרת עם כל אחת מהן והן מותרות עמה במה דברים אמורים כשנתנה אמצעי' עירובה בזו ועירובה בזו או שנתנו החיצונות עירובן באמצעי' בשני בתים אבל אם נתנו שתי החיצונו' עירובן באמצעי' בבית א' שלשתן מותרות זו עם זו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L322) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L210) | שתי חצרות זו לפנים מזו ופנימי' פתוחה לחיצונה והחיצונה למבוי ויש לפנימי' דריכת רגל על החיצונה אם עירבה פנימי' לעצמה ולא החיצונה או שעירבה כל אחת לעצמה ושכח א' מן החיצונה ולא עירב פנימי' | מותרת והחיצונה אסורה עירבה חיצונה ולא פנימית או שעירבה כל אחת לעצמה ושכח א' מהפנימי' ולא עירב שתיהן אסורות עירבה כל אחת לעצמה כל אחת מותרת בחצרה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L323) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L211) | עירבו ביחד ונתנו עירובן בחיצונה ושכח א' בין מן הפנימי' בין מן החיצונה ולא עירב שתיהן | אסורות עד שיבטל רשותו ואם נתנו עירובן בפנימי' ושכח א' מן הפנימי' ולא עירב שתיהן אסורות אבל אם שכח א' מן החיצונה ולא עירב פנימית מותרת |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L324) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L212) | יחיד בפנימית<br>יחיד בחיצונה | הפנימי אינו אוסר על החיצונה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L325) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L213) | שלשה חצרו' זו לפנים מזו ויחיד בכל אחת אע"פ שרבים דורסים בחיצונה | אינם אוסרים שכל אחת מותר' במקומה ואם היו שנים בפנימי' ולא עירבו הרי הם אוסרים על היחידים שבאמצעי' ושבחיצונה זה הכלל רגל האסור' במקומה אוסר' שלא במקומה ורגל המותרת אינה אוסר' שלא במקומה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L321) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L213) | שתי חיצוניות עירבו בנפרד עם האמצעית<br>לא עירבו זו עם זו | האמצעית מותרת עם כל אחת והחיצוניות אסורות זו עם זו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L322) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L214) | שתי חצרות זו לפנים מזו<br>עירבה הפנימית לבדה | פנימית מותרת וחיצונית אסורה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L323) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L215) | עירבו ביחד<br>ונתנו עירובן בחיצונה<br>אחד שכח לערב | שתיהן אסורות עד ביטול רשות |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L324) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L216) | יחיד בפנימית<br>יחיד בחיצונה | הפנימי אינו אוסר על החיצונה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L325) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L217) | שלשה חצרו' זו לפנים מזו<br>ויחיד בכל אחת | אין דריסת הרגל אוסרת |
 
 ## סימן 379
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L337) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L218) | שתי חצרות ושלושה בתים מקשרים<br>מבקשים לערב יחד | מניחים עירוב בבית האמצעי |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L338) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L219) | שתי חצרות נפרדות<br>כל אחת הניחה בבית השער של האחרת | לא קנו עירוב |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L337) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L222) | שתי חצרות ושלושה בתים מקשרים<br>מבקשים לערב יחד | מניחים עירוב בבית האמצעי |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L338) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L223) | שתי חצרות נפרדות<br>כל אחת הניחה בבית השער של האחרת | לא קנו עירוב |
 
 ## סימן 380
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L348) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L224) | א' מבני החצר ששכח ולא עירב עם האחרים אוסר עליהם מה תקנתם | יבטל להם רשותו שיאמר רשותי מבוטל' לכם או קנויה לכם ואין צריך לקנו' בקנין סודר ויכול לבטל אף משתחשך ואם דר עם ארבעה או חמשה צריך לבטל לכל א' וא' שיאמר רשותי מבוטלת לך ולך וי"א שדי שיאמר רשותי מבוטל' לכולכם אם ביטל רשותו סתם לא ביטל אלא רשותו שיש לו בחצר הלכך הם מותרים להוציא מבתיהם לחצר וגם הוא שהוא אורח בעלמא אבל אסורין להוציא מביתו לחצר וגם הוא וי"א שצריך לנעול ביתו כדי שלא יבא להוציא באיסור ולא יפתחנו אלא כשרוצה לצאת ולבא וינעלנו מיד אחר צאתו ובואו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L349) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L225) | ביטל גם רשות ביתו | מותרים להוציא לחצר גם מביתו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L350) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L226) | אם אינו רוצה לבטל להם רשותו אלא להשכירו | יש אומרים שמועיל כמו ביטול וי"א שאינו מועיל |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L351) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L227) | אם בני החצר שעירבו מבטלים רשותם לאחר שלא עירב הוא מותר להוציא מביתו לחצר ולא מבתיהם (אם לא שבטלו בפירוש גם רשות ביתם) (ב"י) והם | אסורים אף מביתו לחצר ולא אמרינן שיהיו כאורחים שאין רבים נעשו אורחים אצל יחיד וה"ה אם היו שנים לבד וביטל א' מהם לחבירו המבטל אסור אף בשל חבירו וחבירו מותר אף בשל עצמו וכן רבים שלא עירבו שנתנו רשותם לרבים שעירבו לפי שהיחיד נעשה אורח אצל הרבים ורבים אינם נעשים אורחים אפי' אצל הרבים ולא היחיד אצל היחיד שכחו שנים ולא עירבו יכולים לבטל רשותם שיבטל כ"א מהם רשותו לכל בני החצר בין אם מבטלים לרבים שעירבו ובלבד שכל אחד מהם יבטל לכל א' בין אם מבטלים לא' שלא עירב אבל אין מבטלין לשנים שלא עירבו בין אם מבטלים רבים ועירבו בין אם הוא יחיד שלא עירב שהרי אף לאחר שיבטלו להם הם שנים וא' אוסר על חבירו ואפילו אמר לא' אני מבטל לך על מנת שתחזור ותבטל לחבירך אינו מועיל |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L348) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L228) | א' מבני החצר ששכח ולא עירב<br>עם האחרים | אוסר עד שיבטל רשותו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L349) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L229) | ביטל גם רשות ביתו | מותרים להוציא לחצר גם מביתו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L350) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L230) | אינו רוצה לבטל להם רשותו<br>רוצה להשכיר<br>דעה ראשונה | מועיל כביטול |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L351) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L231) | בני החצר שעירבו<br>ביטלו למי שלא עירב | מותר לו להוציא מביתו לחצר |
 
 ## סימן 381
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L361) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L232) | המבטל רשותו והוציא אח"כ מביתו לחצר בשוגג אינו אוסר במזיד אוסר שהרי | חוזר מביטולו שביטל ואם החזיקו בו כבר שהוציאו מבתיהם לחצר או שהכניסו מחצר לבתיהם אינו יכול לחזור מביטולו ולרש"י אין חזקה מועלת אלא אם כן החזיקו משחשיכה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L362) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L233) | יש ביטול רשות מחצר לחצר לא שנא שתי חצירו' ופתח ביניהן ועירבה כל אחת לעצמה ולא עירבו יחד יכול כל א' לבטל רשותו לחברת' להיות' מותר' להשתמש בה ולא היא לא שנא שתי חצירו' זו לפנים מזו ולא עירבו אלא החיצונה לבדה שפנימי' אוסרה על החיצונה יכולה לבטל לה רשות' שלא תשתמש ולא תעבור עליה אלא בשעה שצריכה לצאת ותהיה החיצונה מותר' או אם עירבו יחד ונתנו עירובן בחיצונה ושכח א' מהפנימי' ולא עירב יכול לבטל רשותו דהיינו שיבטל רשותו לכל א' מבני הפנימי' וגם לכל א' מבני החיצונה ויהיה הוא לבדו | אסור וכולם מותרים |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L363) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L234) | יש ביטול רשות בחורבה שאם היו שני בתים וחורב' ביניהם שהיא של שניהם ושכחו ולא עירבו יכול אחד לבטל רשותו לחבירו ולהיותו | מותר בו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L364) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L235) | יש ביטול רשות מבית לבית שאם היו שני בתים ופתח ביניהם ולא עירבו א' מבטל רשות לחבירו ואפי' המבטל | מותר להוציא מביתו לבי' חבירו אבל אינו יכול להוציא מבי' חבירו לביתו שאז היה חוזר ומחזיק ברשו' שביטל וכן אם יש לו חדר פתוח לביתו וביטל רשו' ביתו אסור להוציא מהחדר לביתו: הגה וי"א דאין לבטל מבית לבית אלא אם כן ישאיר לעצמו חדר אחד שלא ביטל ואז מותר להכניס אפילו מבית חבירו לביתו וטוב להחמיר לכתחילה (ב"י בשם רבינו ירוחם ור"ת והגהות מיימוני פ"ב מהלכות עירובין) |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L365) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L236) | שני בתים בשני צדי רה"ר והקיפום עכו"ם מחיצה בשבת בענין שיש ביניהם כמו חצר ששני בתים פתוחים לו והרי הם אוסרים זה על זה | אינם יכולים לבטל א' לחבירו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L366) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L237) | מוריש לא עירב ומת בשבת<br>היורש בא לדור ואוסר | היורש יכול לבטל רשות |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L367) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L238) | ביטלו רשות תחילה | אפשר לחזור ולבטל בכיוון השני |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L361) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L236) | המבטל רשותו<br>הוציא בשוגג | אינו אוסר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L362) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L237) | שתי חצרות עם פתח ביניהן בתנאי הסעיף | יש ביטול רשות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L363) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L238) | שני בתים משני צדי חורבה משותפת | יש ביטול רשות בחורבה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L364) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L239) | שני בתים<br>פתח ביניהם<br>לא עירבו | יש ביטול רשות מבית לבית |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L365) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L240) | שני בתים בשני צדי רה"ר<br>והקיפום עכו"ם מחיצה בשבת בענין<br>נאסרו זה על זה | אין יכולים לבטל זה לזה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L366) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L241) | מוריש לא עירב ומת בשבת<br>היורש בא לדור ואוסר | היורש יכול לבטל רשות |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L367) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L242) | ביטלו רשות תחילה | אפשר לחזור ולבטל בכיוון השני |
 
 ## סימן 382
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L377) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L243) | הדר עם העכו"ם בחצר | אינו אוסר עליו עד שיהיו שני ישראלים דרים בשני בתים ואוסרים זה על זה אז העכו"ם אוסר עליהם ואינו מועיל שיבטל העכו"ם רשותו אלא צריך שישכירו ממנו: הגה ישראל שהשכיר או השאיל ביתו לעכו"ם אינו אוסר עליו דלא השכיר או השאיל לו ביתו כדי שיאסור עליו (המגיד פרק ב') אבל אם הבית של עכו"ם ושכרו ישראל ממנו ועכו"ם דר בבית עמו אין שכירות הבית מועיל לענין שכירות העירוב (א"ז) ישראל שהשאיל או השכיר בית לחבירו (במקום שדרים עכו"ם) אע"פ שיש לו תפיסה בבית לא מהני וצריכים לשכור מעכו"ם (ב"י בשם מצאתי כתוב) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L378) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L244) | אם בטלו הישראלים רשותם לאחד מהם כדי שיחשב כיחידי אצל העכו"ם | אינו מועיל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L379) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L245) | אם אין לעכו"ם דריסת רגל על הישראלים | אינו אוסר כגון שני חצירות הפתוחו' זו לזו ואין להם דריסת רגל זה על זה ובחצר א' דר עכ"ם ובחצר א' דרים ב' ישראלים או יותר מכניסין ומוציאין מחצר זו לחצר זו בשבת דרך חלון שביניהם ואין צריך לשכור מהעכו"ם |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L380) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L246) | שכר רשות מנכרי סתם | אין צורך בכתב |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L381) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L247) | שכר רשות בפחות מפרוטה | מועיל |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L382) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L248) | כל זמן שאין העכו"ם | חוזר בו מועיל השכירו' ואפילו לזמן מרובה (ואינו יכול לחזור משכירתו עד שיחזור הדמים) (ב"י בשם רש"י פרק הדר) |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L383) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L249) | אם שכרו מהעכו"ם לזמן ידוע לכשיכלה הזמן | צריך לחזור ולשכור שנית וצריך לחזור ולערב דאין עירוב ראשון חוזר וניעור |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L384) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L250) | שכירות לזמן ידוע<br>השכיר לאחר בתוך הזמן | די בראשונה |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L385) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L251) | חמישה דרים בחצר | אחד שוכר עבור כולם |
-| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L386) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L252) | אם שכרו ממנו בעל כרחו | אינו מועיל אף ע"פ שהיה רגיל להשכיר מקודם |
-| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L387) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L253) | שכירות מאשתו<br>הוא מוחה | מועילה |
-| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L388) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L254) | אם אינו רוצה להשכיר יתקרב לו א' מבני החצר עד שישאיל לו רשותו שיהא לו רשות להניח בו שום דבר דהוי ליה כשכירו ולקיטו ומשכיר שלא מדעת העכו"ם ויש | אומרים שאינו צריך להשכיר אלא נותן עירובו ודיו |
-| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L389) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L255) | מקום מיוחד לשואל<br>אינו שלוחו בכל הבית | אינו מועיל |
-| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L390) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L256) | שכרו משכירו ולקיטו לזמן אע"פ שסילקו תוך הזמן מהיות שכירו ולקיטו | מותרים עד תום הזמן אבל אם שכרו ממנו סתם כיון שסילקו נתבטל השכירו': הגה וה"ה אם שכרו מגזבר המלך ונסתלק לגמרי מן המלך אבל אם לא סלקו רק מן הגזברות ועדיין אוכל פרס המלך עדיין מיקרי שכירו ולקיטו ויוכל לשכור ממנו ולכן גם שכירות הראשון עדיין קיים (ב"י בשם תשובת רשב"א) |
-| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L391) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L257) | אם ישראל ועכו"ם דרים בבית א' | צריך לשכור מהעכו"ם ולערב עם הישראל: הגה אם יש לכל א' דירה בפני עצמו וה"ה שני (עכו"ם) הדרים בכה"ג בבית אחד צריך לשכור (משניהם) (ב"י בשם הג"א) |
-| [16](../../ShulchanAruch/Books/OrachChayim/From361.lean#L392) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L258) | אם יש לעכו"ם ה' שכירים או לקיטים ישראלים דרים בביתו | אין דירתם חשובה דירה שיאסרו זה על זה (דשכירות של עכו"ם אין אוסר אם שכרו מבעל הבית) (ב"י) |
-| [17](../../ShulchanAruch/Books/OrachChayim/From361.lean#L393) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L259) | נכרי בפנימית ושני ישראלים בחיצונה | אוסר |
-| [18](../../ShulchanAruch/Books/OrachChayim/From361.lean#L394) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L260) | עכו"ם שהשכיר ביתו לחבירו עכו"ם אם נשאר לו שום תפיסה בבי' שיש לו רשות להניח שם שום כלים | יכולים לשכור ממנו ואם לא נשאר לו שום תפיס' אם יכול המשכיר לסלק השוכר תוך זמנו יכולים לשכור ממנו ואם לאו אינו מועיל אלא אם כן ישכרו מהשוכר: הגה וה"ה איש א' שיש לו תפיסה בבית יכולין לשכור ממנו דלא גרע משכירו ולקיטו (ב"י בשם ריב"ש סי' תנ"ז) |
-| [19](../../ShulchanAruch/Books/OrachChayim/From361.lean#L395) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L261) | חצר שישראל ועכו"ם דרים בה ובית א' של ישראל אצל ביתו של זה ואינו פתוח לחצר וחלונו' ביניהם | אינו יכול לערב עמו דרך החלון שביניהם כדי להוציא כליו דרך בית שכנו הפתוח לחצר אבל אם פתח פתוח ביניהם מותר ויש מי שאומר דאף אם פתח פתוח ביניהם אסור |
-| [20](../../ShulchanAruch/Books/OrachChayim/From361.lean#L396) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L262) | חצר שישראל ועכו"ם שרוים בה והיו חלונות פתוחות מבית ישראל זה לבית ישראל זה ועשו עירוב דרך חלונות אף ע"פ שהם | מותרים להוציא מבית לבית דרך חלונות הרי הם אסורים להוציא מבית לבית דרך פתחים מפני העכו"ם עד שישכיר: הגה ספינה שיש בה ישראלים רבים ויש להם בתים מיוחדים צריכים לערב ולשכור רשות מן עכו"ם בעל הספינה או להבליעו בשכר הספינה (ב"י בשם שבולי לקט) וע"ל סי' שס"ו ס"ב |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L377) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L247) | ישראל יחיד בחצר עם נכרי | הנכרי אינו אוסר עליו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L378) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L248) | בטלו הישראלים רשותם לאחד מהם<br>כדי להיחשב יחיד אצל הנכרי | אין הביטול מועיל |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L379) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L249) | אין לעכו"ם דריסת רגל על הישראלים | אינו אוסר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L380) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L250) | שכר רשות מנכרי סתם | אין צורך בכתב |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L381) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L251) | שכר רשות בפחות מפרוטה | מועיל |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L382) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L252) | כל זמן שאין העכו"ם חוזר בו | מועיל השכירו' ואפילו לזמן מרובה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L383) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L253) | שכרו מהעכו"ם לזמן ידוע<br>תם הזמן | צריך לשכור שנית |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L384) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L254) | שכירות לזמן ידוע<br>השכיר לאחר בתוך הזמן | די בראשונה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L385) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L255) | חמישה דרים בחצר | אחד שוכר עבור כולם |
+| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L386) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L256) | שכרו ממנו בעל כרחו | אינו מועיל |
+| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L387) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L257) | שכירות מאשתו<br>הוא מוחה | מועילה |
+| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L388) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L258) | אינו רוצה להשכיר | ניתן לבקש שאילת מקום להנחת חפץ כמפורט |
+| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L389) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L259) | מקום מיוחד לשואל<br>אינו שלוחו בכל הבית | אינו מועיל |
+| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L390) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L260) | שכרו משכירו ולקיטו לזמן<br>השכיר סולק בתוך הזמן | מותרים עד תום השכירות |
+| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L391) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L261) | ישראל ועכו"ם דרים בבית א'<br>במקום הצורך בשכירות | צריך לשכור מהעכו"ם ולערב עם הישראל |
+| [16](../../ShulchanAruch/Books/OrachChayim/From361.lean#L392) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L262) | שכירים ישראלים דרים בבית נכרי כמתואר | אין דירתם נחשבת עצמאית |
+| [17](../../ShulchanAruch/Books/OrachChayim/From361.lean#L393) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L263) | נכרי בפנימית ושני ישראלים בחיצונה | אוסר |
+| [18](../../ShulchanAruch/Books/OrachChayim/From361.lean#L394) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L264) | עכו"ם שהשכיר ביתו לחבירו עכו"ם<br>נותרה למשכיר תפיסת יד | שוכרים ממנו |
+| [19](../../ShulchanAruch/Books/OrachChayim/From361.lean#L395) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L265) | בית ישראל סמוך בלי פתח לחצר המשותפת עם נכרי<br>חלון בלבד | אין מערבים להוציא לחצר דרכו |
+| [20](../../ShulchanAruch/Books/OrachChayim/From361.lean#L396) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L266) | חצר משותפת עם נכרי<br>עירוב דרך חלונות בלבד<br>בלי שכירות | אין להוציא דרך הפתחים |
 
 ## סימן 383
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L409) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L267) | שני ישראלים ועכו״ם<br>העכו״ם נעדר בתנאי הסעיף | אינו אוסר |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L409) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L271) | שני ישראלים ועכו״ם<br>העכו״ם נעדר בתנאי הסעיף | אינו אוסר |
 
 ## סימן 384
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L421) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L272) | עכו"ם הנכנס לשם אכסנאות אם נכנס שלא ברשות | אינו אוסר לעולם ואם נכנס ברשות אם הוא רגיל לבא אוסר מיד ואם אינו רגיל אינו אוסר עד לאחר שלשים יום |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L422) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L273) | חיל המלך התארח<br>נותרו לבעלים כלי מוקצה במקום | אינם אוסרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L421) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L276) | עכו"ם הנכנס לשם אכסנאות<br>נכנס שלא ברשות | אינו אוסר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L422) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L277) | חיל המלך התארח<br>נותרו לבעלים כלי מוקצה במקום | אינם אוסרים |
 
 ## סימן 385
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L432) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L278) | צדוקי | הרי הוא כישראל ומבטל רשות אבל עירוב אינו מועיל כיון שאינו מודה בעירוב |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L433) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L279) | כותי בדין העירוב המתואר | נדרשת שכירות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L434) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L280) | ישראל מומר לעבודת אלילים או לחלל שבתות בפרהסיא אפילו | אינו מחללו אלא באיסור דרבנן הרי הוא כעכו"ם ואם אינו מחלל אלא בצינע' אפילו מחללו באיסור דאוריית' הרי הוא כישראל ומבטל רשות |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L435) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L281) | המקרה שבסעיף<br>אין פתח אחר | אוסר בשבתות הבאות |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L432) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L282) | צדוקי לפי הסעיף | יכול לבטל רשות אך עירוב אינו מועיל |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L433) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L283) | כותי בדין העירוב המתואר | נדרשת שכירות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L434) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L284) | מחלל שבת בפרהסיה כמתואר | דינו כנכרי לעניין עירוב |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L435) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L285) | המקרה שבסעיף<br>אין פתח אחר | אוסר בשבתות הבאות |
 
 ## סימן 386
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L445) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L286) | אסרו חכמים לטלטל מן החצירו' למבוי והתירוהו ע"י שיתוף שגובין פת או דבר אחר ממיני מאכל מכל חצר וחצר ונותנים אותו בא' מן החצירו' ואנו רואים כאלו פתוח כל המבוי לאותו חצר ומפני שאינו אלא לשתף החצירו' | יכולים ליתנו באויר החצר או בבית שאין לו ארבע על ארבע וא"צ ליתנו בבית רק שיהי' במקום המשתמר הילכך אין נותנין אותו באויר המבוי (וע"ל סי' שס"ו) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L446) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L287) | ישראלים שדרים בג' מקומו' חלוקים ודלתות כל א' מהמקומו' נעולים בלילה והשמש גובה קמח מכולם אינו מועיל להם להשתתף ששיתוף מבוי | צריך שיהי' מונח בחצר שבמבוי ואלו שנבדלים זה מזה ורחוקים אין שיתופן א' ואין מבואיהן כא': הגה ואם עירבו במקום אחד אין האחרים שלא עירבו אוסרים עליהם הואיל ואין להם דריסת הרגל זה על זה כי אין כל העיר חשובה כמבוי אחד אע"פ שיושבין בהיקף חומה אחת (ב"י סי' שצ"ב בשם חזה התנופה) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L447) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L288) | ככל משפטי עירובי חצירו' ושיעורו ושאשתו מערבת בשבילו ושמערבין שלא לדעתו אם אין הבית פתוח אלא לחצר א' ושקטן | יכול לגבותו ושיכול א' לזכות לכולם (ושאם היו שותפין א"צ לערב) כך דיני שיתוף: הגה ואפי' היה משותף עם שכיניו בסחורה לזה ביין ולזה בשמן אין צריך להשתתף והוא שיהיה בכלי אחד: (טור סי' שס"ו) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L448) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L289) | כמה מיני מאכל<br>יחד מזון שתי סעודות | מצטרפים לשיתוף |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L449) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L290) | בכל מיני מאכל | משתתפין חוץ מגודגדניו' שהוקשו לזרע ותבלין ופולין יבשים ולא בעלי בצלים שלא גדלו אורך הזרת ולא בכמהין ופטריות ולא בכפניו' ולא בעדשים ולא בחטים ושעורים ולא בירק שהוא בשיל ולא בשיל ולא במים לבדם ולא במלח לבדו אבל אם עירבם יחד משתתפין בהם וי"א דדוקא כשנתן לתוכן שמן וי"א שמערבין בתבלין |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L450) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L291) | כל דבר שרגילים ללפת בו את הפת | שיעורו ללפת בו פת הנאכל לשני סעודו' וכל שאין מלפתין בו הפת שיעורו כדי לאכול ממנו ב' סעודו' ובשר חי לא הוי ליפתן וצריך כדי שיאכל ממנו ב' סעודו' אבל צלי הוי ליפתן ושיעורו ללפת בו ב' סעודו' חומץ הוי ליפתן וכן יין מבושל אבל יין חי לא הוי ליפתן ושיעורו שני רביעיו' וכן שיעור שאר משקים |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L451) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L292) | שתי ביצים חיות | מצטרפות לשיעור שיתוף |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L452) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L293) | משתתפין אפי' באוכל שאינו | ראוי לו אם ראוי לשום אדם כגון לנזיר ביין ולישראל בתרומה וכן (הנודר) מאוכל או נשבע שלא יאכלנו משתתף בו ויש אומרים דהיינו דוקא כשנדר או נשבע שלא יאכלנו אבל אם נדר או נשבע שלא יהנה ממנו אין משתתפין לו בה (ואם אמר קונם הנאתו או אכילתו עלי לכ"ע אין משתתף בה) (טור) |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L453) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L294) | אמר על ככר היום חול ולמחר קודש או קונם | משתתפין לו בה שבין השמשו' עדיין לא נתקדש' ודאי וראוי היתה מבעוד יום אבל אם אמר היום קונם ולמחר חול אין משתתפין לו בה שאינה ראויה עד שתחשך חצר הפתוח לשני מבואו' ושיתף עם כל א' מהם מותר עם כל א' מהם לטלטל ממנו לחצר ומהחצר לתוכו ואסור לטלטל כלים ששבתו במבוי זה למבוי האחר דרך החצר ואם לא שיתף עם שום א' מהם אם הוא רגיל עם שניהם לצאת ולבא בחול דרך עליהם אוסר על שניהם ואם הוא רגיל עם הא' ועם השני אינו רגיל אותו שרגיל אוסר שאינו רגיל אינו אוסר ואם שיתף עם אותו שאינו רגיל הותר הרגיל לעצמו אם שיתפו ביניהם וכן אם היה רגיל עם שניהם ושיתף עם א' מהם מותר השני שהרי סילק עצמו ממנו ואם המבוי שרגיל בו שיתפו ביניהם ואותו שאינו רגיל לא שיתפו והוא לא שיתף לא עם זה ולא עם זה דוחים אותו אצל שאינו רגיל ויסתלק מאותו שרגיל כדי שיהא מותר כיון שהוא אינו מפסיד בדבר שהרי לא שיתף עמהם ויש ריוח לאחרים שע"י זה יהיו מותרים כופין אותו על מדת סדום |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L445) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L290) | העברה מחצרות למבוי<br>אין שיתוף או היתר חלופי | אסורה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L446) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L291) | ישראלים שדרים בג' מקומו' חלוקים<br>דלתות נעולות בלילה<br>גבייה משותפת | אין השיתוף מועיל לכולם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L447) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L292) | שיתוף מבואות | שיעורו כעירוב חצרות |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L448) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L293) | כמה מיני מאכל<br>יחד מזון שתי סעודות | מצטרפים לשיתוף |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L449) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L294) | פולים יבשים | אין משתתפים בהם |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L450) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L295) | כל דבר שרגילים ללפת בו את הפת | שיעורו ללפת פת לשתי סעודות |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L451) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L296) | שתי ביצים חיות | מצטרפות לשיעור שיתוף |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L452) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L297) | נזיר<br>יין הראוי לאחרים | יכול להשתתף בו |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L453) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L298) | אמר על ככר היום חול<br>למחר קודש | משתתפים בכיכר |
 
 ## סימן 387
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L465) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L299) | שיתוף בפת<br>דעה ראשונה | אין צורך בעירוב חצרות נוסף |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L465) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L303) | שיתוף בפת<br>דעה ראשונה | אין צורך בעירוב חצרות נוסף |
 
 ## סימן 388
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L477) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L304) | אין עירוב ואין שיתוף<br>כלים ששבתו במבוי | מותר לטלטלם במבוי |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L477) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L308) | אין עירוב ואין שיתוף<br>כלים ששבתו במבוי | מותר לטלטלם במבוי |
 
 ## סימן 389
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L487) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L309) | חלון אחורי בשיעור הנדרש<br>בקעה מעל סאתיים<br>שאר תנאי הסעיף | אינו אוסר במבוי |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L487) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L313) | חלון אחורי בשיעור הנדרש<br>בקעה מעל סאתיים<br>שאר תנאי הסעיף | אינו אוסר במבוי |
 
 ## סימן 390
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L497) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L314) | מבוי שצדו א' עכו"ם וצדו א' ישראל ובית של ישראל אחר אצלו פתוח לר"ה ולא למבוי וחלון בינו לבין ישראל הדר במבוי | אינו יכול לערב דרך החלון שביניהם להוציא כליו למבוי דרך בית ישראל שכנו הפתוח למבוי אבל אם פתח ביניהם מותר ויש מי שאוסר אף בפתח פתוח ביניהם |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L498) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L315) | עירבו דרך חלונות במקרה שבסעיף<br>טרם שכרו | אסור להשתמש במבוי דרך הפתחים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L497) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L318) | בית ישראל אחר פתוח רק לרשות הרבים<br>חלון לשכנו במבוי עם נכרי | אין לערב דרך החלון לצורך הוצאה למבוי |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L498) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L319) | עירבו דרך חלונות במקרה שבסעיף<br>טרם שכרו | אסור להשתמש במבוי דרך הפתחים |
 
 ## סימן 391
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L508) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L320) | חצר שכחה להשתתף במבוי | חל דין ביטול כבחצר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L509) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L321) | אורחים בחצר אחרת בעיר המוקפת המתוארת | אינם אוסרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L508) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L324) | חצר שכחה להשתתף במבוי | חל דין ביטול כבחצר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L509) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L325) | אורחים בחצר אחרת בעיר המוקפת המתוארת | אינם אוסרים |
 
 ## סימן 392
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L521) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L326) | עיר שהיתה קניין יחיד ונעשתה של רבים | אפשר שיתוף אחד |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L522) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L327) | עיר של רבים שיש לו פתח א' וסולם במקום אחר | מערבין את כולה ואינה צריכ' שיור שאין הסולם שבחומה חשוב כפתח ואפילו העמיד הרבה סולמות זה בצד זה עד רוחב עשרה לא חשיב כפתח ואם יש לה שני פתחים ויש אשפה לפני אחד מהם כאילו אין שם אלא פתח א' |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L523) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L328) | הבתים שמניחים אותם שיור אע"פ שאינם פתוחים לעיר אלא אחוריהם לעיר ופניהם לחוץ ואפילו הוא (רק בית אחד אפי') בית הבקר או בית התבן שאינם | צריכים לערב עושים אותם שיור ומערבין את השאר |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L524) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L329) | עיר שנשתתפו כל יושביה חוץ במבוי א' | הרי זה אוסר על כולם ואם בנו מצבה על פתח המבוי אינו אוסר עליהם לפיכך עיר שהיתה קנין יחיד אפילו נעשי' של רבים אין מערבין אותה לחצאין אלא או כולה או מבוי ומבוי ובונה כל מבוי ומבוי מצבה על פתחו אם רצה לחלוק רשותו מהם כדי שלא יאסור על שאר המבואו' |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L525) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L330) | אין מחיצות כשרות לעיר כולה | אפשר להכשיר ולערב חציה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L526) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L331) | דין עיר שאין מערבים לחצאים | לחי וקורה לבדם אינם מחלקים |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L527) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L332) | עיר של רבים שנתמעטה<br>דיורים=50 | אין צורך בשיור |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L528) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L333) | זיכה בשיתוף לכל העיר<br>עירוב אחד | אין צריך להודיע |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L521) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L330) | עיר שהיתה קניין יחיד ונעשתה של רבים | אפשר שיתוף אחד |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L522) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L331) | עיר של רבים<br>פתח אחד וסולם | מערבים את כולה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L523) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L332) | בתי שיור<br>פניהם לחוץ | נחשבים שיור |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L524) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L333) | עיר שנשתתפו כל יושביה<br>מבוי אחד נותר בחוץ ללא הפרדה | אוסר על כולם |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L525) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L334) | אין מחיצות כשרות לעיר כולה | אפשר להכשיר ולערב חציה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L526) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L335) | דין עיר שאין מערבים לחצאים | לחי וקורה לבדם אינם מחלקים |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L527) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L336) | עיר של רבים שנתמעטה<br>דיורים=50 | אין צורך בשיור |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L528) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L337) | זיכה בשיתוף לכל העיר<br>עירוב אחד | אין צריך להודיע |
 
 ## סימן 393
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L540) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L338) | נושא הבדיקה — מערבין עירובי חצירו' ושיתופי מבואו' בי"ט שחל להיות בע"ש ואם שכח ולא עירב מערב יום טוב וחלו שני ימים טובים ביום החמישי ויום ששי יערב בי"ט על תנאי שיאמר אם היום חול יהא זה עירוב ואם היום קודש אין בדברי כלום ולמחר יאמר אם היום קודש הרי עירבתי מאתמול ואם היום חול יהא זה עירוב והני מילי בשני י"ט של גליות אבל בשני ימים טובים של ר"ה לא דכיומא אריכתא דמי (ועיין לקמן סי' תקכ"ח) | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L541) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L339) | בין השמשות<br>לא קיבל תוספת שבת | מערבים עירוב חצרות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L542) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L340) | שני העירובים המתוארים<br>דעה ראשונה | שניהם קנו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L540) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L342) | יום טוב בערב שבת | אין מערבים בו עירובי חצרות לכתחילה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L541) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L343) | בין השמשות<br>לא קיבל תוספת שבת | מערבים עירוב חצרות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L542) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L344) | שני העירובים המתוארים<br>דעה ראשונה | שניהם קנו |
 
 ## סימן 394
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L554) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L345) | ספק עירוב כגון ספק אם היה קיים בין השמשו' אם לאו | מותר והוא שיהיה לו חזקת כשרו' כגון שהניחו שם ואירע בו ספק אבל אם לא היה לו חזקת כשרו' כגון ספק אם הונח שם אם לאו לא |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L555) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L346) | אין אפשרות ליטול העירוב בין השמשות כדין | חסר תנאי נגישות העירוב |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L556) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L347) | אבד המפתח לפני חשיכה<br>הוצאה מחייבת מלאכה גמורה | אינו עירוב |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L554) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L349) | ספק קיום עירוב בין השמשות<br>חזקת כשרות | מותר |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From361.lean#L554) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L350) | ספק אם הונח כלל | אין מתירים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L555) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L351) | אין אפשרות ליטול העירוב בין השמשות כדין | חסר תנאי נגישות העירוב |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L556) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L352) | אבד המפתח לפני חשיכה<br>הוצאה מחייבת מלאכה גמורה | אינו עירוב |
 
 ## סימן 395
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L568) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L352) | שיתוף מבואות | מברך על מצוות עירוב |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L568) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L357) | שיתוף מבואות | מברך על מצוות עירוב |
 
 ## סימן 396
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L578) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L357) | יצא מחוץ לתחום | יש לו ארבע אמות |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L579) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L358) | בכל מקום שקדש היום עליו אם הוא מוקף לדירה אפי' | אין בו עתה דיורין חשוב כולו כד' אמו' ואם אינו מוקף לדירה עד סאתים חשוב כולו כד' אמו' ואפילו שבת בתל גבוה ובקמה קצורה ושבלי' מקיפו' אותה חשיבי כד' אמות עד סאתים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L578) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L362) | יצא מחוץ לתחום | יש לו ארבע אמות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L579) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L363) | מוקף לדירה בכניסת שבת | כולו נחשב כארבע אמות |
 
 ## סימן 397
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L591) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L363) | כל אדם | יש לו אלפים אמה לכל רוח חוץ מארבע אמותיו או מהמקום ששבת בו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L592) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L364) | חשכה בבקעה<br>אינו יודע תחומו | אלפיים פסיעות בינוניות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L593) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L365) | כשם שאין אדם | רשאי להלך בשבת וביום טוב אלא אלפי' אמה לכל רוח כך כליו ובהמתו אין יכול שום אדם להוליכ' חוץ לאלפים אמה של בעליה' ואם עירבו בעליה' לרוח א' אין שום אדם יכול להוליכם לרוח האחרת אפי' פסיעה אחת במקו' שאין הבעלי' יכולי' לילך: הגה ועיין לעיל סוף סימן ש"ה אם מותר למסור בהמה לעכו"ם במקום שיש לחוש שיוציאנה חוץ לתחום |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L594) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L366) | המוסר בהמתו לבנו | הרי היא כרגלי האב |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L595) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L367) | מסרה לרועה אפי' נתנה לו בי"ט | הרי הוא כרגלי הרועה ואם מסרה לשני רועים הרי הוא כרגלי בעליה מפני שלא קנה א' מהם |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L596) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L368) | קנה שור פטם לשחיטה ביום טוב | כרגלי הלוקח |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L597) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L369) | שור של רועה | כרגלי אנשי העיר |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L598) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L370) | כלים המיוחדי' לא' מהאחי' שבבית | הרי הם כרגליו ושאינם מיוחדי' אין יכולי' להוליכם אלא למקום שכולם יכולים לילך |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L599) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L371) | שנים ששאלו חלוק זה לילך בו שחרית וזה לילך בו ערבית | לא יוליכו אלא למקום ששניה' יכולים לילך ואם עירב זה לסוף אלפים למזרח וזה לסוף אלפים למערב לא יזיזוהו ממקומו |
-| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L600) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L372) | ב' שלקחו בהמה בשותפות ושחטוה ביום | טוב אע"פ שלקח כל א' מנתו הרי כל הבשר כרגלי שניהם אבל אם לקחו חבית של יין וחלקוה ביום טוב חלקו של כל א' מהם כרגליו |
-| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L601) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L373) | השואל כלי מחבירו מערב יום | טוב אפי' לא לקחו עד הלילה הוא כרגלי השואל ואם שאלו ממנו ביום טוב אע"פ שדרכו לשאלו ממנו בכל יום טוב הרי הוא כרגלי המשאיל |
-| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L602) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L374) | האשה ששאלה מחברתה מים ומלח לעיסתה ותבלין לקדירתה בי"ט | הרי העיסה ותבשיל כרגלי שתיהן |
-| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L603) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L375) | לקח מחבירו בי"ט גחלת | לא יוליכנה אלא כרגלי הנותן אבל אם הדליק נר או עץ משלהבת חבירו הרי הוא כרגלי זה שהדליק |
-| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L604) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L376) | בור של יחיד | הרי הוא כרגלי בעליו ושל אותה העיר כרגלי אנשי אותה העיר ושל הפקר כרגלי הממלא |
-| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L605) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L377) | נהרות המושכי' ומעיינו' הנובעים | הרי הם כרגלי הממלא היו באים מחוץ לתחום לתוך התחום ממלאים מהם בשבת ואין צריך לומר ביום טוב |
-| [16](../../ShulchanAruch/Books/OrachChayim/From361.lean#L606) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L378) | מילא מים מבור של הפקר לצורך חבירו | הרי הם כרגלי הממלא |
-| [17](../../ShulchanAruch/Books/OrachChayim/From361.lean#L607) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L379) | מי שהיו לו פירות מופקדים בעיר אחרת רחוקה ממנו ועירבו בני אותה העיר לבא אצלו | לא יביאו לו מפירותיו שפירותיו כמוהו במה דברים אמורים כשייחד להם קרן זויות אבל אם לא ייחד להם הם כרגלי זה שהם מופקדים אצלו |
-| [18](../../ShulchanAruch/Books/OrachChayim/From361.lean#L608) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L380) | מי שזימן אצלו אורחים בי"ט | לא יוליכו בידם מנות למקום שאין בעל הסעודה יכול לילך בו אא"כ זיכה להם מערב יו"ט ע"י אחר במנות אלו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L591) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L368) | תחום רגיל לכל רוח | אלפיים אמה מחוץ למקום השביתה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L592) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L369) | חשכה בבקעה<br>אינו יודע תחומו | אלפיים פסיעות בינוניות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L593) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L370) | בהמות וכלים<br>אין מסירה לאחר | כרגלי הבעלים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L594) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L371) | המוסר בהמתו לבנו | הרי היא כרגלי האב |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L595) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L372) | רועה יחיד<br>מסירה ביום טוב | כרגלי הרועה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L596) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L373) | קנה שור פטם לשחיטה ביום טוב | כרגלי הלוקח |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L597) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L374) | שור של רועה | כרגלי אנשי העיר |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L598) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L375) | כלים המיוחדי' לא' מהאחי' שבבית | הרי הם כרגליו |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L599) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L376) | שניים שאלו חלוק לשימוש בזמנים שונים | רק בתחום המשותף לשניהם |
+| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L600) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L377) | ב' שלקחו בהמה בשותפות<br>ושחטוה ביום טוב | כל הבשר כרגלי שניהם |
+| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L601) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L378) | השואל כלי מחבירו מערב יום טוב<br>לקח רק בלילה | כרגלי השואל |
+| [12](../../ShulchanAruch/Books/OrachChayim/From361.lean#L602) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L379) | שאלה מים ומלח לעיסה ביום טוב | העיסה כרגלי שתיהן |
+| [13](../../ShulchanAruch/Books/OrachChayim/From361.lean#L603) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L380) | לקח מחבירו בי"ט גחלת | לא יוליכנה אלא כרגלי הנותן |
+| [14](../../ShulchanAruch/Books/OrachChayim/From361.lean#L604) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L381) | בור של יחיד | הרי הוא כרגלי בעליו |
+| [15](../../ShulchanAruch/Books/OrachChayim/From361.lean#L605) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L382) | נהרות המושכי' ומעיינו' הנובעים | הרי הם כרגלי הממלא |
+| [16](../../ShulchanAruch/Books/OrachChayim/From361.lean#L606) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L383) | מילא מים מבור של הפקר<br>לצורך חבירו | הרי הם כרגלי הממלא |
+| [17](../../ShulchanAruch/Books/OrachChayim/From361.lean#L607) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L384) | פירות מופקדים בעיר אחרת<br>ייחד קרן זווית | כרגלי המפקיד |
+| [17 (2)](../../ShulchanAruch/Books/OrachChayim/From361.lean#L607) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L385) | פירות מופקדים בעיר אחרת<br>לא ייחד קרן זווית | כרגלי הנפקד |
+| [18](../../ShulchanAruch/Books/OrachChayim/From361.lean#L608) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L386) | מי שזימן אצלו אורחים בי"ט<br>לא זיכה להם מראש | אין להוליך מנות מחוץ לתחום המזמין |
 
 ## סימן 398
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L620) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L385) | הבא למדוד אלפים אמה של תחום העיר אם היתה העיר אריכא וקטינא או שהיתה מרובעת לא לרבוע העולם הואיל ויש לה ארבע זויות שוות | מניחים אותה כמות שהיא ומודדים לה אלפים אמה לכל רוח מארבע רוחותיה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L621) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L386) | היתה עגולה | עושין לה זויות ורואין אותה כאלו היא בתוך המרובע ומודדין חוץ מצלעות אותו מרובע אלפי' אמה לכל רוח שנמצא משתכר הזויות וכן אם היתה העיר משולשת או שיש לה צלעות רבות מרבעין אותה ואח"כ מוציאין חוץ למרובע אלפי' אמה לכל רוח |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L622) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L387) | ריבוע העיר | לפי רוחות העולם |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L623) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L388) | עיר רחבה בצד אחד וצרה באחר | רואים כולה כרחבה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L624) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L389) | כל בית דירה שהוא יוצא מהעיר אם היה בינו ובין העיר שבעי' אמה ושני שלישים שהוא צלע בית סאתים המרובעות או פחות מזה | הרי זה מצטרף לעיר ונחשב ממנה וכשמודדין לה אלפים אמה לכל רוח מודדין חוץ מבית דירה זה: הגה ויש אומרים שאין מתחילין למדוד מיד מן הבית אלא מותחין חוט על פני רוחב העיר נגד הבית ומרחיקין משם שבעים אמה ושיריים ומתחילין וכן בכל מקום שמודדין (טור) וכן נראה לי להקל |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L625) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L390) | היה בית קרוב לעיר בשבעי' אמה ובית שני קרוב לבית ראשון בשבעי' אמה ובית שלישי קרוב לשני בשבעים אמה וכן עד מהלך כמה ימי' | הרי הכל כעיר אח' וכשמודדין מודדין מחוץ לבית האחרון והוא שיהי' בית דירה זה ד' אמות על ד"א או יותר וכן בית הכנס' שיש בו בית דירה לחזני' ובית ע"א שיש בו בית דירה לכהני' והאוצרו' שיש בהם בית דיר' והגשר והקבר שיש בהם בית דירה ושלש מחיצו' שאין עליהם תקרה ויש בהם ד"א על ד"א והבית הבנוי בים ושתי מחיצות שיש עליהם תקרה ומעזיבה ומערה שיש בנין על פיה ויש בה בית דיר' כל אלו מצטרפין עמה אם היו בתוך שבעי' אמה ושירי' ומאותו הבית היוצא רואים כאלו חוט מתוח על פני כל העיר ומודדין חוץ מאותו החוט אלפים אמה: הגה ואם היו שני בתים כאלו נגד העיר דינם כעיר העשויה כקשת (טור) אבל שתי מחיצות שאין עליהם תקרה אע"פ שדרים ביניהם והגשר והקבר ובית הכנסת ובית ע"א והאוצרות שאין בהם בית דירה והבור והשיח והמערה והשובך ובית שבספינה כל אלו וכיוצא בהם אין מצטרפין עמה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L626) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L391) | שתי עיירות<br>פער של קמ״א אמות ושליש | נחשבות לאחת |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L627) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L392) | היו שלשה כפרים משולשים אם יש בין האמצעים ובין כל אחד מהחיצונים אלפים אמה או פחות מכאן ובין שנים החיצונים רפ"ג אמות פחות שליש (מלבד רוחב העיר האמצעי) (טור) כדי שיהיה בין כל אחד מהם ובין האמצעי כשתראה אותו כאלו הוא ביניהם קמ"א ושליש | הרי שלשתן כמדינה אחת ומודדים להם אלפים אמה לכל רוח מחוץ לשלשתן (וי"א דאין מודדין מן האמצעי רק מחומותיה) (תוס' והרא"ש פ' כיצד מעברין וטור) |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L628) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L393) | נחל יבש לרוב כמתואר<br>מצבה ברוחב ארבע אמות | נכלל בעיר למדידה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L629) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L394) | יושבי צריפים דהיינו שיושבים באהלים שעושין מהוצין וערבה | אין להם דין עיר ולפיכך אין מודדין להם אלפים אמה אלא מפתח בתיהם: (אם אין להם כמין היקף מחיצה י' או חריץ י' סביב בתיהם) (ב"י בשם שבולי לקט) ואם יש שם שלש חצירות של שני שני בתים קבועים של אבן או של נסרים אלו עושים את כלם קבע ויש להם דין עיר ומרבעים אותה ונותנין לה אלפים אמה לכל רוח כשאר העיירות |
-| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L630) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L395) | עיר ישבה ואחר כך הוקפה | מודדים מהחומה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L620) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L391) | עיר ארוכה וצרה | מודדים לפי צורתה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L621) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L392) | עיר עגולה | מרבעים אותה לפני מדידת התחום |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L622) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L393) | ריבוע העיר | לפי רוחות העולם |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L623) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L394) | עיר רחבה בצד אחד וצרה באחר | רואים כולה כרחבה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L624) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L395) | בית דירה מחוץ לעיר<br>מרחק עד שבעים אמה ושיריים | מצטרף לעיר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L625) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L396) | בית שני במרחק שבעים אמה מהראשון<br>ראשון במרחק שבעים מהעיר | מצטרף לעיר |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L626) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L397) | שתי עיירות<br>פער של קמ״א אמות ושליש | נחשבות לאחת |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L627) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From361.lean#L398) | שלושה כפרים משולשים<br>מרחק האמצעי מכל חיצון באמות≤2000<br>פער החיצונים כשיעור שבסעיף | מצטרפים |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L628) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L399) | נחל יבש לרוב כמתואר<br>מצבה ברוחב ארבע אמות | נכלל בעיר למדידה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L629) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L400) | יושבי צריפים ללא קביעות של עיר | אין להם דין עיר |
+| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L630) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L401) | עיר ישבה ואחר כך הוקפה | מודדים מהחומה |
 
 ## סימן 399
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L640) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L400) | נושא הבדיקה — מודדין תחום העיר אלא בחבל של פשתן של חמשים אמה לא פחות שהוא נמתח ביותר ולא ארוך יותר מפני שאינו נמתח כראוי | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L641) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L401) | אם יש נהר לפניו לסוף ע"ה אמה לאחר שמדד חמשים אמה | חוזר לאחוריו כ"ה אמה כדי שיהא החבל של נ' אמה שלם עד הנהר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L642) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L402) | מדידת תחום בחבל | מותח כנגד הלב |
-| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L643) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L403) | נושא הבדיקה — ימדוד אלא כנגד העיר אפי' אם יש הרים וגאיות כנגדה ולא ילך מכנגדה בצדה שהוא ישר וימדוד שם ויחזור כנגד העיר ולפי מדה שמדד שם אלא ימדוד כנגד העיר וכשיגיע להר אם הוא כ"כ זקוף שאם יורידו חוט המשקולת מראשו לא יתרחק מכנגדו ולמטה בשיפולו ד' אמות אז אין צריך למדוד (כל כך) הירידה והעליה אם יש מישור בראשו אם אין מישור בראשו אינו מודד כלל ואם חוט מתרחק מכנגדו ארבע אמות ומתלקטים י' מתוך ה' דהיינו שבהילוך ה' אמות של שיפוע עולה עשרה טפחי' אז רואים אם אין משפתו אל שפתו אלא נ' אמה מבליעו בחבל של נ' אמה שזוקף עץ גבוה בשפתו מזה ועץ אחר כנגדו בשפתו מזה ומותח חבל מזה לזה ואם אינו יכול להבליעו בחבל של נ' אמה מודדו בחבל של ד' אמות וכך יעשה אחד עומד ברגלי ההר למטה ואחד למעלה ממנו ברחוק ד' אמות ונותן התחתון החבל כנגד לבו והעליון כנגד רגליו ועולה התחתון למקום שעומד העליון והעליון עולה ד' אמו' ומודדין כבתחלה וכן יעשה עד שימדוד כולו ואם הוא משופע יותר שבהילוך ד' אמות עולה י' טפחים אז הקילו בו ולא הטריחוה להבליעו בחבל של נ' אמה ע"י קורו' אלא אם אין בו אלא חמשים אמה ישער אותו כמה יש בו לפי אומד הדעת ואם יש בו יותר מנ' אמה מודדו בחבל של ארבע אמות | לא |
-| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L644) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L404) | גיא בשיעור המתאים<br>אפשר להבליע בחבל חמישים | מבליע |
-| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L645) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L405) | הגיע להר (או לגיא) וכל מה שהוא ממנו מכנגד העיר הוא רחב מחמשים אמה שאינו | יכול להבליעו וכגון שהוא במזרח העיר וכל אורך מזרח אינו יכול להבליעו אם יכול להבליעו בתוך אלפי' של צד צפון או דרום ילך שם ויבליעו כיון שהוא עדיין בתוך התחום של צד העיר אבל אם אינו יכול להבליעו בתוך אלפים של צד העיר לא יתרחק יותר לצד העיר כדי להבליעו |
-| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L646) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From361.lean#L406) | נושא הבדיקה — סומכין אלא על מדידת אדם מומחה שהוא יודע מדת הקרקע | אין |
-| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L647) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L407) | מומחה מדד מחדש תחום מוחזק | שומעים לו בגבולות הסעיף |
-| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L648) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L408) | שני מומחים נחלקו<br>הפער אינו עולה על המותר | שומעים למרבה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L649) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From361.lean#L409) | עושין התחומין כטבלא מרובעת דהיינו שמודד על פני כל אורך העיר למזרח אלפים אמה לחוץ וכן לצפון ואח"כ רואים כאלו היתה טבלא מרובעת בקרן למלאותו ונמצא התחום בקרן אלפים ואלכסונן שהם אלפים ות"ת אבל לא ימדוד מאמצע הקרן אלפים באלכסון וכן בקרן שכנגדו ויתן החוט מזה לזה שא"כ | מפסיד הת"ת שבקרן וגם לא יהיה התחום כנגד העיר אלא אלף ותכ"ח |
-| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L650) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L410) | עד שעדיין קטן | אינו נאמן לקביעת התחום |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L640) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L406) | מדידת תחום | חבל פשתן באורך חמישים אמה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From361.lean#L641) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L407) | נהר במרחק שבעים וחמש אמה<br>כבר מדד חמישים | חוזר לאחוריו כדי להבליע |
+| [3](../../ShulchanAruch/Books/OrachChayim/From361.lean#L642) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L408) | מדידת תחום בחבל | מותח כנגד הלב |
+| [4](../../ShulchanAruch/Books/OrachChayim/From361.lean#L643) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L409) | מדידת תחום רגילה | כנגד העיר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From361.lean#L644) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L410) | גיא בשיעור המתאים<br>אפשר להבליע בחבל חמישים | מבליע |
+| [6](../../ShulchanAruch/Books/OrachChayim/From361.lean#L645) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L411) | אין אפשרות הבלעה כנגד העיר<br>אפשר להבליע מן הצד בתוך התחום | מודד שם ומבליע |
+| [7](../../ShulchanAruch/Books/OrachChayim/From361.lean#L646) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L412) | מדידת תחום | סומכים רק על מומחה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From361.lean#L647) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L413) | מומחה מדד מחדש תחום מוחזק | שומעים לו בגבולות הסעיף |
+| [9](../../ShulchanAruch/Books/OrachChayim/From361.lean#L648) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L414) | שני מומחים נחלקו<br>הפער אינו עולה על המותר | שומעים למרבה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From361.lean#L649) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L415) | צורת התחום | כטבלה מרובעת |
+| [11](../../ShulchanAruch/Books/OrachChayim/From361.lean#L650) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L416) | עד שעדיין קטן | אינו נאמן לקביעת התחום |
 
 ## סימן 400
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L660) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L415) | התכוון להיכנס לעיר<br>נח בדרך<br>חשכה בתוך תחומה | קנה שביתה בעיר |
+| [1](../../ShulchanAruch/Books/OrachChayim/From361.lean#L660) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From361.lean#L421) | התכוון להיכנס לעיר<br>נח בדרך<br>חשכה בתוך תחומה | קנה שביתה בעיר |

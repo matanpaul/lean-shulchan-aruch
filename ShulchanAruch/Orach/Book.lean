@@ -25,4 +25,12 @@ def book : List (List Rule) := [batch001, batch041, batch081, batch121, batch161
 def atAddress (s k : Nat) : List Rule :=
   if s = 0 then [] else ((book[s-1]?).getD []).filter (·.seif == k)
 
+set_option maxRecDepth 8000
+set_option maxHeartbeats 3000000
+
+theorem book_checked : CheckedFrom 1 book :=
+  batch001_checked _ (batch041_checked _ (batch081_checked _ (batch121_checked _ (batch161_checked _ (batch201_checked _ (batch241_checked _ (batch281_checked _ (batch321_checked _ (batch361_checked _ (batch401_checked _ (batch441_checked _ (batch481_checked _ (batch521_checked _ (batch561_checked _ (batch601_checked _ (batch641_checked _ (batch681_checked [] trivial)))))))))))))))))
+
+theorem book_length : book.length = Counts.oc.length := by decide +kernel
+
 end ShulchanAruch.Orach

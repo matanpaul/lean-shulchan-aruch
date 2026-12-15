@@ -2,474 +2,476 @@
 
 [חזרה למפתח](README.md) · [מקרא והרצה](../../README.md)
 
-הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. טיוטות הן הצעות פענוח בלבד.
+הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. כל חלופה נבדקת בנפרד.
 
 ## סימן 521
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L611) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L9) | פירות על הגג<br>חשש גשם<br>יום טוב | משילים דרך ארובה |
 | [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L612) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L10) | חשש דלף ביום טוב | מותר לכסות פירות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L613) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L11) | ליתן כלי תחת הדלף כדינו בשבת כך | דינו ביו"ט (ועיין לעיל סימן של"ח סעיף ח') |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L613) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L11) | כלי תחת דלף ביום טוב | כדינו בשבת |
 
 ## סימן 522
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L625) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L16) | נושא הבדיקה — הסומא יוצא במקלו ולא הרועה בתרמילו (ודין חיגר דינו בי"ט כמו בשבת וע' לעיל סי' ש"א סעיף י"ז) | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L626) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L17) | נושא הבדיקה — יוצאין בכסא אחד האיש ואחד האשה ואיש שהיו רבים צריכים לו מותר ומוציאין אותו על הכתף אפי' באפריון | אין |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L627) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L18) | מי שנתכווצו (פי' שנצמתו ונעשו קצרים) גידי שוקיו | יכול לצאת במקל |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L625) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L16) | סומא ביום טוב<br>המקל אינו הכרח להליכה | אין יוצא במקלו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L626) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L17) | איש שרבים צריכים לו | מותר לצאת בכיסא בתנאי הסעיף |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L627) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L18) | מי שנתכווצו גידי שוקיו | יכול לצאת במקל |
 | [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L628) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L19) | יום טוב | אין מנהיגים בהמה במקל |
 
 ## סימן 523
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L640) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L24) | זבובים הנתלים בבהמה | מותר להסירם |
 | [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L641) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L25) | יום טוב<br>מגרדת המשירה שיער | אין מגרדים בהמה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L642) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L26) | נושא הבדיקה — מילדין בהמה בי"ט אבל מסעדין אותה שאוחז בולד שלא יפול לארץ ונופח לו בחוטמו ונותן לו דד לתוך פיו | אין |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L643) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L27) | בהמה שריחקה ולדה | מותר לזלף (פי' לשפוך) מי שליתה עליו וליתן מלא אגרוף מלח ברחמה כדי שתרחם עליו אבל הטמאה אסור לעשות לה כן: הגה (ועיין לעיל סי' רמ"ו סעיף ג' בהג"ה אם אדם מצווה על שביתת בהמתו בי"ט) |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L642) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L26) | לידת בהמה ביום טוב | סיוע מותר בגבולות הסעיף |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L643) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L27) | בהמה שריחקה ולדה<br>מין טהור | הפעולה לעידוד קבלת הוולד מותרת מצד יום טוב |
+| [4 (2)](../../ShulchanAruch/Books/OrachChayim/From481.lean#L643) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L28) | בהמה שריחקה ולדה<br>מין טמא | הפעולה לעידוד קבלת הוולד אסורה ביום טוב |
 
 ## סימן 524
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L655) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L32) | נושא הבדיקה — עולין על גב אילן ולא רוכבין על גב בהמה ולא שטין על פני המים ולא מספקין להכות כף על ירך ולא מטפחין להכות כף על כף ולא מרקדין ולא דנין ולא מקדשין ולא כונסין ולא מיבמין ולא מגרשין ולא חולצין ולא מקדישין ולא מחרימין ולא מפרישין תרומה ומעשרות: הגה ודין פדיון הבן כדינו בשבת כך דינו ביו"ט וע"ל סי' של"ט סעיף ד' | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L656) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L33) | שכיב מרע במצב המתואר | היתר גירושין אף בשבת |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L655) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L33) | יום טוב | אין עולים באילן ואין רוכבים על בהמה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L656) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L34) | שכיב מרע במצב המתואר | היתר גירושין אף בשבת |
 
 ## סימן 525
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L668) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L38) | הלוואת יום טוב | ניתנת לתביעה בדין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L669) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L39) | גביית צדקה ביום טוב | בצנעה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L668) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L39) | הלוואת יום טוב | ניתנת לתביעה בדין |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L669) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L40) | גביית צדקה ביום טוב | בצנעה |
 
 ## סימן 526
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L681) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L44) | מת המוטל לקברו אם הוא בי"ט א' (לא יתעסקו בו ישראל ואפי' יסריח ואי אפשר בעממין אבל) יתעסקו בו עממין אפי' מת בו ביום (וע"ל סי' ד"ש) ואפי' יכולין להשהותו עד למחר שלא יסריח וכל זה בעשיית (קבר) וארון ותכריכין אבל להלבישו ולהחם לו מים לטהרו ולהוציאו ולשומו בקבר | מותר ע"י ישראל: הגה וטוב ליזהר לטהרו ע"י קש על גב עור או נסר ולא ע"י סדינים שלא יבא לידי סחיטה (תה"ד סימן פ"ב) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L682) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L45) | מת בי"ט ראשון | אסור להלינו עד יו"ט שני כדי שיתעסקו בו ישראל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L683) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L46) | בשבת וביום הכיפורים | לא יתעסקו בו כלל אפי' ע"י עממין אפילו להוציאו על ידיהם ולהניחו בכוך (פי' בחפירה) העשויה מאתמול |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L684) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L47) | יום שני של ראש השנה<br>דעת המחבר | נכלל בהיתר טיפול במת |
-| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L685) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L48) | חפר קבר ביום טוב שני | מותר לקבל שכר |
-| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L686) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L49) | נושא הבדיקה — ללוות המת ביו"ט ראשון תוך התחום ובי"ט שני אפילו חוץ לתחום וחוזרין למקומם בו ביום וכן מותר להחזיר כלי הקבורה שהוליכו עמהם חוץ לתחום | מותר |
-| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L687) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L50) | המלוים את המת | אסורים לרכוב על בהמה אפילו בי"ט שני ואפילו האבלים אבל הקוברים שצריכים לקברו אם אי אפשר מתירים להם בי"ט שני לרכוב על גבי בהמה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L688) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L51) | אם נודע לבני עיר אחת שישראל מת רחוק משם ד' או חמשה ימים ולא ניתן לקבורה אע"פ שלא יוכלו להגיע לו עד לאחר המועד | מותר לצאת לדרך בי"ט שני כדי למהר קבורתו: הגה ומותר להביא מת בי"ט שני מחוץ לתחום לתוך העיר לקברו בקברות ישראל אף ע"פ שהיה אפשר לקברו במקומו: (ב"י בשם תשובת רשב"א) |
-| [9](../../ShulchanAruch/Books/OrachChayim/From481.lean#L689) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L52) | תינוק שמת בתוך שלושים יום<br>גמר שערו וציפורניו | דין קבורה כגדול |
-| [10](../../ShulchanAruch/Books/OrachChayim/From481.lean#L690) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L53) | נפלים שנהגו להסיר ערלתן בצרור אבן או בקנה | אסור אפילו ביום טוב שני של גליות: הגה ואסור לקברו ביום טוב אלא מניחו עד למחר: (ב"י) |
-| [11](../../ShulchanAruch/Books/OrachChayim/From481.lean#L691) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L54) | נושא הבדיקה — קורעין על המת אפי' בי"ט שני אפילו קרוביו | אין |
-| [12](../../ShulchanAruch/Books/OrachChayim/From481.lean#L692) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L55) | נפטר בליל יום טוב שני<br>לפי המחבר | קבורה לפני התפילה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L681) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L45) | מת המוטל לקבורה<br>יום טוב ראשון | העיסוק בקבורה בידי נכרים לפי הסעיף |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L682) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L46) | מת בי"ט ראשון | אסור להלינו עד יו"ט שני כדי שיתעסקו בו ישראל |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L683) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L47) | שבת או יום הכיפורים | אין מתעסקים בקבורה אף על ידי נכרים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L684) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L48) | יום שני של ראש השנה<br>דעת המחבר | נכלל בהיתר טיפול במת |
+| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L685) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L49) | חפר קבר ביום טוב שני | מותר לקבל שכר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L686) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L50) | ללוות המת ביו"ט ראשון תוך התחום | מותר |
+| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L687) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L51) | המלוים את המת | אסורים לרכוב על בהמה אפילו בי"ט שני |
+| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L688) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L52) | מת רחוק שלא ניתן לקבורה<br>יום טוב שני<br>כדי למהר קבורתו | מותר לצאת לדרך |
+| [9](../../ShulchanAruch/Books/OrachChayim/From481.lean#L689) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L53) | תינוק שמת בתוך שלושים יום<br>גמר שערו וציפורניו | דין קבורה כגדול |
+| [10](../../ShulchanAruch/Books/OrachChayim/From481.lean#L690) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L54) | המנהג בנפלים שבסעיף<br>יום טוב שני | אסור גם בו |
+| [11](../../ShulchanAruch/Books/OrachChayim/From481.lean#L691) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L55) | קריעת קרובים על המת<br>יום טוב שני | אין קורעים |
+| [12](../../ShulchanAruch/Books/OrachChayim/From481.lean#L692) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L56) | נפטר בליל יום טוב שני<br>לפי המחבר | קבורה לפני התפילה |
 
 ## סימן 527
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L706) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L60) | יו"ט שחל להיות בערב שבת | לא יבשל בתחלה לצורך שבת בקדירה בפני עצמה אבל מבשל הוא כמה קדירות לי"ט ואם הותיר הותיר לשבת וע"י עירוב מבשל בתחילה לשבת (פי' ענין העירוב הוא שיבשל ויאפה מי"ט לשבת עם מה שבשל ואפה כבר מעי"ט לשם שבת ונמצא שלא התחיל מלאכה בי"ט אלא גמר אותה) : הגה ומותר להניח עירוב זה אפי' ספק חשיכה (מרדכי ס"פ במה מדליקין) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L707) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L61) | עירוב זה | עושין אותו בפת ותבשיל ואם לא עשאו אלא מתבשיל לבד מותר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L708) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L62) | עירוב תבשילין לרבים | כזית תבשיל גם לרבים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L709) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L63) | נושא הבדיקה — שיהא תבשיל זה דבר שהוא ראוי ללפת בו את הפת לאפוקי דייסא | צריך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L710) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L64) | תבשיל זה שאמרו אפילו צלי אפי' שלוק אפי' כבוש או מעושן אפי' מין דגים קטנים שהדיחן במים חמין והדחתן הוא בישולן לאכילה | הרי זה סומך עליהם וכן סומך על תפוחים מבושלים (וה"ה שאר פירות מבושלים) ועל דגים קטנים שבישלן |
-| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L711) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L65) | כזית עדשים בשולי קדרה | אפשר לסמוך לעירוב |
-| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L712) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L66) | נושא הבדיקה — על כל אדם לערב ומצוה על כל גדול העיר לערב על כל בני עירו כדי שיסמוך עליו מי ששכח או נאנס או שהניח עירוב ואבד (והוא הדין עם הארץ שאינו יודע לערב) (א"ז) אבל מי שאפשר לערב ולא עירב אלא שרוצה לסמוך על עירובו של גדול העיר נקרא פושע ואינו יוצא בו | מצוה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L713) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L67) | כשמערב על אחרים | אינו צריך לפרט אלא מניח בכלל על כל בני העיר וכל מי שהוא בתחום העיר יוצא בו: הגה אבל מי שהוא חוץ לתחום אינו יוצא בו אפי' הניח עירוב תחומין ויכול לבא לכאן אא"כ התנה עליו המניח בהדיא: (המגיד פ"ו) |
-| [9](../../ShulchanAruch/Books/OrachChayim/From481.lean#L714) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L68) | דעת | מניח בעינן שיכוין להוציא לאחר אבל דעת מי שהניחו בשבילו לא בעינן בשעת הנחה רק שיודיעוהו בי"ט קודם שיתחיל לבשל לצורך שבת: הגה ואם דרך הגדול להניח עליהם סומכין עליו מסתמא (ר"ן פ"ב) |
-| [10](../../ShulchanAruch/Books/OrachChayim/From481.lean#L715) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L69) | המערב לאחרים | צריך לזכות להם ע"י אחר וכל מי שמזכים על ידו בעירובי שבת מזכין על ידו בעירובי תבשילין וכל מי שאין מזכין על ידו באותו עירוב אין מזכין על ידו בזה (וע"ל סימן שס"ו) |
-| [11](../../ShulchanAruch/Books/OrachChayim/From481.lean#L716) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L70) | נושא הבדיקה — הזוכה להגביה העירוב מן הקרקע טפח | צריך |
-| [12](../../ShulchanAruch/Books/OrachChayim/From481.lean#L717) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L71) | חוזר ונוטלו מיד הזוכה ומברך על מצות עירוב ואומר בדין | יהא שרי לן לאפויי ולבשולי ולאטמוני ולאדלוקי שרגא ולמעבד כל צרכנא מי"ט לשבת לנא ולפלוני ופלוני או לכל בני העיר הזאת: הגה ומי שאינו יודע בלשון הקודש יוכל לאמרו בלשון לעז שמבין: (מהרי"ל) |
-| [13](../../ShulchanAruch/Books/OrachChayim/From481.lean#L718) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L72) | אע"פ שהניח עירוב | אינו יכול לבשל מיו"ט ראשון לשבת |
-| [14](../../ShulchanAruch/Books/OrachChayim/From481.lean#L719) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L73) | אם הניח העירוב על דעת לסמוך עליו כל זמן שיהיה קיים אפי' ליום | טוב אחר לכתחילה לא יסמוך עליו ליו"ט אחר אבל בדיעבד יכול לסמוך עליו |
-| [15](../../ShulchanAruch/Books/OrachChayim/From481.lean#L720) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L74) | נאכל העירוב או שנאבד קודם שבישל לשבת | אינו יכול לבשל אא"כ נשתייר ממנו כזית |
-| [16](../../ShulchanAruch/Books/OrachChayim/From481.lean#L721) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L75) | השלים צורכי שבת | יכול לאכול את עירוב התבשילין |
-| [17](../../ShulchanAruch/Books/OrachChayim/From481.lean#L722) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L76) | התחיל בעיסה<br>נאכל העירוב | גומר אותה |
-| [18](../../ShulchanAruch/Books/OrachChayim/From481.lean#L723) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L77) | אפה ולא בישל או בישל ולא אפה ונאכל העירוב או אבד מה שנעשה בהיתר אפי' נתכוין בו לצורך י"ט | יכול הוא להניחו לשבת ולבשל מכאן ואילך לי"ט |
-| [19](../../ShulchanAruch/Books/OrachChayim/From481.lean#L724) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L78) | מי שלא עירב | מותר להדליק נר של שבת ויש אוסרין |
-| [20](../../ShulchanAruch/Books/OrachChayim/From481.lean#L725) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L79) | מי שלא עירב כשם שאסור לבשל לעצמו כך | אסור לבשל לאחרים ואפי' בביתם וגם אחרים אסורים לבשל לו ואין תקנה אלא שיתן קמחו ותבשילו לאחרים שיערבו במתנה והם אופין ומבשלים ונותנין לו ואפילו בביתו יכולים לבשל ואם אין שם אחרים שעירבו י"א שמותר לאפות בצמצום פת אחד ולבשל קדרה אחת ולהדליק נר אחד. הגה ואם הניח עירוב ולא הזכיר המלאכות בהדיא אלא אמר בדין יהא שרי לן למעבד כל צרכנא הוי כמי שלא עירב כלל (א"ז) ומי שמתענה ביום טוב אסור לבשל לאחרים אפי' לצורך בו ביום דהוי כמי שלא הניח עירוב שאינו מבשל לאחרים (מהרי"ו) |
-| [21](../../ShulchanAruch/Books/OrachChayim/From481.lean#L726) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L80) | שכח לערב<br>לפני סעודת שחרית | מבשל הרבה בקדרה אחת ומותיר |
-| [22](../../ShulchanAruch/Books/OrachChayim/From481.lean#L727) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L81) | אם נזכר בי"ט ראשון שלא עירב אם הוא בי"ט של ר"ה | אינו יכול לערב על תנאי אבל אם הוא ביו"ט של גליות יכול לערב בתנאי אם היום קודש אינו צריך לערב ואם היום חול בעירוב זה יהא שרי לן לאפויי ולבשולי וכו' ולמחר אין צריך לומר כלום ויש אומרים דאי לית ליה מידי דבשיל מאתמול לא מהני תנאו |
-| [23](../../ShulchanAruch/Books/OrachChayim/From481.lean#L728) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L82) | אם עבר במזיד (או בשוגג) ובישל כמה קדירות שלא לצורך י"ט | מותר לאכלן בשבת או בחול |
-| [24](../../ShulchanAruch/Books/OrachChayim/From481.lean#L729) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L83) | אם הערים לבשל ב' קדירות לצורך היום והותיר אחת לצורך מחר | אסור לאכלה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L706) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L61) | יו"ט שחל להיות בערב שבת<br>בלי עירוב תבשילין | לא יבשל במיוחד לשבת |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L707) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L62) | עירוב תבשילין<br>תבשיל בלבד | מועיל בדיעבד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L708) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L63) | עירוב תבשילין לרבים | כזית תבשיל גם לרבים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L709) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L64) | עירוב תבשילין | נדרש תבשיל הראוי ללפת פת |
+| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L710) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L65) | תבשיל צלוי הראוי ללפת | כשר לעירוב |
+| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L711) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L66) | כזית עדשים בשולי קדרה | אפשר לסמוך לעירוב |
+| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L712) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L67) | גדול העיר | מצווה שיערב עבור בני העיר |
+| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L713) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L68) | כשמערב על אחרים | אינו צריך לפרט כל אחד |
+| [9](../../ShulchanAruch/Books/OrachChayim/From481.lean#L714) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L69) | מניח עבור אחר | נדרשת כוונת המניח להוציאו |
+| [10](../../ShulchanAruch/Books/OrachChayim/From481.lean#L715) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L70) | המערב לאחרים | צריך לזכות להם ע"י אחר |
+| [11](../../ShulchanAruch/Books/OrachChayim/From481.lean#L716) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L71) | זכייה בעירוב לאחרים | יגביה הזוכה טפח |
+| [12](../../ShulchanAruch/Books/OrachChayim/From481.lean#L717) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L72) | נטל העירוב מיד הזוכה | מברך על מצות עירוב |
+| [13](../../ShulchanAruch/Books/OrachChayim/From481.lean#L718) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L73) | הניח עירוב תבשילין<br>יום ראשון משני ימי החג | אינו מבשל ממנו לשבת |
+| [14](../../ShulchanAruch/Books/OrachChayim/From481.lean#L719) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L74) | הניח לכל זמן שיתקיים<br>העירוב קיים בחג אחר | יכול לסמוך בדיעבד |
+| [15](../../ShulchanAruch/Books/OrachChayim/From481.lean#L720) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L75) | העירוב נאכל או אבד לפני הבישול<br>לא נשתייר כזית | אין מבשל לשבת |
+| [15 (2)](../../ShulchanAruch/Books/OrachChayim/From481.lean#L720) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L76) | העירוב נאכל בחלקו לפני הבישול<br>נשתייר כזית | יכול לבשל לשבת מכוח העירוב |
+| [16](../../ShulchanAruch/Books/OrachChayim/From481.lean#L721) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L77) | השלים צורכי שבת | יכול לאכול את עירוב התבשילין |
+| [17](../../ShulchanAruch/Books/OrachChayim/From481.lean#L722) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L78) | התחיל בעיסה<br>נאכל העירוב | גומר אותה |
+| [18](../../ShulchanAruch/Books/OrachChayim/From481.lean#L723) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L79) | אפה בהיתר<br>אבד העירוב | יכול להשאיר האפוי לשבת |
+| [19](../../ShulchanAruch/Books/OrachChayim/From481.lean#L724) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L80) | מי שלא עירב<br>דעה ראשונה | מותר להדליק נר של שבת |
+| [20](../../ShulchanAruch/Books/OrachChayim/From481.lean#L725) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L81) | מי שלא עירב | אסור לבשל לשבת גם לאחרים בתנאי הסעיף |
+| [21](../../ShulchanAruch/Books/OrachChayim/From481.lean#L726) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L82) | שכח לערב<br>לפני סעודת שחרית | מבשל הרבה בקדרה אחת ומותיר |
+| [22](../../ShulchanAruch/Books/OrachChayim/From481.lean#L727) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L83) | נזכר בי"ט ראשון שלא עירב<br>ראש השנה | אינו מערב על תנאי |
+| [23](../../ShulchanAruch/Books/OrachChayim/From481.lean#L728) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L84) | עבר ובישל שלא לצורך יום טוב<br>בלי הערמה | מותר לאכול לפי הסעיף |
+| [24](../../ShulchanAruch/Books/OrachChayim/From481.lean#L729) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L85) | הערים לבשל שתי קדרות להיום<br>הותיר אחת למחר | אסור לאכול את הנותרת |
 
 ## סימן 528
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L741) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L88) | יום טוב | אין צורך בעירוב חצרות |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L742) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L89) | יום | טוב שחל להיות בערב שבת אין מערבין לא עירובי חצרות ולא עירובי תחומין (ואפי' אם הניח עירוב תבשילין) (ר"ן פ"ב דביצה) אבל אם נזכר ביום הראשון בשני ימים טובים של גליות יוכל לערב עירובי חצירות בתנאי אבל עירוב תחומין אין מניחין אותו ביו"ט בתנאי |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L741) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L90) | יום טוב | אין צורך בעירוב חצרות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L742) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L91) | יום טוב שחל להיות בערב שבת | אין מערבין בו עירובי חצרות לכתחילה |
 
 ## סימן 529
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L752) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L94) | יום טוב | מחלקים בין בית המדרש לאכילה ושתייה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L753) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L95) | נושא הבדיקה — אדם להיות שמח וטוב לב במועד הוא ואשתו ובניו וכל הנלוים אליו כיצד משמחן הקטנים נותן להם קליות ואגוזים והנשים קונה להם בגדים ותכשיטין כפי ממונו וחייב להאכיל לגר ליתום ולאלמנה עם שאר עניים (דין תענית ביום טוב כמו בשבת ועיין לעיל סימן רפ"ח) | חייב |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L754) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L96) | שמחת הרגל | אין להימשך לקלות ראש |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L755) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L97) | רגל | בית הדין מצווה להעמיד שוטרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L752) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L96) | יום טוב | מחלקים בין בית המדרש לאכילה ושתייה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L753) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L97) | מועד | חייב בשמחה עם בני ביתו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L754) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L98) | שמחת הרגל | אין להימשך לקלות ראש |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L755) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L99) | רגל | בית הדין מצווה להעמיד שוטרים |
 
 ## סימן 530
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L768) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L102) | חול המועד | חלק מהמלאכות מותרות וחלקן אסורות |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L768) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L104) | חול המועד | חלק מהמלאכות מותרות וחלקן אסורות |
 
 ## סימן 531
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L778) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L107) | נושא הבדיקה — לגלח בערב יו"ט | מצוה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L779) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L108) | נושא הבדיקה — מגלחין במועד אפילו אם גילח קודם מועד | אין |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L780) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L109) | אפילו אם היה אנוס ומפני כך לא גילח בערב מועד | אינו מגלח במועד והוא הדין למי שהיה חולה ונתרפא במועד |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L781) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L110) | ואלו מגלחין במועד מי שיצא מבית השביה ולא היה לו פנאי לגלח קודם המועד ומי שיצא מבית האסורים ואפי' היה חבוש ביד ישראל שהיו | מניחין לו לגלח וכן המנודה שהתירו לו ברגל וכן מי שנדר שלא לגלח ונשאל על נדרו ברגל וכן הבא ממדינת הים בחול המועד או שבא בערב הרגל ולא היה שהות ביום לגלח והוא שלא יצא מארץ ישראל לחוצה לארץ לטייל |
-| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L782) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L111) | אע"פ שהתירו להסתפר | לא יסתפר ברשות הרבים אלא בצנעה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L783) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L112) | קטן | מותר לגלח במועד אפילו נולד קודם הרגל: (ואפי' בפרהסיא שרי) (כן משמע ממרדכי) |
-| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L784) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L113) | אבל שחל שביעי שלו בשבת ערב הרגל | מותר לגלח בחול המועד: הגה מי שהמיר דתו וחזר בתשובה ודרכו לגלח מותר לגלח במועד: (תרומת הדשן סי' פ"ז) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L785) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L114) | נטילת שפם בחול המועד | מותרת |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L778) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L109) | לגלח בערב יו"ט | מצווה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L779) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L110) | חול המועד<br>בלי חריג | אין מגלחים אף אם גילח קודם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L780) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L111) | אונס רגיל שאינו מהחריגים<br>לא גילח קודם החג | אינו מגלח במועד |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L781) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L112) | יצא משבי<br>אין פנאי לפני החג | מגלח במועד |
+| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L782) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L113) | הותר לו להסתפר במועד | יסתפר בצנעה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L783) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L114) | קטן | מותר לגלח במועד |
+| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L784) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L115) | אבל שחל שביעי שלו בשבת ערב הרגל | מותר לגלח בחול המועד |
+| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L785) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L116) | נטילת שפם בחול המועד | מותרת |
 
 ## סימן 532
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L795) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L119) | נושא הבדיקה — ליטול צפרנים בין דיד בין דרגל אפי' במספרים: הגה אבל יש מחמירין ואוסרים וכן הוא המנהג להחמיר שלא ליטלן בין בסכין בין במספרים אם לא לצורך מצות טבילה שנוטלן כדרכן בחול: (סמ"ק ותוס') | מותר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L796) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L120) | רפואה בחול המועד | מותרת מצד דיני המועד |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L795) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L121) | ליטול צפרנים בין דיד בין דרגל אפי' במספרים<br>לפי המחבר | מותר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L796) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L122) | רפואה בחול המועד | מותרת מצד דיני המועד |
 
 ## סימן 533
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L806) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L125) | נושא הבדיקה — לטחון קמח לצורך המועד אפילו כיון מלאכתו במועד ולקוץ עצים מהמחובר ולהטיל שכר בין של תמרים בין של שעורים לצורך המועד ושלא לצורך המועד אסור מיהו אין צריך לצמצם אלא עושה בהרוחה ואם יותיר יותיר אבל לא יערים לטחון או לעשות (שכר) יותר בכוונה או אם יש לו קמח (או שכר ישן) לא יערים (לעשות אחר) ויאמר מזה אני רוצה אבל אם יש לו לחם מותר לטחון (לפת) דפת חמה עדיף והוא הדין בשכר אם החדש עדיף בלא הערמה שרי (המגיד פ"ז) | מותר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L807) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L126) | עקירת פשתן<br>ראוי לכיסוי מאכלים במועד | מותרת |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L808) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L127) | פירות שנתבשלו קצת ונאכלים ע"י הדחק | מותר ללקטן כדי לאכלן ואם לקטן לאכלן והותיר וחושש שמא יתליעו אם לא יכבשם להוציא ליחה מהם יכול לכבשם אבל אסור ללקטם תחלה כדי לכבשם ואם הוא דבר שאינו נמצא אחר המועד מותר לקנותו ולכבשו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L809) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L128) | דגים שאפשר לאכול במועד כדין הסעיף | רשאי למלוח במועד |
-| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L810) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L129) | כל מלאכות שהם לצורך המועד כשעושין אותם אומניהם | עושין בצנעה כיצד הציידים (של חיות ועופות) והטוחנין והבוצרים למכור בשוק הרי אלו עושים בצנעה לצורך המועד: הגה ומותר לחלוב הבהמה אפי' שלא לצורך המועד דהוי דבר האבד (תה"ד סי' קנ"ג וב"י) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L806) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L127) | לטחון קמח לצורך המועד אפילו כיון מלאכתו במועד | מותר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L807) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L128) | עקירת פשתן<br>ראוי לכיסוי מאכלים במועד | מותרת |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L808) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L129) | פירות שנתבשלו קצת<br>ונאכלים ע"י הדחק | מותר ללקטן כדי לאכלן |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L809) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L130) | דגים שאפשר לאכול במועד כדין הסעיף | רשאי למלוח במועד |
+| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L810) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L131) | כל מלאכות שהם לצורך המועד<br>אומן | עושה בצנעה בגדרי הסעיף |
 
 ## סימן 534
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L820) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L134) | נושא הבדיקה — מכבסין במועד ואלו שמכבסין הבא ממדינת הים והיוצא מבית השביה ומבית האסורין ומנודה שהתירו לו חכמים ברגל ומי שנדר שלא לכבס ונשאל ברגל והתירו לו ומטפחות הידים ומטפחות הספרים ומטפחות הספג ובגדי קטנים ובעלת הכתם שנמצא במועד ומי שאין לו אלא חלוק א' וכלם מכבסין כדרכן אפי' בנתר ואהל (פי' מיני בורית) ובפרהסיא על גבי הנהר: הגה מיהו לא יכבסו רק הצריך להן דהיינו חלוק א' (מרדכי והגהות אשירי פ' אלו מגלחין) מיהו בגדי הקטנים ביותר דהיינו אותן שמלפפים בהם ומשתינים ומוציאין ריעי בהם מותר לכבס ארבעה וחמשה בפעם אחד כי צריך להרבה מהם כל רגע והא דמותר לכבס בפרהסיא היינו דוקא כשרוחץ על גבי הנהר משום דמתכבס יותר יפה על גב הנהר אבל אם אינו כובסו על גבי נהר לא יכבס רק בצנעא ולא בפרהסיא כן נראה לי | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L821) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L135) | כלי פשתן<br>לפי המנהג שבסעיף | נמנעים מכיבוס במועד |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L822) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L136) | מביאין מבית האומן כלים שהם לצורך המועד כגון כרים וכסתות וצלוחית אבל כלים שאינם לצורך המועד כגון מחרישה או צמר מבית הצבע | אין מביאים ואם אין לאומן מה יאכל נותן לו שכרו ומניחן אצלו ואם אינו מאמינו מניחן בבית הסמוך לו ואם חושש שמא יגנבו מפנן לחצר אחרת אבל לא יביאם לביתו אלא בצנעה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L820) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L136) | כביסה במועד<br>אין חריג | אסורה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L821) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L137) | כלי פשתן<br>לפי המנהג שבסעיף | נמנעים מכיבוס במועד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L822) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L138) | כלים אצל אומן<br>לצורך המועד | מותר להביאם |
 
 ## סימן 535
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L832) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L141) | מעבר בין חצרות במועד<br>כלים שאינם לצורך המועד<br>אין חריג | אסור |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L833) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L142) | מעבר מחצר זרה לשלו<br>לדעת המתירים | מותר גם מנאה לכעורה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L834) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L143) | הזבל שבחצר | אסור להוציא אלא יסלקנו לצדדי' ואם נתרבה עד שנעשה חצר כרפת מוציאין אותו לאשפה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L832) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L143) | מעבר בין חצרות במועד<br>כלים שאינם לצורך המועד<br>אין חריג | אסור |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L833) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L144) | מעבר מחצר זרה לשלו<br>לדעת המתירים | מותר גם מנאה לכעורה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L834) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L145) | זבל שבחצר<br>לא נתרבה הרבה | יסלק לצדדים |
 
 ## סימן 536
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L844) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L148) | מי שצריך לרכוב במועד לטייל או לצורך המועד ולא נסה ללכת ברגליו | יכול ליטול צפרני הסוס ולתקן ברגליו והאוכף והרסן וכל צרכי רכיבה ובלבד שלא יכוין מלאכתו במועד: הגה ומותר לרכוב במועד אפי' מעיר לעיר אפי' בחנם וכן נהגו אלא שאסור לתקן כל צרכי הרכיבה אם אינו רוכב לצורך או לטייל (ב"י) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L845) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L149) | סירוק הסוס לייפותו במועד | מותר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L846) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L150) | נושא הבדיקה — מרביעין בהמה במועד אבל מקיזין לה דם ואין מונעין ממנה כל רפואה אפי' אם יש בה מלאכה | אין |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L847) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L151) | נושא הבדיקה — מושיבין תרנגולת על הבצים לגדל אפרוחים ואם הושיבה קודם המועד וברחה מעליהם יכול להחזירה (אבל אסור להושיב אחרת אפי' מתה הראשונה) (ב"י) והוא שיהיה לו בתוך ג' ימים לבריחה | אין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L844) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L150) | רכיבה לצורך המועד<br>לא רגיל ללכת ברגל<br>לא כיוון מלאכתו למועד | מתקן צורכי הרכיבה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L845) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L151) | סירוק הסוס לייפותו במועד | מותר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L846) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L152) | הרבעת בהמה במועד | אסורה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L847) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L153) | הושבת תרנגולת לגדל אפרוחים במועד | אסורה לכתחילה |
 
 ## סימן 537
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L857) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L156) | דבר האבד | מותר לעשותו בחול המועד בלא שינוי (מיהו בכל מה דאפשר להקל בטירחא יעשה) (כל בו) לפיכך בית השלחין (פי' הארץ הצמאה) שהתחיל להשקותה קודם המועד מותר להשקותה שכיון שהתחיל להשקות קודם לכן אם לא ישקנה עכשיו תפסד אבל שדה הבעל שאין משקין אותו אלא להשביחה יותר אסור להשקות' |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L858) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L157) | אפילו בבית השלחין לא התירו אלא היכא דליכא טירחא יתירא כגון מן המעיין בין חדש בין ישן שהוא ממשיכו ומשקה אבל לא ידלה וישקה מן הבריכ' או ממי הגשמים מקובצים מפני שהוא טורח גדול אפי' ערוגה אחת חציה גבוה וחציה נמוך | אין דולים ממקום נמוך להשקו' מקום גבוה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L859) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L158) | נהרות המושכין מן האגמים | מותר להשקו' מהם בית השלחין במועד והוא שלא פסקו וכן הבריכו' שאמת המים עוברת ביניהם מותר להשקו' מהן וכן בריכה שנטפה מבית השלחין ועדיין היא נוטפ' מותר להשקו' ממנה בית השלחין אחרת והוא שלא פסק המעין המשקה בית השלחין העליונה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L860) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L159) | ירקות שרוצה לאכלן במועד | יכול לדלו' מים להשקותן כדי שיגדלו ויהיו ראוים למועד אבל אם אינו רוצה לאכלן במועד ועושה כדי להשביחן אסור |
-| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L861) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L160) | נושא הבדיקה — עושין החריצים שבעיקרי הגפנים כדי שיתמלאו מים ואם היו עשויות ונתקלקלו הרי זה מתקנן במועד (אבל אסור להעמיקן יותר מבראשונה): (המגיד פ"ח) | אין |
-| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L862) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L161) | אמת מים שנתקלקלה במועד | מתקנים אותה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L863) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L162) | משיכת מים מאילן לאילן<br>בלי השקיית כל השדה | מותרת |
-| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L864) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L163) | נושא הבדיקה — לפתוח מקום לשדה כדי שיכניסו בה מים להשקותה ואם עושה כדי לצוד דגים כדי לאוכלן במועד כגון שפותח למעלה מקום שיכנסו ולמטה מקום שיצאו מותר | אסור |
-| [9](../../ShulchanAruch/Books/OrachChayim/From481.lean#L865) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L164) | השוואת שדה לצורך חרישה במועד | אסורה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From481.lean#L866) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L165) | נושא הבדיקה — ללקט עצים מן השדה ליפותו לחרישה ואם ניכר שמכוין לצרכו שצריך לעצים כגון שנוטל הגדולים ומניח הקטנים מותר | אסור |
-| [11](../../ShulchanAruch/Books/OrachChayim/From481.lean#L867) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L166) | נושא הבדיקה — לקצץ ענפי האילן לתקנו ואם ניכר שמכוין בשביל הענפים להאכילן לבהמתו ולא לתקנו כגון שקוצץ כולן מצד אחד מותר | אסור |
-| [12](../../ShulchanAruch/Books/OrachChayim/From481.lean#L868) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L167) | נושא הבדיקה — מתליעין האילנו' ולא מזהמין (פי' מדביקים שם זבל כדי שלא ימות האילן) הנטיעו' אבל סכין האילנו' והפירות בשמן | אין |
-| [13](../../ShulchanAruch/Books/OrachChayim/From481.lean#L869) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L168) | אישות ועכברים שמפסידים בשדה אילן | מותר לצודן כדרכו שחופר גומא ותולה בה המצודה אפי' בשדה הלבן הסמוכה לשדה האילן מותר לצודן כדרכו שיוצאין ממנה ומפסידים האילן ואם אינה סמוכה לשדה האילן אין צדין אותן אלא ע"י שינוי שנועץ שפוד בארץ ומנענעו לכאן ולכאן עד שנעשי' גומא ותולה בה המצודה ויש אומרים שבשדה הלבן הסמוכה לשדה האילן אינו מותר אלא ע"י שינוי ואם אינה סמוכה לשדה האילן אסור אפי' ע"י שינוי |
-| [14](../../ShulchanAruch/Books/OrachChayim/From481.lean#L870) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L169) | נושא הבדיקה — מכניסין צאן לדיר בחול המועד לזבל השדה ואם הכניסן העכו"ם מעצמו מותר אף בשבת אפי' אם מחזיק לו טובה על שהכניסן ובלבד שלא יתן לו שכר ואפי' אינו נותן אלא שכר מזונו' אסור וביו"ט יכול ליתן לו שכר מזונו ובלבד שלא יתן לו שכר אחר ובחול המועד אפי' אם נותן לו שכר אחר מותר ובלבד שלא ישכירנו ולא יסייענו ולא ימסור לו שומר לנער הצאן (פירוש מוליכה ממקום למקום ומתוך כך הגללים מתנערים) ואם היה העכו"ם שכיר שבת שכיר חודש שכיר שנה מסייעין אותו בחול המועד ומוסרין לו שומר לנער הצאן | אין |
-| [15](../../ShulchanAruch/Books/OrachChayim/From481.lean#L871) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L170) | נושא הבדיקה — לקצור השדה בחול המועד אם אינו נפסד אם יעמוד עד לאחר המועד ואם אין לו מה יאכל אפי' מוצא בשוק לקנו' אין מצריכין אותו ליקח מן השוק אלא קוצר ומעמר ודש וזורה ובורר כדרכו ובלבד שלא ידוש בפרות והני מילי שאין צריך אלא לו לבדו אבל אם הוא צריך לדוש לצורך רבים דש אפילו בפרות | אסור |
-| [16](../../ShulchanAruch/Books/OrachChayim/From481.lean#L872) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L171) | כרם סמוך לבציר השכן<br>הפסד צפוי<br>לא כיוון למועד | מותר לבצור |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L857) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L158) | דבר האבד<br>אין טרחה יתרה או כיוון מלאכה | מותר לעשותו בחול המועד בלא שינוי |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L858) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L159) | בית השלחין<br>טורח יתר | אין היתר השקיה זה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L859) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L160) | נהרות המושכין מן האגמים<br>לא פסקו | מותר להשקו' מהם בית השלחין במועד |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L860) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L161) | ירקות שרוצה לאכלן במועד | יכול לדלו' מים להשקותן כדי שיגדלו ויהיו ראוים למועד |
+| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L861) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L162) | חריצים חדשים בעיקרי גפנים למים | אין עושים |
+| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L862) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L163) | אמת מים שנתקלקלה במועד | מתקנים אותה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L863) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L164) | משיכת מים מאילן לאילן<br>בלי השקיית כל השדה | מותרת |
+| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L864) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L165) | לפתוח מקום לשדה כדי שיכניסו בה מים להשקותה | אסור |
+| [9](../../ShulchanAruch/Books/OrachChayim/From481.lean#L865) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L166) | השוואת שדה לצורך חרישה במועד | אסורה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From481.lean#L866) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L167) | ללקט עצים מן השדה ליפותו לחרישה | אסור |
+| [11](../../ShulchanAruch/Books/OrachChayim/From481.lean#L867) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L168) | לקצץ ענפי האילן לתקנו | אסור |
+| [12](../../ShulchanAruch/Books/OrachChayim/From481.lean#L868) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L169) | סיכת אילנות ופירות בשמן | מותרת |
+| [13](../../ShulchanAruch/Books/OrachChayim/From481.lean#L869) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L170) | אישות ועכברים שמפסידים בשדה אילן | מותר לצודן כדרכו |
+| [14](../../ShulchanAruch/Books/OrachChayim/From481.lean#L870) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L171) | הכנסת צאן לדיר לשם זיבול<br>חול המועד | אסורה |
+| [15](../../ShulchanAruch/Books/OrachChayim/From481.lean#L871) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L172) | קציר במועד<br>אין הפסד בהמתנה<br>לא לצורך המועד | אסור |
+| [16](../../ShulchanAruch/Books/OrachChayim/From481.lean#L872) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L173) | כרם סמוך לבציר השכן<br>הפסד צפוי<br>לא כיוון למועד | מותר לבצור |
 
 ## סימן 538
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L882) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L176) | יין בבור<br>אונס<br>דבר האבד | גומר כדרכו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L883) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L177) | נושא הבדיקה — להכניס פירות מפני הגנבים אם אינם במקום המשתמר ומיהו יעשה בצנע' כגון שיכניסם בלילה ואם הוא דבר שיש בו פרסום בלילה יותר מביום כגון שצריך להכניסו באבוקו' ובקולות יכניסם ביום: הגה ואם אי אפשר לעשותן כי אם בפרהסיא הכל שרי בדבר האבד: (המגיד פרק ז' ומרדכי פרק מי שהפך) | מותר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L884) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L178) | העברת ממון בין ערים במועד<br>אין דבר האבד | אסורה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L885) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L179) | היו לו תאנים שטוחים בשדה ליבש וירא מהמטר | מותר לחפותם בקש אפילו חיפוי עב |
-| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L886) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L180) | מי שיש לו סחורה שאם לא יהפכנה ממטה למעלה תתקלקל | מותר להפכה בחול המועד |
-| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L887) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L181) | כיוון מלאכתו למועד ועשה במועד | הסעיף קובע הפקר בידי בית דין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L882) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L178) | יין בבור<br>אונס<br>דבר האבד | גומר כדרכו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L883) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L179) | להכניס פירות מפני הגנבים<br>אינם במקום משתמר ובצנעה | מותר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L884) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L180) | העברת ממון בין ערים במועד<br>אין דבר האבד | אסורה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L885) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L181) | היו לו תאנים שטוחים בשדה ליבש<br>וירא מהמטר | מותר לחפותם בקש |
+| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L886) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L182) | מי שיש לו סחורה<br>תתקלקל בלי היפוך | מותר להפכה במועד |
+| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L887) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L183) | כיוון מלאכתו למועד ועשה במועד | הסעיף קובע הפקר בידי בית דין |
 
 ## סימן 539
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L897) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L186) | כל סחורה | אסורה אפי' כל שהוא בין לקנות בין למכור ואפי' אם הלוה מעות על מנת שיתנו לו אח"כ יין או סחורה אחרת בפרעון חובו כדי להשתכר אינו יכול לילך ולתובעם אלא אם כן אינם מצויים אחר המועד דהוי ליה דבר האבד אם לא ילך בחול המועד למקומם ויתבעם: הגה מיהו אם נזדמן לו ריוח מרובה במועד יכול למכור בצנעה ויוציא לשמחת י"ט יותר ממה שהיה דעתו להוציא: (ב"י) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L898) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L187) | מי שהלוה לחבירו מעות | מותר לתבעו בחול המועד לגבות מעותיו ואין צריך לומר שמותר לגבו' חובו מן העכו"ם |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L899) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L188) | מכר לחבירו פרקמטיא קודם מועד | יש מי שאוסר לתבוע דמיה במועד אלא אם כן יהא לוקח אדם שאינו מצוי במקום המוכר ונזדמן לו בחול המועד דהוי דבר האבד ולי נראה שכיון שזקף עליו המעו' בחובו קודם המועד הוי ליה כהלואה ומותר לגבו' ממנו בחול המועד אפילו הוא אדם שמצוי במקום המוכר: הגה וכן מותר לקבול במשפט בשביל חובותיו המותרים לתבוע (מרדכי ס"פ מי שהפך) וכן מותר לעשות זקיפה עם חובותיו במועד כדי להבטיחן דכל זה בכלל דבר האבד ושרי: (המגיד פ"ז ונ"י פרקא קמא דמ"ק) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L900) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L189) | אם יש לו סחורה שאם לא ימכרנה עתה יפסיד מהקרן | מותר למכר' אבל אם לא יפסיד מהקרן לא ומ"מ אם הוא בענין שאם ימכרנה עתה יהיו לו מעות בריוח ויוציא יותר לשמחת יו"ט מותר למכור. ונראה לי שלא נאמרו דברים הללו אלא במי שיש לו מעו' מועטים וחס עליהם מלהוציא כל כך לשמחת י"ט ואילו היו לו מעות בריוח היה מוציא יותר אבל מי שיש לו מעות בריוח להוציא לשמחת יו"ט ככל אשר יתאוה ואין בדעתו להוציא כל כך לא נתיר לו למכור כדי שיוציא יותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L901) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L190) | אם הוא דבר שאינו מצוי תמיד לאחר המועד כגון ספינו' או שיירות שבאו או שהם מבקשים לצאת ומכרו בזול או לקחו ביוקר | מותר לקנו' ולמכור אפילו שלא לצורך תשמישו אלא לעשות סחורה ולהשתכר והוא הדין לירידים הקבועים מזמן לזמן (ואפי' מעיר לעיר ומותר ליסע בכה"ג) (ד"ע) אבל מקומות שיש להם יום השוק יום אחד בשבוע אינו מותר למכור ולקנות ביום השוק שבתוך המועד שאין זה דבר האבד שאם אינו נמכר ביום השוק שבתוך המועד ימכור ביום השוק שלאחר המועד: הגה ותגר שקונה מזה ומוכר לזה וחוזר וקונה ומוכר מותר דהוי דבר האבד: (כל בו) |
-| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L902) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L191) | מציאה | אסור לטרוח ולחפש עליה כגון נהר שהציף דגים על שפתו אסור לאספם כדי לכבשם אלא אם כן יהיו ראוים לאכול מהם במועד |
-| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L903) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L192) | הלוואה בתנאי שמונת הימים המתואר | מחלוקת היתר |
-| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L904) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L193) | עכו"ם שפרע לישראל יין בחובו | מותר לקבלו ממנו דכמציל מידו דמי |
-| [9](../../ShulchanAruch/Books/OrachChayim/From481.lean#L905) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L194) | יין הנצרך לשנה<br>הזדמנות חולפת<br>לא כיוון למועד | מותר לקנות כדי צרכו |
-| [10](../../ShulchanAruch/Books/OrachChayim/From481.lean#L906) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L195) | סחורה שאינה מתקיימת לצורך המועד | מותר למכור בגלוי |
-| [11](../../ShulchanAruch/Books/OrachChayim/From481.lean#L907) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L196) | מכירת כסות לצורך המועד | בצנעה בתנאי הסעיף |
-| [12](../../ShulchanAruch/Books/OrachChayim/From481.lean#L908) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L197) | נושא הבדיקה — לוקחים בתים ואבנים עבדים ובהמה (אלא) לצורך המועד או לצורך המוכר שאין לו מה יאכל או לצורך השכיר שמוליך הדברים הנקנים שאין לו מה יאכל: הגה ודוקא הני דאיכא פרסום בקנייתן ואוושי מלתא אבל שאר כלים נהגו לקנותן בצנעה: (המגיד) | אין |
-| [13](../../ShulchanAruch/Books/OrachChayim/From481.lean#L909) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L198) | להלוות לעכו"ם ברבית לאותם שרגילים ללות ממנו | מותר משום דהוי דבר האבד ולאותם שאינם רגילים ללוות גם כן מותר והוא שיקחו רבית של שבוע ראשון ויוציאנו בשמחת י"ט: הגה ומותר ליקח (ערבות) [הרבית] במועד על הלואה שיעשו אחר המועד: (הגהות אשירי) |
-| [14](../../ShulchanAruch/Books/OrachChayim/From481.lean#L910) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L199) | חלפנות בקביעות בחול המועד | אסורה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L897) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L188) | מסחר רגיל במועד<br>אין חריג | אסור אף בכלשהו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L898) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L189) | מי שהלוה לחבירו מעות | מותר לתבעו בחול המועד לגבות מעותיו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L899) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L190) | מכר לחבירו פרקמטיא קודם מועד<br>זקף בחוב קודם המועד<br>דעת המחבר | מותר לגבות במועד |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L900) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L191) | יש לו סחורה<br>עיכוב המכירה יפחית מהקרן | מותר למכור |
+| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L901) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L192) | הזדמנות מסחרית שאינה מצויה אחרי המועד<br>כגון שיירה המוכרת בזול | מותר לקנות ולהשתכר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L902) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L193) | מציאה | אסור לטרוח ולחפש עליה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L903) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L194) | הלוואה בתנאי שמונת הימים המתואר | מחלוקת היתר |
+| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L904) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L195) | עכו"ם שפרע לישראל יין בחובו | מותר לקבלו ממנו |
+| [9](../../ShulchanAruch/Books/OrachChayim/From481.lean#L905) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L196) | יין הנצרך לשנה<br>הזדמנות חולפת<br>לא כיוון למועד | מותר לקנות כדי צרכו |
+| [10](../../ShulchanAruch/Books/OrachChayim/From481.lean#L906) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L197) | סחורה שאינה מתקיימת לצורך המועד | מותר למכור בגלוי |
+| [11](../../ShulchanAruch/Books/OrachChayim/From481.lean#L907) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L198) | מכירת כסות לצורך המועד | בצנעה בתנאי הסעיף |
+| [12](../../ShulchanAruch/Books/OrachChayim/From481.lean#L908) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L199) | רכישת בית במועד<br>אין צורך למועד או למוכר הנזקק | אסורה |
+| [13](../../ShulchanAruch/Books/OrachChayim/From481.lean#L909) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L200) | להלוות לעכו"ם ברבית<br>לאותם שרגילים ללות ממנו<br>לפי הסעיף משום דבר האבד | מותר |
+| [14](../../ShulchanAruch/Books/OrachChayim/From481.lean#L910) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L201) | חלפנות בקביעות בחול המועד | אסורה |
 
 ## סימן 540
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L920) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L204) | בניין רגיל במועד<br>אין היתר מיוחד | אסור גם במעט |
-| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L921) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L205) | הסרת גבשושית בבית במועד | מותרת |
-| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L922) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L206) | סדקים שבגג | מותר לסתמן ביד וברגל אבל לא בכלי אומנות |
-| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L923) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L207) | צירי הדלת והמפתח (והמנעול) (גמרא) והצנור והקורה בין שהם של עץ בין שהם של ברזל שנשברו אפי' מעי"ט | יכול לתקנם בלא שינוי מפני שזה הפסד גדול הוא שאם יניח הפתח פתוח ודלתו' שבורות נמצא מאבד כל מה שבבית (ולכן מותר ובלבד שלא יכוין מלאכתו במועד) (רבי ירוחם) |
-| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L924) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L208) | נושא הבדיקה — לבנות מעשה הדיוט אבוס שתאכל בו הבהמ' | מותר |
-| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L925) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L209) | נושא הבדיקה — לבנו' מעשה הדיוט איצטבא לישב או לישן עליה | מותר |
-| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L926) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L210) | תנור וכיריים שאפשר שייבשו ויאפה בהם במועד | עושין ואם לאו אין עושין אותם: (וה"ה עשיית קדרות ואלפסין שרי בכהאי גוונא) (נ"י ספ"ק דמ"ק והמגיד פ"ח) ובין כך ובין כך בונים על חרס של תנור ועל הכירה הטפילה שלהם |
-| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L927) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L211) | תיקון ריחיים במועד | מותר בתנאי הסעיף |
+| [1](../../ShulchanAruch/Books/OrachChayim/From481.lean#L920) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L206) | בניין רגיל במועד<br>אין היתר מיוחד | אסור גם במעט |
+| [2](../../ShulchanAruch/Books/OrachChayim/From481.lean#L921) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L207) | הסרת גבשושית בבית במועד | מותרת |
+| [3](../../ShulchanAruch/Books/OrachChayim/From481.lean#L922) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L208) | סדקים שבגג | מותר לסתמן ביד וברגל |
+| [4](../../ShulchanAruch/Books/OrachChayim/From481.lean#L923) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L209) | צירי דלת שנשברו<br>הפסד גדול<br>לא כיוון מלאכתו למועד | מתקן בלי שינוי |
+| [5](../../ShulchanAruch/Books/OrachChayim/From481.lean#L924) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L210) | לבנות מעשה הדיוט אבוס שתאכל בו הבהמ' | מותר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From481.lean#L925) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L211) | לבנו' מעשה הדיוט איצטבא לישב או לישן עליה | מותר |
+| [7](../../ShulchanAruch/Books/OrachChayim/From481.lean#L926) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L212) | תנור וכיריים<br>יתייבשו וייאפו בהם במועד | עושים במועד |
+| [8](../../ShulchanAruch/Books/OrachChayim/From481.lean#L927) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L213) | תיקון ריחיים במועד | מותר בתנאי הסעיף |
 
 ## סימן 541
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L11) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L216) | נושא הבדיקה — לעשות מצודות דגים מערבה שהוא מעשה הדיוט אבל לא הארוגים מחוטים שהוא מעשה אומן: הגה ומותר לתקן הפתילות לנרות בחול המועד דמעשה הדיוט הוא: (נ"י פרק אלו מגלחין ור' ירוחם נ"ד ח"ה וב"י) | מותר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L12) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L217) | סירוג מיטות במועד | מותר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L13) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L218) | נושא הבדיקה — למעך בגדי פשתן בידים אחר הכיבוס כדי ללבנן ולרככן אבל אין עושין קשרי בתי ידים מפני שהוא מעשה אומן (ומותר להחליק הבגדים עם הזכוכית כדרכן הואיל והוא לצורך המועד) (סמ"ג ור' ירוחם) | מותר |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L14) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L219) | תיקון מנעלים קרועים במועד<br>ללא חריג | אסור אף לבקש מנכרי |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L15) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L220) | מי שצריך לו בגד במועד אם היה הדיוט ואינו מהיר באותה מלאכה | הרי זה עושה כדרכו ואם היה אומן מהיר הרי זה עושה אותה מעשה הדיוט דהיינו שיעשה תפירות רחבות ותפירה אחת למעלה ואחת למטה כשיני הכלב: הגה וכל אדם יחמיר על עצמו לתפור בשינוי זה ולא מהני לאומן לתפור ע"י שישנה באחיזת המחט בידו אלא בעינן שינוי הניכר. (תה"ד סימן פ"ז) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L11) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L218) | לעשות מצודות דגים מערבה | מותר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L12) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L219) | סירוג מיטות במועד | מותר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L13) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L220) | למעך בגדי פשתן בידים אחר הכיבוס כדי ללבנן ולרככן | מותר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L14) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L221) | תיקון מנעלים קרועים במועד<br>ללא חריג | אסור אף לבקש מנכרי |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L15) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L222) | מי שצריך לו בגד במועד<br>הדיוט שאינו מהיר בתפירה | תופר כדרכו |
 
 ## סימן 542
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L25) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L225) | אפי' מלאכות המותרו' אינם מותרו' לעשותן אלא לעצמו או לאחרים בחנם אבל בשכר | אסור ומיהו אם אינו נותן לו שכר קצוב אלא שאוכל עמו בשכרו מותר: הגה ודבר האבד מותר לעשות אפי' בשכר קצוב (כל בו) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L26) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L226) | פועל שאין לו מה לאכול<br>כדי שישתכר במועד | מותר להעסיקו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L25) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L227) | מלאכה מותרת לאחר<br>אין חריג שכר | יעשנה בחינם |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L26) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L228) | פועל שאין לו מה לאכול<br>כדי שישתכר במועד | מותר להעסיקו |
 
 ## סימן 543
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L36) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L231) | מלאכה אסורה במועד | אסור לבקש מנכרי לעשותה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L37) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L232) | עכו"ם שקבל מערב יום טוב לבנות ביתו של ישראל בקבלנות | אסור להניח לעשות בחול המועד אע"פ שהוא חוץ לתחום אבל אם נתן לו מלאכה בתלוש קודם המועד בקבלנות לעשותה בתוך ביתו של עכו"ם מותר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L38) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L233) | נושא הבדיקה — ליתן לעכו"ם מלאכה בקבולת או בשכיר יום שיעשנה אחר המועד ובלבד שלא ימדוד וישקול וימנה כדרך שעושה בחול: הגה ואף אם יעשה העכו"ם אחר כך מלאכה שרי הואיל והתנה עמו לעשותה אחר המועד (מרדכי ריש פרק מי שהפך וב"י ורבינו ירוחם) | מותר |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L36) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L233) | מלאכה אסורה במועד | אסור לבקש מנכרי לעשותה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L37) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L234) | עכו"ם שקבל מערב יום טוב<br>לבנות ביתו של ישראל בקבלנות<br>בתוך התחום | אין להניחו לבנות במועד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L38) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L235) | מוסר לנכרי למלאכה אחרי המועד<br>אינו מודד שוקל ומונה כבחול | מותר |
 
 ## סימן 544
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L48) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L238) | הסרת מכשולים בדרך לצורכי רבים במועד | מותרת |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L49) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L239) | בורות ומעיינות של רבים שנפל בהם עפר ואבנים ונתקלקלו | מותר לתקנם ואפי' אין רבים צריכים להם עתה כיון שאינו מעשה אומן אבל לחפור להם בורות מחדש שהוא מעשה אומן אם הרבים צריכים להם עתה מותר אפי' אם כוונו מלאכתן במועד ואפי' בפרהסיא ובטירחא יתירתא ואם אין צריכין להם עתה לא יעשו אבל בורות שיחין ומערות של יחיד אסור לחפור אותם מחדש ואפי' צריך להם עתה ואם היו עשוים כבר ונתקלקלו אם צריך להם עתה מותר לתקנם ואם אין צריך להם עתה אסור לתקנם אבל מותר להמשיך מים לתוכם אפי' אין צריך להם עתה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L48) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L240) | הסרת מכשולים בדרך לצורכי רבים במועד | מותרת |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L49) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L241) | בורות ומעיינות של רבים<br>שנפל בהם עפר ואבנים ונתקלקלו | מותר לתקנם |
 
 ## סימן 545
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L59) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L244) | נושא הבדיקה — לכתוב בחה"מ ואפי' להגיה אות אחת בספר אסור: הגה ולצורך רבים יש אוסרים כל שאינו צורך המועד (תה"ד סי' פ"ה) ויש מתירין (כל בו וב"י) ונהגו להקל בכתב שלנו שאינו מעשה אומן | אסור |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L60) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L245) | נראה לי שאם אין להם ס"ת | כשר לקרו' בו בצבור מותר להגיהו בחה"מ כדי לקרות בו בציבור וכן בספרי מקרא וגמרא שצריך לקרו' במועד מותר להגיה' במועד משום דהוי דבר האבד ואם אין להם ס"ת כלל אם אפשר לכתבו כולו בחה"מ ע"י סופרי' הרבה יכתבוהו דצורך המועד הוא לקרות בתורה בציבור במועד: הגה והוא הדין שאר ספרים ללמוד בהם (תה"ד סימן פ"ה ורוקח) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L61) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L246) | כתיבת תפילין לעצמו במועד | מותרת |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L62) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L247) | נושא הבדיקה — לכתוב חשבונותיו ולחשוב יציאותיו: הגה וה"ה הכתבים שכותבים כשמלוים על משכונות שרי (הגהת מרדכי כל בו ומהרי"ל ס"פ מי שהפך) | מותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L63) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L248) | נושא הבדיקה — לכתוב שטר קדושין ושטרי פסיקתא גיטין שוברים דייתיקי מתנות פרוזבולין אגרו' שום ואגרו' מזון (פי' שטרי פסיקתא שאדם פוסק לתת לבנו או לבתו כך וכך. ופירוש דייתיקי שטר דא תהא למיקם ולהיות. ופירוש פרוזבול פרוזבלי ובוטי כלומר תקנת המלוה שלא יאבד ממונו והקנה ללוה שימצא מי שילוונו. ופירוש אגרות שום ששמו בית דין נכסי לוה ונתנום למלוה. ואגרת מזון שמכרו בית דין את הקרקע למזון האשה והבנות וכתבו מעשה בית דין על זה. אי נמי מי שקיבל עליו לזון את בת אשתו) שטרי חליצה ומיאונין ושטרי ברורין ופסקי דינין: הגה ומותר לכתוב כתובה במועד (כל בו) ויש אוסרים (סמ"ק) ואגרת שאלת שלום שאדם שולח לחבירו ואפילו על דבר פרקמטיא שאינה אבודה (ויש אוסרים בשאלת שלום) (טור בשם ה"ג): ונהגו להחמיר אפילו בכתיבה שלנו שהיא כתיבה משיט"א) | מותר |
-| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L64) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L249) | נושא הבדיקה — כותבין שטרי חוב במועד ואם אינו מאמינו מלוה ללוה (והלוה צריך למעות) או שאין לו לסופר מה יאכל הרי זה יכתוב: הגה ומותר לכתוב שטר מכירה במועד (תוספות) אבל אין לכתוב שטר אריסות וקבלנות שקיבל קודם המועד (רבינו ירוחם) | אין |
-| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L65) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L250) | בכל הדברים שמותר לכתוב אפי' בלא שינוי | מותר וכל מה שאסור לכתוב אפי' ע"י שינוי אסור: הגה ובלוחות של שעוה מותר לכתוב לפי שאינו כתב המתקיים. (ב"י בשם א"ח) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L66) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L251) | מי ששלחו לשאול ממנו שאלה ואין השליח רוצה להתעכב עד אחר המועד | מותר לכתבה וכן מותר להעתיקה מפני שחשוב דבר האבד |
-| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L67) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L252) | ואם שמע דבר חידוש | מותר לכתבו כדי שלא ישכח וכן אם ראה ספר מחודש מותר להעתיקו אם לא ימצא להעתיק לאחר המועד |
-| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L68) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L253) | חול המועד | דנים דיני ממונות |
-| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L69) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L254) | תביעה על חובות במועד | מותר לקבול |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L59) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L246) | הגהת אות בספר במועד<br>אין היתר מיוחד | אסורה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L60) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L247) | אין ספר תורה כשר לציבור | מותר להגיה במועד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L61) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L248) | כתיבת תפילין לעצמו במועד | מותרת |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L62) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L249) | לכתוב חשבונותיו ולחשוב יציאותיו | מותר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L63) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L250) | כתיבת שטר קידושין | מותרת במועד |
+| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L64) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L251) | שטר חוב<br>מאמין ללווה<br>לסופר יש מה לאכול | אין כותבים במועד |
+| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L65) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L252) | בכל הדברים שמותר לכתוב | אין צורך בשינוי |
+| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L66) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L253) | מי ששלחו לשאול ממנו שאלה<br>ואין השליח רוצה להתעכב עד אחר המועד | מותר לכתוב תשובה במועד |
+| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L67) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L254) | שמע דבר חידוש | מותר לכתבו כדי שלא ישכח |
+| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L68) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L255) | חול המועד | דנים דיני ממונות |
+| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L69) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L256) | תביעה על חובות במועד | מותר לקבול |
 
 ## סימן 546
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L79) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L259) | נושא הבדיקה — נושאין נשים במועד לא בתולות ולא אלמנות ולא מייבמין ומותר לארס<br>מתקיים — לא יעשו סעוד' אירוסין הארוס בבית ארוסתו בשעת אירוסין ומותר לעשו' ריקודין ומחולות לעשו' סעודת האריס עם מריעיו שלא בבי' ארוסתו וכן לסעוד הארוס בבי' ארוסתו שלא בשעת אירוסין מותר | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L80) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L260) | מחזיר גרושתו מן הנישואין במועד | מותר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L81) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L261) | הכל | מותרים לישא בערב הרגל ולעשות סעודה ברגל בין בתולות בין אלמנות |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L82) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L262) | נושא הבדיקה — לעשות ברגל סעודת ברית מילה וכן סעודת פדיון הבן | מותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L83) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L263) | תכשיטי אישה במועד | מותרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L79) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L261) | נישואין במועד | אסורים גם לאלמנה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L80) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L262) | מחזיר גרושתו מן הנישואין במועד | מותר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L81) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L263) | נישואין בערב הרגל | מותר גם לעשות סעודה ברגל |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L82) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L264) | לעשות ברגל סעודת ברית מילה וכן סעודת פדיון הבן | מותר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L83) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L265) | תכשיטי אישה במועד | מותרים |
 
 ## סימן 547
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L93) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L268) | חול המועד | אסור בהספד ותעני' לפיכך אין מניחין את המטה ברחוב שלא להרגיל את ההספד ומטעם זה אין מוליכין המת לבית הקברו' עד שיהי' הקבר מתוקן |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L94) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L269) | נשים עונות יחד במועד | מותר לענות כאחת |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L95) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L270) | כל שלשים יום לפני המועד | אסור להספיד על מת שמת לו מלפני שלשים יום קודם המועד ואפילו אם יש לו הספד בלא זה כגון שמת לו מת בתוך שלשים שמותר לספדו אפי' מת ערב הרגל אסור להספיד עמו על המת שמת לפני שלשים יום קודם המועד |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L96) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L271) | שמועה בתוך שלושים לפני הרגל | המחבר נוטה להתיר הספד |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L97) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L272) | יראה לי שמה שאנו | נוהגים בתשלום השנה לספוד המת ולהזכיר נשמתו אינו בכלל זה ומותר לעשותו בתוך שלשים לרגל |
-| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L98) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L273) | נושא הבדיקה — קורעין על המת בחול המועד אלא לקרוביו שהם חייבים להתאבל עליו וכן על חכם או על אדם כשר או אם עמד שם בשעת יציאת נשמה ועל קרוב שחייב להתאבל עליו ועל חכם קורע אפילו אינו בפניו אלא שבאה לו שמועה במועד אם הוא בתוך שלשי' ועל אדם כשר אינו קורע אא"כ ידע בין מיתה לקבורה: הגה ויש חולקים ונהגו בני אשכנז שלא לקרוע במועד כי אם על אביו ואמו ועל שאר המתים קורעים לאחר המועד (מהרי"ל ותה"ד סי' רפ"ח) ובמקום שאין מנהג יש לקרוע על כלם | אין |
-| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L99) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L274) | אינו חייב באבלות<br>אין מדובר בחכם | אין חולץ כתף |
-| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L100) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L275) | הבראה ברחבה במועד | מוגבלת לקרובים |
-| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L101) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L276) | הבראה על חכם במועד | הכול מברים ברחבה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L102) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L277) | חול המועד | עושים צורכי המת |
-| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L103) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L278) | נושא הבדיקה — חופרין כוכין בחפירה וקברו' בבנין בחול המועד להיות מוכנים למת שימו' אבל מחנכין אותם שאם היה ארוך מקצרו או מאריכו או מרחיבו | אין |
-| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L104) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L279) | נושא הבדיקה — לתלוש עשבים ועפר בחול המועד בבית הקברו' כמו שנוהגים לעשו' בחול (דין צידוק הדין במועד עיין בי"ד סי' ת"א סעיף ו') | אין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L93) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L270) | חול המועד<br>אין חריג | אסור בהספד ותעני' |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L94) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L271) | נשים עונות יחד במועד | מותר לענות כאחת |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L95) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L272) | כל שלשים יום לפני המועד<br>מת לפני שלושים יום | אין מספידים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L96) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L273) | שמועה בתוך שלושים לפני הרגל | המחבר נוטה להתיר הספד |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L97) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L274) | הספד בתום השנה<br>לפי המחבר | אינו בכלל האיסור הקודם |
+| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L98) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L275) | קרוב החייב באבלות<br>חול המועד<br>לפי המחבר | קורע |
+| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L99) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L276) | אינו חייב באבלות<br>אין מדובר בחכם | אין חולץ כתף |
+| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L100) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L277) | הבראה ברחבה במועד | מוגבלת לקרובים |
+| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L101) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L278) | הבראה על חכם במועד | הכול מברים ברחבה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L102) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L279) | חול המועד | עושים צורכי המת |
+| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L103) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L280) | הכנת קבר לצורך עתידי | אין חופרים במועד |
+| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L104) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L281) | תלישת עשבים בבית הקברות כמנהג חול | אסורה במועד |
 
 ## סימן 548
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L116) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L284) | הקובר את מתו בתוך הרגל לא חל עליו אבילו' ברגל אלא לאחר הרגל | מתחיל למנות ז' ונוהג בהם אבילות ומונה שלשים מיום הקבורה ונוהג בשאר השלשים ככל גזירות שלשים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L117) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L285) | במקומות שעושין שני ימים טובים מונה השבעה מיום | טוב שני האחרון אף ע"פ שאינו נוהג בו אבילות הואיל ומדבריהם הוא עולה לו מן המנין ומונה מאחריו ו' ימים בלבד: הגה אם יום שני של ראש השנה עולה למנין ז' עיין בי"ד סי' שצ"ט סי"ג בהגהות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L118) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L286) | הקובר את מתו ביו"ט שני של גליות שהוא יו"ט האחרון או ביו"ט שני של עצרת נוהג בו אבילות אם היה אותו היום יום מיתה וקבורה הואיל ויום | טוב שני מדבריהם ואבילו' יום ראשון של תורה ידחה עשה של דבריהם מפני עשה של תורה אבל אם קברו אותו ביו"ט שני של ראש השנה אינו נוהג בו אבילו' ששניהם כיום ארוך: הגה ויש חולקים וס"ל דאין נוהג אבילות בשום י"ט שני וכן מנהג פשוט ואין לשנות (ר"ת והרא"ש) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L119) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L287) | קבר ברגל | אין אבלות בפרהסיה ברגל |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L120) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L288) | אע"פ שאין אבילו' נוהג במועד אנינו' נוהג בו שאם מת לו מת בחול המועד | אסור בדברים שאונן אסור בהם ואם מת ביום טוב ואינו רוצה לקברו בו ביום אין עליו דין אנינו' אלא אם כן צריך להחשיך על התחום להכין לו צרכי קבורה אז חל עליו דין אנינות משעה שמחשיך אבל אם מת בי"ט שני והוא רוצה לקברו בו ביום או ביום טוב ראשון ורוצה לקברו ע"י עכו"ם חל עליו אנינו' |
-| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L121) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L289) | נפטר ברגל | עוסקים בניחום גם ברגל |
-| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L122) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L290) | מת לו מת קודם הרגל ונהג אבילו' אפי' שעה א' לפני הרגל בטלה ממנו גזירת שבעה וימי הרגל עולים למנין שלשים | הרי ז' לפני הרגל והרגל ומשלים עליהם עד שלשים ודוקא שנהג אבילו' באותו שעה אבל אם שגג או הזיד ולא נהג אבילו' או שהיה סמוך לחשכה ולא היה יכול לנהוג אין הרגל מבטל האבילו' ודינו כדין קובר מתו ברגל |
-| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L123) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L291) | אם נהג שבעה ופגע בו הרגל מבטל ממנו גזיר' שלשים אפי' חל יום שבעה בערב הרגל | מותר לספר ולכבס בערב הרגל: הגה וה"ה הרחיצה לדידן דנוהגין איסור רחיצה כל שלשים ומותר לרחוץ סמוך לערב ואין צריך להמתין עד הלילה (הגהות מיימוני ומרדכי והגהות אשירי) ואין צריך לו' אם חל יום ח' להיו' בשבת ערב הרגל שמותר לספר בערב שבת ואם לא גילח בערב הרגל מותר לגלח אחר הרגל שהרי כבר נתבטל ממנו גזיר' שלשים אבל בתוך הרגל לא יגלח כיון שהיה אפשר לו לגלח קודם הרגל ואם חל יום שבעה שלו בשבת ערב הרגל מותר לגלח בחול המועד כיון שלא היה אפשר לו לגלח קודם |
-| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L124) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L292) | הא דרגל מבטל גזיר' שלשים בשאר מתים אבל באביו ואמו שאסור לספר עד שיגערו בו חבריו אפילו פגע בו הרגל לאחר שלשים יום | אינו מבטל |
-| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L125) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L293) | ואם חל א' מימי האבילו' חוץ מהשביעי בערב הרגל | מותר לכבס ולא ילבשנו עד הלילה וטוב ליזהר מלכבס עד אחר חצות כדי שיהא ניכר שמפני הרגל הוא מכבס אבל לרחוץ אסור עד הלילה ויש מתירין לרחוץ אחר תפלת המנחה סמוך לחשיכה: הגה ולדידן דנוהגים איסור רחיצה כל ל' אסור לרחוץ דהא הרגל לא בטל ממנו רק גזירת שבעה וה"ה לענין כבוס במקום דנוהגין איסור כבוס כל שלשים |
-| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L126) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L294) | ראש השנה לעניין ביטול אבלות | נחשב כרגל |
-| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L127) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L295) | נהג שעה אחת לפני הפסח אותה שעה חשובה כשבעה ושמונה ימי הפסח | הרי חמשה עשר ומשלים עליהם (עוד) ט"ו |
-| [13](../../ShulchanAruch/Books/OrachChayim/From541.lean#L128) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L296) | שעה אחת לפני עצרת חשובה כשבעה ועצרת כיון שאם לא הקריב קרבנות עצרת בעצרת | יש לו תשלומין כל ז' חשיב כז' הרי י"ד ומשלים עליהם (עוד) י"ו ויום שני של עצרת עולה למנין הי"ו |
-| [14](../../ShulchanAruch/Books/OrachChayim/From541.lean#L129) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L297) | נהג אבלות שעה לפני ראש השנה | בטלה גזרת שבעה |
-| [15](../../ShulchanAruch/Books/OrachChayim/From541.lean#L130) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L298) | נהג אבלות שעה לפני יום כיפור | בטלה גזרת שבעה |
-| [16](../../ShulchanAruch/Books/OrachChayim/From541.lean#L131) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L299) | שעה אחת לפני החג והחג | הרי י"ד ושמיני עצרת שבעה הרי כ"א יום ויום שני של שמיני עצרת הרי כ"ב ומשלים עליהם ח' |
-| [17](../../ShulchanAruch/Books/OrachChayim/From541.lean#L132) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L300) | שמע שמועה קרובה בשבת או ברגל ולמוצאי שבת ורגל נעשית רחוקה | דינו כדין שמע שמועה רחוקה אחר השבת והרגל אלא שבשבת וברגל נוהג דברים שבצנעה |
-| [18](../../ShulchanAruch/Books/OrachChayim/From541.lean#L133) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L301) | שמע שמועה רחוקה בשבת או ברגל | אינו נוהג בהם אפי' דברים שבצנעה אלא למוצאי שבת או הרגל נוהג שעה אחת ודיו |
-| [19](../../ShulchanAruch/Books/OrachChayim/From541.lean#L134) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L302) | שמועה קרובה בשבת | שבת נחשבת יום אחד |
-| [20](../../ShulchanAruch/Books/OrachChayim/From541.lean#L135) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L303) | אם עשרה ימים אחר החג שמע שמת לו מת בערב החג אע"פ שאם נמנה שעה אחת לפני החג שבעה ושבעת ימי החג ויום שמיני עצרת כ"א ועשרה ימים אחרים הרי ל"א | אין לזה דין שמועה רחוקה אלא דין שמועה קרובה שאין הרגל עולה למי שלא נהג אבילות קודם לו כלל וכל שכן למי שלא היה יודע שמת לו מת |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L116) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L286) | הקובר את מתו בתוך הרגל | לא חל עליו אבילו' ברגל אלא לאחר הרגל |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L117) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L287) | במקומות שעושין שני ימים טובים<br>קבר בחול המועד | יום טוב שני האחרון עולה למניין שבעה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L118) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L288) | הקובר את מתו ביו"ט שני של גליות<br>שהוא יו"ט האחרון<br>מיתה וקבורה בו ביום<br>לפי המחבר | נוהג אבלות באותו יום |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L119) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L289) | קבר ברגל | אין אבלות בפרהסיה ברגל |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L120) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L290) | מת לו מת בחול המועד לפני קבורה | נוהגת אנינות |
+| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L121) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L291) | נפטר ברגל | עוסקים בניחום גם ברגל |
+| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L122) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L292) | מת לו מת קודם הרגל<br>ונהג אבילו' אפי' שעה א'<br>לפני הרגל | בטלה גזרת שבעה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L123) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L293) | נהג שבעה<br>ופגע בו הרגל<br>שאר מתים | מבטל ממנו גזיר' שלשים |
+| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L124) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L294) | אבל על אביו או אמו<br>טרם גערו בו חבריו | הרגל אינו מבטל מגבלת תספורת |
+| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L125) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L295) | אבל בערב הרגל<br>אחד מששת ימי האבלות הראשונים | מותר לכבס ולא ללבוש עד הלילה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L126) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L296) | ראש השנה לעניין ביטול אבלות | נחשב כרגל |
+| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L127) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L297) | נהג שעה אחת לפני הפסח | נחשבת כשבעה ימים |
+| [13](../../ShulchanAruch/Books/OrachChayim/From541.lean#L128) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L298) | נהג אבלות שעה לפני שבועות | נחשבת כשבעה |
+| [14](../../ShulchanAruch/Books/OrachChayim/From541.lean#L129) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L299) | נהג אבלות שעה לפני ראש השנה | בטלה גזרת שבעה |
+| [15](../../ShulchanAruch/Books/OrachChayim/From541.lean#L130) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L300) | נהג אבלות שעה לפני יום כיפור | בטלה גזרת שבעה |
+| [16](../../ShulchanAruch/Books/OrachChayim/From541.lean#L131) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L301) | נהג שעה קודם סוכות<br>עבר שמיני עצרת | עולים עשרים ואחד יום |
+| [17](../../ShulchanAruch/Books/OrachChayim/From541.lean#L132) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L302) | שמע שמועה קרובה<br>שבת או רגל<br>נעשית רחוקה בצאתם | דינה כשמועה רחוקה |
+| [18](../../ShulchanAruch/Books/OrachChayim/From541.lean#L133) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L303) | שמע שמועה רחוקה<br>בשבת או ברגל | אין נוהג אפילו דברים שבצנעה |
+| [19](../../ShulchanAruch/Books/OrachChayim/From541.lean#L134) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L304) | שמועה קרובה בשבת | שבת נחשבת יום אחד |
+| [20](../../ShulchanAruch/Books/OrachChayim/From541.lean#L135) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L305) | שמע עשרה ימים אחרי החג על מיתה בערב החג | שמועה קרובה |
 
 ## סימן 549
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L147) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L308) | עשרה בטבת<br>אין פטור | נכלל בארבעת הצומות |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L148) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L309) | אף על גב דכתיב בקרא בחדש הרביעי בתשעה לחודש הובקעה העיר | אין מתענין בט' בו אלא בי"ז בו מפני שאף על פי שבראשונה הובקעה בט' בו כיון שבשניה הובקעה בי"ז בו תקנו להתענות בי"ז בו משום דחורבן בית שני חמיר לן |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L147) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L310) | עשרה בטבת<br>אין פטור | נכלל בארבעת הצומות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L148) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L311) | הצום על הבקעת העיר | בי״ז בתמוז ולא בט׳ |
 
 ## סימן 550
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L158) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L314) | משלושת הצומות הקלים<br>מעוברת המצטערת הרבה<br>לפי ההגהה | אין להתענות לפי הסעיף |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L159) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L315) | צומות הללו חוץ מט' באב | מותרים ברחיצה וסיכה ונעיל' הסנדל ותשמיש המטה ואין צריך להפסיק בהם מבעוד יום |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L160) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L316) | ארבעת הצומות שחלו בשבת | נדחים לאחר שבת |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L161) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L317) | שבת שלפני תשעה באב | אין מכריזים הצום |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L158) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L316) | משלושת הצומות הקלים<br>מעוברת המצטערת הרבה<br>לפי ההגהה | אין להתענות לפי הסעיף |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L159) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L317) | צומות הסעיף מלבד תשעה באב | רחיצה וסיכה מותרות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L160) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L318) | ארבעת הצומות שחלו בשבת | נדחים לאחר שבת |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L161) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L319) | שבת שלפני תשעה באב | אין מכריזים הצום |
 
 ## סימן 551
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L174) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L322) | משנכנס אב | ממעטין בשמחה ובר ישראל דאית ליה דינא בהדי עכו"ם לישתמיט מיניה דריע מזליה: הגה מילה שהיא מר"ח עד ט' באב נוהגין שהמוהל ובעל ברית ואבי הבן לובשין בגדי שבת (מנהגים) אבל בלאו הכי אסור אפי' בשבת של חזון אין מחליפין ללבוש בגדי שבת כי אם הכתונת לבד (מרדכי הל' ט"ב והגהות אשירי פ"ד דתענית ואגודה ורוקח) אבל פורשין פרוכת של שבת אם לא שאירע ט' באב בשבת ונדחה שאז אין פורשין פרוכת של שבת ומי שיש לו נישואין בשבת נחמו מותר ללבוש בגדי שבת בשבת של חזון: (מהרי"ל) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L175) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L323) | מראש חודש אב עד התענית | ממעטים בבניין של שמחה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L176) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L324) | שבוע שחל בו ט' באב | אסורים לספר ולכבס אפי' אינו רוצה ללובשו עתה אלא להניחו לאחר ט' באב ואפי' אין לו אלא חלוק אחד אסור וכן המכובסים מקודם בין ללבוש בין להציע בהם המטה ואפי' מטפחו' הידים והשלחן אסור וכיבוס שלנו מותר אבל גיהוץ (פי' מעבירין על הבגדים אבן חלוק להחליקו. ערוך) שלנו אסור וכלי פשתן אין בהם משום גיהוץ והרי הם ככיבוס שלנו ומותר והני מילי לגוהצן ולהניחן עד אחר תשעה באב אבל אסור ללבשן בשבוע זה ונהגו לאסור אפי' כלי פשתן ואפי' בכיבוס שלנו בין ללבוש בין לכבס ולהניח ואין להקל בדבר כיון שנהגו וכ"ש דאפשר דמדינא נמי אסור שהרי יש מי שכתב דכיבוס שלנו קרוי (גיהוץ) לשל בני בבל שאין מתלבנים יפה לפי שמימיהם הם עכורים שאינה ארץ הרים וגבעות כארץ ישראל וכיבוס של שאר ארצות אפשר שהוא ככיבוס של ארץ ישראל ואסור ועוד יש מי שפירש דגיהוץ היינו מים ואפר או נתר ובורית וכבוס היינו במים לבד ובזמן הזה אין מכבסים במים לבד ונמצא שכל כיבוס של זמן זה הוי גיהוץ ואסור מדינא אפי' בכלי פשתן ללבשן מיהא: הגה ואנו נוהגין להחמיר בכל זה מתחילת ר"ח עד אחר התענית אם לא לצורך מצוה כגון אשה הלובשת לבנים מותרת לכבס וללבוש לבנים ולהציע תחתיה (רוקח וא"ז) אבל בט' באב עצמו לא תלבש לבנים רק לובשת חלוק בדוק ויפה (הגהות שערי דורא) וכן לכבוד שבת לובשים כלי פשתן ומציעין לבנים כמו בשאר שבתות ואסור ליתן כלים לכובסת עכו"ם לכבס מר"ח ואילך אבל קודם ר"ח מותר לתת אע"פ שכובסת אחר ר"ח. (תוספות פ"ד דתענית ומהרי"ל) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L177) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L325) | לאחר התענית | מותר לספר ולכבס מיד ואם חל תשעה באב ביום ראשון או בשבת ונדחה לאחר השבת מותר בשתי השבתות בין שקודם התענית בין שאחריו ויש מי שאומר שנהגו לאסור כל שבוע שלפניו חוץ מיום ה' ויום ו': הגה ונוהגין להחמיר מתחלת ר"ח לענין כיבוס אבל תספורת נוהגים להחמיר מי"ז בתמוז: (מנהגים) |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L178) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L326) | נושא הבדיקה — לעבריות לכבס בגדי העכו"ם בשבוע זו | אסור |
-| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L179) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L327) | כלים חדשים בין לבנים בין צבועים בין של צמר בין של פשתן | אסור ללבוש בשבת זה: (ואנו מחמירין מראש חדש ואילך) |
-| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L180) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L328) | תיקון בגדים חדשים<br>מראש חודש אב | יש להחמיר |
-| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L181) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L329) | נמנעות מעריכת שתי מצמר מתחילת אב | מנהג מוכר |
-| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L182) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L330) | לפי הנוסח — יש נוהגים | שלא לאכול בשר ושלא לשתות יין בשבת זו (ומותר בחומץ של יין) (אגודה ומהרי"ל) ויש שמוסיפין מראש חדש עד התענית ויש שמוסיפין מי"ז בתמוז: הגה ומצניעים מר"ח ואילך הסכין של שחיטה (ר' ירוחם ני"א ח"ג והגהות מיימוני) שאין שוחטים כי אם לצורך מצוה) כגון לחולה או שבת או מילה או פדיון הבן וכיוצא בו |
-| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L183) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L331) | לפי הנוסח — יש מי שאומר ש<br>הנוהגים שלא לאכול בשר בימים הנזכרים | מותרים בתבשיל שנתבשל בו בשר ואסורים בבשר עוף ובשר מלוח ויין תוסס ומותר לשתות יין הבדלה וברכת המזון: הגה ונוהגין להחמיר שלא לשתות יין בברכת המזון ולא בהבדלה (תשובת מהרי"ל סי' ק"ו) אלא נותנים לתינוק ובמקום דליכא תינוק מותר בעצמו לשתות הבדלה ובסעודת מצוה כגון מילה ופדיון הבן וסיום מסכת וסעודת אירוסין אוכלין בשר ושותין יין כל השייכין לסעודה אבל יש לצמצם שלא להוסיף ובשבוע שחל ט' באב בתוכה אין לאכול בשר ולשתות יין רק מנין מצומצם וזה אפי' בערב ת"ב שרי (מנהגים ומהרי"ל) ובלבד שלא יהיה בסעודה שמפסיק בה: (ד"ע) |
-| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L184) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L332) | מנהג איסור בשר<br>אין היתר מיוחד | אכילה נחשבת פריצת גדר |
-| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L185) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L333) | תספורת שבוע זה אחד ראשו ואחד כל שער שבו | אסור |
-| [13](../../ShulchanAruch/Books/OrachChayim/From541.lean#L186) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L334) | שיער זקן המעכב אכילה | מותר לקצר את המעכב |
-| [14](../../ShulchanAruch/Books/OrachChayim/From541.lean#L187) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L335) | נושא הבדיקה — לגדולים לספר לקטנים ולכבס כסותם בשב' שחל ט' באב להיות בתוכה: הגה מיהו בגדים שמלפפין בהם הקטנים לגמרי שמוציאים בהם רעי ומשתינין בהם הני ודאי משרא שרי ואפי' בבגדי שאר הקטנים נוהגים להקל: (ב"י) | אסור |
-| [15](../../ShulchanAruch/Books/OrachChayim/From541.lean#L188) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L336) | מי שתכפוהו אבילות של מת ושל שבת זו והכביד שערו | מיקל בתער אבל לא במספרים ומכבס כסותו במים אבל לא בנתר ובחול |
-| [16](../../ShulchanAruch/Books/OrachChayim/From541.lean#L189) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L337) | לפי הנוסח — יש נוהגים | שלא לרחוץ מראש חודש ויש שאין נמנעין אלא בשבת זו ויש מתענים מי"ז בתמוז עד ת"ב: הגה ולצורך מצוה שרי ולכן נדה רוחצת וטובלת (מהרי"ל) ואפי' אם טובלת ליל י' באב מותר לה לרחוץ בערב ת"ב אם א"א לה לרחוץ ליל י' (אגודה) ונראה דה"ה אשה הלובשת לבנים יכולה לרחוץ מעט כדרכה כשאר שנה הואיל ואינה עושה לתענוג רק לצורך מצוה ונוהגין שלא לרחוץ אפי' בצונן מר"ח ואילך (ת"ה סי' ק"ו) אפי' בע"ש של חזון אסור לרחוץ כי אם ראשו ופניו ידיו ורגליו בצונן (מהרי"ל ותשובת מהרי"ל סי"ו וב"י) ויש מקילין בחפיפת הראש בחמין למי שרגיל בכך כל שבת |
-| [17](../../ShulchanAruch/Books/OrachChayim/From541.lean#L190) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L338) | נושא הבדיקה — ליזהר מלומר שהחיינו בין המצרים על פרי או על מלבוש אבל על פדיון הבן אומר ולא יחמיץ המצוה: (וכן בפרי שלא ימצא אחר ט' באב מותר לברך ולאכלו בין המצרים) (בנימין זאב סימן קס"ג ותשובת מהרי"ל) | טוב |
-| [18](../../ShulchanAruch/Books/OrachChayim/From541.lean#L191) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L339) | נושא הבדיקה — ליזהר מי"ז בתמוז עד ט' באב שלא לילך יחידי מד' שעות עד ט' שעות (משום שבהם קטב מרירי שולט) ולא יכו התלמידים בימים ההם | צריך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L174) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L324) | משנכנס אב | ממעטין בשמחה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L175) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L325) | מראש חודש אב עד התענית | ממעטים בבניין של שמחה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L176) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L326) | שבוע שחל בו ט' באב<br>אין היתר מיוחד | אסורים לספר ולכבס |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L177) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L327) | לאחר התענית<br>מחבר | מותר לספר ולכבס מיד |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L178) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L328) | כיבוס בגדי נכרים בשבוע שחל בו תשעה באב | אסור |
+| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L179) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L329) | בגדים חדשים<br>שבוע שחל בו תשעה באב | אין לובשים גם צבעוניים |
+| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L180) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L330) | תיקון בגדים חדשים<br>מראש חודש אב | יש להחמיר |
+| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L181) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L331) | נמנעות מעריכת שתי מצמר מתחילת אב | מנהג מוכר |
+| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L182) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L332) | שבוע שחל בו תשעה באב<br>המנהג הראשון | נמנעים מבשר ויין |
+| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L183) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L333) | נוהג איסור בשר<br>תבשיל שהתבשל בו בשר<br>לדעה המובאת | מותר |
+| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L184) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L334) | מנהג איסור בשר<br>אין היתר מיוחד | אכילה נחשבת פריצת גדר |
+| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L185) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L335) | שבוע שחל בו תשעה באב | איסור תספורת חל גם על שער הגוף |
+| [13](../../ShulchanAruch/Books/OrachChayim/From541.lean#L186) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L336) | שיער זקן המעכב אכילה | מותר לקצר את המעכב |
+| [14](../../ShulchanAruch/Books/OrachChayim/From541.lean#L187) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L337) | גדול המספר קטן<br>שבוע שחל בו תשעה באב | אסור |
+| [15](../../ShulchanAruch/Books/OrachChayim/From541.lean#L188) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L338) | מי שתכפוהו אבילות של מת<br>סמוך לשבוע זה והכביד שערו | מכבס במים בלבד |
+| [16](../../ShulchanAruch/Books/OrachChayim/From541.lean#L189) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L339) | מראש חודש אב<br>מנהג ראשון | נמנעים מרחיצה |
+| [17](../../ShulchanAruch/Books/OrachChayim/From541.lean#L190) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L340) | בין המצרים<br>פרי או בגד חדש<br>אין חריג | טוב להימנע משהחיינו |
+| [18](../../ShulchanAruch/Books/OrachChayim/From541.lean#L191) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L341) | בין המצרים בשעות המצוינות בסעיף | יש להיזהר מהליכה יחידית |
 
 ## סימן 552
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L201) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L344) | ערב תשעה באב | לא יאכל אדם בסעודה המפסקת שאוכלה אחר חצות בשר ולא ישתה יין ולא יאכל שני תבשילין: הגה ואף ממשקים אחרים ממעט בשתייתן ממה שרגיל לשתות (טור וב"י בשם תוספות ורוקח) וכן לא יאכל אחר סעודתו צנון ומליח דברים שנוהג בהם בשאר פעמים כדי שיתנהג בפרישות: (מרדכי) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L202) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L345) | סעודה מפסקת רגילה<br>עוף | נהגו לאסור |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L203) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L346) | אפילו בשל מין אחד בשתי קדרות מקרי שני תבשילין וכן | יש להחמיר וליזהר משני מינים בקדרה א' אלא א"כ הוא דבר שדרכו בכך כל השנה כגון אפונין (מיני זרעונים ובלע"ז ציצירי) שנותנים עליהם בצלים וביצים ותבשיל הנעשה מדבר שנאכל כמות שהוא חי מקרי תבשיל לענין זה: הגה ואין חילוק בין צלי למבושל לענין זה (מרדכי הלכות תשעה באב) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L204) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L347) | פירות חיים בסעודה המפסקת | מותרים אף מכמה מינים |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L205) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L348) | נושא הבדיקה — לאכול עדשים עם ביצים מבושלים בתוכם שהם מאכלי אבלים: הגה ויש נוהגים לאכול ביצים קשים שהוא גם כן מאכל אבלים (הגהות מיימוני פ"ה) | נוהגים |
-| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L206) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L349) | מי שאפשר לו | לא יאכל בסעודה המפסקת אלא פת חריבה במלח וקיתון של מים: הגה ויש מחמירים לטבל אחר אכילה פת באפר ולאכלו על שם ויגרס בחצץ וגו' |
-| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L207) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L350) | נושא הבדיקה — לישב על גבי קרקע בסעודה המפסקת: (ואין צריך לחלוץ מנעליו) (הגהות מיימוני ורמב"ם פ"ז וב"י) | נהגו |
-| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L208) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L351) | נושא הבדיקה — שלא ישבו שלשה לאכול בסעודה המפסקת כדי שלא יתחייבו בזימון אלא כל אחד ישב לבדו ויברך לעצמו | יש ליזהר |
-| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L209) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L352) | סעודה לפני חצות | מחוץ לסייגי הסעודה המפסקת שבסעיף |
-| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L210) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L353) | ערב תשעה באב בשבת | מותר בשר בסעודה מפסקת |
-| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L211) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L354) | נדר שני וחמישי<br>ערב תשעה באב בשני<br>לפי המחבר | יכול להישאל על הנדר |
-| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L212) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L355) | נושא הבדיקה — אומרים תחנ' ערב תשעה באב במנחה משום דאיקרי מועד: (ואם הוא שבת אין אומרים צדקתך): (מהרי"ל ומנהגים) | אין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L201) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L346) | סעודה מפסקת אחרי חצות<br>יום חול | לא יאכל בשר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L202) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L347) | סעודה מפסקת רגילה<br>עוף | נהגו לאסור |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L203) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L348) | מין אחד בשתי קדרות בסעודה מפסקת | נחשב שני תבשילים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L204) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L349) | פירות חיים בסעודה המפסקת | מותרים אף מכמה מינים |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L205) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L350) | סעודה מפסקת<br>המנהג המובא | עדשים וביצים מבושלות בתוכן |
+| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L206) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L351) | יכול להסתפק במועט<br>סעודה מפסקת | פת חרבה במלח ומים |
+| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L207) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L352) | סעודה מפסקת | מנהג ישיבה על הקרקע |
+| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L208) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L353) | סעודה מפסקת | יזהרו שלא לשבת שלושה יחד משום זימון |
+| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L209) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L354) | סעודה לפני חצות | מחוץ לסייגי הסעודה המפסקת שבסעיף |
+| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L210) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L355) | ערב תשעה באב בשבת | מותר בשר בסעודה מפסקת |
+| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L211) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L356) | נדר שני וחמישי<br>ערב תשעה באב בשני<br>לפי המחבר | יכול להישאל על הנדר |
+| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L212) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L357) | מנחה בערב תשעה באב | אין אומרים תחנון |
 
 ## סימן 553
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L222) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L360) | אכל סעודה מפסקת<br>לא קיבל בפירוש<br>עדיין יום | רשאי לאכול שוב |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L223) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L361) | תשעה באב לילו כיומו לכל דבר ואין אוכלים אלא מבעוד יום ובין השמשות שלו | אסור כיום הכפורים: הגה ומותר ברחיצה וסיכה ונעילת הסנדל עד בין השמשות ומיהו בחול נוהגין לחלוץ מנעלים קודם שיאמר ברכו ואם הוא שבת חולצים לאחר ברכו מלבד ש"ץ שחולץ קודם ברכו (הגהות מיימוני) רק אומר תחלה המבדיל וכו' (מנהגים בשם מהרא"ק) ונהגו שלא ללמוד בערב תשעה באב מחצות ואילך כי אם בדברים המותרים בתשעה באב ולכן אם חל בשבת אין אומרים פרקי אבות (מהרי"ל ומנהגים) וכן לא יטייל ערב תשעה באב |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L222) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L362) | אכל סעודה מפסקת<br>לא קיבל בפירוש<br>עדיין יום | רשאי לאכול שוב |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L223) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L363) | ליל תשעה באב | דינו כיום |
 
 ## סימן 554
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L233) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L366) | תשעה באב | אסור ברחיצה וסיכה ונעילת הסנדל ותשמיש המיטה ואסור לקרות בתורה נביאים וכתובים ולשנות במשנה ובמדרש ובגמ' בהלכות ובאגדות משום שנאמר פקודי ה' ישרים משמחי לב ותינוקות של בית רבן בטלים בו אבל קורא הוא באיוב ובדברים הרעים שבירמיה ואם יש ביניהם פסוקי נחמה צריך לדלגם |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L234) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L367) | נושא הבדיקה — ללמוד מדרש איכה ופרק אלו מגלחין וכן ללמוד פירוש איכה ופירוש איוב | ומותר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L235) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L368) | לימוד בהרהור בתשעה באב | יש דעה אוסרת |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L236) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L369) | נושא הבדיקה — לקרות כל סדר היום ופרשת הקרבנות ומשנת איזהו מקומן ומדרש רבי ישמעאל: הגה ומותר לחזור הפרשה בתשעה באב: (מנהגים) | ומותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L237) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L370) | תשעה באב<br>המקרה הרגיל בסעיף | הסעיף מבחין בינו לשלושת הצומות |
-| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L238) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L371) | חיה כל שלשים יום וכן חולה שהוא צריך לאכול | אין צריך אומד אלא מאכילין אותו מיד דבמקום חולי לא גזרו רבנן: הגה ומיהו נוהגין להתענות כל זמן שאין להם צער גדול שהיה לחוש לסכנה והמקיל לא הפסיד |
-| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L239) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L372) | רחיצה | אסורה בט' באב בין בחמין בין בצונן אפי' להושיט אצבעו במים אסור |
-| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L240) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L373) | טבילה של מצוה בזמנה | מותרת אבל בזמן הזה אין טבילה בזמנה הילכך לא תטבול בו וכן נהגו |
-| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L241) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L374) | אם היו ידיו מלוכלכו' בטיט ובצואה | מותר לרחוץ להעביר הלכלוך ולא יטול כל ידיו אלא לפי הצורך להעביר הלכלוך: הגה ואם עשה צרכיו אם מותר לרחוץ דינו כמו ביום כפור וע"ל סימן תרי"ג ס"ג |
-| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L242) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L375) | נטילת שחרית בתשעה באב | עד סוף קשרי האצבעות |
-| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L243) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L376) | ידיים מעט לחות אחרי ניגוב | מעבירן על העיניים |
-| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L244) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L377) | ההולך להקביל פני רבו או אביו או מי שגדול ממנו או לצרכי מצוה עובר במים עד צוארו ואינו חושש וכן בחזרה | מותר |
-| [13](../../ShulchanAruch/Books/OrachChayim/From541.lean#L245) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L378) | ההולך לשמור פירותיו עובר במים עד צוארו ואינו חושש אבל בחזרה | אסור |
-| [14](../../ShulchanAruch/Books/OrachChayim/From541.lean#L246) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L379) | בא מן הדרך ורגליו כהות בתשעה באב | מותר לרחצן |
-| [15](../../ShulchanAruch/Books/OrachChayim/From541.lean#L247) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L380) | סיכה אינה | אסורה אלא של תענוג אבל מי שיש לו חטטין בראשו סך כדרכו ואינו חושש |
-| [16](../../ShulchanAruch/Books/OrachChayim/From541.lean#L248) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L381) | נעילת הסנדל דוקא של עור אבל של בגד או של עץ או של שעם (פי' קליפי עץ) וגמי | מותר ושל עץ מחופה עור אסור |
-| [17](../../ShulchanAruch/Books/OrachChayim/From541.lean#L249) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L382) | אבל ומנודה שמהלכים בדרך | מותרים בנעילת הסנדל וכשיגיעו לעיר יחלוצו וכן בט' באב: הגה וכן במקום שדרים בין העכו"ם לא יחלוץ כי אם ברחוב היהודים וכן נהגו (טור והגהות מיימוני הגהות מרדכי רפ"ק) |
-| [18](../../ShulchanAruch/Books/OrachChayim/From541.lean#L250) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L383) | לפי הנוסח — יש מי שאומר ש<br>נושא הבדיקה — יישן בליל תשעה באב עם אשתו במטה ונכון הדבר משום לך לך אמרינן נזירא | לא |
-| [19](../../ShulchanAruch/Books/OrachChayim/From541.lean#L251) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L384) | אם חל ט"ב בשבת | מותר בכלן אפי' בתשמיש המטה: הגה ויש אוסרים בתשמיש המטה וכן נוהגין: (טור בשם ר"י ואגור ומנהגים) |
-| [20](../../ShulchanAruch/Books/OrachChayim/From541.lean#L252) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L385) | נושא הבדיקה — שאלת שלום לחבירו בתשעה באב והדיוטות שאינם יודעים ונותנים שלום משיבים להם בשפה רפה ובכובד ראש | אין |
-| [21](../../ShulchanAruch/Books/OrachChayim/From541.lean#L253) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L386) | לפי הנוסח — יש מי שאומר ש<br>נושא הבדיקה — ילך ויטייל בשוק כדי שלא יבא לידי שחוק וקלות והתול | לא |
-| [22](../../ShulchanAruch/Books/OrachChayim/From541.lean#L254) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L387) | מקום שנהגו לעשות מלאכה בט"ב | עושין במקום שנהגו שלא לעשות אין עושין ובכל מקום ת"ח בטלים וכל הרוצ' לעשות עצמו תלמיד חכם לענין זה עושין ואפי' במקום שנהגו שלא לעשות מותר ע"י עכו"ם אפי' בביתו ופרקמטיא להרויח ולהשתכר במקום שנהגו שלא לעשות מלאכה אסור ובמקום שנהגו לעשות מותר אלא שממעט שאפי' משנכנס אב אנו ממעטין מלישא וליתן: הגה ולא נהגו באיסור מלאכה כי אם עד חצות (מנהגים) ונהגו להחמיר עד חצות בכל מלאכה שיש בה שיהוי קצת אפילו מעשה הדיוט אבל דבר שאין בה שיהוי כגון הדלקת נרות או קשירה וכדומה מותרת ולחלוב הפרות טוב לעשות ע"י עכו"ם אם אפשר בעכו"ם |
-| [23](../../ShulchanAruch/Books/OrachChayim/From541.lean#L255) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L388) | ומלאכת דבר האבד | מותר כדרך שאמרו בחולו של מועד |
-| [24](../../ShulchanAruch/Books/OrachChayim/From541.lean#L256) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L389) | כל העוש' מלאכ' בתשעה באב | אינו רואה סימן ברכה מאותה מלאכה |
-| [25](../../ShulchanAruch/Books/OrachChayim/From541.lean#L257) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L390) | כל האוכל ושות' בתשעה באב אינו רואה בשמחת ירושלים וכל המתאבל על ירושלים זוכה ורואה בשמחתה וכל האוכל בשר או שותה יין בסעודה המפסקת עליו הכתוב | אומר ותהי עונותם על עצמותם |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L233) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L368) | תשעה באב | אסור ברחיצה וסיכה ונעילת הסנדל ותשמיש המיטה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L234) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L369) | תשעה באב | מותר ללמוד מדרש איכה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L235) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L370) | לימוד בהרהור בתשעה באב | יש דעה אוסרת |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L236) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L371) | תשעה באב | מותר לקרוא סדר היום ופרשת הקרבנות |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L237) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L372) | תשעה באב<br>המקרה הרגיל בסעיף | הסעיף מבחין בינו לשלושת הצומות |
+| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L238) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L373) | חולה הצריך לאכול<br>תשעה באב | אין צריך אומד לפי הסעיף |
+| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L239) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L374) | רחיצה לתענוג בתשעה באב | אסורה גם בצונן |
+| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L240) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L375) | טבילה בזמן המתואר בסעיף | אין היתר מטעם טבילה בזמנה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L241) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L376) | היו ידיו מלוכלכו' בטיט | מותר לרחוץ להסרת הלכלוך בלבד |
+| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L242) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L377) | נטילת שחרית בתשעה באב | עד סוף קשרי האצבעות |
+| [11](../../ShulchanAruch/Books/OrachChayim/From541.lean#L243) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L378) | ידיים מעט לחות אחרי ניגוב | מעבירן על העיניים |
+| [12](../../ShulchanAruch/Books/OrachChayim/From541.lean#L244) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L379) | הולך להקביל פני רבו<br>צריך לעבור במים בתנאי הסעיף | המעבר מותר |
+| [13](../../ShulchanAruch/Books/OrachChayim/From541.lean#L245) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L380) | ההולך לשמור פירותיו | המעבר לשמירה הותר רק בהליכה |
+| [14](../../ShulchanAruch/Books/OrachChayim/From541.lean#L246) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L381) | בא מן הדרך ורגליו כהות בתשעה באב | מותר לרחצן |
+| [15](../../ShulchanAruch/Books/OrachChayim/From541.lean#L247) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L382) | סיכה לתענוג | אסורה בתשעה באב |
+| [16](../../ShulchanAruch/Books/OrachChayim/From541.lean#L248) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L383) | סנדל עור<br>תשעה באב | נעילה אסורה |
+| [17](../../ShulchanAruch/Books/OrachChayim/From541.lean#L249) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L384) | הולך בדרך בתשעה באב<br>הגיע לעיר | יחלוץ הסנדלים |
+| [18](../../ShulchanAruch/Books/OrachChayim/From541.lean#L250) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L385) | ליל תשעה באב<br>לפי הדעה המובאת | לא יישן עם אשתו במיטה |
+| [19](../../ShulchanAruch/Books/OrachChayim/From541.lean#L251) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L386) | תשעה באב שחל בשבת<br>שיטת המחבר | איסורי התענית נדחים ליום ראשון |
+| [20](../../ShulchanAruch/Books/OrachChayim/From541.lean#L252) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L387) | תשעה באב | אין שואלים בשלום חבר |
+| [21](../../ShulchanAruch/Books/OrachChayim/From541.lean#L253) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L388) | טיול בשוק בתשעה באב<br>לדעה המובאת | יש להימנע מחשש קלות ראש |
+| [22](../../ShulchanAruch/Books/OrachChayim/From541.lean#L254) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L389) | מקום שנהגו לא לעשות מלאכה בתשעה באב | אין עושים |
+| [23](../../ShulchanAruch/Books/OrachChayim/From541.lean#L255) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L390) | דבר האבד | מותר כדרך חול המועד |
+| [24](../../ShulchanAruch/Books/OrachChayim/From541.lean#L256) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L391) | כל העוש' מלאכ' בתשעה באב | אינו רואה סימן ברכה מאותה מלאכה |
+| [25](../../ShulchanAruch/Books/OrachChayim/From541.lean#L257) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L392) | אכילה ושתייה בתשעה באב בלי היתר | לפי הסעיף אינו רואה בשמחת ירושלים |
 
 ## סימן 555
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L269) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L395) | נושא הבדיקה — שלא להניח תפילין בתשעה באב שחרית ולא טלית אלא לובשים טלית קטן תחת בגדים בלא ברכה ובמנח' מניחים ציצית ותפילין ומברכים עליהם | נוהגים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L270) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L396) | ליל תשעה באב<br>מנהג יחידים שבסעיף | שכיבה על הארץ עם אבן תחת הראש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L269) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L397) | שחרית תשעה באב<br>מנהג הסעיף | אין מניחים תפילין |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L270) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L398) | ליל תשעה באב<br>מנהג יחידים שבסעיף | שכיבה על הארץ עם אבן תחת הראש |
 
 ## סימן 556
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L280) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L401) | תשעה באב במוצאי שבת<br>רואה נר | מברך על האש ולא על הבשמים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L280) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L403) | תשעה באב במוצאי שבת<br>רואה נר | מברך על האש ולא על הבשמים |
 
 ## סימן 557
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L290) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L406) | תשעה באב<br>השמיט נחם | אין חוזרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L290) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L408) | תשעה באב<br>השמיט נחם | אין חוזרים |
 
 ## סימן 558
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L300) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L411) | ליל עשירי באב בשנה רגילה | מנהג להימנע מבשר ויין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L300) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L413) | ליל עשירי באב בשנה רגילה | מנהג להימנע מבשר ויין |
 
 ## סימן 559
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L310) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L416) | חל תשעה באב במוצאי שבת | אין אומרים צדקתך במנח' בשבת: הגה ומבדילין בלילה בתפלה כשאר מוצאי שבת (הגהות מרדכי הלכות תשעה באב) ואם שכח מלהבדיל ע"ל סי' רצ"ד סעיף ג' ומתפללים בנחת ודרך בכי כאבלים וכן עושים בקריאת איכה (הגהות מיימוני) ובכל איכה מגביה קולו יותר (מהרי"ל) וכשמגיע החזן לפסוק השיבנו אומרים אותו הקהל בקול רם ואח"כ מסיים החזן וחוזר הקהל ואומר השיבנו בקול רם וכן החזן (הגהות מיימוני) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L311) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L417) | ליל תשעה באב | איכה וקינות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L312) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L418) | תשעה באב<br>לפי המחבר | יושבים לארץ עד מנחה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L313) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L419) | תשעה באב | אין אומרים תחנון |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L314) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L420) | בשעת הקינות | אסור לספר דבר ולצאת חוץ כדי שלא יפסיק לבו מן האבלות וכל שכן שלא ישיח עם העכו"ם (ונוהגין לומר קצת נחמה אחר הקינות לפסוק בנחמה) (הגהות מיימוני) |
-| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L315) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L421) | אבל בתשעה באב | בא לבית הכנסת עד גמר הקינות |
-| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L316) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L422) | מילה בתשעה באב<br>דעה ראשונה | לאחר הקינות |
-| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L317) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L423) | בעל ברית בתשעה באב | בגדים אחרים שאינם לבנים ממש |
-| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L318) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L424) | ט' באב שחל להיות בשבת ונדחה ליום ראשון בעל ברית | מתפלל מנחה בעוד היום גדול ורוחץ ואינו משלם תעניתו לפי שיום טוב שלו הוא |
-| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L319) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From521.lean#L425) | נושא הבדיקה — שלא לשחוט ושלא להכין צורכי סעודה עד אחר חצות: הגה והולכין על הקברות מיד שהולכים מבית הכנסת [ב"י בשם תוס'] ואם אירע מת בט' באב אין אומרים צדוק הדין (תשב"ץ) | נוהגים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L310) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L418) | חל תשעה באב במוצאי שבת | אין אומרים צדקתך במנח' בשבת |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L311) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L419) | ליל תשעה באב | איכה וקינות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L312) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L420) | תשעה באב<br>לפי המחבר | יושבים לארץ עד מנחה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L313) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L421) | תשעה באב | אין אומרים תחנון |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L314) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L422) | בשעת הקינות | אסור לספר דבר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From541.lean#L315) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L423) | אבל בתשעה באב | בא לבית הכנסת עד גמר הקינות |
+| [7](../../ShulchanAruch/Books/OrachChayim/From541.lean#L316) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L424) | מילה בתשעה באב<br>דעה ראשונה | לאחר הקינות |
+| [8](../../ShulchanAruch/Books/OrachChayim/From541.lean#L317) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L425) | בעל ברית בתשעה באב | בגדים אחרים שאינם לבנים ממש |
+| [9](../../ShulchanAruch/Books/OrachChayim/From541.lean#L318) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L426) | ט' באב שחל להיות בשבת<br>ונדחה ליום ראשון<br>בעל ברית בתנאי הסעיף | אינו משלים התענית |
+| [10](../../ShulchanAruch/Books/OrachChayim/From541.lean#L319) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L427) | תשעה באב לפני חצות | נהגו לא להכין צורכי סעודה |
 
 ## סימן 560
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L331) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L430) | משחרב בית המקדש תקנו חכמים שהיו באותו הדור שאין בונין לעולם בנין מסוייד ומכוייר [פי' מצוייר] כבנין המלכים אלא טח ביתו בטיט וסד בסיד ומשייר מקום אמה על אמה כנגד הפתח בלא סיד והלוקח חצר מסויידת ומכויירת | הרי זו בחזקת' ואין מחייבים אותו לקלוף בכותלים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L332) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L431) | וכן התקינו שהעורך שלחן לעשות סעודה לאורחים מחסר ממנו מעט ומניח מקום פנוי בלא קערה מן הקערות הראויות לתת שם וכשהאשה | עושה תכשיטי הכסף והזהב משיירה מין ממיני התכשיט שנוהגת בהם כדי שלא יהיה תכשיט שלם וכשהחתן נושא אשה לוקח אפר מקלה ונותן בראשו במקום הנחת תפילין: הגה ויש מקומות שנהגו לשבר כוס בשעת חופה או לשום מפה שחורה או שאר דברי אבלות בראש החתן (כל בו) . וכל אלו הדברים כדי לזכור את ירושלים שנא' אם אשכחך ירושלים וגו' אם לא אעלה את ירושלים על ראש שמחתי |
-| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L333) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L432) | כלי שיר לשמחה<br>עיקר דין המחבר | בכלל הגזרה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L334) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From521.lean#L433) | וכן גזרו על עטרות חתנים שלא להניח כלל ושלא יניח החתן בראשו שום כליל שנא' הסר המצנפת והרם העטרה וכן גזרו על עטרות הכלה אם הוא של כסף אבל של גדיל | מותר לכלה ודוקא לחתן וכלה אבל בשאר כל אנשים ונשים לא גזרו |
-| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L335) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L434) | בעולם הזה | אסור למלא פיו שחוק |
+| [1](../../ShulchanAruch/Books/OrachChayim/From541.lean#L331) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L432) | סד ביתו בסיד על טיט | משייר אמה על אמה כנגד הפתח |
+| [2](../../ShulchanAruch/Books/OrachChayim/From541.lean#L332) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L433) | סעודה לאורחים | מחסר מעט ומשאיר מקום פנוי |
+| [3](../../ShulchanAruch/Books/OrachChayim/From541.lean#L333) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L434) | כלי שיר לשמחה<br>עיקר דין המחבר | בכלל הגזרה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From541.lean#L334) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L435) | עטרות חתנים בגדרי התקנה | אין מניחים |
+| [5](../../ShulchanAruch/Books/OrachChayim/From541.lean#L335) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From521.lean#L436) | בעולם הזה | אסור למלא פיו שחוק |

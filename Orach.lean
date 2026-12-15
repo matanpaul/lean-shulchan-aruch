@@ -37,7 +37,8 @@ private def display (r : Rule) (index : Nat) : IO Unit := do
   IO.println s!"\n{index}. {displayKind r.kind}"
   for (t, i) in r.tests.zipIdx do
     IO.println s!"  {i+1}. {displayTest t}"
-  IO.println s!"  נוסח מוצע ← {r.effect}"
+  let label := if r.kind == .selected then "תוצאה אם כל התנאים מתקיימים" else "נוסח מוצע"
+  IO.println s!"  {label} ← {r.effect}"
 
 private def invalid (msg : String) : IO UInt32 := do
   IO.eprintln msg

@@ -1,6 +1,6 @@
 import ShulchanAruch.Orach.Logic
 
-/-! A propositional specification for every reading, including tentative parses.
+/-! A propositional specification for the readings in the book.
     All string labels are local to the passage. Comparisons use natural numbers. -/
 namespace ShulchanAruch.Orach
 

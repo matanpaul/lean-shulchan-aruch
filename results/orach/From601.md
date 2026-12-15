@@ -2,404 +2,406 @@
 
 [חזרה למפתח](README.md) · [מקרא והרצה](../../README.md)
 
-הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. טיוטות הן הצעות פענוח בלבד.
+הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. כל חלופה נבדקת בנפרד.
 
 ## סימן 601
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L11) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L9) | ביום שני (מתפללים כמו ביום ראשון) (טור) וקורים מוהאלהים נסה את אברהם עד סוף סידרה ומפטיר | קורא כמו אתמול ומפטיר בירמיה כה אמר ה' מצא חן במדבר עד הבן יקיר לי אפרים ובמוצאי ר"ה מבדילין כמו במוצאי שבת אלא שאין מברכין על הבשמים ועל האש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L11) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L9) | יום שני של ראש השנה | קוראים בפרשת העקדה |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L12) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L10) | ראש השנה בארץ ישראל | נוהג יומיים |
 
 ## סימן 602
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L22) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L15) | בין ראש השנה ליום כיפור | מרבים בתפילה ותחנונים |
 
 ## סימן 603
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L32) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L20) | עשרת ימי תשובה | ייזהר בפת נכרי גם מי שאינו מקפיד כל השנה |
 
 ## סימן 604
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L42) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L25) | נושא הבדיקה — לאכול בעיוה"כ ולהרבות בסעודה: הגה ואסור להתענות בו אפי' תענית חלום (מהרי"ל) ואם נדר להתענות בו עיין לעיל סי' תק"ע סעיף ב' | מצוה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L42) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L25) | ערב יום כיפור | מצווה להרבות בסעודה |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L43) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L26) | ערב יום כיפור | אין נפילת אפיים |
 
 ## סימן 605
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L55) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L31) | מנהג הכפרות המתואר<br>דעת המחבר | יש למנוע |
 
 ## סימן 606
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L65) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L36) | עבירות שבין אדם לחבירו אין יום הכפורים מכפר עד שיפייסנו ואפילו לא הקניטו אלא בדברים | צריך לפייסו ואם אינו מתפייס בראשונה יחזור וילך פעם שניה ושלישית ובכל פעם יקח עמו שלשה אנשים ואם אינו מתפייס בשלשה פעמים אינו זקוק לו (מיהו יאמר אח"כ לפני עשרה שביקש ממנו מחילה). (מרדכי דיומא ומהרי"ל) ואם הוא רבו צריך לילך לו כמה פעמים עד שיתפייס: הגה והמוחל לא יהיה אכזרי מלמחול (מהרי"ל) אם לא שמכוין לטובת המבקש מחילה (גמרא דיומא) ואם הוציא עליו שם רע א"צ למחול לו (מרדכי וסמ"ק והגה"מ פ"ב מהלכות תשובה ומהרי"ו) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L65) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L36) | עבירות שבין אדם לחבירו<br>טרם פייס את חברו | יום הכיפורים אינו מכפר |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L66) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L37) | מי שחטא לו מת | מביא עשרה לקברו |
 | [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L67) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L38) | הוצאת שם רע על מתים | אסורה בתקנה |
 | [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L68) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L39) | טבילה בערב יום כיפור | אין מברך |
 
 ## סימן 607
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L78) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L44) | מנחת ערב יום הכיפורים | יתוודה לפני הסעודה המפסקת |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L79) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L45) | נושא הבדיקה — לפרט החטא ואם רצה לפרט הרשות בידו ואם מתודה בלחש נכון לפרט החטא: הגה אבל כשמתפלל בקול רם או ש"ץ כשחוזר התפלה אין לפרט החטא ומה שאומרים על חטא כסדר א' ב' לא מקרי פורט הואיל והכל אומרים בשוה אינו אלא כנוסח תפלה (ד"ע) | אין צריך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L80) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L46) | נושא הבדיקה — להתודות מעומד ואפילו כי שמע ליה משליח צבור והוא התודה כבר צריך לעמוד: הגה ויחזור ויתודה עם השליח צבור (ר"ן פ"ב דר"ה) ועיקר הוידוי היא אבל אנחנו חטאנו (טור) | צריך |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L81) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L47) | עונות שהתודה עליהם ביום הכפורים שעבר ולא שינה עליהם אפ"ה | יכול לחזור ולהתודות עליהם |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L82) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L48) | בתפל' מנחה ערב יום הכפורים | אינו חותם בוידוי שאחריה: הגה ואין הש"ץ מחזיר הוידוי במנחה אלא מתפלל שמ"ע כבשאר ימות השנה (טור ומרדכי) ואין אומרים אבינו מלכנו (עססי' תרי"ד) וכל שכן תחנון |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L83) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L49) | כל הקהל לוקים מלקות ארבעים אחר תפלת המנחה שמתוך כך | יתן אל לבו לשוב מעבירות שבידו: הגה ונהגו שהנלקה אומר וידוים בשעה שנלקה והמלקה אומר והוא רחום יכפר עון וגו' ג"פ שהם ל"ט תיבות כנגד ל"ט מכות (מנהגים). ונהגו להלקות ברצועה כל דהוא דאינו רק זכרון למלקות ויקח רצועה של עגל על דרך שנאמר ידע שור קונהו (כל בו) והנלקה לא יעמוד ולא ישב רק מוטה (מנהגים) פניו לצפון ואחוריו לדרום (מהרי"ל) יוה"כ אינו מכפר אלא על השבים המאמינים בכפרתו אבל המבעט בו ומחשב בלבו מה מועיל לי יו"כ זה אינו מכפר לו: (רמב"ם פ"ג מהלכות שגגות) |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L79) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L45) | וידוי<br>עיקר הדין | אינו צריך לפרט החטא |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L80) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L46) | וידוי | מעומד גם כששומע מהש״ץ |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L81) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L47) | עונות שהתודה עליהם ביום הכפורים שעבר<br>ולא שינה עליהם | אפ"ה יכול לחזור ולהתודות |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L82) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L48) | בתפל' מנחה ערב יום הכפורים | אינו חותם בוידוי שאחריה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L83) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L49) | מנהג הסעיף בערב יום כיפור | זמנו לאחר תפילת המנחה |
 
 ## סימן 608
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L93) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L54) | אוכלין ומפסיקין קודם בין השמשו' שצריך להוסיף מחול על הקודש ותוספת זה | אין לו שיעור אלא קודם בין השמשו' שזמנו אלף ות"ק אמה קודם הלילה צריך להוסיף מחול על הקודש מעט או הרבה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L94) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L55) | נשים שאוכלו' ושותו' עד שחשכה והן | אינן יודעו' שמצוה להוסיף מחול על הקודש אין ממחין בידם כדי שלא יבואו לעשו' בזדון: הגה והוא הדין בכל דבר איסור אמרינן מוטב שיהיו שוגגין ולא יהיו מזידין ודוקא שאינו מפורש בתורה אע"פ שהוא דאורייתא אבל אם מפורש בתורה מוחין בידו (ר"ן פרק ד' דביצה והרא"ש בשם העיטור). ואם יודע שאין דבריו נשמעין לא יאמר ברבים להוכיחן רק פעם אחד אבל לא ירבה בתוכחות מאחר שיודע שלא ישמעו אליו אבל ביחיד חייב להוכיחו עד שיכנו או יקללנו (ר"ן ס"פ הבע"י) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L95) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L56) | אם הפסיק מאכילתו בעוד היום גדול | יכול לחזור ולאכול כל זמן שלא קבל עליו התעני': הגה ועיין לעיל סימן תקנ"ג דאם קיבל בלב לא הוי קבלה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L93) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L54) | כניסת יום כיפור | מפסיקים לפני בין השמשות לתוספת |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L94) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L55) | אינן יודעות דין תוספת<br>לא יקבלו תוכחה בגדר הסעיף | אין מוחים בהן |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L95) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L56) | הפסיק מאכילתו<br>בעוד היום גדול<br>לא קיבל את הצום | יכול לחזור ולאכול |
 | [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L96) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L57) | ערב יום כיפור | בסעיף מוזכרים מאכלים קלים |
 
 ## סימן 609
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L108) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L62) | הטמנה כדין לפני יום כיפור למוצאיו<br>לפי המחבר | מותרת |
 
 ## סימן 610
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L118) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L67) | מקום שנוהגים להדליק נר בליל יום הכפורים | מדליקין מקום שנהגו שלא להדליק אין מדליקין (ואם יש נר בבית חייב להדליק בחדר ששוכב שם כדי שלא יבא לידי תשמיש עם אשתו מאחר שרואה אותה אצל הנר שבביתו) (מהרי"ל) ואם חל להיו' בשב' חייבין הכל להדליק הגה ומברכין להדליק נר של שבת ויום הכפורים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L118) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L67) | מקום שנוהגים להדליק נר בליל יום הכפורים | מדליקין |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L119) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L68) | הדלקת נר יום כיפור<br>לדעה המובאת | מברך |
 | [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L120) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L69) | בית כנסת ביום כיפור | מדליקים בכל מקום |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L121) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L70) | נושא הבדיקה — בכל מקום להרבו' נרות בבתי כנסיו' ולהציע בגדים נאים בבית הכנסת: הגה ונוהגים שכל איש גדול או קטן עושין לו נר (מרדכי ומהרי"ו) גם נר נשמה לאביו ולאמו שמתו (כל בו) וכן נכון וכן כתבו מקצת רבוואתא ואם כבו נרות אלו ביוה"כ אין לומר לעכו"ם שיחזור וידליקם (מהרי"ל). מי שכבה נרו ביוה"כ יחזור וידלקנו במוצאי יום כפור ואל יכבנו עוד אלא יניחנו לדלוק עד גמירא וגם יקבל עליו שכל ימיו לא יכבה במוצאי יום כפורים נרו לא הוא ולא אחר (כך נמצא במנהגים ישנים). יש אומרים שיש להציע השלחנות ביום כפור כמו בשבת (מרדכי ומנהגים) וכן נוהגין. יש שכתבו שנהגו ללבוש בגדים לבנים ונקיים ביוה"כ דוגמת מלאכי השרת וכן נוהגין ללבוש הקיטל שהוא לבן ונקי גם הוא בגד מתים ועי"ז לב האדם נכנע ונשבר (ד"ע מהגהות מיימוני פ"ז דשביתת עשור) | נוהגים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L121) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L70) | בתי כנסת ביום כיפור | מנהג להרבות נרות |
 
 ## סימן 611
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L131) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L75) | ליל יום כיפור | דינו כיום |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L132) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L76) | כל מלאכה שחייבים עליה בשבת | חייבים עליה ביום הכפורים וכל שבשבת פטור אבל אסור גם ביום הכפורים כן אלא שבשבת זדונו בסקילה ויום הכפורים זדונו בכרת וכל שאסור לטלטלו בשבת אסור לטלטלו ביום הכפורים והתירו לקנב ירק ולפצוע אגוזים מן המנחה ולמעלה כשחל בחול והאידנא נהגו לאסור: הגה אם נפלה דליקה ביה"כ מותר להציל סעודה אחת לצורך לילה כמו שמציל בשבת לסעודת מנחה (ר"ן פרק כל כתבי) וכבר נתבאר סימן של"ד כיצד נוהגים בזמן הזה בדליקה בשבת וה"ה ביוה"כ ונהגו שהתינוקות משחקים באגוזים (אגודה ומהרי"ל) ואין למחות בידם אפי' קודם מנחה ונשתרבב המנהג מדין הפצעת אגוזים הנזכר (ד"ע) |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L132) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L76) | כל מלאכה שחייבים עליה בשבת | חייבים עליה ביום הכפורים |
 
 ## סימן 612
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L144) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L81) | האוכל ביום הכפורים ככותב' הגסה | חייב והוא פחו' מכביצה מעט ושיעור זה שוה לכל אדם בין לננס בין לעוג מלך הבשן |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L145) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L82) | כל האוכלים מצטרפים לשיעור זה אפי' מלח שעל הבשר וציר שעל ירק אבל אכילה ושתיה | אינן מצטרפות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L146) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L83) | אכל וחזר ואכל אם יש מתחלת אכילה ראשונה עד סוף אכילה אחרונה כדי אכילת פרס | מצטרפין ואם לאו אין מצטרפין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L144) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L81) | האוכל ביום הכפורים<br>ככותב' הגסה<br>בתנאי החיוב | חייב |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L145) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L82) | מאכלים שונים ביום כיפור | מצטרפים לשיעור אכילה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L146) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L83) | אכל וחזר ואכל<br>בתוך כדי אכילת פרס | מצטרף לשיעור |
 | [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L147) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L84) | שיעור אכילת פרס<br>דעה ראשונה | ארבע ביצים |
 | [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L148) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L85) | פחות מכשיעור באכילת איסור ביום כיפור | עדיין אסור |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L149) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L86) | אכל אוכלים שאינם ראוים לאכילה או שאכל אכילה גסה כגון מיד על אכילה שאכל ערב יום הכפורים עד שקץ במזונו | פטור: הגה ואם אכל מאכלים מבושמים או מטובלים על אכילתו חייב דרווחא לבסומי שכיחא (כל בו) ואסור בי"כ לטעום דבר להפליט אפי' עצי בשמים וע"ל סי' תקס"ז סעיף ג' בהג"ה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L150) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L87) | אכל עלי קנים | פטור ולולבי גפנים שלבלבו קודם ר"ה פטור דעץ בעלמא הם ואם לבלבו (בארץ ישראל) מראש השנה עד יום הכפורים חייב |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L151) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L88) | כס (פי' שכסס ופצע אותם בשיניו) פלפלי או זנגבילא אם הם יבשים | פטור דלא חזו לאכילה ואם הם רטובים חייב |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L152) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L89) | השותה ביום הכפורים מלא לוגמיו (פי' מלא פיו) | חייב ומשערים בכל אדם לפי מה שהוא הגדול לפי גדלו והקטן לפי קטנו ולא מלא לוגמיו ממש אלא כדי שיסלקנו לצד אחד בפיו ויראה כמלא לוגמיו והוא פחו' מרביעי' באדם בינוני וכל המשקים מצטרפים לכשיעור: הגה שתה משקין שאינן ראוין לשתיה כגון ציר או מורייס וחומץ חי פטור אבל חומץ מזוג חייב. (טור) |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L153) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L90) | שתה מעט וחזר ושתה אם יש מתחלת שתיה ראשונ' עד סוף שתיה אחרונה כדי שתיית רביעי' | מצטרפין לכשיעור ואם לאו אין מצטרפין ויש אומרים ששיעור צירוף השתיו' כדי אכיל' פרס כמו צירוף אכילו': הגה מותר ליגע ביוה"כ באוכלים ומשקים ליתן לקטנים ולא חיישינן שיאכל או ישתה אם יגע (תה"ד סי' קמ"ז) |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L149) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L86) | אכל אוכלים שאינם ראוים לאכילה | פטור מחיוב האכילה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L150) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L87) | אכל עלי קנים | פטור |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L151) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L88) | כס פלפלי או זנגבילא<br>יבשים | פטור |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L152) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L89) | השותה ביום הכפורים<br>מלא לוגמיו<br>כשיעורו האישי בתנאי החיוב | חייב |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L153) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L90) | שתה מעט<br>וחזר ושתה<br>בתוך כדי שתיית רביעית<br>דעה ראשונה | מצטרף לשיעור |
 
 ## סימן 613
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L165) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L95) | נושא הבדיקה — לרחוץ ביום הכפורים בין בחמין בין בצונן ואפי' להושיט אצבעו במים אסור ואם היו ידיו או רגליו או שאר גופו מלוכלכי' בטיט או בצואה או שנטף דם מחוטמו מותר לרחצם שלא אסרו אלא רחיצה של תענוג | אסור |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L165) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L95) | רחיצה לתענוג ביום כיפור | אסורה אף בצונן |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L166) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L96) | נטילת שחרית ביום כיפור | עד קשרי האצבעות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L167) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L97) | אם הטיל מים ושפשף בידו או עשה צרכיו וקנח | מותר לרחוץ דהוי ליה ידיו מלוכלכות (ורוחץ עד סוף קשרי אצבעותיו) ואם רוצה להתפלל אפילו לא קנח נמי מותר ליטול עד סוף קשרי אצבעותיו: הגה וכן כהן העולה לדוכן נוטל ידיו אע"פ שהן טהורות דכל רוב רחיצה שאינו מכוין בה לתענוג מותרת (הגהות מיימוני פ"ב מהל' י"כ ומהרי"ל) ולכן אפי' בא מן הדרך ורגליו כהות מותר לרחצן (ב"י בשם הגהות מיימוני וסמ"ג וטור הלכות ט"ב) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L168) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L98) | מי שהוא אסטניס ואין דעתו מיושבת עליו עד שיקנח פניו במים | מותר: הגה ונהגו בזה להחמיר ואפילו ברחיצת העינים שהיא קצת רפואה נהגו להחמיר (מהרי"ל) ואסור לרחוץ פיו ביום הכפורים כמו שנתבאר לעיל סימן תקס"ז סעיף ג' |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L169) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L99) | ההולך לבית המדרש או להקביל פני אביו או רבו או מי שגדול ממנו בחכמה או לצרכי | מצוה יכול לעבור במים עד צוארו בין בהליכה בין בחזרה ובלבד שלא יוציא ידו מתחת שפת חלוקו להגביה שולי חלוקו על זרועו והוא שלא יהיו המים רודפים דאם כן אף בחול אסור מפני הסכנה אפי' אם אינם מגיעים אלא עד מתנים |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L170) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L100) | הא דשרי לעבור בגופו במים לדבר | מצוה דוקא לעבור בגופו במים עצמן אבל לעבור בספינה קטנה יש מי שאוסר |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L171) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L101) | הרב | אסור לעבור במים כדי לילך אצל תלמידו |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L172) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L102) | ההולך לשמור פרותיו | מותר לעבור במים בהליכה אבל לא בחזרה: הגה וכל מקום דמותר לעבור במים אפי' היה לו דרך שיכול להקיף ביבשה מותר לעבור דלמעט בהילוך עדיף טפי: (א"ז) |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L173) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L103) | נושא הבדיקה — להצטנן בטיט לח אם הוא טופח על מנת להטפיח ואסור להצטנן בכלים שיש בהם מים אפילו הם חסרים בין של חרס בין של מתכת אבל אם הם ריקים מותר וכן בפירות ובתינוק: הגה ואסור לשרות מפה מבעוד יום ולעשותה כמין כלים נגובים ולהצטנן בה בי"כ דחיישינן שמא לא תנגב יפה ויבא לידי סחיטה (הגהות מיימוני פ"ב ומרדכי וסמ"ק ומנהגים) החולה רוחץ כדרכו אע"פ שאינו מסוכן (רמב"ם) | אסור |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L167) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L97) | הטיל מים<br>ושפשף בידו | מותר לרחוץ הלכלוך |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L168) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L98) | מי שהוא אסטניס<br>אין דעתו מיושבת בלי קינוח פנים<br>מחבר | מותר לפי הסעיף |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L169) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L99) | הליכה לבית המדרש<br>מעבר במים בתנאי הסעיף | מותר לעבור |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L170) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L100) | מעבר לצורך מצווה | ההיתר הוא למעבר בגופו במים |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L171) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L101) | הרב | אסור לעבור במים כדי לילך אצל תלמידו |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L172) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L102) | ההולך לשמור פרותיו | מותר לעבור במים בהליכה אבל לא בחזרה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L173) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L103) | טיט לח<br>טופח על מנת להטפיח | אסור להצטנן בו |
 | [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L174) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L104) | כלה בתוך שלושים יום | מותרת לרחוץ פניה |
 | [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L175) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L105) | המקרה שבסעיף<br>עדיין לח | די בקינוח |
-| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L176) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L106) | בזמן הזה | אסור לאשה לטבול ביום הכפורים אפי' הגיע זמן טבילתה בו ביום |
+| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L176) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L106) | יום כיפור בזמן המתואר | אין היתר טבילה בזמנה לאשה |
 
 ## סימן 614
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L188) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L111) | נושא הבדיקה — לסוך אפילו מקצת גופו ואפילו אינו אלא להעביר הזוהמא אבל אם הוא חולה אפילו אין בו סכנה או שיש לו חטטין בראשו מותר | אסור |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L189) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L112) | נושא הבדיקה — לנעול סנדל או מנעל של עור אפי' קב הקיטע וכיוצא בו אפי' של עץ ומחופה עור אסור אבל של גמי או של קש או של בגד או של שאר מינים מותר אפילו לצא' בהם לרשו' הרבים (ומותר לעמוד על כרים וכסתות של עור ומ"מ המחמיר תבא עליו ברכה) (מרדכי דיומא ותה"ד סי' קמ"ט) | אסור |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L190) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L113) | החיה כל שלשים יום | מותרת לנעול את הסנדל והחולה כיוצא בו אע"פ שאין בו סכנה וכן מי שיש לו מכה ברגליו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L188) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L111) | סיכה להסרת זוהמה בלבד ביום כיפור | אסורה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L189) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L112) | נעילת מנעל עור ביום כיפור | אסורה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L190) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L113) | החיה כל שלשים יום | מותרת לנעול את הסנדל |
 | [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L191) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L114) | מקום שיש עקרבים<br>סנדל להגנה | מותר |
 
 ## סימן 615
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L201) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L119) | יום כיפור | תשמיש אסור |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L202) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L120) | המקרה שבסעיף<br>עלתה לו שנה | מתוארת הבטחה לעולם הבא |
 
 ## סימן 616
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L212) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L125) | תינוקות ביום כיפור | נעילת הסנדל מוחרגת מההיתר |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L213) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L126) | דין החינוך לילד במקרה המתואר | הסעיף מבדיל חינוך לשעות מחיוב מלא |
 
 ## סימן 617
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L223) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L131) | הריון רגיל<br>אין חשש סכנה או חריג<br>יום כיפור | הסעיף כולל בחיוב הכללי |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L224) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L132) | עוברת במקרה שבסעיף<br>לא נתיישבה דעתה | הסעיף מתיר להאכילה |
 | [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L225) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L133) | המקרה שבסעיף<br>הפנים השתנו | הסעיף מסווג כמצב סכנה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L226) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L134) | יולדת תוך שלשה ימים לא תתענה כלל משלשה עד שבעה אם אמרה | צריכה אני מאכילין אותה מכאן ואילך הרי היא ככל אדם וימים אלו אין מונין אותם מעת לעת כגון אם ילדה בשבעה בתשרי בערב אין מאכילין אותה ביום הכפורים אם לא אמרה צריכה אני אף על פי שלא שלמו לה שלשה ימים עד יום כפורים בערב משום דכיון שנכנס יום רביעי ללידתה מקרי לאחר שלשה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L226) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L134) | יולדת בתוך שלושה ימים | פטורה מהצום לפי הסעיף |
 
 ## סימן 618
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L236) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L139) | חולה שצריך לאכול אם יש שם רופא בקי אפי' הוא עכו"ם שאומר אם לא יאכילו אותו אפשר שיכבד עליו החולי ויסתכן מאכילין אותו על פיו ואין צריך לומר שמא ימות אפי' אם החולה | אומר אינו צריך שומעים לרופא ואם החולה אומר צריך אני אפילו מאה רופאים אומרים אינו צריך שומעים לחולה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L236) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L139) | רופא בקי מעריך סכנה בלי אכילה<br>החולה שולל צורך<br>אין חוות דעת נוספת | לפי הסעיף מקבלים את הערכת הרופא |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L237) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L140) | רופא אומר שצריך לאכול<br>רופא אחר חולק<br>אין הכרעה נוספת | הסעיף מורה להאכיל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L238) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L141) | אם החולה ורופא אחד עמו אומרים שאינו צריך ורופא (אחר) | אומר צריך או שהחולה אינו אומר כלום ורופא אחד אומר צריך ושנים אומרים אינו צריך אין מאכילין אותו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L239) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L142) | אם שנים אומרים | צריך אפי' מאה אומרים אינו צריך ואפי' החולה אומר עמהם שאינו צריך מאכילים אותו מאחר ששנים אומרים צריך: הגה וה"ה אם החולה ורופא א' עמו אומרים צריך אע"פ שמאה רופאים אומרים אינו צריך מאכילין אותו (טור) ולא חיישינן דהחולה אומר צריך משום דמאמין לרופא זה שאומר צריך: (ב"י בשם מהרי"א) |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L240) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L143) | אם החולה | אומר אינו צריך והרופא מסופק מאכילין אותו אבל אם הרופא אומר אינו צריך והחולה אומר איני יודע אין מאכילין אותו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L241) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L144) | אם הרופא | אומר שאינו מכיר החולי הרי הוא כאדם דעלמא ואין דבריו מעלין ולא מורידין: הגה מיהו אם נחלש הרבה עד שנראה לרוב בני אדם שאצלו שהוא מסוכן אם לא יאכל מאכילין אותו (א"ו הארוך) |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L238) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L141) | החולה לא הביע עמדה<br>רופאים האומרים צריך=1<br>רופאים האומרים אינו צריך=2 | הסעיף מסווג לפי עמדת השניים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L239) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L142) | רופאים האומרים צריך≥2<br>יש חולקים | לפי הסעיף די בשניים לעניין היתר אכילה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L240) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L143) | החולה אומר אינו צריך<br>והרופא מסופק | ספק הרופא מכריע להיתר לפי הסעיף |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L241) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L144) | הרופא אומר שאינו מכיר החולי | אין משקל לחוות דעתו לפי הסעיף |
 | [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L242) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L145) | המקרה שבסעיף | יש לקרוא בצירוף סייג הסכנה בסעיף ח |
 | [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L243) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L146) | ספק אם השיעורים מספיקים לפי המשך הסעיף | אין מסיקים מכאן הגבלת שתייה |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L244) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L147) | מי שאחזו בולמוס והוא חולי שבא מחמת רעבון וסימנו שעיניו כהות ואינו | יכול לראות מאכילין אותו עד שיאירו עיניו ואם אין שם מאכל של היתר מאכילין אותו מאכל איסור ואם יש כאן שני מיני איסורים אחד חמור מחבירו מאכילין אותו הקל תחלה: הגה אם צריך לבשר ויש כאן בהמה שצריכין לשוחטה ובשר נבילה מוכנת ע' לעיל סי' שכ"ח סעיף י"ד |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L245) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L148) | חולה שאכל ביום הכפורים ונתיישב דעתו בענין שיכול לברך | צריך להזכיר של יום הכפורים בברכת המזון שאומר יעלה ויבא בבונה ירושלים |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L244) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L147) | בולמוס כמתואר<br>אין מאכל היתר<br>איסורים בדרגות שונות | לפי הסעיף הקל קודם |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L245) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L148) | חולה שאכל ביום הכפורים<br>יכול לברך | מזכיר יום כיפור בברכת המזון |
 
 ## סימן 619
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L257) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L153) | ליל יום הכפורים נוהגים שאומר שליח צבור בישיבה של מעלה ובישיבה של מטה ע"ד המקום ועל דעת הקהל אנו מתירים להתפלל עם העבריינים ונוהגים שאומר כל נדרי וכו' ואח"כ | אומר שהחיינו בלא כוס: הגה ואח"כ מתפללים ערבית ונוהגים לומר כל נדרי בעודו יום וממשיך בניגונים עד הלילה ואומרים אותו שלשה פעמים וכל פעם מגביה קולו יותר מבראשונה (מהרי"ל) וכן אומר הש"צ ג"פ ונסלח לכל עדת וגו' והקהל אומרים ג' פעמים ויאמר ה' סלחתי כדבריך (מנהגים) ואל ישנה אדם ממנהג העיר אפילו בניגונים או בפיוטים שאומרים שם (מהרי"ל) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L258) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L154) | בליל יום הכפורים ומחרתו | אומרים ברוך שם כבוד מלכותו לעולם ועד בקול רם |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L259) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L155) | אם חל בשב' | אומר ויכולו וברכה אחת מעין שבע וחותם מקדש השב' ואינו מזכיר של יום הכפורים: (וא"א אבינו מלכנו בשבת אבל שאר הסליחות והתחנות אומר כמו בחול) (ריב"ש סימן תקי"ב ומנהגים) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L257) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L153) | ליל יום הכפורים | הש״ץ פותח בישיבה של מעלה כמנהג |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L258) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L154) | בליל יום הכפורים ומחרתו | אומרים ברוך שם כבוד מלכותו לעולם ועד בקול רם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L259) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L155) | יום כיפור בשבת<br>ערבית | אומר ויכלו ומעין שבע וחותם מקדש השבת |
 | [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L260) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L156) | תפילת יום כיפור | מעמידים אדם בכל צד של שליח הציבור |
 | [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L261) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L157) | יום הכיפורים<br>מנהג היחידים המתואר | עומדים כל היום והלילה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L262) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L158) | נושא הבדיקה — ללון בבהכנ"ס ולומר שירות ותשבחו' כל הלילה: הגה וטוב לישן רחוק מן הארון (מרדכי) ומי שאינו רוצה לומר תשבחות ושירות לא יישן שם (מהרי"ו) והחזנים המתפללים כל היום לא יעירו כל הלילה כי מאבדין קולם כשאינם ישנים (מהרי"ל) | נוהגים |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L262) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L158) | ליל יום כיפור<br>המנהג המתואר | לנים בבית הכנסת ואומרים תשבחות |
 
 ## סימן 620
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L272) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L163) | שחרית יום כיפור | טוב לקצר בפיוטים למוסף מוקדם |
 
 ## סימן 621
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L282) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L168) | מוציאין שני ספרים בראשונה | קורים ששה בפרשת אחרי מות עד ויעש כאשר צוה ה' ואם חל בשב' קוראים שבעה ומפטיר קורא בשניה בפנחס ובעשור לחודש ומפטיר בישעיה ואמר סלו סלו פנו עד כי פי ה' דבר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L283) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L169) | מילה ביום הכפורים מלין בין יוצר למוסף אחר קריאת התורה ולאחר המילה | אומרים אשרי (והמנהג למול אחר אשרי) (מנהגים) ואם הוא במקום שצריך לצאת מבית הכנסת אין מלין עד אחר חזרת ס"ת וחוזרים ואומרים קדיש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L282) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L168) | שחרית יום כיפור בחול | שני ספרים ושישה קוראים באחרי מות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L283) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L169) | מילה ביום הכפורים | זמנה לפי הסעיף אחרי קריאת התורה ולפני מוסף |
 | [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L284) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L170) | ברית ביום כיפור<br>דעת המחבר | ברכה בלא כוס |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L285) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L171) | במוסף | אומר שליח צבור סדר עבודה: הגה ונוהגין ליפול על פניהם כשאומרים והכהנים והעם וגם בעלינו לשבח אבל ש"צ אסור לעקור ממקומו בשעת התפלה כדי לפול על פניו ויש למחות ביד העושים כן |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L285) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L171) | מוסף יום כיפור | שליח הציבור אומר סדר עבודה |
 | [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L286) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L172) | וידוי | סדר חטאתי עוויתי פשעתי |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L287) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L173) | נושא הבדיקה — לידור צדקה ביום הכפורים בעד המתים ומזכירין נשמותיהם דהמתים ג"כ יש להם כפרה ביה"כ (מרדכי) | נהגו |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L287) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L173) | יום כיפור | נוהגים לנדור צדקה בעד המתים |
 
 ## סימן 622
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L297) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L178) | למנחה | אומר אשרי ובא לציון ואין אומרים ואני תפלתי אפילו אם חל להיו' בשב': הגה ואין אנו נוהגין לומר אשרי ובא לציון קודם מנחה רק קודם נעילה וכן כתבו קצת רבוותא (מרדכי והגהות מיימוני ס"ס אהבה וסוף הלכות יו"כ וכל בו ומנהגים) ואין אומרים אין כאלהינו ביו"כ (מנהגים) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L297) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L178) | מנחת יום כיפור<br>לפי המחבר | אשרי ובא לציון בלי ואני תפלתי |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L298) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L179) | מנחת יום כיפור | השלישי מפטיר ביונה |
 | [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L299) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L180) | יום כיפור בשבת<br>דעת המחבר | אומרים צדקתך |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L300) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L181) | נושא הבדיקה — נושאין כפים במנחה ביום הכפורים וכהן שעבר ועלה לדוכן הרי זה נושא כפיו ואין מורידין אותו | אין |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L300) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L181) | מנחת יום כיפור | אין נושאים כפיים לכתחילה |
 
 ## סימן 623
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L310) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L186) | לנעילה | אומר אשרי וקדיש ואין אומר ובא לציון. הגה וכבר כתבתי דהמנהג במדינות אלו לומר אשרי ובא לציון קודם נעילה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L311) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L187) | זמן תפלת נעילה כשהחמה בראש האילנות כדי שישלים אותה סמוך לשקיעת החמה וצריך ש"ץ לקצר בסליחות ופסוקים שבאמצע התפלה וגם | אין לו למשוך בתפלת נעילה כל תיבה ותיבה כדרך שמושך בשאר תפלו' כדי שיגמור קודם שקיעת החמה (ואומר במקום כתבנו חתמנו) (טור) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L312) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L188) | אם חל בשבת מזכיר בה של שבת אבל בוידוי שלאחר התפלה | אין מזכירין בו של שבת והני מילי יחיד אבל שליח צבור כיון שאמרו בתוך תפלתו מזכיר בו של שבת ואם לא הזכיר בזה אין מחזירין אותו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L310) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L186) | נעילה<br>מחבר | אשרי וקדיש בלי ובא לציון |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L311) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L187) | תפילת נעילה | מתחילה כשהחמה בראש האילנות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L312) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L188) | נעילה בשבת | מזכיר שבת בתפילה ולא בווידוי שאחריה |
 | [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L313) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L189) | קדושת נעילה | אומרים כתר כמו במוסף |
 | [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L314) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L190) | נעילה<br>דעת המחבר | נשיאת כפיים |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L315) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L191) | בסוף הסליחות | אומרים ז' פעמים ה' הוא האלהים: (ופעם אחת שמע ישראל וג' פעמים בשכמל"ו (מנהגים) וע"ל סי' ס"א) ותוקעין תשר"ת: הגה וי"א שאין לתקוע רק תקיעה אחת (מרדכי והגהות מיימוני סוף הלכות י"כ ואגור) וכן נוהגין במדינות אלו ותוקעין לאחר שאמר קדיש לאחר נעילה וקצת מקומות נהגו לתקוע קודם קדיש |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L315) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L191) | סוף סליחות נעילה | אומרים שבע פעמים ה׳ הוא האלהים |
 
 ## סימן 624
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L327) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L196) | ערבית מוצאי יום הכיפורים | מבדיל בחונן הדעת |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L328) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From601.lean#L197) | נושא הבדיקה — להוסיף מחול על הקודש גם ביציאתו שימתינו מעט אחר יציאת הכוכבים | צריך |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L328) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L197) | יציאת יום כיפור | מוסיפים מעט אחרי צאת הכוכבים |
 | [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L329) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L198) | מוצאי יום כיפור<br>חל בשבת<br>דעת המחבר | אין ברכת בשמים |
 | [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L330) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L199) | אש חדשה במוצאי יום כיפור<br>דעה ראשונה | אין מברכים עליה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L331) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L200) | ישראל שהדליק מעכו"ם | אין מברכים עליו במוצאי יום הכפורים אע"פ שבמוצאי שבת מברכין עליו שאין מברכים במוצאי יום הכפורים אלא על האור ששבת מבעוד יום ממש או על האור שהודלק ממנו וכן נהגו להדליק מעששיות של בית הכנסת ומיהו אפילו אם הודלק ביום הכפורים אם הודלק בהיתר כגון לחולה יכולים לברך עליו: הגה י"א להבדיל על נר של ביהכנ"ס (המגיד ואבודרהם וא"ז) וי"א שאין להבדיל עליו אלא מדליקין נר אחר ממנו והנכון להבדיל על שניהן ביחד דהיינו להדליק נר אחד מנר בית הכנסת ולא יבדיל על נר עצמו של בית הכנסת לחוד [מהרי"ל] ושאר דיני נר ע"ל סי' רצ"ח ואוכלים ושמחים במוצאי יום כיפורים דהוי קצת יום טוב (טור ומהרי"ו א"ז) יש מחמירים לעשות שני ימים יום כפורים ויש לזה התרה ואין לנהוג בחומרא זו משום דיש לחוש שיבא לידי סכנה [א"ז]. מי שמתענה תענית חלום למחרת י"כ א"צ להתענות כל ימיו [מנהגים]. אין אומרים תחינות ולא צו"ץ מי"כ עד סוכות והמדקדקים מתחילים מיד במוצאי י"ה בעשיית הסוכה כדי לצאת ממצוה אל מצוה: [מהרי"ל ומנהגים והגהות מיימוני פרק ב' דברכות מהרי"ו] |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L331) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L200) | ישראל שהדליק מעכו"ם | אין מברכים עליו במוצאי יום הכפורים |
 
 ## סימן 625
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L343) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L205) | אחרי יום כיפור | מצווה להכין הסוכה מיד |
 
 ## סימן 626
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L353) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L210) | [אין לעשות סוכה תחת בית או אילן] והעושה סוכתו תחת האילן י"א שאם האילן צלתה מרובה מחמתו | פסולה בכל ענין אף אם הסוכה צלתה מרובה מחמת' אבל אם האילן חמתו מרובה מצלתו אם הסוכה צלתה מרובה מחמתה בלא אילן כשרה אפילו לא השפיל הענפים למטה לערבם עם סכך הסוכה אבל אם אין הסוכה צלתה מרובה מחמתה אלא על ידי האילן צריך שישפיל הענפים ויערבם עם הסכך בענין שלא יהיו ניכרים ויהא סכך רבה עליהם ומבטלן וי"א שאפי' אם הסוכה צלתה מרובה מחמתה בלא האילן והאילן חמתו מרובה מצלתו אם ענפי האילן מכוונים כנגד סכך הכשר פסולה בין שהאילן קדם בין שהסוכה קדמה כיון שענפי האילן מכוונים כנגד סכך הכשר: הגה מיהו אם השפיל הענפים למטה ועירבן עם הסכך שאינן ניכרין בטלין והסוכה כשרה (הרא"ש והר"ן) וכן אם הניח סכך הכשר על סכך הפסול מיקרי עירוב וכשר (מרדכי פ"ק דסוכה) אבל אם הענפים כנגד האויר שבין הסכך כשר או שהסכך הרבה שאפי' ינטל נגד האילן נשאר כשיעור) (טור) כשרה הואיל וצל הכשר הוא מרובה מחמתה שאפי' אם ינטל האילן יש שיעור בכשר להכשיר ובכל זאת לא שאני לן בין קדם האילן לקדם הסכך דין אחד להם |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L354) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L211) | אם קצץ האילן להכשירו ולהיות הוא עצמו מהסיכוך | כשר והוא שינענעו שיגבה כל אחד לבדו ומניחו וחוזר ומגביה חבירו ומניחו ואם לאו פסולה משום תעשה ולא מן העשוי: הגה אבל מותר לעשות סוכה תחת מחובר או בית ולהסירו אח"כ ולא מיקרי תעשה ולא מן העשוי הואיל ואין הפסול בסכך עצמו (כל בו והגהות אשירי פ"ק דסוכה) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L353) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L210) | סוכה תחת אילן<br>צל האילן מרובה מחמתו<br>לפי הדעה המובאת | פסולה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L354) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L211) | קצץ האילן לסיכוך<br>נענע כל ענף כדין | כשר |
 | [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L355) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L212) | הסיר רעפים<br>נותרו עצי הגג הדקים בלבד | כשר מצד זה |
 
 ## סימן 627
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L365) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L217) | (צריך לישב באויר הסוכה) הישן תחת המטה בסוכה אם היא גבוה עשרה טפחי' | לא יצא |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L366) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L218) | ישן תחת כילה בסוכה<br>גובה הכילה בטפחים&lt;10 | יצא |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L365) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L217) | הישן תחת המטה בסוכה<br>גובה המיטה בטפחים≥10 | לא יצא |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L366) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L218) | ישן תחת כילה בסוכה<br>גובה הכילה בטפחים&lt;10 | יצא |
 | [2 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L366) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L219) | ישן תחת כילה בסוכה<br>אין לה גג ברוחב טפח | יצא |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L367) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L220) | העצי' היוצאי' מארבע ראשי המטה | אסור לפרוס עליהן סדין ולישן תחתיו אפילו אם אינם גבוהי' עשרה אבל אם אחד יוצא באמצע המטה בראשה והשני במרגלותיה כנגדו ונותנים כלונסות (פי' עצים ארוכים כעין קנה של רומח) מזה לזה מותר לפרוס סדין עליו לישן תחתיו משום דאין לה גג רחב טפח למעלה והוא שלא יהיו גבוהים עשרה טפחים ויש מכשירין אפילו בגבוהים עשרה טפחים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L368) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L221) | פירס סדין תחת הסכך לנוי אם הוא בתוך ארבעה טפחי' לגג | כשרה ואם הוא רחוק ארבעה טפחי' מן הגג פסולה ואם אינו לנוי אע"פ שהוא בתוך ארבעה טפחים פסולה (ויש ליזהר שלא לתלות שום נוי סוכה רק בפחות מארבעה לסוכה) (מהרי"ל) |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L367) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L220) | העצי' היוצאי' מארבע ראשי המטה | אסור לפרוס סדין עליהם ולישון תחתיו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L368) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L221) | פירס סדין תחת הסכך לנוי<br>מרחק מהגג בטפחים&lt;4 | כשרה |
 
 ## סימן 628
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L378) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L226) | סוכה שתחת סוכה העליונה | כשרה והתחתונה פסולה והני מילי שיכולה התחתונה לקבל כרים וכסתות של עליונה ואפי' ע"י הדחק ויש ביניהם עשרה טפחים אבל אם אין ביניהם י' טפחים או שיש ביניהם עשרה טפחים אבל אינה יכולה לקבל כרים וכסתות של עליונה אפי' ע"י הדחק התחתונה כשרה אם היא מסוככת כהלכתה אפילו אם העליונה למעלה מעשרי' ואם אינה מסוככת כהלכתה ומתכשרת על ידי סכך העליונה צריך שלא יהא סכך העליונה גבוה מן הארץ למעלה מעשרים אמה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L378) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L226) | סוכה תחת סוכה<br>התחתונה מקבלת כרים וכסתות<br>רווח בטפחים≥10 | התחתונה פסולה |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L379) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L227) | סוכה על ספינה<br>אינה עומדת ברוח מצויה ביבשה | פסולה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L380) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L228) | עשאה בראש הגמל או בראש האילן | כשרה ואין עולין לה בי"ט מקצתה על האילן ומקצתה בדבר אחר אם הוא בענין שאם ינטל האילן תשאר היא עומדת ולא תפול עולין לה ביום טוב ואם לאו אין עולין לה ביום טוב |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L380) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L228) | עשאה בראש הגמל או בראש האילן | כשרה |
+| [3 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L380) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L229) | סוכה על גמל או אילן<br>יום טוב | אין עולים אליה |
 
 ## סימן 629
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L390) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L233) | דבר שמסככין בו | צריך שיהיה צומח מן הארץ ותלוש ואינו מקבל טומאה אבל דבר שאינו צומח מן הארץ אע"פ שגידולו מן הארץ ואינו מקבל טומאה כגון עורות של בהמה שלא נעבדו שאינם מקבלי' טומאה או מיני מתכת אין מסככין בהם (וכן אין מסככין בעפר) (ר"ן) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L391) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L234) | וכן דבר שמקבל טומאה כגון שפודין וארוכות המטה וכל הכלים | אין מסככין בהם ואפי' אם נשברו שלא נשאר בהם שיעור קבלת טומאה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L392) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L235) | סיככה בחיצים שאין להם בית קיבול | כשרה ושיש בהם בית קיבול פסולה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L393) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L236) | סיככה בפשתן שלא נידק ולא ניפץ | כשרה דעץ בעלמא הוא אבל אם נידק וניפוץ פסולה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L394) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L237) | סיכך בחבלי פשתן | פסולה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L395) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L238) | מחצלת קטנה סתם העומדת לשכיבה | אין מסככים בה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L396) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L239) | סולם לתמיכה בסכך<br>דעת המחבר | ספק |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L397) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L240) | לחבר כלונסאות הסוכה במסמרות של ברזל או לקשרם בבלאות (פי' חתיכות של בגדים בלוים) שהם מקבלים טומאה | אין קפידא |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L398) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L241) | כל מיני | אוכלים מקבלים טומאה ואין מסככין בהם |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L399) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L242) | ענפי תאנה<br>פסולת מרובה על האוכל | מסככים בהם |
-| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L400) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L243) | מסככין בפי נונו הנקרא בערבי שומר. והוא מאכל בהמה ואין בני אדם | אוכלין אותו אלא לרפואה: (רבינו ירוחם נ"ח ח"ב וכל בו) |
-| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L401) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L244) | סיכך בירקות שממהרין לייבש אף על פי שפסולים לסכך מפני שמקבלים טומאה אין דינם כסכך | פסול לפסול בד' טפחים אלא כאויר חשיבי לפסול בשלשה ואם אין דרכם ליבש דינם כסכך פסול ופוסלים בארבעה טפחים: הגה וכל מה שדרכו לייבש תוך שבעה מיד דיינינן ליה כאלו הוא יבש (ר"ן פ'ק דסוכה) והוי אויר ופוסל בג' אפי' מן הצד: (הגהות מיימוני פ"ד דסוכה) |
-| [13](../../ShulchanAruch/Books/OrachChayim/From601.lean#L402) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L245) | כל דבר המחובר | אין מסככין בו ודינו כדין האילן |
-| [14](../../ShulchanAruch/Books/OrachChayim/From601.lean#L403) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L246) | יש דברים שאסרו חכמים לסכך בהם לכתחל' והם מיני עשבים שאינם ראויים לאכילה ואינם מקבלים טומאה וריחם רע או שנושרים עליהן דחיישינן שמא מתוך שריחן רע או שעליהן נושרים | יצא מן הסוכה |
-| [15](../../ShulchanAruch/Books/OrachChayim/From601.lean#L404) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L247) | וכן אסור לסכך בחבילה מפני שפעמים שאדם מניח חבילתו על גג הסוכה ליבשה ואחר כך נמלך עליה לשם סוכה ואותה סוכה | פסולה משום תעשה ולא מן העשוי בפיסול וגזרו על כל חבילה אטו זאת וכיון שמפני זה אסרוהו לא הוצרכו לאסור אלא בחבילה שדרך ליבשה ואין זה בפחות מכ"ה קנים הלכך כל חבילה שהיא פחותה מכ"ה קנים מותר לסכך בה ואם כ"ה קנים או יותר הבאים מגזע אחד וקשרם בראשם השני אינה נקראת חבילה כיון שעיקרן אחד ואם אגד עמהם קנה אחר ויש בין שניהם כ"ה הויא חבילה: הגה וכל חבילה שאינה קשורה משני ראשיה שיכולין לטלטלה כך אינה חבילה ומותר לסכך בה (ב"י בשם הפוסקים) |
-| [16](../../ShulchanAruch/Books/OrachChayim/From601.lean#L405) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L248) | חבילה שאין קושרים אותה אלא למכרה במנין ומיד כשיקננה הקונה יתירנה | אינה חבילה |
-| [17](../../ShulchanAruch/Books/OrachChayim/From601.lean#L406) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L249) | אם סיכך בחבילה והתירה כשירה כיון שאין איסורה אלא משום גזירה אבל החבילה שהעלה ליבש ונמלך עליה לסיכוך שפסולה מן התורה | אינה ניתרת בהתרה אלא צריכה נענוע |
-| [18](../../ShulchanAruch/Books/OrachChayim/From601.lean#L407) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L250) | נסר רחב ארבעה<br>הפכו על צדו | אסור לסכך |
-| [19](../../ShulchanAruch/Books/OrachChayim/From601.lean#L408) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L251) | פירס עליה סדין מפני החמה או תחתיה מפני הנשר כלומר שלא יהיו עלין וקסמין נושרין על שלחנו | פסולה אבל אם לא פירס אלא לנאותה כשרה והוא שיהא בתוך ד' לסכך וי"א שסוכה שהיא מסוככת כהלכתה וירא שמא ייבש הסכך או ישרו העלין ותהיה חמתה מרובה מצלתה ופרס עליה סדין שלא תתייבש או תחתיה שלא ישרו העלין כיון שהסדין גורם שעל ידו צלתה מרובה מחמתה פסולה אבל אם לא כיון בפריסת הסדין אלא להגין מפני החמה והעלין או לנאותו כשרה ובלבד שיהא בתוך ד' לסכך ומיהו לכתחלה לא יעשה אא"כ הוא ניכר לכל שמכוין כדי להגין או שהוא שרוי במים שאז ניכר לכל שאינו שוטחו שם אלא לייבש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L390) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L234) | סכך | צריך גידול קרקע תלוש שאינו מקבל טומאה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L391) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L235) | דבר המקבל טומאה | אין מסככים בו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L392) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L236) | סכך מהסוג הנידון<br>בית קיבול | פסול |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L393) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L237) | סיככה בפשתן שלא נידק ולא ניפץ | כשרה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L394) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L238) | סיכך בחבלי פשתן | פסולה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L395) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L239) | מחצלת קטנה סתם העומדת לשכיבה | אין מסככים בה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L396) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L240) | סולם לתמיכה בסכך<br>דעת המחבר | ספק |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L397) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L241) | חיבור כלונסאות במסמרים | אין חשש לפי הסעיף |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L398) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L242) | אוכל המקבל טומאה | פסול לסכך |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L399) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L243) | ענפי תאנה<br>פסולת מרובה על האוכל | מסככים בהם |
+| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L400) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L244) | צמח שומר בגדר מאכל בהמה בלבד כמתואר | מסככים בו |
+| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L401) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L245) | ירקות הממהרים להתייבש<br>רוחב בטפחים≥3 | דינם כאוויר בשיעור שלושה |
+| [13](../../ShulchanAruch/Books/OrachChayim/From601.lean#L402) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L246) | כל דבר המחובר | אין מסככין בו |
+| [14](../../ShulchanAruch/Books/OrachChayim/From601.lean#L403) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L247) | עשבים שריחם רע | אין מסככים לכתחילה |
+| [15](../../ShulchanAruch/Books/OrachChayim/From601.lean#L404) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L248) | חבילה בגדרי הגזירה | אסורה לסיכוך |
+| [16](../../ShulchanAruch/Books/OrachChayim/From601.lean#L405) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L249) | חבילה הקשורה למניין במכירה<br>הקונה מתיר מיד | אינה חבילה לעניין סכך |
+| [17](../../ShulchanAruch/Books/OrachChayim/From601.lean#L406) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L250) | סיכך בחבילה<br>והתירה<br>אין פסול אחר | כשירה |
+| [18](../../ShulchanAruch/Books/OrachChayim/From601.lean#L407) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L251) | נסר רחב ארבעה<br>הפכו על צדו | אסור לסכך |
+| [19](../../ShulchanAruch/Books/OrachChayim/From601.lean#L408) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L252) | פירס עליה סדין מפני החמה<br>דעה ראשונה | פסולה |
 
 ## סימן 630
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L418) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L256) | כל הדברים | כשרים לדפנות (וא"צ להעמידם דרך גדילתן) (טור) ואפילו חמתה מרובה מצלתה מחמת הדפנות כשרה: הגה מ"מ לא יעשה הדפנות בדבר שריחו רע [ר"ן] או דבר שמתייבש תוך ז' ולא יהא בו שיעור מחיצה [דעת עצמו] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L419) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L257) | דפנות הסוכה אם היו שתים זו אצל זו כמין ג"ם עושה דופן שיש ברחבו יותר על טפח ומעמידו בפחות משלשה לאחד מהדפנות ויעמוד קנה (כנגד הכותל) (טור) כנגד אותו טפח ויעשה לה צורת הפתח שיעמיד קנה עליו ועל הטפח וכשרה אע"פ שהקנה שעל גביהן | אינו נוגע בהן: הגה ואם הטפח והדופן מגיע לסכך א"צ קנה על גביהן (מרדכי והגהות מיימוני פ"ד) ומה שנהגו שצורת הפתח עגולה הוא לנוי בעלמא (כ"כ המרדכי) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L420) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L258) | היו לה שני דפנות זו כנגד זו וביניהם מפולש עושה דופן שיש ברחבו ארבעה טפחי' ומשהו ומעמידו בפחות משלשה סמוך לא' משתי הדפנות וכשרה וגם בזה | צריך לעשות צורת פתח שיתן קנה מהפס על הדופן האחר וי"א שאין זה צריך צורת פתח: הגה אבל אם איכא דופן ז' בלא לבוד א"צ כאן צורת הפתח עד סוף הכותל הואיל ואיכא דופן ז' שהוא שיעור הכשר סוכה וכ"ש שאין צריכים צורת הפתח כשהדופן שלימה ומה שנהגו בצורת הפתח כשיש לה דפנות שלימות אינו אלא לנוי בעלמא: (ר"ן והמגיד פ"ד וכל בו וב"י בשם מרדכי) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L421) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L259) | סוכה באמצע החצר הרחק מדפנותיה<br>שתי דפנות נגדיות | די בתיקון המתואר לדפנות כמין גאם |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L422) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L260) | כשהכשירו בשתי דפנות העשויות כמין ג"ם בטפח וצורת פתח אפי' אם יש בשתי הדפנות פתחים הרבה שאין בהם צורת פתח שכשתצרף כל הפרוץ יהיה מרובה על העומד | כשרה. [רק שלא יהיו הפתחים בקרנות כי המחיצות צריכין להיות מחוברים כמין ג"ם] [ר"ן] ובלבד שלא יהא בהם פירצה יתירה על י' אמות ואם יש בה צורת פתח אפילו ביתר מעשר ולהרמב"ם אפי' יש לה צורת פתח אם יש לה פירצה יותר מעשר פסולה אלא א"כ עומד מרובה על הפרוץ: הגה ונהגו עכשיו לעשות מחיצות שלימות כי אין הכל בקיאין בדין המחיצות [כל בו] ומי שאין לו כדי צרכו למחיצות עדיף אז לעשות ג' מחיצות שלימות מד' שאינן שלימות [מהרי"ל] |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L423) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L261) | נעץ ד' קונדסין בין באמצע הגג בין על שפת הגג וסיכך על גבן | פסולה ויש מכשירין בנעץ על שפת הגג משום דאמרי' גוד אסיק מחיצתא |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L424) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L262) | סיכך על גבי מבוי שיש לו לחי (פי' עץ כעין עמוד. פסין פי' קרשי עץ סביבות הבאר לעשות רשות היחיד) או על גבי באר שיש לו פסין הרי זו סוכה | כשרה לאותו שבת שבתוך החג בלבד מתוך שלחי זה ופסין אלו מחיצו' לענין שבת נחשוב אותם כמחיצות לענין סוכה (ואין להתיר אלא במקום שלחי ופסין מתירין לענין שבת דאז שייך מגו) (ר"ן) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L425) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L263) | סיכך על גבי אכסדרה שיש לה פצימין בין שהיו נראים מבפנים ואין נראין מבחוץ בין שהיו נראין מבחוץ ואין נראין מבפנים | כשרה לא היו לה פצימין פסולה מפני שהוא סוכה העשויה כמבוי שהרי אין לה אלא ב' צידי האכסדרה ואמצע האכסדרה אין בו כותל ושכנגדו אין לו פצימין (פצים פי' לחי ומזוזה) (כל זה הוא לשון הרמב"ם אבל אחרים חולקין ולכן אין לעשות סוכה בכה"ג) |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L426) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L264) | היו דפנותיה גבוהים שבעה ומשהו והעמידם בפחות משלשה סמוך לארץ | כשרה אפי' הגג גבוה הרבה ובלבד שיהא מכוון כנגדן ואפי' אינן מכוון ממש רק שהוא בתוך שלשה כנגדו כשרה ואם אינה גבוה אלא י' טפחים אפילו אין בדופן אלא ארבע ושני משהויין כשרה שמעמידה באמצע ואמרינן לבוד למעלה ולמטה וחשוב כסתום היו הדפנות גבוהות מן הארץ שלשה טפחים פסולה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L427) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L265) | העושה סוכתו בין האילנות והאילנות דפנות לה אם היו חזקים או שקשר אותם וחיזק אותם עד שלא תהא הרוח מצויה מנידה אותם תמיד ומילא בין האמירים (פירוש הענפים) בתבן וקש כדי שלא תניד אותם הרוח וקשר אותם הרי זו | כשרה על כן אין נכון לעשות כל המחיצות מיריעות של פשתן בלא קנים אע"פ שקשרן בטוב זמנין דמינתקי ולאו אדעתי' והוי ליה מחיצה שאינה יכולה לעמוד בפני רוח מצויה והרוצה לעשות בסדינים טוב שיארוג במחיצות קנים בפחות משלשה |
-| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L428) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L266) | בהמה קשורה כדופן | מועילה כמחיצה לפי הסעיף |
-| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L429) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L267) | יכול לעשות מחבירו דופן לסוכה להכשירה ואפילו ביום | טוב ובלבד שלא ידע אותו שהועמד שם שבשביל מחיצה הועמד שם אבל בחול אפי' אם הוא יודע שפיר דמי: הגה ואפי' בי"ט אינו אסור אלא באותן ג' דפנות המתירים הסוכה אבל בדופן רביעית שרי (השגת הראב"ד והמגיד פרק ד' דסוכה) וע' לעיל סי' שס"ב סעיף ה' |
-| [13](../../ShulchanAruch/Books/OrachChayim/From601.lean#L430) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L268) | הסומך סוכתו על כרעי המטה והכרעיים הם מחיצו' אם יש בה גובה עשרה טפחים מן המטה לסכך | כשרה ואם לאו פסול' ואם סמך הסכך על עמודים והכרעיים הם דפנות אפילו אין גבוה י' מהמטה עד הסכך כשרה כיון שיש י' טפחים מהארץ עד הסכך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L418) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L257) | חמה מרובה מחמת הדפנות בלבד | כשרה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L419) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L258) | שתי דפנות סמוכות כמין ג״ם<br>דופן יתרה על טפח<br>רווח בטפחים&lt;3<br>צורת הפתח כדין | כשרה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L420) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L259) | שתי דפנות נגדיות<br>פס ארבעה ומשהו<br>רווח בטפחים&lt;3<br>צורת הפתח | כשרה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L421) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L260) | סוכה באמצע החצר הרחק מדפנותיה<br>שתי דפנות נגדיות | די בתיקון המתואר לדפנות כמין גאם |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L422) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L261) | כשהכשירו בשתי דפנות העשויות כמין ג"ם בטפח וצורת פתח<br>פתחים שלא בקרנות | כשרה אף בפרוץ מרובה בתנאי הסעיף |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L423) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L262) | ארבעה קונדסים באמצע הגג<br>סיכך על גבם ללא דפנות | פסולה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L424) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L263) | סיכך על גבי מבוי שיש לו לחי<br>שבת בתוך החג | כשרה לאותה שבת |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L425) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L264) | סיכך על גבי אכסדרה שיש לה פצימין | כשרה גם כשהפצימין נראים רק מצד אחד |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L426) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L265) | היו דפנותיה גבוהים שבעה ומשהו<br>והעמידם בפחות משלשה סמוך לארץ | כשרה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L427) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L266) | דפנות מאילנות<br>אינן נעות ברוח מצויה<br>מולאו הרווחים כדין | כשרה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L428) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L267) | בהמה קשורה כדופן | מועילה כמחיצה לפי הסעיף |
+| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L429) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L268) | חבר כדופן לסוכה<br>אינו יודע שלשם כך הועמד<br>שעת צורך | מותר אף ביום טוב |
+| [13](../../ShulchanAruch/Books/OrachChayim/From601.lean#L430) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L269) | הסומך סוכתו על כרעי המטה<br>והכרעיים הם מחיצו'<br>גובה מהמטה לסכך בטפחים≥10 | כשרה |
 
 ## סימן 631
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L442) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L273) | סוכה שחמתה וצלתה שוים מלמעלה | פסולה לפי שהחמה מתפשטת בריחוקה ויהיה למטה חמתה מרובה מצלתה אבל אם חמתה וצלתה שוים מלמטה כשרה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L443) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L274) | אם ברוב ממנה צלתה מרובה שני משהויין ובמיעוט ממנה חמתה מרובה משהו בענין כשנצרף יחד החמה והצל של כל הסוכה יהיה צלתה מרובה מחמתה משהו | כשרה: הגה ויש מחמירין אם הסוכה גדולה ויש מקום ז' על ז' שחמתו מרובה אע"פ שבצירוף כל הסוכה הוי הצל מרובה (ר"ן ספ"ק דסוכה) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L444) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L275) | דרך הסיכוך להיות קל כדי שיראו ממנו הכוכבים הגדולים היתה מעובה כמין בית אע"פ שאין הכוכבים נראים מתוכה | כשרה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L445) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L276) | צל מרובה מחמה<br>אין רווח של שלושה טפחים במקום אחד | הכיסוי הדק כשר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L446) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L277) | היה הסיכוך מדובלל (פי' מבולבל) והוא הסיכוך שיהיה מקצתו למעלה ומקצתו למטה | כשר ובלבד שלא יהיה בין העולה והיורד ג' טפחים ואם היה ברוחב זה העולה טפח או יותר אע"פ שהוא גבוה מג' טפחים רואין אותו כאלו ירד למטה ונגע בשפת זה היורד והוא שיהיה מכוון נגד שפת היורד: הגה דהיינו שיש באויר שבין התחתון טפח שראוי להוריד העליון ואז כשרה אפי' חמתה מרובה שיהא הצל מרובה כשהחמה באמצע הרקיע: [ר"ן פרק הישן וב"י בשם הרמב"ם] |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L447) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L278) | קנים היוצאי' לאחורי הסוכה כגון שאחורי דופן אמצעי בולטים קנים מן הסכך ויש בהם הכשר סוכה וצלתן מרובה מחמתה וג' דפנות | כשרה אע"פ שהדופן האמצעי לא נעשה בשבילם אלא בשביל עיקר הסוכה שהוא לפנים ממנו |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L448) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L279) | וכן הקנים הבולטים מן הסכך לצד הפרוץ ודופן אחד נמשך עמהם אע"פ שעשה דופן על הצדדין יתר על ז' והוי לן למימר הרי גלה דעתו לעשו' כל הסוכה בדפנות ארוכות ודופן א' שנמשך עם הקנים של סכך אינו מן הסוכה אלא בפני עצמו עומד ונמצא שאין לו אלא דופן אחד שהוא הדופן הנמשך אפי' הכי | כשרה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L449) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L280) | סיככה בשפודין שהם פסולין לסכך בהם ואין בהם ד' ואין מהם ד' במקום א' והניח בין שפוד לשפוד כמלא שפוד ונתן שם סכך | כשר פסול שאי אפשר לצמצם שימלא כל האויר מסכך כשר ונמצא הפסול מרובה אבל אם העדיף סכך הכשר מעט על הפסול או אם היה הפסול נתון שתי ונתן הכשר ערב או איפכ' כשר שאז מתמלא כל האויר מסכך כשר [ודוקא בסוכה גדולה אבל בסוכה קטנה צריך להיות מן השפודים פחות מג' במקום א']: [ב"י ומהר"א מפראג] |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L450) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L281) | בית המקור' בנסרי' שאין עליה' מעזיבה (פי' טיט וצרורות שמשימין עליהם) ובא להכשירו לשם סוכה די בזה שיסיר כל המסמרים לשם עשיית סוכה או שיטול מבין שני נסרים אחד ויתן סכך | כשר במקומה וכולה כשר' אפי' הנסרים רחבי' ארבע' ויש מי שאומר שצריך שלא יהיו הנסרי' רחבי' ארבעה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L451) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L282) | סוכה שאין לה גג כגון שהיו ראשי הדפנות דבוקות זו בזו כמין צריף או שסמך ראש הדופן של סוכה לכותל | פסולה ואם היה לה גג אפי' טפח או שהגביה הדופן הסמוך לכותל מן הקרקע טפח הרי זו כשרה: הגה וי"א שהטפח לא תהיה אויר רק מן הדופן או הסכך [הרא"ש בשם ר"י ורמב"ם פ"ד] וצריך שיהיה בה ז' טפחים על ז' בגובה י' טפחים [טור] גם צריך שיהיו הדפנות לאחר שהם גבוהים עשרה עשויות מדבר שמסככין בהם דהא הם הם הסכך [ר"ן ספ"ק דסוכה] ואם כל הדפנות מדבר שמסככין בהם מותר לישן אפילו תחת הדפנות: [ס"ח בפירוש רבינו ירוחם נ"א ח"א] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L442) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L274) | סוכה שחמתה וצלתה שוים מלמעלה | פסולה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L443) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L275) | צל הסוכה מרובה בסך הכול<br>החלוקה שבתיאור<br>מחבר | כשרה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L444) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L276) | סיכוך לכתחילה | קל כדי שייראו כוכבים גדולים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L445) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L277) | צל מרובה מחמה<br>אין רווח של שלושה טפחים במקום אחד | הכיסוי הדק כשר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L446) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L278) | סכך מדובלל<br>פער אנכי בטפחים&lt;3 | כשר מצד ההפרש |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L447) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L279) | קנים היוצאי' לאחורי הסוכה<br>שיעור סוכה ושלוש דפנות<br>צל מרובה | כשרה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L448) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L280) | קנים בולטים לצד הפתוח<br>דופן אחת נמשכת עמם | נחשבים מהסוכה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L449) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L281) | סכך כשר בין שפודים<br>רווח כשיעור שפוד בלבד בלי העדפה | פסולה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L450) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L282) | תקרת נסרים בלא מעזיבה<br>החליף נסרים לסירוגין בסכך כשר לשם סוכה | כשרה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L451) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L283) | צריף ללא גג טפח וללא הגבהה כמבואר | פסול |
 
 ## סימן 632
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L461) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L287) | סכך | פסול פוסל באמצע בד' טפחי' אבל פחות מד' כשר ומותר לישן תחתיו מן הצד אינו פוסל אלא בד' אמות אבל פחות מד' אמות כשרה דאמרינן דופן עקומ' דהיינו לומר שאנו רואים כאלו הכותל נעקם ויחשוב זה הסכך הפסול מגוף הכותל ודבר זה הלכה למשה מסיני הלכך בית שנפחת באמצע וסיכך במקום הפחת ונשאר מן התקר' סביב בין סכך כשר לכותלים פחות מד' אמות כשר' ומיהו אין ישנים תחתיו כל זמן שיש בו ד"ט בד"א בסוכה גדולה שיש בה יותר על הסכך פסול ז' טפחים על ז' טפחים אבל בסוכה קטנה שאין בה אלא ז' על ז' בין באמצע בין מן הצד בשלשה טפחים פסולה בפחות משלשה כשרה וישנים תחתיו ומצטרף להשלים הסוכה לכשיעור |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L462) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L288) | אויר בין בגדולה בין בקטנה שוים דבין באמצע בין מן הצד בג' טפחים | פסולה בפחות משלשה כשרה ומצטרף להשלים הסוכה ואין ישנים תחתיו: הגה ודוקא שהולך על פני כל הסוכה (ר' ירוחם נ"ח ח"א) או שיש בו כדי לעמוד ראשו ורובו אבל בלא"ה מותר דהא אין סוכה שאין בה נקבים נקבים (ר"ן סוף פרק קמא) והא דסכך פסול פוסל בד' ואויר בג' היינו דוק' שהפסיק הסוכה לשתים ולא נשאר שיעור הכשר סוכה עם דפנות במקום א' אבל אם נשאר שיעור סוכה במקום א' המקום ההוא כשר ואף שמבחוץ אם מחובר לו מן הצדדים (טור) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L463) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L289) | סכך | פסול פחות מד' ואויר אצלו פחות משלשה אין מצטרפים לפסול הלכך אם אויר שלשה במקום א' אפי' מיעטו בסכך פסול כשר והני מילי בסוכה גדולה אבל בקטנה שאין בה אלא ז' על ז' אם יש בין שניהם שלשה טפחים מצטרפים לפסול |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L464) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L290) | שני פסי סכך פסול של שני טפחים<br>אוויר פחות משלושה ביניהם | ספק אם מצטרפים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L461) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L288) | סוכה גדולה<br>סכך פסול באמצע<br>רוחב בטפחים≥4 | פוסל בשיעור זה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L462) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L289) | אוויר בסכך<br>רוחב בטפחים≥3 | פוסל בין באמצע בין בצד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L463) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L290) | סכך פסול בטפחים&lt;4<br>אוויר סמוך בטפחים&lt;3<br>סוכה גדולה | אין מצטרפים לפסול |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L464) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L291) | שני פסי סכך פסול של שני טפחים<br>אוויר פחות משלושה ביניהם | ספק אם מצטרפים |
 
 ## סימן 633
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L474) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L295) | גובה חלל סוכה באמות שלמות≥21 | פסולה |
-| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L474) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L296) | גובה חלל סוכה באמות=20 | כשרה מצד הגובה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L475) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L297) | היתה גבוה יותר מעשרים והוצין (פי' ענפים קטנים עם העלין שלהם) יורדין למטה אם צלתן מרובה מחמתן | כשרה ואם לאו פסולה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L476) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L298) | גובה מעל עשרים אמה<br>תלה קישוטים למעט | אינם ממעטים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L477) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L299) | מיעטה בתבן וביטלו | הרי זה מיעוט ואין צריך לומר עפר וביטלו אבל סתם אינו מיעוט אפי' בעפר עד שיבטלנו בפה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L478) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L300) | היתה גבוה מעשרים ובנה בה אצטבא כנגד דופן האמצעי על פני כולה ובה שיעור סוכה | כשרה כל הסוכה אפי' מהאצטבא והלאה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L479) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L301) | אם בנה האצטבא מן הצד אם יש מן האצטבא עד כותל השני פחות מארבע אמות | כשרה על האצטבא דוקא ואם לאו פסולה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L480) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L302) | אם בנה האיצטבא באמצע אם יש ממנו לכותל לכל צד פחות מארבע אמות | כשרה על האיצטבא אפי' אם גבוה יותר מעשרה ואם יש בינה לכותל ארבע אמות פסולה אפי' האצטבא גבוה עשרה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L481) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L303) | גובה סוכה בטפחים&lt;10 | פסולה |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L482) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L304) | היתה גבוה מעשרה והוצין יורדין לתוך עשרה אפילו אם חמתן מרובה מצלתן | פסולה אבל אם הנויין יורדין לתוך עשרה אינם פוסלים |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L483) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L305) | היתה נמוכה מעשרה וחקק בה להשלימה לעשרה ויש בחקק שיעור הכשר סוכה אם אין בין חקק לכותל ג' טפחים | כשרה יש ביניהם ג' טפחים פסולה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L474) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L296) | גובה חלל סוכה באמות שלמות≥21 | פסולה |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L474) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L297) | גובה חלל סוכה באמות=20 | כשרה מצד הגובה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L475) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L298) | היתה גבוה יותר מעשרים<br>והוצין יורדין למטה<br>צל ההוצין מרובה | כשרה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L476) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L299) | גובה מעל עשרים אמה<br>תלה קישוטים למעט | אינם ממעטים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L477) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L300) | מיעטה בתבן<br>וביטלו | הרי זה מיעוט |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L478) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L301) | היתה גבוה מעשרים<br>אצטבה לאורך כל הדופן האמצעית<br>יש עליה שיעור סוכה בגובה כשר | כל הסוכה כשרה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L479) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L302) | אצטבה מהצד כשיעור<br>מרחק לכותל השני באמות&lt;4 | כשרה מדין דופן עקומה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L480) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L303) | אצטבה באמצע כשיעור<br>כל הדפנות בתוך ארבע אמות | כשרה על האצטבה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L481) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L304) | גובה סוכה בטפחים&lt;10 | פסולה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L482) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L305) | היתה גבוה מעשרה<br>והוצין יורדין לתוך עשרה | פסולה אף בחמת ההוצין מרובה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L483) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L306) | סוכה נמוכה<br>חקק המשלים לגובה עשרה בשיעור סוכה<br>מרחק לכותל בטפחים&lt;3 | כשרה |
+| [10 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L483) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L307) | סוכה נמוכה<br>חקק המשלים לגובה עשרה בשיעור סוכה<br>מרחק לכותל בטפחים≥3 | פסולה |
 
 ## סימן 634
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L493) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L310) | רוחב סוכה בטפחים&lt;7 | פסולה |
-| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L493) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L311) | אורך סוכה בטפחים&lt;7 | פסולה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L494) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L312) | אם היא עגולה | צריך שיהא בה כדי לרבע שבעה על שבעה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L495) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L313) | יש בה ז' על ז' ונתן בה בגדים לנאותה וממעטים אותה משבעה על שבעה | פסולה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L496) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L314) | ראשו ורובו בסוכה<br>שולחנו בחוץ | לא נחשבת אכילה בסוכה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L493) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L312) | רוחב סוכה בטפחים&lt;7 | פסולה |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L493) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From601.lean#L313) | אורך סוכה בטפחים&lt;7 | פסולה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L494) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L314) | היא עגולה | צריך שיהא בה כדי לרבע שבעה על שבעה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L495) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L315) | סוכה שבעה על שבעה<br>בגדי נוי ממעטים מהשיעור | פסולה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L496) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L316) | ראשו ורובו בסוכה<br>שולחנו בחוץ | לא נחשבת אכילה בסוכה |
 
 ## סימן 635
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L506) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L319) | סוכה שלא לשם מצווה<br>עשויה לצל | כשרה מצד הכוונה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L506) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L321) | סוכה שלא לשם מצווה<br>עשויה לצל | כשרה מצד הכוונה |
 
 ## סימן 636
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L516) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L324) | סוכה ישנה דהיינו שעשאה קודם שיכנסו ל' יום שלפני החג | כשרה ובלבד שיחדש בה דבר עתה בגופה לשם החג ואפילו בטפח על טפח סגי אם הוא במקום אחד ואם החידוש על פני כולה סגי אפי' כל דהו ואם עשאה לשם החג אפי' מתחלת השנה כשרה בלא חדוש |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L517) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L325) | סוכת יוצר פנימית<br>דר בה כל השנה | אינו יוצא בה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L326) | סוכה ישנה שלא נעשתה לחג | יחדש בה דבר לשם החג |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L517) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L327) | סוכת יוצר פנימית<br>דר בה כל השנה | אינו יוצא בה |
 
 ## סימן 637
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L527) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L330) | מי שלא עשה סוכה בין בשוגג בין במזיד עושה סוכה בחולו של מועד אפי' בסוף יום שביעי וכן | יכול לצאת מסוכה זו ולישב באחרת |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L528) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L331) | סוכה שאולה | יוצאים בה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L529) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L332) | סוכה גזולה | כשרה כיצד אם תקף על חבירו והוציאו מסוכתו וגזלה וישב בה יצא שאין הקרקע נגזלת: הגה מיהו לכתחלה לא ישב אדם בסוכת חבירו שלא מדעתו כל שכן אם דעתו לגזלה וכן לא יעשה סוכה לכתחלה בקרקע של חבירו שלא מדעתו וכן בקרקע שהיא של רבים (הגהת אשירי וא"ז) מיהו בדיעבד יצא וכן לא יקצצו ישראל הסכך בעצמם אלא יקנו אותם מעכו"ם דכל גזל אין עושין ממנו סוכה לכתחלה (מהרי"ל) ואם גזל עצים ועשה מהם סוכה אע"פ שלא חיברן ולא שינה בהם כלום יצא תקנת חכמים שאין לבעל העצים אלא דמי עצים בלבד אבל אם גזל סוכה העשויה בראש הספינה או בראש העגלה וישב בה לא יצא: הגה והוא הדין אם ראובן בנה סוכה בקרקע שמעון ושמעון תקף את ראובן וגזל סוכתו הבנויה בקרקע שלו לא יצא בה ואין כאן תקנת השבין הואיל ולא טרח בה ולא הוציא עליה הוצאות (הגהות אשירי פ"ב דסוכה) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L527) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L332) | מי שלא עשה סוכה | עושה סוכה בחול המועד אף במזיד |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L528) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L333) | סוכה שאולה | יוצאים בה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L529) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L334) | הוציא חברו מסוכה בקרקעו וישב בה<br>בדיעבד | יצא כי קרקע אינה נגזלת |
 
 ## סימן 638
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L539) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L337) | עצי דפנות שהוקצו לסוכה<br>בתוך שמונת הימים | אסורים בשימוש |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L540) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L338) | וכן אוכלים ומשקים שתולין בסוכה כדי לנאותה | אסור להסתפק מהם כל שמונה אפי' נפלו ובי"ט ושבת אסור לטלטלה דמוקצים הם (טור) ואם התנה עליהם בשעה שתלאם ואמר איני בודל מהם כל בין השמשות (של ח' ימים) (ב"י בשם א"ח) הרי זה מסתפק מהם בכל עת שירצה שהרי לא הקצה אותם ולא חלה עליהם קדושת הסוכה ולא נחשבו כמותה ודוקא שמתנה בזה הלשון אבל אם אמר אני מתנה עליהם לאכלן כשיפלו אינו כלום ואם אמר אני מתנה עליהם לאכלם אימתי שארצה מהני שגם בין השמשות בכלל: הגה וצריך לעשות התנאי קודם בין השמשות הראשון [ד"ע כסברת א"ח שהביא הב"י ולא כמהרי"ל] יש מן האחרונים שכתבו דבזמן הזה אין נוהגים להתנות [מהרי"ל] והכי נהוג בנויין התלוים בסכך אבל בנויין שנותנים בדפנות כגון סדינים המצויירים נוהגין לטלטלם מפני הגשמים אפי' בלא תנאי משום דיש אומרים דאין אסור אפי' בדפנות עצמן כל שכן בנויין ומ"מ טוב להתנות עליהם [ד"מ] אם סכך בהדס או תלה בסוכה אתרוג לנוי מותר להריח בו דלא הוקצה מריח רק שלא יגע בו דאסור בטלטול ויש אוסרים בהדס [ר"ן ס"פ לולב הגזול] כדלקמן סי' תרנ"ג |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L539) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L339) | עצי דפנות שהוקצו לסוכה<br>בתוך שמונת הימים | אסורים בשימוש |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L540) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L340) | מאכלי נוי סוכה<br>בלי תנאי מועיל | אסורים בהנאה כל שמונה |
 
 ## סימן 639
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L553) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L343) | כיצד מצות ישיבה בסוכה שיהיה אוכל ושותה [וישן ומטייל] [טור] ודר בסוכה כל שבעת הימי' בין ביום ובין בלילה כדרך שהוא דר בביתו בשאר ימות השנ' וכל שבעת ימים | עושה אדם את ביתו עראי ואת סוכתו קבע כיצד כלים הנאים ומצעות הנאות בסוכה וכלי שתייה כגון אשישות וכוסות בסוכה אבל כלי אכילה [לאחר האכילה] [טור] כגון קדירות וקערות חוץ לסוכה המנורה בסוכה ואם היתה סוכה קטנה מניחה חוץ לסוכה: הגה ואל יעשה שום תשמיש בזוי בסוכה כדי שלא יהיו מצות בזויות עליו. [ב"י בשם א"ח] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L554) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L344) | אוכלים ושותים וישנים בסוכה כל שבעה בין ביום בין בלילה ואין ישנים חוץ לסוכה אפי' שינת עראי אבל מותר לאכול אכילת עראי חוץ לסוכה וכמה אכילת עראי כביצה מפת ומותר לשתות מים ויין ולאכול פירות [ואפי קבע עלייהו] [ד"ע] חוץ לסוכה ומי שיחמיר על עצמו ולא ישתה חוץ לסוכ' אפי' מים | הרי זה משובח ותבשיל העשוי מחמשת מינים אם קובע עליו חשוב קבע וצריך סוכה: הגה ומה שנוהגין להקל עכשיו בשינה שאין ישנים בסוכה רק המדקדקין במצות יש אומרים משום צינה דיש צער לישן במקומות הקרים [מרדכי פ' הישן] ולי נראה משום דמצות סוכה איש וביתו איש ואשתו כדרך שהוא דר כל השנה ובמקום שלא יכול לישן עם אשתו שאין לו סוכה מיוחדת פטור וטוב להחמיר ולהיות שם עם אשתו כמו שהוא דר כל השנה אם אפשר להיות לו סוכה מיוחדת |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L555) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L345) | אכילה בסוכה בליל יום טוב הראשון חובה אפי' אכל כזית פת | יצא י"ח מכאן ואילך רשות רצה לאכול סעודה סועד בסוכה רצה אינו אוכל כל ז' אלא פירות וקליות חוץ לסוכה אוכל כדין אכילת מצה בפסח: הגה ולא יאכל בלילה הראשונה עד שיהא ודאי לילה [ב"י בשם א"ח] ויאכל קודם חצות לילה [מהרי"ו ומהרי"ל] ולא יאכל ביום מחצות ואילך כדי שיאכל בסוכה לתיאבון [מהרי"ל] דומיא דאכילת מצה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L556) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L346) | כל שבעת הימים | קורא [ולומד] בתוך הסוכה וכשמבין ומדקדק במה שיקרא [וילמוד יכול ללמוד] חוץ לסוכה כדי שתהא דעתו מיושבת עליו המתפלל רצה מתפלל בסוכה או חוץ לסוכה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L557) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L347) | ירדו גשמים הרי זה נכנס לתוך הבית מאימתי | מותר לפנות משירדו לתוך הסוכה טפות שאם יפלו לתוך התבשיל יפסל אפילו תבשיל של פול: הגה ואפי' אין תבשיל לפניו [סמ"ג והגהות אשירי] ומי שאינו בקי בזה השיעור ישער אם ירדו כל כך גשמים לבית אם היה יוצא יצא מסוכתו ג"כ [א"ז והגהת אשירי פרק הישן ומרדכי פ"ב מיימוני פ"ו ומהרי"ל] וכל זה דוקא בשאר ימים או לילות של סוכות אבל לילה הראשונה צריך לאכול כזית בסוכה אף אם גשמים יורדין [טור ור"ן והרא"ש] ויקדש בסוכה [כדי] שיאמר זמן על הסוכה [ת"ה סימן צ"ה] |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L558) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L348) | היה אוכל בסוכה וירדו גשמים והלך לביתו ופסקו הגשמים | אין מחייבין אותו לחזור לסוכה עד שיגמור סעודתו |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L559) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L349) | היה ישן וירדו גשמים בלילה ונכנס לתוך הבית ופסקו הגשמים | אין מטריחין אותו לחזור לסוכה כל אותו הלילה אלא ישן בביתו עד שיעלה עמוד השחר: הגה וינעור משנתו (טור) מי שהוא ישן בסוכה וירדו גשמים אין צריך לשער בכדי שיתקלקל התבשיל דבגשמים מועטים הוי צער לישן שם ויוכל לצאת [מהרי"ו] וכל הפטור מן הסוכה ואינו יוצא משם אינו מקבל עליו שכר ואינו אלא הדיוטות [הגהות מיימוני פ"ו] וכשיוצא מן הסוכה מכח גשמים אל יבעט ויצא אלא יצא כנכנע כעבד שמוזג כוס לרבו ושופכו על פניו (מהרי"ל) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L560) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L350) | שהייה שאינה אכילה<br>לפי המנהג | אין מברכים על הסוכה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L553) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L345) | ישיבת סוכה | אכילה שתייה ודירה כל שבעת הימים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L554) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L346) | שינה בשבעת ימי החג<br>אין פטור | בסוכה אף שינת עראי |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L555) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L347) | לילה ראשון של סוכות<br>אכל כזית פת בסוכה | יצא ידי חובת האכילה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L556) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L348) | קריאה ולימוד רגילים בחג | בסוכה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L557) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L349) | גשם בשיעור קלקול התבשיל שבסעיף<br>אין חריג לילה ראשון | מותר להיכנס לבית |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L558) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L350) | היה אוכל בסוכה<br>וירדו גשמים<br>והלך לביתו<br>ופסקו הגשמים | אין מחייבים לחזור עד גמר הסעודה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L559) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L351) | היה ישן<br>וירדו גשמים בלילה<br>ונכנס לתוך הבית<br>ופסקו הגשמים | אין מטריחים לחזור עד שייעור ויעלה השחר |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L560) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L352) | שהייה שאינה אכילה<br>לפי המנהג | אין מברכים על הסוכה |
 
 ## סימן 640
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L570) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L355) | נשים ועבדים וקטנים | פטורים מן הסוכה טומטום ואנדרוגינוס חייבים מספק וכן מי שחציו עבד וחציו בן חורין חייב |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L571) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L356) | קטן שאינו צריך לאמו שהוא כבן חמש כבן שש | חייב בסוכה מדברי סופרים כדי לחנכו במצות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L572) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L357) | חולים ומשמשיהן | פטורים מן הסוכה ולא חולה שיש בו סכנה אלא אפילו חש בראשו [או] חש בעיניו ויש מי שאומר שאין המשמשים פטורים אלא בשעה שהחולה צריך להם (ומי שמקיז דם חייב בסוכה) (א"ז והגהות אשירי פרק הישן) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L573) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L358) | מצטער | פטור מן הסוכה הוא ולא משמשיו [אבל בלילה ראשונה אפי' מצטער חייב לאכול שם כזית] [כל בו] איזהו מצטער זה שאינו יכול לישן בסוכה מפני הרוח או מפני הזבובים והפרעושים וכיוצא בהם או מפני הריח ודוקא שבא לו הצער במקרה אחר שעש' שם הסוכה אבל אין לו לעשות סוכתו לכתחלה במקום הריח או הרוח ולומר מצטער אני: הגה ואם עשאה מתחלה במקום שמצטער באכילה או בשתיה או בשינה או שא"א לו לעשות אחד מהם בסוכה מחמת דמתיירא מלסטים או גנבים כשהוא בסוכה אינו יוצא באותה סוכה כלל אפי' בדברים שלא מצטער בהם דלא הויא כעין דירה שיכול לעשות שם כל צרכיו [מרדכי פ' הישן] מי שכבו לו הנרות בסוכה בשבת ויש לו נר בביתו מותר לצאת מן הסוכה כדי לאכול במקום נר וא"צ לילך לסוכת חבירו שיש שם נר אם יש טורח גדול בדבר [ת"ה סי' נ"ג ופסקיו סי' קנ"ח] ואם בא רוח לכבות הנרות בסוכה מותר לפרוס סדין או בגד מן הצד אבל לא תחת הסכך [א"ז] מי שלא יוכל לישן בסוכה מחמת שצר לו בפישוט ידיו ורגליו לא מיקרי מצטער וחייב לישן שם אע"ג דצריך לכפוף ידיו ורגליו (ת"ה סי' צ"ב) ולא יוכל אדם לומר מצטער אני אלא בדבר שדרך בני אדם להצטער בו [טור] ואין המצטער פטור אלא אם ינצל עצמו מן הצער אבל בלאו הכי חייב לישב בסוכה אע"ג דמצטער [מרדכי פרק הישן] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L574) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L359) | אבל | חייב בסוכה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L575) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L360) | חתן ושושביניו וכל בני החופה | פטורים מן הסוכה כל שבעת ימי המשתה (וסעודת ברית מילה וכן הסעודה שאוכלין אצל היולדות חייבין בסוכה) [מהרי"ק שורש קע"ט) |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L576) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L361) | שליח מצווה בעיסוקו | פטור מסוכה ביום ובלילה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L577) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L362) | הולכי דרכים ביום | פטורים מן הסוכה ביום וחייבים בלילה הולכי דרכים בלילה פטורים בלילה וחייבים ביום: הגה ודוקא כשיוכלו למצוא סוכה אבל אם אינם מוצאים סוכה יוכלו לילך לדרכם אף שלא ישבו בה לא יום ולא לילה כשאר ימות השנה שאינו מניח דרכו משום ביתו [ר"ן פרק הישן] ואע"פ שאינו הולך רק ביום פטור אף בלילה דאין לעשות לו שם דירה וההולכים לכפרים לתבוע חובותיהם ואין להם סוכה באותן הכפרים יחמירו על עצמן לשוב לבתיהם בכל לילה לאכול בסוכה ואע"ג דיש להקל מ"מ המחמיר תבא עליו ברכה [ב"י בשם א"ח] |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L578) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L363) | שומרי העיר ביום | פטורים ביום וחייבים בלילה שומרי העיר בלילה פטורים בלילה וחייבים ביום |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L579) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From601.lean#L364) | שומרי גנות ופרדסים פטורי' בין ביום בין בלילה שאם יעשה השומר סוכה ידע הגנב שיש לשומר מקום קבוע ויבא ויגנוב ממקום אחר לפיכך אם היה שומר כרי של תבוא' שיכול לשמור כולו ממקום אחד | חייב לעשות סוכה במקום ששומרו: הגה והעושין יין אצל העכו"ם בסוכות פטורים בין ביום בין בלילה דצריכים לשמור שלא יגעו העכו"ם [הגהות מיימוני פ"ז בשם סמ"ק וכל בו] ואם הוא בענין שאין צריכין שימור חייבין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L570) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L357) | נשים | פטורות מן הסוכה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L571) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L358) | קטן שאינו צריך לאמו | חייב בסוכה מדברי סופרים לחינוך |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L572) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L359) | חולים ומשמשיהן | פטורים מן הסוכה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L573) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L360) | מצטער בגדר הסעיף | פטור בעצמו ולא משמשיו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L574) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L361) | אבל | חייב בסוכה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L575) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L362) | חתן ושושביניו וכל בני החופה<br>מחבר | פטורים מן הסוכה כל שבעת ימי המשתה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L576) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L363) | שליח מצווה בעיסוקו | פטור מסוכה ביום ובלילה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L577) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L364) | הולכי דרכים ביום בלבד | פטורים ביום וחייבים בלילה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L578) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L365) | שומרי העיר ביום | פטורים ביום וחייבים בלילה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L579) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From601.lean#L366) | שומרי גנות ופרדסים<br>שמירה המחייבת תנועה | פטורי' בין ביום בין בלילה |

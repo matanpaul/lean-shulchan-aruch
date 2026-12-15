@@ -99,23 +99,56 @@ def Test.witness : Test → Value × Value
   | .number _ .ge n => (.amount n, .amount (n-1))
   | .number _ .le n | .number _ .eq n => (.amount n, .amount (n+1))
 
+def Rule.exampleValues (r : Rule) := r.tests.map (·.witness.1)
+
 def Rule.checked (r : Rule) : Bool :=
-  if r.kind == .reading then r.tests.isEmpty && r.effect.isEmpty &&
-      r.assess [] == .needsReading
-  else
-    let values := r.tests.map (·.witness.1)
-    !r.tests.isEmpty && !r.effect.isEmpty &&
-    r.assess values == .supported && ((r.conclusion? values).isSome == (r.kind == .selected)) &&
-    r.tests.zipIdx.all fun (t, i) =>
-      r.assess (values.set i t.witness.2) == .excluded &&
-      r.assess (values.set i .missing) == .pending
+  let values := r.exampleValues
+  decide (r.conclusion? values = some r.effect) &&
+  !r.tests.isEmpty && !r.effect.isEmpty &&
+  r.tests.zipIdx.all fun (t, i) =>
+    r.assess (values.set i t.witness.2) == .excluded &&
+    r.assess (values.set i .missing) == .pending
+
+theorem Rule.checked_concludes (r : Rule) (h : r.checked = true) :
+    r.conclusion? r.exampleValues = some r.effect := by
+  simp only [Rule.checked, Bool.and_eq_true, decide_eq_true_eq] at h
+  exact h.1.1.1
 
 /-- One consecutive run per seif. A second reading may share an address. -/
 def checkSiman (s : Nat) (rs : List Rule) : Bool :=
   let n := (Counts.oc[s-1]?).getD 0
-  let (last, ok) := rs.foldl (fun (prev, valid) r =>
-    (r.seif, valid && r.siman == s && r.seif != 0 && r.kind != .reading &&
-     (r.seif == prev || r.seif == prev+1) && r.checked)) (0, true)
-  s != 0 && last == n && ok && rs.any (·.kind == .selected)
+  s != 0 && n != 0 &&
+    ((List.range n).all fun j => rs.any (·.seif == j+1)) &&
+    (rs.all fun r => r.siman == s && r.seif != 0 && decide (r.seif ≤ n) && r.checked) &&
+    (rs.zip (rs.drop 1)).all (fun (a, b) => decide (a.seif ≤ b.seif))
+
+/-- Batches compose by supplying a checked tail to each generated proof. -/
+def CheckedFrom (s : Nat) : List (List Rule) → Prop
+  | [] => True
+  | rs :: rest => checkSiman s rs = true ∧ CheckedFrom (s+1) rest
+
+theorem checked_at (s i : Nat) (bs : List (List Rule)) (h : CheckedFrom s bs)
+    (hi : i < bs.length) : checkSiman (s+i) bs[i] = true := by
+  induction i generalizing s bs with
+  | zero =>
+    cases bs with
+    | nil => simp at hi
+    | cons rs rest => exact (show checkSiman s rs = true ∧ CheckedFrom (s+1) rest from h).1
+  | succ i ih =>
+    cases bs with
+    | nil => simp at hi
+    | cons rs rest =>
+      rw [CheckedFrom] at h
+      have hi' : i < rest.length := Nat.lt_of_succ_lt_succ hi
+      simpa [Nat.add_assoc, Nat.add_comm, Nat.add_left_comm] using ih (s+1) rest h.2 hi'
+
+theorem seif_covered (s i : Nat) (rs : List Rule) (h : checkSiman s rs = true)
+    (hi : i < (Counts.oc[s-1]?).getD 0) :
+    ∃ r ∈ rs, r.seif = i+1 ∧ r.siman = s ∧ r.conclusion? r.exampleValues = some r.effect := by
+  simp only [checkSiman, Bool.and_eq_true, List.all_eq_true, List.any_eq_true,
+    beq_iff_eq] at h
+  obtain ⟨r, hr, hk⟩ := h.1.1.2 i (List.mem_range.mpr hi)
+  have valid := h.1.2 r hr
+  exact ⟨r, hr, hk, valid.1.1.1, r.checked_concludes valid.2⟩
 
 end ShulchanAruch.Orach

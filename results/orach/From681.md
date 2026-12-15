@@ -2,52 +2,52 @@
 
 [חזרה למפתח](README.md) · [מקרא והרצה](../../README.md)
 
-הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. טיוטות הן הצעות פענוח בלבד.
+הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. כל חלופה נבדקת בנפרד.
 
 ## סימן 681
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L265) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L9) | במוצאי שבת | אין מבדילים בנר חנוכה שאין נהנים לאורו ואין מברכין על הנר עד שיאותו לאורו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L265) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L9) | במוצאי שבת | אין מבדילים בנר חנוכה |
 | [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L266) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L10) | מוצאי שבת חנוכה בבית הכנסת | הדלקה לפני הבדלה |
 
 ## סימן 682
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L276) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L15) | כל שמונת ימי חנוכה | אומר על הנסים בברכת המזון בברכת הארץ ובתפלה בברכת מודים ואם לא אמר אין מחזירין אותו [וע"ל סי' רצ"ד סעיף ד' וה'] ומיהו אם נזכר באותה ברכה כל זמן שלא הזכיר את השם אפילו נזכר בין אתה להשם חוזר: הגה י"א כששכח על הנסים בברכת המזון כשמגיע להרחמן יאמר הרחמן יעשה לנו נסים ונפלאות כשם שעשית לאבותינו בימים ההם בזמן הזה בימי מתתיהו כו' [כל בו] [וכבר נתבאר סי' קפ"ז סעיף ד'] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L276) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L15) | כל שמונת ימי חנוכה | על הנסים בברכת הארץ ובמודים |
 | [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L277) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L16) | מוסף ראש חודש בחנוכה | מזכיר חנוכה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L278) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L17) | נושא הבדיקה — אומרים כשם שעשית וכו' אלא מסיים ועשית עמהם נסים וגבורות בימים ההם בעת הזאת ויש אומרים שאומרים אותו | אין |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L278) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L17) | סיום על הנסים<br>לפי המחבר | אינו מוסיף כשם שעשית |
 
 ## סימן 683
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L291) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L22) | יום מימי חנוכה | גומרים הלל |
 
 ## סימן 684
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L303) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L27) | קורים בקרבנות הנשיאים שבפרשת נשא שלשה בכל יום ומתחילים בברכת כהנים [וי"א שמתחילים ביום כלות משה [טור] וכן אנו נוהגין] וקורא אותו עם כהן ולוי וישראל | קורא ביום הראשון [וי"א שהכהן קורא כל אותו הפרשה עד ביום הראשון והלוי והישראל קורין ביום הראשון] [מנהגים וכן נוהגין] ביום שני קורא כהן ביום השני עד פר אחד בן בקר ולוי עד ביום השלישי וישראל חוזר וקורא ביום השני ועל דרך זה בכל יום: הגה [וי"א שישראל קורא ביום שלאחריו דהיינו ביום הג' וכן בכל יום וכן נוהגין] [הגהות מיימוני פי"ג] ביום שמיני מתחילין ביום השמיני וגומרין כל הסדר וקורין פרשה ראשונה של בהעלותך [ונוהגין לסיים כן עשה את המנורה] [מנהגים] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L303) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L27) | חנוכה בחול שאינו ראש חודש | שלושה קוראים בקרבנות הנשיאים |
 | [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L304) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L28) | שבת חנוכה<br>אינה ראש חודש | מוציאים שני ספרים |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L305) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L29) | אם חל ר"ח טבת בשבת מוציאין שלשה ספרים וקורין ו' בפרשת השבוע ובשני | קורא א' בשל ר"ח ומתחיל וביום השב' ובג' קורא מפטיר בשל חנוכ' ומפטיר רני ושמחי ואם חל ר"ח בחול מוציאין שני ספרים וקורין באחד ג' בשל ר"ח ובשני קורא א' בשל חנוכה ואם טעה החזן וקרא ד' בשל ר"ח אם לא הוציאו ספר ב' אין צריך לקרות יותר אבל אם הוציאו ספר שני משום פגמו צריך לקרות חמישי בשל חנוכה: הגה ואם טעה והתחיל לקרות בשל חנוכה צריך להפסיק לקרות בשל ראש חודש [אבודרהם הלכות ברכות] ואם צריך לברך על קריאת ר"ח ע"ל סי' ק"מ |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L305) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L29) | חל ר"ח טבת בשבת | מוציאין שלשה ספרים |
 
 ## סימן 685
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L317) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L34) | ר"ח אדר הסמוך לניסן שחל להיות בשבת קורין פרשת שקלים שהוא כי תשא עד ועשית כיור נחושת ומפטיר ויכרות יהוידע ומוציאין ג' ספרים באחת | קורא פרשת השבוע ובשני של ר"ח ובשלישי קורא מפטיר בפרשת שקלים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L318) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L35) | בשבת שניה מוציאין שני ספרים באחד | קורא פרשת השבוע ובשני קורא זכור את אשר עשה לך עמלק ומפטיר פקדתי את אשר עשה עמלק |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L319) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L36) | בשבת שלישית שהיא ט"ו באדר | מפסיקין ובשבת ד' שהיא כ"ב לאדר מוציאין שני ספרים באחד קורא פרשת השבוע ובשני קורא פרשת פרה ומפטיר וזרקתי עליכם מים טהורים [וע"ל סי' קל"ז סעיף ד'] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L317) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L34) | ר"ח אדר הסמוך לניסן שחל להיות בשבת | קורין פרשת שקלים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L318) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L35) | שנייה מארבע הפרשיות | בשני קוראים זכור |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L319) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L36) | לוח הסעיף<br>שבת ט״ו באדר | מפסיקים בין הפרשיות |
 | [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L320) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L37) | שבת כ״ט באדר לפי הסעיף | בספר השני קוראים החודש |
 | [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L321) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L38) | ראש חודש אדר הסמוך לניסן באמצע השבוע | שקלים בשבת שלפניו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L322) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L39) | הימים שראוי לקבוע בהם ר"ח אדר זב"דו וסי' לשבתות ההפסקה זט"ו ב"ו ד"ד ובי"ו כלומר כשחל ר"ח בשבת | מפסיקין בט"ו בו וסימן זט"ו וכשחל ביום ב' מפסיקין בו' בו וסימן ב"ו וכשחל ביום ד' מפסיקין בד' בו וסימן ד"ד וכשחל ביום ו' מפסיקין בשתי שבתות ב' בו וי"ו בו וסימן ובי"ו |
-| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L323) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L40) | לפי הנוסח — יש אומרים ש<br>פרשת זכור ופ' פרה אדומה | חייבים לקרותה מדאורייתא לפיכך בני הישובים שאין להם מנין צריכים לבא למקום שיש מנין בשבתו' הללו כדי לשמוע פרשיות אלו שהם מדאורייתא: הגה ואם א"א להם לבא מ"מ יזהרו לקרותם בנגינתם ובטעמם [מצא כתוב] |
+| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L322) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L39) | ראש חודש אדר הסמוך לניסן | אפשרי בשבת שני רביעי או שישי |
+| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L323) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L40) | זכור ופרה<br>לדעת יש אומרים | חיוב קריאה מן התורה |
 
 ## סימן 686
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L335) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L45) | יום לפני חנוכה<br>אין מניעה אחרת | מותר להתענות מצד חנוכה |
 | [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L336) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L46) | פורים ביום ראשון | מקדימים תענית לחמישי |
@@ -55,128 +55,138 @@
 
 ## סימן 687
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L347) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L52) | קרא מגילה בלילה | חוזר וקורא ביום |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L348) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L53) | מבטלים תלמוד תורה לשמוע מקרא מגילה קל וחומר לשאר מצות של תורה שכלם נדחים מפני מקרא מגילה שאין לך דבר שנדחה מקרא מגילה מפניו חוץ ממת מצוה שאין לו קוברין [כדי צרכו] שהפוגע בו קוברו תחלה ואח"כ | קורא: הגה וכל זה לא מיירי אלא בדאיכא שהות לעשות שתיהן אבל אם אי אפשר לעשות שתיהן אין שום מצוה דאורייתא נדחית מפני מקרא מגילה [ר"ן וב"י בשם תוס' ומהר"א מזרחי] והא דמת מצוה קודם היינו דוקא בדאפשר לו לקראה אח"כ [מהר"א מזרחי] |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L348) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L53) | תלמוד תורה בזמן מקרא מגילה | מבטלים כדי לשמוע |
 
 ## סימן 688
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L358) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L58) | כרכים המוקפים חומה מימות יהושע בן נון אפי' | אינן מוקפים עכשיו קורין בט"ו אפי' אם הם בחוצה לארץ ואפילו אין בהם עשרה בטלנים [פי' בטלים ממלאכתם ועוסקים בצרכי צבור] והוא שהוקף ואח"כ ישב או שישב תחלה על דעת להקיפו אחר כך לאפוקי כשנודע שישב תחלה על דעת שלא להקיפו [אבל מסתמא הוקפה ולבסוף ישבה] [ר"ן] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L359) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L59) | וכן הכפרים הנראים עמהם אפילו | אינם סמוכים כגון שהם בהר או שסמוכים להם אפילו אינם נראים עמהם כגון שהם בעמק ובלבד שלא יהיו רחוקים יותר ממיל ובשושן אע"פ שאינה מוקפת חומה מימות יהושע קורים בחמשה עשר הואיל ונעשה בו הנס |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L358) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L58) | כרכים המוקפים חומה מימות יהושע בן נון<br>אין חומה כיום | קוראים בט״ו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L359) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From681.lean#L59) | כפר סמוך לכרך<br>מרחק במילין≤1<br>אינו נראה עמו | קורא עם הכרך |
 | [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L360) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L60) | עיר שאינה מוקפת מימות יהושע ואינה נגררת לכרך | קוראים בי״ד |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L361) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L61) | כרך שהוא ספק אם הוקף בימי יהושע אם לאו | קורין בארבעה עשר ובחמשה עשר ובליליהון ולא יברך כי אם בארבעה עשר שהוא זמן קריאה לרוב העולם |
-| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L362) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L62) | בן עיר שהלך לכרך או בן כרך שהלך לעיר אם היה דעתו לחזור למקומו בזמן קריאה ונתעכב ולא חזר | קורא כמקומו ואם לא היה בדעתו לחזור אלא לאחר זמן הקריאה קורא עם אנשי המקום שהוא שם: הגה ואם הוא במדבר או בספינה קורא ביום י"ד כמו רוב העולם [כל בו] |
-| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L363) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L63) | יום חמשה עשר שחל להיות בשבת | אין קורין המגילה בשב' אלא מקדימים לקרותה בערב שבת וגובים מעות מתנו' עניים ומחלקים אותם בו ביום וביום שבת מוציאין שני ספרים ובשני קורין ויבא עמלק ואומרים על הנסים ואין עושין סעודת פורים עד יום אחד בשב' |
-| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L364) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L64) | יוצא לים בלי מגילה<br>קורא מראש בי״ג | בלי ברכה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L365) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L65) | בן עיר שהיה בספינה או בדרך ולא היה בידו מגילה ואח"כ נזדמנה לו בט"ו | קורא אותה בט"ו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L361) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L61) | ספק אם הכרך הוקף בימי יהושע | קורא בי״ד ובט״ו ומברך בי״ד בלבד |
+| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L362) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L62) | בן עיר בכרך<br>התכוון לחזור בזמן הקריאה<br>נתעכב | קורא כמקומו |
+| [5 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L362) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L63) | בן עיר בכרך<br>תכנן לחזור רק לאחר זמן הקריאה | קורא עם אנשי הכרך |
+| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L363) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L64) | ט״ו באדר בשבת | מקדימים קריאת המגילה לערב שבת |
+| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L364) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L65) | יוצא לים בלי מגילה<br>קורא מראש בי״ג | בלי ברכה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L365) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L66) | בן עיר שהיה בספינה או בדרך<br>ולא היה בידו מגילה<br>ואח"כ נזדמנה לו בט"ו | קורא בט״ו |
 
 ## סימן 689
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L375) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L70) | הכל | חייבים בקריאתה אנשים ונשים וגרים ועבדים משוחררים ומחנכים את הקטנים לקרותה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L376) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L71) | אחד הקורא ואחד השומע מן הקורא | יצא ידי חובתו והוא שישמע ממי שהוא חייב בקריאתה לפיכך אם היה הקורא חרש או קטן או שוטה השומע ממנו לא יצא וי"א שהנשים אינם מוציאות את האנשים: הגה וי"א אם האשה קוראה לעצמה מברכת לשמוע מגילה שאינה חייבת בקריאה [מרדכי פ"ק דמגילה] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L377) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L72) | אנדרוגינוס | מוציא מינו ולא שאינו מינו טומטום ומי שחציו עבד אפילו מינו אינו מוציא: הגה י"א דאפי' את עצמו אינו מוציא וצריך לשמוע מאחרים (ב"י) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L378) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L73) | שמע מגילה ממי שמודר הנאה ממנו | יצא |
-| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L379) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L74) | מקום שאין מנין אם אחד יודע והאחרים | אינם יודעין אחד פוטר את כולם ואם כולם יודעים כל אחד קורא לעצמו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L380) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L75) | מנהג | טוב להביא קטנים וקטנות לשמוע מקרא מגילה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L375) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L71) | נשים | חייבות במקרא מגילה |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L375) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L72) | קטנים שהגיעו לחינוך | מחנכים לקריאה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L376) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L73) | שומע מגילה<br>מפי בר חיוב<br>כוונת שניהם<br>שמע כולה | יצא |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L377) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L74) | אנדרוגינוס | מוציא מינו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L378) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L75) | שמע מגילה ממי שמודר הנאה ממנו | יצא |
+| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L379) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L76) | מקום שאין מנין<br>אחד יודע והאחרים אינם יודעין | אחד פוטר את כולם |
+| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L380) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L77) | הבאת ילדים לשמיעת מגילה | מנהג טוב |
 
 ## סימן 690
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L390) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L80) | קריאת מגילה בציבור | לכתחילה לא בישיבה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L391) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L81) | אפילו שנים ואפילו עשרה | יכולים לקרותה ביחד ויוצאים הם והשומעים מהם |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L392) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L82) | נושא הבדיקה — לקרותה כולה ומתוך הכתב ואם קראה על פה לא יצא וצריך שתהא כתובה כולה לפניו לכתחלה אבל בדיעבד אם השמיט הסופר באמצעה תיבות אפי' עד חציה וקראם הקורא על פה יצא: הגה אבל אם השמיט תחילתה או סופה אפי' מיעוטא לא יצא [ר"ן] ואפי' באמצע' דוקא דלא השמיט ענין שלם [ב"י בשם א"ח] אבל ביותר מחציה אפי' הן כתובות אלא שהן מטושטשות ואין רישומן ניכר פסולה | צריך |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L393) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L83) | מי שתופס בידו מגילה שאינה כשירה | לא יקרא עם שליח צבור אלא שומע ושותק: הגה וכן לא יסייע שום אדם על פה לחזן ולכן אותם הפסוקים שקורין הקהל צריך החזן לחזור ולקרותם מתוך מגילה כשרה [ב"י בשם שבולי לקט] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L394) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L84) | קראה סירוגין דהיינו שפסק בה ושהה ואח"כ חזר למקום שפסק אפי' שהה כדי לגמור את כולה | יצא: הגה ואפי' סח בנתיים מיהו גוערין במי שסח בנתיים כדלקמן סי' תרצ"ב סעיף ב' [הרשב"א סי' רמ"ד] |
-| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L395) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L85) | הקורא את המגילה למפרע | לא יצא קרא פסוק אחד ודילג השני וקרא שלישי ואח"כ חזר וקרא השני לא יצא מפני שקרא למפרע פסוק אחד אלא כיצד יעשה מתחיל מפסוק שני ששכח וקורא על הסדר |
-| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L396) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L86) | קרא כל המגילה בעל פה | לא יצא |
-| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L397) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L87) | הלועז ששמע את המגילה הכתובה בלשון הקודש ובכתבי הקודש אע"פ שאינו יודע מה הם אומרים | יצא ידי חובתו |
-| [9](../../ShulchanAruch/Books/OrachChayim/From661.lean#L398) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L88) | היתה כתובה תרגום או בלשון אחרת מלשונו' העכו"ם | לא יצא ידי חובתו בקריאתה אלא המכיר אותו הלשון בלבד אבל אם היתה כתובה בכתב עברי וקראה ארמי' לארמי לא יצא שנמצא זה קורא ע"פ וכיון שלא יצא הקורא ידי חובתו לא יצא השומע ממנו: הגה אבל אין לחוש באיזה כתב כתובה [ב"י] |
-| [10](../../ShulchanAruch/Books/OrachChayim/From661.lean#L399) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L89) | מי שיודע לעז ויודע אשורית | אינו יוצא בלעז ויש אומרים שיוצא: הגה ואם כתובה בשני לשונות מי שמבינים יצאו [ב"י] |
-| [11](../../ShulchanAruch/Books/OrachChayim/From661.lean#L400) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L90) | קריאה לנשים בלעז במקרה המתואר | הסעיף מורה למחות |
-| [12](../../ShulchanAruch/Books/OrachChayim/From661.lean#L401) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L91) | קראה מתנמנם הואיל ולא נרדם בשינה | יצא אבל אם שמעה מתנמנם לא יצא |
-| [13](../../ShulchanAruch/Books/OrachChayim/From661.lean#L402) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L92) | היה כותבה שקורא פסוק במגילה שהוא מעתיק ממנה וכותבה אם כוון לבו לצאת ידי חובתו | יצא והוא שתהא כתובה כולה לפניו במגילה שהוא מעתיק ממנה וכן אם היה מגיה וכן אם היה דורש' שקורא פסוק במגילה שלימ' ודורשו אם כוון לבו לצאת ידי חובתו יצא ולא יפסיק בה בעניינים אחרים כשדורש שאסור להפסיק בה בעניינים אחרים |
-| [14](../../ShulchanAruch/Books/OrachChayim/From661.lean#L403) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L93) | הקורא את המגילה | צריך שיכוין להוציא השומע וצריך [שיכוין] השומע לצאת ואם הקורא שליח צבור מסתמא דעתו על כל השומעים אפי' הם אחורי בית הכנס' אין מדקדקין בטעיותיה וי"א דוקא בטעו' שהלשון והענין אחד כההוא עובדא דתרי תלמידי דהוו יתבי קמי' דרב חד קרי יהודים וחד קרי יהודיים ולא אהדר חד מינייהו אבל טעות אחר לא |
-| [15](../../ShulchanAruch/Books/OrachChayim/From661.lean#L404) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L94) | נושא הבדיקה — לומר עשרת בני המן ועשרת הכל בנשימה אחת להודיע שכולם נהרגו ונתלו כאחד: הגה ודוקא לכתחלה אבל בדיעבד אם הפסיק ביניהם יצא [תוס' ספ"ק דמגילה ואבודרהם ומהרי"ל] ולכתחלה נוהגין לומר בנשימה אחת מתחלת חמש מאות איש ואת פרשנדתא כו' עד עשרת [מהרי"ל בשם רוקח] | צריך |
-| [16](../../ShulchanAruch/Books/OrachChayim/From661.lean#L405) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L95) | נושא הבדיקה — שיאמר ארור המן ברוך מרדכי ארורה זרש ברוכה אסתר ארורים כל עובדי אלילים ברוכים כל ישראל וצריך שיאמר וגם חרבונה זכור לטוב | צריך |
-| [17](../../ShulchanAruch/Books/OrachChayim/From661.lean#L406) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L96) | מנהג כל ישראל שהקורא | קורא ופושטה כאיגרת להראו' הנס וכשיגמור חוזר וכורכה כולה ומברך: הגה יש שכתבו שנוהגין לומר ד' פסוקים של גאולה בקול רם דהיינו איש יהודי וגו' ומרדכי יצא וגו' ליהודים היתה אורה וגו' כי מרדכי היהודי וגו' וכן נוהגין במדינות אלו [הגהות מיימוני פ"א וכל בו ואבודרהם] והחזן חוזר וקורא אותן. עוד כתבו שנהגו התינוקות לצור צורת המן על עצים ואבנים או לכתוב שם המן עליהם ולהכותן זה על זה כדי שימחה שמו על דרך מחה תמחה את זכר עמלק ושם רשעים ירקב ומזה נשתרבב המנהג שמכים המן כשקורים את המגילה בב"ה [אבודרהם] ואין לבטל שום מנהג או ללעוג עליו כי לא לחנם הוקבע [ב"י בשם א"ח] |
-| [18](../../ShulchanAruch/Books/OrachChayim/From661.lean#L407) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L97) | מגילה בי"ד ובט"ו | צריך לחזור אחר עשרה ואם אי אפשר בעשרה קורים אות' ביחיד: הגה ויש להסתפק אם נשים מצטרפות לעשרה [הגהות אשירי פ"ק טור סי' תרפ"ד] ואם קראו אותה בצבור ואיזה יחיד לא שמעה יכול לקרות אפילו לכתחלה ביחיד הואיל וקורין אותה באותה העיר בעשרה [ב"י בשם א"ח] וכשהיחיד קורא אותה בזמנה צריך לברך עליה [ב"י] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L390) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L82) | קריאת מגילה בציבור | לכתחילה לא בישיבה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L391) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L83) | עשרה הקוראים מגילה יחד<br>שמעו כראוי | הקוראים והשומעים יוצאים |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L392) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L84) | קריאת מגילה לכתחילה | כולה מתוך הכתב |
+| [3 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L392) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L85) | חסרות מילים באמצע בלבד<br>לא יותר מחצי המגילה<br>אין עניין שלם חסר<br>השלים בעל פה כסדר | יצא בדיעבד |
+| [3 (3)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L392) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L86) | חסרה תחילת המגילה או סופה<br>השלמה בעל פה<br>הגהת הרמ״א | לא יצא |
+| [3 (4)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L392) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L87) | רוב המגילה חסר או מטושטש בלי רישום ניכר | פסולה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L393) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L88) | מי שתופס בידו מגילה שאינה כשירה | לא יקרא עם שליח צבור אלא שומע ושותק |
+| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L394) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L89) | קראה סירוגין<br>חזר למקום שפסק וסיים כסדר | יצא אף בשהייה ארוכה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L395) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L90) | הקורא את המגילה למפרע | לא יצא |
+| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L396) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L91) | קרא כל המגילה בעל פה | לא יצא |
+| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L397) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L92) | מגילה הכתובה ונקראת בלשון הקודש<br>השומע אינו מבין | יצא |
+| [9](../../ShulchanAruch/Books/OrachChayim/From661.lean#L398) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L93) | מגילה בלשון אחרת<br>אינו מכיר לשון זו | לא יצא |
+| [10](../../ShulchanAruch/Books/OrachChayim/From661.lean#L399) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L94) | מי שיודע לעז ויודע אשורית<br>דעה ראשונה | אינו יוצא בלעז |
+| [10 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L399) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L95) | מי שיודע לעז ויודע אשורית<br>דעה שנייה | יוצא בלעז |
+| [11](../../ShulchanAruch/Books/OrachChayim/From661.lean#L400) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L96) | קריאה לנשים בלעז במקרה המתואר | הסעיף מורה למחות |
+| [12](../../ShulchanAruch/Books/OrachChayim/From661.lean#L401) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L97) | קורא מתנמנם<br>לא נרדם | יצא |
+| [12 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L401) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L98) | שומע מתנמנם | לא יצא |
+| [13](../../ShulchanAruch/Books/OrachChayim/From661.lean#L402) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L99) | כותב מגילה<br>קורא כסדר מתוך מגילה כשרה<br>כוונה לצאת | יצא |
+| [14](../../ShulchanAruch/Books/OrachChayim/From661.lean#L403) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L100) | הקורא את המגילה | יכוון להוציא והשומע יכוון לצאת |
+| [15](../../ShulchanAruch/Books/OrachChayim/From661.lean#L404) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L101) | עשרת בני המן ועשרת<br>לכתחילה | יאמר בנשימה אחת |
+| [15 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L404) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L102) | הפסיק ביניהם<br>בדיעבד לפי הרמ״א | יצא |
+| [16](../../ShulchanAruch/Books/OrachChayim/From661.lean#L405) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L103) | אחר קריאת מגילה | יאמר ארור המן וברוך מרדכי בנוסח הסעיף |
+| [17](../../ShulchanAruch/Books/OrachChayim/From661.lean#L406) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L104) | קורא מגילה<br>מנהג הסעיף | פושטה כאיגרת ובסיום כורכה |
+| [18](../../ShulchanAruch/Books/OrachChayim/From661.lean#L407) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L105) | מגילה בזמנה<br>אי אפשר בעשרה | קוראים ביחיד |
 
 ## סימן 691
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L419) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L102) | נושא הבדיקה — כותבין המגילה אלא בדיו על הגויל או על הקלף כספר תורה ואם כתבה במי עפצים וקנקנתום כשרה כתבה בשאר מיני צבעונים פסולה וצריכה שירטוט כתורה עצמה ואין העור שלה צריך לעבד לשמה ויש אומרים שצריך עיבוד לשמה | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L420) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L103) | היתה כתובה על הנייר או על עור שאינו מעובד או שכתבה עכו"ם או אפיקורוס | פסולה ודינה כספר תורה לענין היקף גויל וחטוטרות חתי"ן ותליית ההי"ן וקופי"ן וכל גופות האותיו' בצורתן ובחסרו' ויתרו': הגה גם צריך לכתבה מן הכתב (ר"ן) ולהוציא כל תיבה מפיו קודם שיכתבנה כמו בספר תורה [מהרי"ק] ועושין כל פרשיותיה סתומות ואם עשאן פתוחות פסולה [הגהות מיימוני פ"ב ופסקי מהרא"י סי' צ"ג] ובדיעבד אין ליפסול מגילה משום חסירות ויתרות דלא גרע מהשמיט בה הסופר אותיות דכשרה [הגהות מיימוני פ"ב וא"ז] [כמו שנתבאר סי' תר"ץ סעיף ג'] וצריכה עמוד בסופה וחלק בראשה כדי להקיפה בו ויש אומרים שצריכה תגין ויש אומרים שאינה צריכה: הגה ונהגו לתייגה גם נהגו שלא לעשות לה עמוד כלל בסופה [מהרי"ל] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L421) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L104) | עשרת בני המן | צריך לכתבם כשירה ולא כשאר שירו' שחלק על גבי כתב אלא מניח חלק בין כתב לכתב ואם לא עשה כן פסולה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L422) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L105) | נושא הבדיקה — להאריך בוא"ו דויזתא [בכתיבתה וי"א בקריאתה] [ר"ן בשם הרא"ש ומהרי"ל וב"י בשם א"ח] וצריך לכתוב איש בראש דפא ואת בסופה | צריך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L423) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L106) | אם תפרה בחוטי פשתן | פסולה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L424) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L107) | אם הטיל בה ג' חוטי גידים | כשרה ובלבד שיהיו משולשות ומפני שיש בו פירושים שונים צריך לצאת ידי כולם ויעשה שלשה תפירו' בראשה ושלשה בסופה ושלשה באמצעיתה ותפירה אחת בחלק הרביעי מצד זה ותפירה אחת בחלק הרביעי שמצד האחר: הגה ואם אין לו גידין יותר מוטב לתפור הנשאר בחוטי פשתן מלהניחו בלא תפירה [הגהות מיימוני פ"ב וכל בו] אבל אם יש לו גידין יתפור כולה בגידין והתפירה תהיה מבחוץ ולא מבפנים [רבינו ירוחם נ"י ח"ד וב"י בשם א"ח] |
-| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L425) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L108) | נושא הבדיקה — להניח שיור בראש היריעה ובסופה כשתופרה יחד ובמשהו סגי | צריך |
-| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L426) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L109) | נושא הבדיקה — קורין בצבור במגילה הכתובה בין הכתובים ואם קרא לא יצא אלא אם כן היתה יתירה על שאר היריעו' או חסרה כדי שיהא לה היכר אבל היחיד קורא בה ואפילו אינה חסירה או יתירה ויוצא בה ידי חובתו ודוקא כשהיא כתיבה בגליון כספר תורה | אין |
-| [9](../../ShulchanAruch/Books/OrachChayim/From661.lean#L427) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L110) | מגילה שהיא נקודה וכן אם כתב בה בדף הראשון ברכו' ופיוטים | אינה נפסלת בכך |
-| [10](../../ShulchanAruch/Books/OrachChayim/From661.lean#L428) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L111) | אם אין מגילה כשירה | קורים אותה בחומש בלא ברכה |
-| [11](../../ShulchanAruch/Books/OrachChayim/From661.lean#L429) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L112) | קרא במגילה גזולה | יצא בדיעבד |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L419) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L110) | כתיבת מגילה | בדיו על גוויל או קלף |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L420) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L111) | מגילה כתובה על נייר | פסולה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L421) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L112) | עשרת בני המן | כותב בשורות כשירה כמפורט בסעיף |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L422) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L113) | כתיבת ויזתא | יאריך בוי״ו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L423) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L114) | תפרה בחוטי פשתן | פסולה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L424) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From681.lean#L115) | תפירת מגילה<br>חוטי גידים=3<br>משולשים כדין | כשרה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L425) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L116) | תפירת יריעות | ישאיר משהו בראש ובסוף |
+| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L426) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L117) | מגילה בין הכתובים<br>אינה ניכרת בפני עצמה<br>בציבור | אין קוראים בה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From661.lean#L427) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L118) | מגילה מנוקדת | אינה נפסלת משום הניקוד |
+| [10](../../ShulchanAruch/Books/OrachChayim/From661.lean#L428) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L119) | אין מגילה כשירה | קורים אותה בחומש בלא ברכה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From661.lean#L429) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L120) | קרא במגילה גזולה | יצא בדיעבד |
 
 ## סימן 692
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L441) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L117) | הקורא את המגילה | מברך לפניה שלש ברכו' על מקרא מגילה ושעשה נסים ושהחיינו וביום אינו חוזר ומברך שהחיינו: הגה וי"א אף ביום מברך שהחיינו [טור בשם ר"ת והרא"ש והמגיד] [וכן נוהגין בכל מדינות אלו ואחד יכול לברך ושני קורא] [הגהות אשירי פ"ב] ולאחריה נוהגים לברך הרב את ריבנו וכו' אם לא בירך לא לפניה ולא לאחריה יצא: הגה ונהגו לומר בלילה אשר הניא אבל לא ביום [כל בו וב"י בשם א"ח] ואין לברך אחריה אלא בצבור |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L442) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L118) | בשעת קריאת מגילה | אין לשוח |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L443) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L119) | אע"פ שיצא כבר | מברך להוציא את אחר י"ח |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L444) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L120) | מי שהוא אנוס קצת ואינו | יכול לילך לבהכנ"ס וצריך להמתין עד אחר שקראו הקהל וקשה עליו לישב בתעני' כל כך יכול לשמוע קריאתה מבעוד יום מפלג המנחה ולמעלה: הגה אבל אסור לאכול קודם שישמע קריאת המגילה אפי' התענית קשה עליו (תה"ד סי' ק"ט) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L441) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L125) | הקורא את המגילה<br>בלילה | מברך לפניה שלש ברכו' |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L442) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L126) | בשעת קריאת מגילה | אין לשוח |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L443) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L127) | כבר יצא במגילה | יכול לברך להוציא אחר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L444) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L128) | אנוס כמפורט<br>קשה להמתין בצום<br>מפלג המנחה ואילך | יכול לשמוע מבעוד יום לפי המחבר |
 
 ## סימן 693
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L454) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L125) | אחר קריאת המגילה בערבי' | אומר ואתה קדוש ואם חל במוצאי שבת אומר ויהי נועם קודם ואתה קדוש: הגה ואומר ויתן לך וקורים המגילה ואח"כ מבדילים (מנהגים) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L455) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L126) | שכח על הנסים<br>הגהת הרמ״א | אין מחזירים |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L456) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L127) | פורים | אין הלל ואין נפילת אפיים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L457) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L128) | קריאת התורה בפורים | ויבא עמלק |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L454) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L133) | אחר קריאת המגילה בערבי'<br>ליל חול | אומר ואתה קדוש |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L455) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L134) | שכח על הנסים<br>הגהת הרמ״א | אין מחזירים |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L456) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L135) | פורים | אין הלל ואין נפילת אפיים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L457) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L136) | קריאת התורה בפורים | ויבא עמלק |
 
 ## סימן 694
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L467) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L133) | נושא הבדיקה — כל אדם ליתן לפחות שתי מתנות לשני עניים: הגה יש אומרים שיש ליתן קודם פורים מחצית מן המטבע הקבוע באותו מקום ובאותו זמן זכר למחצית השקל שהיו נותנין באדר ומאחר ששלשה פעמים כתיב תרומה בפרשה יש ליתן שלשה (מרדכי ריש פ"ק דמגילה) ויש ליתנו בליל פורים קודם שמתפללים מנחה (מהרי"ל) וכן נוהגין בכל מדינות אלו ויש ליתן ג' חצאי גדולים במדינות אלו כי אין מטבע ששם מחצית עליה מלבד זו ובמדינות אוסטרייך יתנו ג' חצי ווינ"ר שנקראו ג"כ מחצית וכן לכל מדינה ומדינה ואין חייב ליתנו רק מי שהוא מבן עשרים ולמעלה וי"א שנותנים מחצית השקל לצדקה מלבד ג' מחצית אלו ואין נוהגים כן | חייב |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L468) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L134) | מעות פורים | אין משנים לצדקה אחרת |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L469) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L135) | נושא הבדיקה — מדקדקין במעות פורים אלא כל מי שפושט ידו ליטול נותנים לו ובמקום שנהגו ליתן אף לעכו"ם נותנים | אין |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L470) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L136) | במקום שאין עניים | יכול לעכב מעות פורים שלו לעצמו ונותנם במקום שירצה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L467) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From681.lean#L141) | מתנות לאביונים<br>מקבלים עניים&lt;2 | לא הגיע לשיעור |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L467) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From681.lean#L142) | מתנות לאביונים<br>מקבלים עניים≥2<br>מתנה נפרדת לכל מקבל | הגיע לשיעור המספרי |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L468) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L143) | מעות פורים | אין משנים לצדקה אחרת |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L469) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L144) | פושט יד למעות פורים | נותנים לו בלי דקדוק |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L470) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L145) | במקום שאין עניים | יכול לעכב מעות פורים שלו לעצמו ונותנם במקום שירצה |
 
 ## סימן 695
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L480) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L141) | סעודת פורים רק בלילה | לא יצא |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L481) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L142) | נושא הבדיקה — אינש לבסומי בפוריא עד דלא ידע בין ארור המן לברוך מרדכי: הגה וי"א דא"צ להשתכר כל כך אלא שישתה יותר מלימודו (כל בו) ויישן ומתוך שישן אינו יודע בין ארור המן לברוך מרדכי (מהרי"ל) ואחד המרבה ואחד הממעיט ובלבד שיכוין לבו לשמים ואין להתענות בפורים מלבד תענית חלום וע' לעיל סי' תקס"ח וסי' תק"ע. יש נהגו ללבוש בגדי שבת ויום טוב בפורים וכן נכון (מהרי"ל) ונוהגים לעשות סעודת פורים לאחר מנחה וערבית יתפלל בלילה ומתפללים מנחה תחלה בעוד היום גדול ורוב הסעודה צריך להיות ביום (מנהגים) ולא כמו שנוהגין להתחיל סמוך לערב ועיקר הסעודה היא ליל ט"ו וכשחל פורים ביום ששי יעשו הסעודה בשחרית משום כבוד שבת (מנהגים) ומי שרוצה לעשותה תמיד בשחרית הרשות בידו (ת"ה) יש אומרים שיש לאכול מאכל זרעונים בפורים זכר לזרעונים שאכל דניאל וחביריו בבבל (כל בו). טוב לעסוק מעט בתורה קודם שיתחיל הסעודה וסמך לדבר ליהודים היתה אורה ושמחה ודרשינן אורה זו תורה (מהרי"ב) וחייב במשתה ושמחה קצת בשני ימים בי"ד וט"ו (מנהגים) וכן נהגו ויש אומרים דאם הזיק אחד את חבירו מכח שמחת פורים פטור מלשלם (ת"ה סי' ק"י) וע' בח"מ בדיני נזיקין | חייב |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L482) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L143) | התחיל סעודת פורים ביום<br>נמשכה ללילה<br>דעת המחבר | אומר על הנסים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L483) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From681.lean#L144) | נושא הבדיקה — לשלוח לחבירו שתי מנות בשר או של מיני אוכלים שנאמר ומשלוח מנות איש לרעהו שתי מנות לאיש אחד וכל המרבה לשלוח לריעים משובח ואם אין לו מחליף עם חבירו זה שולח לזה סעודתו וזה שולח לזה סעודתו כדי לקיים ומשלוח מנות איש לרעהו: הגה ויש לשלוח מנות ביום ולא בלילה (מדברי הרא"ש פ"ק דמגילה) ואם שולח מנות לרעהו והוא אינו רוצה לקבלם או מוחל לו יצא ואשה חייבת במתנות לאביונים ומשלוח מנות כאיש. ואשה תשלח לאשה ואיש לאיש אבל לא בהיפך שלא יבא איש לשלוח לאלמנה ויבואו לידי ספק קידושין אבל במתנות לאביונים אין לחוש | חייב |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L480) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L150) | סעודת פורים רק בלילה | לא יצא |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L481) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L151) | שמחת פורים<br>שיטת ההגהה | המרבה והממעיט יכוונו לשמים |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L482) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L152) | התחיל סעודת פורים ביום<br>נמשכה ללילה<br>דעת המחבר | אומר על הנסים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L483) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From681.lean#L153) | משלוח מנות לחבר<br>מנות מזון לאותו חבר&lt;2 | חסר השיעור |
+| [4 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L483) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From681.lean#L154) | משלוח מנות לחבר<br>מנות מזון לאותו חבר≥2 | הגיע לשיעור המספרי |
 
 ## סימן 696
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L495) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L149) | פורים | מותר בעשיית מלאכה ובמקום שנהגו שלא לעשות אין עושין (והאידנא נהגו בכל מקום שלא לעשות) (כל בו) והעושה אינו רואה סימן ברכה מאותה מלאכה לעולם אלא אם הוא בנין של שמחה כגון בית חתנות לבנו או אבורנקי של מלכים דשרי: הגה ומותר לעשות כל מלאכת מצוה כגון לכתוב פסקי הלכות וכן מותר לעשות אפילו מלאכות גמורות לצורך פורים (ת"ה סי' קי"ב) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L496) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L150) | אפי' במקום שנהגו לא נהגו אלא ביום מקרא מגילה בלבד אבל לאסור את של זה בזה | אינו מנהג |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L497) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L151) | יום י"ד ויום ט"ו | אסורים בהספד ותענית לכל אדם בכל מקום בין לבני כרכים שהם עושין ט"ו בלבד בין לבני עיירות שהם עושין י"ד בלבד והנשים מענות בהם שכולם עונות כאחת ומטפחות שמכות כף אל כף אבל לא מקוננות שתהא אחת מדברת וכולן עונות אחריה נקבר המת לא מענות ולא מקוננות |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L498) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L152) | כל דברי אבילות | נוהגים בחנוכה ופורים: הגה ומכל מקום ילך לבית הכנסת לשמוע המגילה (תוספות פרק קמא דמועד קטן) ואם יוכל לאסוף מנין לביתו לקרות המגילה עדיף טפי. (מהרי"ל) ויש אומרים שאין אבילות נוהג בפורים לא בי"ד ולא בט"ו (הרא"ש ומנהגים) וכן נוהגין ואפי' אבילות יום ראשון נדחה מפני פורים (ד"ע) אבל דברים שבצנעה נוהג ואע"פ שאינו נוהג אבילות בפורים עולה לו למנין שבעה ימי אבילות כמו שבת וכן פסק הרב בעצמו בטור י"ד סי' ת"א |
-| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L499) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L153) | אם חל פורים במוצאי שבת ואבל יושב בבית הכנסת בשבת במנחה | לא יצא משם עד שיתפלל תפלת ערבי' וישמע קריאת מגילה ולמחרת לא יצא מפתח ביתו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L500) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L154) | לפי הנוסח — יש מי שאומר ש<br>האבל | חייב לשלוח מנות: הגה אבל אין שולחין לאבל כל י"ב חדש (מהרי"ל) וכמו שיתבאר בי"ד סי' שפ"ה ע"ש ואם אין בעיר אלא האבל עם אחר חייב לשלוח לאבל כדי לקיים משלוח מנות אלא אם כן מחל האבל על מנתו (מהריב"ש) |
-| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L501) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From681.lean#L155) | לפי הנוסח — יש מי שאומר ש<br>אונן | מותר בבשר ויין דלא אתי עשה דיחיד דאבילות ודחי עשה דרבים דאורייתא דלשמוח בפורים דברי קבלה נינהו שהם כדברי תורה: הגה וכל שכן שחייב במקרא מגילה ותפלה וק"ש ונ"ל דדוקא בלילה אע"פ שמתו מוטל לפניו אבל ביום שרוצה לקברו קבורת מתו קודם כמו שנתבאר לעיל סימן תרפ"ז ס"ב ולכן קורא ומתפלל אחר כך דלא עדיף מי"ט ושבת כמו שנתבאר לעיל סימן ע"א כנ"ל |
-| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L502) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L156) | נישואים בפורים | מותרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L495) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L159) | פורים<br>מנהג המקום שלא לעשות מלאכה | אין עושים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L496) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L160) | מקום שנמנעים ממלאכה | המנהג חל ביום הקריאה בלבד |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L497) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L161) | יום י"ד ויום ט"ו | אסורים בהספד ותענית לכל אדם בכל מקום |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L498) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L162) | חנוכה ופורים<br>מחבר | דיני אבלות נוהגים |
+| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L499) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L163) | חל פורים במוצאי שבת<br>אבל בבית הכנסת בשבת במנחה | יישאר לערבית ומגילה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L500) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L164) | אבל בפורים<br>לדעה המובאת | חייב לשלוח מנות |
+| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L501) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L165) | אונן בליל פורים<br>לדעה המובאת | מותר בבשר ויין לפי הסעיף |
+| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L502) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L166) | נישואים בפורים | מותרים |
 
 ## סימן 697
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L161) | י״ד באדר ראשון | אין נופלים על פניהם |
-| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L162) | ט״ו באדר ראשון | אין נופלים על פניהם |
-| [1 (3)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L163) | י״ד או ט״ו באדר ראשון<br>מנהג הרמ״א | אין מספידים ואין מתענים |
-| [1 (4)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L164) | י״ד או ט״ו באדר ראשון<br>לפי הדעה השנייה | הספד ותענית מותרים מצד ימים אלו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L171) | י״ד באדר ראשון | אין נופלים על פניהם |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L172) | ט״ו באדר ראשון | אין נופלים על פניהם |
+| [1 (3)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L173) | י״ד או ט״ו באדר ראשון<br>מנהג הרמ״א | אין מספידים ואין מתענים |
+| [1 (4)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L516) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From681.lean#L174) | י״ד או ט״ו באדר ראשון<br>לפי הדעה השנייה | הספד ותענית מותרים מצד ימים אלו |

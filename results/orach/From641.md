@@ -2,362 +2,367 @@
 
 [חזרה למפתח](README.md) · [מקרא והרצה](../../README.md)
 
-הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. טיוטות הן הצעות פענוח בלבד.
+הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. כל חלופה נבדקת בנפרד.
 
 ## סימן 641
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L591) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L9) | בונה סוכה לאחר | אין ברכה על עשייתה |
 
 ## סימן 642
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L601) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L14) | יום ראשון של סוכות בשבת<br>ברכת מעין שבע | חותם בשבת בלבד |
 
 ## סימן 643
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L611) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L19) | סדר הקידוש יין קידוש וסוכה ואח"כ זמן לפי שהזמן | חוזר על קידוש היום ועל מצות סוכה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L612) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L20) | ולהרמב"ם מקדש מעומד ומברך לישב בסוכה ויושב ואח"כ | מברכין זמן [ואין נוהגים כן אלא מקדשין מיושב וכן דעת הרא"ש] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L611) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L19) | קידוש בלילה הראשון | יין קידוש סוכה וזמן |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L612) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L20) | קידוש לשיטת הרמב״ם | מקדש מעומד מברך לישב יושב ומברך זמן |
 | [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L613) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L21) | שאר ימי סוכות<br>לפי המנהג | לישב בסוכה אחרי המוציא ולפני הטעימה |
 
 ## סימן 644
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L625) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L26) | שחרית אחר חזרת תפלה | נוטלין הלולב ומברכין על נטילת לולב ושהחיינו וגומרים ההלל וכן כל שמונת ימי החג ומברכים לגמור את ההלל בין צבור בין יחיד ואין מפסיקין בו אלא כדרך שאמרו בקריאת שמע באמצע שואל מפני היראה ומשיב מפני הכבוד בין הפרקים שואל מפני הכבוד ומשיב שלום לכל אדם ואם פסק באמצע ושהה אפי' כדי לגמור את כולו אינו צריך לחזור אלא למקום שפסק |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L625) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L26) | שחרית ביום הראשון בחול אחרי החזרה | נטילת לולב בברכה ושהחיינו |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L626) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L27) | עשרה קוראים הלל יחד | מותר |
 
 ## סימן 645
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L636) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L32) | לולב שנפרדו עליו זה מעל זה ולא נדלדלו כעלי החריות | כשר אפי' לא אגדו: הגה מיהו מ"מ מצוה מן המובחר בלולב שאין עליו פרודות לגמרי (המגיד ור"ן פרק לולב הגזול) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L636) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L32) | לולב שנפרדו עליו זה מעל זה<br>ולא נדלדלו כעלי החריות | כשר |
 | [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L637) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L33) | רוב עלי הלולב תלויים למטה כמתואר | פסול |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L638) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L34) | בריית עלין של לולב כך היא כשהם גדלים גדלים שנים שנים ודבוקים מגבן וגב של שני עלין היא הנקרא תיומת נחלקה התיומת [ברוב העלין] [טור וב"י] | פסולה היו עליו אחת אחת מתחלת ברייתו ולא היה תיומת או שכל עליו כפולים מצדו הא' וצד השני ערום בלא עלין פסול: הגה וי"מ לומר דאם נחלק העלה העליון האמצעי שעל השדרה עד השדרה מיקרי נחלק התיומת ופסול והכי נוהגין (ת"ה סי' צ"ו) מיהו לכתחלה מצוה מן המובחר נוהגין ליטול לולב שלא נחלק העלה העליון כלל כי יש מחמירין אפילו בנחלק קצת ואם אותו העלה אינה כפול מתחלת ברייתו פסול [כל בו] |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L639) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L35) | נושא הבדיקה — היו עליו זה על גב זה כדרך כל הלולבין אלא זה תחת זה אם ראש זה מגיע לעיקר שלמעלה ממנו עד שנמצא כל שדרו של לולב מכוסה בעלין כשר ואם אין ראשו של זה מגיע לצד עיקר של זה או שאין לו הרבה עלין זה על זה אלא מכל צד יוצא א' למטה סמוך לעיקרו ועולה על ראשו פסול | לא |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L640) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L36) | לולב שיבשו רוב עליו [או שדרתו] [טור] | פסול ושיעור היבשו' משיכל' מרא' ירקות שבו וילבינו פניו: הגה וי"א דלא מיקרי יבש אלא כשנתפרך בצפורן מחמת יבשותו [טור בשם התוס'] וכן נוהגין במדינות אלו שאין לולבין מצויין [הגהות מיימוני פ"ז] |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L638) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L34) | נחלקה התיומת ברוב העלים<br>דעת המחבר | לולב פסול |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L639) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L35) | עלי לולב זה תחת זה<br>ראש כל עלה מגיע לעיקר הבא והשדרה מכוסה | כשר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L640) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L36) | לולב שיבשו רוב עליו | פסול |
 | [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L641) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L37) | נקטמו רוב העלים העליונים<br>דעת המחבר | לולב פסול |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L642) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L38) | נסדק אם נתרחקו שני סדקיו זה מזה עד שיראו כשנים | פסול: הגה ואפילו לא נחלקה התיומת העליונה בעניין שיפסל הלולב מכח נחלקה התיומת |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L643) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L39) | יש לו כמין קוצים בשדרתו או שנצמת ונכווץ או שהוא עקום לפניו שהרי שדרו כגב בעל חטוטרת | פסול וכן אם נעקם מא' מצדדיו פסול אבל אם נעקם לאחוריו כשר שזו הוא ברייתו |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L644) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L40) | אם כפוף בראשו | פסול ודוקא כששדרתו כפופה אבל עליו כפופים בראשו כמו שדרך להיות הרבה לולבים כשר |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L642) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L38) | לולב סדוק<br>נראה כשניים | פסול |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L643) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L39) | לולב עקום לפניו כמגל | פסול |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L644) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L40) | שדרת הלולב כפופה בראשה | פסול |
 
 ## סימן 646
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L654) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L45) | הדס שנקטם ראשו | כשר נשרו רוב עליו אם נשתייר ג' עלין בקן אחד כשר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L655) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L46) | היו ענביו מרובות מעליו אם ירוקות | כשר ואם אדומות או שחורות פסול ואם מיעטן כשר ואין ממעטין אותם בי"ט לפי שהוא כמתקן עבר וליקטן או שליקטן א' א' לאכילה הרי זה כשר: ומיום ראשון ואילך כשר בכל ענין: (ב"י בשם ארחות חיים) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L656) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L47) | שלושה עלי הדס בגבעול אחד החופים את העץ | בכלל עבות |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L657) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L48) | יצאו הרבה בקן אחד ונשרו מהם עד שלא נשארו אלא ג' בקן אחד | כשר אפי' נשרו רובם כגון שהיו שבעה ונשרו מהם ארבעה ונשארו שלשה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L658) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L49) | עבות ברוב שיעור ההדס | די בדיעבד מצד עבות |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L659) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L50) | עלי הדס כמשו ולא יבשו | כשר |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L660) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L51) | שיעור היבשות אפילו אם נפרך בצפורן אם עדיין ירוקים הם | כשר ואינם נקראים יבשים אלא כשילבינו פניהם |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L661) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L52) | יבשו רוב עליו ונשתיירו בראש כל בד מהג' בדין קן אחד ובו ג' עלין לחין | כשר ויש מפרשים שאפילו אם מהשלשה שבחד קינה יבשו שנים ולא נשאר כי אם אחד לח כשר והוא שיהיה העלה שהוא מורכב על שניהם |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L662) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L53) | העלים שנותרו בלי יובש כמושים | מחלוקת כשרות |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L663) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L54) | נקטם ראשו | כשר אפי' לא עלתה בו תמרה והוא הדין ליבש ראשו ויש פוסלין בנקטם ראשו: הגה וטוב להחמיר במקום שאפשר באחר [המגיד] ולא מקרי נקטם אלא אם נקטמו העצים (ר"ן) |
-| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L664) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L55) | ההדס היחיד ביום טוב<br>ענביו מרובים מעליו | נוטל בלי ברכה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L654) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L45) | הדס שנקטם ראשו | כשר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L655) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L46) | ענבי הדס מרובים מעליו<br>ירוקים | כשר |
+| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L655) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L47) | ענבי הדס מרובים מעליו<br>אדומים או שחורים | פסול |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L656) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L48) | שלושה עלי הדס בגבעול אחד החופים את העץ | בכלל עבות |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L657) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L49) | הדס עם עלים רבים בקן<br>נותרו שלושה בכל קן | כשר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L658) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L50) | עבות ברוב שיעור ההדס | די בדיעבד מצד עבות |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L659) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L51) | עלי הדס כמשו ולא יבשו | כשר |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L660) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L52) | עלי הדס ירוקים<br>נפרכים בציפורן | אינם יבשים לעניין הפסול |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L661) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L53) | יבשו רוב עלי ההדס<br>קן לח שלם בראש כל בד | כשר |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L662) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L54) | העלים שנותרו בלי יובש כמושים | מחלוקת כשרות |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L663) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L55) | הדס שנקטם ראשו<br>דעה ראשונה | כשר גם בלי תמרה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L664) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L56) | ההדס היחיד ביום טוב<br>ענביו מרובים מעליו | נוטל בלי ברכה |
 
 ## סימן 647
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L674) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L60) | ערבי נחל האמור בתורה הוא מין ידוע הנקרא כן עלה שלו משוך כנחל ופיו חלק וקנה שלו אדום [ואפי' בעודו ירוק כשר] [ב"י] ורוב מין זה גדל על הנחלים לכך נקראו ערבי נחל ואפילו היה גדל במדבר או בהרים | כשר ויש מין אחד דומה לערבה אלא שעלה שלו עגול ופיו דומה למסר [פי' מגירה סיג"ה בלע"ז] וקנה שלו אינו אדום וזהו הנקרא צפצפה והיא פסולה ויש מין ערבה שאין פי העלה שלה חלק ואינו כמסר אלא יש בו תלמים קטנים עד מאוד כמו פי מגל קטן וזה כשר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L675) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L61) | רוב עלי הערבה נשרו | פסולה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L674) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L61) | ערבה לפי הסימן המתואר | עלה משוך כנחל |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L675) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L62) | רוב עלי הערבה נשרו | פסולה |
 
 ## סימן 648
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L685) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L66) | אתרוג היבש | פסול ושיעור היבשות כשאינו מוציא שום ליחה ויבדוק על ידי שיעביר בו מחט ובו חוט ואם יש בו ליחה יראה בחוט [ואתרוג שהוא משנה שעברה ודאי יבש הוא ופסול] [תשובת מהרי"ל סימן ה'] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L686) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L67) | אתרוג שניקב נקב מפולש כל שהוא פסול ושאינו מפולש אם היה כאיסר | פסול ואם חסר כל שהוא פסול ויש אומרים דגם בנקב מפולש בעינן חסרון משהו ושאינו מפולש בחסרון כאיסר: הגה ונהגו להכשיר הנקבים שנעשו באילן ע"י קוצים אע"פ שיש בהם חסרון שזהו דרך גדילתו (ת"ה סי' צ"ט) מיהו אם רואה שאין העור והבשר קיים תוך הנקב פסול לסברא הראשונה אע"פ שאינו מפולש ובשעת הדחק יש להקל כסברא האחרונה להכשיר חסרון שאינו כאיסר ואינו נקב מפולש (דעת עצמו) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L687) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L68) | נקב מצד לצד באתרוג | מפולש לפי הפירוש הראשון |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L688) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L69) | אתרוג שנימוח כל בשרו בפנים וקליפתו החיצונה קיימת וחדרי הזרע קיימים בפנים | כשר ויש פוסלים |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L689) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L70) | נסדק כולו מראשו לסופו אפילו אינו חסר כלום | פסול אבל נשאר בו שיור למעלה ולמטה אפי' כל שהוא כשר ויש מי שאומר דדוקא מלמטה אבל בחוטמו אפי' כל שהוא פסול: הגה ויש מחמירים לפסול בנסדק רובו וכל שלא נסדק רוב קליפתו העבה לא מקרי נסדק: (רבינו נסים) |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L690) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L71) | נקלף הקליפה החיצונה שלו שאינו מחסרו אלא נשאר ירוק כמות שהוא ברייתו אם נקלף כולו | פסול אם נשאר ממנו כל שהוא כשר וי"א שצריך שישתייר כסלע |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L691) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L72) | ניטל דד האתרוג המתואר<br>דעת המחבר | פסול |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L692) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L73) | ניטל העץ שהוא תלוי בו באילן מעיקר האתרוג ונשאר מקומו גומא | פסול: הגה ואם ינטל קצת העץ ונשאר עובי כל שהוא שכל רוחב הגומא מכוסה כשר (טור) |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L693) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L74) | עלתה חזזית (תרגום או ילפת או חזזן) עליו אם בשנים או בשלשה מקומות | פסול ואם במקום אחד אם עלה על רובו פסול ואם על חוטמו אפי' כל שהוא פסול וחוטמו היינו ממקום שמתחיל להתקצר ולהתחדד כלפי ראשו |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L694) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L75) | י"א דהא דבב' וג' מקומות | פסול היינו דוקא כשנתפשט הנימור ברובו אע"פ שבשטח החברבורות הוא מיעוט אבל במיעוטו כגון שכולם מצד א' של אתרוג כשר ויש פוסלים אפי' במיעוטו של צד א' |
-| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L695) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L76) | חזזית במחצית במקום אחד | מחלוקת כשרות |
-| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L696) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L77) | מחוטמו ואילך דהיינו ממקום שמתחיל לשפע עד הפיטמ' | פוסל חזזית וכל שינוי מראה בכל שהוא ויש מי שאומר דה"ה דיבש פוסל שם בכל שהוא |
-| [13](../../ShulchanAruch/Books/OrachChayim/From601.lean#L697) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L78) | בליטה ניכרת במישוש כאבעבועות | בכלל חזזית |
-| [14](../../ShulchanAruch/Books/OrachChayim/From601.lean#L698) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L79) | אם עלתה בו חזזית בענין שפסול או שהוא מנומר אם כשקולפו | חוזר למראה האתרוג כשר [לאחר שנקלף ולא חסר כלום] |
-| [15](../../ShulchanAruch/Books/OrachChayim/From601.lean#L699) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L80) | נפל עליו מים בתלוש ותפח או סרח או שהוא כבוש בחומץ או מבושל או מנומר | פסול |
-| [16](../../ShulchanAruch/Books/OrachChayim/From601.lean#L700) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L81) | אם הוא שחור או לבן במקום א' פוסל ברובו בשנים או בשלשה מקומות | דינו כחזזית ליפסל אפי' במיעוטו |
-| [17](../../ShulchanAruch/Books/OrachChayim/From601.lean#L701) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L82) | מקום שהאתרוגים שלהם כעין שחורות מעט | כשרים ואם היו שחורים ביותר כאדם כושי הרי זה פסול בכל מקום |
-| [18](../../ShulchanAruch/Books/OrachChayim/From601.lean#L702) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L83) | העגול ככדור | פסול |
-| [19](../../ShulchanAruch/Books/OrachChayim/From601.lean#L703) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L84) | גדלו בדפוס ועשאו כמין בריה אחרת | פסול עשאן כמו ברייתו אע"פ שעשאו דפין דפין כשר |
-| [20](../../ShulchanAruch/Books/OrachChayim/From601.lean#L704) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L85) | התיום דהיינו שגדל שנים דבוקים זה בזה | כשר |
-| [21](../../ShulchanAruch/Books/OrachChayim/From601.lean#L705) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L86) | הירוק שדומה לעשבי השדה | פסול אלא אם כן חוזר למראה אתרוג כשר כשמשהין אותו |
-| [22](../../ShulchanAruch/Books/OrachChayim/From601.lean#L706) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L87) | שיעור אתרוג קטן פחות מכביצה | פסול אבל אם הוא כביצה אפי' אם הוא בוסר שעדיין לא נגמר פריו כשר ואם היה גדול כל שהוא כשר |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L685) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L67) | אתרוג שאינו מוציא ליחה כלל | פסול |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L686) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L68) | אתרוג שניקב נקב מפולש כל שהוא<br>דעה ראשונה | פסול |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L687) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L69) | נקב מצד לצד באתרוג | מפולש לפי הפירוש הראשון |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L688) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L70) | אתרוג שנימוח כל בשרו בפנים<br>וקליפתו החיצונה קיימת<br>חדרי הזרע קיימים | כשר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L689) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L71) | נסדק כולו מראשו לסופו<br>אינו חסר כלום | פסול |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L690) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L72) | אתרוג שנקלפה כל קליפתו החיצונה<br>לא חסר מבשרו | פסול |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L691) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L73) | ניטל דד האתרוג המתואר<br>דעת המחבר | פסול |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L692) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L74) | עוקץ האתרוג נעקר<br>נשארה גומה | פסול |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L693) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L75) | חזזית על האתרוג<br>שניים או שלושה מקומות<br>לפי הרישא | פסול |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L694) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L76) | חזזית בכמה מקומות<br>נימור התפשט ברוב<br>דעה ראשונה | פסול |
+| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L695) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L77) | חזזית במחצית במקום אחד | מחלוקת כשרות |
+| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L696) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L78) | חזזית בחוטם | פוסלת בכלשהו |
+| [13](../../ShulchanAruch/Books/OrachChayim/From601.lean#L697) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L79) | בליטה ניכרת במישוש כאבעבועות | בכלל חזזית |
+| [14](../../ShulchanAruch/Books/OrachChayim/From601.lean#L698) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L80) | חזזית פסולה<br>קילף וחזר למראה אתרוג<br>אין חסרון | כשר |
+| [15](../../ShulchanAruch/Books/OrachChayim/From601.lean#L699) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L81) | אתרוג מבושל | פסול |
+| [16](../../ShulchanAruch/Books/OrachChayim/From601.lean#L700) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L82) | שחור או לבן במקום אחד<br>מכסה את רוב האתרוג | פסול |
+| [17](../../ShulchanAruch/Books/OrachChayim/From601.lean#L701) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L83) | מקום שבו האתרוגים כהים מעט<br>מראה מקומי רגיל | כשרים |
+| [18](../../ShulchanAruch/Books/OrachChayim/From601.lean#L702) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L84) | אתרוג עגול ככדור | פסול |
+| [19](../../ShulchanAruch/Books/OrachChayim/From601.lean#L703) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L85) | גדלו בדפוס<br>ועשאו כמין בריה אחרת | פסול |
+| [20](../../ShulchanAruch/Books/OrachChayim/From601.lean#L704) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L86) | התיום דהיינו שגדל שנים דבוקים זה בזה | כשר |
+| [21](../../ShulchanAruch/Books/OrachChayim/From601.lean#L705) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L87) | הירוק שדומה לעשבי השדה<br>אינו חוזר למראה כשר בשהייה | פסול |
+| [22](../../ShulchanAruch/Books/OrachChayim/From601.lean#L706) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L88) | אתרוג קטן מכביצה | פסול |
+| [22 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L706) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L89) | אתרוג בגודל כביצה | עומד בשיעור הגודל |
 
 ## סימן 649
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L716) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L92) | כל ארבעה המינים | פסולים בגזול ובגנוב בין לפני יאוש בין לאחר יאוש אבל גזול וקנאו בלא סיוע המצוה כגון גזל לולב ושיפהו כשר דקנייה בשינוי מעשה ומיהו לא יברך עליו ויש מי שאומר דלא נפסל גזול וגנוב אלא לגנב ולגזלן עצמו אבל לאחרי' כשר בשאר הימי' חוץ מיום ראשון: הגה ומשום זה יש ליזהר שלא יקצץ הישראל בעצמו אחד מארבעה המינים שבלולב לצורך לולבו דקרקע אינה נגזלת וסתם עכו"ם גוזלי קרקע הם ויבא בגזילה לידו אלא יקצצנו עכו"ם ויקנה מהם [תשובת הרשב"א סי' תתנ"ב הגהות אשירי ס"פ לולב הגזול] ואין חילוק בזה בין א"י או חוצה לארץ [אור זרוע]. לולב שאגדו עכו"ם ועשאו כשר כמו סוכת עכו"ם [מרדכי הלכות קטנות] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L717) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L93) | שאול ביום הראשון | חסר תנאי לכם |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L718) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L94) | וכן של עיר הנדחת ושל אשרה של ישראל | פסול אבל של עכו"ם לכתחל' לא יטול ואם נטל יצא מיום ראשון ואילך דלא בעינן לכם: הגה ודוקא שלא נתכוין לזכות בו אבל אם נתכוין לזכות בו הוי ליה של ישראל דאינו יוצא בו ודוקא קודם שנתבטל אבל אם נתבטל ביד עכו"ם אפי' מכוין לזכות בו אח"כ יוצא בדיעבד [רבינו ירוחם נ"ח ח"ג ור"ן] ועיין לעיל סי' תקפ"ו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L719) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L95) | גנות הצעירים וכיוצא בהם מבתי שמשיהם | מותר ליטול משם לולב או שאר מינים למצוה [ואפי' האילן נטוע לפני ע"א כל זמן שאין עובדין האילן] [רבינו ירוחם נ"ח ח"ג] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L720) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L96) | כל אלו שאמרנו שהם | פסולים מפני מומין שביארנו או מפני גזל וגניבה ביום טוב הראשון בלבד אבל בשאר ימים הכל כשר: הגה ויש פוסלין בגזול כל ז' ימים והכי נהוג אבל שאול יוצא בו [טור והמגיד בשם פוסקים] ומותר ליטול לולב של חבירו בלא דעת חבירו בשאר ימים דניחא ליה לאינש למיעבד מצוה בממוניה והוי כשאול [תה"ד סי' ק' ופסקיו סי' קנ"ט] וחסר כשר בשאר ימים [טור] וניטל פטמתו או עוקצו דינו כחסר וכשר מיום ראשון ואילך [רבינו ירוחם נ"ח ח"ג] מיהו אם נקבוהו עכברים לא יטלנו אף שאר הימים משום מאוס [כל בו] עד שיסיר ניקור העכברים אבל אם היה יבש או מנומר שפסול כל שבעת ימים אף אם חתך היבשות או הנמור פסול כל שבעה הואיל ובא מכח פסול (הגהות אשירי פ"ק לולב הגזול) ומותר לכתחלה להתנות על אתרוג שיהיה כולו ליום ראשון ושאינו בודל ממנו כל בין השמשות של ליל שני ואילך ומותר אז לכתחלה לאכול ממנו מיום שני ואילך ולצאת ידי מצוה עם הנשאר (ב"י בשם הרא"ש) אלא שאין אנו בקיאין בתנאים כדלעיל בס"ס תרל"ח בהג"ה. והפיסול שהוא משום עבודת אלילים או מפני שאותו אתרוג אסור באכילה או מפני שאינם מינם או שהם חסרים השיעור בין ביום טוב ראשון בין בשאר ימים פסול (וחזזית פוסלת כל שבעת הימים) (רבינו ירוחם נ"ח ח"ג ור"ן פרק לולב הגזול) והעושים שני ימים טובים פסולי ראשון נוטלין בשני אבל ברוכי לא מברכינן (ואם יש לחבירו לולב ואתרוג כשר יברך על של חבירו מדעתו) (ד"ע) |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L721) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L97) | שעת דחק<br>אין מין כשר<br>דעת המחבר | נוטל פסול בלי ברכה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L716) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L94) | גזול או גנוב<br>יום טוב ראשון<br>הגזלן עצמו | פסול |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L717) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L95) | שאול ביום הראשון | חסר תנאי לכם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L718) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L96) | אחד המינים מעיר הנידחת | פסול |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L719) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L97) | אילן בגינות הנדונות<br>אין עובדים את האילן | מותר ליטול ממנו למצווה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L720) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L98) | לולב גזול<br>שאר הימים<br>מנהג הרמ״א | פסול |
+| [5 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L720) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L99) | לולב שאול<br>שאר הימים | יוצאים בו |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L721) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L100) | שעת דחק<br>אין מין כשר<br>דעת המחבר | נוטל פסול בלי ברכה |
 
 ## סימן 650
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L733) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L102) | שיעור הדס וערבה ג' טפחים ושדרו של לולב ד' טפחים כדי שיהיה שדרו של לולב | יוצא מן ההדס טפח באמה בת ה' טפחים עשה אותה ו' צא מהם ג' להדס נמצא שיעור הדס וערבה טפחיים ומחצה שהם י' גודלים ושיעור שדרו של לולב י"ג גודלים ושליש גודל ויש מי שאומר ששיעור שדרו של לולב י"ד גודלים וי"א ששיעור הדס וערבה י"ב גודלים ושדרו של לולב ט"ז גודלים (וכן נוהגין לכתחלה) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L734) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L103) | אורך המינים | אין שיעור עליון |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L733) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From641.lean#L105) | שדרת לולב<br>אורך בטפחים לפי הסעיף&lt;4 | חסרה השיעור |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L734) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L106) | אורך המינים | אין שיעור עליון |
 
 ## סימן 651
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L744) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L108) | מניין רגיל של האגודה | לולב אחד שתי ערבות ושלושה הדסים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L745) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L109) | נטילת ארבעת המינים בידיים כרגיל | אגודה בימין ואתרוג בשמאל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L746) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L110) | אטר | נוטל לולב בימין כל אדם ואתרוג בשמאל כל אדם דבתר ימין ושמאל דעלמא אזלינן ולא בתר ימין ושמאל דידיה: הגה וי"א דאזלינן בתר ימין דידיה ויש ליטול הלולב בימין דידיה ואתרוג בשמאל דידיה [הרא"ש ורבי' ירוחם ומהרי"ו] וכן נהגו וכן עיקר ואם היפך יצא [מהרי"ל ומנהגים] ושולט בב' ידיו נוטל הלולב בימין ואתרוג בשמאל ככל אדם [כל בו] |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L747) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L111) | אין לו יד | נוטל לולב בזרוע |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L748) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L112) | יברך על נטילת לולב ושהחיינו קודם שיטול האתרוג כדי שיברך | עובר לעשייתו או יהפוך האתרוג עד שיברך: הגה ויברך מעומד [מהרי"ל וכל בו] ולא יברך רק פעם אחת ביום אע"פ שנוטלו כמה פעמים [מהרי"ו] |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L749) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L113) | נושא הבדיקה — יברך שהחיינו בשעת עשיית לולב אלא בשעת נטילתו | לא |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L750) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L114) | בית יד ללולב<br>דרך כבוד | נטילה מועילה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L751) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L115) | שעת ברכת לולב | מנענע |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L752) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L116) | נענוע לפי התיאור הראשון | שלוש בהולכה ושלוש בהובאה |
-| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L753) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L117) | הקפה דרך ימין בנענועים | מזרח דרום מערב צפון |
-| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L754) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L118) | נושא הבדיקה — לחבר האתרוג ללולב בשעת נענועו ולנענע בשניהם יחד [וכל הנענועים אינן מעכבין ובאיזה דרך שנענע יצא בדיעבד] | צריך |
-| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L755) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L119) | ד' מינים הללו מעכבין זה את זה שאם חסר לו א' מהם | לא יברך על השאר אבל נוטלן לזכר בעלמא בין ביום א' בין בשאר ימים [הרא"ש ורבינו ירוחם נ"ח ח"ג מהרי"ק שורש מ"א] ואם היו ארבעתן מצויים אצלו ונטלם אחד אחד יצא: הגה ובלבד שיהיו כולם לפניו [רמב"ם פ"ו] ויטול הלולב תחלה ויברך על הלולב ודעתו גם על האחרים [הרא"ש ור"ן ותשובת הרשב"א סימן קנ"ו] ואם סח ביניהם צריך לברך על כל אחד בפני עצמו [הגהות מיימוני] |
-| [13](../../ShulchanAruch/Books/OrachChayim/From601.lean#L756) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L120) | ואם חסר לו אחד מהמינים | לא יקח מין אחר במקומו |
-| [14](../../ShulchanAruch/Books/OrachChayim/From601.lean#L757) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L121) | נושא הבדיקה — יוסיף מין אחר על ארבעת המינים משום בל תוסיף | לא |
-| [15](../../ShulchanAruch/Books/OrachChayim/From601.lean#L758) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L122) | נושא הבדיקה — יטול יותר מלולב אחד ואתרוג אחד אבל בערבה והדס מוסיף בה כל מה שירצה ויש מי שפוסל להניח הדס שוטה בלולב נוסף על השלשה בדין עבות ויש מתירין והמדקדקים אינם מוסיפים על שתי ערבות ושלשה הדסים עבות | לא |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L744) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L111) | מניין רגיל של האגודה | לולב אחד שתי ערבות ושלושה הדסים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L745) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L112) | נטילת ארבעת המינים בידיים כרגיל | אגודה בימין ואתרוג בשמאל |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L746) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L113) | אטר<br>מחבר | נוטל לולב בימין כל אדם ואתרוג בשמאל כל אדם |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L747) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L114) | אין לו יד | נוטל לולב בזרוע |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L748) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L115) | ברכת נטילת לולב<br>לפי הדרך הראשונה | לפני נטילת האתרוג |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L749) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L116) | עשיית לולב | ממתין בברכת שהחיינו לנטילה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L750) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L117) | בית יד ללולב<br>דרך כבוד | נטילה מועילה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L751) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L118) | שעת ברכת לולב | מנענע |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L752) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L119) | נענוע לפי התיאור הראשון | שלוש בהולכה ושלוש בהובאה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From601.lean#L753) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L120) | הקפה דרך ימין בנענועים | מזרח דרום מערב צפון |
+| [11](../../ShulchanAruch/Books/OrachChayim/From601.lean#L754) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L121) | שעת הנענוע | מחבר אתרוג ללולב ומנענע יחד |
+| [12](../../ShulchanAruch/Books/OrachChayim/From601.lean#L755) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L122) | חסר מין אחד | אין יוצאים בשלושת האחרים |
+| [13](../../ShulchanAruch/Books/OrachChayim/From601.lean#L756) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L123) | חסר לו אחד מהמינים | לא יקח מין אחר במקומו |
+| [14](../../ShulchanAruch/Books/OrachChayim/From601.lean#L757) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L124) | נטילת ארבעת המינים | אין להוסיף מין אחר |
+| [15](../../ShulchanAruch/Books/OrachChayim/From601.lean#L758) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From641.lean#L125) | נטילה<br>לולבים≥2 | אין ליטול יותר מלולב אחד |
 
 ## סימן 652
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L768) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L127) | מצות לולב ביום ולא בלילה וכל היום | כשר לנטילת לולב שאם לא נטל שחרית יטלנו אח"כ ומ"מ זריזים מקדימים למצות ונוטלים אותו בבוקר וזמנו הוא משתנץ החמה ועיקר מצותו בשעת ההלל ואם צריך להשכים לצאת לדרך נוטלו משעלה עמוד השחר: הגה והמדקדק יאחוז הלולב בידו כשנכנס מביתו לבית הכנסת גם בשעת התפלה וכן יחזירו לביתו כדי לחבב המצות (טור) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L769) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L128) | אכל ושכח ליטול לולב<br>יום ראשון<br>נזכר בתוך הסעודה | מפסיק |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L768) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L130) | נטילת לולב ביום | כשרה מצד הזמן |
+| [1 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L768) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L131) | נטילת לולב בלילה | אינו יוצא |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L769) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L132) | אכל ושכח ליטול לולב<br>יום ראשון<br>נזכר בתוך הסעודה | מפסיק |
 
 ## סימן 653
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L779) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L133) | הדס של מצווה | אסור להריח בו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L780) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L134) | הוכן להושענא<br>טרם הוגבה לצאת בו | מותר בהנאה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L779) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L137) | הדס של מצווה | אסור להריח בו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L780) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L138) | הוכן להושענא<br>טרם הוגבה לצאת בו | מותר בהנאה |
 
 ## סימן 654
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L790) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L139) | לולב ביום טוב שכבר במים | אפשר להוסיף מים אבל לא להחליף |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L790) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L143) | לולב ביום טוב שכבר במים | אפשר להוסיף מים אבל לא להחליף |
 
 ## סימן 655
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L800) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L144) | נכרי הביא לולב מחוץ לתחום | מותר ליטול גם למי שהובא עבורו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L800) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L148) | נכרי הביא לולב מחוץ לתחום | מותר ליטול גם למי שהובא עבורו |
 
 ## סימן 656
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L812) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L149) | אתרוג כשר בצמצום<br>מצא גדול ונאה יותר<br>דעה ראשונה | מצווה להוסיף עד שליש ממחיר הראשון |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L812) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L153) | אתרוג כשר בצמצום<br>מצא גדול ונאה יותר<br>דעה ראשונה | מצווה להוסיף עד שליש ממחיר הראשון |
 
 ## סימן 657
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L824) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L154) | קטן יודע לנענע כדין | אביו חייב לקנות לו לולב לחינוך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L824) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L158) | קטן יודע לנענע כדין | אביו חייב לקנות לו לולב לחינוך |
 
 ## סימן 658
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L834) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L159) | מן התורה | אין מצות לולב חוץ למקדש אלא יום ראשון וחכמים תקנו שיהא ניטל בכל מקום כל שבעה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L835) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L160) | שבת<br>יום ראשון של סוכות | אין נוטלים לולב |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L836) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L161) | נושא הבדיקה — אדם יוצא ידי חובתו ביום ראשון בלולב של חבירו שהשאילו דבעינן לכם משלכם ואפילו אמר לו יהא שלך עד שתצא בו ואח"כ יהא שלי כבתחלה לא יצא דהוי כמו שאול ואם נתנו לו במתנה מותר | אין |
-| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L837) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L162) | נתנו לו על מנת להחזירו | הרי זה יוצא בו ידי חובתו ומחזירו שמתנה ע"מ להחזיר שמה מתנה ואם לא החזירו לא יצא אפי' נתן לו את דמיו ואפי' נאנס מידו וכן אם החזירו לאחר זמן מצותו לא יצא: הגה ומותר לתת לו אתרוג במתנה על מנת שלא יקדישנו דלא גרע ממתנה ע"מ להחזיר: [ר"ן פ"ה דנדרים] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L838) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L163) | נתן סתם כשצריך אותו בחזרה | כמתנה על מנת להחזיר |
-| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L839) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L164) | נושא הבדיקה — יתננו ביום ראשון לקטן קודם שיצא בו מפני שהקטן קונה ואינו מקנה לאחרים מן התורה ונמצא שאם החזירו לו אינו מוחזר ויש מי שאומר שאם הגיע לעונת הפעוטות מותר ואם תופס עם התינוק יוצא כיון שלא יצא מידו שפיר דמי | לא |
-| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L840) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L165) | שותפים שקנו לולב או אתרוג בשותפו' | אין א' מהם יוצא בו ידי חובתו ביום הראשון עד שיתן לו חלקו במתנה: הגה ודוקא שלא קנו לצורך מצוה אבל אם קנו לצורך מצוה יוצאים בו מסתמא דאדעתא דהכי קנאוהו (המגיד) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L841) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L166) | האחים שקנו אתרוגים מתפיסת הבית ונטל א' מהם אתרוג ויצא בו אם יוכל לאוכלו ואין האחים מקפידים בכך | יצא ואם היו מקפידים לא יצא עד שיתנו חלקם במתנה ואם קנה זה אתרוג וזה פריש או שקנו כאחד אתרוג רמון ופריש מתפיסת הבית אינו יוצא באתרוג עד שיתנו לו חלקם במתנה ואע"פ שאם אכלו אין מקפידים עליו מפני שכל שאין שם מאותו המין אין מחילתם בסתם מועלת אבל כשיש שם מאותו המין אפילו היה מעולה מאחרים מחילתן בסתם מועלת לפי שאינם מקפידים |
-| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L842) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L167) | מה שנוהגים במקום שאין אתרוג מצוי שכל הקהל קונים אתרוג בשותפות הטעם מפני שכיון שקנאוהו לצאת בו מסתמא הוי כאלו פירשו שכל הקהל | נותנים חלקם לכל מי שנוטלו לצאת בו על מנת שיחזירוהו להם: הגה וגובין מעות אתרוג לפי ממון דהדור מצוה מונח טפי על עשירים מעל עניים ואשה פטורה מליתן למעות אתרוג הואיל ואינה חייבת בו [תשו' מהרי"ל סי' קי"ד] וכל אדם ישתדל ויהא זריז במצוה לקנות לו אתרוג ולולב לבד כדי לקיים המצוה כתקנה [הגהות מיימוני סוף הל' לולב] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L834) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L163) | לולב מחוץ למקדש<br>דין תורה | חיוב ביום הראשון בלבד |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L835) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L164) | שבת<br>יום ראשון של סוכות | אין נוטלים לולב |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L836) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L165) | לולב שאול<br>יום ראשון | לא יצא |
+| [4](../../ShulchanAruch/Books/OrachChayim/From601.lean#L837) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L166) | לולב במתנה על מנת להחזיר<br>החזיר כנדרש | יצא |
+| [5](../../ShulchanAruch/Books/OrachChayim/From601.lean#L838) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L167) | נתן סתם כשצריך אותו בחזרה | כמתנה על מנת להחזיר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From601.lean#L839) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L168) | יום ראשון<br>טרם יצא | לא יתן לקטן לפני שיצא |
+| [7](../../ShulchanAruch/Books/OrachChayim/From601.lean#L840) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L169) | אתרוג שותפים<br>יום ראשון<br>לא הקנו לו את חלקם | אינו יוצא |
+| [8](../../ShulchanAruch/Books/OrachChayim/From601.lean#L841) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L170) | האחים שקנו אתרוגים מתפיסת הבית ונטל<br>יכול לאכול אתרוג ואין אחיו מקפידים | יצא |
+| [9](../../ShulchanAruch/Books/OrachChayim/From601.lean#L842) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L171) | קהל קנה אתרוג משותף לצאת בו | מניחים שמקנים לנוטל על מנת להחזיר |
 
 ## סימן 659
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L852) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L172) | יום ראשון של סוכות | מוציאים שני ספרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L852) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L176) | יום ראשון של סוכות | מוציאים שני ספרים |
 
 ## סימן 660
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L862) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L177) | נושא הבדיקה — להעלות ספר תורה על [הבימה] ולהקיפה פעם א' בכל יום ובשביעי מקיפים אותה ז' פעמים זכר למקדש: הגה ומוציאין שבעה ס"ת על הבימה ביום שביעי [מהרי"ל] ויש מקומות שמוציאים כל ס"ת שבהיכל [מנהגים] (והכי נוהגין במדינות אלו) שהיו מקיפים את המזבח וההקפות לצד ימין [ובשבת אין מקיפים [טור] ואין מוציאין ס"ת על הבימה] | נוהגים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L863) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L178) | אין לולב<br>מנהג המחבר | מקיף |
-| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L863) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L179) | אין לולב<br>מנהג הרמ״א | אינו מקיף |
-| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L864) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L180) | לפי הנוסח — יש מי שאומר ש<br>נושא הבדיקה — אומרים הושענא בשבת ולא נהגו כן | אין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From601.lean#L862) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L181) | יום שביעי<br>מנהג ההקפות | שבע הקפות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From601.lean#L863) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L182) | אין לולב<br>מנהג המחבר | מקיף |
+| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From601.lean#L863) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L183) | אין לולב<br>מנהג הרמ״א | אינו מקיף |
+| [3](../../ShulchanAruch/Books/OrachChayim/From601.lean#L864) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L184) | הושענא בשבת<br>לפי המנהג שבמחבר | אומרים |
 
 ## סימן 661
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L11) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L185) | ליל יום טוב שני בסוכות | זמן קודם לברכת הסוכה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L11) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L189) | ליל יום טוב שני בסוכות | זמן קודם לברכת הסוכה |
 
 ## סימן 662
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L21) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L190) | יום שני של סוכות בחול | מברך על נטילת לולב |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L22) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L191) | יום ראשון לא חל בשבת<br>יום שני | אין זמן על הלולב |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L23) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L192) | יום שני של סוכות כמתואר | שני ספרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L21) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L194) | יום שני של סוכות בחול | מברך על נטילת לולב |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L22) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L195) | יום ראשון לא חל בשבת<br>יום שני | אין זמן על הלולב |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L23) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L196) | יום שני של סוכות כמתואר | שני ספרים |
 
 ## סימן 663
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L33) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L197) | בחול המועד מוציאין ס"ת וקורים בו ארבעה בקרבנות החג של פרשת פנחס וביום ראשון של חולו של מועד | קורא כהן וביום השני ולוי וביום השלישי וישראל חוזר וקורא וביום השלישי והרביעי קורא ספיקא דיומא וביום השני וביום השלישי ועל דרך זה קורים בשאר הימים: הגה וי"א ששנים הראשונים קורין בספיקא דיומא והשלישי קורא ביום המחרת והד' חוזר וקורא כל ספיקא דיומא דהיינו מה שקראו שנים הראשונים וכן אנו נוהגין וביום הז' הכהן קורא ביום החמישי לוי ביום הששי ישראל ביום השביעי והרביעי קורא ביום הששי ויום השביעי וכן אנו נוהגין [רש"י בשם רבותיו ומהרי"ו ומנהגים] ובארץ ישראל שאין שם ספיקא דיומא אין קורים בכל יום אלא קרבן היום בלבד כי ביום ב' הוא א' לחולו של מועד קורא כהן וביום השני והג' העולים אחריו חוזרים וקורים אותה פרשה עצמה ועל דרך זה בכל יום משאר הימים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L34) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L198) | שבת של חולו של מועד ערבית ושחרית ומנחה | מתפלל של שבת ואומר יעלה ויבא בעבודה ובמוסף אומר אתה בחרתנו ומפני חטאינו את יום המנוח הזה ואת יום חג הסוכות הזה וחותם מקדש השבת וישראל והזמנים: הגה ונוהגין לומר קהלת בשבת של חול המועד או בשמיני עצרת אם איקלע בשבת [מהרי"ל] [וע"ל סי' ת"צ] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L35) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L199) | שבת חול המועד סוכות | מוציאים שני ספרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L33) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L201) | חול המועד סוכות בחול | ארבעה עולים בקרבנות החג בפינחס |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L34) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L202) | שבת של חולו של מועד<br>ערבית שחרית או מנחה | תפילת שבת עם יעלה ויבוא |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L35) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L203) | שבת חול המועד סוכות | מוציאים שני ספרים |
 
 ## סימן 664
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L47) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L204) | ביום שביעי שהוא הושענא רבה | נוהגים להרבות במזמורים כמו ביום טוב: הגה ואין אומרים נשמת ואומרים מזמור לתודה ואומרים אין כמוך שמע ישראל וכו' כמו בי"ט ואומרים קדיש של אחר תפלת מוסף בניגון יום טוב ואין רגילין לעשות מלאכה של חול עד אחר יציאה מבית הכנסת ויש לומר פזמון זכור ברית כשיש מילה בהושענא רבה ואומרים אותו קודם אנא אזון חין כו': כתבו הראשונים ז"ל שיש סימן בצל הלבנה בליל הו"ר מה שיקרה לו או לקרוביו באותה השנה ויש מי שכתב שאין לדקדק בזה כדי שלא ליתרע מזליה גם כי רבים אינם מבינים הענין על בוריו ויותר טוב להיות תמים ולא לחקור עתידות כנ"ל: ומרבים קצת בנרות כמו ביום הכפורים: הגה והמדקדקים נוהגים לטבול עצמן קודם עלות השחר כמו בעיו"כ [מנהגים] ויש נוהגים ללבוש הקיטל כמו ביום כפור לפי שבחג נידונים על המים ונוהגים להתיר בו אגודו של לולב ומקיפים שבעה פעמים ומרבים תחנונים על המים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L48) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L205) | ערבת הושענא רבה הנפרדת | אין ברכה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L49) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L206) | לפי הנוסח — יש מי שאומר ש | אף ביום זה מקיפים בלולב ולא בערבה ולא נהגו כן אלא להקיף בו גם בערבה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L50) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L207) | ערבה להושענא רבה<br>בד אחד ועליו עלה אחד<br>עיקר השיעור | די בכך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L51) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L208) | ערבה להושענא רבה | אין אוגדים עמה דבר אחר |
-| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L52) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L209) | נושא הבדיקה — אדם יוצא ידי חובתו בערבה שבלולב אפי' הגביה אותה שני פעמים אחד לשם לולב ואחד לשם ערבה וי"א שיוצא בה | אין |
-| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L53) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L210) | לפי הנוסח — יש מי שאומר ש | אינו יכול ליטלה עם הלולב בשעה שהוא יוצא בה ידי חובתו עד אחר שיברך ויטול וינענע בתחלה ואם נטלה עובר משום בל תוסיף ואחר הנענוע הראשון יכול הוא ליטלה עם הלולב וכ"ש בשעת הקפה ואע"פ שמה שכתב שאם נטלה עובר משום בל תוסיף טעות הוא בעיני מכל מקום אין הפסד לחוש לדבריו וכתב עוד דגם אחר נטילה ונענוע צריך לתפוס הערבה לבדה להכיר שהיא חובה ובשעת החבטה יטלנה בפני עצמה ויוצא בה ידי חובתו: הגה והמנהג פשוט ליטול ערבה עם הלולב בשחרית בשעת הנענוע ובשעת הקפה עד שעת החבטה ונוטלים הערבה לבדה ויותר טוב שלא ליטלה עם הלולב כלל ואף הנוטלה עם הלולב נ"ל דלאחר שהקיף יסיר הלולב מידו ויאחז הערבה שהם ההושענות שעושין לבד כל זמן שאומרים תחנונים על המים ומנענעים ההושענות בשעה שאומרים ההושענות ואח"כ חובטים אותם |
-| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L54) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L211) | לפי הנוסח — יש מי שאומר ש<br>הושענא שבלולב אע"פ שנזרקת | אין לפסוע עליה [וע"ל סי' כ"א גבי ציצית] |
-| [9](../../ShulchanAruch/Books/OrachChayim/From661.lean#L55) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L212) | לפי הנוסח — יש מי שאומר ש<br>נושא הבדיקה — ליהנות מן הערב' לאחר נטילתה אם לא התנה עליה מעיקרא דלכולה יומא אתקצאי למצותה: הגה ונהגו להצניע ההושענות לאפיית מצות כדי לעשות בה מצוה [מהרי"ו ומהרי"ל] | אסור |
-| [10](../../ShulchanAruch/Books/OrachChayim/From661.lean#L56) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L213) | לפי הנוסח — יש מי שאומר ש<br>נושא הבדיקה — שלא יקוץ ישראל ערבה למצוה משדה עכו"ם אפי' ברשות העכו"ם | יש ליזהר |
-| [11](../../ShulchanAruch/Books/OrachChayim/From661.lean#L57) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L214) | אם חל יום הושענא רבה ביום א' וקצצו עכו"ם ערבה בשבת והביאו | כשרה: הגה מיהו אם צוה ישראל לקוצצ' ואיכא פרהסיא בדבר יש להחמיר אם יש לו ערבה אחרת [ב"י בשם תשו' רשב"א] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L47) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L208) | ביום שביעי שהוא הושענא רבה | נוהגים להרבות במזמורים כמו ביום טוב |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L48) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L209) | ערבת הושענא רבה הנפרדת | אין ברכה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L49) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L210) | הושענא רבה<br>מנהג המחבר | מקיפים גם בערבה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L50) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L211) | ערבה להושענא רבה<br>בד אחד ועליו עלה אחד<br>עיקר השיעור | די בכך |
+| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L51) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L212) | ערבה להושענא רבה | אין אוגדים עמה דבר אחר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L52) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L213) | ערבה שבלולב<br>הגביה בנפרד לשם ערבה<br>דעה ראשונה | לא יצא |
+| [6 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L52) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L214) | ערבה שבלולב<br>לפי יש אומרים | יוצא בה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L53) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L215) | נטילת ערבה לצאת בה<br>לדעה המובאת | לא יטלנה עם הלולב |
+| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L54) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L216) | הושענא שבלולב נזרקה<br>לדעה המובאת | אין לפסוע עליה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From661.lean#L55) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L217) | ערבה לאחר נטילתה<br>לא התנה מראש<br>לדעה המובאת | אסור ליהנות ממנה |
+| [10](../../ShulchanAruch/Books/OrachChayim/From661.lean#L56) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L218) | קציצת ערבה בידי ישראל משדה נכרי<br>לדעה המובאת | יזהר שלא לקצוץ גם ברשות |
+| [11](../../ShulchanAruch/Books/OrachChayim/From661.lean#L57) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L219) | חל יום הושענא רבה ביום א'<br>וקצצו עכו"ם ערבה בשבת והביאו<br>בדיעבד | כשרה |
 
 ## סימן 665
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L69) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L219) | אתרוג בשביעי | אסור שהרי הוקצה לכל שבעה ואפי' נפסל אחר שעשה בו מצוה אסור כל שבעת ימים ובשמיני עצרת מותר ובחוצה לארץ שעושים שני ימים טובים של גליות אסור אף בשמיני ומותר בתשיעי ואפי' חל להיות בא' בשבת ויש אוסרים בחל להיות בא' בשבת |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L70) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L220) | שבעה אתרוגים הופרשו לשבעה ימים<br>עבר יומו של האתרוג | אוכלו למחר |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L69) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L224) | אתרוג בשביעי<br>הוקצה לכל שבעה | אסור |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L70) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L225) | שבעה אתרוגים הופרשו לשבעה ימים<br>עבר יומו של האתרוג | אוכלו למחר |
 
 ## סימן 666
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L80) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L225) | סיים סעודת שחרית בשביעי | לא יסתור סוכתו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L80) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L230) | סיים סעודת שחרית בשביעי | לא יסתור סוכתו |
 
 ## סימן 667
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L90) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L230) | חוץ לארץ<br>יום תשיעי ספק שמיני | סוכה ונויה עדיין אסורים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L90) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L235) | חוץ לארץ<br>יום תשיעי ספק שמיני | סוכה ונויה עדיין אסורים |
 
 ## סימן 668
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L100) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L235) | ליל שמיני עצרת | מזכיר שמיני עצרת בתפילה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L101) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L236) | שחרית מוציאין שלשה ספרים וקורין באחד מוזאת הברכה עד סוף התורה ובשני בראשית עד אשר ברא אלהים לעשות ובשלישי ביום השמיני עצרת ומפטיר ויהי אחרי מות משה ובמקום שעושים שני ימים טובים | אין מוציאין ביום הראשון אלא שני ספרים וקורים באחד חמשה בפרשת ראה מכל הבכור ואם הוא שבת קורים שבעה ומתחילין עשר תעשר והמפטיר קורא בשני ביום השמיני עצרת ומפטיר במלכים ויהי ככלות שלמה ומחזיר הספרים ואומר קדיש ומכריז משיב הרוח ומוריד הגשם |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L100) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L240) | ליל שמיני עצרת | מזכיר שמיני עצרת בתפילה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L101) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L241) | שחרית שמחת תורה כמנהג הסעיף | מוציאים שלושה ספרים |
 
 ## סימן 669
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L111) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L241) | נוהגים שני ימים טובים<br>ליל תשיעי | אומרים זמן בקידוש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L111) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L246) | נוהגים שני ימים טובים<br>ליל תשיעי | אומרים זמן בקידוש |
 
 ## סימן 670
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L121) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L246) | ימי חנוכה | מלאכה מותרת בעיקר הדין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L122) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L247) | ריבוי סעודות חנוכה<br>שיטת המחבר | סעודות רשות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L123) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L248) | חנוכה<br>אין מדובר בחכם בפניו | אין מספידים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L121) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L251) | ימי חנוכה | מלאכה מותרת בעיקר הדין |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L122) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L252) | ריבוי סעודות חנוכה<br>שיטת המחבר | סעודות רשות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L123) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L253) | חנוכה<br>אין מדובר בחכם בפניו | אין מספידים |
 
 ## סימן 671
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L136) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From641.lean#L253) | נושא הבדיקה — ליזהר מאוד בהדלקת נרות חנוכה ואפילו עני המתפרנס מן הצדקה שואל או מוכר כסותו ולוקח שמן להדליק | צריך |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L137) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L254) | לילה בחנוכה=1<br>שיטת המחבר | נר אחד לבית |
-| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L137) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L255) | לילה בחנוכה=8<br>שיטת המחבר | שמונה נרות לבית |
-| [2 (3)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L137) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L256) | שיטת הרמ״א<br>כמה מדליקים בבית | כל אחד מדליק במקום מיוחד להיכר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L138) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L257) | נר בעל שתי פיות | עולה לשניים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L139) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L258) | מילא קערה שמן והקיפה פתילות אם כפה עליה כלי כל פתילה עולה בשביל נר אחד לא כפה עליה כלי אפילו לנר אחד | אינו עולה לפי שהוא כמדורה: הגה ולכן יש ליזהר להעמיד הנרות בשורה בשוה ולא בעגול דהוי כמדורה (הג"מ בשם סמ"ק) ומותר להדליק בפמוטות שקורין לאמפא מאחר שכל נר מובדל הרבה מחבירו [ת"ה סימן ק"ה] ויזהרו כשעושין נרות אפי' בשעוה שאין לדבקן ביחד ולהדליקן דהוי כמדורה [פסקי מהר"י ס"ה] אפי' בנרות של שבת וי"ט יזהרו שלא לעשות כן [אור זרוע] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L140) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L259) | בית פתוח לרשות הרבים<br>תנאים רגילים | נר בפתח מבחוץ |
-| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L141) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L260) | גובה באמות שלמות≥21 | לא יצא |
-| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L142) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L261) | מזוזה מימין לפתח | נר חנוכה משמאל |
-| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L143) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L262) | חצר שיש לו שני פתחים משני רוחות | צריך להדליק בשתיהן מפני החשד ואם שני הפתחים ברוח אחד [והם בבית אחד] [כל בו] די לו באחד מהם: הגה ואם מדליק בשני פתחים אינו מברך רק באחד מהם ובשני מדליק בלא ברכה [ר"ן] מיהו בזמן הזה שכולם מדליקין בפנים ממש ואין היכר לבני רשות הרבים כלל אפי' יש לחצר או לבית הרבה פתחים לארבע רוחות אין מדליקין אלא פעם אחת בפנים כנ"ל וכן המנהג פשוט |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L136) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L258) | עני המתפרנס מצדקה | חייב להשתדל להשיג נר חנוכה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L137) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From641.lean#L259) | לילה בחנוכה=1<br>שיטת המחבר | נר אחד לבית |
+| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L137) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From641.lean#L260) | לילה בחנוכה=8<br>שיטת המחבר | שמונה נרות לבית |
+| [2 (3)](../../ShulchanAruch/Books/OrachChayim/From661.lean#L137) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L261) | שיטת הרמ״א<br>כמה מדליקים בבית | כל אחד מדליק במקום מיוחד להיכר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L138) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L262) | נר בעל שתי פיות | עולה לשניים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L139) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L263) | מילא קערה שמן<br>והקיפה פתילות<br>כפה עליה כלי | כל פתילה עולה לנר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L140) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L264) | בית פתוח לרשות הרבים<br>תנאים רגילים | נר בפתח מבחוץ |
+| [6](../../ShulchanAruch/Books/OrachChayim/From661.lean#L141) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From641.lean#L265) | גובה באמות שלמות≥21 | לא יצא |
+| [7](../../ShulchanAruch/Books/OrachChayim/From661.lean#L142) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L266) | מזוזה מימין לפתח | נר חנוכה משמאל |
+| [8](../../ShulchanAruch/Books/OrachChayim/From661.lean#L143) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L267) | חצר שיש לו שני פתחים<br>משני רוחות<br>במקום חשד לפי הסעיף | צריך להדליק בשתיהן |
 
 ## סימן 672
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L153) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L267) | נר חנוכה<br>הדעה הראשונה | מדליק בסוף השקיעה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L154) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L268) | שכח או הזיד ולא הדליק עם שקיעת החמה מדליק והולך עד שתכלה רגל מן השוק שהוא כמו חצי שעה שאז העם עוברים ושבים ואיכא פרסומי ניסא הילכך | צריך ליתן בה שמן כזה השיעור ואם נתן בה יותר יכול לכבותה לאחר שעבר זה הזמן וכן יכול להשתמש לאורה לאחר זה הזמן: הגה יש אומרים שבזמן הזה שמדליקין בפנים אינו צריך ליזהר להדליק קודם שיכלה רגל מן השוק [ד"ע וטור בשם תוס'] ומ"מ טוב ליזהר גם בזמן הזה: ומיהו הני מילי לכתחלה אבל אם עבר זה הזמן ולא הדליק מדליק והולך כל הלילה ואם עבר כל הלילה ולא הדליק אין לו תשלומין: הגה ובלילות האחרות ידליק כמו שאר בני אדם אע"פ שלא הדליק בראשונה: [מצא כתוב בשם מהרי"ל ואגודה וד"ע] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L153) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L272) | נר חנוכה<br>הדעה הראשונה | מדליק בסוף השקיעה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L154) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L273) | לא הדליק בשקיעה<br>טרם כלתה רגל מהשוק | מדליק |
 
 ## סימן 673
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L164) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L273) | כל השמנים והפתילות | כשרים לנר חנוכה ואע"פ שאין השמנים נמשכין אחר הפתילה ואין האור נתלה יפה באותן הפתילות: הגה ומיהו שמן זית מצוה מן המובחר [מרדכי וכל בו ומהרי"ל] ואם אין שמן זית מצוי מצוה בשמנים שאורם זך ונקי. ונוהגים במדינות אלו להדליק בנרות של שעוה כי אורו צלול כמו שמן: ואפי' בליל שבת שבתוך ימי חנוכה מותר להדליק בנר חנוכה השמנים והפתילות שאסור להדליק בהם נר שבת: הגה אם אינו נותן בנר רק כדי שיעור מצותו [תשובת הרשב"א סי' ק"ע] לפי שאסור להשתמש בנר חנוכ' בין בשב' בין בחול ואפי' לבדוק מעות או למנותן לאורה אסור ואפי' תשמיש של קדושה כגון ללמוד לאורה אסור ויש מי שמתיר בתשמיש של קדושה ונוהגים להדליק נר נוסף כדי שאם ישתמש לאורה יהיה לאור הנוסף שהוא אותו שהודלק אחרון ויניחנו מרחוק קצת משאר נרות מצוה: הגה ובמדינות אלו אין נוהגים להוסיף רק מניח אצלן השמש שבהן מדליק הנרות והוא עדיף טפי ויש לעשותו יותר ארוך משאר נרות שאם בא להשתמש ישתמש לאותו נר [מרדכי]. אם נתערב נר חנוכה האסור בהנאה בשאר נרות אפי' א' באלף לא בטיל דהוי דבר של מנין [ת"ה סי' ק"ג] אלא ידליק מן התערובות כל כך שבודאי נר של היתר דולק עם נר של איסור ואז מותר להשתמש אצלן [ד"ע] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L165) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L274) | הדלקה עושה | מצוה לפיכך אם כבתה קודם שעבר זמנה אין זקוק לה ואפילו כבתה בערב שבת קודם קבלת שבת שעדיין הוא מבעוד יום אינו זקוק לה וכן אם לאחר שהדליקה בא לתקנה וכיבה אותה בשוגג אינו זקוק לה: הגה ואם רוצה להחמיר על עצמו ולחזור ולהדליקה אין לברך עליה (רשב"א סי' תקל"ט ור"ן) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L166) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L275) | נר מתכת | אין צריך חדש בכל לילה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L167) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L276) | פתילות חנוכה שלא כלו | אין צורך להחליפן |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L164) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L278) | כל השמנים והפתילות | כשרים לנר חנוכה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L165) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L279) | כבתה לפני סוף זמנה<br>הודלקה כראוי | אינו זקוק לה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L166) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L280) | נר מתכת | אין צריך חדש בכל לילה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L167) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L281) | פתילות חנוכה שלא כלו | אין צורך להחליפן |
 
 ## סימן 674
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L177) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L281) | מדליקין נר חנוכה מנר חנוכה ודוקא להדליק זה מזה בלא אמצעית אבל להדליק זה מזה על ידי נר של חול | אסור ויש מתירים גם בזה אלא אם כן הוא בענין שיש לחוש שיכבה הנר של חול קודם שידליק נר אחר של חנוכה: הגה ונהגו להחמיר בנרות חנוכה שלא להדליק אפילו מנר לנר דעיקר מצותו אינו אלא נר אחד והשאר אינו למצוה כל כך לכן אין להדליק זה מזה [הגהות מיימוני והמרדכי] וכל זה אינו רק בעוד שדולקין למצותן אבל אחר שעבר זמן המצוה מותרים בהנאה כל שכן שמותר להדליק מהן [ב"י הלכות קטנות] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L178) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L282) | נר חנוכה ונר שבת<br>לדעה המובאת | מותר להדליק זה מזה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L177) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L286) | הדלקה ישירה מנר חנוכה לנר חנוכה<br>מחבר | מותרת |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L178) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L287) | נר חנוכה ונר שבת<br>לדעה המובאת | מותר להדליק זה מזה |
 
 ## סימן 675
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L190) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L287) | הדלקה עושה מצוה ולא הנחה שאם היתה מונחת במקומה שלא לשם מצות חנוכה מדליקה שם ואין צריך להסירה ולהניחה לשם מצות חנוכה לפיכך עששית שהיתה דולקת כל היום שהדליקה מערב שבת למצות חנוכה למוצאי שבת מכבה ומדליקה לשם מצוה ומכל מקום צריך שידליקנה במקום הנחתה שאם הדליקה בפנים והוציאה לחוץ | לא יצא שהרואה אומר לצורכו הוא מדליקה וכן אם מדליקה ואוחזה בידו במקומה לא יצא שהרואה אומר לצרכו הוא אוחזו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L191) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L288) | יש מי שאומר דכיון דהדלקה עושה מצוה | צריך שיתן שמן בנר כדי שיעור קודם הדלקה אבל אם בירך והדליק ואח"כ הוסיף שמן עד כדי שיעור לא יצא ידי חובתו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L192) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L289) | אישה | חייבת ומדליקה נר חנוכה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L190) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L292) | נר חנוכה | הדלקה עושה מצווה ולא הנחה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L191) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L293) | נר חנוכה<br>לפי הדעה המובאת | נדרש שמן כשיעור לפני ההדלקה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L192) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L294) | אישה | חייבת ומדליקה נר חנוכה |
 
 ## סימן 676
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L202) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L294) | מדליק בלילה הראשון | מברך שלוש ברכות |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L203) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L295) | אחרי הלילה הראשון<br>כבר בירך שהחיינו | מברך שתי ברכות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L204) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L296) | מי שלא הדליק ואינו עתיד להדליק באותו הלילה וגם אין מדליקין עליו בתוך ביתו כשרואה נר חנוכה | מברך שעשה נסים ובליל ראשון מברך גם שהחיינו ואם אחר כך בליל ב' או ג' בא להדליק אינו חוזר ומברך שהחיינו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L205) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L297) | אחר שהדליק | אומר הנרות הללו אנו מדליקין על התשועות ועל הנסים ועל הנפלאות וכו' |
-| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L206) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L298) | יתחיל להדליק בליל ראשון בנר היותר ימיני ובליל ב' כשיוסיף נר א' סמוך לו יתחיל ויברך על הנוסף שהוא יותר שמאלי כדי להפנות לימין וכן בליל שלישי כשיוסיף עוד א' סמוך לב' נרות הראשונות יתחיל בנוסף ובו יתחיל הברכה ואח"כ יפנה לצד ימין וכן בכל לילה נמצא שתמיד | מברך על הנוסף שהוא מורה על הנס שהרי בתוספות הימים ניתוסף הנס |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L202) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L299) | מדליק בלילה הראשון | מברך שלוש ברכות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L203) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L300) | אחרי הלילה הראשון<br>כבר בירך שהחיינו | מברך שתי ברכות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L204) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L301) | מי שלא הדליק<br>ואינו עתיד להדליק באותו הלילה<br>וגם אין מדליקין עליו בתוך ביתו<br>ראה נר חנוכה בלילה הראשון | מברך שעשה נסים ושהחיינו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L205) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L302) | אחר שהדליק | אומר הנרות הללו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From661.lean#L206) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L303) | לילה ראשון של חנוכה | מתחיל בנר הימני ביותר |
 
 ## סימן 677
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L216) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L303) | אכסנאי שאין מדליקין עליו בביתו | צריך לתת פרוטה לבעל הבית להשתתף עמו בשמן של נר חנוכה ואם יש לו פתח פתוח לעצמו צריך להדליק בפתחו אף על פי שאותו בית אינו מיוחד אלא לשינה והוא אוכל על שולחן בעל הבית והוא הדין לבן האוכל אצל אביו: הגה וי"א דבזמן הזה שמדליקין בפנים ממש ידליק במקום שאוכל וכן נהגו (תשובת הרשב"א סי' תקמ"ב) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L217) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L304) | קטן שהגיע לחינוך | צריך להדליק |
-| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L218) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L305) | לפי הנוסח — יש אומרים ש | אע"פ שמדליקין עליו בתוך ביתו אם הוא במקום שאין בו ישראל מדליק בברכות: הגה כי חייב לראות הנרות [מרדכי] וכן נוהגין ואפי' אם הוא אצל יהודים ורואה הנרות אם רוצה להחמיר על עצמו ולהדליק בפני עצמו מדליק ומברך עליהם וכן נוהגין [תרומת הדשן ומהרי"ל ותשו' מהרי"ל סי' קמ"ה] |
-| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L219) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L306) | הנותר ביום השמיני מן השמן הצריך לשיעור הדלק' | עושה לו מדורה ושורפו בפני עצמו שהרי הוקצה למצותו ואם נתערב בשמן אחר ואין ששים לבטלו יש מי שאומר שאין להוסיף עליו כדי לבטלו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L216) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L308) | אכסנאי שאין מדליקין עליו בביתו<br>אין לו פתח נפרד | צריך לתת פרוטה לבעל הבית להשתתף עמו בשמן |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L217) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L309) | קטן שהגיע לחינוך | צריך להדליק |
+| [3](../../ShulchanAruch/Books/OrachChayim/From661.lean#L218) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L310) | מדליקים עליו בבית<br>נמצא במקום בלי ישראל<br>לדעה המובאת | מדליק שם |
+| [4](../../ShulchanAruch/Books/OrachChayim/From661.lean#L219) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L311) | הנותר ביום השמיני מן השמן הצריך לשיעור הדלק' | שורף בפני עצמו |
 
 ## סימן 678
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L229) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L311) | יכולת לנר אחד בלבד<br>שבת חנוכה | נר שבת קודם |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L229) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L316) | יכולת לנר אחד בלבד<br>שבת חנוכה | נר שבת קודם |
 
 ## סימן 679
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L242) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L316) | ערב שבת חנוכה | נר חנוכה לפני נר שבת |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L242) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L321) | ערב שבת חנוכה | נר חנוכה לפני נר שבת |
 
 ## סימן 680
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L252) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From641.lean#L321) | בליל שבת | צריך ליתן שום דבר לחוץ בין הנרות לפתח בשביל הרוח שלא יכבה הנרות כשפותח את הדלת |
-| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L253) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L322) | קביעת הנרות בדלת עצמה בערב שבת<br>דעה ראשונה | אסורה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From661.lean#L252) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L326) | בליל שבת | חוצץ בין הנרות לפתח מפני הרוח |
+| [2](../../ShulchanAruch/Books/OrachChayim/From661.lean#L253) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From641.lean#L327) | קביעת הנרות בדלת עצמה בערב שבת<br>דעה ראשונה | אסורה |

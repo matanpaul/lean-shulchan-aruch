@@ -2,437 +2,446 @@
 
 [חזרה למפתח](README.md) · [מקרא והרצה](../../README.md)
 
-הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. טיוטות הן הצעות פענוח בלבד.
+הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. כל חלופה נבדקת בנפרד.
 
 ## סימן 161
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L684) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L9) | נושא הבדיקה — ליזהר מחציצה שכל דבר שחוצץ בטבילה חוצץ בנטילה כגון צואה שתחת הציפורן שלא כנגד הבשר ובצק שתחת הציפורן אפילו כנגד הבשר ורטיה שעל בשרו וטיט היון וטיט היוצרים אבל במיעוטו שאינו מקפיד אין לחוש: הגה ומשום הכי לא נהגו לנקר הטיט שתחת הצפרנים לנטילה משום דהוי כמיעוטו שאין מקפיד כי אין מקפידים על זה לנטילה (הגהות סמ"ק והגהות אשיר"י פרק אלו דברים) אבל אם היה מקפיד הוא צריך לנקר וכן עיקר ואפשר שנהגו להקל בחציצה לענין נטילה כי יש אומרים שאין שייך חציצה לנטילה אבל העיקר כסברא ראשונה | צריך |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L685) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L10) | כל דבר שאינו מקפיד עליו | אינו חוצץ היה דרכו של זה להקפיד וזה אין דרכו להקפיד למי שדרכו להקפיד חוצץ למי שאין דרכו להקפיד אינו חוצץ כיצד היה אחד צבע והיו ידיו צבועות אין הצבע חוצץ על ידיו אע"פ שיש על ידיו מממשות של צבעונים לא היה צבע אם היו ידיו צבועות ויש מממש הצבע על ידיו הרי זה חוצץ שהדיו היבש חוצץ והלח אינו חוצץ וכן הנשים שדרכן לצבוע ידיהם לנוי וכיוצא בזה אין אותו צבע חוצץ (גלדי מכה שעל ידיו אם אינו מקפיד עליו אין חוצצים) (ספר התרומה) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L684) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L9) | דבר החוצץ בטבילה | חוצץ בנטילה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L685) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L10) | כל דבר שאינו מקפיד עליו<br>מיעוט היד | אינו חוצץ |
 | [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L686) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L11) | נטילת ידיים<br>טבעת שמקפיד עליה במלאכה | יסירה |
 | [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L687) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L12) | נטילה כדעה הראשונה | עד הקנה |
 
 ## סימן 162
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L697) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L17) | הנוטל | צריך להגביה ידיו (דהיינו ראשי אצבעותיו) למעל' שלא יצאו מים חוץ לפרק ויחזרו ויטמאו את הידים הגה וה"ה אם משפילן מתחלת הנטילה עד סופה דשפיר דמי רק שיזהר שלא יגביה תחלה ראשי אצבעותיו ואח"כ ישפילם דאז יצאו המים חוץ לפרק ויחזרו ויטמאו הידים (ב"י בשם מהר"י בן חביב) והיינו כשאינו נוטל כל היד עד מקום חבור היד עם הזרוע אבל אם נוטל עד שם א"צ להגביה ידיו (ויש חולקים בזה) וכן אם שפך על שתי ידיו רביעית בפעם אחת כיון דאין שם מים טמאים כלל א"צ להגביה ידיו וכן המטביל ידיו א"צ להגביה ידיו (וי"א דאם שופך על ידיו ג"פ אין צריך ליזהר בכל זה וכן נהגו להקל: (אגור בשם א"ז והגהות אשירי פכ"ה) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L697) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L17) | נטילה במים ראשונים פחות מרביעית<br>לדעת המחבר | יגביה ידיו |
 | [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L698) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L18) | לכלוך חוצץ | מסירים בתחילת הנטילה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L699) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L19) | נטל מקצת ידו וחזר והוסיף ונטל הנשאר בידו | הרי ידו טמאה כמו שהיתה דאין נטילה לחצאין ואם עדיין יש על מקצת היד שנטל בתחלה טופח על מנת להטפיח הרי זו טהור' במה דברי' אמורי' במי' ראשונים אבל בשניים נוטל מקצת ידיו וחוזר ומוסיף על מקצתן |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L700) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L20) | שפך מים על ידו אחת ושפשפה בחברתה לא עלתה לו נטילה אפי' שפך באחרונה על ב' ידיו לפי שהמי' ששפך על ידו אחת נטמאו וכששפשפ' נטמא' חברת' ואין מים שניי' מטהרי' אלא המים שנטמאו מחמת היד עצמה ולא הבאים מחמת היד האחרת הילכך השופך מהכלי על ידו אחת ושפשף בחברתה | צריך לנגב ידיו ולחזור וליטל' כראוי לפיכך הנוטל ידיו צריך שישפוך לו אחר עליהם ואם אין לו אחר יאחוז הכלי בראשי אצבעותיו וישפוך על שתי ידיו כאחד או ישפוך על כל אחת רביעית ואח"כ ישפשפם שהשופך רביעית כאחד אין צריך מים שניים לטהרם שעשו רביעית בבת אחת כמו טבילה שאינה צריכ' שטיפה ב' פעמי' אם נגע בהם אחר שלא נטל ידיו בעוד' לחות מן המי' צריך לנגב ולחזו' וליטול שהרי זה טימאה ע"י המי' שעליה' לכך צריך ליזהר כששופך מים שלישית שהם שניי' לבד מהראשוני' שלא יגע יד בחבירת' עד שישפוך גם זה על השנייה או שישפוך מתחלה על שתיהן כאחד ואם נטל כל יד מרביעי' אין צריך לכל זה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L699) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L19) | נטל מקצת ידו<br>וחזר והוסיף ונטל הנשאר בידו<br>מים ראשונים<br>אין טופח להטפיח | לא עלתה נטילה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L700) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L20) | שפך מים על ידו אחת<br>ושפשפה בחברתה<br>פחות מרביעית | לא עלתה לו נטילה |
 | [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L701) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L21) | שתי ידיים מתחילת הנטילה יחד | אינן מטמאות זו את זו |
 | [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L702) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L22) | מים ראשונים בנפרד<br>צירף לפני השניים | הידיים טמאות |
 | [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L703) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L23) | משפשף ידיו זו בזו | לא ייגע מחוץ לתחום המים |
-| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L704) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L24) | נטל ידו אחת ושפשפה בראשו (פי' כדי לנגבה ולפיכך לא נטמא ידו משא"כ בסי' קס"ד סעיף ב' שחיכך ראשו) או בכותל ואחר כך חזר ונגע באותם מים שבאו מידו על הראש ועל הכותל טמאה שאותם מים טמאים חזרו וטמאו את היד שנגע בהם אע"ג דכל כמה דלא שפשף מטהרים בשפשוף השתא דחזר ונגע גרע וכבר נתבאר שהשופך רביעית כאחת | אינו בכלל כל אלו ואין שם מים טמאים כלל |
-| [9](../../ShulchanAruch/Books/OrachChayim/From121.lean#L705) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L25) | כששופך מים ראשונים על ידיו | צריך ליזהר שלא ישאיר על ידו צרור או קיסם או שום דבר אחר שאין מים מטהרין אלא מים שע"ג היד ולא המים שעל הצרור ואם שופך רביעית מים כאחת על ידו אינו צריך ליזהר בכך |
+| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L704) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L24) | ניגב בכותל<br>חזר ונגע במים שעליו<br>לא שפך רביעית כאחת | היד טמאה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From121.lean#L705) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L25) | כששופך מים ראשונים על ידיו | צריך ליזהר שלא ישאיר על ידו צרור או קיסם |
 | [10](../../ShulchanAruch/Books/OrachChayim/From121.lean#L706) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L26) | רטייה על מכה | די בנטילת שאר היד בתנאי הסעיף |
 
 ## סימן 163
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L716) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L31) | אין מים בטווח המפורט בסעיף<br>אוכל פת | רשאי לעטוף ידיו במפה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L717) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L32) | המאכיל לאחרים | אינו צריך נטילת ידים והאוכל צריך נטילת ידים אף על פי שאחר נותן לתוך פיו ואינו נוגע במאכל והוא הדין לאוכל במגרפה (פי' כלי שיש לו שינים פירו"ק בלע"ז) שצריך נטילת ידים: ואסור להאכיל למי שלא נטל ידיו משום לפני עור לא תתן מכשול: (הר"י ס"פ אלו דברים) |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L717) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L32) | המאכיל לאחרים | אינו צריך נטילת ידים |
+| [2 (2)](../../ShulchanAruch/Books/OrachChayim/From121.lean#L717) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L33) | אוכל לחם באמצעות אחר | צריך נטילת ידיים |
 
 ## סימן 164
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L727) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L37) | נטל שחרית<br>התנה<br>שמר ידיו נקיות<br>לא הסיח דעתו | יכול לסמוך על הנטילה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L728) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L38) | מי שעומד בסעודה ונזכר שנגע בשוק וירך ומקומות המכוסים באדם או שחיכך בראשו וכל כיוצא בזה (ובמקומות המטונפים שיש בהם מלמולי זיעה) | צריך לחזור וליטול ידיו ויברך על נטילת ידים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L727) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L38) | נטל שחרית<br>התנה<br>שמר ידיו נקיות<br>לא הסיח דעתו | יכול לסמוך על הנטילה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L728) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L39) | מי שעומד בסעודה<br>נגע במקום מכוסה ומטונף | יחזור ויטול בברכה לפי הסעיף |
 
 ## סימן 165
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L738) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L43) | העושה צרכיו ורוצה לאכול | יטול ב' פעמים על הראשונים מברך אשר יצר ועל השניה מברך על נט"י ואם אינו רוצה ליטול אלא פעם אחת לאחר ששפך פעם אחת על ידיו ומשפשף יברך אשר יצר ואחר כך בשעת ניגוב יברך על נט"י |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L739) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L44) | רבים מסובים<br>סדר הנטילה הראשון בסעיף | הגדול נוטל תחילה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L738) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L44) | העושה צרכיו<br>ורוצה לאכול | יטול פעמיים ויברך אשר יצר על הראשונים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L739) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L45) | רבים מסובים<br>סדר הנטילה הראשון בסעיף | הגדול נוטל תחילה |
 
 ## סימן 166
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L749) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L49) | בין נטילה להמוציא | טוב להיזהר מהפסק |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L749) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L50) | בין נטילה להמוציא | טוב להיזהר מהפסק |
 
 ## סימן 167
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L759) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L54) | בציעה | במקום שנאפה היטב |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L760) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L55) | יברך המוציא לחם מן הארץ (ואם רבים מסובים יכוונו לבם לשמוע ברכה ויענו אמן והמברך יכוין לאמן שאומרים) (א"ז) | יתן ריוח בין לחם ובין מן |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L761) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L56) | טרם תפס את הלחם | לא יברך |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L762) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L57) | ברכת המוציא | שתי ידיו על הפת |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L763) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L58) | נושא הבדיקה — יבצע עד שיביאו לפניו מלח או ליפתן (פירש"י כל דבר הנאכל עם הפת) ללפת בו פרוסת הבציעה ואם היא נקייה או שהיא מתובל בתבלין או במלח כעין שלנו או שנתכוין לאכול פת חריבה אינו צריך להמתין: הגה ומ"מ מצוה להביא על כל שלחן מלח קודם שיבצוע כי השלחן דומה למזבח והאכיל' לקרבן ונא' על כל קרבנך תקריב מלח (ב"י בשם שבולי הלקט) והוא מגין מן הפורענות (תו' והגהת אשיר"י פ' כיצד מברכין וע"ל ס"ס ק"ע) | לא |
-| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L764) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L59) | דיבר בין ברכה לאכילה<br>שלא לצורך | יחזור ויברך |
-| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L765) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L60) | ראובן שהיה נוטל ידיו לאכילה ויעקב היה מברך המוציא ונתכוין להוציא השומעים ואח"כ ניגב ראובן ידיו ובירך על נט"י לא הוי הפסק ויוצא בברכת יעקב ואינו | צריך לחזור ולברך ברכת המוציא |
-| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L766) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L61) | שכח ואכל ולא בירך המוציא אם נזכר בתוך הסעוד' | מברך ואם לא נזכר עד שגמר סעודתו אינו מברך |
-| [9](../../ShulchanAruch/Books/OrachChayim/From121.lean#L767) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L62) | אם הוא מסופק אם בירך המוציא אם לאו | אינו חוזר ומברך |
-| [10](../../ShulchanAruch/Books/OrachChayim/From121.lean#L768) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L63) | אם במקום ברכת המוציא בירך שהכל נהיה בדברו או שאומר בריך רחמנא מלכא מארי דהאי פיתא | יצא |
-| [11](../../ShulchanAruch/Books/OrachChayim/From121.lean#L769) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L64) | אם היו שנים או רבים א' | מברך לכלם ודוקא הסיבו שהוא דרך קבע (או בעל הבית עם בני ביתו דהוי כהסיבו) (טור) אבל אם היו יושבים בלא הסיבה כיון שאינם נקבעים יחד כל א' מברך לעצמו ואם אמרו נאכל כאן או במקום פלוני כיון שהכינו מקום לאכילתן הוי קבע ואפי' בלא הסיבה והאידנא שאין אנו רגילים בהסיבה ישיבה דידן בשלחן א' או בלא שלחן במפה אחת הוי קביעות ואפי' לבני חבורה כהסיבה דידהו דמי ולדידן אפי' קבעו מקום לאכילתן או בעל הבית עם בני ביתו לא מהני אא"כ ישבו בשלחן א' או במפה אחת |
-| [12](../../ShulchanAruch/Books/OrachChayim/From121.lean#L770) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L65) | אם היו רוכבים ואמרו נאכל אע"פ שכל א' אוכל מככרו שלא ירדו מהבהמות | מצטרפין כיון שעמדו במקום אחד אבל אם היו אוכלים והולכים לא ואם היו אוכלים בשדה מפוזרים ומפורדים אע"פ שאוכלים כלם בשעה אחד ומככר אחד כיון שלא קבעו מקום ואוכלין מפוזרים אינם מצטרפין |
-| [13](../../ShulchanAruch/Books/OrachChayim/From121.lean#L771) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L66) | היכא דלא קבעו מקום דאמרינן שכל אחד | מברך לעצמו אם כיון המברך להוציאם והם נתכוונו לצאת יצאו |
-| [14](../../ShulchanAruch/Books/OrachChayim/From121.lean#L772) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L67) | מסובים רבים<br>אין חריג קדימה | הגדול בוצע |
-| [15](../../ShulchanAruch/Books/OrachChayim/From121.lean#L773) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L68) | נושא הבדיקה — המסובין רשאים לטעום עד שיטעום הבוצע אבל מותר לתת לכל אחד חלקו קודם שיאכל הוא והם ימתינו עד שיאכל הוא [תוס' ומרדכי פרק ג' שאכלו] ואם כל אחד אוכל מככרו ואין כלם זקוקי' לככר שביד הבוצע רשאים לטעום קוד' ואם הוא שבת צריך שיהא לפני המסובים לחם משנה חוץ ממה שלפני הבוצע ואז יהיו רשאים לטעום קודם הבוצע | אין |
-| [16](../../ShulchanAruch/Books/OrachChayim/From121.lean#L774) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L69) | נושא הבדיקה — הבוצע רשאי לבצוע עד שיכלה אמן מפי רוב העונים | אין |
-| [17](../../ShulchanAruch/Books/OrachChayim/From121.lean#L775) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L70) | הבוצע רוצה לכבד גדול ממנו | רשאי |
-| [18](../../ShulchanAruch/Books/OrachChayim/From121.lean#L776) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L71) | הבוצע | נותן פרוסה לפני כל אחד והאחד נוטל פרוסה בידו ואין הבוצע נותן ביד האוכל אלא א"כ היה אבל: [ופרשה ציון בידיה רמז לפרוסת המוציא שנותנין בידו בשעת אבלות] [ב"י ואבודרהם בשם רמב"ם פ"ז מהל' ברכו' ותשו' הרשב"א] |
-| [19](../../ShulchanAruch/Books/OrachChayim/From121.lean#L777) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L72) | מי שאינו אוכל | אינו יכול לברך ברכת המוציא להוציא האוכלים אבל לקטנים יכול לברך אע"פ שאינו אוכל עמהם כדי לחנכם במצות |
-| [20](../../ShulchanAruch/Books/OrachChayim/From121.lean#L778) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L73) | אפי' בשבת שהוא חייב לאכול פת | לא יברך לו חבירו ברכת המוציא אם אינו אוכל ולא שרי לברך לאחרים אע"פ שאינו טועם אלא ברכת המוציא דמצה בליל ראשון של פסח וברכת היין דקידוש בין של לילה בין של יום: הגה ויש לאכול הפרוסה שבצע עליה קודם שיאכל פת אחר שתהא נאכלת לתאבון והוא משום חבוב מצוה: (אגור ונ"י בשם שבולי לקט) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L759) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L55) | בציעה | במקום שנאפה היטב |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L760) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L56) | ברכת המוציא | יפריד בין לחם למן |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L761) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L57) | טרם תפס את הלחם | לא יברך |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L762) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L58) | ברכת המוציא | שתי ידיו על הפת |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L763) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L59) | בציעת פת הזקוקה ללפתן | ימתין למלח או ללפתן |
+| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L764) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L60) | דיבר בין ברכה לאכילה<br>שלא לצורך | יחזור ויברך |
+| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L765) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L61) | שמע המוציא בנטילה<br>כוונה להוציא ולצאת<br>בירך על נטילת ידיים | יוצא ואין זו הפסקה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L766) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L62) | שכח ואכל ולא בירך המוציא<br>נזכר בתוך הסעוד' | מברך |
+| [9](../../ShulchanAruch/Books/OrachChayim/From121.lean#L767) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L63) | הוא מסופק אם בירך המוציא | אינו חוזר ומברך |
+| [10](../../ShulchanAruch/Books/OrachChayim/From121.lean#L768) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L64) | במקום ברכת המוציא<br>בירך שהכל | יצא |
+| [11](../../ShulchanAruch/Books/OrachChayim/From121.lean#L769) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L65) | היו שנים או רבים<br>הסבו בקביעות | א' מברך לכלם |
+| [12](../../ShulchanAruch/Books/OrachChayim/From121.lean#L770) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L66) | רוכבים<br>אמרו נאכל<br>לא ירדו | מצטרפים לפי הסעיף |
+| [13](../../ShulchanAruch/Books/OrachChayim/From121.lean#L771) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L67) | לא קבעו מקום<br>המברך כיוון להוציא<br>השומעים התכוונו לצאת | יצאו |
+| [14](../../ShulchanAruch/Books/OrachChayim/From121.lean#L772) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L68) | מסובים רבים<br>אין חריג קדימה | הגדול בוצע |
+| [15](../../ShulchanAruch/Books/OrachChayim/From121.lean#L773) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L69) | מסובים<br>זקוקים לכיכר הבוצע<br>טרם טעם | ימתינו מלטעום |
+| [16](../../ShulchanAruch/Books/OrachChayim/From121.lean#L774) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L70) | טרם כלתה אמן מפי רוב העונים | הבוצע ימתין |
+| [17](../../ShulchanAruch/Books/OrachChayim/From121.lean#L775) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L71) | הבוצע רוצה לכבד גדול ממנו | רשאי |
+| [18](../../ShulchanAruch/Books/OrachChayim/From121.lean#L776) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L72) | הבוצע | נותן פרוסה לפני כל אחד |
+| [19](../../ShulchanAruch/Books/OrachChayim/From121.lean#L777) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L73) | מי שאינו אוכל<br>מבוגרים באכילת רשות | אינו יכול לברך ברכת המוציא להוציא האוכלים |
+| [20](../../ShulchanAruch/Books/OrachChayim/From121.lean#L778) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L74) | סעודת שבת<br>אינו אוכל | אינו מוציא אחרים בהמוציא |
 
 ## סימן 168
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L791) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L78) | היו לפניו חתיכות של פת ופת שלם הכל ממין אחד | מברך על השלם אפי' הוא פת קיבר (פי' לחם שאינו נקי) וקטן והחתיכות פת נקיה וגדול' אבל אם השלם שעורים והחתיכות מחטים אפי' היא קטנה מניח הפרוסה תחת השלימה ובוצע משתיהן יחד: הגה וכל זה כשרוצה לאכול משניהם אבל אם אינו רוצה לאכול אלא מאחד יבצע עליו ואין לחוש לשני אע"פ שחשוב או חביב עליו (תרומת הדשן סי' ל"ב) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L792) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L79) | אם ב' שלמות ממין אחד אחת גדולה ואחת קטנה | מברך על הגדולה אם יש לאדם שני חצאי לחם ואין לו לחם שלם יחברם יחד בעץ או בשום דבר שלא יהא נראה ודינו כדין שלם ואפי' בשבת יכול לחברם |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L793) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L80) | שני גלוסקאות הדבקים יחד שנאפו ונחתך מן האחת והשניה נשארה שלימה | טוב להפריד החתיכה מהשלימ' כדי שתהא נראית שלימה ממה שיניחנה דבוק בה אע"פ שנראית יותר גדולה: הגה ולא יבצע ממנה במקום שהיתה דבוקה בחבירתה ששם נראית כפרוסה רק יבצע ממקום השלם שבה: [מהרי"ל] |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L794) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L81) | פת שעורין ופת כוסמים | יברך על של שעורים כיון שהוא ממין ז' אף על פי שהכוסמין יפים פת נקיה ופת קיבר מברך על הנקיה ואם שתיהן נקיות וזו לבנה יותר מזו מברך על הלבנה יותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L795) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L82) | פת עכו"ם נקיה ופת קיבר של ישראל אם אינו נזהר מפת עכו"ם | מברך על איזה מהם שירצה ואם הוא נזהר מפת עכו"ם מסלק פת נקי של עכו"ם מעל השלחן עד לאחר ברכת המוציא ואם ב"ה אינו נזהר מפת עכו"ם ואין דעתו לאכול כל הסעודה רק פת עכו"ם כי היא נקיה אבל בני ביתו יאכלו מפת שאינו נקי של ישראל ושתי הלחם מונחים על השלחן צריך לבצוע על פת נקיה של עכו"ם הואיל והוא הבוצע ואין דעתו לאכול אלא מאותו פת ואם בעל הבית נזהר מפת עכו"ם וישראל שאינו נזהר בכך מיסב עמו על השלחן כיון דמצוה מוטלת על בעל הבית יבצע מן היפה של עכו"ם וכיון שהותר לבצוע הותר לכל הסעודה: הגה ודוקא שחביב עליו אותו פת אבל אם אינו חביב עליו בלא איסור פת של עכו"ם אינו צריך להקדימו: (תרומת הדשן סימן ל"ב) |
-| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L796) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L83) | פת הבאה בכיסנין | מברך עליו בורא מיני מזונות ולאחריו ברכה מעין שלש ואם אכל ממנו שיעור שאחרים רגילים לקבוע עליו אע"פ שהוא לא שבע ממנו מברך עליו המוציא וברכת המזון ואם מתחלה היה בדעתו לאכול ממנו מעט וברך בורא מיני מזונות ואחר כך אכל שיעור שאחרי' קובעי' עליו יברך עליו ברכת המזון אע"פ שלא ברך המוציא תחלה ואם אכל שיעור שאחרים אין קובעים עליו אע"פ שהוא קובע עליו אינו מברך אלא בורא מיני מזונות וברכה אחת מעין שלשה דבטלה דעתו אצל כל אדם |
-| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L797) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L84) | כיסי בצק ממולאים דבש ואגוזים<br>פירוש ראשון | פת הבאה בכיסנין |
-| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L798) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L85) | לחמניו' אותן שבלילתן עבה שקורי' אובליא"ש לחם גמור הוא ומברך עליו המוציא וברכת המזון ואותן שבלילתן רכה ודקין מאוד שקורין ניבלא"ש | מברך עליהם בורא מיני מזונות וברכה אחת מעין שלש ואם קבע סעודתו עליהם מברך המוציא וברכת המזון ואי אכיל להו בתוך הסעודה שלא מחמת הסעודה טעונים ברכה לפניהם ולא לאחריהם אבל אותם רקיקי' דקי' שנותנים מרקחת עליהם הם טפילים לגבי המרקחת וברכת המרקחת פוטרתן |
-| [9](../../ShulchanAruch/Books/OrachChayim/From121.lean#L799) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L86) | פת גמור אפי' פחות מכזית | מברך עליו המוציא אבל לאחריו אינו מברך כלום כל שלא אכל כזית |
-| [10](../../ShulchanAruch/Books/OrachChayim/From121.lean#L800) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L87) | חביצה דהיינו פרורי לחם שנדבקים יחד ע"י מרק אם נתבשל אם יש בהם כזית אף על פי שאין בו תואר לחם | מברך המוציא וברכת המזון. ואם אין בהם כזית אף על פי שנראה שיש בו תואר לחם אינו מברך אלא בורא מיני מזונות וברכה אחת מעין שלש ואם אינו מבושל אלא שהוא מחובר על ידי דבש או מרק אם יש בפרוסות כזית מברך עליו המוציא אפילו אין לו תואר לחם ואם אין בהם כזית אם יש בהם תואר לחם דהיינו שהוא ניכר וידוע שהוא לחם מברך עליו המוציא וברכת המזון ואם אין בהם תואר לחם מברך בורא מיני מזונות וברכה אחת מעין שלש ואם אינו לא מבושל ולא מחובר אלא מפורר דק דק אף על פי שאין בו כזית ולא תואר לחם מברך עליו המוציא וברכת המזון: [וע"ל סי' קפ"ד כמה שיעור אכילה לברך עליו ברכת המזון] |
-| [11](../../ShulchanAruch/Books/OrachChayim/From121.lean#L801) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L88) | פירורים הלבינו המים<br>לדעה המובאת | אבדה צורת פת |
-| [12](../../ShulchanAruch/Books/OrachChayim/From121.lean#L802) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L89) | לפי הנוסח — יש מי שאומר ש<br>פת השרוי ביין [אדום] (מרדכי) | אינו מברך אלא בורא מיני מזונות וברכה אחת מעין שלש ונראה שאין דבריו אמורים אלא בפירורין או בפרוסות שאין בכל אחת כזית |
-| [13](../../ShulchanAruch/Books/OrachChayim/From121.lean#L803) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L90) | אפילו דבר שבלילתו (פירוש לישת הקמח במים) עבה אם בשלו או טגנו אין מברך עליה המוציא אפי' שיש עליה תוריתא דנהמא ואפי' נתחייב' בחלה דברכת המוציא אינו הולך אלא אחר שעת אפייה ויש חולקין ואומרי' דכל שתחל' העיסה עבה ואפי' ריככה אח"כ במים ועשאה סופגנין [פי' עיסה שלשוה ועשאה כמין ספוג] ובשלה במים או טיגנה בשמן | מברך עליהם המוציא ונהגו להקל וירא שמים יצא ידי שניה' ולא יאכל אלא ע"י שיברך על לחם אחר תחל': הגה כל זה לא מיירי אלא בדאית ביה לאחר אפייה תואר לחם [ל' הטור והפוסקים] אבל אי לית ביה תואר לחם כגון לאקשי"ן שקורין בל"א ורימזלי"ך לכ"ע אין מברכין עליהם המוציא ולא ג' ברכו' דלא מיקרי לחם אבל פשטיד"א וקרעפליך מקרי תואר לחם (מרדכי פ' כל שעה) ואין לאכלם אא"כ בירך על שאר הפת תחלה וכל זה לא מיירי אלא בעיסה שאין בה שמן ודבש וכיוצא בו אלא שמטוגן בהם אבל אם נילוש בהם כבר נתבאר דינו אצל פת הבא' בכסנין |
-| [14](../../ShulchanAruch/Books/OrachChayim/From121.lean#L804) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L91) | חלוט שנאפה אחר כך בתנור | פת גמורה |
-| [15](../../ShulchanAruch/Books/OrachChayim/From121.lean#L805) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L92) | טרוקנין דהיינו שעושי' גומא בכירה ונותנים בה קמח ומים מעורבין בה ונאפה שם | מברך עליו בורא מיני מזונות וברכה אחת מעין שלש ואם קבע סעודתו עליו מברך המוציא וברכת המזון אבל טרית"א דהיינו שלוקחין קמח ומים ומערבי' אותם ושופכי' על הכירה והוא מתפשט ונאפה אין עליו תורת לחם כלל ואין מברכי' עליו אלא בורא מיני מזונות וברכה אחת מעין שלש ואפי' קבע סעודתו עליו |
-| [16](../../ShulchanAruch/Books/OrachChayim/From121.lean#L806) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L93) | נהמא דהנדקא והוא לחם שאופין בשפוד ומושחין אותו בשמן או במי בצי' וכן לחם העשוי לכותח שאין אופין אותו בתנור אלא בחמה | מברך עליו בורא מיני מזונות |
-| [17](../../ShulchanAruch/Books/OrachChayim/From121.lean#L807) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L94) | פשטידה אפויה בבשר<br>לפי המחבר | המוציא וברכת המזון |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L791) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L79) | היו לפניו חתיכות של פת ופת שלם<br>הכל ממין אחד | מברך על השלם |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L792) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L80) | ב' שלמות ממין אחד<br>אחת גדולה ואחת קטנה | מברך על הגדולה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L793) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L81) | שתי גלוסקאות דבוקות<br>אחת נחתכה והשנייה שלמה | טוב להפריד החתיכה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L794) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L82) | פת שעורין ופת כוסמים | יברך על של שעורים |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L795) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L83) | פת עכו"ם נקיה ופת קיבר של ישראל<br>אינו נזהר מפת עכו"ם | מברך על איזה שירצה לפי הרישא |
+| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L796) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L84) | פת הבאה בכיסנין<br>לא קבע סעודה | מברך עליו בורא מיני מזונות |
+| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L797) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L85) | כיסי בצק ממולאים דבש ואגוזים<br>פירוש ראשון | פת הבאה בכיסנין |
+| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L798) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L86) | לחמניות שבלילתן עבה כאמור | המוציא וברכת המזון |
+| [9](../../ShulchanAruch/Books/OrachChayim/From121.lean#L799) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L87) | פת גמור<br>אפי' פחות מכזית | מברך עליו המוציא |
+| [10](../../ShulchanAruch/Books/OrachChayim/From121.lean#L800) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L88) | חביצה מבושלת<br>חתיכות של כזית | המוציא וברכת המזון |
+| [10 (2)](../../ShulchanAruch/Books/OrachChayim/From121.lean#L800) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L89) | חביצה מבושלת<br>כל חתיכה פחות מכזית | מזונות ומעין שלוש בשיעור המתאים |
+| [11](../../ShulchanAruch/Books/OrachChayim/From121.lean#L801) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L90) | פירורים הלבינו המים<br>לדעה המובאת | אבדה צורת פת |
+| [12](../../ShulchanAruch/Books/OrachChayim/From121.lean#L802) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L91) | פת שרויה ביין אדום<br>לדעה המובאת | מזונות |
+| [13](../../ShulchanAruch/Books/OrachChayim/From121.lean#L803) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L92) | בלילה עבה<br>בישול או טיגון<br>דעה ראשונה | אין מברך המוציא |
+| [14](../../ShulchanAruch/Books/OrachChayim/From121.lean#L804) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L93) | חלוט שנאפה אחר כך בתנור | פת גמורה |
+| [15](../../ShulchanAruch/Books/OrachChayim/From121.lean#L805) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L94) | טרוקנין<br>קבע סעודתו | המוציא וברכת המזון |
+| [15 (2)](../../ShulchanAruch/Books/OrachChayim/From121.lean#L805) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L95) | טרוקנין<br>לא קבע | מזונות |
+| [16](../../ShulchanAruch/Books/OrachChayim/From121.lean#L806) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L96) | לחם לכותח שנאפה בחמה | בורא מיני מזונות |
+| [17](../../ShulchanAruch/Books/OrachChayim/From121.lean#L807) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L97) | פשטידה אפויה בבשר<br>לפי המחבר | המוציא וברכת המזון |
 
 ## סימן 169
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L819) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L99) | כל דבר שמביאין לפני האדם שיש לו ריח והאדם תאב לו | צריך ליתן ממנו לשמש מיד ומדת חסידות הוא ליתן לו מיד מכל מין ומין ולא יתן לו כל זמן שהכוס בידו או ביד ב"ה [ודוקא לשמש אבל לאחר שבסעודה מותר ליתן בכי האי גונא] הר"י ס"פ אלו דברים ואסור ליתן לו פרוסת פת אא"כ יודע בו שנטל ידיו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L820) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L100) | נתינה שלא לצדקה<br>אינו יודע שהמקבל יברך | לא ייתן |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L821) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L101) | השמש | מברך בורא פרי הגפן על (כל) כוס וכוס שיתנו לו לפי שהוא כנמלך וברכה אחרונה אינו מברך אלא לבסוף ואינו צריך לברך על כל פרוסה ופרוסה אם יש אדם חשוב בסעודה שיודע שיתנו לו כל צרכו מפת ואם אין אדם חשוב בסעודה צריך לברך על כל פרוסה ופרוסה כמו על היין: הגה שנים שהיו אוכלין ביחד השמש אוכל עמהם בלא נטילת רשות כדי שיצטרפו לזמון [וע"ל סי' ק"ע סכ"א] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L819) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L102) | מאכל ריחני<br>השמש תאב לו | צריך לתת לו ממנו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L820) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L103) | נתינה שלא לצדקה<br>אינו יודע שהמקבל יברך | לא ייתן |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L821) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L104) | השמש | מברך בורא פרי הגפן על כל כוס וכוס שיתנו לו |
 
 ## סימן 170
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L833) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L106) | נושא הבדיקה — משיחין בסעודה שמא יקדים קנה לושט ואפילו מי שנתעטש [פי' שטארנודאר"י בלע"ז] בסעודה אסור לומר לו אסותא היו מסובין בסעודה ויצא אחד מהם להטיל מים נוטל ידו אחת ששפשף בה ואינו נוטל אלא בפני כולם שלא יחשדוהו שלא נטלו: הגה ואם לא שפשף אינו נוטל כלל אם לא נגע במקום טנופת אבל אם עשה צרכיו ודאי צריך נטילה: (הגהות אשירי פ"ב דברכות) והני מילי לשתות אבל לאכול נוטל אפילו בחוץ דמידע ידעי דאנינא (פירוש שמטרפת ומתבלבל דעתו) דעתיה ולא אכל בלא נטילה ואם דבר עם חבירו והפליג נוטל' שתי ידיו כיון שהסיח דעתו: הגה והא דבעינן נטילה לשתיה היינו בתוך הסעודה דחיישינן שמא יאכל אבל בלאו הכי אין צריך נטילה לשתיה: [הר"י ס"פ אלו דברים ורש"י פרק אמר להם הממונה] | אין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L834) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L107) | שנים ממתינים זה את זה בקערה שכשהאחד מסלק ידו מן הקערה לשתות חבירו | מפסיק מלאכול עד שיגמור השתיה אבל אם הם שלשה אין השני' פוסקין בשביל האחד |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L835) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L108) | משיירין פאה בקערה כל אחד מהאוכלים והוא מאכל השמש אבל כשהשמש מערה מן האלפס לתוך הקערה | אין דרך להניח באלפס כלום לצרכו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L836) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L109) | נושא הבדיקה — מסתכלין בפני האוכל ולא במנתו שלא לביישו | אין |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L837) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L110) | הנכנס לבית כל מה שיאמר לו בעל הבית | יעשה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L838) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L111) | נושא הבדיקה — יהא אדם קפדן [פי' כעסן או רגזן] בסעודתו | לא |
-| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L839) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L112) | נושא הבדיקה — יאכל אדם פרוסה כביצה ואם אכל (הרי) זה גרגרן | לא |
-| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L840) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L113) | נושא הבדיקה — ישתה כוסו בבת אחת ואם שתה הרי זה גרגרן. שנים דרך ארץ שלשה הרי זה מגסי הרוח: הגה ומיהו כוס קטן מאד מותר לשתותו בבת אחת (ב"י) וכן גדול מאוד בשלשה או ארבעה פעמים (ד"ע) | לא |
-| [9](../../ShulchanAruch/Books/OrachChayim/From121.lean#L841) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L114) | נושא הבדיקה — יאכל שום או בצל מראשו אלא מעליו ואם אכל הרי זה רעבתן: הגה ולא יאכל דרך רעבתנות ולא יאחוז המאכל בידו אחת ויתלוש ממנו בידו השנית. [טור] | לא |
-| [10](../../ShulchanAruch/Books/OrachChayim/From121.lean#L842) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L115) | נשך בפרוסה | לא יניחנה על השולחן |
-| [11](../../ShulchanAruch/Books/OrachChayim/From121.lean#L843) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L116) | נושא הבדיקה — ישתה אדם שני כוסות בבת אחת בתוך סעודתו ויברך ברכת המזון מפני שנרא' כגרגרן | לא |
-| [12](../../ShulchanAruch/Books/OrachChayim/From121.lean#L844) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L117) | שנים שיושבין על השלחן הגדול פושט ידו תחלה והשולח ידו בפני מי שגדול ממנו | הרי זה גרגרן |
-| [13](../../ShulchanAruch/Books/OrachChayim/From121.lean#L845) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L118) | הנכנס לבית | לא יאמר תנו לי לאכול עד שיאמרו הם: הגה לא יאמר אדם לחבירו בא ואכול עמי מה שהאכלתני דהוי כפורע לו חובו ונראה כאלו הלוה לו ויש לחוש שיאכילהו יותר ואית ביה משום רבית אבל מותר לומר לו בא ואכול עמי ואאכול עמך בפעם אחרת ומותר לאכול עמו אחר כך אפי' בסעודה יותר גדולה. [ד"ע לפי' הטור] |
-| [14](../../ShulchanAruch/Books/OrachChayim/From121.lean#L846) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L119) | נושא הבדיקה — יפרוס אדם פרוסה על גבי הקערה אבל מקנח הקערה בפרוסה | לא |
-| [15](../../ShulchanAruch/Books/OrachChayim/From121.lean#L847) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L120) | נושא הבדיקה — ילקט פירורין ויניח על גבי השלחן מפני שהוא ממחה (פי' מטריד) דעתו של חבירו ולא ישוך פרוסה ויתננה לפני חבירו או לתוך הקערה לפי שאין דעת כל הבריות שוה | לא |
-| [16](../../ShulchanAruch/Books/OrachChayim/From121.lean#L848) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L121) | נושא הבדיקה — ישתה מהכוס ויתן לחבירו מפני סכנת נפשות | לא |
-| [17](../../ShulchanAruch/Books/OrachChayim/From121.lean#L849) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L122) | נושא הבדיקה — ישתה כוס ויניחנו על השלחן אלא יאחזנו בידו עד שיבא השמש ויתננו לו | ולא |
-| [18](../../ShulchanAruch/Books/OrachChayim/From121.lean#L850) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L123) | הנכנס לסעודה | לא יקח חלקו ויתננו לשמש שמא יארע דבר קלקול בסעודה אלא יקחנה ויניחנו ואח"כ יתננו לו |
-| [19](../../ShulchanAruch/Books/OrachChayim/From121.lean#L851) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L124) | אורחים הנכנסין אצל בעל הבית | אינם רשאים ליטול מלפניהם וליתן לבנו או לעבדו של בעל הבית אלא אם כן נטלו רשות מבעל הבית |
-| [20](../../ShulchanAruch/Books/OrachChayim/From121.lean#L852) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L125) | מנהג נקיי הדעת בירושלים<br>לא ידעו מי יסב | לא הסבו |
-| [21](../../ShulchanAruch/Books/OrachChayim/From121.lean#L853) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L126) | השמש שהיה משמש על שנים | הרי זה אוכל עמהם אף על פי שלא נתנו לו רשות היה משמש על שלשה אינו אוכל עמהם אא"כ נתנו לו רשות |
-| [22](../../ShulchanAruch/Books/OrachChayim/From121.lean#L854) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L127) | יין בכוס לחבר אחרי שתייה | מנקה מקום מגע הפה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L833) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L109) | שעת אכילה | אין משיחים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L834) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L110) | שניים אוכלים מקערה אחת<br>אחד הפסיק לשתות | חברו ממתין |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L835) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L111) | סועדים בקערה משותפת<br>השמש לא עירה | משאירים פאה לשמש |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L836) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L112) | בסעודה | אין להסתכל בפני האוכל או במנתו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L837) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L113) | הנכנס לבית | כל מה שיאמר לו בעל הבית יעשה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L838) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L114) | בסעודה | לא יהא קפדן |
+| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L839) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L115) | אכל פרוסה כביצה כמבואר | נקרא גרגרן |
+| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L840) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L116) | שתיית כוס רגילה כמתואר<br>שתי לגימות | דרך ארץ |
+| [9](../../ShulchanAruch/Books/OrachChayim/From121.lean#L841) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L117) | אכילת שום או בצל | לא יתחיל מראשו |
+| [10](../../ShulchanAruch/Books/OrachChayim/From121.lean#L842) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L118) | נשך בפרוסה | לא יניחנה על השולחן |
+| [11](../../ShulchanAruch/Books/OrachChayim/From121.lean#L843) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L119) | בסעודה לפני ברכת המזון | לא ישתה שתי כוסות בבת אחת |
+| [12](../../ShulchanAruch/Books/OrachChayim/From121.lean#L844) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L120) | שנים שיושבין על השלחן | הגדול פושט ידו תחלה |
+| [13](../../ShulchanAruch/Books/OrachChayim/From121.lean#L845) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L121) | הנכנס לבית | לא יאמר תנו לי לאכול עד שיאמרו הם |
+| [14](../../ShulchanAruch/Books/OrachChayim/From121.lean#L846) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L122) | פריסת פרוסה על הקערה | אין לפרוס כך |
+| [15](../../ShulchanAruch/Books/OrachChayim/From121.lean#L847) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L123) | ליקוט פירורים | לא יניחם על השולחן |
+| [16](../../ShulchanAruch/Books/OrachChayim/From121.lean#L848) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L124) | שתה מהכוס | לא יתן לחברו |
+| [17](../../ShulchanAruch/Books/OrachChayim/From121.lean#L849) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L125) | שתה מהכוס | יחזיקנה עד בוא השמש |
+| [18](../../ShulchanAruch/Books/OrachChayim/From121.lean#L850) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L126) | הנכנס לסעודה<br>טרם קיבל חלק המיועד לכך | לא יקח חלקו ויתננו לשמש |
+| [19](../../ShulchanAruch/Books/OrachChayim/From121.lean#L851) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L127) | אורחים הנכנסין אצל בעל הבית<br>לא קיבלו רשות | לא יתנו מחלקם לבן בעל הבית או לעבדו |
+| [20](../../ShulchanAruch/Books/OrachChayim/From121.lean#L852) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L128) | מנהג נקיי הדעת בירושלים<br>לא ידעו מי יסב | לא הסבו |
+| [21](../../ShulchanAruch/Books/OrachChayim/From121.lean#L853) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L129) | השמש שהיה משמש על שנים | הרי זה אוכל עמהם |
+| [22](../../ShulchanAruch/Books/OrachChayim/From121.lean#L854) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L130) | יין בכוס לחבר אחרי שתייה | מנקה מקום מגע הפה |
 
 ## סימן 171
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L866) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L132) | עושה אדם צרכיו בפת והני מילי דלא ממאיס ביה אבל מידי דממאיס ביה לא הילכך | אין מניחין עליו בשר חי ואין מעבירין עליו כוס מלא ואין סומכין בו הקערה אם היא מלאה דבר שאם יפול על הפת ימאס ואין נוטלין הידי' ביין בין חי ובין מזוג אפילו נטילה שאינ' צורך אכילה ואין זורקים הפת משום בזיון אוכלים וכשם שאין זורקין את הפת כך אין זורקי' אוכלי' הנמאסים ע"י זריקה אבל מידי דלא ממאיס כגון אגוזים ורימונים וחבושים שרי |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L867) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L133) | קופה מלאה תאנים | לא ישב עליה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L868) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L134) | נושא הבדיקה — לאכול דייסא [פי' החטה הנקלפת מבושלת] בפת במקום כף והוא שיאכל הפת אחר כך והמדקדקים אוכלים בכל פעם שמכניסים לתוך פיהם מעט מן הפת עם הדייסא: הגה והנשאר מן הפת אחר כך אוכלים אותו [ב"י] | מותר |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L869) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L135) | יין בצינורות לחתונה<br>מקבלים ביציאה | מותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L870) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L136) | הזורקים חטים לפני חתנים | צריך ליזהר שלא יזרקו אלא במקום נקי וגם יכבדו אותם משם כדי שלא ידרסו עליהם |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L866) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L135) | שימוש בפת<br>אינו ממאיס אותה | מותר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L867) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L136) | קופה מלאה תאנים | לא ישב עליה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L868) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L137) | לאכול דייסא בפת במקום כף<br>יאכל את הפת אחר כך | מותר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L869) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L138) | יין בצינורות לחתונה<br>מקבלים ביציאה | מותר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L870) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L139) | הזורקים חטים לפני חתנים | צריך ליזהר שלא יזרקו אלא במקום נקי |
 
 ## סימן 172
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L880) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L141) | שכח ברכה<br>משקים כבר בפיו<br>שיטת המחבר | בולע בלי ברכה ראשונה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L881) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L142) | שכח והכניס | אוכלין לתוך פיו בלא ברכה אם הוא דבר שאינו נמאס אם יפלטנו יפלטנו ויברך עליו ואם הוא דבר שנמאס מסלקו לצד אחר ומברך |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L880) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L144) | שכח ברכה<br>משקים כבר בפיו<br>שיטת המחבר | בולע בלי ברכה ראשונה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L881) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L145) | שכח והכניס אוכלין לתוך פיו בלא ברכה<br>אינו נמאס בפליטה | יפלוט ויברך |
 
 ## סימן 173
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L891) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L147) | מעבר מתבשיל לגבינה | מים אמצעיים חובה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L892) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L148) | בין בשר לדגים | נטילה חובה לפי הסעיף |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L893) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L149) | כל הדברים הנוהגים באחרונים נוהגים באמצעיים בין להקל בין להחמיר חוץ מהיסח הדעת שפוסל באמצעיים מפני שעדיין רוצה לאכול וידיו | צריכים שימור וחוץ מניגוב הידים שאמצעיים צריכים נגוב כראשונים הגה ויש שאמרו שאמצעיים צריכים דוקא מים מה שאין כן באחרונים כדלקמן סי' קפ"א (ב"י בשם אורחות חיים) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L891) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L150) | מעבר מתבשיל לגבינה | מים אמצעיים חובה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L892) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L151) | בין בשר לדגים | נטילה חובה לפי הסעיף |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L893) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L152) | מים אמצעיים<br>היסח הדעת | פסול |
 
 ## סימן 174
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L907) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L154) | יין שבתוך הסעודה | מברך עליו בורא פרי הגפן ואין הפת פוטרו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L908) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L155) | יין<br>משקים הנכללים בברכתו | היין פוטר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L909) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L156) | כוס אחת בלבד | שומר לאחר המזון |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L910) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L157) | אם קבע לשתות לפני המזון | אין צריך לברך על יין שבתוך המזון דיין שלפני המזון פוטרו וכן יין של קידוש פוטר יין שבתוך המזון וכן המבדיל על השלחן פוטר היין שבתוך המזון ויש אומרים שאין ברכת יין הבדלה פוטר אא"כ נטל ידיו קודם הבדלה הלכך המבדיל קודם נטילה יכוין שלא להוציא יין (וע"ל סי' רצ"ט סעיף ז') שבתוך הסעודה ובדיעבד שלא כיון כך פוטר יין שבתוך הסעודה דספק ברכות דרבנן להקל |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L911) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L158) | דעתו מתחילה לכל שתיית היין בסעודה | די בברכה אחת |
-| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L912) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L159) | נושא הבדיקה — לברך אחר יין שבסעודה דברכת המזון פוטרתו וכן פוטרת יין שלפני המזון ואפי' (לא) היה לו יין בתוך המזון (וע"ל ס"ס ער"ב) ולענין יין של הבדלה שלפני המזון (ע"ל סי' רצ"ט ס"ח) | אין |
-| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L913) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L160) | אם אין לו יין ושותה מים או שאר משקה | אין לברך עליהם דחשיבי כבאים מחמת הסעודה לפי שאין דרך לאכול בלא שתיה ואף יין לא היה צריך ברכה לפניו אלא מפני שהוא חשוב וקובע ברכה לעצמו אבל מים או שאר משקין לא חשיבי ואינם טעונים ברכה ואפי' אם היה צמא קודם סעודה כיון שלא רצה לשתות אז כדי שלא יזיקו לו המים נמצא כי שתיית המים בסבת הפת היא ופת פוטרתו. וי"א לברך על המים שבסעודה ויש מחמירין עוד לברך עליהם בכל פעם דסתמא נמלך הוא בכל פעם והרוצה להסתלק מן הספק ישב קודם נטילה במקום סעודתו ויברך על דעת לשתות בתוך סעודתו: הגה והמנהג כסברא הראשונה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L914) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L161) | על יין שבתוך המזון כל אחד ואחד | מברך לעצמו אפילו הסיבו יחד: הגה דלא יכולין לענות אמן (טור) משום דחיישינן שמא יקדים קנה לוושט: הגה וי"א דאם אמר להם סברי רבותי וישמעו ויכוונו לברכה ולא יאכלו אז ויענו אמן אחד מברך לכולם וכן נוהגין (הגהת מיימוני פ"ז מהלכות ברכות ומרדכי ס"פ כיצד מברכין וטור בשם רש"י) ויאמר סברי רבותי ר"ל סוברים אתם לצאת בברכה זו ולא יאמר ברשות רבותי וכן כל מקום שמברכין על היין משום ברכת היין שבתוך הסעודה אין אומרים ברשות אלא סברי מטעם שנתבאר: (ב"י סי' קפ"ז בשם שבולי הלקט) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L907) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L157) | יין שבתוך הסעודה | מברך עליו בורא פרי הגפן ואין הפת פוטרו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L908) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L158) | יין<br>משקים הנכללים בברכתו | היין פוטר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L909) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L159) | כוס אחת בלבד | שומר לאחר המזון |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L910) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L160) | קבע לשתות לפני המזון<br>יין לפני המזון | אין צריך לברך על יין שבתוך המזון |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L911) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L161) | דעתו מתחילה לכל שתיית היין בסעודה | די בברכה אחת |
+| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L912) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L162) | יין בסעודה | אין מברכים אחריו בנפרד |
+| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L913) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L163) | אין לו יין<br>שותה מים בתוך הסעודה<br>דעה ראשונה | אין מברך על המים |
+| [8](../../ShulchanAruch/Books/OrachChayim/From121.lean#L914) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L164) | על יין שבתוך המזון | כל אחד ואחד מברך לעצמו |
 
 ## סימן 175
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L929) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L166) | שני יינות לפניו יחד בשעת הברכה<br>לפי ההגהה | די בבורא פרי הגפן |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L930) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L167) | מברכין הטוב והמטיב על כל שינוי יין מן הסתם אפי' | אינו יודע שהשני משובח מהראשון כל שאינו יודע שהוא גרוע ממנו: (הגה ואין חילוק בין שניהם חדשים או אחד חדש וא' ישן (ב"י בשם תוס' פ' הרואה וטור ותרומת הדשן סי' ל"ד) ואפילו שתה ממנו תוך שלשים יום. י"א דאם שתה תחלה יין אדום והביאו לו יין לבן אע"פ שהוא יותר גרוע מברך הטוב והמטיב לפי שהוא בריא לגוף יותר מן האדום (מרדכי פ' ערבי פסחים) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L931) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L168) | הביאו לו יין רע ויין טוב כאחד | יברך מיד בורא פרי הגפן על הטוב ופוטר את הרע ולא יברך על הרע תחלה בורא פרי הגפן כדי לברך אחריו הטוב והמטיב כי לעולם יש לברך על העיקר ועל החביב תחלה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L932) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L169) | נושא הבדיקה — לברך הטוב והמטיב אלא אם כן יש אחר עמו דהכי משמע הטוב לו והמטיב לחבירו והוא הדין אם אשתו ובניו עמו אבל אם הוא יחידי לא | אין |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L933) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L170) | אם רבים מסובים בסעודה כל אחד | מברך לעצמו הטוב והמטיב ולא יברך אחד לכלם דחיישינן שמא יקדימו קנה לושט כשיענו אמן: הגה אבל אם היו מסובים לשתות בלא אכילה אחד מברך לכלם (וע"ל ס"ס קע"ד) |
-| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L934) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L171) | יין מאותו מין<br>חולק לכלים בתוך ארבעים יום לבציר | כשני מינים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L929) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L169) | שני יינות לפניו יחד בשעת הברכה<br>לפי ההגהה | די בבורא פרי הגפן |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L930) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L170) | שינוי יין<br>לא ידוע שהשני גרוע<br>שותף לשתייה | מברכים הטוב והמטיב לפי הרישא |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L931) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L171) | הביאו לו יין רע ויין טוב כאחד | יברך מיד בורא פרי הגפן על הטוב |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L932) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L172) | שותה לבדו | אין מברך הטוב והמטיב |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L933) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L173) | רבים מסובים בסעודה | כל אחד מברך לעצמו הטוב והמטיב |
+| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L934) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L174) | יין מאותו מין<br>חולק לכלים בתוך ארבעים יום לבציר | כשני מינים |
 
 ## סימן 176
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L944) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L176) | בירך על הפת | פטר את הפרפרת |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L944) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L179) | בירך על הפת | פטר את הפרפרת |
 
 ## סימן 177
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L954) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L181) | דברים הבאים בתוך הסעודה אם הם דברים הבאים מחמת הסעודה דהיינו דברים שדרך לקבוע סעודה עליהם ללפת בהם את הפת כגון בשר ודגים וביצים וירקות וגבינה ודייסא ומיני מלוחים אפי' אוכלם בלא פת | אין טעונין ברכה לפניהם דברכת המוציא פוטרתן ולא לאחריהם דבהמ"ז פוטרתן ואם הם דברים הבאים שלא מחמת הסעודה דהיינו שאין דרך לקבוע סעודה עליהם ללפת בהם את הפת כגון תאנים וענבים וכל מיני פירות (וע"ל סי' קס"ח סעיף ח') אם אוכל אותם בלא פת טעונין ברכה לפניהם דברכת המוציא אינה פוטרתן דלאו מעיקר סעודה הם ואינם טעונים ברכה לאחריהם דכיון שבאו בתוך הסעודה ברכת המזון פוטרתם ואם בתחלת אכילתו אכל הפירות (עם פת) ובסוף אכל עמהם פת אפילו אם בנתיים אכל מהם בלא פת אינם טעונים ברכה אף לפניהם |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L955) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L182) | ודברים הבאים לאחר סעודה קודם ברכת המזון שהיה מנהג בימות חכמי הגמרא שבסוף הסעודה היו מושכים ידיהם מן הפת ומסירים אותו וקובעים עצמם לאכול פירות ולשתות כל מה שמביאים אז לפניהם בין דברים הבאים מחמת הסעודה בין דברים הבאים שלא מחמת הסעודה טעונים ברכה בין לפניהם ובין לאחריהם דהמוציא וברכת המזון | אין פוטרתן אלא מה שנאכל תוך עיקר הסעודה ודין זה האחרון אינו מצוי בינינו לפי שאין אנו רגילין למשוך ידינו מן הפת עד ברכת המזון |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L956) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L183) | ואם קובע ליפתן סעודתו על הפירות הוו ליה הפירות כדברים הבאים מחמת הסעודה ואפי' אם אוכל מהפירות בתחלת סעודתו בלא פת | אינו מברך לא לפניהם ולא לאחריהם ויש חולקין ולכן טוב שיאכל בתחלה מהפירות עם פת ואז אפילו אם אח"כ יאכל מהם בלא פת אינם טעונים ברכה כלל: הגה ואע"פ שאינו חוזר לבסוף לאכול עמהם פת מאחר שעיקר קביעות היה עלייהו (ב"י בשם הר"י) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L957) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L184) | פירות ללפת הפת<br>בתוך הסעודה | אינם טעונים ברכה נפרדת |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L958) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L185) | אם אחר שבירך על הפת שלחו לו מבית אחרים שאינו סמוך עליהן ולא היה דעתו על הדורון אפי' מדברים שדרכן לבא ללפת את הפת | צריך לברך עליהם כדין נמלך: (ולא ראיתי נזהרים בזה ואפשר דטעמא דסתם דעת האדם על כל מה שמביאים לו בסעודה וע"ל סי' ר"ו) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L954) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L184) | דבר הבא מחמת הסעודה בתוכה | אינו טעון ברכה נפרדת |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L955) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L185) | לאחר סילוק הפת כמנהג הקדום<br>לפני ברכת המזון | טעון ברכה לפניו ולאחריו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L956) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L186) | קובע ליפתן סעודתו על הפירות | הוו ליה הפירות כדברים הבאים מחמת הסעודה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L957) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L187) | פירות ללפת הפת<br>בתוך הסעודה | אינם טעונים ברכה נפרדת |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L958) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L188) | אחר שבירך על הפת<br>דורון מאחרים שאינו סמוך עליהם<br>לא התכוון אליו<br>מחבר | צריך לברך |
 
 ## סימן 178
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L971) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L190) | היה אוכל בבית זה ופסק סעודתו והלך לבית אחר או שהיה אוכל וקראו חבירו לדבר עמו ויצא לו לפתח ביתו וחזר הואיל ושינה מקומו | צריך לברך למפרע על מה שאכל וחוזר ומברך בתחלה המוציא ואח"כ יגמור סעודתו אבל אם דבר עמו בתוך הבית אע"פ ששינה מקומו מפנה לפנה אינו צריך לברך (ועיין לקמן סי' רע"ג אם היה דעתו לאכול במקום אחר לא מיקרי שינוי מקום והוא שיהיו שני המקומות בבית א' וע"ל סי' קפ"ד) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L972) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L191) | חברים שהיו יושבים לאכול ויצאו לקראת חתן או לקראת כלה אם הניחו שם מקצתן חוזרים למקומן וגומרים סעודתן ואינם | צריכים לברך שנייה ואם לא הניחו שם אדם כשהם יוצאים צריכין ברכה למפרע וכשהם חוזרים צריכים ברכה לכתחלה וכן אם היו מסובין לשתות או לאכול פירות שכל המשנה מקומו הרי פסק אכילתו ולפיכך מברך למפרע על מה שאכל וחוזר ומברך שנית על מה שהוא צריך לאכול והמשנה מקומו מפנה לפנה בבית אחד אינו צריך לחזור ולברך אכל במזרחה של תאנה זו ובא לאכול במערבה צריך לברך : הגה ויש חולקים בכל מה שכתוב בסי' זה רק סוברין ששינוי מקום אינו אלא כהיסח הדעת ולכן אם שינה מקומו למקום אחר אין צריך לברך אלא לפני מה שרוצה לאכול אבל לא על מה שכבר אכל (תוס' ורשב"ם והרא"ש ומרדכי פרק ע"פ וטור) ודוקא שלא הניח מקצת חברים בסעודה ואכל מדברים שאין צריכים ברכה במקומן אבל אם הניח מקצת חברים או אפילו לא הניח ואכל דברים שצריכין ברכה במקומם אפי' מה שרוצה לאכול אחר כך אין צריך לברך (סמ"ק וא"ז) ולכן מי שפסק סעודתו והלך לבית אחר או שהיה אוכל וקראו חבירו לדבר עמו אפי' לפתח ביתו או למקום אחר כשחוזר לסעודה א"צ לברך כלל דהא פת צריך ברכה במקומו לכולי עלמא מיהו אם הסיח דעתו כשחוזר ודאי צריך לברך על מה שרוצה לאכול אח"כ (ב"י ורשב"א) ואין חילוק בין חזר למקום שאכל כבר ובין סיים סעודתו במקום אחר (רמב"ם פ"ד ור"ן) וכן נוהגין במדינות אלו מ"מ לכתחלה לא יעקור ממקומו בלא ברכה דחיישינן שמא ישכח מלחזור ולאכול (הר"ר מנוח ור"ן) מיהו לצורך מצוה עוברת כגון שיגיע זמן תפלה מותר (כל בו הל' פסח ועסי' קפ"ד) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L973) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L192) | לפי הנוסח — יש מי שאומר ש<br>אם היה בגן ורוצה לאכול מפירות כל אילן ואילן כיון שברך על אילן אחד | אינו צריך לברך על האחרים והוא שבשעה שבירך היה דעתו לאכול מאותם האחרים אבל מגן לגן צריך לברך אפילו אם הם סמוכים ואפי' אם כשבירך תחלה היה דעתו על הכל |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L974) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L193) | אם אכל פת במקום א' וחזר ואכל במקום אחר | אינו מברך בהמ"ז אלא במקום השני כמו שנהגו הולכי דרכים שאוכלי' דרך הילוכם ויושבים ומברכין במקום סיום אכילתם |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L975) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L194) | לפי הנוסח — י"א ש<br>שבעת המינים טעונים ברכה לאחריהם במקומם ויש | אומרים דדוקא מיני דגן: הגה ויש אומרים דוקא פת לבד: (ב"י סי' קפ"ד בשם רשב"א והגהות מיימוני פרק ד') |
-| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L976) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L195) | עמד להתפלל בתוך סעודה | אינו הפסק |
-| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L977) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L196) | שינת עראי בסעודה | אינה הפסק |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L971) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L193) | היה אוכל בבית זה<br>ופסק סעודתו<br>והלך לבית אחר<br>לשיטת המחבר | מברך למפרע ושוב על ההמשך |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L972) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L194) | חברים שהיו יושבים לאכול<br>יצאו לקראת חתן<br>השאירו מקצתם | אינם צריכים לברך שוב כשחזרו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L973) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L195) | אכילת פירות באותו גן<br>כיוון מתחילה לשאר האילנות<br>לדעה המובאת | אין מברך שוב |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L974) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L196) | אכל פת במקום א'<br>וחזר ואכל במקום אחר | מברך ברכת המזון במקום האחרון |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L975) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L197) | שבעת המינים<br>דעה ראשונה | טעונים ברכה במקומם |
+| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L976) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L198) | עמד להתפלל בתוך סעודה | אינו הפסק |
+| [7](../../ShulchanAruch/Books/OrachChayim/From121.lean#L977) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L199) | שינת עראי בסעודה | אינה הפסק |
 
 ## סימן 179
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L990) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L201) | גמר סעודתו ונטל ידיו מים אחרונים | אינו יכול לאכול ולא לשתות עד שיברך ברכת המזון ואם אמר הב לן ונברך הוי היסח הדעת ואסור לשתות אלא אם כן יברך עליו תחילה ואכילה דינה כשתיה להרא"ש אבל להר"ר יונה והר"ן אכילה שאני שאע"פ שסילק ידו מלאכול ואפילו סילקו השלחן אם רצה לחזור לאכילתו אין צריך לברך פעם אחרת שכל שלא נטל ידיו לא נסתלק לגמרי מאכילה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L991) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L202) | סמוך על שולחן אחרים<br>אמר נברך לפני בעל הבית | טרם הסיח דעתו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L992) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L203) | נטל הכוס לברך | היסח הדעת אף קודם מים אחרונים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L993) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L204) | כשאדם נכנס לבית חבירו ויש שם חבורות הרבה שאוכלים וכל אח' מושיט לו כוס | יש מי שאומר שמברך על כ"א בורא פרי הגפן כי בכל פעם הוא נמלך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L994) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L205) | הקרואים בבית בעה"ב לאכול מיני פירות ומביאין להם בזה אחר זה אינם | צריכים לברך אלא על הראשון |
-| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L995) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L206) | אכל כל מאכל ולא אכל מלח שתה כל משקה ולא שתה מים ביום ידאג מפני ריח הפה ובלילה מפני ריח הפה ומפני אסכרה (פי' חולי חונק) והאוכל מלח אחר אכילתו | לא יאכל בגודל (גודל הוא האצבע הגס. אצבע הוא קרוב לגס. אמה הארוך. קמיצה הוא הסמוך לקטן. זרת הוא הקטן) דקשה לקבור בנים ולא בזרת דקשה לעניות ולא באצבע דקשה לש"ד אלא באמה ובקמיצה (וע"ל סי' ק"ע למה אין אנו נוהגים באכילת מלח ושתיית מים) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L990) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L204) | גמר סעודתו<br>ונטל ידיו מים אחרונים | לא יאכל וישתה עד שיברך ברכת המזון |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L991) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L205) | סמוך על שולחן אחרים<br>אמר נברך לפני בעל הבית | טרם הסיח דעתו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L992) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L206) | נטל הכוס לברך | היסח הדעת אף קודם מים אחרונים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L993) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L207) | כשאדם נכנס לבית חבירו ויש שם חבורות הרבה שאוכלים<br>כל חבורה נותנת כוס<br>לדעה המובאת | מברך הגפן על כל כוס |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L994) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L208) | הקרואים בבית בעה"ב לאכול מיני פירות<br>ומביאין להם בזה אחר זה | אין מברכים מחדש על כל פרי |
+| [6](../../ShulchanAruch/Books/OrachChayim/From121.lean#L995) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L209) | אכילת מלח אחרי הסעודה לפי הסעיף | באמה ובקמיצה |
 
 ## סימן 180
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1007) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L211) | לפני ברכת המזון | לא יסיר המפה והלחם |
-| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1008) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L212) | כל מי שאינו משייר פת על שלחנו | אינו רואה סימן ברכה לעולם אבל לא יביא פת שלימה ויתננה על השלחן ואם עשה כן מחזי דלשם ע"א עביד שנאמר העורכים לגד שלחן |
-| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1009) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L213) | קודם שיטול ידיו יכבד הבית שלא ישארו שם פירורין וימאסו במים של נטילה אף על פי שמותר לאבד פרורין שאין בהם כזית שמא יהא השמש עם הארץ שמותר להשתמש בשמש עם הארץ ויניח גם פרורים שיש בהם כזית שאסור לאבדן ביד לכך יכבד תחלה ועכשיו | אין אנו נוהגים כך מפני שאין אנו מסלקין השלחן ואנו נוטלים הידים חוץ לשלחן במקום שאין שם פירורים וליכא למיחש למידי |
-| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1010) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L214) | פירורים פחות מכזית | מוזכרת הסתייגות מאיבודם אף שמותר |
-| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1011) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L215) | נושא הבדיקה — לכסות הסכין בשעת ברכת המזון ונהגו שלא לכסותו בשבת ויום טוב | נוהגים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1007) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L214) | לפני ברכת המזון | לא יסיר המפה והלחם |
+| [2](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1008) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L215) | כל מי שאינו משייר פת על שלחנו | אינו רואה סימן ברכה לעולם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1009) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L216) | לפני מים אחרונים<br>יש פירורים שיימאסו | יכבד הבית |
+| [4](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1010) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L217) | פירורים פחות מכזית | מוזכרת הסתייגות מאיבודם אף שמותר |
+| [5](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1011) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L218) | ברכת המזון ביום חול | המנהג לכסות את הסכין |
+| [5 (2)](../../ShulchanAruch/Books/OrachChayim/From121.lean#L1011) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L219) | ברכת המזון בשבת או חג | המנהג שלא לכסותו |
 
 ## סימן 181
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L11) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L220) | מים אחרונים<br>עיקר הדין | חובה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L12) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L221) | מים אחרונים | אין נוטלי' על גבי קרקע אלא בכלי מפני רוח רעה ששורה עליהם ואם אין לו כלי נוטל על גבי עצים דקים וכיוצא בהן |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L13) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L222) | נושא הבדיקה — נוטלי' בחמין שהיד נכוית בהם מפני שמפעפעין [פי' מבעבעין מל' שחין אבעבעות] את הידים ואין מעבירין את הזוהמא | אין |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L14) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L223) | נושא הבדיקה — ליטול אלא עד פרק שני של אצבעות | אין צריך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L15) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L224) | נושא הבדיקה — שישפיל ראשי אצבעותיו למטה כדי שתרד הזוהמא | צריך |
-| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L16) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L225) | אם המסובין רבים עד חמשה | מתחילין מן המברך ואם הם יותר מתחילין מן הקטן ונוטלי' דרך ישיבתן ואין מכבדין זה את זה ליטול עד שמגיעין לחמשה האחרונים וכיון שלא נשארו אלא חמשה שלא נטלו מתחילין מן המברך |
-| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L17) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L226) | מים אחרונים | אין מברכים |
-| [8](../../ShulchanAruch/Books/OrachChayim/From181.lean#L18) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L227) | לפי הנוסח — י"א ש<br>מים אחרונים אינם | צריכים נגוב ולהרמב"ם מנגב ואח"כ מברך |
-| [9](../../ShulchanAruch/Books/OrachChayim/From181.lean#L19) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L228) | מים אחרונים | נוטלים בכל מיני משקים |
-| [10](../../ShulchanAruch/Books/OrachChayim/From181.lean#L20) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L229) | אסטניס הרגיל בנטילה לאחר סעודה | נוטל לפני ברכת המזון |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L11) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L224) | מים אחרונים<br>עיקר הדין | חובה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L12) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L225) | מים אחרונים | אין נוטלי' על גבי קרקע אלא בכלי |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L13) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L226) | מים אחרונים<br>היד נכווית בהם | אין נוטלים בהם |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L14) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L227) | מים אחרונים | עד פרק שני של האצבעות |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L15) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L228) | מים אחרונים | צריך שישפיל ראשי אצבעותיו למטה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L16) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From161.lean#L229) | מים אחרונים<br>מסובים≤5 | מתחילים במברך |
+| [6 (2)](../../ShulchanAruch/Books/OrachChayim/From181.lean#L16) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From161.lean#L230) | מים אחרונים<br>מסובים≥6 | מתחילים בקטן |
+| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L17) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L231) | מים אחרונים | אין מברכים |
+| [8](../../ShulchanAruch/Books/OrachChayim/From181.lean#L18) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L232) | מים אחרונים<br>לרמב״ם | מנגב ואחר כך מברך |
+| [9](../../ShulchanAruch/Books/OrachChayim/From181.lean#L19) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L233) | מים אחרונים | נוטלים בכל מיני משקים |
+| [10](../../ShulchanAruch/Books/OrachChayim/From181.lean#L20) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L234) | אסטניס הרגיל בנטילה לאחר סעודה | נוטל לפני ברכת המזון |
 
 ## סימן 182
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L30) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L234) | לפי הנוסח — יש אומרים ש<br>ברכת המזון טעונה כוס אפילו ביחיד וצריך לחזור עליו ולא יאכל אם אין לו כוס לברך עליו אם הוא מצפה ואפשר שיהיה לו אפי' אם צריך לעבור זמן אכילה אחת ולפי זה אם שני' אוכלים יחד | צריך לקחת כל אחד כוס לברכת המזון ויש אומרי' שאינה טעונה כוס אלא בשלשה ויש אומרים שאינה טעונה כוס כלל אפילו בשלשה: הגה ומ"מ מצוה מן המובחר לברך על הכוס: [ר"ן פ' ערבי פסחים] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L31) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L235) | כוס ברכת המזון | אינו אלא של יין ולא משאר משקים אפילו קבע סעודתו עליהם ואם אין יין מצוי באותו מקום והשכר או שאר משקין הוו חמר מדינה מברכין עליהם חוץ מן המים: הגה ומה שנוהגין במדינות אלו לברך על השכר אין למחות דהא יש אומרים דאינו טעון כוס כלל ועוד דהא עיקר חמר מדינה הוא שכר וקובעין הסעודה עליו ואע"ג דיין נמצא בעיר מ"מ לא מקרי מצוי לדבר זה שהוא ביוקר ואי אפשר לקנות יין בכל סעודה לברך עליו אמנם המצוה מן המובחר לברך על יין [ד"ע] ויש מדקדקין כשמברכין ביחיד על היין שלא לאחוז הכוס בידם רק מניחין אותו על השלחן לפניהם ונכון מנהג זה על דרך הקבלה (ב"י) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L32) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L236) | נושא הבדיקה — שלא יהא פגום שאם שתה ממנו פגמו אבל אם שפך ממנו לתוך ידו או כלי אין בכך כלום ואפי' שתה מהכד או מחבית קטנה הוי פגום אבל אם שתה מחבית של עץ גדולה אין להקפיד יש מי שאומ' שאפי' מים פגומים פסולים למזוג בהם כוס של ברכ' | צריך |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L33) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L237) | אם היו כוסות המסובין פגומים | צריך לתת מכוס הברכה לתוכם ויש מי שאומר שאינו צריך [וע"ל סי' ק"ץ וסי' ער"א] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L34) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L238) | אם החזיר יין של כוס פגום לקנקן היין שבקנקן | כשר משום דקמא קמא בטיל |
-| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L35) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L239) | הוסיף מעט יין לכוס פגומה | תיקן הפגם |
-| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L36) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L240) | שעת הדחק<br>כוס פגומה | מברכים עליה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L30) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L239) | ברכת המזון<br>דעה ראשונה | טעונה כוס אפילו ביחיד |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L31) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L240) | כוס ברכת המזון<br>אין דין חמר מדינה | אינו אלא של יין |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L32) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L241) | שתו מכוס הברכה | נפגמה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L33) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L242) | היו כוסות המסובין פגומים<br>דעה ראשונה | צריך לתת מכוס הברכה לתוכם |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L34) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L243) | החזיר יין של כוס פגום לקנקן | היין שבקנקן כשר |
+| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L35) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L244) | הוסיף מעט יין לכוס פגומה | תיקן הפגם |
+| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L36) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L245) | שעת הדחק<br>כוס פגומה | מברכים עליה |
 
 ## סימן 183
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L46) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L245) | כוס נקייה בלי שיירים | אין צורך בהדחה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L47) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L246) | הגיע לברכת הארץ<br>לפי המחבר | מוזג היין |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L48) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L247) | כוס של ברכה | יחפש כוס שלמה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L49) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L248) | תחילת הברכה | נוטל הכוס בימין |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L50) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L249) | לפי הנוסח — יש מי שאומר ש | אם המברך אטר (בלע"ז מנצינ"ו) אוחז הכוס בימינו שהוא שמאל כל אדם |
-| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L51) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L250) | משנתנו לו כוס לברך | לא ישיח המברך והמסובין אין להם להשיח משהתחיל המברך לא מבעיא בשעה שהוא מברך שצריך לשמוע ולהבין מה שאומר המברך אלא אפילו בין ברכה לברכה אין להם להשיח ואם עברו ושחו בין ברכה לברכה בשעה שהמברך שותק מעט יצאו: הגה אפי' אם סח המברך עצמו אבל אם שחו בשעה שהוא מברך לא יצאו |
-| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L52) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L251) | נכון הדבר שכל אחד מהמסובין | יאמר בלחש עם המברך כל ברכה וברכה ואפי' החתימות: הגה ויקדים לסיים קצת קודם המברך כדי שיענה אמן כדלעיל סי' נ"ט. אין נותנין כוס של ברכה אלא לטוב עין [גמרא פרק אלו נאמרין] |
-| [8](../../ShulchanAruch/Books/OrachChayim/From181.lean#L53) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L252) | לענין לשאול בבהמ"ז מפני היראה או מפני הכבוד | יש מי שאומר שדינה כתפלה |
-| [9](../../ShulchanAruch/Books/OrachChayim/From181.lean#L54) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L253) | נושא הבדיקה — לישב בשעה שמברך בין אם היה הולך בביתו כשאכל או עומד או מיסב כשמגיע לברך צריך לישב כדי שיוכל לכוין יותר וגם לא יהא מיסב שהוא דרך גאוה אלא ישב באימה: הגה נ"ל דלאו דוקא המברך אלא ה"ה כל המסובין לא ישבו בקלות ראש אלא באימה מיהו אם לא עשו כן אפי' בירך מהלך בדיעבד יצא [רמב"ם פרק רביעי] | צריך |
-| [10](../../ShulchanAruch/Books/OrachChayim/From181.lean#L55) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L254) | יש אומרי' שגם ברכ' מעין שלש | צריך לאמרה מיושב |
-| [11](../../ShulchanAruch/Books/OrachChayim/From181.lean#L56) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L255) | אוכל תוך הליכה בדרך | אין צריך לשבת לברכה |
-| [12](../../ShulchanAruch/Books/OrachChayim/From181.lean#L57) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L256) | נושא הבדיקה — לברך והוא עוסק במלאכתו | אסור |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L46) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L250) | כוס נקייה בלי שיירים | אין צורך בהדחה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L47) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L251) | הגיע לברכת הארץ<br>לפי המחבר | מוזג היין |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L48) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L252) | כוס של ברכה | יחפש כוס שלמה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L49) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L253) | תחילת הברכה | נוטל הכוס בימין |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L50) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L254) | מברך איטר<br>לדעה המובאת | אוחז הכוס בשמאל כל אדם |
+| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L51) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L255) | משנתנו לו כוס לברך | לא ישיח המברך |
+| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L52) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L256) | מסוב בברכת המזון | נכון שיאמר בלחש עם המברך |
+| [8](../../ShulchanAruch/Books/OrachChayim/From181.lean#L53) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L257) | שאלת שלום בברכת המזון<br>לדעה המובאת | כדין תפילה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From181.lean#L54) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L258) | מברך ברכת המזון בבית | צריך לשבת |
+| [10](../../ShulchanAruch/Books/OrachChayim/From181.lean#L55) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L259) | ברכה מעין שלוש<br>לדעה המובאת | יאמר בישיבה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From181.lean#L56) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L260) | אוכל תוך הליכה בדרך | אין צריך לשבת לברכה |
+| [12](../../ShulchanAruch/Books/OrachChayim/From181.lean#L57) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L261) | עוסק במלאכתו | אסור לברך ברכת המזון |
 
 ## סימן 184
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L69) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L261) | אכל במקום אחד<br>טרם עקר | יברך במקומו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L70) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L262) | שינה מקום<br>יש פת נוספת<br>טרם רעב | יאכל מעט במקום השני ויברך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L71) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L263) | לפי הנוסח — י"א ש | כל שבעת המינים טעונים ברכה לאחריהם במקומם וי"א דחמשת מיני דגן דוקא [ועיין לעיל סי' קע"ח סעיף ה'] |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L72) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L264) | אכל ואינו יודע אם בירך ברכת המזון אם לאו | צריך לברך מספק מפני שהיא מן התורה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L73) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L265) | עד אימתי יכול לברך עד שיתעכל המזון שבמעיו וכמה שיעורו כל זמן שאינו רעב מחמת אותה אכילה ומשעה שהתחיל להיות רעב אע"פ שלא נתעכל עדיין לגמרי כנתעכל לגמרי דיינינן ליה וכן נמי לענין אכילת פירות ושתיית יין אם אינו רעב ולא צמא ותאב לאות' פירות | יברך אם אינו יודע לשער אם נתעכלו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L74) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L266) | אכל כזית פת | הגיע לשיעור ברכת המזון |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L69) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L266) | אכל במקום אחד<br>טרם עקר | יברך במקומו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L70) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L267) | שינה מקום<br>יש פת נוספת<br>טרם רעב | יאכל מעט במקום השני ויברך |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L71) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L268) | דגנים<br>לדעה השנייה | ברכה אחרונה במקום האכילה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L72) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L269) | אכל כדי שביעה<br>מסופק אם בירך ברכת המזון | מברך מספק |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L73) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L270) | טרם התעכל המזון<br>אינו רעב מחמת אותה אכילה | עדיין יכול לברך |
+| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L74) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L271) | אכל כזית פת | הגיע לשיעור ברכת המזון |
 
 ## סימן 185
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L87) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L271) | ברכת המזון | נאמרת בכל לשון |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L88) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L272) | נושא הבדיקה — שישמיע לאזניו מה שמוציא בשפתיו ואם לא השמיע לאזניו יצא ובלבד שיוציא בשפתיו | צריך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L89) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L273) | יש מי שאומר דבעל הבית עם בניו ואשתו | צריך לברך בקול רם כדי שיצאו בברכתו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L90) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L274) | אפי' נשתכר כל כך עד שאינו | יכול לדבר כראוי יכול לברך ברכת המזון |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L91) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L275) | בירך מול צואה | התוספות והרא״ש הסתפקו לגבי חזרה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L87) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L276) | ברכת המזון | נאמרת בכל לשון |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L88) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L277) | בירך בשפתיו<br>לא שמע באוזניו | יצא |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L89) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L278) | בעל הבית עם בניו ואשתו<br>לדעה המובאת | יברך בקול רם |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L90) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L279) | אפי' נשתכר כל כך עד שאינו יכול לדבר כראוי | יכול לברך ברכת המזון |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L91) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L280) | בירך מול צואה | התוספות והרא״ש הסתפקו לגבי חזרה |
 
 ## סימן 186
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L101) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L280) | נשים | חייבות בברכת המזון וספק הוא אם הן חייבים מדאורייתא ומוציאות את האנשים או אם אינן חייבות אלא מדרבנן ואינן מוציאות אלא למי שאין חיובו אלא מדרבנן [ועיין לקמן סי' קצ"ט בענין זימון שלהם] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L102) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L281) | קטן שהגיע לחינוך | חיוב ברכת המזון מדרבנן |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L101) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L285) | נשים | חייבות בברכת המזון |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L102) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L286) | קטן שהגיע לחינוך | חיוב ברכת המזון מדרבנן |
 
 ## סימן 187
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L114) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L286) | נושא הבדיקה — ברוך משביע לרעבים ואין לאומרו והמוסיף גורע אם אמר במקום ברכת הזן בריך רחמנא מלכא מארי דהאי פיתא יצא ויש אומרים שצריך שיחתום בריך רחמנא דזן כולה | יש אומרים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L115) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L287) | בברכת הארץ להרא"ש | לא יאמר שהנחלת לאבותינו ארץ חמדה טובה וכו' ברית ותורה שהרי אומר על בריתך שחתמת בבשרינו ועל תורתך שלמדתנו ודי בפעם אחד; והרמב"ם חולק. [הגה ודברי הרא"ש הם עיקר] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L116) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L288) | אם לא הזכיר בברכת הארץ ברית ותורה אפי' אם לא חיסר אלא אחד מהם | מחזירין אותו: הגה ונשים ועבדים לא יאמרו ברית ותורה דנשים לאו בני ברית נינהו ועבדים לאו בני תורה נינהו [כל בו] |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L117) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L289) | השמיט מלכות בית דוד בבונה ירושלים | מחזירים אותו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L114) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L291) | פתיחת ברכת הזן | אין להוסיף ברוך משביע לרעבים |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L115) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L292) | בברכת הארץ<br>להרא"ש | לא יאמר שהנחלת לאבותינו ארץ חמדה טובה וכו' ברית ותורה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L116) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L293) | השמיט ברית או תורה בברכת הארץ<br>חייב בהזכרתן | חוזר |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L117) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L294) | השמיט מלכות בית דוד בבונה ירושלים | מחזירים אותו |
 
 ## סימן 188
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L129) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L294) | אחר שחתם בונה ירושלים יענה אמן אחר ברכת עצמו מפני שהיא סיום הברכות דאורייתא דהטוב והמטיב | אינה דאורייתא |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L130) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L295) | אמן זה יאמרנו בלחש כדי שלא ירגישו שברכת הטוב והמטיב | אינה דאורייתא ויזלזלו בה: הגה ונראה דדוקא כשמברך לבד ואין עונים אמן אחר שאר ברכות אבל כשמזמנין עונין עליו כשאר אמן שעונין על ברכות הראשונות אע"ג דהמברך עונה ג"כ מ"מ אינו ניכר כ"כ הואיל ואחרים עונין ג"כ עמו וכן המנהג במדינות אלו לאומרם בקול רם אפי' המברך עצמו כשמזמנין ואולי מהאי טעמא |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L131) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From161.lean#L296) | נושא הבדיקה — להזכיר בברכה שלישית מלכות בית דוד ואין להזכיר בה שום מלכות אחר והאומר ומלכותך ומלכו' בית דוד משיחך טועה שאין להשוות מלכותא דארעא עם מלכותא דשמיא וכן אין לומר בה אבינו מלכנו: הגה וי"א דאף כשאומר יעלה ויבא לא יסיים מלך חנון ורחום אלא ידלג מלת מלך [אבודרהם] וסברא נכונה היא אבל לא ראיתי נוהגים כן | צריך |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L132) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L297) | נוסח ברכה זו פותח בה רחם ה' אלהינו או נחמנו ה' אלהינו וחותם בה בונה ירושלים או מנחם ציון בבנין ירושלים ואין לשנות הנוסחא משבת לחול דבין בשבת בין בחול | אומר נוסחא אחת: [הגה וי"א דאמרי' בונה ברחמיו ירושלים וכן נוהגין]. מרדכי סוף ברכות |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L133) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L298) | בשבת | אומר בה רצה והחליצנו ובראש חדש וי"ט וחולו של מועד אומר יעלה ויבא ואם חל אחד מהם בשבת אומר רצה והחליצנו ואח"כ יעלה ויבא ואינו מזכיר של שבת ביעלה ויבא ולא של יו"ט וחולו של מועד ור"ח ברצה והחליצנו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L134) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L299) | טעה ולא הזכיר של שבת | אומר ברוך אתה ה' אלהינו מלך העולם שנתן שבתות למנוחה לעמו ישראל באהבה לאות ולברית ברוך אתה ה' מקדש השבת ואם טעה ולא הזכיר של יו"ט אומר ברוך אתה ה' אלהינו מלך העולם אשר נתן ימים טובים לישראל לששון ולשמחה את יום חג פלוני הזה ברוך אתה ה' מקדש ישראל והזמנים. ואם חל יום טוב בשבת אומר שנתן שבתות למנוחה לעמו ישראל באהבה לאות ולברית וימים טובים לששון ולשמחה את יום חג פלוני הזה ברוך אתה ה' מקדש השבת וישראל והזמנים. וכל ברכות הללו בשם ומלכות והא דסגי בהך ברכה דוקא כשנזכר קודם שהתחיל הטוב והמטיב אבל אם לא נזכר עד שהתחיל הטוב והמטיב צריך לחזור לראש ברכת המזון |
-| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L135) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L300) | אם טעה ולא הזכיר בה של ר"ח בין ביום בין בלילה | אומר ברוך שנתן ראשי חדשים לעמו ישראל לזכרון ואינו חותם בה והוא שנזכר קודם שהתחיל הטוב והמטיב. אבל אם לא נזכר עד שהתחיל הטוב והמטיב אינו חוזר מפני שאינו חייב לאכול פת כדי שיתחייב לברך ברכת המזון וחול המועד דינו כר"ח: הגה ואפשר דמ"מ יש לאמרו בתוך שאר הרחמן כמו שנתבאר לעיל ססי' קפ"ז גבי על הנסי' ואולי יש לחלק כי ביעלה ויבא יש בו הזכרת שמות ואין לאמרו לבטל' כן נ"ל וכן נוהגין. אם חל ראש חדש בשבת והזכיר של שבת ולא הזכיר של ראש חדש ולא נזכר עד שהתחיל הטוב והמטיב אינו חוזר ואם שכח (גם) של שבת ונזכר קודם שהתחיל הטוב והמטיב כולל ראש חודש עם שבת ואומר שנתן שבתות למנוחה וראשי חדשים לזכרון ואם פתח בהטוב והמטיב חוזר לראש ברכת המזון ומזכיר של שבת ושל ראש חודש ויש מי שאומר שאם שכח של שבת וראש חדש ונזכר קודם שהתחיל הטוב והמטיב אומר שנתן שבתות למנוחה וראשי חדשים לזכרון וחותם בשל שבת ואינו חותם בשל ראש חדש |
-| [8](../../ShulchanAruch/Books/OrachChayim/From181.lean#L136) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L301) | סעודה שלישית בשבת<br>שכח הזכרה | דינה כראש חודש |
-| [9](../../ShulchanAruch/Books/OrachChayim/From181.lean#L137) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L302) | ג' שאכלו בשבתות וי"ט ושכחו להזכיר מעין המאורע והם צריכין לחזור לראש בהמ"ז | יברך כל אחד בפני עצמו כי מידי זימון כבר יצאו |
-| [10](../../ShulchanAruch/Books/OrachChayim/From181.lean#L138) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L303) | התחיל בשבת וסיים לאחריה | מזכיר שבת |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L129) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L299) | אחר שחתם בונה ירושלים | יענה אמן אחר ברכת עצמו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L130) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L300) | אמן שאחרי בונה ירושלים<br>מחבר | יאמר בלחש |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L131) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L301) | ברכה שלישית | יזכיר מלכות בית דוד |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L132) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L302) | פתיחת ברכה שלישית | רחם או נחמנו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L133) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L303) | בשבת | אומר בה רצה והחליצנו |
+| [5 (2)](../../ShulchanAruch/Books/OrachChayim/From181.lean#L133) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L304) | ראש חודש | אומר יעלה ויבוא |
+| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L134) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L305) | טעה ולא הזכיר של שבת<br>טרם התחיל הטוב והמטיב | מברך שנתן שבתות |
+| [6 (2)](../../ShulchanAruch/Books/OrachChayim/From181.lean#L134) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L306) | טעה ולא הזכיר של שבת<br>התחיל הטוב והמטיב<br>סעודה המחייבת חזרה | חוזר לראש |
+| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L135) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L307) | שכח ראש חודש<br>טרם התחיל הטוב והמטיב | אומר ברוך שנתן ראשי חודשים |
+| [8](../../ShulchanAruch/Books/OrachChayim/From181.lean#L136) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L308) | סעודה שלישית בשבת<br>שכח הזכרה | דינה כראש חודש |
+| [9](../../ShulchanAruch/Books/OrachChayim/From181.lean#L137) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L309) | ג' שאכלו בשבתות וי"ט ושכחו להזכיר מעין המאורע<br>והם צריכין לחזור לראש | כל אחד מברך לעצמו |
+| [10](../../ShulchanAruch/Books/OrachChayim/From181.lean#L138) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L310) | התחיל בשבת וסיים לאחריה | מזכיר שבת |
 
 ## סימן 189
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L148) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L308) | ברכה רביעית | לא יאמר תתברך ולא יאמר בה החי כי אם בבית האבל ואומר בה ג' מלכיות בא"י אלהינו מלך העולם האל אבינו מלכנו כו' המלך הטוב וג' הטבות הוא הטיב לנו הוא מטיב לנו והוא ייטיב לנו. ושלשה גמולות הוא גמלנו הוא גומלנו הוא יגמלנו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L149) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L309) | בית האבל | נוסח ברכה מיוחד |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L148) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L315) | ברכה רביעית | לא יאמר תתברך |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L149) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L316) | בית האבל | נוסח ברכה מיוחד |
 
 ## סימן 190
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L161) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L314) | אחר שסיים ברכת המזון | מברך בורא פרי הגפן ויטעום המברך [ואם הפסיק בין הברכ' לטעימה ע"ל סי' רע"א סעיף ט"ו] ואח"כ יטעמו האחרי' אם כול' זקוקי' לכוס אחד ונותן המברך מכוסו לכוס ריקן שבידם לא יטעמו עד שיטעום הוא אבל אם אינם זקוקים לכוסו יכולים לטעום קודם שיטעום הוא. אין צריך המברך לשפוך מכוסו לכוס המסובין אלא אם הכוס המסובין פגום (ועיין לעיל סימן קפ"ב וס"ס רע"א) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L162) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L315) | שתה כשיעור מכוס ברכת המזון | מברך מעין שלוש |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L163) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L316) | שיעור שתיית יין להתחייב בברכ' אחרונה יש ספק אם די בכזית או ברביעית לכך יזהר לשתות או פחות מכזית או רביעית כדי להסתלק מן הספק והכא אי אפשר לשתות פחות מכזית דכל דבר שצריך כוס | צריך לשתות ממנו כמלא לוגמיו שהוא רוב רביעית הלכך ישתה רביעית שלם |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L164) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L317) | אם המברך | אינו רוצה לטעום יטעום א' מהמסובין כשיעו' ואין שתיית שנים מצטרפת ומ"מ מצוה מן המובחר שיטעמו כלם [ועיין לקמן סי' רע"א סעיף י"ד] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L165) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L318) | כשמסובין בסעודה גדולה ואין יודעים עד היכן יגיע כוס של ברכת המזון כל אחד מהמסופקים אם יגיע לו | צריך לברך בורא פרי הגפן [וע' לעיל סי' קע"ד סעיף ה' בהגה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L161) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L321) | אחר שסיים ברכת המזון<br>כוס יין | מברך בורא פרי הגפן ויטעום המברך |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L162) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L322) | שתה כשיעור מכוס ברכת המזון | מברך מעין שלוש |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L163) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L323) | שיעור יין לברכה אחרונה | ספק בין כזית לרביעית |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L164) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L324) | המברך אינו רוצה לטעום | יטעום א' מהמסובין כשיעו' |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L165) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L325) | כשמסובין בסעודה גדולה<br>ואין יודעים עד היכן יגיע כוס של ברכת המזון | המסופק אם תגיע אליו הכוס מברך הגפן |
 
 ## סימן 191
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L180) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L323) | פועלים בדין המקורי<br>הקפדת בעל הבית | מקצרים בברכה בתנאי הסעיף |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L181) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L324) | פועלים במנהג המתואר | מברכים ארבע ברכות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L182) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L325) | מברך ברכת המזון | אסור לעשות מלאכה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L180) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L330) | פועלים בדין המקורי<br>הקפדת בעל הבית | מקצרים בברכה בתנאי הסעיף |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L181) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L331) | פועלים במנהג המתואר | מברכים ארבע ברכות |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L182) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L332) | מברך ברכת המזון | אסור לעשות מלאכה |
 
 ## סימן 192
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L194) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L330) | היו מסובין ג' | חייבים בזימון שאומר אחד מהם נברך שאכלנו משלו והם עונים ואומרי' ברוך שאכלנו משלו ובטובו חיינו והוא חוזר ואומר ברוך שאכלנו משלו ובטובו חיינו בא"י אמ"ה הזן את העולם וכו' ואם הם ד' יכול לומר ברכו שאכלנו משלו אבל יות' טוב לומר נברך שלא להוציא עצמו מן הכלל ואם הם עשרה צריך להזכי' את ה' שאומ' נברך אלהינו וכו' והם עונים ואומרים ברוך אלהינו וכו' ואין לומר נברך לאלהינו בלמ"ד ובין שיהיו עשרה או מאה או אלף או רבוא כך הם מברכים וכל המשנה מזה הנוסח כגון שאומ' נברך על המזון שאכלנו או שאומ' למי שאכלנו משלו או שאומר במקום ובטובו מטובו או במקו' חיינו אומ' חיים הרי זה בור וכשהם עשרה כיון שמזכירים את השם יכול לומ' נברך אלהינו על המזון שאכלנו משלו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L195) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L331) | זימון בעשרה<br>כולם כבר ענו<br>השמיטו אלהינו | אין חוזרים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L194) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From161.lean#L337) | מסובים החייבים שאכלו יחד=3 | חייבים בזימון |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L195) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L338) | זימון בעשרה<br>כולם כבר ענו<br>השמיטו אלהינו | אין חוזרים |
 
 ## סימן 193
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L205) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L336) | שנים שאכלו אע"פ שבברכת המוציא פוטר א' את חבירו | מצוה לחלק שיברך כל אחד ברכ' המזון לעצמו בד"א כשהיו שניה' יודעים לברך ברכת המזון אבל אם אחד יודע והשני אינו יודע מברך היודע ויוצא השני אם מבין לשון הקודש אלא שאינו יודע לברך וצריך לכוון מלה במלה לכל מה שיאמר: הגה וצריך המברך שיכוין להוציאו [מרדכי ר"פ שלשה שאכלו וב"י בשם סמ"ג]: אבל אם אינו מבין אינו יוצא בשמיעה אבל שלשה שאכלו אינ' רשאים ליחלק ושנים שאכלו מצוה שיחזרו אחר שלישי שיצטרף עמהם לזימון וכן ארבעה או חמשה אסו' להם ליחלק שכלם נתחייבו בזימון ששה נחלקים כיון שישאר זימון לכל חבורה עד עשר' ואז אין נחלקים עד שיהיו עשרי' כיון שנתחייבו בהזכרת השם: הגה דאז יכולי' לחלוק אם ירצו ונ"ל דה"ה בששה אין מחויבים לחלק רק אם ירצו נחלקים ומצוה לחזור אחר עשרה ומיהו אם היו רבים מסובים יחד ואינם יכולי' לשמוע ברכת זימון מפי המברך ואינם רשאים ליחלק לחבורות של עשרה עשרה מפני שיצטרכו לברך בקול רם וישמע בעל הבית ויקפיד עליהם יכולים ליחלק לחבורות של ג' ג' ולברך בנחת כדי שלא ישמע בעל הבית וזה טוב להם ממה שלא יצאו ידי חובת ברכת זימון שהרי אינם יכולים לשמוע מפי המברך |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L206) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L337) | אפי' לא הוקבעו מתחלה כולם לאכול יחד אלא שהשנים קבעו ואחר כך בא השלישי וקבע עמהם או שאחד קבע תחלה ואח' כך קבעו השנים עמו | אינם רשאי' ליחלק כיון שהם קבועים יחד בגמר האכילה ומכל מקו' אם יאכל עמהם בלא קבע רשאים ליחלק אלא א"כ הוא שמש: הגה ומ"מ אפי' כ"מ שרשאין ליחלק עדיף טפי לזימון משום דברוב עם הדרת מלך (ב"י) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L207) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L338) | אם היו רוכבים ואמרו נאכל אע"פ שכל אחד אוכל מככרו ולא ירדו מהבהמות | מצטרפין כיון שעמדו במקום אחד אבל אם היו הולכים ואוכלי' לא ואם היו אוכלים בשדה מפוזרי' ומפורדי' אע"פ שאוכלי' כלם בשעה אחת ומככר א' כיון שלא קבעו מקום לאכול אינם מצטרפין: הגה המנהג שלא לזמן בבית עכו"ם ונראה לי הטעם משום דלא יוכלו לקבוע עצמן בבית עכו"ם משום יראת העכו"ם הוי כאלו אכלו בלא קבע ועוד דיש לחוש לסכנה אם ישנו בנוסח הברכ' ולא יאמרו הרחמן יברך ב"ה הזה ולכן מתחלה לא קבעו עצמן רק לברך כל א' לבדו ולכן אין לשנות המנהג אף אם לא היו טעמים אלו מספיקים מ"מ מאחר דכבר נהגו כך הוי כאלו לא קבעו עצמן ביחד |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L208) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L339) | שלושה קבעו סעודה<br>בירכו המוציא | אין רשאים להתחלק |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L209) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L340) | שלשה שבאים משלש חבורות של שלש שלש בני אדם ונתחברו אלו השלשה אם זימנו עליהם במקומם כגון שהפסיקו כל א' לשנים עד שאמרו הזן שוב | אינם יכולים לזמן אפי' אכלו אח"כ יחד וגמרו סעודתן ואם לא זמנו עליהם במקומם חייבים לזמן ואינם רשאים ליחלק ואפי' לא אכלו אלו השלשה ביחד משנתחברו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L210) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L341) | פרשו משלוש חבורות של ארבעה<br>הנותרים זימנו | פרח זימונם |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L205) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L343) | שניים שאכלו<br>שניהם יודעים לברך | מצווה שיברך כל אחד לעצמו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L206) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L344) | שניים קבעו<br>הצטרף שלישי באכילה | מצטרפים לזימון |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L207) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L345) | היו רוכבים<br>ואמרו נאכל<br>לפי הרישא | מצטרפים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L208) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L346) | שלושה קבעו סעודה<br>בירכו המוציא | אין רשאים להתחלק |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L209) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L347) | שלשה שבאים משלש חבורות של שלש שלש בני אדם<br>ונתחברו אלו השלשה<br>כבר זימנו עליהם במקומם | אינם מזמנים שוב |
+| [5 (2)](../../ShulchanAruch/Books/OrachChayim/From181.lean#L209) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L348) | שלשה שבאים משלש חבורות של שלש שלש בני אדם<br>ונתחברו אלו השלשה<br>טרם זימנו עליהם | חייבים לזמן |
+| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L210) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L349) | פרשו משלוש חבורות של ארבעה<br>הנותרים זימנו | פרח זימונם |
 
 ## סימן 194
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L220) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L346) | שלושה אכלו יחד<br>כולם בירכו בנפרד בשכחה | אין זימון למפרע |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L221) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L347) | שלשה שאכלו ויצא אחד מהם לשוק קוראי' אותו ומודיעים לו שרוצים לזמן כדי שיכוין ויצטרף עמהם ויענה עמהם ברכת זמון ויוצאי' ידי חובתן אף על פי שאינו בא ויושב עמהם והני מילי בשלשה אבל בעשרה כיון שצריכין להזכיר את השם | אינם מצטרפים עד שיבא וישב עמהם [ועיין לקמן סי' ר' עד היכן ברכת הזימון] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L222) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L348) | שלשה שאכלו כאחד ואין א' מהם יודע כל ברכת המזון אלא אחד יודע ברכה ראשונה ואחד השנייה ואחד השלישית | חייבים בזימון וכל אחד יברך הברכה שיודע ואף על פי שאין בהם מי שיודע ברכה רביעית אין בכך כלום אבל לחצאין אין לברך אם האחד אינו יודע כי אם חצי הברכ' שאין ברכ' אחת מתחלק' לשתי' |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L220) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L354) | שלושה אכלו יחד<br>כולם בירכו בנפרד בשכחה | אין זימון למפרע |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L221) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L355) | שלשה שאכלו ויצא<br>אחד מהם לשוק | קוראים לו שיוכל להצטרף בכוונה לזימון |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L222) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L356) | שלשה שאכלו כאחד<br>כל אחד יודע ברכה שלמה אחרת משלוש הראשונות | מזמנים וכל אחד מברך מה שיודע |
 
 ## סימן 195
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L234) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L353) | שתי חבורות באותו בית<br>דעתן להצטרף<br>מקצתן רואים אלו את אלו | מצטרפות |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L235) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L354) | מקצתם בחוץ<br>המברך על המפתן | מצרפם |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L236) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L355) | כל היכא שמצטרפות שתי חבורות | צריך שישמעו שתיהן דברי המברך ברכת זימון בביאור: הגה ובשאר ברכת המזון יברך כל א' לעצמו אבל אם ירצו שהמזמן יוציא כולם צריכים שישמעו כל ברכת המזון דבלא זה לא יצאו כלל (ד"ע) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L234) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L361) | שתי חבורות באותו בית<br>דעתן להצטרף<br>מקצתן רואים אלו את אלו | מצטרפות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L235) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L362) | מקצתם בחוץ<br>המברך על המפתן | מצרפם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L236) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L363) | כל היכא שמצטרפות שתי חבורות | צריך שישמעו שתיהן דברי המברך ברכת זימון בביאור |
 
 ## סימן 196
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L246) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L360) | אכל דבר איסור אף על פי שאינו אלא מדרבנן | אין מזמנין עליו ואין מברכין עליו לא בתחלה ולא בסוף |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L247) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L361) | אכל איסור במקום סכנה | מברך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L248) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L362) | שלשה שאכלו כאחד וא' נזהר בפת עכו"ם וא' | אינו נזהר או אחד מהן כהן ואוכל חלות אע"פ שאותו שנזהר אינו יכול לאכול עם אותו שאינו נזהר ולא ישראל עם הכהן כיון שאותו שאינו נזהר יכול לאכול עם הנזהר וכהן עם הישראל מצטרפין אבל אם היו כהנים וזר אוכלים כאחד והכהנים אוכלים חלה ונזהרים מפת של עכו"ם והזר אוכל פת של עכו"ם אינם מצטרפין וה"ה לשלשה שמודרים זה מזה שאינם מצטרפין לזימון: הגה ודוקא כשכל אחד אוכל מככרו אבל אם אוכלים מככר בעל הבית מצטרפין דהא אוכלים מככר אחד (א"ז) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L249) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L363) | אכל פחות מכזית | אינו מצטרף לזימון |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L246) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L368) | אכל דבר איסור<br>אכילה אסורה שלא במקום סכנה | אין מזמנים עליו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L247) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L369) | אכל איסור במקום סכנה | מברך |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L248) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L370) | שלשה שאכלו כאחד<br>אחד נזהר בפת עכו״ם והשני יכול לאכול עמו | מצטרפים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L249) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L371) | אכל פחות מכזית | אינו מצטרף לזימון |
 
 ## סימן 197
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L261) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L368) | הגיע שלישי אחרי הב לן ונברך | אינו מצטרף |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L262) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L369) | תשעה שאכלו דגן וא' אכל כזית ירק | מצטרפין להזכיר השם ואפי' לא טיבל עמהם אלא בציר או לא שתה עמהם אלא כוס אחד שיש בו רביעית מכל משקה חוץ מן המים מצטרף עמהם והוא שיהיה המברך אחד מאוכלי הפת ואפילו שבעה אכלו דגן ושלשה ירק מצטרפין אבל ו' לא דרובא דמינכר בעינן |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L263) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L370) | המצטרף | צריך לברך ברכה אחרונה על מה שאכל ואינו נפטר בברכת המזון של אלו במה דברים אמורים דסגי בכל מאכל להצטרף לעשרה אבל לשלשה אינו מצטרף עד שיאכל כזית פת וי"א דבכזית דגן מהני אפי' אינו פת ויש אומרים דבירק ובכל מאכל מהני הילכך שנים שאכלו ובא שלישי אם יכולים להזקיקו שיאכל כזית פת מוטב ואם אינו רוצה לא יתנו לו לשתות ולא מאכל אחר; ואם אירע שנתנו לו לשתות או מאכל אחר יזמנו עמו אע"פ שאינו רוצה לאכול פת |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L264) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L371) | כולם יודעים לברך<br>רק חלק שבעו | מצווה שיברך מי ששבע |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L261) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L376) | הגיע שלישי אחרי הב לן ונברך | אינו מצטרף |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L262) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L377) | תשעה שאכלו דגן<br>וא' אכל כזית ירק | מצטרפין להזכיר השם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L263) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L378) | המצטרף | צריך לברך ברכה אחרונה על מה שאכל |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L264) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L379) | כולם יודעים לברך<br>רק חלק שבעו | מצווה שיברך מי ששבע |
 
 ## סימן 198
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L276) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L376) | לא אכל<br>נכנס כשהאחרים עונים ברוך שאכלנו | עונה אמן |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L276) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L384) | לא אכל<br>נכנס כשהאחרים עונים ברוך שאכלנו | עונה אמן |
 
 ## סימן 199
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L286) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L381) | השמש שאכל כזית | מזמנין עליו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L287) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L382) | כותי בזמן הזה | הרי הוא כעובד עבודת אלילים ואין מזמנין עליו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L288) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L383) | עם הארץ גמור | מזמנין עליו בזמן הזה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L289) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L384) | עכו"ם | אין מזמנין עליו ואפי' גר שמל ולא טבל אין מזמנין עליו אבל גר גמור מזמנין עליו ויכול לברך בהמ"ז ולומר על שהנחלת לאבותינו |
-| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L290) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L385) | אונן בחול שהוא פטור מלברך | אין מזמנין עליו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L291) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L386) | נשים ועבדים וקטנים | אין מזמנין עליהם אבל מזמנין לעצמן ולא תהא חבורה של נשים ועבדים וקטנים מזמנין יחד משום פריצותא דעבדים אלא נשים לעצמן ועבדים לעצמן ובלבד שלא יזמנו בשם |
-| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L292) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L387) | נשים מזמנות לעצמן רשות אבל כשאוכלות עם האנשי' | חייבות ויוצאות בזימון שלנו: הגה אע"פ שאינן מבינות (הרא"ש ומרדכי ריש פרק שלשה שאכלו בשם רש"י) |
-| [8](../../ShulchanAruch/Books/OrachChayim/From181.lean#L293) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L388) | אנדרוגינוס | מזמן למינו |
-| [9](../../ShulchanAruch/Books/OrachChayim/From181.lean#L294) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L389) | טומטום | אינו מזמן לפי הסעיף |
-| [10](../../ShulchanAruch/Books/OrachChayim/From181.lean#L295) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L390) | קטן שהגיע לעונת הפעוטות ויודע למי | מברכין מזמנין עליו ומצטרף בין לשלשה בין לעשרה: הגה וי"א דאין מצרפין אותו כלל עד שיהא בן שלש עשרה שנה דאז מחזקינן ליה כגדול שהביא שתי שערות (הרא"ש ומרדכי פרק שלשה שאכלו וטור) וכן נוהגין ואין לשנות. וחרש ושוטה אם מכוונים ומבינים מצטרפין לזימון אע"פ שאין החרש שומע הברכה (מהרי"ל) |
-| [11](../../ShulchanAruch/Books/OrachChayim/From181.lean#L296) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L391) | מי שנדוהו על עבירה | אין מזמנין עליו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L286) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L389) | השמש שאכל כזית | מזמנין עליו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L287) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L390) | כותי בזמן הסעיף | אין מזמנים עליו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From181.lean#L288) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L391) | עם הארץ גמור | מזמנין עליו בזמן הזה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From181.lean#L289) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L392) | עכו"ם | אין מזמנין עליו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From181.lean#L290) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L393) | אונן בחול שהוא פטור מלברך | אין מזמנין עליו |
+| [6](../../ShulchanAruch/Books/OrachChayim/From181.lean#L291) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L394) | נשים כחבורה נפרדת | מזמנות לעצמן |
+| [7](../../ShulchanAruch/Books/OrachChayim/From181.lean#L292) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L395) | נשים | מזמנות לעצמן רשות |
+| [7 (2)](../../ShulchanAruch/Books/OrachChayim/From181.lean#L292) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L396) | נשים שאכלו עם האנשים | יוצאות בזימון שלהם |
+| [8](../../ShulchanAruch/Books/OrachChayim/From181.lean#L293) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L397) | אנדרוגינוס | מזמן למינו |
+| [9](../../ShulchanAruch/Books/OrachChayim/From181.lean#L294) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L398) | טומטום | אינו מזמן לפי הסעיף |
+| [10](../../ShulchanAruch/Books/OrachChayim/From181.lean#L295) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L399) | קטן שהגיע לעונת הפעוטות<br>ויודע למי מברכין<br>מחבר | מזמנין עליו ומצטרף בין לשלשה בין לעשרה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From181.lean#L296) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L400) | מי שנדוהו על עבירה | אין מזמנין עליו |
 
 ## סימן 200
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L306) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From161.lean#L396) | שלשה שאכלו כאחד אחד | מפסיק על כרחו לב' ועונה עמהם ברכת זימון ואפילו לא רצה להפסיק מזמנין עליו בין עונה בין אינו עונה כל שהוא עומד שם אבל שנים אין חייבים להפסיק לאחד הלכך אין חיוב זימון חל עד שיתרצו להפסיק לאחד ולברך ואם לא רצו להפסיק וזימן הוא עליהם לא עשה כלום ואם לא רצו להפסיק אף הוא אינו רשאי לברך ולצאת לשוק עד שיגמרו השנים ויזמן עליהם שהרי כבר נתחייב הוא בזימון והיאך יברך בלא זימון |
-| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L307) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L397) | מפסיק לזימון<br>שיטת המחבר | די עד ברוך שאכלנו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From181.lean#L306) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L405) | שלשה שאכלו כאחד | אחד מפסיק על כרחו לב' ועונה עמהם ברכת זימון |
+| [2](../../ShulchanAruch/Books/OrachChayim/From181.lean#L307) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From161.lean#L406) | מפסיק לזימון<br>שיטת המחבר | די עד ברוך שאכלנו |

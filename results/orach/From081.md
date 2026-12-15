@@ -2,392 +2,393 @@
 
 [חזרה למפתח](README.md) · [מקרא והרצה](../../README.md)
 
-הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. טיוטות הן הצעות פענוח בלבד.
+הקישור בסעיף פותח את הטקסט המקורי. הקישור בסוג פותח את הרשומה ב־Lean. תנאים באותה שורה מצטברים. כל חלופה נבדקת בנפרד.
 
 ## סימן 81
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L336) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L9) | קטן הגיע לשיעור אכילת דגן שבסעיף | מרחיקים מצואתו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L337) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L10) | היה קורא וראה צואה כנגדו | ילך כדי שיזרקנה מאחריו ארבע אמות ואם אי אפש' כגון שיש לפניו נהר או דבר אחר המעכב ילך כדי שיניחנ' לצדדין ד' אמות ואינו צריך לחזו' אלא למקום שפסק ולה"ר יונה אם היה במקום שהיה לו לתת אל לבו שיש שם צואה צריך לחזור לראש: [וע"ל סי' ע"ו סעיף ח'] |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L337) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L10) | היה קורא<br>וראה צואה כנגדו | ילך כדי שיזרקנה מאחריו ארבע אמות |
 
 ## סימן 82
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L349) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L15) | צואה יבישה כ"כ שאם יזרקנה תתפרך | הרי היא כעפר ומותר לקרות כנגדה והוא שלא יהא בה ריח רע: הגה וי"א דלא הוי כעפר רק אם נפרכת על ידי גלילה בלא זריקה וכן עיקר (רש"י והרא"ש פרק מי שמתו וטור) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L349) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L15) | צואה יבישה כ"כ שאם יזרקנה תתפרך<br>אין ריח רע<br>מחבר | מותר לקרוא כנגדה |
 | [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L350) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L16) | מי רגליים נבלעו בקרקע<br>עדיין מרטיבים את היד | אסור לקרוא כנגדם |
 
 ## סימן 83
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L360) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L21) | נושא הבדיקה — לקרות כנגד בית הכסא ישן אפי' פינו ממנו הצואה ויראה לי דהיינו כשאין לו מחיצות אבל אם יש לו מחיצות אף ע"פ שיש בו צואה קורא כנגדו בסמוך ואינו חושש אם אין מגיע לו ריח רע | אסו' |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L360) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L21) | בית כסא ישן ללא מחיצות | אסור לקרוא כנגדו גם אחרי פינוי |
 | [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L361) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L22) | מקום הוקצה לבית הכיסא<br>טרם שימש | מותר לקרוא כנגדו ולא בתוכו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L362) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L23) | אמר בית זה יהא לבית הכסא ואמר על בית אחר וגם זה | דינם שוה. ואם אמר על השני ובית זה ולא אמר וגם זה הרי השני ספק אם הזמינו לכך אם לאו לפיכך אין קורין בו לכתחלה ואם קרא בו יצא |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L363) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L24) | בית הכסא שהוא בחפירה ופיו ברחוק ד' אמות מן הגומא והוא עשוי במדרון בענין שהרעי מתגלגל ונופל מיד למרחוק וכן המי רגלי' יורדין מיד לגומא כסתום דמי ומות' לקרות בו אם אין בו ריח רע וגם | אין משתינין בו חוץ לגומא: הגה אבל אם משתינין בהם לפעמי' אסור להרהר בהם בד"ת כ"ש לקרות ק"ש [הגהות מיימוני] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L364) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L25) | בני אדם שיש להם ספסל נקוב ונפנין עליו | מותר לקרות ק"ש כנגדו כיון שאין הצואה על הנקב וגם אין הגרף תחת הנקב ועוד שהנקב מכוסה תמיד בדף: [וכל מי שקורא במקום שאין קוראין חוזר וקורא. מיימוני פ"ג] |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L362) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L23) | ייעד בית לבית כסא<br>אמר על אחר וגם זה | דין שניהם שווה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L363) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L24) | בית הכסא שהוא בחפירה ופיו ברחוק ד' אמות מן הגומא<br>מדרון המנקז מיד<br>אין ריח<br>אין משתינים מחוץ לגומא | מותר לקרוא בו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L364) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L25) | ספסל נקוב<br>הנקב נקי ומכוסה<br>אין גרף תחתיו | מותר לקרוא כנגדו |
 
 ## סימן 84
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L374) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L30) | מרחץ חדש<br>טרם רחצו בו | מותר לקרוא בו |
 
 ## סימן 85
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L384) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L35) | נושא הבדיקה — ילך אדם במבואות המטונפות ויניח ידו על פיו ויקרא קריאת שמע ואפילו אם היה קורא ובא צריך להפסיק כשיגיע למבוי המטונף וכשיוצא משם אפי' שהה כדי לגמו' את כולה אינו צריך לחזו' אלא למקום שפסק הגה וי"א שחוזר לראש וכן עיקר [וע"ל סי' ס"ה] | לא |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L384) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L35) | מבוא מטונף<br>מכסה פיו ביד | עדיין אסור לקרוא שמע |
 | [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L385) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L36) | בבית הכיסא | אסור אפילו להרהר בדברי תורה |
 
 ## סימן 86
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L397) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L41) | מים סרוחים | מרחיקים כמו מצואה |
 
 ## סימן 87
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L407) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L46) | גרף של רעי ועביט של מי רגלים של חרס או של עץ | צריך להרחיק מהם כמו מצואה אפי' הטיל בהם מים אבל אם הן של מתכת או של זכוכית או של חרס מצופה מותר אם הם רחוצים יפה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L407) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L46) | גרף של רעי ועביט של מי רגלים של חרס או של עץ | צריך להרחיק |
 | [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L408) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L47) | גרף חרס הפוך על פיו | הלכה כאוסרים לקרוא כנגדו |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L409) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L48) | נושא הבדיקה — לקרות ק"ש בבית שיש בו צואה ומי רגלים או גרף ועביט כיון שהרחיק מהם כשיעור שנתבא' בסי' ע"ט וכן אם כפה עליהם כלי אע"פ שהם עמו בבית הרי אלו כקבורים ומות' לקרות כנגדן | מותר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L409) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L48) | צואה בבית<br>הרחיק כשיעור<br>אין ריח | מותר לקרוא בו |
 
 ## סימן 88
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L419) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L53) | בעל קרי<br>לאחר ביטול התקנה | מותר לקרוא שמע בלא טבילה |
 
 ## סימן 89
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
 | [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L429) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L58) | תפילת שחרית לכתחילה | מתחיל בהנץ |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L430) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L59) | כיון שהגיע זמן תפלה | אסור לאדם להקדים לפתח חבירו ליתן לו שלום משום דשמו של הקב"ה שלום אבל מותר לומר לו צפרא דמרי טב ואפי' זה אינו מותר אלא כשהוצרך ללכת לראות איזה עסק אבל אם אינו הולך אלא להקביל פניו קודם תפלה אפי' זה הלשון אסור וכן אסור לכרוע לו כשמשכים לפתחו וי"א דכריעה אסורה אפי' בלא משכים לפתחו ואם התחיל לברך הברכות (אחר כך) אין לחוש כל כך ואם אינו משכים לפתחו אלא שפגע בו בדרך מותר ליתן לו שלום וי"א שאפי' במוצא חבירו בשוק לא יאמר לו אלא צפרא דמרי טב כדי שיתן לב שהוא אסור להתעכב בדברים אחרים כלל עד שיתפלל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L431) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L60) | נושא הבדיקה — לו להתעסק בצרכיו או לילך לדרך עד שיתפלל תפלת י"ח (ויש מקילין לאחר שאמרו מקצת ברכות קודם שאמרו ברוך שאמר וטוב להחמיר בזה) (תרומת הדשן סי' י"ח) ולא לאכול ולא לשתות אבל מים מותר לשתות קודם תפלה בין בחול ובין בשבת ויום טוב וכן אוכלין ומשקין לרפואה מותר | אסור |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L432) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L61) | הצמא והרעב הרי הם בכלל החולים אם יש בו יכולת לכוין דעתו | יתפלל ואם לאו אם רצה אל יתפלל עד שיאכל וישתה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L433) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L62) | ואם התחיל לאכול קודם עלות השחר | צריך להפסיק וי"א שאינו צריך להפסיק |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L434) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L63) | אפי' ללמוד | אסו' משיגיע זמן תפלה והיינו מי שרגיל להתפלל בבית מדרשו ואינו רגיל לילך לב"ה דאיכא למיחש דלמא מטריד בגירסיה ויעבור זמן ק"ש ותפלה אבל מי שרגיל לילך לב"ה מות' ואם הוא מלמד לאחרים אפילו אם אינו רגיל לילך לב"ה מות' כיון שהשעה עוברת דזכות הרבים דבר גדול הוא ואם לא ילמדו עכשיו יתבטלו ולא יוכלו ללמוד [וע"ל סי' ק"ו] |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L435) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L64) | סמוך לשחרית | מותר להסתפר |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L436) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L65) | בשעת הדחק כגון שצריך להשכים לדרך | יכול להתפלל משעלה עמוד השחר וימתין מלקרות ק"ש עד שיגיע זמנה [אם אפשר לו לקרות ק"ש על הדרך דהיינו שיתכוין בפסוק ראשון וכמו שנתבאר לעיל סי' נ"ח] [ב"י בשם הרשב"א] ואף על פי שאינו סומך גאולה לתפלה הכי עדיף טפי שיתפלל בביתו מעומד ממה שיתפלל בזמנה והוא מהלך ויסמוך גאולה לתפלה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L430) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L59) | כיון שהגיע זמן תפלה<br>בא במיוחד לברכו | אסור לאדם להקדים לפתח חבירו ליתן לו שלום |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L431) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L60) | לפני תפילת עמידה<br>ענייני רשות | לא יתעסק בצרכיו ולא יצא לדרך |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L432) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L61) | צמא או רעב<br>יכול לכוון | יתפלל |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L433) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L62) | התחיל לאכול קודם עלות השחר<br>דעה ראשונה | צריך להפסיק |
+| [5 (2)](../../ShulchanAruch/Books/OrachChayim/From061.lean#L433) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L63) | התחיל לאכול קודם עלות השחר<br>דעה שנייה | אינו חייב להפסיק |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L434) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L64) | הגיע זמן תפילה<br>רגיל ללכת לבית הכנסת | מותר ללמוד |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L435) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L65) | סמוך לשחרית | מותר להסתפר |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L436) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L66) | בשעת הדחק<br>כגון שצריך להשכים לדרך | יכול להתפלל משעלה עמוד השחר |
 
 ## סימן 90
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L450) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L70) | המתפלל | לא יעמוד לא על גבי מטה ולא על גבי כסא ולא על גבי ספסל ואפי' אינן גבוהין ג' [ב"י בשם מהרי"א] ולא על גבי מקום גבוה אלא אם כן היה זקן או חולה או שהיה כוונתו להשמיע לציבור |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L451) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L71) | שיעור מקום גבוה שאמרו ג' טפחים היה גבוה ג' ויש בו ד' אמות על ד' אמות הרי הוא כעלייה ומותר להתפלל בו וכן אם היה מוקף מחיצות אע"פ שאין בו ד' על ד' | מותר להתפלל בו שאין גבהו ניכר כיון שחלק רשות |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L452) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L72) | האומנין שעושין מלאכה לבעל הבית יכולין להתפלל בראש הזית ובראש התאנה ואין בזה משום לא יעמוד על גבי מקום גבוה ויתפלל דכיון שעלו לעשות מלאכתם הוי כמו שעלה לעלייה ובשאר אילנות | צריכים לירד והטעם שנשתנה הזית משאר אילנות מפני שיש להם ענפים הרבה יותר משאר אילנות ויש טורח גדול בעלייתם ובירידתם ויתבטלו ממלאכתם ולפיכך אמרו שיתפלל שם אבל שאר אילנות דליכא ביטול ירדו ובעל הבית אפילו מראש הזית והתאנה צריך לירד להתפלל דהא אינו משועבד למלאכה שהוא ברשות עצמו ואם הקילו אצל פועלים מפני ביטול מלאכה לא הקילו אצל בעל הבית |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L453) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L73) | נושא הבדיקה — לפתוח פתחים או חלונו' כנגד ירושלים כדי להתפלל כנגדן וטוב שיהיו בב"ה י"ב חלונות | צריך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L454) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L74) | נושא הבדיקה — יתפלל במקום פרוץ כמו בשדה מפני שכשהוא במקום צניעות חלה עליו אימת מלך ולבו נשבר | לא |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L455) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L75) | נושא הבדיקה — בחורבה מפני חשד ומפני המפולת ומפני המזיקים | ולא |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L456) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L76) | נושא הבדיקה — אחורי ב"ה אם אינו מחזיר פניו לב"ה ואחורי ב"ה הוא הצד שפתח פתוח בו והוא הפך הצד שפונים אליו הקהל כשמתפללים וי"מ בהפך וראוי לחוש לדברי שניהם וגם כשמתפלל בשאר צדדים חוץ לב"ה יש להחמי' שיחזי' פניו לב"ה וכל זה כשניכר שמחזיר אחוריו לב"ה אבל אם הוא מתפלל בבית הסמוך לב"ה ופניו כנגד א"י כראוי ואחוריו לכותל ביתו שהוא כותל ב"ה מותר שאינו ניכר שמחזיר פניו מב"ה | ולא |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L457) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L77) | נושא הבדיקה — לעבו' חוץ לב"ה בצד שהפתח פתוח בו בשעה שהצבור מתפללים מפני שנראה ככופר כיון שאינו נכנס להתפלל ואם נושא משאוי או שלבוש תפילין או שיש ב"ה אחר בעיר או שיש לב"ה זה פתח אחר [או שרוכב על הבהמה] מותר [ב"י בשם רי"ו] | אסור |
-| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L458) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L78) | אנוס מלהגיע לבית הכנסת | יכוון לשעת תפילת הציבור |
-| [10](../../ShulchanAruch/Books/OrachChayim/From061.lean#L459) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L79) | כשעומד עם הציבור | אסור לו להקדים תפלתו לתפלת ציבור אא"כ השעה עוברת ואין הציבור מתפללים לפי שמאריכים בפיוטים או לסבה אחרת: [אבל בלא שעה עוברת יתפלל הפיוטים והתחינות עם הציבור ולא יפרוש מן הציבור אפי' לעסוק בדברי תורה וע"ל סי' ס"ח] |
-| [11](../../ShulchanAruch/Books/OrachChayim/From061.lean#L460) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L80) | יש בית כנסת בעירו<br>אינו נכנס להתפלל | נקרא שכן רע |
-| [12](../../ShulchanAruch/Books/OrachChayim/From061.lean#L461) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L81) | נושא הבדיקה — לרוץ כשהולך לב"ה וכן לכל דבר מצוה אפי' בשבת שאסו' לפסוע פסיעה גסה אבל כשיוצא מבית הכנסת אסור לרוץ | מצוה |
-| [13](../../ShulchanAruch/Books/OrachChayim/From061.lean#L462) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L82) | נושא הבדיקה — לרוק בבית הכנסת ודורסו ברגלו או מכסהו בגמי | מותר |
-| [14](../../ShulchanAruch/Books/OrachChayim/From061.lean#L463) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L83) | הגעה לבית הכנסת | ישכים להימנות בעשרה הראשונים |
-| [15](../../ShulchanAruch/Books/OrachChayim/From061.lean#L464) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L84) | אם נשאר אדם יחידי | מתפלל בבה"כ שבשדות או אפילו בב"ה שבעיר אם היא תפלת ערבית (שמתפללין בלילה) חייב חבירו להמתין לו עד שיסיים תפלתו כדי שלא יתבלבל בתפלתו (ויש מחמירין אפי' ביום ובב"ה שלנו שהם בעיר) (הטור ומרדכי בשם ר"י והר"י פ"ק דברכות) ואם מאריך בבקשות ותחנונים אינו חייב להמתין לו |
-| [16](../../ShulchanAruch/Books/OrachChayim/From061.lean#L465) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L85) | ההולך בדרך והגיע לעיר ורוצה ללון בה אם לפניו עד ד' מילין מקום שמתפללים בי' | צריך לילך שם ולאחריו צריך לחזור עד מיל כדי להתפלל בי' |
-| [17](../../ShulchanAruch/Books/OrachChayim/From061.lean#L466) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L86) | לפי הנוסח — יש מי שאומר ש<br>מכ"ש שלא ישכים אדם לילך מעיר שמתפללים בה בי' אם יכול לבא למחוז חפצו בעוד היום גדול ושלא יהא | צריך ללכת יחידי אחר התפל' |
-| [18](../../ShulchanAruch/Books/OrachChayim/From061.lean#L467) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L87) | בית מדרש קבוע<br>יש מניין | עדיף לתפילה |
-| [19](../../ShulchanAruch/Books/OrachChayim/From061.lean#L468) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L88) | יקבע מקום לתפלתו שלא ישנהו אם לא לצורך ואין די במה שיקבע לו ב"ה להתפלל אלא גם בב"ה שקבוע בה | צריך שיהיה לו מקום קבוע |
-| [20](../../ShulchanAruch/Books/OrachChayim/From061.lean#L469) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L89) | יכנס שיעור שני פתחים ואחר כך | יתפלל. י"מ שיעור שני פתחים דהיינו ח' טפחים יכנס לפנים שלא ישב אצל הפתח שנראה כמשאו ישיבת ב"ה ולפי זה אם יש לו מקום מיוחד אצל הפתח אין בכך כלום וי"מ שהטעם מפני שמביט לחוץ ואינו יכול לכוין ולפי זה אם אינו פתוח לרשות הרבים אין בכך כלום וי"מ שלא ימהר להתפלל מיד כשנכנס אלא ישהה שיעור שני פתחים ונכון לחוש לכל הפירושים |
-| [21](../../ShulchanAruch/Books/OrachChayim/From061.lean#L470) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L90) | נושא הבדיקה — שלא יהא דבר חוצץ בינו ובין הקיר ודבר קבוע כגון ארון ותיבה אינם חוצצים ולא חשיב חציצה רק בדבר גדול שגבהו י' ורחבו ד' אבל דבר קטן לא חשיב הפסק [אבודרהם ואורחות חיים בשם הראב"ד] וכן בעלי חיים אינם חוצצים אפי' אדם אינו חוצץ: הגה ולי נראה דבעלי חיים חוצצים ואדם אינו חוצץ וכן נראה סברת הפוסקים ואפשר נפל טעות בספרים | צריך |
-| [22](../../ShulchanAruch/Books/OrachChayim/From061.lean#L471) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L91) | לפי הנוסח — ויש מי שאומר ש<br>נושא הבדיקה — מלהתפלל אחורי שום אדם וטוב לחוש לדבריו | יש ליזהר |
-| [23](../../ShulchanAruch/Books/OrachChayim/From061.lean#L472) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L92) | הבגדים המצויירים אע"פ שאינ' בולטת | אין נכון להתפלל כנגדם ואם יקרה לו להתפלל כנגד בגד או כותל מצויר יעלים עיניו: הגה ולכן אסור גם כן לצור ציורים בספרים שמתפללים בהם שלא תתבטל הכוונה [מרדכי ריש פרק כל הצלמים] אבל בגדים שמצוייר עליהם דברי תפלות אפי' לישב עליהם בב"ה אסור [תשובת הרא"ש סימן ב' כלל ה'] |
-| [24](../../ShulchanAruch/Books/OrachChayim/From061.lean#L473) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L93) | נושא הבדיקה — יתפלל בצד רבו ולא אחורי רבו ולא לפניו [יש אומרים דכל זה לא מיירי אלא להתפלל ביחיד אבל בצבור אם כך הוא סדר ישיבתו אין לחוש אם מתפלל לפניו או אחוריו [ב"י בשם מהרי"א ואוהל מועד] ואע"פ שטוב להחמיר המנהג להקל אם הרחיק ד' אמות מותר ועיין ביורה דעה סימן רמ"ב סעיף ט"ז | לא |
-| [25](../../ShulchanAruch/Books/OrachChayim/From061.lean#L474) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L94) | תלמיד חבר | מותר להתפלל מאחורי רבו |
-| [26](../../ShulchanAruch/Books/OrachChayim/From061.lean#L475) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L95) | כל מקום שאין קורין בו קריאת שמע | אין מתפללים בו וכשם שמרחיקים מצואה ומי רגלים וריח רע ומן המת ומראיות הערוה לק"ש כך מרחיקין לתפלה |
-| [27](../../ShulchanAruch/Books/OrachChayim/From061.lean#L476) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L96) | השתין תינוק בבית הכנסת בזמן התפילה | ישתוק עד להבאת מים או יתרחק כדין הסעיף |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L450) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L71) | המתפלל<br>בתנאים רגילים | לא יעמוד לא על גבי מטה ולא על גבי כסא |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L451) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From081.lean#L72) | גובה בטפחים≥3<br>אין שטח ארבע אמות על ארבע<br>אין מחיצות | בכלל מקום גבוה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L452) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L73) | האומנין שעושין מלאכה לבעל הבית | יכולין להתפלל בראש הזית ובראש התאנה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L453) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L74) | לפתוח פתחים או חלונו' כנגד ירושלים | נדרש |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L454) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L75) | תפילה | לא יתפלל במקום פרוץ כמו בשדה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L455) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L76) | חורבה | לא יתפלל בה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L456) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L77) | אחורי בית הכנסת<br>אינו פונה לבית הכנסת | לא יתפלל שם |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L457) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L78) | מעבר מול פתח בשעת תפילה<br>לבוש תפילין | מותר |
+| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L458) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L79) | אנוס מלהגיע לבית הכנסת | יכוון לשעת תפילת הציבור |
+| [10](../../ShulchanAruch/Books/OrachChayim/From061.lean#L459) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L80) | כשעומד עם הציבור<br>אין חשש שיעבור הזמן | אסור לו להקדים תפלתו לתפלת ציבור |
+| [11](../../ShulchanAruch/Books/OrachChayim/From061.lean#L460) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L81) | יש בית כנסת בעירו<br>אינו נכנס להתפלל | נקרא שכן רע |
+| [12](../../ShulchanAruch/Books/OrachChayim/From061.lean#L461) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L82) | הליכה לבית הכנסת<br>שבת | מצווה לרוץ |
+| [13](../../ShulchanAruch/Books/OrachChayim/From061.lean#L462) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L83) | רקיקה בבית הכנסת | מותר וידרוס או יכסה |
+| [14](../../ShulchanAruch/Books/OrachChayim/From061.lean#L463) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L84) | הגעה לבית הכנסת | ישכים להימנות בעשרה הראשונים |
+| [15](../../ShulchanAruch/Books/OrachChayim/From061.lean#L464) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L85) | נשאר אדם יחידי מתפלל בבה"כ שבשדות<br>אינו מאריך בבקשות | חברו ימתין לסיום תפילתו |
+| [16](../../ShulchanAruch/Books/OrachChayim/From061.lean#L465) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From081.lean#L86) | ההולך בדרך והגיע לעיר ורוצה ללון בה<br>יש מניין לפניו<br>מרחק במילין≤4 | ילך לשם |
+| [17](../../ShulchanAruch/Books/OrachChayim/From061.lean#L466) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L87) | יוצא מעיר שיש בה מניין<br>יכול להתפלל לפני יציאתו<br>לדעה המובאת | לא ישכים לצאת קודם התפילה |
+| [18](../../ShulchanAruch/Books/OrachChayim/From061.lean#L467) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L88) | בית מדרש קבוע<br>יש מניין | עדיף לתפילה |
+| [19](../../ShulchanAruch/Books/OrachChayim/From061.lean#L468) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L89) | תפילה<br>אין צורך בשינוי | יקבע מקום ולא ישנהו |
+| [20](../../ShulchanAruch/Books/OrachChayim/From061.lean#L469) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L90) | לפני תפילה | יכנס שיעור שני פתחים |
+| [21](../../ShulchanAruch/Books/OrachChayim/From061.lean#L470) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L91) | עמידה בתפילה<br>חפץ קבוע בינו לקיר | אינו חוצץ |
+| [22](../../ShulchanAruch/Books/OrachChayim/From061.lean#L471) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L92) | תפילה מאחורי אדם | טוב לחוש ולהימנע |
+| [23](../../ShulchanAruch/Books/OrachChayim/From061.lean#L472) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L93) | הבגדים המצויירים אע"פ שאינ' בולטת | אין נכון להתפלל כנגדם |
+| [24](../../ShulchanAruch/Books/OrachChayim/From061.lean#L473) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From081.lean#L94) | תפילת יחיד<br>ליד רבו המובהק<br>מרחק באמות&lt;4 | לא יתפלל בצדו לפניו או מאחוריו |
+| [25](../../ShulchanAruch/Books/OrachChayim/From061.lean#L474) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L95) | תלמיד חבר | מותר להתפלל מאחורי רבו |
+| [26](../../ShulchanAruch/Books/OrachChayim/From061.lean#L475) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L96) | כל מקום שאין קורין בו קריאת שמע | אין מתפללים בו |
+| [27](../../ShulchanAruch/Books/OrachChayim/From061.lean#L476) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L97) | השתין תינוק בבית הכנסת בזמן התפילה | ישתוק עד להבאת מים או יתרחק כדין הסעיף |
 
 ## סימן 91
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L490) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L101) | היתה טלית חגורה על מתניו לכסותו ממתניו ולמטה | אסור להתפלל עד שיכסה לבו ואם לא כסה את לבו או שנאנס ואין לו במה יתכסה הואיל וכסה ערותו והתפלל יצא |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L491) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L102) | נושא הבדיקה — לאזור אזור בשעת התפלה אפי' יש לו אבנט שאין לבו רואה את הערו' משום הכון אבל שאר ברכות מותר לברך בלא חגורה מאחר שיש לו מכנסים: הגה ואין לבו רואה את הערוה [ר"ן פרק קמא דשבת והרא"ש פרק הרוא' והגהת מיימוני פרק ה' מהלכות תפלה] | צריך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L492) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L103) | לפי הנוסח — יש אומרים ש<br>נושא הבדיקה — להוציא הזכרה מפיו בראש מגולה וי"א שיש למחות שלא ליכנס בב"ה בגלוי הראש | אסור |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L493) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L104) | כובע קש קלוע | נחשב כיסוי ראש |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L494) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L105) | נושא הבדיקה — יעמוד באפונדתו [טאסקא בלעז] ולא בראש מגולה ולא ברגלים מגולים אם דרך אנשי המקום שלא יעמדו לפני הגדולים אלא בבתי רגלים | לא |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L495) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L106) | מנהג חכמים ותלמידיהם<br>תפילה | מתעטפים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L490) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L102) | היתה טלית חגורה על מתניו לכסותו ממתניו ולמטה<br>לבו מגולה | אסור להתפלל עד שיכסה לבו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L491) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L103) | תפילה | צריך לאזור אזור בשעת התפלה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L492) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L104) | אזכרה<br>ראש מגולה<br>לפי יש אומרים | אסורה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L493) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L105) | כובע קש קלוע | נחשב כיסוי ראש |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L494) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L106) | עמידה לתפילה | לא בראש מגולה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L495) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L107) | מנהג חכמים ותלמידיהם<br>תפילה | מתעטפים |
 
 ## סימן 92
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L505) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L111) | היה צריך לנקביו אל | יתפלל ואם התפלל תפלתו תועבה וצריך לחזו' ולהתפלל וה"מ שאינו יכול להעמיד עצמו שיעור הילוך פרסה אבל אם יכול להעמיד עצמו שיעור פרסה יצא בדיעבד אבל לכתחלה לא יתפלל עד שיבדוק עצמו תחלה יפה: הגה וכל הנצרך לנקביו אסור אפילו בדברי תורה כל זמן שגופו משוקץ מן הנקבים [הגהת מיימוני פ"ד מהלכות תפלה] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L506) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L112) | התעורר צורך באמצע העמידה<br>יכול להמתין | לא יפסיק |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L507) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L113) | נושא הבדיקה — קודם תפלה להסיר כיחו וניעו וכל דבר הטורדו | צריך |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L508) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L114) | נושא הבדיקה — לרחוץ ידיו במים אם יש לו ואם אין לו צריך לחזור אחריהם עד פרסה והני מילי כשהוא הולך בדרך והמים נמצאים לפניו אבל אם צריך לחזור לאחוריו למקום מים עד מיל חוזר יותר ממיל אינו חוזר ואם מתירא שיעבור זמן התפלה ינקה ידיו בצרור או בעפר או בכל מידי דמנקי [ועיין לקמן סימן רל"ג] | צריך |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L509) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L115) | רחץ ידיו שחרית והסיח דעתו | צריכים נטילה לתפלה אם יש לו מים אף ע"פ שאינו יודע להם שום לכלוך ולא יברך ואם אין לו מים מזומנים אינו צריך לחזור וליטול: הגה ואפילו היו ידיו מלוכלכות ונוטלן לתפלה אינו מברך וכדלעיל סימן ו' |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L510) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L116) | נזכר בתפילה שנגע במקום מטונף | די בניקוי בלא מים |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L511) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L117) | מקום מכוסה שיש בו זיעה | בכלל מקום מטונף |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L512) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L118) | המשתין | לא יתפלל עד שישהא כדי הלוך ד"א משום נצוצות והמתפלל לא ישתין עד שישהא כדי הלוך ד' אמות שכל ד"א תפלתו שגורה בפיו ורחושי מרחשין שפוותי' |
-| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L513) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L119) | הרוקק | לא יתפלל עד שישהא ד' אמות. המתפלל לא ירוק עד שישהא ד' אמות ודוקא לרצונו אבל אם נזדמן לו רוק מותר [ע"ל סי' צ"ז] |
-| [10](../../ShulchanAruch/Books/OrachChayim/From061.lean#L514) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L120) | לפני תפילה | טוב לתת צדקה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L505) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L112) | היה צריך לנקביו | אל יתפלל |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L506) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L113) | התעורר צורך באמצע העמידה<br>יכול להמתין | לא יפסיק |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L507) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L114) | קודם תפילה | יסיר כל דבר הטורדו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L508) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L115) | קודם תפילה<br>יש מים | ירחץ ידיו במים |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L509) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L116) | רחץ ידיו שחרית<br>והסיח דעתו<br>יש מים | צריכים נטילה לתפלה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L510) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L117) | נזכר בתפילה שנגע במקום מטונף | די בניקוי בלא מים |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L511) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L118) | מקום מכוסה שיש בו זיעה | בכלל מקום מטונף |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L512) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L119) | המשתין | לא יתפלל עד שישהא כדי הלוך ד"א |
+| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L513) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L120) | הרוקק | לא יתפלל עד שישהא ד' אמות |
+| [10](../../ShulchanAruch/Books/OrachChayim/From061.lean#L514) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L121) | לפני תפילה | טוב לתת צדקה |
 
 ## סימן 93
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L528) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L125) | לפני תפילה | ישהה כדי לכוון |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L529) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L126) | נושא הבדיקה — יעמוד להתפלל אלא באימה והכנעה ולא מתוך שחוק וקלות ראש ודברים בטלים ולא מתוך כעס אלא מתוך שמחה כגון דברי תנחומין של תורה כגון סמוך לגאולת מצרים או סמוך לתהלה לדוד שכתוב בו רצון יראיו יעשה שומר ה' את כל אוהביו | לא |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L530) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L127) | טרוד בהלכה לא פסוקה | לא יעמוד מתוכה לתפילה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L531) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L128) | העוסק בצ"צ כעוסק בתורה דמי פירוש לענין לעמוד מתוכו להתפלל שגם זו שמחה היא לו שעוסק בצרכי צבור וי"מ דהיינו לענין דאינו | צריך לפסוק להתפלל |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L528) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L126) | לפני תפילה | ישהה כדי לכוון |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L529) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L127) | תפילה | יעמוד באימה ובהכנעה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L530) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L128) | טרוד בהלכה לא פסוקה | לא יעמוד מתוכה לתפילה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L531) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L129) | העוסק בצ"צ | כעוסק בתורה דמי פירוש לענין לעמוד מתוכו להתפלל |
 
 ## סימן 94
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L541) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L133) | בקומו להתפלל אם היה עומד בח"ל יחזיר פניו כנגד ארץ ישראל ויכוין גם לירושלים ולמקדש ולבית קדשי הקדשים היה עומד בא"י יחזיר פניו כנגד ירושלים ויכוין גם למקדש ולבית קדשי הקדשים. היה עומד בירושלים יחזיר פניו למקדש ויכוין גם לבית קדשי הקדשים היה עומד אחורי הכפורת | מחזיר פניו לכפורת |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L542) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L134) | פונה לכיוון אחר בחוץ לארץ | יצדד פניו לארץ ישראל |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L543) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L135) | אינו יודע לכוון את הרוחות | יכוון לבו לאביו שבשמים |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L544) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L136) | היה רוכב על החמור א"צ לירד ולהתפלל אפי' אם יש לו מי שתופס חמורו אלא מתפלל דרך הילוכו וכן אם היה בספינה או ע"ג קרון אם יכול לעמוד | עומד ואם לאו יושב במקומו ומתפלל או אם היה הולך ברגליו מתפלל דרך הילוכו אף אם אין פניו כנגד ירושלים אפי' שלא במקום סכנה כי אם יעמוד ויתפלל יקשה בעיניו איחור דרכו ויטרוד לבו ולא יוכל לכוין והכל לפי הדרך ולפי המקום ולפי יראתו וישוב דעתו ויש מחמירין לעמוד באבות וראוי לחוש לדבריהם אם הוא שלא במקום סכנה |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L545) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L137) | היה יושב בספינה או בעגלה אם יוכל לעמוד במקום הכריעות | עומד כדי שיהא כורע מעומד ופוסע ג' פסיעות: הגה אע"פ שיושב בכל התפלה מ"מ אם אפשר לו לעמוד יעמוד כדי לקיים הכריעות והפסיעות כדרכן (ב"י בשם ס"ח) ואם א"א לו כגון שרוכב על הבהמה יחזיר הבהמה שלשה פסיעות לאחריה ועולה לו כאלו פוסע בעצמו (הגהות אלפסי החדשים ס"פ תפלת השחר) |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L546) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L138) | חולה | מתפלל אפי' שוכב על צדו והוא שיכול לכוין דעתו (ואם א"א לו להתפלל מ"מ יהרהר בלבו שנאמר אמרו בלבבכם על משכבכם) (ב"י בשם א"ח ופסיקתא) |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L547) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L139) | מי שהיו לו עכו"ם מכאן ומכאן ומתיירא שמא יפסיקוהו תפלתו או יפסידו מקחו | ישב במקומו ויתפלל לפי שאין דעתו מיושבת עליו ואע"פ שצריך לעשות שלשה פסיעות בסוף התפלה יושב ומתפלל וכורע |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L548) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L140) | נושא הבדיקה — שלא לסמוך עצמו לעמוד או לחברו בשעת תפלה | יש ליזהר |
-| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L549) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L141) | מי שהוכרח להתפלל מיושב כשיוכל | צריך לחזור ולהתפלל מעומד ואינו צריך להוסיף בה דבר: הגה ומי שבא בדרך והוא סמוך למלון אם יכול להסתלק מן הדרך במקום שלא יפסיקוהו עוברי דרכים יסתלק שם ולא יתפלל במלון של עכו"ם שלא יבלבלוהו בני הבית אבל אם א"א לו להסתלק מן הדרך במקום שלא יפסיקוהו יתפלל במלון באיזה קרן זוית (תרומת הדשן סי' ו' ב"י סי' צ') |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L541) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L134) | בקומו להתפלל<br>היה עומד בח"ל | יחזיר פניו כנגד ארץ ישראל |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L542) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L135) | פונה לכיוון אחר בחוץ לארץ | יצדד פניו לארץ ישראל |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L543) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L136) | אינו יודע לכוון את הרוחות | יכוון לבו לאביו שבשמים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L544) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L137) | היה רוכב על החמור | א"צ לירד ולהתפלל |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L545) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L138) | היה יושב בספינה או בעגלה<br>יוכל לעמוד במקום הכריעות | יעמוד בכריעות |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L546) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L139) | חולה<br>יכול לכוון | מתפלל אף בשכיבה על צדו |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L547) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L140) | מי שהיו לו עכו"ם מכאן ומכאן<br>חושש שיפסיקוהו | יתפלל בישיבה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L548) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L141) | תפילה | יזהר שלא לסמוך על עמוד או חבר |
+| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L549) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L142) | מי שהוכרח להתפלל מיושב<br>כעת יכול לעמוד | יחזור ויתפלל מעומד לפי המחבר |
 
 ## סימן 95
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L559) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L146) | יכוין רגליו זה אצל זה בכוון כאלו | אינם אלא אחד להדמות למלאכים דכתיב בהן ורגליהם רגל ישרה כלומר רגליהם נראים כרגל אחד: (וי"א כשעומד להתפלל ילך לפניו ג' פסיעות דרך קירוב והגשה לדבר שצריך לעשות) (רוקח) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L560) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L147) | נושא הבדיקה — שיכוף ראשו מעט שיהיו עיניו למטה לארץ ויחשוב כאלו עומד בבית המקדש ובלבו יכוין למעלה לשמים | צריך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L561) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L148) | עמידה בתפילה | ימין על שמאל |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L562) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L149) | קדושה עם שליח הציבור | טוב לכוון רגליו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L559) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L147) | עמידה לתפילה | יכוין רגליו זה אצל זה בכוון כאלו אינם אלא אחד |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L560) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L148) | תפילה | צריך שיכוף ראשו מעט שיהיו עיניו למטה לארץ |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L561) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L149) | עמידה בתפילה | ימין על שמאל |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L562) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L150) | קדושה עם שליח הציבור | טוב לכוון רגליו |
 
 ## סימן 96
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L574) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L154) | כשהוא מתפלל לא יאחוז בידו תפילין ולא ספר מכתבי הקודש ולא קערה מלאה ולא סכין ומעות וככר מפני שלבו עליהם שלא יפלו ויטרד ותתבטל כוונתו ולולב בזמנו | מותר לאחוז ביד כיון שהאחיזה בידו היא מצוה אינו נטרד בשבילו |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L575) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L155) | מחזור ביד<br>לצורך התפילה | מותר |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L574) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L155) | כשהוא מתפלל | לא יאחוז בידו תפילין ולא ספר מכתבי הקודש |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L575) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L156) | מחזור ביד<br>לצורך התפילה | מותר |
 
 ## סימן 97
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L585) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L160) | נושא הבדיקה — יגהק (מוציא מגופו לפיו נפיחה מתוך שובעו ריטי"יר בלע"ז) ולא יפהק (חיך מלקוחיו פותח להוציא רוח הפה) ואם צריך לפהק מתוך אונס יניח ידו על פיו שלא תראה פתיחתו ויזהר שלא יניח ידו על סנטרו בשעת התפל' דהוי דרך גסות הרוח (טור והרי"ף) | לא |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L586) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L161) | נושא הבדיקה — לו לרוק ואם א"א לו שלא לרוק מבליעו בכסותו בענין שלא יהא נראה ואם הוא איסטינס [פי' שאינו יכול לראות דבר מאוס] ואינו יכול להבליעו בכסותו זורקו לאחוריו: ואם א"א לזורקו לאחוריו זורקו לשמאלו אבל לא לימינו וכל שכן לפניו דאסור [הר"י פרק מי שמתו] והא דלקמן בריש סי' קכ"ג שהופך פניו לצד שמאלו תחלה שהוא ימין של הקב"ה י"ל הטעם כיון שמעולם לא ירדה השכינה למטה מי' א"כ אין השכינה כנגד המתפלל ולפיכך חלקו כבוד לימין דידיה ברקיקה שהיא בשעת תפלה אבל כשפוסע שלשה פסיעות האדם מרחיק עצמו ממקום תפלתו והוא כנגד השכינה ולפיכך נותן שלום לשמאלו שאז הוא כנגד ימינו של הקב"ה [ב"י בשם אביו] | אסור |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L587) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L162) | כינה עוקצת בתפילה | יסירה דרך בגדיו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L588) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L163) | אם נשמט טליתו ממקומו | יכול למשמש בו ולהחזירו אבל אם נפל כולו אינו יכול לחזור ולהתעטף בו דהוי הפסק |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L589) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L164) | משא על הכתפיים<br>משקל בקבים&lt;4 | מפשיל לאחוריו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L585) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L161) | פיהוק באונס בתפילה | יניח יד על הפה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L586) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L162) | תפילה<br>יכול להימנע מרקיקה | אסור לרוק |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L587) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L163) | כינה עוקצת בתפילה | יסירה דרך בגדיו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L588) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L164) | נשמט טליתו ממקומו<br>לא נפל כולו | יכול למשמש בו ולהחזירו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L589) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From081.lean#L165) | משא על הכתפיים<br>משקל בקבים&lt;4 | מפשיל לאחוריו |
 
 ## סימן 98
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L602) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L169) | המתפלל | צריך שיכוין בלבו פי' המלות שמוציא בשפתיו ויחשוב כאלו שכינה כנגדו ויסיר כל המחשבות הטורדות אותו עד שתשאר מחשבתו וכוונתו זכה בתפלתו ויחשוב כאלו היה מדבר לפני מלך בשר ודם היה מסדר דבריו ומכוין בהם יפה לבל יכשל ק"ו לפני ממ"ה הקב"ה שהוא חוקר כל המחשבות וכך היו עושים חסידים ואנשי מעשה שהיו מתבודדים ומכוונין בתפלתם עד שהיו מגיעים להתפשטות הגשמיות ולהתגברות כח השכלי עד שהיו מגיעים קרוב למעלת הנבואה ואם תבא לו מחשבה אחרת בתוך התפלה ישתוק עד שיתבטל המחשב' וצריך שיחשוב בדברי' המכניעים הלב ומכוונים אותו לאביו שבשמי' ולא יחשוב בדברי' שיש בהם קלות ראש: הגה ויחשוב קודם התפלה מרוממות האל יתעלה ובשפלו' האדם ויסיר כל תענוגי האדם מלבו [הר"י ריש פ' אין עומדין] ואסור לאדם לנשק בניו הקטנים בב"ה כדי לקבוע בלבו שאין אהבה כאהבת המקום ברוך הוא [בנימין זאב סימן קס"ג ואגודה פרק כיצד מברכין] |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L603) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L170) | מקום שמבטל כוונה<br>עיקר הדין | לא יתפלל שם |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L604) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L171) | תפילה | דרך תחנונים ובנחת |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L605) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L172) | התפלה היא במקום הקרבן ולכן | צריך ליזהר שתהא דוגמת הקרבן בכוונה ולא יערב בה מחשבה אחרת כמו מחשבה שפוסלת בקדשים ומעומד דומיא דעבודה וקביעות מקום כמו הקרבנות שכל אחד קבוע מקומו לשחיטתו ומתן דמיו ושלא יחוץ דבר בינו לקיר דומיא דקרבן שהחציצה פוסלת בינו לכלי. וראוי שיהיו לו מלבושים נאים מיוחדים לתפלה כמו בגדי כהונה אלא שאין כל אדם יכול לבזבז על זה ומ"מ טוב הוא שיהיו לו מכנסים מיוחדים לתפלה משום נקיות |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L606) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L173) | אל יחשוב | ראוי הוא שיעשה הקב"ה בקשתי כיון שכיוונתי בתפלתי כי אדרבה זה מזכיר עונותיו של אדם (שעל ידי כך מפשפשין במעשיו לומר בטוח הוא בזכיותיו) אלא יחשוב שיעשה הקב"ה בחסדו ויאמר בלבו מי אני דל ונבזה בא לבקש מאת מלך מלכי המלכים הקדוש ברוך הוא אם לא מרוב חסדיו שהוא מתנהג בהם עם בריותיו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L602) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L170) | המתפלל | צריך שיכוין בלבו פי' המלות שמוציא בשפתיו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L603) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L171) | מקום שמבטל כוונה<br>עיקר הדין | לא יתפלל שם |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L604) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L172) | תפילה | דרך תחנונים ובנחת |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L605) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L173) | תפילה | תהא דוגמת הקרבן בכוונה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L606) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L174) | כיוון בתפילה | לא יחשוב שבקשתו חייבת להתקבל |
 
 ## סימן 99
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L616) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L178) | שתה יין כדי רביעית אל | יתפלל עד שיסיר יינו ואם שתה יותר אם הוא יכול לדבר לפני המלך אם התפלל תפלתו תפלה ואם אינו יכול לדבר לפני המלך אם התפלל תפלתו תועבה וצריך לחזור ולהתפלל כשיסיר יינו מעליו ואפי' אם עבר זמן התפלה משלים אותה בתפלה שאחריה כדין שוגג: הגה ודין ק"ש כדין תפלה אבל שאר ברכות יכול לברך אע"פ שהוא שכור (מרדכי ריש פ' הדר הגה' מיי' פ"ד מהלכות תפלה) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L617) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L179) | שתה יותר מרביעית | אין להסתמך על השיעור הקצר שבסעיף |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L618) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L180) | שתוי<br>מרגיש שפג יינו | די בכך לפי הסעיף |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L616) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L179) | שתה יין כדי רביעית | אל יתפלל עד שיסיר יינו |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L617) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L180) | שתה יותר מרביעית | אין להסתמך על השיעור הקצר שבסעיף |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L618) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L181) | שתוי<br>מרגיש שפג יינו | די בכך לפי הסעיף |
 
 ## סימן 100
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L628) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L185) | תפילת מועד<br>מתפלל בעל פה | יסדיר תפילתו מראש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L628) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L186) | תפילת מועד<br>מתפלל בעל פה | יסדיר תפילתו מראש |
 
 ## סימן 101
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L638) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L190) | המתפלל | צריך שיכוין בכל הברכות ואם אינו יכול לכוין בכולם לפחות יכוין באבות אם לא כיון באבות אע"פ שכיון בכל השאר יחזור ויתפלל: הגה (והאידנא אין חוזרין בשביל חסרון כוונה שאף בחזרה קרוב הוא שלא יכוין אם כן למה יחזור) (טור) |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L639) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L191) | נושא הבדיקה — יתפלל בלבו לבד אלא מחתך הדברים בשפתיו ומשמיע לאזניו בלחש ולא ישמיע קולו ואם אינו יכול לכוין בלחש מותר להגביה קולו וה"מ בינו לבין עצמו אבל בצבור אסור דאתי למטרד ציבורא: הגה ואם משמיע קולו בביתו כשמתפלל כדי שילמדו ממנו בני ביתו מות' (טור) | ולא |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L640) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L192) | ראש השנה<br>לשיטת המתירים | יכול להשמיע קולו בתפילה אף בציבור |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L641) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L193) | יכול להתפלל בכל לשון שירצה וה"מ בצבור אבל ביחיד | לא יתפלל אלא בלשון הקודש וי"א דה"מ כששואל צרכיו כגון שהתפלל על חולה או על שום צער שיש לו בביתו אבל תפלה הקבועה לצבור אפי' יחיד יכול לאומרה בכל לשון ויש אומרים דאף יחיד כששואל צרכיו יכול לשאול בכל לשון שירצה חוץ מלשון ארמי |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L638) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L191) | אינו יכול לכוון בכל הברכות | לפחות יכוון באבות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L639) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L192) | תפילת לחש | יחתוך בשפתיו וישמיע לאוזניו בלחש |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L640) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L193) | ראש השנה<br>לשיטת המתירים | יכול להשמיע קולו בתפילה אף בציבור |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L641) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L194) | תפילה בציבור | יכול להתפלל בכל לשון שירצה |
 
 ## סימן 102
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L651) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L198) | נושא הבדיקה — לישב בתוך ד' אמות של מתפלל בין מלפניו בין מן הצדדין (בין מלאחריו) (תוס' ומרדכי ואשר"י פ' אין עומדין) וצריך להרחיק ארבע אמות ואם עוסק בדברים שהם מתקוני התפלות ואפי' בפרק איזהו מקומן אינו צריך להרחיק ויש מתיר בעוסק בתורה אע"פ שאינו מתיקוני התפלות ויש מי שאומר דהני מילי מן הצד אבל כנגדו אפי' כמלא עיניו אסור ואפי' עוסק בקריאת שמע | אסור |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L652) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L199) | יושב ליד מתפלל<br>חלש<br>לדעה המתירה | מותר |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L653) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L200) | אם היושב ישב כבר ועמד זה בצדו | אין צריך לקום שהרי זה בא בגבולו (מ"מ מדת חסידות הוא לקום אפי' בכה"ג) (ב"י בשם מהרי"א) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L654) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L201) | נושא הבדיקה — לעבור כנגד המתפללים בתוך ד' אמות ודוקא לפניהם אבל בצדיהם מותר לעבור ולעמוד | אסור |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L655) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L202) | אם השלים תפלתו והיה אדם אחר | מתפלל אחריו אסור לפסוע שלש פסיעות עד שיגמור מי שאחריו את תפלתו שאם יעשה זה הרי הוא כעובר כנגד המתפלל וצריך לדקדק בזה אפי' אם האחרון התחיל להתפלל אחריו מאחר שכבר התחיל |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L651) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From081.lean#L199) | יושב לפני מתפלל<br>אין עיסוק בתפילה או תורה<br>אין חולשה<br>מרחק באמות&lt;4 | אסור |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L652) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L200) | יושב ליד מתפלל<br>חלש<br>לדעה המתירה | מותר |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L653) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L201) | היושב ישב כבר<br>ועמד זה בצדו | אין צריך לקום |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L654) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From081.lean#L202) | מעבר לפני המתפלל<br>מרחק באמות&lt;4 | אסור |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L655) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L203) | השלים תפלתו<br>והיה אדם אחר מתפלל אחריו<br>בתוך ארבע אמות | אסור לפסוע שלש פסיעות עד שיגמור |
 
 ## סימן 103
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L665) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L207) | יצאה רוח באמצע תפילה | ימתין עד שיכלה הריח |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L666) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L208) | בקש לצאת ממנו רוח מלמטה ונצטער הרבה ואינו | יכול להעמיד עצמו הולך לאחוריו ד' אמות ומוציא הרוח וממתין עד שיכלה ממנו הריח ואומר רבון העולמים יצרתנו נקבים נקבים חלולים חלולים גלוי וידוע לפניך חרפתינו וכלימתינו חרפה וכלימה בחיינו רמה ותולעה במותינו וחוזר למקומו וחוזר למקום שפסק: הגה וע"ל סי' פ"ה י"א דכל זה מיירי כשמתפלל בביתו אבל כשמתפלל בצבור דהוי ליה ביוש גדול אין צריך להרחיק כלל לאחוריו וגם לא יאמר הרבון רק ממתין עד שיכלה ממנו הריח וכן נוהגין (תרומת הדשן סי' ט"ז) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L667) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L209) | עיטוש מלמעלה בתפילה | סימן יפה בלשון הסעיף |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L665) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L208) | יצאה רוח באמצע תפילה | ימתין עד שיכלה הריח |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L666) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L209) | בקש לצאת ממנו רוח מלמטה<br>ונצטער הרבה<br>ואינו יכול להעמיד עצמו | יתרחק ארבע אמות לאחור |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L667) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L210) | עיטוש מלמעלה בתפילה | סימן יפה בלשון הסעיף |
 
 ## סימן 104
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L679) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L214) | נושא הבדיקה — יפסיק בתפלתו ואפי' מלך ישראל שואל בשלומו לא ישיבנו אבל מלך א"ה אם אפשר לו לקצר דהיינו שיאמר תחלת הברכה וסופה קודם שיגיע אליו יקצר או אם אפשר לו שיטה מן הדרך יטה ולא יפסיק בדבור ואם א"א לו יפסיק | לא |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L680) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L215) | היה מתפלל בדרך ובאה בהמה או קרון כנגדו יטה מן הדרך ולא יפסיק אבל בענין אחר | אין לצאת ממקומו עד שיגמור תפלתו אלא א"כ הוא בתחנוני' של אחר התפלה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L681) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L216) | ואפי' נחש כרוך על עקבו | לא יפסיק (אבל יכול לילך למקום אחר כדי שיפול הנחש מרגלו) (הר"י ריש פרק אין עומדין): אבל עקרב פוסק לפי שהוא מועד יותר להזיק ונחש נמי אם ראה שהוא כעוס ומוכן להזיק פוסק |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L682) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L217) | ראה שור בא כנגדו | מפסיק תפילתו |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L683) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L218) | בכל מקום שפוסק אם שהה כדי לגמור את כולה | חוזר לראש ואם לאו חוזר להתחלת הברכה שפסק בה ואם פסק בג' ראשונות חוזר לראש ואם באחרונות חוזר לרצה |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L684) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L219) | הא דאמרינן אם שהה כדי לגמור את כולה בקורא משערינן אם שח בתפלה | דינו לענין חזרה כדין ההפסקות האמורות בסי' זה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L685) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L220) | קדושה באמצע עמידה | שותק ומכוון לדברי החזן |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L686) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L221) | סיים י״ח ברכות<br>לפני אלוהי נצור | רשאי לענות קדושה קדיש וברכו |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L679) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L215) | מלך ישראל שואל בשלומו בתפילה<br>אין סכנה | לא ישיב |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L680) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L216) | היה מתפלל בדרך<br>ובאה בהמה או קרון כנגדו<br>יכול לסטות בבטחה | יטה מן הדרך ולא יפסיק |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L681) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L217) | כרוך על עקבו<br>אין חשש סכנה | אינו מפסיק לפי הרישא |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L682) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L218) | ראה שור בא כנגדו | מפסיק תפילתו |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L683) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L219) | בכל מקום שפוסק<br>שהה כדי לגמור את כולה | חוזר לראש |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L684) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L220) | שיעור כדי לגמור כולה | נמדד לפי הקורא |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L685) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L221) | קדושה באמצע עמידה | שותק ומכוון לדברי החזן |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L686) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L222) | סיים י״ח ברכות<br>לפני אלוהי נצור | רשאי לענות קדושה קדיש וברכו |
 
 ## סימן 105
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L698) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L226) | שתי תפילות רצופות | ימתין כדי הילוך ארבע אמות |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L698) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L227) | שתי תפילות רצופות | ימתין כדי הילוך ארבע אמות |
 
 ## סימן 106
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L708) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L231) | כל הפטורים מק"ש | פטורים מתפלה וכל שחייב בקריאת שמע חייב בתפלה חוץ מהמלוין את המת שאין למטה צורך בהם שאע"פ שהם חייבים בק"ש פטורים מתפלה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L709) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L232) | אישה | חייבת בתפילה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L710) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L233) | מי שתורתו אומנתו כגון רשב"י וחביריו | מפסיק לק"ש ולא לתפלה אבל אנו מפסיקין בין לק"ש בין לתפלה: הגה ואם לומד לאחרים אינו פוסק כמו שנתבאר לעיל סי' פ"ט ומ"מ פוסק וקורא פסוק א' של ק"ש [ב"י סי' ע'] ואם אין השעה עוברת ויש לו שהות עדיין להתפלל ולקרא ק"ש אינו פוסק כלל: [ב"י בשם הר"ן] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L708) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L232) | פטור משמע לפי הסעיף<br>אין חיוב תפילה עצמאי | פטור מתפילה |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L709) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L233) | אישה | חייבת בתפילה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L710) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L234) | מי שתורתו אומנתו<br>כגון רשב"י וחביריו | מפסיק לק"ש ולא לתפלה |
 
 ## סימן 107
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L722) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L238) | אם הוא מסופק אם התפלל | חוזר ומתפלל ואינו צריך לחדש שום דבר אבל אם ברי לו שהתפלל אינו חוזר ומתפלל בלא חידוש וע"י חידוש חוזר ומתפלל בנדבה כל הפעמים שירצה חוץ מתפלת מוסף שאין מתפללין אותה בנדבה ובשבת ויום טוב אינו מתפלל תפלת נדבה כלל ואם התחיל להתפלל על דעת שלא התפלל ונזכר שכבר התפלל פוסק אפי' באמצע ברכה אפילו יכול לחדש בה דבר |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L723) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L239) | חידוש בתפילת נדבה | מעין הברכה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L724) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L240) | תפילת ציבור | אין מתפללים נדבה |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L725) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L241) | הרוצה להתפלל תפלת נדבה | צריך שיהא מכיר את עצמו זריז וזהיר ואמוד בדעתו שיוכל לכוין בתפלתו מראש ועד סוף אבל אם אינו יכול לכוין יפה קרינן ביה למה לי רוב זבחיכ' והלואי שיוכל לכוין בג' תפלו' הקבועות ליום |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L722) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L239) | הוא מסופק אם התפלל<br>תפילת חול רגילה | חוזר ומתפלל ואינו צריך לחדש שום דבר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L723) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L240) | חידוש בתפילת נדבה | מעין הברכה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L724) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L241) | תפילת ציבור | אין מתפללים נדבה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L725) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L242) | הרוצה להתפלל תפלת נדבה | נדרשת הערכה שיוכל לכוון מתחילה ועד סוף |
 
 ## סימן 108
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L735) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L246) | החמיץ שחרית בשגגה<br>מנחה | ראשונה מנחה ושנייה תשלומין |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L736) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L247) | טעה ולא התפלל מנחה | מתפלל ערבית שתים הראשונ' ערבית והשנייה לתשלומין טעה ולא התפלל ערבית מתפלל שחרית ב' הראשונה שחרית והב' לתשלומין לאחר שאומר יוצר וי"ח ברכות יאמר אשרי ואח"כ יתפלל י"ח לתשלומי ערבית: [וכן כשמתפלל ערבי' שתים משום שלא התפלל מנחה יאמר אשרי בין תפלה לתפל'] [סמ"ק וריב"ש סי' ק"מ] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L737) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L248) | שלא בזמן תפילה | אין תשלומין אז |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L738) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L249) | נושא הבדיקה — תשלומין אלא לתפלה הסמוכה בלבד שאם טעה ולא התפלל שחרית ולא מנחה מתפלל ערבית שתים האחרונה לתשלומי מנחה אבל שחרית אין לו תשלומין וכן בשאר תפלות | אין |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L739) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L250) | אע"פ שאין תשלומין אלא לתפלה הסמוכה לאותה תפלה ותפלות [אחרות] שהפסיד | אין להם תשלומין אם רצה להתפלל אותה נדבה ושיחדש בה שום דבר הרשות בידו ונכון לעשו' כן |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L740) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L251) | עבר היום<br>לא התפלל מוסף | אין תשלומין |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L741) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L252) | הזיד ולא התפלל תפלה אחת | אין לה תשלומין אפי' בתפלה הסמוכה לה ואם רצה יתפלל אותה נדבה ואינו צריך חדוש אם מתפלל אותה בתפלה הסמוכה לה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L742) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L253) | סבר שיישאר זמן אחרי עסקו<br>החמיץ התפילה | נחשב אונס לתשלומין |
-| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L743) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L254) | טעה ולא התפלל מנחה בערב שבת | מתפלל ערבית שתים של שבת הא' לערבי' והשני' לתשלומין: הגה וה"ה אם לא התפלל מנחה בערב ר"ח מתפלל של ר"ח שתים ואם לא הזכיר יעלה ויבא בראשונה והזכיר בשנייה צריך לחזור ולהתפלל אבל אם לא הזכיר בשתיהן או הזכיר בראשונה ולא בשנייה אין צריך לחזור: [כל בו חוץ ממה שכתב של ר"ח שתים] |
-| [10](../../ShulchanAruch/Books/OrachChayim/From061.lean#L744) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L255) | טעה ולא התפלל מנחה בשבת | מתפלל במ"ש (שתים של חול) מבדיל בראשונה ואינו מבדיל בשניה ואם לא הבדיל בראשונה והבדיל בשנייה שניה עלתה לו ראשונה לא עלתה לו ואם הבדיל בשתיהן או לא הבדיל בשתיהן יצא |
-| [11](../../ShulchanAruch/Books/OrachChayim/From061.lean#L745) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L256) | טעה במנחה של שבת והתפלל י"ח ולא הזכיר של שבת | מתפלל במ"ש שתים ואינו מבדיל בשנייה ויתפלל אותה בתורת נדבה ואינו צריך לחדש בה דבר וה"ה אם לא הזכיר יעלה ויבא במנח' של ראש חודש |
-| [12](../../ShulchanAruch/Books/OrachChayim/From061.lean#L746) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L257) | הזכיר בטעות מאורע אחר | אינו הפסק |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L735) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L247) | החמיץ שחרית בשגגה<br>מנחה | ראשונה מנחה ושנייה תשלומין |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L736) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L248) | טעה ולא התפלל מנחה | מתפלל ערבית שתים הראשונ' ערבית והשנייה לתשלומין |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L737) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L249) | שלא בזמן תפילה | אין תשלומין אז |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L738) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L250) | תפילה שאינה סמוכה לזו שהוחמצה | אין בה תשלומין |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L739) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L251) | הפסיד תפילה שאינה סמוכה<br>מחדש בה דבר<br>תפילת חול רגילה | רשאי להתפלל נדבה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L740) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L252) | עבר היום<br>לא התפלל מוסף | אין תשלומין |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L741) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L253) | הזיד ולא התפלל תפלה אחת | אין לה תשלומין |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L742) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L254) | סבר שיישאר זמן אחרי עסקו<br>החמיץ התפילה | נחשב אונס לתשלומין |
+| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L743) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L255) | טעה ולא התפלל מנחה<br>בערב שבת | מתפלל ערבית שתים של שבת |
+| [10](../../ShulchanAruch/Books/OrachChayim/From061.lean#L744) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L256) | טעה ולא התפלל מנחה<br>בשבת | מתפלל במ"ש מבדיל בראשונה ואינו מבדיל בשניה |
+| [11](../../ShulchanAruch/Books/OrachChayim/From061.lean#L745) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L257) | טעה במנחה של שבת<br>והתפלל י"ח ולא הזכיר של שבת | מתפלל במוצאי שבת שתיים והשנייה נדבה בלי הבדלה |
+| [12](../../ShulchanAruch/Books/OrachChayim/From061.lean#L746) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L258) | הזכיר בטעות מאורע אחר | אינו הפסק |
 
 ## סימן 109
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L756) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L262) | הנכנס לבה"כ ומצא צבור מתפללין אם יכול להתחיל ולגמור קודם שיגיע ש"צ לקדושה או לקדיש | יתפלל [וה"ה אמן דהאל הקדוש ושומע תפלה דינן כקדיש וקדושה] [תוס' והרא"ש ומרדכי פ' מי שמתו ותרומת הדשן סי' י"א] ואם לאו אל יתפלל אם אין השעה עוברת ואם נכנס אחר קדושה אם יכול להתחיל ולגמור קודם שיגיע ש"ץ למודים יתפלל ואם לאו אל יתפלל וה"ה אם יכול להגיע למודים או לאחת מהברכות ששוחים בהם כשיגיע ש"צ למודים יתפלל ואם צריך להתחיל כדי לסמוך גאולה לתפלה ונזדמן לו שמגיע ש"צ למודים כשהוא באחת מהברכות (באמצעה) ישחה עמו אבל אם הוא בתחלתה או בסופה לא ישחה שאין שוחין בתחל' ברכה או בסופה אלא באבות ובהודאה |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L757) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L263) | אם מתחיל להתפלל עם ש"ץ כשיגיע עם ש"ץ לנקדישך | יאמר עמו מלה במלה כל הקדוש' כמו שהוא אומר וכן יאמר עמו מלה במל' ברכ' האל הקדוש וברכ' שומע תפל' וגם יכוין שכשיגיע ש"ץ למודי' יגיע גם הוא למודי' או להטוב שמך ולך נאה להודו' כדי שישח' עם הש"ץ במודים: הגה אבל לכתחלה לא יתחיל עד אחר שאמר קדושה והאל הקדוש אלא שאם הוצרך להתחיל מכח שהשעה עוברת או כדי לסמוך גאולה לתפלה דינא הכי [טור וד"ע] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L758) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L264) | יחיד הגיע לקדושה<br>הציבור בקדושה דסידרא | אינו אומר עמם קדוש |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L756) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L263) | הנכנס לבה"כ ומצא צבור מתפללין<br>יכול לסיים לפני קדושה או קדיש | יתפלל |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L757) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L264) | מתחיל להתפלל עם ש"ץ<br>כשיגיע עם ש"ץ לנקדישך | יאמר עמו מלה במלה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L758) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L265) | יחיד הגיע לקדושה<br>הציבור בקדושה דסידרא | אינו אומר עמם קדוש |
 
 ## סימן 110
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L768) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L269) | בשעת הדחק כגון שהוא בדרך או שהיה עומד במקום שהוא טרוד וירא שיפסיקוהו או שלא יוכל להתפלל בכוונה תפלה ארוכה | מתפלל אחר ג' ראשונות הביננו ואומר אחריה ג' אחרונו' וצריך לאמרם מעומד וכשיגיע לביתו אין צריך לחזו' ולהתפלל ואינו מתפלל הביננו בימות הגשמי' ולא במ"ש ויו"ט |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L769) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L270) | הפועלים שעושין מלאכ' אצל בעל הבית אם אינו נותן להם שכר חוץ מסעודתן | מתפללין י"ח אבל אין יורדין לפני התיבה ואין נושאין כפיה' ואם ניתן להם שכר מתפללין הביננו והאידנא אין דרך להקפיד בכך ומסתמא אדעתא דהכי משכירין אותם שיתפללו שמונה עשרה |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L770) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L271) | ההולך במקום גדודי חיה ולסטים | מתפלל צרכי עמך מרובים וכו' וא"צ לא לג' ראשונות ולא לג' אחרונות ומתפלל אותה בדרך כשהוא מהלך ואם יכול לעמוד עומד וכשיגיע לישוב ונתקרר' דעתו חוזר ומתפלל תפלת י"ח ברכות (ואם לא חזר להתפלל הוי כאלו שכח להתפלל לגמרי ונתבאר לעיל סי' ק"ח) (וכן משמע מב"י) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L771) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L272) | היוצא לדרך | יתפלל יהר"מ ה' אלהינו ואלהי אבותינו שתוליכנו לשלום וכו' וצריך לאומרה בלשון רבים ואם אפשר יעמוד מלילך כשיאמרנה ואם היה רוכב א"צ לירד |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L772) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L273) | נח באמצע הדרך בלי כוונת לינה | אין חוזר על תפילת הדרך |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L773) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L274) | יוצא בבוקר<br>מנהג מהר״ם | תפילת הדרך אחרי יהי רצון |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L774) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L275) | תפילת הדרך<br>טרם החזיק בדרך | טרם זמנה |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L775) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L276) | הנכנס לבית המדרש | יתפלל יהי רצון מלפניך ה' אלהינו ואלהי אבותינו שלא אכשל בדבר הלכה וכו' וביציאתו יאמר מודה אני לפניך ה' אלהי ששמת חלקי מיושבי בית המדרש וכו' |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L768) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L270) | שעת הדחק<br>ימות החמה<br>אינו מוצאי שבת או חג | הביננו בין שלוש ראשונות ושלוש אחרונות |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L769) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L271) | הפועלים שעושין מלאכ' אצל בעל הבית<br>מקבלים סעודה בלבד | מתפללים שמונה עשרה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L770) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L272) | ההולך במקום גדודי חיה ולסטים | מתפלל צרכי עמך מרובים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L771) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L273) | היוצא לדרך | יתפלל תפילת הדרך בלשון רבים |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L772) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L274) | נח באמצע הדרך בלי כוונת לינה | אין חוזר על תפילת הדרך |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L773) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L275) | יוצא בבוקר<br>מנהג מהר״ם | תפילת הדרך אחרי יהי רצון |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L774) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L276) | תפילת הדרך<br>טרם החזיק בדרך | טרם זמנה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L775) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L277) | הנכנס לבית המדרש | יתפלל שלא ייכשל בדבר הלכה |
 
 ## סימן 111
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L787) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L281) | נושא הבדיקה — לסמוך גאולה לתפלה ולא יפסיק ביניהם אפי' באמן אחר גאל ישראל ולא בשום פסוק חוץ מה' שפתי תפתח: הגה וי"א שמותר לענות אמן על גאל ישראל וכן נוהגין (טור) וי"א הא דצריך לסמוך גאולה לתפלה היינו דוקא בחול או ביו"ט אבל בשבת א"צ (פי' דטעמא דבעינן למסמך גאולה לתפלה משום דכתיב יענך ה' ביום צרה וסמיך ליה יהיו לרצון אמרי פי ושבת לאו זמן צרה ולענ"ד נראה דמה שאין כן ביו"ט הוא משום שהם ימי הדין כדתנן במשנה ב' פ"ק דר"ה בפסח על התבואה וכו') (הגהות אשיר"י פ"ק דברכות וכל בו הלכות שבת ומהרי"ל הל' י"ט) וטוב להחמיר אם לא במקום שצריך לכך (טור) | צריך |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L788) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L282) | חזן מתחיל חזרה | חוזר ואומר ה׳ שפתי תפתח |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L789) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L283) | אם עד שלא קרא ק"ש מצא ציבור מתפללין | לא יתפלל עמהם אלא קורא ק"ש ואח"כ יתפלל דמסמך גאולה לתפלה עדיף |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L787) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L282) | סמיכת גאולה לתפילה<br>לשיטת המחבר | לא יפסיק אף באמן |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L788) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L283) | חזן מתחיל חזרה | חוזר ואומר ה׳ שפתי תפתח |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L789) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L284) | עד שלא קרא ק"ש<br>מצא ציבור מתפללין | יקרא שמע לפני התפילה |
 
 ## סימן 112
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L799) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L288) | בקשת יחיד בשלוש ראשונות | אין לשאול |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L800) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L289) | דעת המחבר<br>תפילת עמידה | אין לומר פיוטים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L799) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L289) | בקשת יחיד בשלוש ראשונות | אין לשאול |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L800) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L290) | דעת המחבר<br>תפילת עמידה | אין לומר פיוטים |
 
 ## סימן 113
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L810) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L294) | ברכת אבות | שוחה בתחילה ובסוף |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L811) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L295) | הנוהגים לשחות בר"ה וי"ה כשאומרים זכרנו ומי כמוך | צריכים לזקוף כשמגיעים לסוף הברכה: הגה ואע"ג דבאבות כורע בסוף הברכה מכל מקום צריך לזקוף מעט בסוף זכרנו כדי שיהא נראה שחוזר וכורע משום חיוב (ד"ע לפי הטור) |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L812) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L296) | הכורע בוכל קומה לפניך תשתחוה או בולך אנחנו מודים או בהודאה דהלל וברכת המזון | הרי זה מגונה (פי' שאין לכרוע אלא במקום שתקנו חכמים) |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L813) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L297) | המתפלל | צריך שיכרע עד שיתפקקו כל חוליות שבשדרה ולא יכרע באמצע מתניו וראשו ישאר זקוף אלא גם ראשו יכוף כאגמון |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L814) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L298) | נושא הבדיקה — ישחה כל כך עד שיהיה פיו כנגד חגור של מכנסים ואם הוא זקן או חולה ואינו יכול לשחות עד שיתפקקו כיון שהרכין (פי' שהשפיל) ראשו דיו מאחר שניכר שהוא חפץ לכרוע אלא שמצער עצמו | ולא |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L815) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L299) | זקיפה | בנחת וראש תחילה |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L816) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L300) | כריעה בתפילה | כורע בברוך וזוקף בשם |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L817) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L301) | המתפלל ובא כנגדו עכו"ם ויש לו שתי וערב בידו והגיע למקום ששוחין בו | לא ישחה אע"פ שלבו לשמים |
-| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L818) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L302) | נושא הבדיקה — להוסיף על תאריו של הקב"ה יותר מהאל הגדול הגבור והנורא ודוקא בתפלה מפני שאין לשנות ממטבע שטבעו חכמים אבל בתחנונים או בקשות ושבחות שאדם אומר מעצמו לית לן בה ומ"מ נכון למי שירצה להאריך בשבחי המקום שיאמר אותו בפסוקים | אין |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L810) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L295) | ברכת אבות | שוחה בתחילה ובסוף |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L811) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L296) | הנוהגים לשחות בר"ה וי"ה כשאומרים זכרנו ומי כמוך | צריכים לזקוף כשמגיעים לסוף הברכה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L812) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L297) | הכורע בוכל קומה לפניך תשתחוה | הרי זה מגונה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L813) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L298) | המתפלל | צריך שיכרע עד שיתפקקו כל חוליות שבשדרה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L814) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L299) | כריעה | לא ישחה עד שפיו כנגד החגורה |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L815) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L300) | זקיפה | בנחת וראש תחילה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L816) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L301) | כריעה בתפילה | כורע בברוך וזוקף בשם |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L817) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L302) | המתפלל ובא כנגדו עכו"ם ויש לו שתי וערב בידו<br>הגיע למקום כריעה | לא ישחה |
+| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L818) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L303) | תפילה | לא יוסיף תארים על הגדול הגיבור והנורא |
 
 ## סימן 114
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L828) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L307) | מוסף יום טוב אחרון של חג | תחילת הזכרת גשם |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L829) | [טיוטה · פעולה מוצעת](../../ShulchanAruch/Orach/Generated/From081.lean#L308) | נושא הבדיקה — להזכיר הגשם עד שיכריז ש"ץ (וי"א שקודם שמתחילין מוסף מכריז השמש משיב הרוח וכו' כדי שהצבור יזכירו בתפלתן וכן נוהגין) (מרדכי רפ"ק דתענית) הלכך אף אם הוא חולה או אנוס לא יקדים תפלתו לתפלת הצבור לפי שאסור להזכיר עד שיאמר ש"ץ אבל אם יודע שהכריז ש"צ אע"פ שהוא לא שמע מזכיר ומטעם זה הבא לב"ה והציבור התחילו להתפלל יתפלל ויזכיר אע"פ שהוא לא שמע מש"ץ | אסור |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L830) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L309) | אם אמר משיב הרוח [בימות החמה] או לא אמרו בימות הגשמים | אין מחזירין אותו וכן בטל אם הזכירו בימות הגשמים או לא הזכירו בימות החמה אין מחזירין אותו: הגה ואנו בני אשכנז לא מזכירין טל לא בימות החמה ולא בימות הגשמים רק אומרים בימות החמה רב להושיע מכלכל חיים וכו' [טור] י"א שש"צ פוסק להזכיר בתפלת מוסף י"ט הראשון של פסח אבל הקהל מזכירין ואין פוסקין עד מנחה ששמעו כבר מש"ץ שפסק בתפלת המוסף וכן נוהגין |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L831) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L310) | אם אמר מוריד הגשם בימות החמה | מחזירין אותו וחוזר לראש הברכה ואם סיים הברכה חוזר לראש התפלה ואפילו במקום שצריכים גשם בימות החמה אם הזכיר גשם במקום טל מחזירין אותו [וכן אם הזכיר גשם וטל נמי מחזירין אותו] [ב"י בשם הרמב"ם והרא"ש והטור] |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L832) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L311) | בימות הגשמים אם לא אמר מוריד הגשם | מחזירין אותו וה"מ שלא הזכיר טל אבל אם הזכיר טל אין מחזירין אותו |
-| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L833) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L312) | בד"א שמחזירין אותו כשלא אמר בימות הגשמים מוריד הגשם היינו כשסיים כל הברכה והתחיל ברכה שאחריה ואז | חוזר לראש התפלה אבל אם נזכר קודם שסיים הברכ' יאמר במקום שנזכר ואפי' אם סיים הברכ' ונזכר קודם שהתחיל אתה קדוש אין צריך להחזיר אלא אומר משיב הרוח ומוריד הגשם בלא חתימה: הגה שלשה ברכות הראשונות חשובות כאחת ובכל מקום שטעה בהם חוזר לראש בין שהוא יחיד בין שהוא צבור: [טור] |
-| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L834) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L313) | בכל מקום שאנו אומרים | חוזר לברכה שטעה בה ה"מ שטעה בשוגג אבל במזיד ומתכוין חוזר לראש |
-| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L835) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L314) | ימות החמה<br>מסופק אם הזכיר גשם<br>ימים שלמים מאז השינוי&lt;30<br>אין שינוי חזקה אחר | חוזר |
-| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L836) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L315) | אם ביום ראשון של פסח | אומר ברכת אתה גבור עד מוריד הטל צ' פעמים כנגד ל' יום שאומר אותה ג' פעמים בכל יום משם ואילך אם אינו זוכר אם הזכיר גשם הרי הוא בחזקת שלא הזכיר גשם ואינו צריך לחזור: הגה וכן לדידן אם אמר עד מכלכל חיים בלא משיב הרוח ומוריד הגשם שמזכירין בימות הגשמים וכן אם אמר בשמיני עצרת צ' פעמים אתה גבור עד מוריד הגשם אם נסתפק אחר כך אם הזכיר או לא חזקה שהזכירו [דעת עצמו] |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L828) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L308) | מוסף יום טוב אחרון של חג | תחילת הזכרת גשם |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L829) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L309) | טרם הכריז ש״ץ על הגשם | אסור להזכירו |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L830) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L310) | ימות הגשמים<br>השמיט משיב הרוח בלבד | אין מחזירים |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L831) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L311) | אמר מוריד הגשם<br>בימות החמה<br>טרם סיים הברכה | מחזירין אותו וחוזר לראש הברכה |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L832) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L312) | בימות הגשמים<br>לא אמר מוריד הגשם<br>לא הזכיר טל<br>התחיל ברכה הבאה | מחזירין אותו |
+| [6](../../ShulchanAruch/Books/OrachChayim/From061.lean#L833) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L313) | חורף<br>השמיט גשם וטל<br>סיים הברכה<br>טרם התחיל אתה קדוש | אומר משיב הרוח ומוריד הגשם בלא חתימה |
+| [7](../../ShulchanAruch/Books/OrachChayim/From061.lean#L834) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L314) | טעות המחייבת חזרה לברכה<br>בשוגג | חוזר לברכה שטעה בה |
+| [8](../../ShulchanAruch/Books/OrachChayim/From061.lean#L835) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From081.lean#L315) | ימות החמה<br>מסופק אם הזכיר גשם<br>ימים שלמים מאז השינוי&lt;30<br>אין שינוי חזקה אחר | חוזר |
+| [9](../../ShulchanAruch/Books/OrachChayim/From061.lean#L836) | [כלל כמותי](../../ShulchanAruch/Orach/Generated/From081.lean#L316) | ביום ראשון של פסח<br>חזרות עד מוריד הטל=90<br>מסופק אם הזכיר גשם | אינו חוזר |
 
 ## סימן 115
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L846) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L320) | סדר ברכות אמצעיות | אתה חונן ראשונה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L846) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L321) | סדר ברכות אמצעיות | אתה חונן ראשונה |
 
 ## סימן 116
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L856) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L325) | מזמור שלם | אסור להחליף לשון יחיד ברבים |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L856) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L326) | מזמור שלם | אסור להחליף לשון יחיד ברבים |
 
 ## סימן 117
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L866) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L330) | ברכת השנים | צריך לומר בה בימות הגשמים ותן טל ומטר ומתחילין לשאול מטר בחוצה לארץ בתפלת ערבית של יום ס' אחר תקופת תשרי [ויום התקופה הוא בכלל הס'] [הגה"מ פ"ב] ובארץ ישראל מתחילין לשאול מליל ז' במרחשון ושואלין עד תפלת המנחה של ערב י"ט הראשון של פסח ומשם ואילך פוסקין מלשאול |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L867) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L331) | יחידים הצריכים למטר בימות החמה אין שואלין אותו בברכת השנים אלא בשומע תפלה ואפי' עיר גדולה כננוה או ארץ אחת כולה כמו ספרד בכללה או אשכנז בכללה כיחידים דמו בשומע תפלה ומיהו אם בארץ אחת כולה הצריכים מטר בימות החמה טעה בה יחיד ושאל מטר בברכת השנים [אם רוצה] | חוזר ומתפלל בתורת נדבה בלא שאלה בברכת השנים [אבל אינו מחויב לחזור כלל] [ב"י בשם מהרי"א והרמב"ן והר"ן סבירי להו כהרא"ש] |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L868) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L332) | שאל מטר<br>ימות החמה | מחזירים אותו |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L869) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L333) | אם לא שאל מטר בימות הגשמים | מחזירין אותו אע"פ ששאל טל אבל אם שאל מטר ולא טל אין מחזירין אותו |
-| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L870) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L334) | אם לא שאל מטר ונזכר קוד' שומע תפל' | אין מחזירין אותו ושואל בשומע תפלה [ואם היה לו תענית וצ"ל עננו יאמר השאלה קודם עננו] [אבודרהם] ואם לא נזכר עד אחר שומע תפלה אם לא עקר רגליו חוזר לברכת השנים ואם עקר רגליו חוזר לראש התפל' ואם השלים תפלתו ואינו רגיל לומר תחנונים אחר תפלתו אע"פ שעדין לא עקר רגליו כעקורים דמי ואם נזכר אחר שחת' שומע תפלה קודם שהתחיל רצה נראה שאומר ותן טל ומטר ואח"כ אומר רצה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L866) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L331) | ברכת השנים | צריך לומר בה בימות הגשמים ותן טל ומטר |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L867) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L332) | יחידים הצריכים<br>למטר בימות החמה | אין שואלין אותו בברכת השנים אלא בשומע תפלה |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L868) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L333) | שאל מטר<br>ימות החמה | מחזירים אותו |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L869) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L334) | לא שאל מטר<br>בימות הגשמים<br>עבר שומע תפילה | מחזירין אותו אע"פ ששאל טל |
+| [5](../../ShulchanAruch/Books/OrachChayim/From061.lean#L870) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L335) | לא שאל מטר<br>ונזכר קוד' שומע תפל' | אין מחזירין אותו ושואל בשומע תפלה |
 
 ## סימן 118
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L880) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L339) | עשרת ימי תשובה | חותם המלך המשפט |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L880) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L340) | עשרת ימי תשובה | חותם המלך המשפט |
 
 ## סימן 119
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L892) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L344) | אם רצה להוסיף בכל ברכ' מהאמצעיות מעין הברכה מוסיף כיצד היה לו חולה מבקש עליו רחמים בברכת רפאינו היה צריך פרנסה מבקש עלי' בברכת השנים ובשומע תפל' | יכול לשאול כל צרכיו שהיא כוללת כל הבקשו': הגה וכשהוא מוסיף יתחיל בברכה ואח"כ מוסיף אבל לא יוסיף ואח"כ יתחיל הברכה (טור סימן תקס"ז) ולהר"ר יונה כשמוסיף בברכה מעין אותה ברכה אם מוסיף אותה בשביל כל ישראל אומר אותה בלשון רבים ולא בלשון יחיד ולא יוסיף אלא בסוף הברכ' ולא באמצע ואם שואל צרכיו ממש כגון שיש לו חולה בתוך ביתו או שהוא צריך לפרנסה יכול לשאול אפילו באמצע הברכה והוא שישאל בלשון יחיד ולא בלשון רבים ובברכת שומע תפלה וכן בסוף התפלה בין קודם יהיו לרצון בין אחריו יכול לשאול בין בלשון יחיד בין בלשון רבים בין צרכיו ממש בין צרכי רבים |
-| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L893) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L345) | בקשת יחיד בתוך ברכה<br>לדעה המובאת | לא יאריך |
-| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L894) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L346) | אם דילג או טעה בברכה אחת מהאמצעיות | אינו צריך לחזור אלא לראש הברכה שטעה או שדילג ומשם ואילך יחזור על הסדר |
-| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L895) | [טיוטה · תנאי מוצע](../../ShulchanAruch/Orach/Generated/From081.lean#L347) | שליח צבור שגמר גואל ישראל ושכח ולא אמר עננו | לא יחזיר אפי' אם עדיין לא גמר רק רפאינו ואם חזר ברכה לבטל' היא (אלא יאמר עננו בשומע תפלה כיחיד) |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L892) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L345) | רוצה להוסיף בברכה אמצעית<br>מעין הברכה | רשאי |
+| [2](../../ShulchanAruch/Books/OrachChayim/From061.lean#L893) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L346) | בקשת יחיד בתוך ברכה<br>לדעה המובאת | לא יאריך |
+| [3](../../ShulchanAruch/Books/OrachChayim/From061.lean#L894) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L347) | דילג או טעה בברכה אחת מהאמצעיות | חוזר לראש הברכה שטעה בה |
+| [4](../../ShulchanAruch/Books/OrachChayim/From061.lean#L895) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L348) | שליח צבור שגמר גואל ישראל<br>ושכח ולא אמר עננו | לא יחזיר |
 
 ## סימן 120
 
-| סעיף | סוג | תנאים או נושא | תוצאה או לשון שנמצאה |
+| סעיף | סוג | תנאים | תוצאה במודל |
 |---|---|---|---|
-| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L905) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L352) | מנחה | אומרים רצה |
+| [1](../../ShulchanAruch/Books/OrachChayim/From061.lean#L905) | [כלל מנוסח](../../ShulchanAruch/Orach/Generated/From081.lean#L353) | מנחה | אומרים רצה |

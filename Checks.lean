@@ -21,6 +21,14 @@ example : Books.oc515.misses.length = 1 := by decide +kernel
 example : ((Books.eh169.refs.find? (fun r => r.fromSeif == 12)).bind
     (Audit.lookup .eh 169)).map (·.status) = some .layout := by decide +kernel
 
+-- The one-seif siman at the end of OC cannot be covered by a draft or a gap.
+example : Orach.checkSiman 697 [] = false := by decide +kernel
+example : Orach.checkSiman 697
+    [⟨697, 1, .conditional, [.fact "מקרה"], "תוצאה"⟩] = false := by decide +kernel
+example : Orach.checkSiman 697
+    [⟨697, 1, .selected, [.fact "מקרה"], "תוצאה"⟩,
+     ⟨697, 1, .directive, [.fact "מקרה"], "תוצאה"⟩] = false := by decide +kernel
+
 #print axioms resolves_iff_read
 #print axioms Artisan.exactly_one_agrees
 #print axioms Foundations.referral_iff
@@ -30,3 +38,5 @@ example : ((Books.eh169.refs.find? (fun r => r.fromSeif == 12)).bind
 #print axioms Orach.all_answered
 #print axioms Orach.Cases.one_response
 #print axioms Orach.Cases.small_dimensions_iff
+#print axioms Orach.every_seif_has_rule
+#print axioms Orach.Cases.gap_threshold
