@@ -6,6 +6,7 @@ import json
 import sys
 
 import corpus
+import decisions
 from references import extract
 
 PROJECT = corpus.ROOT
@@ -31,31 +32,6 @@ def csv_data(rows):
     writer = csv.writer(out, lineterminator="\n")
     writer.writerows(rows)
     return out.getvalue()
-
-
-def review_table(parts, review, files):
-    lines = ["# הפניות לבדיקת אדם", "",
-             "כל שורה מציגה כתובת שהפענוח האוטומטי לא מצא במהדורה זו. "
-             "כדאי לבדוק את הפענוח, נוסח הדפוס ושיטת המספור לפני שמסיקים שיש טעות בטקסט.", "",
-             "| מקום במקור | לשון ההפניה | יעד שפוענח | מה נמצא ביעד |",
-             "| --- | --- | --- | --- |"]
-    for code, siman, seif, _, phrase, target, s, k, _, _ in review:
-        file = LIB / "Books" / TITLES[code] / f"From{((siman or 1)-1)//SHARD*SHARD+1:03}.lean"
-        name = f"{code}{siman:03}" if siman else code
-        line = files[file].splitlines().index(f"def {name} : Chapter where") + 2 + seif
-        link = f"../{file.relative_to(PROJECT)}#L{line}"
-        addr = f"{HEBREW[code]} {siman}, {seif}" if siman else f"{HEBREW[code]} {seif}"
-        label = f"{HEBREW[target]} {s}" + (f", {k}" if k else "")
-        rows = parts[target]
-        if s > len(rows):
-            note = "מחוץ לטווח הסימנים"
-        elif (target, s) == ("yd", 169):
-            note = "כותרת משותפת עם קס״ח"
-        else:
-            count = len(rows[s-1])
-            note = {1: "סעיף אחד", 2: "שני סעיפים"}.get(count, f"{count} סעיפים")
-        lines.append(f"| [{addr}]({link}) | {phrase} | {label} | {note} |")
-    return "\n".join(lines + [""])
 
 
 def generate(parts):
@@ -124,7 +100,8 @@ def generate(parts):
     review = [r for r in decoded[1:] if r[8] == "review"]
     files[PROJECT / "results/references.csv"] = csv_data(decoded)
     files[PROJECT / "results/review.csv"] = csv_data([decoded[0], *review])
-    files[PROJECT / "results/README.md"] = review_table(parts, review, files)
+    files[PROJECT / "results/README.md"], files[LIB / "ReferenceAudit.lean"] = decisions.render(
+        review, parts, HEBREW, files, TITLES, SHARD)
     files[PROJECT / "results/unparsed.csv"] = csv_data(unparsed)
     print(f"{len(decoded)-1} candidates, {len(review)} out of range, "
           f"{len(unparsed)-1} siman mentions left unclassified")

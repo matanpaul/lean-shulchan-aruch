@@ -18,6 +18,9 @@ example : Books.oc001.refs.map (fun r => (r.siman, r.seif)) = [(47, some 13)] :=
 example : Books.yd160.misses.length = 1 := by decide +kernel
 example : Books.oc515.misses.length = 1 := by decide +kernel
 
+example : ((Books.eh169.refs.find? (fun r => r.fromSeif == 12)).bind
+    (Audit.lookup .eh 169)).map (·.status) = some .layout := by decide +kernel
+
 #print axioms resolves_iff_read
 #print axioms Artisan.exactly_one_agrees
 #print axioms Foundations.referral_iff

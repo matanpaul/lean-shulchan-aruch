@@ -1,10 +1,18 @@
-import ShulchanAruch.Library
+import ShulchanAruch.ReferenceAudit
 
 open ShulchanAruch
 
 def books : List (String × List Chapter) :=
   [("oc", volume .oc), ("yd", volume .yd), ("eh", volume .eh), ("cm", volume .cm),
    ("get", [Books.get]), ("halitzah", [Books.halitzah])]
+
+def shortName : Part → String
+  | .oc => "oc" | .yd => "yd" | .eh => "eh" | .cm => "cm"
+
+def describe : Audit.Destination → String
+  | .body p s k => s!"{shortName p} {s}.{k}"
+  | .get k => s!"get {k}"
+  | .perush64 => "פירוש סדר החליצה ס״ד (מקור חיצוני)"
 
 def findChapter (code : String) (i : Nat) : Option Chapter := do
   let chapters ← books.lookup code
@@ -19,11 +27,17 @@ def showOne (code : String) (s k : String) : IO UInt32 := do
   IO.println text
   for ref in c.refs do
     if ref.fromSeif == j then
-      let dest := match ref.part with
-        | .oc => "oc" | .yd => "yd" | .eh => "eh" | .cm => "cm"
+      let dest := shortName ref.part
       let suffix := ref.seif.map (fun n => s!".{n}") |>.getD ""
       let status := if ref.targetExists then "✓" else "?"
       IO.println s!"{status} {dest} {ref.siman}{suffix}  {ref.phrase}"
+      if let some p := [Part.oc, .yd, .eh, .cm].find? (fun p => shortName p == code) then
+        if let some f := Audit.lookup p i ref then
+          let details := String.intercalate ", " (f.alternatives.map describe)
+          IO.println <| match f.status with
+            | .variant => "  נוסח חלופי לבדיקה ← " ++ details
+            | .layout => "  מיפוי לפי ההקשר ← " ++ details
+            | .unresolved => "  אין תיקון מאומת"
   return 0
 
 /-- Emit canonical one-based coordinates for either a text search or a full audit. -/

@@ -1,21 +1,34 @@
-# הפניות לבדיקת אדם
+# בירור 15 ההפניות
 
-כל שורה מציגה כתובת שהפענוח האוטומטי לא מצא במהדורה זו. כדאי לבדוק את הפענוח, נוסח הדפוס ושיטת המספור לפני שמסיקים שיש טעות בטקסט.
+**2 בעיות מיפוי, 10 קריאות חלופיות עם יעד מתאים ו־3 הפניות ללא תיקון מוכח.**
+כל המספרים פוענחו ככתוב בייצוא למברג. בכל 15 המקרים ההפניה נמצאת בתגית small של המקור. סימון העיצוב לבדו אינו מזהה מחבר או עורך. אין כאן הוכחה לשיבוש שחיבר ר׳ יוסף קארו או לכשל הלכתי.
 
-| מקום במקור | לשון ההפניה | יעד שפוענח | מה נמצא ביעד |
-| --- | --- | --- | --- |
-| [אורח חיים 515, 3](../ShulchanAruch/Books/OrachChayim/From481.lean#L517) | לעיל סי' תי"ג סעי' ו' | אורח חיים 413, 6 | סעיף אחד |
-| [אורח חיים 565, 2](../ShulchanAruch/Books/OrachChayim/From541.lean#L406) | וע"ל סי' רל"ד סעיף ד' | אורח חיים 234, 4 | שני סעיפים |
-| [יורה דעה 160, 20](../ShulchanAruch/Books/YorehDeah/From121.lean#L798) | לקמן סי' קס"ט | יורה דעה 169 | כותרת משותפת עם קס״ח |
-| [אבן העזר 37, 2](../ShulchanAruch/Books/EvenHaEzer/From001.lean#L805) | ע"ל סי' קס"ד סעיף י"א | אבן העזר 164, 11 | 8 סעיפים |
-| [אבן העזר 66, 11](../ShulchanAruch/Books/EvenHaEzer/From061.lean#L106) | וע"ל סי' ק' סעיף ל' | אבן העזר 100, 30 | 16 סעיפים |
-| [אבן העזר 125, 16](../ShulchanAruch/Books/EvenHaEzer/From121.lean#L89) | וע' סי' קנ"ד סעיף מ"ח | אבן העזר 154, 48 | 24 סעיפים |
-| [אבן העזר 145, 5](../ShulchanAruch/Books/EvenHaEzer/From121.lean#L645) | וע"ל סי' קכ"ד סעיף קל"א | אבן העזר 124, 131 | 9 סעיפים |
-| [אבן העזר 169, 12](../ShulchanAruch/Books/EvenHaEzer/From121.lean#L1106) | וע"ל סעיף ס"ד | אבן העזר 169, 64 | 56 סעיפים |
-| [חושן משפט 58, 4](../ShulchanAruch/Books/ChoshenMishpat/From001.lean#L1147) | לקמן סי' פ"ג סעיף ה' | חושן משפט 83, 5 | 4 סעיפים |
-| [חושן משפט 73, 8](../ShulchanAruch/Books/ChoshenMishpat/From061.lean#L385) | לקמן סי' נ"ז סעיף ט"ו | חושן משפט 57, 15 | שני סעיפים |
-| [חושן משפט 121, 11](../ShulchanAruch/Books/ChoshenMishpat/From121.lean#L21) | לקמן סי' קס"ח ס"ט | חושן משפט 168, 9 | שני סעיפים |
-| [חושן משפט 243, 7](../ShulchanAruch/Books/ChoshenMishpat/From241.lean#L67) | וע"ל ריש סי' כ"ט סעיף ד' | חושן משפט 29, 4 | 3 סעיפים |
-| [חושן משפט 268, 3](../ShulchanAruch/Books/ChoshenMishpat/From241.lean#L586) | לעיל סי' רכ"ב סעיף י"ח | חושן משפט 222, 18 | 4 סעיפים |
-| [חושן משפט 290, 12](../ShulchanAruch/Books/ChoshenMishpat/From241.lean#L999) | כדלעיל סי' נ"ז סעיף ח' | חושן משפט 57, 8 | שני סעיפים |
-| [חושן משפט 368, 1](../ShulchanAruch/Books/ChoshenMishpat/From361.lean#L139) | ע"ל סי' שפ"א ס"ג | חושן משפט 381, 3 | סעיף אחד |
+השווינו את הקבצים לתורת אמת ולוויקיטקסט. הנוסחים המשווים עשויים להיות תלויים זה בזה. לא אימתנו את כל דפי הדפוס המקורי, ולכן אי אפשר להפריד בכל מקרה בין שיבוש בדפוס, בהעתקה או בתמלול הדיגיטלי.
+
+קישורי המקור מובילים לשורה המדויקת ב־Lean. קישורי היעד הם הצעות מנומקות. המספרים המקוריים נשמרו גם כאשר יש חלופה טובה. [בדיקה גולמית](review.csv) · [שכבת הבירור ב־Lean](../ShulchanAruch/ReferenceAudit.lean)
+
+| מקור | לשון ההפניה בייצוא | סיווג | יעד לבדיקה | ראיות |
+| --- | --- | --- | --- | --- |
+| [אורח חיים 515, 3](../ShulchanAruch/Books/OrachChayim/From481.lean#L517) | לעיל סי' תי"ג סעי' ו' | נוסח חלופי | [אורח חיים 513, 6](../ShulchanAruch/Books/OrachChayim/From481.lean#L483) | שני הנוסחים המשווים קוראים תקי״ג. שם נדונה נאמנותו של מסיח לפי תומו על מועד הטלת ביצה ביום טוב. בתיג יש רק סעיף אחד. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקטו_ג) |
+| [אורח חיים 565, 2](../ShulchanAruch/Books/OrachChayim/From541.lean#L406) | וע"ל סי' רל"ד סעיף ד' | נוסח חלופי | [אורח חיים 294, 4](../ShulchanAruch/Books/OrachChayim/From241.lean#L845) · [אורח חיים 294, 5](../ShulchanAruch/Books/OrachChayim/From241.lean#L846) | שני העדים מפנים לרצ״ד. סעיפים ד–ה עוסקים בחזרה בתפילה בעקבות השמטה. גם המגן אברהם על אתר מציין רצ״ד. המחלץ המקורי החמיץ את היעד השני. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תקסה_ב) |
+| [יורה דעה 160, 20](../ShulchanAruch/Books/YorehDeah/From121.lean#L798) | לקמן סי' קס"ט | מיפוי | [יורה דעה 168, 17](../ShulchanAruch/Books/YorehDeah/From121.lean#L938) | המספר קס״ט מופיע גם בשני העדים. בייצוא יש כותרת משותפת קס״ח–קס״ט. סעיף יז שם מזכיר הלוואה באמצעות אפוטרופוס של יתומים. יז הוא מראה מקום מסייע, לא מספר שנדפס בהפניה. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_יורה_דעה_קס_כ) |
+| [אבן העזר 37, 2](../ShulchanAruch/Books/EvenHaEzer/From001.lean#L805) | ע"ל סי' קס"ד סעיף י"א | נוסח חלופי | [אבן העזר 169, 11](../ShulchanAruch/Books/EvenHaEzer/From121.lean#L1105) | בשני העדים קס״ט. סעיף יא שם דן בעדות נשים על גיל. ההפניה הנוספת לקנ״ה טו חוזרת לקס״ט. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_אבן_העזר_לז_ב) |
+| [אבן העזר 66, 11](../ShulchanAruch/Books/EvenHaEzer/From061.lean#L106) | וע"ל סי' ק' סעיף ל' | פתוח | — | גם שני העדים קוראים ל׳, אך יש רק 16 סעיפים. ק׳ ו׳ דן במנהג ובכתובה שאינה מקוימת ומפנה חזרה לסימן ס״ו. זו השערה טובה, בלי עד לנוסח ו׳. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_אבן_העזר_סו_יא) |
+| [אבן העזר 125, 16](../ShulchanAruch/Books/EvenHaEzer/From121.lean#L89) | וע' סי' קנ"ד סעיף מ"ח | נוסח חלופי | [אבן העזר 126, 48](../ShulchanAruch/Books/EvenHaEzer/From121.lean#L157) | שני העדים קוראים קכ״ו. קכ״ו מח עוסק באותיות שנדבקו ומפנה במפורש בחזרה לקכ״ה טז. חלקת מחוקק ס״ק כו מציע קנ״ד מח. גם בסדר הגט מח יש עניין קרוב. השארנו את המחלוקת גלויה. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_אבן_העזר_קכה_טז) |
+| [אבן העזר 145, 5](../ShulchanAruch/Books/EvenHaEzer/From121.lean#L645) | וע"ל סי' קכ"ד סעיף קל"א | נוסח חלופי | [סדר הגט 100](../ShulchanAruch/Books/SederHaGet/From001.lean#L110) | שני העדים קוראים קנ״ד ק׳ ואחר כך ״לא משמע כך״. סדר הגט ק׳ משתמש בלשון ״אמות״ ומפנה חזרה לקמ״ה ה׳. ההבדל כולל גם שלילה, ולכן אין להסתפק בתיקון המספר. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_אבן_העזר_קמה_ה) |
+| [אבן העזר 169, 12](../ShulchanAruch/Books/EvenHaEzer/From121.lean#L1106) | וע"ל סעיף ס"ד | מיפוי | [פירוש סדר החליצה ס״ד, עמ׳ נו–נז](https://www.gov.il/BlobFolder/legalinfo/halitza/he/קונטרס%20סדר%20חליצה.pdf#page=78) | המחלץ התעלם מהמילים ״בפי׳ סדר החליצה״. בפירוש מרן הבית יוסף, אות סד, נדונה חליצה בישיבה כשאין אפשרות לעמוד. האות מפרשת את סעיף מו בסדר חליצה. אין כאן הפניה לסעיף סד בגוף הסימן. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_אבן_העזר_קסט_יב) |
+| [חושן משפט 58, 4](../ShulchanAruch/Books/ChoshenMishpat/From001.lean#L1147) | לקמן סי' פ"ג סעיף ה' | פתוח | — | בוויקיטקסט ה׳ ובתורת אמת ו׳. בפ״ג יש ארבעה סעיפים. פ״ג ב׳ מתאים במיוחד לשאלת קבלת הכסף בשתיקה ומזכיר את נ״ח, אך לא נמצא עד לנוסח ב׳. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_נח) |
+| [חושן משפט 73, 8](../ShulchanAruch/Books/ChoshenMishpat/From061.lean#L385) | לקמן סי' נ"ז סעיף ט"ו | נוסח חלופי | [חושן משפט 97, 15](../ShulchanAruch/Books/ChoshenMishpat/From061.lean#L1005) · [חושן משפט 97, 30](../ShulchanAruch/Books/ChoshenMishpat/From061.lean#L1020) | ויקיטקסט משמר נ״ז. בתורת אמת צ״ז ויש שם גם טו וגם ל. סעיף ל מפנה חזרה לטו ולע״ג בעניין השבועה לשלם. המחלץ המקורי בדק רק את טו. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_עג_ח) |
+| [חושן משפט 121, 11](../ShulchanAruch/Books/ChoshenMishpat/From121.lean#L21) | לקמן סי' קס"ח ס"ט | נוסח חלופי | [חושן משפט 185, 9](../ShulchanAruch/Books/ChoshenMishpat/From181.lean#L85) | בוויקיטקסט נשאר קס״ח, אבל הסמ״ע על אתר מצביע על קפ״ה ט׳, כמו תורת אמת. היעד עוסק בסרסור שאינו יודע אצל מי משכן. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_קכא_יא) |
+| [חושן משפט 243, 7](../ShulchanAruch/Books/ChoshenMishpat/From241.lean#L67) | וע"ל ריש סי' כ"ט סעיף ד' | נוסח חלופי | [חושן משפט 39, 4](../ShulchanAruch/Books/ChoshenMishpat/From001.lean#L751) | שני העדים קוראים ל״ט. בסעיף ד׳ מופיעים מחאה על כתיבת השטר ומראה מקום נגדי לרמ״ג ז׳. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_רמג_ז) |
+| [חושן משפט 268, 3](../ShulchanAruch/Books/ChoshenMishpat/From241.lean#L586) | לעיל סי' רכ"ב סעיף י"ח | נוסח חלופי | [חושן משפט 232, 18](../ShulchanAruch/Books/ChoshenMishpat/From181.lean#L1038) | שני העדים קוראים רל״ב. בסעיף יח מופיעה זכייה בדבר שלא היה ידוע לסרסור והפניה חזרה לרס״ח. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_רסח_ג) |
+| [חושן משפט 290, 12](../ShulchanAruch/Books/ChoshenMishpat/From241.lean#L999) | כדלעיל סי' נ"ז סעיף ח' | נוסח חלופי | [חושן משפט 37, 8](../ShulchanAruch/Books/ChoshenMishpat/From001.lean#L703) | שני העדים קוראים ל״ז. סעיף ח׳ מונה אפוטרופוסים ככשרים לעדות ומפנה בחזרה לסימן ר״צ. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_רצ_יב) |
+| [חושן משפט 368, 1](../ShulchanAruch/Books/ChoshenMishpat/From361.lean#L139) | ע"ל סי' שפ"א ס"ג | פתוח | — | שני העדים משמרים שפ״א ג׳. שפ״א כולל סעיף יחיד בעניין ספסל שנשבר. שס״א ג׳ דן בייאוש בגזלה וקפ״א ג׳ בהצלה. אף אחד מהם אינו מאומת כתיקון. [ויקיטקסט](https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_שסח_א) |
+
+### עדי נוסח
+
+ייצואי תורת אמת דרך ספריא לפי חלקים
+
+[אורח חיים](https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Orach%20Chayim/Hebrew/Torat%20Emet%20363.json) · [יורה דעה](https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Yoreh%20De%27ah/Hebrew/Torat%20Emet%20357.json) · [אבן העזר](https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Even%20HaEzer/Hebrew/Torat%20Emet%20357.json) · [חושן משפט](https://storage.googleapis.com/sefaria-export/json/Halakhah/Shulchan%20Arukh/Shulchan%20Arukh%2C%20Choshen%20Mishpat/Hebrew/Torat%20Emet%20363.json)
+
+הפקודה האופציונלית `python3 tools/audit.py` מאמתת את חתימות ארבעת העותקים ואת 15 הקריאות בתורת אמת. ויקיטקסט והפירוש נבדקו בנפרד. בדיקת Lean מוכיחה שההפניות קיימות ברשימות, שהמיפויים הפנימיים בטווח ושהכתובות המקוריות אינן בטווח. הזיהוי של הפירוש החיצוני והתאמת התוכן הם תוצאות מחקר.
