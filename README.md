@@ -1,5 +1,30 @@
 # שולחן ערוך ב־Lean 4
 
+## What can a formal model tell us about a text?
+
+[Orach Chayim 55:16](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.55.16?lang=bi) describes two adjoining courtyards. Nine people in the larger courtyard and one in the smaller count together for a minyan. Five in each do not. What about six and four? The passage mentions a majority, but applying that reason to another division of the ten is an interpretive step.
+
+We use [Lean 4](https://lean-lang.org/) to make steps like that visible. The goal is to trace a claim to its wording, state the assumptions behind a reading, and find cases where two readings disagree or leave a question open. Lean checks what follows from the encoded assumptions. Readers still have to judge whether those assumptions fit the text. This is a study and research project and provides no practical halachic rulings.
+
+**Start with the source.** The default import contains the four Hebrew volumes from the [Lemberg editions on Sefaria](SOURCES.md), including the glosses printed in those editions. The [research layer](ShulchanAruch/Research/Interpretations.lean) is a separate import. Its [attribution audit](results/consistency/oc/provenance.md) and [commentary studies](results/consistency/oc/competition.md) let you inspect the evidence for a reading.
+
+```sh
+lake build
+lake env lean --run Read.lean oc 55 16
+```
+
+**Companion project.** [Lean Israel Law](https://matanpaul.github.io/lean-israel-law/) applies the same approach to Israeli legislation. Both projects connect formal claims to specific source passages and make the assumptions available for inspection. Here we can also compare how commentators read the same words. [Browse the legislation project on GitHub](https://github.com/matanpaul/lean-israel-law).
+
+## מה אפשר ללמוד ממודל פורמלי?
+
+[באורח חיים נ״ה ט״ז](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.55.16?lang=he) מתוארות שתי חצרות סמוכות. תשעה בגדולה ואחד בקטנה מצטרפים למניין. חמישה בכל חצר אינם מצטרפים. ומה הדין בשישה וארבעה? הסעיף מזכיר את הרוב, אבל החלת הטעם על חלוקה נוספת היא צעד פרשני.
+
+המטרה היא לאפשר לקורא לחזור מלשון הטענה למילות הסעיף, לבחון את ההנחות של כל קריאה ולמצוא מקרים שבהם הקריאות חולקות או מותירות שאלה פתוחה. Lean בודק מה נובע מן ההנחות שקודדו. את התאמת ההנחות למקור צריך לבחון בלימוד הטקסט. המיזם נועד ללימוד ולמחקר ואינו פסק הלכה.
+
+[המיזם המקביל, Lean Israel Law](https://matanpaul.github.io/lean-israel-law/), משתמש באותה דרך עיון בחקיקה הישראלית. בשני המיזמים אפשר לעבור מהטענה הפורמלית אל הסעיף שעליו היא נשענת ולבדוק את ההנחות שביסודה. כאן אפשר גם להשוות בין קריאות של מפרשים שונים באותו סעיף.
+
+## קריאה במהדורה ובשכבת המחקר
+
 כל ארבעת חלקי השולחן ערוך במהדורות למברג של ספריא זמינים לקריאה ולחיפוש ב־Lean. ברירת המחדל של `import ShulchanAruch` ושל [Read.lean](Read.lean) כוללת את נוסח המהדורה המנורמל, הכתובות ובדיקות המספור בלבד. ההגהות שבמהדורה נשמרות במקומן.
 
 > **כלל מחייב. אסור לייחס לשולחן ערוך עצמו הכרעה שהציע מפרש או שהסקנו בעצמנו.** יש לתעד אותה בנפרד, לציין מי הציע אותה ולהבחין בין דבריו לבין ההנחות שהוספנו בקידוד.
