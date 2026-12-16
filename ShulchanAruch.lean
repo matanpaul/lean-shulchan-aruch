@@ -8,3 +8,4 @@ import ShulchanAruch.Orach.DetailCases
 import ShulchanAruch.Consistency.Registry
 import ShulchanAruch.Consistency.Proofs
 import ShulchanAruch.Consistency.Cases
+import ShulchanAruch.Consistency.Commentary

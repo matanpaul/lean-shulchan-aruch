@@ -16,6 +16,8 @@ check:
 	python3 tools/check.py
 	python3 tools/consistency.py --check
 	python3 tools/review.py --check
+	python3 tools/expanded_review.py
+	python3 tools/commentary.py --check
 
 generate:
 	python3 tools/generate.py --write
@@ -27,3 +29,5 @@ consistency:
 	python3 tools/profiles.py --write
 	python3 tools/consistency.py --write
 	python3 tools/review.py --write
+	python3 tools/expanded_review.py --write
+	python3 tools/commentary.py --write

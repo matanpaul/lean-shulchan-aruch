@@ -190,6 +190,7 @@ def reports(code, results, rows, ps):
                       "ממצאים שתלויים בהקשר מוצגים בנפרד ואינם סוגרים פערי כיסוי.")
     if code == "oc":
         summary[2] += " · [בירור 141 ההתראות המקוריות](review.md)"
+        summary[2] += " · [בירור 1,348 ההתראות הנוספות](expanded.md) · [פירושים](commentary.md)"
     out = {}
     for kind, (title, description) in KINDS.items():
         if kind.startswith("context_") and not contextual_pairs:
