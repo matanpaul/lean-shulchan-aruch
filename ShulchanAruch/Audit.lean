@@ -1,4 +1,4 @@
-import ShulchanAruch.Library
+import ShulchanAruch.Research.References
 
 namespace ShulchanAruch.Audit
 

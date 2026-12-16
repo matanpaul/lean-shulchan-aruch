@@ -129,7 +129,7 @@ def render(experiments, rows, ps):
             if (witness is not None) != ((a, b) in case.remaining):
                 raise ValueError(f"Experiment and enumeration disagree {key} {a} {b}")
             counts[wave, witness is not None] += 1
-            label = "מהקשר" if wave == "context" else "מקורי"
+            label = "מבירור ההקשר" if wave == "context" else "מהסריקה הקודמת"
             finding = "אין חפיפה" if witness is None else "עדיין חופף"
             body += [f"* **{a}–{b} · {label} · {finding}**"]
             for j in (a, b):
@@ -139,10 +139,11 @@ def render(experiments, rows, ps):
             if witness is not None:
                 body += ["  * קלט משותף בעותק · `" + json.dumps(witness, ensure_ascii=False) + "`"]
         body.append("")
-    lines = ["# פירושים ובדיקות לפי זוג", "", "[סריקת היסוד](README.md) · [הערות הפירושים](commentary.md) · "
+    lines = ["# ניסויים בפירושים חיצוניים לפי זוג", "", "[סריקת קידוד הבסיס](README.md) · [הערות הפירושים](commentary.md) · "
              "[בירור ההקשר](context-review.md) · [מבחני Lean](../../../ShulchanAruch/Consistency/Experiments.lean)",
              "", "להשוואה עם קלט משלכם הריצו למשל `lake env lean --run Compare.lean 53 19` והוסיפו נתונים לפי שמות התנאים.", "",
-             "לכל סעיף נבדק עותק נפרד. בתנאי כל זוג מוצגים רק השינויים. "
+             "לכל סעיף נבדק עותק נפרד של קידוד הבסיס. הציטוטים במירכאות הם מנוסח המהדורה. "
+             "תוספות התנאים הן קידוד מחקרי של הפירושים. בתנאי כל זוג מוצגים רק השינויים. "
              "בשני המצבים נבדק ב־Lean אילו זוגות חופפים בסעיף כולו, ושלא נוצרו ענפים בלתי אפשריים או פערים בתחומים שהוגדרו. "
              "בדיקה מצומצמת בוחנת אם עדיין יש חפיפה בתרחיש מסוים. בהשערת קידוד יש גם מסקנה של עורכי המודל שאינה נאמרת במפורש בפירוש. "
              "היעדר חפיפה אינו מוכיח שלכל מצב יש תשובה או שהנחת הפירוש מחייבת.", "",

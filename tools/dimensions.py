@@ -17,6 +17,7 @@ COLUMNS = "siman seif row anchor result answer grounds additional rationale".spl
 GROUNDS = {"doubt", "precaution", "custom", "preference", "education", "torah", "rabbinic", "freeSide"}
 PAIRS = {"conflict", "context_conflict", "divergence", "context_divergence"}
 SUKKAH = 640, 1
+INFERENCE = "editorial_inference:sukkah_priority"
 FORCE = dict(required="duty", forbidden="prohibition", permitted="permission",
              exempt="exemption", liable="liability", preferred="preference",
              practiced="practice", avoided="practice", uncertain="open")
@@ -109,9 +110,12 @@ def coverage(rows, p, projected, profile):
     return len(groups), missing
 
 
-def check_section(item, rows, p, notes):
+def check_section(item, rows, p, notes, priority=False, screened=False):
     key = item["siman"], item["seif"]
-    cs, profile, expected = projection(rows, p, notes, key == SUKKAH)
+    enabled = priority and key == SUKKAH
+    if item["origin"] != (INFERENCE if enabled else "editorial:screened" if screened else "editorial"):
+        raise ValueError(f"Unexpected interpretation at {key}")
+    cs, profile, expected = projection(rows, p, notes, enabled)
     if item["book"] != "oc" or item["outcomes"] != expected:
         raise ValueError(f"Outcome mismatch at {key}")
     normalized = []
@@ -139,16 +143,21 @@ def check_section(item, rows, p, notes):
     if seen != missing:
         raise ValueError(f"Relative coverage mismatch {key} {seen ^ missing}")
     if key == SUKKAH:
-        conflicts = [f["rows"] for f in item["without_priority"] if f["kind"] == "conflict"]
-        if sorted(conflicts) != [[1, 2], [1, 3]] or item["findings"] or missing:
+        conflicts = [f["rows"] for f in item["findings"] if f["kind"] == "conflict"]
+        if sorted(conflicts) != ([] if enabled else [[1, 2], [1, 3]]) or missing:
             raise ValueError("Recheck the independent exemptions in OC 640:1")
     return count
 
 
-def scan(rows, ps, notes, key=None):
-    subprocess.run(["lake", "build", "ShulchanAruch.Consistency.OCOutcomes"],
+def scan(rows, ps, notes, key=None, priority=False, keep=None):
+    subprocess.run(["lake", "build", "ShulchanAruch.Consistency.OCOutcomes",
+                    "ShulchanAruch.Research.Sukkah", "ShulchanAruch.Research.Quarantine"],
                    cwd=ROOT, check=True, stdout=sys.stderr)
     cmd = ["lake", "env", "lean", "--run", "ActionScan.lean"]
+    if keep is not None:
+        cmd.append("--screened")
+    if priority:
+        cmd.append("--sukkah-priority")
     if key:
         cmd.extend(map(str, key))
     result = subprocess.run(cmd, cwd=ROOT, capture_output=True, encoding="utf-8")
@@ -159,7 +168,12 @@ def scan(rows, ps, notes, key=None):
         raise ValueError("Incomplete or repeated OC address")
     for item in items:
         addr = item["siman"], item["seif"]
-        item["groups"] = check_section(item, rows[addr], ps.get(addr, Profile()), notes.get(addr, {}))
+        cs, p = rows[addr], ps.get(addr, Profile())
+        if keep is not None:
+            cs = [c if (*addr, j) in keep else replace(c, role="reference")
+                  for j, c in enumerate(cs, 1)]
+            p = replace(p, tags={j: t for j, t in p.tags.items() if (*addr, j) in keep})
+        item["groups"] = check_section(item, cs, p, notes.get(addr, {}), priority, keep is not None)
     return items
 
 
@@ -169,7 +183,7 @@ def findings(items):
 
 
 def commentary(active, items, ps):
-    """Recompute the earlier experiments, separately from the source-only scan."""
+    """Compare prior commentary experiments with the baseline editorial scan."""
     import competition
     import refinements
     comparison = competition.run()[0]
@@ -181,6 +195,9 @@ def commentary(active, items, ps):
         if f["kind"] != "conflict":
             continue
         addr = key[:2]
+        if addr == SUKKAH:
+            stages[key] = "priority"
+            continue
         family = f["reading"], f["issue"]
         if any(live[addr][j] != v for j, (r, i, v) in ps[addr].tags.items() if (r, i) == family):
             raise ValueError(f"Revisit commentary interpretation {key}")
@@ -220,7 +237,7 @@ def short(text):
     return text.replace("|", " / ").replace("\n", " ").replace("<", "&lt;").replace(">", "&gt;")
 
 
-STAGES = {"experiment": "הפרדה בניסוי הראשון", "disputed": "מחלוקת מתועדת",
+STAGES = {"priority": "רק בהנחת קדימות חיצונית", "experiment": "הפרדה בניסוי הראשון", "disputed": "מחלוקת מתועדת",
           "conditional": "פתרון לפי קריאה אחת לפחות", "refined": "פתרון בבדיקה חוזרת",
           "pending": "פתוח בחלק מהקלטים"}
 
@@ -242,11 +259,12 @@ def render(items, baseline, rows, ps, notes):
         f"נסרקו {stats['sections']:,} סעיפים, {stats['operational']:,} שורות מעשיות "
         f"ו־{stats['pairs']:,} זוגות. נותרו **{stats['conflict']} התראות באותה שיטה** "
         f"ב־{len({k[:2] for k in stages})} סעיפים ו־**{stats['gap']} פערים בתחומים המוצהרים**. "
-        "אלה תוצאות של הקידוד. לא הוכחה סתירה בנוסח הספר.", "",
-        "[סריקת המקור](README.md) · [תוצאות מלאות](dimensions.jsonl) · "
+        "שתי הסריקות בוחנות קידוד מחקרי בלי להחיל את הנחת הפטור העצמאי בתר״מ א. "
+        "לא הוכחה סתירה בנוסח הספר.", "",
+        "[סריקת קידוד הבסיס](README.md) · [תוצאות מלאות](dimensions.jsonl) · "
         "[הערות לפי שורה](../../../rules/consistency/oc-dimensions.tsv) · "
         "[בדיקות Lean](../../../ShulchanAruch/Consistency/DimensionCases.lean)", "",
-        "| מדד | סריקת המקור | לאחר ההפרדה |", "|---|---:|---:|"]
+        "| מדד | קידוד הבסיס | לאחר ההפרדה בלבד |", "|---|---:|---:|"]
     for key, title in [("conflict", "התראות בין שתי תשובות באותה שיטה"), ("gap", "פערים בתחום מוצהר"),
                        ("questions", "שאלות עם תחום מוצהר"), ("unreachable", "שורות בלתי אפשריות"),
                        ("divergence", "הבדלים בין שיטות"), ("context_divergence", "הבדלים תלויי הקשר בין שיטות"),
@@ -257,16 +275,18 @@ def render(items, baseline, rows, ps, notes):
         f"ב־{stats['qualified']:,} שורות יש לפחות מאפיין נוסף, לרבות מנהג והעדפה הנגזרים מתפקיד השורה. "
         f"מתוך 47 תוצאות שסומנו בעבר בספק, {force['open']} נשארו ללא תשובה מכריעה. "
         "תוצאה מקומית כמו סיווג רשות נשארת בשאלה שלה. פטור מעונש אינו היתר.", "",
-        "## ארבע התראות ששינו מעמד", "",
+        "## שתי התראות ששינו מעמד", "",
         "* **ט״ו ה · 2–4** הכשר מפורש מול ספק בכשרות. השורה השנייה בזוג אינה קביעה שהציצית פסולה. "
         "הספק נשאר ברשימת השאלות הפתוחות.",
         "* **תר״מ א · 2–3** חיוב מספק וחיוב מצד החירות מובילים לאותה ישיבה. "
-        "שתי העילות נשמרות גם בקלט משותף.",
-        "* **תר״מ א · 1–2 ו־1–3** כאן שינוי התוצאה לבדו אינו מספיק. "
-        "הוחלה [ההנחה שנבדקה לגבי פטור עצמאי](refinements.md), בשאלת הישיבה בלבד. "
+        "שתי העילות נשמרות גם בקלט משותף.", "",
+        "## ניסוי חיצוני נפרד בתר״מ א", "",
+        "**שורות 1–2 ו־1–3** נשארות ברשימת ההתראות. [בניסוי נפרד](priority.json) "
+        "החילו העורכים [הנחת פטור עצמאי שהסיקו מן הפירושים](refinements.md) בשאלת הישיבה בלבד. "
         "צד החירות מסיר את פטור העבדות בלי להסיר פטור עצמאי אחר. "
         "בכל 32 ההשמות נבדקה התאמה למודל הקודם, כולל פסילת הצירוף נקבה ודאית וספק מין.", "",
-        "ללא תנאי הפטור העצמאי היו נותרות 41 התראות. בי״ז ב השורה על ציצית כבר חייבה מספק. "
+        "רק בהפעלת `python3 tools/dimensions.py --sukkah-priority` נותרות 39 התראות. "
+        "בי״ז ב השורה על ציצית כבר חייבה מספק. "
         "השאלה אם מדובר בעבד גמור אינה מוכרעת בתוויות, ולכן ההפרדה לבדה אינה פותרת את הזוג שם.", "",
         "## שלושת הפערים בתחומים המוצהרים", "",
         "הגבולות נבדקו ב־Lean בשני הכיוונים בכל תחום מוצהר. העמודה האחרונה מציגה קלט לדוגמה בלבד.", "",
@@ -279,14 +299,15 @@ def render(items, baseline, rows, ps, notes):
         for f in item["findings"]:
             if f["kind"] == "gap":
                 lines.append(f"| {addr[0]}.{addr[1]} | {boundaries[addr]} | {describe(f['facts'])} |")
-    lines += ["", "כל שלושת הפערים היו קיימים בסריקה הקודמת. תחום הישיבה החדש בתר״מ א מכוסה. "
+    lines += ["", "כל שלושת הפערים היו קיימים בסריקה הקודמת. תחום הישיבה בתר״מ א נבדק רק בניסוי הנפרד. "
               "בבדיקת הרוחב והעומק מונים מספרים טבעיים לפי המודל. "
               "אין להסיק מן הדוח על שברי טפח.", "",
               "## התראות באותה שיטה וההשוואה לפירושים", "",
               f"מבין {len(stages)} ההתראות, ב־{resolved} נמצאה הפרדה לפי הנחות של אחד הניסויים, "
+              f"ב־{levels['priority']} זוגות אחרים ההפרדה תלויה בהנחת הפטור העצמאי, "
               f"{levels['disputed']} זוגות מייצגים שתי מחלוקות מתועדות, וב־{levels['pending']} זוגות "
               "אין עדיין תשובה יחידה לכל קלט גם אחרי הניסויים. "
-              "הפירושים אינם מחליפים את סריקת המקור. לכל זוג נבדק שהמיפוי ששימש את הניסוי נותר בתוקף.", "",
+              "ניסויי הפירושים מוצגים בנפרד מקידוד הבסיס. הנחת הפטור נבדקת בנפרד ב־Lean.", "",
               "[הניסוי הראשון](experiments.md) · [השוואת מפרשים](competition.md) · "
               "[הבירור החוזר](refinements.md)", "",
               "| סעיף ושורות | שאלה | שתי התוצאות | מעמד לאחר העיון בפירושים | קלט משותף |",
@@ -297,11 +318,11 @@ def render(items, baseline, rows, ps, notes):
         lines.append(f"| {row_id(key)} | `{f['issue']}` | `{a}` · `{b}` | {STAGES[stages[key]]} "
                      f"| {describe(f['facts'])} |")
     lines += ["", "## שאלות ללא תשובה מכריעה", "",
-              f"ב־{stats['groups']:,} צירופים של סעיף, שיטה ושאלה עם תנאים מפורשים נבדק אם קלט שהפעיל "
+              f"ב־{stats['groups']:,} צירופים של סעיף, שיטה ושאלה עם תנאים שקודדו נבדק אם קלט שהפעיל "
               f"שורה כלשהי נותר בלי תשובה מכריעה. נמצאו {stats['no_answer']} צירופים כאלה. "
               "בכל אחד מהם מופעלת שורת ספק. בדיקה זו אינה מגדירה מראש את כל הקלטים האפשריים. "
               "לא מחברים את הספירה לשלושת הפערים המוצהרים.", "",
-              "| סעיף ושורה לדוגמה | שיטה ושאלה | לשון הספק | קלט לדוגמה |", "|---|---|---|---|"]
+              "| סעיף ושורה לדוגמה | שיטה ושאלה | הספק בקידוד | קלט לדוגמה |", "|---|---|---|---|"]
     for item in items:
         addr = item["siman"], item["seif"]
         for f in item["no_answer"]:
@@ -339,11 +360,19 @@ def sync(path, text, write):
         raise SystemExit(f"Stale {path}. Run make consistency.")
 
 
+def with_priority(items, variant):
+    if variant["origin"] != INFERENCE or (variant["siman"], variant["seif"]) != SUKKAH:
+        raise ValueError("Expected the explicit OC 640:1 priority experiment")
+    return [variant if (r["siman"], r["seif"]) == SUKKAH else r for r in items]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--write", action="store_true")
     mode.add_argument("--check", action="store_true")
+    mode.add_argument("--sukkah-priority", action="store_true",
+                      help="Opt into the editorial OC 640:1 independent-exemption inference")
     parser.add_argument("address", nargs="*", type=int)
     args = parser.parse_args()
     _, rows, ps = load()["oc"]
@@ -352,7 +381,9 @@ def main():
         parser.error("Use SIMAN SEIF without flags")
     notes = annotations(rows, ps)
     sync(TARGET, lean(notes), args.write)
-    items = scan(rows, ps, notes, key)
+    if args.sukkah_priority and key and key != SUKKAH:
+        parser.error("The priority experiment applies only to OC 640:1")
+    items = scan(rows, ps, notes, key, args.sukkah_priority)
     if key:
         p = ps.get(key, Profile())
         items[0]["source"] = [
@@ -361,13 +392,24 @@ def main():
             for j, (r, i, v) in sorted(p.tags.items())]
         print(json.dumps(items[0], ensure_ascii=False, indent=2))
         return
+    if args.sukkah_priority:
+        print("OC dimensions", INFERENCE, dict(summary(items)))
+        return
+    if not (args.write or args.check):
+        print("OC dimensions editorial", dict(summary(items)))
+        return
     baseline = list(map(json.loads, (REPORT / "scan.jsonl").read_text().splitlines()))
     if [(x["siman"], x["seif"]) for x in baseline] != list(rows):
-        raise ValueError("Run the source scan first")
+        raise ValueError("Run the baseline editorial scan first")
     records = "".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n" for r in items)
     sync(REPORT / "dimensions.jsonl", records, args.write)
     sync(REPORT / "dimensions.md", render(items, baseline, rows, ps, notes), args.write)
-    print("OC dimensions", dict(summary(items)))
+    print("OC dimensions editorial", dict(summary(items)))
+    variant, = scan(rows, ps, notes, SUKKAH, priority=True)
+    alternate = summary(with_priority(items, variant))
+    experiment = dict(origin=INFERENCE, section=variant, totals=dict(alternate))
+    sync(REPORT / "priority.json", json.dumps(experiment, ensure_ascii=False, indent=2) + "\n", args.write)
+    print("OC dimensions", INFERENCE, dict(alternate))
 
 
 if __name__ == "__main__":

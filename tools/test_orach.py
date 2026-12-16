@@ -34,6 +34,10 @@ class OrachTests(unittest.TestCase):
         self.assertEqual([entry[1][-1] for entry in rules[31, 2]], ["שיטת המחבר", "מנהג הרמ״א"])
         self.assertEqual(len(rules[515, 3]), 5)
         self.assertEqual(len(rules[697, 1]), 4)
+        # The permission in 325:11 cannot be detached from the indirect method.
+        effect = rules[325, 11][0][-1]
+        self.assertIn("שעומד בפניה", effect)
+        self.assertIn("דאלו להעמידה עליהן אסור", effect)
 
     def test_coverage(self):
         with (ROOT / "results/orach.csv").open(encoding="utf-8", newline="") as f:

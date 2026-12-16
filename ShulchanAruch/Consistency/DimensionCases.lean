@@ -1,3 +1,4 @@
+import ShulchanAruch.Research.Sukkah
 import ShulchanAruch.Consistency.OCOutcomes
 import ShulchanAruch.Consistency.Refinement
 

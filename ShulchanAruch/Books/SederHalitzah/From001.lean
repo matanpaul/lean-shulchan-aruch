@@ -66,10 +66,9 @@ def halitzah : Chapter where
     "יחזיר היבם המנעל לדיינים ואומרים הדיינים יהי רצון שלא תבואנה בנות ישראל לא לידי חליצה ולא לידי יבום:",
     "מצאתי כתוב בסדר אשכנז וכשיעמדו יאמר הרב בא\"י אמ\"ה אקב\"ו במצות וחוקים של אברהם אבינו והטעם מדאמרינן בפרק כיסוי דם בשכר שאמר אברהם ועד שרוך נעל זכו בניו למנעל של חליצה ויש לאומרו בלא הזכרת שם ומלכות: הגה יש סדרים שכתב בהם לגזור חרם על המוציא לעז על החליצה ולא ראיתי נוהגין כן :"
   ]
-  refs := []
+  address := ("halitzah", 1)
 
 theorem halitzah_checked :
-    halitzah.text.length = 57 ∧ halitzah.badOrigins = [] ∧
-    halitzah.misses = [] := by decide +kernel
+    halitzah.text.length = 57 := by decide +kernel
 
 end ShulchanAruch.Books

@@ -1,0 +1,70 @@
+{
+  "origin": "editorial_inference:sukkah_priority",
+  "section": {
+    "tagged": 3,
+    "siman": 640,
+    "seif": 1,
+    "questions": 1,
+    "pairs": 3,
+    "overlaps": 1,
+    "outcomes": [
+      [
+        1,
+        "exempt",
+        [],
+        [],
+        "exemption"
+      ],
+      [
+        2,
+        "required",
+        [
+          "doubt"
+        ],
+        [],
+        "duty"
+      ],
+      [
+        3,
+        "required",
+        [
+          "freeSide"
+        ],
+        [],
+        "duty"
+      ]
+    ],
+    "origin": "editorial_inference:sukkah_priority",
+    "operational": 3,
+    "no_answer": [],
+    "guarded": 3,
+    "findings": [],
+    "comparable": 2,
+    "book": "oc",
+    "groups": 1
+  },
+  "totals": {
+    "divergence": 979,
+    "context_divergence": 730,
+    "excluded": 15,
+    "open_conflict": 1,
+    "conflict": 39,
+    "gap": 3,
+    "equivalent": 24,
+    "subsumed": 10,
+    "open_context_divergence": 13,
+    "open_divergence": 1,
+    "operational": 17452,
+    "guarded": 12089,
+    "tagged": 17452,
+    "pairs": 54383,
+    "overlaps": 51238,
+    "comparable": 3993,
+    "questions": 18,
+    "sections": 4171,
+    "mapped_sections": 4166,
+    "groups": 9655,
+    "no_answer": 17,
+    "qualified": 1515
+  }
+}

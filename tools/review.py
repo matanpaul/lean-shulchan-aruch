@@ -82,11 +82,11 @@ def report():
         raise ValueError("Check unreachable rules before accepting corrections")
     counts = Counter(c for c, _ in notes.values())
     unresolved = findings.keys() & cases.keys()
-    lines = ["# בירור התראות העקביות המקוריות באורח חיים", "",
-             "[הסריקה הנוכחית](README.md) · [העדויות המקוריות](../../../rules/review/baseline.jsonl) · "
+    lines = ["# בירור התראות העקביות מהסריקה הראשונה באורח חיים", "",
+             "[הסריקה הנוכחית](README.md) · [הקלטים מהסריקה הראשונה](../../../rules/review/baseline.jsonl) · "
              "[הסיווגים והנימוקים](../../../rules/review/oc.tsv)", "",
              f"בגרסה `c0705d5` מופו 512 קריאות. נמצאו {len(cases)} זוגות ב־{len({k[:2] for k in cases})} סעיפים. "
-             "בדקנו כל זוג מול נוסח הסעיף. הסיווג הוא הצעת קריאה של צוות הקידוד. "
+             "בדקנו כל זוג מול נוסח הסעיף המובא במירכאות. שתי גרסאות הקידוד והסיווג הם הצעות קריאה של העורכים. "
              "אין כאן קביעה הלכתית או הוכחה לסתירה בנוסח.", "",
              "| סיווג לפי הסיבה העיקרית | זוגות |", "|---|---:|"]
     lines += [f"| {label} | {counts[c]} |" for c, label in CATEGORIES.items()]
@@ -107,14 +107,14 @@ def report():
             replay(key, old, category, rows[s, k], tags, findings)
             page = (s-1)//40*40 + 1
             lines += [f"### [{s}.{k}](../../details/From{page:03}.md#סימן-{s}) · שורות {a}, {b}", "",
-                      notes[key][1], "", "קלט מקורי · `" + json.dumps(old["facts"], ensure_ascii=False) + "`", ""]
+                      notes[key][1], "", "קלט מהסריקה הראשונה · `" + json.dumps(old["facts"], ensure_ascii=False) + "`", ""]
             for arm in old["arms"]:
                 j = arm["row"]
                 c = rows[s, k][j-1]
                 lines += [f"* {j} · מילים {c.first}–{c.last} · ״{escape(c.excerpt, quote=False)}״",
-                          f"  * במקור · `{arm['guards']}` ← {escape(arm['outcome'], quote=False)} "
+                          f"  * בקידוד הקודם · `{arm['guards']}` ← {escape(arm['outcome'], quote=False)} "
                           f"· `{' / '.join(arm['tag'])}`",
-                          f"  * כעת · `{c.guards}` ← {escape(c.outcome, quote=False)} · `{' / '.join(tags[j])}`"]
+                          f"  * בקידוד הנוכחי · `{c.guards}` ← {escape(c.outcome, quote=False)} · `{' / '.join(tags[j])}`"]
             if key in findings:
                 result = "עדיין קיימת חפיפה · `" + json.dumps(findings[key]["facts"], ensure_ascii=False) + "`"
             elif category == "different_issues":

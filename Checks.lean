@@ -1,4 +1,4 @@
-import ShulchanAruch
+import ShulchanAruch.Research
 
 open ShulchanAruch
 

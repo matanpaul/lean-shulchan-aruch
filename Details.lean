@@ -2,6 +2,7 @@ import ShulchanAruch.Orach.Details
 import ShulchanAruch.Orach.Omer
 import ShulchanAruch.Consistency.Registry
 import ShulchanAruch.Library
+import ShulchanAruch.Research.Quarantine
 
 open ShulchanAruch.Orach ShulchanAruch.Orach.Detail
 
@@ -93,12 +94,14 @@ def main (args : List String) : IO UInt32 := do
     dump
     return 0
   let s :: k :: rest := args
-    | return ← invalid "Usage: lake env lean --run Details.lean SIMAN SEIF [--body|--gloss] [--matches] ['NAME=yes|no|N|?' ...]"
+    | return ← invalid "Usage: lake env lean --run Details.lean SIMAN SEIF [--body|--gloss] [--matches] [--include-quarantined] ['NAME=yes|no|N|?' ...]"
   let some i := s.toNat? | return ← invalid "מספר סימן לא תקין"
   let some j := k.toNat? | return ← invalid "מספר סעיף לא תקין"
   let some source := ShulchanAruch.read? .oc i j | return ← invalid "אין סעיף כזה"
   let cs := atSeif i j
   let matchesOnly := rest.contains "--matches"
+  let held := if code == "oc" then ShulchanAruch.Research.quarantinedRows i j else []
+  let includeHeld := rest.contains "--include-quarantined"
   let mut fs : Facts := []
   let mut layer : Option Layer := none
   for arg in rest do
@@ -108,7 +111,8 @@ def main (args : List String) : IO UInt32 := do
   let rows := cs.zipIdx.filter fun (c, _) => layer.isNone || layer == some c.layer
   let tests := rows.flatMap fun (c, _) => c.guards.flatMap Group.tests
   for arg in rest do
-    if arg == "--body" || arg == "--gloss" || arg == "--matches" then continue
+    if arg == "--body" || arg == "--gloss" || arg == "--matches" ||
+        arg == "--include-quarantined" then continue
     let [name, val] := arg.splitOn "=" | return ← invalid s!"צפוי שם=ערך במקום {arg}"
     if (fs.lookup name).isSome then return ← invalid s!"קלט כפול עבור {name}"
     let some t := tests.find? (·.label == name) | return ← invalid s!"תנאי לא מוכר בסעיף עבור {name}"
@@ -118,26 +122,36 @@ def main (args : List String) : IO UInt32 := do
   for gs in (volume?.map (fun v => (v.profile i j).avoid)).getD [] do
     if ShulchanAruch.Consistency.violates [gs] fs then
       let labels := (gs.flatMap Group.tests).map Test.label
-      return ← invalid ("צירוף נתונים סותר באותו מקרה · " ++ String.intercalate " / " labels)
-  IO.println s!"אורח חיים {i}.{j}\n{source}"
-  IO.println "הקריאות מתייחסות להקשר הסעיף. התאמה לדעה אינה פסק הלכה."
+      return ← invalid ("צירוף נתונים שנשלל בקידוד המחקרי · " ++ String.intercalate " / " labels)
+  IO.println s!"אורח חיים {i}.{j} · נוסח המהדורה\n{source}"
+  IO.println "קידוד מחקרי · השיוך לגוף או להגהה, התנאים והתוצאות הם הצעת קריאה. התאמה לדעה אינה פסק הלכה."
   if i == 489 && j == 1 && layer != some .gloss then
     if let some (.amount day) := fs.lookup "יום לעומר" then
       if let some (weeks, extra) := omerParts day then
-        IO.println s!"יום {day} · שבועות שלמים {weeks} · ימים נוספים {extra}"
+        IO.println s!"חישוב במודל · יום {day} · שבועות שלמים {weeks} · ימים נוספים {extra}"
       else
-        IO.println "היום מחוץ לטווח הספירה 1–49"
-  if matchesOnly && (triggered cs layer fs).isEmpty then
-    IO.println "אין התאמה עם תנאים מפורשים. אפשר להסיר את --matches לעיון בכל השורות."
-  for (c, idx) in rows do
-    if matchesOnly && (c.guards.isEmpty || c.assess fs != .supported) then continue
+        IO.println "היום מחוץ לטווח הספירה במודל 1–49"
+  -- Keep the original indices and the full set of recognized input labels.
+  let withheld := rows.filter fun (_, idx) => held.contains (idx+1)
+  if !withheld.isEmpty then
+    if includeHeld then
+      IO.println "תצוגת ביקורת · שורות שהושהו מסומנות במפורש ואינן הכרעה."
+    else
+      IO.println s!"הוסתרו {withheld.length} שורות מחקר שהושהו לבירור. להצגתן הוסיפו --include-quarantined."
+  let visible := rows.filter fun (c, idx) =>
+    (includeHeld || !held.contains (idx+1)) &&
+    (!matchesOnly || (!c.guards.isEmpty && c.assess fs == .supported))
+  if matchesOnly && visible.isEmpty then
+    IO.println "אין התאמה בשורות המוצגות. אפשר להסיר את --matches לעיון בשאר השורות."
+  for (c, idx) in visible do
     let tag := if c.layer == .body then "גוף" else "הגהה"
     let state := match c.assess fs with
       | .needsReading => "לעיון"
       | .excluded => "תנאי נכשל"
       | .pending => "חסר נתון"
       | .supported => if c.guards.isEmpty then "בהקשר הסעיף" else "התאמה"
-    IO.println s!"\n{idx+1}. {tag} · {roleName c.role} · {state}"
-    IO.println s!"  {renderGuards c} ← {c.outcome}"
-    IO.println s!"  [{c.first}–{c.last}] {c.quote source}"
+    let mark := if held.contains (idx+1) then "הושהה לבירור · " else ""
+    IO.println s!"\n{idx+1}. {mark}{tag} · {roleName c.role} · {state}"
+    IO.println s!"  במודל · {renderGuards c} ← {c.outcome}"
+    IO.println s!"  נוסח המהדורה [{c.first}–{c.last}] · {c.quote source}"
   return 0

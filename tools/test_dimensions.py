@@ -4,8 +4,8 @@ import unittest
 from collections import Counter
 from pathlib import Path
 
-from dimensions import (REPORT, SOURCE, annotations, check_section, commentary, findings,
-                        load, projection, summary)
+from dimensions import (REPORT, SOURCE, INFERENCE, annotations, check_section, commentary,
+                        findings, load, projection, summary, with_priority)
 
 
 class DimensionTests(unittest.TestCase):
@@ -24,7 +24,8 @@ class DimensionTests(unittest.TestCase):
         self.assertEqual(stats["tagged"], stats["operational"])
         self.assertEqual(stats["pairs"], 54383)
         self.assertEqual((stats["groups"], stats["no_answer"]), (9655, 17))
-        self.assertEqual((stats["questions"], stats["gap"], stats["unreachable"]), (18, 3, 0))
+        self.assertEqual((stats["questions"], stats["gap"], stats["unreachable"]), (17, 3, 0))
+        self.assertTrue(all(r["origin"] == "editorial" for r in self.items))
 
     def test_preserve_ground_and_direction(self):
         def row(s, k, j):
@@ -39,19 +40,19 @@ class DimensionTests(unittest.TestCase):
         self.assertEqual(row(661, 1, 5)[-1], "preference")
         self.assertEqual(row(663, 1, 8)[-1], "determination")
 
-    def test_only_four_same_reading_changes(self):
+    def test_only_two_same_reading_changes(self):
         before = findings(map(json.loads, (REPORT / "scan.jsonl").read_text().splitlines()))
         now = findings(self.items)
         def conflicts(mapping):
             return {k for k, f in mapping.items() if f["kind"] == "conflict"}
         self.assertEqual(conflicts(before) - conflicts(now), {
-            (640, 1, 1, 2), (640, 1, 1, 3), (640, 1, 2, 3), (15, 5, 2, 4)})
+            (640, 1, 2, 3), (15, 5, 2, 4)})
         self.assertEqual(now[15, 5, 2, 4]["kind"], "open_conflict")
-        self.assertEqual(len(conflicts(now)), 39)
+        self.assertEqual(len(conflicts(now)), 41)
         self.assertIn((17, 2, 1, 10), conflicts(now))
         sources, gaps = commentary(now, self.items, self.ps)
         self.assertEqual(Counter(sources.values()), dict(experiment=15, conditional=13,
-                                                        refined=2, disputed=4, pending=5))
+                                                        refined=2, disputed=4, pending=5, priority=2))
         self.assertEqual(len(gaps), 6)
         self.assertFalse(any(v["original"]["decisive"] for v in gaps.values()))
 
@@ -83,3 +84,18 @@ class DimensionTests(unittest.TestCase):
         self.assertEqual(p.tags[2][2], "required")
         self.assertFalse(base.questions)
         self.assertNotEqual(cs[0].guards, self.rows[k][0].guards)
+
+    def test_priority_is_a_single_separate_experiment(self):
+        report = json.loads((REPORT / "priority.json").read_text())
+        self.assertEqual(report["origin"], INFERENCE)
+        alt = report["section"]
+        key = 640, 1
+        self.assertEqual((alt["siman"], alt["seif"]), key)
+        self.assertEqual(alt["findings"], [])
+        self.assertEqual(sorted(f["rows"] for f in self.mapping[key]["findings"]), [[1, 2], [1, 3]])
+        with self.assertRaisesRegex(ValueError, "Unexpected interpretation"):
+            check_section(alt, self.rows[key], self.ps[key], self.notes[key])
+        check_section(alt, self.rows[key], self.ps[key], self.notes[key], priority=True)
+        stats = summary(with_priority(self.items, alt))
+        self.assertEqual(dict(stats), report["totals"])
+        self.assertEqual((stats["conflict"], stats["questions"], stats["gap"]), (39, 18, 3))

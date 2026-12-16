@@ -25,6 +25,8 @@ KINDS = {
     "subsumed": ("תנאים כלולים לאותו נוסח תוצאה", "על קלט מלא ותקף השורה הראשונה גוררת את השנייה. יש קלט בכיוון ההפוך שבו הגרירה נכשלת."),
 }
 SERIOUS = {"conflict", "gap", "unreachable"}
+OC_MODEL = ("קידוד מחקרי · השיוך לגוף או להגהה, השיטות, התנאים, השיעורים והתוצאות הם הצעות של העורכים. "
+            "קטעים במירכאות מובאים מנוסח המהדורה. הממצאים מתייחסים למודל בלבד.")
 TOTALS = ("operational", "guarded", "tagged", "pairs", "overlaps", "comparable", "questions")
 COMPARE = {"≤": operator.le, "<": operator.lt, "=": operator.eq, "≥": operator.ge}
 
@@ -206,6 +208,7 @@ def reports(code, results, rows, ps):
                       f"ב־{stats['overlaps']:,} זוגות התנאים המפורשים מתיישבים. "
                       "ממצאים שתלויים בהקשר מוצגים בנפרד ואינם סוגרים פערי כיסוי.")
     if code == "oc":
+        summary[4] = OC_MODEL + "\n\n" + summary[4]
         summary[2] += " · [בירור 141 ההתראות המקוריות](review.md)"
         summary[2] += " · [בירור 1,348 ההתראות הנוספות](expanded.md) · [פירושים](commentary.md)"
         summary[2] += " · [בירור 190 מקרי ההקשר](context-review.md) · [ניסויים לפי זוג](experiments.md)"
@@ -213,6 +216,8 @@ def reports(code, results, rows, ps):
     for kind, (title, description) in KINDS.items():
         if kind.startswith("context_") and not contextual_pairs:
             continue
+        if code == "oc":
+            description = OC_MODEL + "\n\n" + description
         lines = [f"# {title} · {code}", "", "[חזרה לסיכום](README.md)", "", description, ""]
         # Split large lists by siman for the repository browser.
         pages = {}
@@ -282,6 +287,8 @@ def main():
             for row in results:
                 print(json.dumps(row, ensure_ascii=False, sort_keys=True))
             continue
+        if code == "oc":
+            print(OC_MODEL)
         print(code, " ".join(f"{k}={stats[k]}" for k in ("sections", *TOTALS, *KINDS)))
         if key:
             for f in results[0]["findings"]:

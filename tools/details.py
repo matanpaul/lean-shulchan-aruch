@@ -18,7 +18,7 @@ ROLES = dict(rule="דין", opinion="דעה", custom="מנהג", exception="חר
              illustration="דוגמה")
 NOTES = {"definition", "reason", "reference", "illustration"}
 LAYERS = dict(M="body", G="gloss")
-HEADER = "-- Generated from rules/details by tools/details.py. Read within the cited seif."
+HEADER = "-- Generated from rules/details by tools/details.py. Editorial classifications, guards and outcomes."
 
 
 @dataclass(frozen=True)
@@ -137,10 +137,11 @@ def make(parts):
     writer = csv.writer(inventory, lineterminator="\n")
     writer.writerow(["siman", "seif", "words", "heading_words", "distinct_spans",
                      "guarded", "local", "notes", *ROLES, "source_file", "first_lean_line"])
-    index = ["# אורח חיים לפי קטעי המקור", "",
+    index = ["# אורח חיים · קידוד מחקרי לצד קטעי המקור", "",
              "[הסבר והרצה](../../README.md) · [עריכת הקריאות](../../rules/README.md) · "
              "[מלאי נפרד לכל סעיף](inventory.csv)", "",
-             "האות מ מציינת את גוף הטקסט והאות ה מציינת הגהה או תוספת. "
+             "עמודת המקור מציגה את מילות המהדורה. העורכים סיווגו את הקטעים וניסחו את התנאים והתוצאות. "
+             "האות מ מציינת שיוך לגוף הטקסט והאות ה מציינת שיוך להגהה או לתוספת. "
              "כל שורה נקראת בתוך ההקשר המלא של הסעיף. הדעות מוצגות זו לצד זו. "
              "אין כאן הכרעה בין שיטות או אישור לנכונות הפירוש.", "",
              "| סימנים | סעיפים | עם תנאים | בהקשר הסעיף | מתוכן דעות | חריגים | קטעי הסבר |",
@@ -157,7 +158,9 @@ def make(parts):
                  "set_option maxRecDepth 12000", "set_option maxHeartbeats 5000000", ""]
         page = [f"# אורח חיים · {start}–{last}", "",
                 "[למפתח](README.md) · [מקרא](../../rules/README.md) · "
-                f"[לקובץ העריכה](../../rules/details/{module}.txt)", ""]
+                f"[לקובץ העריכה](../../rules/details/{module}.txt)", "",
+                "**קידוד מחקרי** · עמודת המקור מציגה את מילות המהדורה. "
+                "השיוך לגוף או להגהה, הסוג, התנאים והתוכן הם הצעת קריאה של העורכים.", ""]
         stats = Counter()
         for s in range(start, last+1):
             page.extend([f"## סימן {s}", "",

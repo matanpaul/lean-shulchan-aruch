@@ -11,7 +11,7 @@ private def displayTest : Test → String
     s!"{label}{sign}{bound}"
 
 private def displayKind : Kind → String
-  | .selected => "כלל מנוסח"
+  | .selected => "קריאה מחקרית"
   | .directive => "טיוטה אוטומטית של הוראה"
   | .conditional => "טיוטה אוטומטית של תנאי"
   | .reading => "טעון קריאה"
@@ -37,7 +37,7 @@ private def display (r : Rule) (index : Nat) : IO Unit := do
   IO.println s!"\n{index}. {displayKind r.kind}"
   for (t, i) in r.tests.zipIdx do
     IO.println s!"  {i+1}. {displayTest t}"
-  let label := if r.kind == .selected then "תוצאה אם כל התנאים מתקיימים" else "נוסח מוצע"
+  let label := if r.kind == .selected then "תוצאה במודל אם כל התנאים מתקיימים" else "נוסח מוצע"
   IO.println s!"  {label} ← {r.effect}"
 
 private def invalid (msg : String) : IO UInt32 := do
@@ -53,7 +53,8 @@ def main (args : List String) : IO UInt32 := do
   let some i := s.toNat? | return ← invalid "מספר סימן לא תקין"
   let some j := k.toNat? | return ← invalid "מספר סעיף לא תקין"
   let some text := ShulchanAruch.read? .oc i j | return ← invalid "אין סעיף כזה"
-  IO.println s!"אורח חיים {i}.{j}\n{text}"
+  IO.println s!"אורח חיים {i}.{j} · נוסח המהדורה\n{text}"
+  IO.println "קידוד מחקרי · התנאים, השיעורים והתוצאות הם הצעת קריאה חלקית של הסעיף. אין כאן פסק הלכה."
   let readings := atAddress i j
   let idx :: inputs := rest | do
     IO.println s!"לקריאות המפורטות עם החריגים והדעות · lake env lean --run Details.lean {i} {j}"

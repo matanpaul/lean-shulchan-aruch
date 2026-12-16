@@ -1,4 +1,4 @@
--- Generated from rules/details by tools/details.py. Read within the cited seif.
+-- Generated from rules/details by tools/details.py. Editorial classifications, guards and outcomes.
 import ShulchanAruch.Orach.Detail
 
 namespace ShulchanAruch.Orach.Detail

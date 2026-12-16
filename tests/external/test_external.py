@@ -18,7 +18,7 @@ class ExternalReviewTests(unittest.TestCase):
         self.assertEqual(inventory, {(*addr, c["reading"], c["issue"])
                                      for addr, c in self.cases.items()})
         self.assertEqual(len(inventory), 17)
-        self.assertEqual((self.baseline["conflict"], self.baseline["gap"]), (39, 3))
+        self.assertEqual((self.baseline["conflict"], self.baseline["gap"]), (41, 3))
         root = ROOT / "ShulchanAruch"
         for path in [ROOT / "ShulchanAruch.lean", ROOT / "ActionScan.lean",
                      *(root / "Consistency").glob("*.lean")]:

@@ -1,12 +1,13 @@
 .PHONY: check generate consistency
 
 check:
+	python3 tools/source_guard.py
 	python3 tools/generate.py
 	python3 tools/orach.py
 	python3 tools/details.py
 	python3 tools/profiles.py
 	python3 -m unittest discover -s tools
-	lake build
+	lake build ShulchanAruch ShulchanAruch.Research.Interpretations
 	lake env lean --run Read.lean oc 1 6
 	lake env lean --run Orach.lean 633 8 1 9
 	lake env lean --run Orach.lean 55 16 1 yes yes 9 1
@@ -23,6 +24,9 @@ check:
 	python3 tools/competition.py --check
 	python3 tools/refinements.py --check
 	python3 tools/dimensions.py --check
+	python3 tools/provenance.py --check
+	python3 tools/print_audit.py --check
+	python3 tools/screen_scan.py --check
 
 .PHONY: external check-external
 external:
@@ -33,6 +37,7 @@ check-external: check
 	PYTHONPATH=tools python3 -m unittest discover -s tests/external
 
 generate:
+	python3 tools/source_guard.py
 	python3 tools/generate.py --write
 	python3 tools/orach.py --write
 	python3 tools/details.py --write
@@ -48,3 +53,6 @@ consistency:
 	python3 tools/competition.py --write
 	python3 tools/refinements.py --write
 	python3 tools/dimensions.py --write
+	python3 tools/provenance.py --write
+	python3 tools/print_audit.py --write
+	python3 tools/screen_scan.py --write

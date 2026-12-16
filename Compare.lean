@@ -33,7 +33,7 @@ def main (args : List String) : IO Unit := do
     let some v := parseValue t value | throw <| IO.userError s!"Invalid value for {label}"
     fs := (label, v) :: fs
   if violates (ocProfile i j).avoid fs then throw <| IO.userError "Incompatible input"
-  IO.println s!"אורח חיים {i}.{j} · {exp.basis}"
+  IO.println s!"אורח חיים {i}.{j} · ניסוי מחקרי בפירוש חיצוני · {exp.basis}"
   IO.println (String.intercalate " · " exp.refs)
   IO.println exp.note
   IO.println "השוואה לפי הנתונים שנמסרו בלבד. אין כאן פסק הלכה."
@@ -42,6 +42,6 @@ def main (args : List String) : IO Unit := do
     for n in pair do
       let some original := cs[n-1]? | throw <| IO.userError "Unknown base row"
       let some variant := exp.clauses[n-1]? | throw <| IO.userError "Unknown variant row"
-      IO.println s!"{n}. {original.outcome} · מקור {display original fs} · ניסוי {display variant fs}"
+      IO.println s!"{n}. {original.outcome} · קידוד בסיס {display original fs} · ניסוי חיצוני {display variant fs}"
       IO.println ("  נתונים · " ++ String.intercalate " / "
         ((variant.guards.flatMap Group.tests).map Test.label).eraseDups)

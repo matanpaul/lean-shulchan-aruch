@@ -242,7 +242,7 @@ def render(cases, authors, sources, stats):
              f"כל {len(cases)} השאלות נשארות פתוחות בשיטה שנבדקה ב[מודל הבסיס](../dimensions.md). "
              "הפירושים מוצגים בנפרד. אין כאן תיקון של נוסח הספר או פסיקה.",
              "", f"נבדקו {len(views)} קריאות מתוך {len(sources)} מראי מקום ו־{cross} הפניות בתוך אורח חיים. "
-             f"בסריקת הבסיס נותרו {stats['conflict']} התראות באותה שיטה ו־{stats['gap']} פערי כיסוי בתחומים המוצהרים. "
+             f"במודל העריכתי ללא קדימות בתר״מ א נותרו {stats['conflict']} התראות באותה שיטה ו־{stats['gap']} פערי כיסוי בתחומים המוצהרים. "
              "השאלות כאן הן מקרים שבהם שורת ספק חלה בלי תשובה מכריעה באותה שיטה.",
              "", "## מה מוסיפים הפירושים", "",
              "| שכבת עיון | מענה לכל התחום | מענה לחלק מהתחום | ללא הכרעה בשאלה המקורית |",
@@ -332,7 +332,7 @@ def main():
     entries = "".join(json.dumps(c, ensure_ascii=False) + "\n" for c in cases.values())
     sync(OUT / "studies.jsonl", entries, args.write)
     sync(OUT / "README.md", render(cases, authors, sources, stats), args.write)
-    print(f"External review: {len(cases)} source questions unchanged")
+    print(f"External review: {len(cases)} editorial questions unchanged")
     for layer in MODES:
         print(layer, dict(counts(cases, layer)))
 

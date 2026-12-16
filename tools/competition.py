@@ -14,7 +14,7 @@ from profiles import ROOT, as_list, load, q
 from review import REPORT
 
 TARGET = ROOT / "ShulchanAruch/Consistency/ComparisonCases.lean"
-BASIS = {"direct": "הוראה במקור", "inference": "הסקה", "scope": "בדיקת תחולה"}
+BASIS = {"direct": "הוראה בפירוש המצוטט", "inference": "הסקה שלנו", "scope": "בדיקת תחולה"}
 FINDINGS = ("leftOnly", "rightOnly", "both", "neither", "gap", "withOther")
 
 
@@ -312,15 +312,15 @@ def render(results, domains, related, authors, refs):
     lines = ["# השוואת פירושים בחפיפות שנותרו באורח חיים", "",
              f"נבדקו {stats['readings']} קריאות ב־{len(results)} זוגות מתוך "
              f"[הניסוי הקודם](experiments.md), ב־{len(sections)} סעיפים. "
-             "כל קריאה נבדקת על אותם קלטים כמו חלופותיה. התוצאות מותנות בקידוד ואין בהן פסיקה.", "",
+             "ההשוואה בוחנת פירושים חיצוניים והסקות של העורכים על אותם קלטים. התוצאות מותנות בקידוד ואין בהן פסיקה.", "",
              "| תחום | זוגות עם פתרון אחד לפחות | קריאות עם תשובה יחידה תמיד | זוגות עם פער בקריאה כלשהי | קריאות עם פער | זוגות עם תשובות הפוכות | מתוכם זוגות עם מחלוקת מתועדת | מחלוקות שונות |",
              "|---|---:|---:|---:|---:|---:|---:|---:|"]
-    for title, layer in [("חיתוך תנאי המקור", "original"), ("גם בתנאי הניסוי הקודם", "retained")]:
+    for title, layer in [("חיתוך התנאים בקידוד הבסיס", "original"), ("גם בתנאי הניסוי הקודם", "retained")]:
         c = counts(results, layer)
         lines.append(f"| {title} | {c['clean']} | {c['unique']} | {c['gaps']} | {c['gap_readings']} "
                      f"| {c['opposed']} | {c['disputes']} | {c['topics']} |")
     lines += ["", f"מבין {stats['clean']} הזוגות שיש להם פתרון בתחום הבסיס, "
-              f"ב־{stats['direct']} יש פתרון המבוסס על הוראה במקור. "
+              f"ב־{stats['direct']} יש פתרון המבוסס על הוראה בפירוש המצוטט. "
               f"ב־{stats['clean'] - stats['direct']} האחרים הפתרון תלוי בהסקה פרשנית. "
               f"ב־{stats['pairs'] - stats['clean']} זוגות אף קריאה שנבדקה אינה נותנת תשובה יחידה לכל קלט.",
               "", "תחום הבסיס כולל את ההנחות המשותפות המפורטות בכל סעיף. "
@@ -347,7 +347,7 @@ def render(results, domains, related, authors, refs):
         original, retained = r["original"], r["retained"]
         lines += ["", f"## OC-{s}-{k}-{a}-{b}", "",
                   f"שאלה `{r['issue']}` · שורה {a} `{left}` · שורה {b} `{right}`", "",
-                  "תנאי המקור " + " וגם ".join(f"`{expr}`" for expr in r["need"][:2]), ""]
+                  "התנאים בקידוד הבסיס · " + " וגם ".join(f"`{expr}`" for expr in r["need"][:2]), ""]
         if (s, k) in domains:
             lines += [domains[s, k][2], ""]
         lines += ["בניסוי הקודם נוסף " + " וגם ".join(f"`{g}`" for g in dict.fromkeys(r["prior"])), "",

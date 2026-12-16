@@ -104,6 +104,8 @@ def check_details(texts):
 
 
 def check():
+    from source_guard import verify
+    verify()
     parts = read_parts(False)
     result = subprocess.run(["lake", "env", "lean", "--run", "Read.lean", "dump"],
                             cwd=ROOT, stdout=subprocess.PIPE, check=True)
@@ -133,6 +135,14 @@ def check():
         if r["status"] != ("resolved" if hit else "review"):
             sys.exit(f"Wrong resolution: {r}")
     print(f"All {len(refs):,} citation spans and target statuses checked.")
+    research = subprocess.check_output(
+        ["lake", "env", "lean", "--run", "ReadWithRefs.lean", "dump-refs"],
+        cwd=ROOT, encoding="utf-8").splitlines()
+    expected = ["\t".join([r["part"], r["siman"] or "1", r["seif"], r["target_part"],
+                           r["target_siman"], r["target_seif"], r["status"], r["phrase"]])
+                for r in refs]
+    if research != expected:
+        sys.exit("Research-only pointers no longer match the checked extracted spans")
     check_orach(texts)
     check_details(texts)
     for path in (ROOT / "ShulchanAruch").rglob("*.lean"):

@@ -1,4 +1,4 @@
-"""Revisit every unresolved OC pair and every gap on its original domain."""
+"""Revisit unresolved OC pairs and gaps in the baseline editorial model."""
 import argparse
 import itertools
 import json
@@ -7,7 +7,7 @@ from collections import Counter
 import competition
 from competition import DATA, REPORT, ROOT, dnf, formula, holds, matches, q, table, valuations
 
-KINDS = dict(answer="הוראה במקור", inference="הסקה", referral="שאלה אחרת",
+KINDS = dict(answer="הוראה בפירוש המצוטט", inference="הסקה שלנו", referral="שאלה אחרת",
              disputed="מחלוקת", pending="פתוח")
 DECISIONS = {"answer", "inference"}
 TARGET = ROOT / "ShulchanAruch/Consistency/RefinementCases.lean"
@@ -201,6 +201,7 @@ def render(outputs, cases, sources):
     gaps = [k for k in outputs if k[-1] != "pair"]
     gap_complete = sum(outputs[k]["original"]["decisive"] for k in gaps)
     lines = ["# בדיקה חוזרת של החפיפות ושל פערי הכיסוי", "",
+             "זהו ניסוי מחקרי. ההוראות המיוחסות למפרשים וההסקות של העורכים נבדקות בנפרד מנוסח השולחן ערוך.", "",
              f"מתוך עשרת הזוגות שנותרו ב[השוואת הפירושים](competition.md), "
              f"ב־{len(complete) + len(PAIRS)} יש כעת תשובה אחת למעשה לכל קלט בתחום הבסיס לפי ההנחות החדשות. "
              "שלושה מהם בתר״מ א, ושניים בצ׳ יב ובת״ק ג. מדובר בהסקות פרשניות. "
@@ -241,7 +242,7 @@ def render(outputs, cases, sources):
                      for n in (1, 2, 3, 7, 8)] + ["Shulchan Arukh HaRav, Orach Chayim 640:" + str(n)
                      for n in (1, 2, 3)] + ["Mishnah Berurah 640:3"]), "",
               "## יתר הזוגות", "",
-              "כל שורה בטבלה משווה את חיתוך תנאי המקור לאותו חיתוך בצירוף תנאי הניסוי הקודם. "
+              "כל שורה בטבלה משווה את חיתוך התנאים בקידוד הבסיס לאותו חיתוך בצירוף תנאי הניסוי הקודם. "
               "תשובה מלאה יכולה להיות תלויה בהסקה. שאלה אחרת, מחלוקת או פרט חסר משאירים את השאלה המקורית פתוחה.", ""]
     for gap in (False, True):
         if gap:

@@ -6,6 +6,7 @@ import json
 import sys
 
 import corpus
+import source_guard
 import decisions
 from references import extract
 
@@ -40,11 +41,17 @@ def generate(parts):
                 "target_siman", "target_seif", "status", "context"]]
     unparsed = [["part", "siman", "seif", "offset", "phrase", "context"]]
     files_by_part = []
+    tables = ["-- Editorial reference extraction. Never imported by the edition.",
+              "import ShulchanAruch.Research.Pointers", "",
+              "namespace ShulchanAruch.Research", "", "set_option maxRecDepth 8192",
+              "set_option maxHeartbeats 6000000", ""]
+    lookup = []
     for code, rows in parts.items():
         title = TITLES[code]
         body = code in corpus.BOOKS
         imports = []
         chapters = []
+        candidates = []
         for start in range(0, len(rows), SHARD):
             unit = f"From{start+1:03}"
             imports.append(f"import ShulchanAruch.Books.{title}.{unit}")
@@ -53,7 +60,7 @@ def generate(parts):
             for i, row in enumerate(rows[start:start+SHARD], start+1):
                 name = f"{code}{i:03}" if body else code
                 chapters.append(name)
-                strings, refs, missing = [], [], []
+                strings, refs = [], []
                 for j, raw in enumerate(row, 1):
                     text = corpus.plain(raw)
                     strings.append(string(text))
@@ -64,8 +71,6 @@ def generate(parts):
                                1 <= (link.seif or 1) <= len(target[link.siman-1]))
                         seif = f"some {link.seif}" if link.seif else "none"
                         refs.append(f"⟨{j}, .{link.part}, {link.siman}, {seif}, {string(link.phrase)}⟩")
-                        if not hit:
-                            missing.append(len(refs))
                         decoded.append([code, i if body else "", j, link.start, link.phrase,
                                         link.part, link.siman, link.seif or "",
                                         "resolved" if hit else "review",
@@ -76,14 +81,17 @@ def generate(parts):
                 lines.extend([
                     f"def {name} : Chapter where",
                     f"  text := {lean_list(strings)}",
-                    f"  refs := {lean_list(refs)}",
+                    f"  address := ({string(code)}, {i})",
                     "",
                     f"theorem {name}_checked :",
-                    f"    {name}.text.length = {len(row)} ∧ {name}.badOrigins = [] ∧",
-                    f"    {name}.misses = {missing} := by decide +kernel",
+                    f"    {name}.text.length = {len(row)} := by decide +kernel",
                     ""])
+                candidates.append(lean_list(refs))
             lines.append("end ShulchanAruch.Books\n")
             files[LIB / "Books" / title / (unit + ".lean")] = "\n".join(lines)
+        tables += [f"private def {code}Refs : Array (List Reference) := #[" +
+                   ",\n".join(candidates) + "]", ""]
+        lookup.append(f"    | {string(code)} => {code}Refs")
         files_by_part.append("import ShulchanAruch.Books." + title)
         vol = [HEADER, *imports, "", "namespace ShulchanAruch.Books", "",
                "set_option maxRecDepth 8000", "set_option maxHeartbeats 4000000", ""]
@@ -97,6 +105,11 @@ def generate(parts):
             vol.append(f"theorem {code}_indexed : {code}.text.length = Counts.{code} := by decide +kernel")
         files[LIB / "Books" / (title + ".lean")] = "\n".join(vol + ["", "end ShulchanAruch.Books\n"])
     files[LIB / "Books.lean"] = "\n".join([HEADER, *files_by_part, ""])
+    tables += ["def candidates (code : String) (n : Nat) : List Reference :=",
+               "  let table := match code with", *lookup, "    | _ => #[]",
+               "  match n with", "  | 0 => []", "  | i+1 => (table[i]?).getD []", "",
+               "end ShulchanAruch.Research", ""]
+    files[LIB / "Research/ReferenceData.lean"] = "\n".join(tables)
     review = [r for r in decoded[1:] if r[8] == "review"]
     files[PROJECT / "results/references.csv"] = csv_data(decoded)
     files[PROJECT / "results/review.csv"] = csv_data([decoded[0], *review])
@@ -113,6 +126,8 @@ def main():
     parser.add_argument("--write", action="store_true")
     args = parser.parse_args()
     files = generate(corpus.read_parts(False))
+    # A normal regeneration cannot accept an interpretation as edition text.
+    source_guard.verify(files)
     unexpected = set((LIB / "Books").rglob("*.lean")) - set(files)
     if unexpected:
         sys.exit(f"Unexpected generated files: {unexpected}")
