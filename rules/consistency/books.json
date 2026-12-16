@@ -1,0 +1,7 @@
+{
+  "oc": {
+    "source": "rules/details",
+    "module": "ShulchanAruch.Orach.Details",
+    "volume": "ShulchanAruch.Orach.Detail.volume"
+  }
+}

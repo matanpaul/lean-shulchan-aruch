@@ -99,10 +99,10 @@ def parse_seif(raw, lines):
     return entries
 
 
-def read(parts):
+def read(parts, src=None):
     expected = [(s, k) for s, row in enumerate(parts, 1) for k in range(1, len(row)+1)]
     rows = {}
-    for path in sorted(SRC.glob("From*.txt")):
+    for path in sorted((SRC if src is None else src).glob("From*.txt")):
         for block in path.read_text(encoding="utf-8").strip().split("@"):
             if not block:
                 continue

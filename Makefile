@@ -1,9 +1,10 @@
-.PHONY: check generate
+.PHONY: check generate consistency
 
 check:
 	python3 tools/generate.py
 	python3 tools/orach.py
 	python3 tools/details.py
+	python3 tools/profiles.py
 	python3 -m unittest discover -s tools
 	lake build
 	lake env lean --run Read.lean oc 1 6
@@ -13,8 +14,14 @@ check:
 	lake env lean --run Details.lean 671 2 --body 'לילה=3'
 	lake env lean Checks.lean
 	python3 tools/check.py
+	python3 tools/consistency.py --check
 
 generate:
 	python3 tools/generate.py --write
 	python3 tools/orach.py --write
 	python3 tools/details.py --write
+	$(MAKE) consistency
+
+consistency:
+	python3 tools/profiles.py --write
+	python3 tools/consistency.py --write

@@ -45,3 +45,7 @@ example : Orach.checkSiman 697
 #print axioms Orach.Detail.mem_select
 #print axioms Orach.Detail.no_trigger_without_facts
 #print axioms Orach.Detail.omerParts_iff
+#print axioms Consistency.solve_none_iff
+#print axioms Consistency.conflict_exists_iff
+#print axioms Consistency.divergence_exists_iff
+#print axioms Consistency.gap_iff

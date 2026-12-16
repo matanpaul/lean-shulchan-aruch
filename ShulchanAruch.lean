@@ -5,3 +5,6 @@ import ShulchanAruch.Foundations
 import ShulchanAruch.Orach.Cases
 import ShulchanAruch.Orach.Coverage
 import ShulchanAruch.Orach.DetailCases
+import ShulchanAruch.Consistency.Registry
+import ShulchanAruch.Consistency.Proofs
+import ShulchanAruch.Consistency.Cases

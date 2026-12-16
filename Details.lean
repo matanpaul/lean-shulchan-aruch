@@ -1,5 +1,6 @@
 import ShulchanAruch.Orach.Details
 import ShulchanAruch.Orach.Omer
+import ShulchanAruch.Consistency.Registry
 import ShulchanAruch.Library
 
 open ShulchanAruch.Orach ShulchanAruch.Orach.Detail
@@ -87,6 +88,7 @@ private def invalid (msg : String) : IO UInt32 := do
   return 2
 
 def main (args : List String) : IO UInt32 := do
+  let code := (args.head?.filter (·.toNat?.isNone)).getD "oc"
   if args == ["dump"] then
     dump
     return 0
@@ -112,6 +114,11 @@ def main (args : List String) : IO UInt32 := do
     let some t := tests.find? (·.label == name) | return ← invalid s!"תנאי לא מוכר בסעיף עבור {name}"
     let some v := parseValue t val | return ← invalid s!"ערך לא מתאים עבור {name}"
     fs := (name, v) :: fs
+  let volume? := ShulchanAruch.Consistency.registry.find? (·.code == code)
+  for gs in (volume?.map (fun v => (v.profile i j).avoid)).getD [] do
+    if ShulchanAruch.Consistency.violates [gs] fs then
+      let labels := (gs.flatMap Group.tests).map Test.label
+      return ← invalid ("צירוף נתונים סותר באותו מקרה · " ++ String.intercalate " / " labels)
   IO.println s!"אורח חיים {i}.{j}\n{source}"
   IO.println "הקריאות מתייחסות להקשר הסעיף. התאמה לדעה אינה פסק הלכה."
   if i == 489 && j == 1 && layer != some .gloss then
