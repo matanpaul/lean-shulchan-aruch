@@ -1,4 +1,5 @@
 import ShulchanAruch.Orach.Details
+import ShulchanAruch.Orach.Omer
 
 /-! Regressions use the actual compiled clauses. The fixtures are textual
     readings, not real-world prescriptions or autonomous decisions. -/
@@ -17,6 +18,11 @@ example : results oc437_1 (keys .yes) = ["על השוכר לבדוק"] := by dec
 example : results oc437_1 (keys .missing) = [] := by decide
 example : results oc437_1 [("מסר מפתח לפני י\"ד", .yes)] = [] := by decide
 example : results oc437_1 (keys (.amount 1)) = [] := by decide
+example : results oc437_2 [("המשכיר בעיר", .no)] = [] := by decide
+example : results oc437_2 [("שכירות בי\"ד", .yes), ("ספק אם נבדק", .yes),
+    ("המשכיר בעיר", .no)] = ["חזקתו בדוק", "מבטלו בלבו ודיו"] := by decide
+example : results oc437_2 [("שכירות בי\"ד", .yes), ("ספק אם נבדק", .yes),
+    ("המשכיר בעיר", .yes)] = ["שואלו אם בדקו"] := by decide
 
 example : results oc031_2 [("חול המועד", .yes)] (some .body) =
     ["אסור להניח תפילין"] := by decide
@@ -60,6 +66,11 @@ example : results oc475_3 [("בלע יחד", .yes), ("כרך בסיב", .no)] =
 example : results oc475_3 [("בלע יחד", .yes), ("כרך בסיב", .yes)] =
     ["לא יצא ידי מרור", "לא יצא אף ידי מצה"] := by decide
 example : results oc489_8 [] = [] := by decide
+example : (List.range 51).all (fun d =>
+    let readings := triggered oc489_1 none [("יום לעומר", .amount d)]
+    (!readings.isEmpty) == (omerParts d).isSome) = true := by decide
+example : omerParts 36 = some (5, 1) := by decide
+example : omerParts 49 = some (7, 0) := by decide
 example : results oc489_8 [("ספק דילוג", .yes)] = ["סופר בשאר ימים בברכה"] := by decide
 example : results oc589_8 [("כוונת שומע", .yes), ("כוונת משמיע", .no)] =
     ["לא יצא ידי חובתו"] := by decide

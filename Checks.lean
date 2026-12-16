@@ -44,3 +44,4 @@ example : Orach.checkSiman 697
 #print axioms Orach.Detail.Clause.match_iff
 #print axioms Orach.Detail.mem_select
 #print axioms Orach.Detail.no_trigger_without_facts
+#print axioms Orach.Detail.omerParts_iff

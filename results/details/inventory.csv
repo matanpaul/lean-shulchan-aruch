@@ -3063,10 +3063,10 @@ siman,seif,words,heading_words,distinct_spans,guarded,local,notes,rule,opinion,c
 488,1,93,8,13,6,5,2,11,0,0,0,0,0,0,0,2,0,0,0,ShulchanAruch/Orach/Details/From481.lean,143
 488,2,5,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,ShulchanAruch/Orach/Details/From481.lean,159
 488,3,69,0,10,0,9,1,8,0,1,0,0,0,0,0,0,0,1,0,ShulchanAruch/Orach/Details/From481.lean,163
-489,1,97,11,11,5,5,1,10,0,0,0,0,0,0,0,0,0,0,1,ShulchanAruch/Orach/Details/From481.lean,178
+489,1,97,11,11,7,4,0,11,0,0,0,0,0,0,0,0,0,0,0,ShulchanAruch/Orach/Details/From481.lean,178
 489,2,20,0,3,1,2,0,1,0,0,0,1,1,0,0,0,0,0,0,ShulchanAruch/Orach/Details/From481.lean,192
 489,3,33,0,4,4,0,0,4,0,0,0,0,0,0,0,0,0,0,0,ShulchanAruch/Orach/Details/From481.lean,198
-489,4,71,0,10,9,0,1,8,0,0,1,0,0,0,0,0,1,0,0,ShulchanAruch/Orach/Details/From481.lean,205
+489,4,71,0,10,8,0,2,7,0,0,1,0,0,0,0,1,1,0,0,ShulchanAruch/Orach/Details/From481.lean,205
 489,5,17,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,ShulchanAruch/Orach/Details/From481.lean,218
 489,6,32,0,2,2,0,0,2,0,0,0,0,0,0,0,0,0,0,0,ShulchanAruch/Orach/Details/From481.lean,222
 489,7,9,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,ShulchanAruch/Orach/Details/From481.lean,227

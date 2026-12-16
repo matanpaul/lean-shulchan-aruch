@@ -1,4 +1,5 @@
 import ShulchanAruch.Orach.Details
+import ShulchanAruch.Orach.Omer
 import ShulchanAruch.Library
 
 open ShulchanAruch.Orach ShulchanAruch.Orach.Detail
@@ -113,6 +114,12 @@ def main (args : List String) : IO UInt32 := do
     fs := (name, v) :: fs
   IO.println s!"אורח חיים {i}.{j}\n{source}"
   IO.println "הקריאות מתייחסות להקשר הסעיף. התאמה לדעה אינה פסק הלכה."
+  if i == 489 && j == 1 && layer != some .gloss then
+    if let some (.amount day) := fs.lookup "יום לעומר" then
+      if let some (weeks, extra) := omerParts day then
+        IO.println s!"יום {day} · שבועות שלמים {weeks} · ימים נוספים {extra}"
+      else
+        IO.println "היום מחוץ לטווח הספירה 1–49"
   if matchesOnly && (triggered cs layer fs).isEmpty then
     IO.println "אין התאמה עם תנאים מפורשים. אפשר להסיר את --matches לעיון בכל השורות."
   for (c, idx) in rows do

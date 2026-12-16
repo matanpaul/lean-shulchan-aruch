@@ -57,7 +57,7 @@ class AnnotationTests(unittest.TestCase):
         all_rows = [c for rs in rows.values() for c in rs]
         active = [c for c in all_rows if c.role not in NOTES]
         self.assertEqual((len(all_rows), len(active), sum(bool(c.guards) for c in active)),
-                         (22468, 17452, 11886))
+                         (22468, 17452, 11887))
         self.assertEqual(sum(c.role == "opinion" for c in rows[328, 17]), 7)
         self.assertEqual(sum(c.role == "decision" for c in rows[328, 17]), 2)
         self.assertEqual(len({c.first for c in rows[301, 8] if c.role == "opinion"}), 1)
