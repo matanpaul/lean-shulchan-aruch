@@ -332,10 +332,10 @@ def oc690_2 : List Clause := [
 def oc690_3 : List Clause := [
   ⟨1, 3, .body, .rule, [], "צריך לקרותה כולה"⟩,
   ⟨4, 5, .body, .rule, [], "ומתוך הכתב"⟩,
-  ⟨6, 11, .body, .rule, [.anyOf [.fact "קראה על פה"]], "לא יצא"⟩,
+  ⟨6, 11, .body, .rule, [.anyOf [.fact "קרא את כולה בעל פה"]], "לא יצא"⟩,
   ⟨12, 17, .body, .preference, [], "וצריך שתהא כתובה כולה לפניו לכתחלה"⟩,
-  ⟨18, 32, .body, .exception, [.anyOf [.fact "בדיעבד אם השמיט הסופר באמצעה תיבות"], .anyOf [.fact "עד חציה"], .anyOf [.fact "וקראם הקורא על פה"], .noneOf [.fact "השמיט ענין שלם"]], "יצא"⟩,
-  ⟨33, 44, .gloss, .exception, [.anyOf [.fact "השמיט תחילתה", .fact "סופה"]], "אפי' מיעוטא לא יצא"⟩,
+  ⟨18, 32, .body, .exception, [.anyOf [.fact "בדיעבד"], .anyOf [.fact "השמיט הסופר תיבות באמצע"], .anyOf [.fact "עד חציה"], .anyOf [.fact "קרא את החסר בעל פה"], .noneOf [.fact "קרא את כולה בעל פה"], .noneOf [.fact "השמיט ענין שלם"]], "יצא"⟩,
+  ⟨33, 44, .gloss, .exception, [.anyOf [.fact "השמיט תחילתה", .fact "השמיט סופה"]], "לא יצא אפילו במיעוט"⟩,
   ⟨45, 54, .gloss, .definition, [], "ואפי' באמצע' דוקא דלא השמיט ענין שלם"⟩,
   ⟨55, 67, .body, .exception, [.anyOf [.fact "ביותר מחציה"], .anyOf [.fact "הן כתובות אלא שהן מטושטשות ואין רישומן ניכר"]], "פסולה"⟩
 ]
@@ -390,8 +390,8 @@ def oc690_11 : List Clause := [
 ]
 
 def oc690_12 : List Clause := [
-  ⟨1, 7, .body, .rule, [.anyOf [.fact "קראה מתנמנם"], .anyOf [.fact "הואיל ולא נרדם בשינה"]], "יצא"⟩,
-  ⟨8, 13, .body, .exception, [.anyOf [.fact "שמעה מתנמנם"]], "לא יצא"⟩
+  ⟨1, 7, .body, .rule, [.anyOf [.fact "מתנמנם"], .anyOf [.fact "קורא בעצמו"], .noneOf [.fact "נרדם בשינה"]], "יצא"⟩,
+  ⟨8, 13, .body, .exception, [.anyOf [.fact "מתנמנם"], .noneOf [.fact "קורא בעצמו"], .anyOf [.fact "שומע מאחר"]], "לא יצא"⟩
 ]
 
 def oc690_13 : List Clause := [
@@ -466,7 +466,7 @@ def chapter690 := [oc690_1, oc690_2, oc690_3, oc690_4, oc690_5, oc690_6, oc690_7
 def oc691_1 : List Clause := [
   ⟨8, 19, .body, .rule, [], "אין כותבין המגילה אלא בדיו על הגויל או על הקלף כספר תורה"⟩,
   ⟨20, 25, .body, .rule, [.anyOf [.fact "כתבה במי עפצים וקנקנתום"]], "כשרה"⟩,
-  ⟨26, 30, .body, .rule, [.anyOf [.fact "כתבה בשאר מיני צבעונים"]], "פסולה"⟩,
+  ⟨26, 30, .body, .rule, [.anyOf [.fact "כתבה בצבעונים אחרים"], .noneOf [.fact "כתבה במי עפצים וקנקנתום"]], "פסולה"⟩,
   ⟨31, 34, .body, .rule, [], "וצריכה שירטוט כתורה עצמה"⟩,
   ⟨35, 40, .body, .rule, [], "ואין העור שלה צריך לעבד לשמה"⟩,
   ⟨41, 45, .body, .opinion, [], "ויש אומרים שצריך עיבוד לשמה"⟩

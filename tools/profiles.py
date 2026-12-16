@@ -21,7 +21,7 @@ def anchor(c):
     return hashlib.sha256(c.lean().encode()).hexdigest()[:16]
 
 
-def bind_tags(rows, path):
+def bind_tags(rows, path, *, complete=False):
     tags = defaultdict(dict)
     with path.open(encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f, delimiter="\t")
@@ -34,13 +34,18 @@ def bind_tags(rows, path):
             if not 1 <= j <= len(rows.get(key, [])) or j in tags[key]:
                 raise ValueError(f"{loc} missing or duplicate address")
             c = rows[key][j-1]
-            if c.role in NOTES or not c.guards:
-                raise ValueError(f"{loc} requires an operational row with guards")
+            if c.role in NOTES:
+                raise ValueError(f"{loc} requires an operational row")
             if t["anchor"] != anchor(c):
                 raise ValueError(f"{loc} changed. Re-read before updating the anchor")
             if None in t or not all(ID.fullmatch(t[col] or "") for col in COLUMNS[3:6]):
                 raise ValueError(f"{loc} malformed identifiers")
             tags[key][j] = (t["reading"], t["issue"], t["result"])
+    if complete:
+        for (s, k), clauses in rows.items():
+            for j, c in enumerate(clauses, 1):
+                if c.role not in NOTES and j not in tags.get((s, k), {}):
+                    raise ValueError(f"{path.name} missing mapping for {s}.{k}.{j}")
     return tags
 
 
@@ -94,8 +99,8 @@ def profiles(rows, tags, config):
         p.avoid.append((expr, reason))
     for s, k, r, i, expr in config["cover"]:
         p = out[s, k]
-        if not any((r, i) == v[:2] for v in p.tags.values()):
-            raise ValueError(f"No tags for {s}.{k} {r}/{i}")
+        if not any((r, i) == v[:2] and rows[s, k][j-1].guards for j, v in p.tags.items()):
+            raise ValueError(f"No guarded tags for {s}.{k} {r}/{i}")
         if any((r, i) == v[:2] for v in p.questions):
             raise ValueError(f"Duplicate domain at {s}.{k} {r}/{i}")
         p.questions.append((r, i, expr))
@@ -122,7 +127,10 @@ def sources():
 def load():
     catalog = {}
     for code, (spec, rows) in sources().items():
-        tags = bind_tags(rows, RULES / f"{code}.tsv")
+        mode = spec.get("mapping", "partial")
+        if mode not in {"partial", "complete"}:
+            raise ValueError(f"Unknown mapping mode for {code}")
+        tags = bind_tags(rows, RULES / f"{code}.tsv", complete=mode == "complete")
         config = json.loads((RULES / f"{code}.json").read_text(encoding="utf-8"))
         catalog[code] = spec, rows, profiles(rows, tags, config)
     return catalog
@@ -178,7 +186,7 @@ if __name__ == "__main__":
         except (KeyError, ValueError):
             parser.error("Invalid address")
         for j, c in enumerate(section, 1):
-            digest = anchor(c) if c.role not in NOTES and c.guards else "-"
+            digest = anchor(c) if c.role not in NOTES else "-"
             print(j, digest, c.layer + "." + c.role, c.guards + ">" + c.outcome, c.excerpt, sep="\t")
     else:
         check_registry(load(), args.write)

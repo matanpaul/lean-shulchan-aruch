@@ -29,12 +29,13 @@ example : valid [] [("x", .yes), ("x", .no)] = false := by decide
 -- Real loss of context. Compare only the relevant rows. Restoring the
 -- distinction between risk of additional work and its absence separates them.
 private def pair := [oc325_11[5], oc325_11[11]]
-example : kinds pair tagged = ["conflict"] := by decide
-
-private def refineClause (c : Clause) (g : Group) : Clause := { c with guards := c.guards ++ [g] }
-
-example : kinds [refineClause oc325_11[5] (.anyOf [.fact "שמא ירבה בשבילו"]),
-                 refineClause oc325_11[11] (.noneOf [.fact "שמא ירבה בשבילו"])] tagged = [] := by decide
+private def oldPair := pair.map (fun c => { c with guards := [.anyOf [.fact "מכירו"]] })
+example : kinds oldPair tagged = ["conflict"] := by decide
+example : kinds pair tagged = [] := by decide
+example : pair.map (·.assess [("מכירו", .yes), ("שמא ירבה בשבילו", .yes)]) =
+    [.supported, .excluded] := by decide
+example : pair.map (·.assess [("מכירו", .yes), ("שמא ירבה בשבילו", .no)]) =
+    [.excluded, .supported] := by decide
 
 private def clause (gs : List Group) : Clause := ⟨1, 1, .body, .rule, gs, "effect"⟩
 private def yes (s : String) : Group := .anyOf [.fact s]
@@ -60,6 +61,9 @@ example : solve [] [[]] = none := by decide
 -- A gap must explicitly refute each arm. Distinguish an impossible domain.
 private def question (gs : List Group) : Profile :=
   { tagged with questions := [⟨"choice", "main", gs⟩] }
+example : kinds [clause [], clause [yes "x"]] (question []) =
+    ["context_conflict", "gap"] := by decide
+example : kinds [clause [], clause []] tagged = ["context_conflict"] := by decide
 example : kinds [clause [yes "x"], clause [no "x"]] (question []) = [] := by decide
 example : kinds [clause [yes "a"], clause [no "a", yes "b"]] (question []) =
     ["gap"] := by decide

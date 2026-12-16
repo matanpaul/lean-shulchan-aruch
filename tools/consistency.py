@@ -13,6 +13,8 @@ from details import NOTES, QUANTITY, ROLES
 from profiles import Profile, check_registry, load
 
 KINDS = {
+    "context_conflict": ("בירור הקשר באותה שיטה", "לפחות שורה אחת תלויה בהקשר הסעיף. הקלט מספק רק את התנאים המפורשים ונדרש בירור תחולה."),
+    "context_divergence": ("בירור הקשר בין שיטות", "יש הבדל בתשובה ולפחות שורה אחת תלויה בהקשר. טרם נקבע אם השיטות מתייחסות לאותו מצב."),
     "conflict": ("חשד לסתירה באותה שיטה", "אותה שאלה, אותה שיטה ותוצאות שאינן מתיישבות לפי המיפוי. יש לבדוק תחילה את תחום הדין, ניסוח העובדות והחריגים."),
     "gap": ("מקרה ללא מענה בתחום שנבדק", "הקלט עומד בהנחות השאלה ומפריך לפחות תנאי אחד בכל אחת מהחלופות שנבחרו."),
     "unreachable": ("שורה ללא קלט אפשרי", "אין קלט שמקיים את כל התנאים ומכבד את האילוצים."),
@@ -59,11 +61,12 @@ def verify(item, rows, profile):
     """Check counts, metadata and the actual examples using the source annotations."""
     active = [c for c in rows if c.role not in NOTES]
     n = sum(bool(c.guards) for c in active)
+    paired = n + sum(not rows[j-1].guards for j in profile.tags)
     labels = list(profile.tags.values())
     comparable = sum(i == j and a != b for z, (_, i, a) in enumerate(labels)
                      for _, j, b in labels[:z])
     expected = dict(operational=len(active), guarded=n, tagged=len(labels),
-                    pairs=n*(n-1)//2, comparable=comparable, questions=len(profile.questions))
+                    pairs=paired*(paired-1)//2, comparable=comparable, questions=len(profile.questions))
     if any(item[k] != v for k, v in expected.items()) or not 0 <= item["overlaps"] <= item["pairs"]:
         raise ValueError("Lean inventory differs from the source")
     for f in item["findings"]:
@@ -83,17 +86,21 @@ def verify(item, rows, profile):
         if kind == "gap":
             key = f["reading"], f["issue"]
             domain = next(expr for r, i, expr in profile.questions if (r, i) == key)
-            arms = sorted(j for j, label in profile.tags.items() if label[:2] == key)
+            arms = sorted(j for j, label in profile.tags.items() if label[:2] == key and rows[j-1].guards)
             if (ids != arms or not matches(domain, fs)
                     or any(matches(rows[j-1].guards, fs) is not False for j in ids)):
                 raise ValueError(f"Not a gap {f}")
         else:
             if len(ids) != 2 or not all(matches(rows[j-1].guards, fs) for j in ids):
                 raise ValueError(f"Not an overlap {f}")
-            if kind in {"conflict", "divergence", "excluded"}:
+            base = kind.removeprefix("context_")
+            if base in {"conflict", "divergence", "excluded"}:
+                contextual = any(not rows[idx-1].guards for idx in ids)
+                if base != "excluded" and contextual != (kind != base):
+                    raise ValueError(f"Wrong contextual status {f}")
                 (r, i, a), (s, j, b) = [profile.tags[idx] for idx in ids]
                 if i != j or i != f["issue"] or a == b or (
-                        kind != "excluded" and (r == s) != (kind == "conflict")):
+                        base != "excluded" and (r == s) != (base == "conflict")):
                     raise ValueError(f"Incomparable rows {f}")
 
 
@@ -141,7 +148,7 @@ def example(code, key, f, rows, p):
     if fs is not None:
         args = [name + "=" + ("yes" if v is True else "no" if v is False else str(v))
                 for name, v in sorted(fs.items())]
-        lines += ["קלט · " + " · ".join(f"\x60{a}\x60" for a in args), ""]
+        lines += ["קלט · " + (" · ".join(f"\x60{a}\x60" for a in args) or "ללא תנאים מפורשים"), ""]
         if f["kind"] == "excluded":
             for expr, reason in p.avoid:
                 if matches(expr, fs):
@@ -153,7 +160,7 @@ def example(code, key, f, rows, p):
         labels = p.tags.get(j)
         tag = f" · \x60{labels[0]} / {labels[2]}\x60" if labels else ""
         lines += [f"* **{j} · {layer} · {ROLES[c.role]}**{tag} · מילים {c.first}–{c.last}",
-                  f"  * \x60{c.guards}\x60 ← {escape(c.outcome, quote=False)}",
+                  f"  * \x60{c.guards or 'בהקשר הסעיף'}\x60 ← {escape(c.outcome, quote=False)}",
                   f"  * ״{escape(c.excerpt, quote=False)}״"]
     lines += ["", "\x60" + shlex.join(["python3", "tools/consistency.py", code, str(s), str(k)]) + "\x60", ""]
     return lines
@@ -173,14 +180,41 @@ def reports(code, results, rows, ps):
                "כל ספירה היא מספר ממצאים במודל. סיווג השיטות, תנאים חסרים וניסוחים שונים של אותה עובדה "
                "עשויים להסביר התראות. ייתכנו כמה ממצאים על אותו קטע.", "",
                "| סוג | מספר |", "|---|---:|"]
+    guarded_pairs = sum(row["guarded"]*(row["guarded"]-1)//2 for row in results)
+    contextual_pairs = stats["pairs"] - guarded_pairs
+    if contextual_pairs:
+        summary[4] = (f"מתוך {stats['operational']:,} קריאות ב־{len(results):,} סעיפים, "
+                      f"ל־{stats['guarded']:,} יש תנאים מפורשים. נבדקו {stats['pairs']:,} זוגות בתוך סעיפים. "
+                      f"ב־{guarded_pairs:,} זוגות שתי השורות מותנות וב־{contextual_pairs:,} לפחות אחת תלויה בהקשר. "
+                      f"ב־{stats['overlaps']:,} זוגות התנאים המפורשים מתיישבים. "
+                      "ממצאים שתלויים בהקשר מוצגים בנפרד ואינם סוגרים פערי כיסוי.")
+    if code == "oc":
+        summary[2] += " · [בירור 141 ההתראות המקוריות](review.md)"
     out = {}
     for kind, (title, description) in KINDS.items():
+        if kind.startswith("context_") and not contextual_pairs:
+            continue
         lines = [f"# {title} · {code}", "", "[חזרה לסיכום](README.md)", "", description, ""]
+        # Split large lists by siman for the repository browser.
+        pages = {}
         for item in results:
             key = item["siman"], item["seif"]
             for f in item["findings"]:
                 if f["kind"] == kind:
-                    lines += example(code, key, f, rows[key], ps.get(key, Profile()))
+                    start = (key[0]-1)//100*100 + 1 if stats[kind] > 1000 else 0
+                    page = pages.setdefault(start, [])
+                    page.extend(example(code, key, f, rows[key], ps.get(key, Profile())))
+        for start, body in sorted(pages.items()):
+            if start:
+                name = f"{kind}-{start:03}.md"
+                heading = f"{title} · {code} · {start}–{min(start+99, max(s for s, _ in rows))}"
+                out[name] = "\n".join([f"# {heading}", "", f"[לכל הסימנים]({kind}.md)", "",
+                                       description, "", *body])
+                lines += [f"* [{heading}]({name})"]
+            else:
+                lines += body
+        if pages and 0 not in pages:
+            lines.append("")
         summary.append(f"| [{title}]({kind}.md) | {stats[kind]} |")
         if not stats[kind]:
             lines.extend(["לא נמצאו מקרים בבדיקה זו.", ""])

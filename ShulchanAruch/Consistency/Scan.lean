@@ -77,6 +77,7 @@ private def duplicateKind (a b : Entry) (xs : Exclusions) : Option (String × Li
 
 private def comparePair (a b : Entry) (xs : Exclusions) (r : Audit) : Audit := Id.run do
   let check := !a.issue.isEmpty && a.issue == b.issue && a.result != b.result
+  let contextual := a.clause.guards.isEmpty || b.clause.guards.isEmpty
   let mut r := { r with pairs := r.pairs+1,
                         comparablePairs := r.comparablePairs + (if check then 1 else 0) }
   let rows := [a.row, b.row]
@@ -85,9 +86,12 @@ private def comparePair (a b : Entry) (xs : Exclusions) (r : Audit) : Audit := I
     r := { r with overlaps := r.overlaps + 1 }
     if check then
       if conflict a b xs fs then
-        return r.record ⟨"conflict", rows, some fs, a.issue, a.reading⟩
+        let kind := if contextual then "context_conflict" else "conflict"
+        return r.record ⟨kind, rows, some fs, a.issue, a.reading⟩
       if divergence a b xs fs then
-        return r.record ⟨"divergence", rows, some fs, a.issue, ""⟩
+        let kind := if contextual then "context_divergence" else "divergence"
+        return r.record ⟨kind, rows, some fs, a.issue, ""⟩
+    if contextual then return r
     if let some (kind, ids) := duplicateKind a b xs then
       return r.record ⟨kind, ids, some fs, a.issue, a.reading⟩
   | none =>
@@ -107,14 +111,15 @@ def scan (book : String) (s k : Nat) (cs : List Clause) (p : Profile) : Audit :=
     if !a.issue.isEmpty then r := { r with tagged := r.tagged+1 }
     if (solve c.guards p.avoid).isNone then
       r := r.record ⟨"unreachable", [row], none, a.issue, a.reading⟩
-    -- Context-only prose is not a universal law about every possible case.
-    if c.guards.isEmpty then continue
-    r := { r with guarded := r.guarded+1 }
+    if c.guards.isEmpty && a.issue.isEmpty then continue
+    if !c.guards.isEmpty then r := { r with guarded := r.guarded+1 }
     for b in prev do
       r := comparePair b a p.avoid r
     prev := a :: prev
   for q in p.questions do
-    let arms := prev.reverse.filter fun e => e.issue == q.issue && e.reading == q.reading
+    -- A context-only row must never discharge a coverage obligation.
+    let arms := prev.reverse.filter fun e =>
+      !e.clause.guards.isEmpty && e.issue == q.issue && e.reading == q.reading
     let ids := arms.map (·.row)
     if arms.isEmpty || (solve q.domain p.avoid).isNone then
       r := r.record ⟨"invalid_domain", ids, none, q.issue, q.reading⟩

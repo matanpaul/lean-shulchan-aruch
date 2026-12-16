@@ -434,11 +434,11 @@ def chapter448 := [oc448_1, oc448_2, oc448_3, oc448_4, oc448_5, oc448_6, oc448_7
 def oc449_1 : List Clause := [
   ⟨13, 16, .body, .definition, [], "חנות של ישראל ומלאי"⟩,
   ⟨17, 20, .gloss, .definition, [], "פי' הסחורה וכלי החנות"⟩,
-  ⟨21, 33, .body, .rule, [.anyOf [.fact "של ישראל"], .anyOf [.fact "והפועלים הנכנסים לשם עכו\"ם"], .anyOf [.fact "חמץ שנמצא שם אחר הפסח"], .anyOf [.fact "חנות ישראל"]], "אסור בהנאה"⟩,
-  ⟨34, 49, .body, .rule, [.anyOf [.fact "חנות של עכו\"ם"], .anyOf [.fact "ומלאי של עכו\"ם"], .anyOf [.fact "ופועלים הנכנסים לשם ישראל"], .anyOf [.fact "חמץ שנמצא שם"]], "מותר אפי' באכילה"⟩,
+  ⟨21, 33, .body, .rule, [.anyOf [.fact "חמץ שנמצא בחנות אחר הפסח"], .anyOf [.fact "חנות של ישראל"], .anyOf [.fact "מלאי של ישראל"], .noneOf [.fact "פועלים ישראל"]], "אסור בהנאה"⟩,
+  ⟨34, 49, .body, .rule, [.anyOf [.fact "חמץ שנמצא בחנות אחר הפסח"], .noneOf [.fact "חנות של ישראל"], .noneOf [.fact "מלאי של ישראל"], .anyOf [.fact "פועלים ישראל"]], "מותר אפי' באכילה"⟩,
   ⟨50, 55, .body, .definition, [], "כך היא גירסת רש\"י ורבינו האי"⟩,
-  ⟨56, 60, .body, .opinion, [.anyOf [.fact "חנות ישראל ופועלים עכו\"ם"]], "מותר"⟩,
-  ⟨56, 60, .body, .opinion, [.anyOf [.fact "חנות עכו\"ם ופועלים ישראל"]], "אסור"⟩
+  ⟨56, 60, .body, .opinion, [.anyOf [.fact "חמץ שנמצא בחנות אחר הפסח"], .anyOf [.fact "חנות של ישראל"], .anyOf [.fact "מלאי של ישראל"], .noneOf [.fact "פועלים ישראל"]], "מותר"⟩,
+  ⟨56, 60, .body, .opinion, [.anyOf [.fact "חמץ שנמצא בחנות אחר הפסח"], .noneOf [.fact "חנות של ישראל"], .noneOf [.fact "מלאי של ישראל"], .anyOf [.fact "פועלים ישראל"]], "אסור"⟩
 ]
 
 def chapter449 := [oc449_1]
@@ -1485,13 +1485,13 @@ def oc467_12 : List Clause := [
   ⟨1, 2, .body, .definition, [], "אם מלגו"⟩,
   ⟨3, 7, .gloss, .definition, [], "פי' שהרתיחוהו במים להעביר הנוצה"⟩,
   ⟨8, 16, .body, .rule, [.anyOf [.fact "מלגו תרנגולת"], .anyOf [.fact "נמצאה חיטה בקועה"]], "אסורה התרנגולת"⟩,
-  ⟨17, 41, .body, .rule, [.anyOf [.fact "חיטה בקועה בכלי מים", .fact "לחם חמץ בכלי מים", .fact "ואין בו כדי ליתן טעם", .fact "שהמים צוננים ובישלו באותו מים תבשיל", .fact "לשו עיסה"]], "מותר"⟩,
+  ⟨17, 41, .body, .rule, [.anyOf [.fact "חיטה בקועה בכלי מים", .fact "לחם חמץ בכלי מים"], .noneOf [.fact "נותן טעם"], .anyOf [.fact "מים צוננים"], .anyOf [.fact "בישלו במים", .fact "לשו עיסה במים"]], "מותר"⟩,
   ⟨42, 48, .body, .opinion, [.anyOf [.fact "הוא בתוך הפסח"]], "ויש מי שאוסר"⟩,
   ⟨49, 55, .gloss, .opinion, [], "ויש מי שמתיר אפי' במליגת תרנגולים"⟩,
   ⟨56, 62, .gloss, .reason, [], "משום דאמרינן שמא אחר כך נפלה לשם"⟩,
   ⟨63, 66, .gloss, .reference, [], "תא\"ו נ\"ה מח\"ו ומהרי\"ב"⟩,
-  ⟨67, 71, .gloss, .opinion, [.anyOf [.fact "שאר בשר"]], "אסור"⟩,
-  ⟨72, 73, .gloss, .opinion, [.anyOf [.fact "תרנגולת"]], "מותר"⟩,
+  ⟨67, 71, .gloss, .opinion, [.anyOf [.fact "מליגה"], .anyOf [.fact "נמצאה חיטה"], .anyOf [.fact "בשר"], .noneOf [.fact "תרנגולת"]], "אסור"⟩,
+  ⟨72, 73, .gloss, .opinion, [.anyOf [.fact "מליגה"], .anyOf [.fact "נמצאה חיטה"], .anyOf [.fact "תרנגולת"]], "מותר"⟩,
   ⟨74, 80, .gloss, .reason, [], "מכח ספק ספיקא"⟩,
   ⟨81, 91, .gloss, .custom, [.anyOf [.fact "שאר בשר", .fact "חיטה שלמה בתרנגולת"], .anyOf [.fact "מים חמים"]], "אסור"⟩,
   ⟨92, 99, .gloss, .definition, [], "ודוקא אם נמלגו תרנגולים דהיינו שהיו המים חמין"⟩,
@@ -2000,11 +2000,11 @@ def oc475_3 : List Clause := [
 ]
 
 def oc475_4 : List Clause := [
-  ⟨1, 4, .body, .rule, [.anyOf [.fact "אכל מצה בלא כוונה"], .anyOf [.fact "יודע שהלילה פסח"], .anyOf [.fact "יודע שחייב במצה"]], "יצא"⟩,
+  ⟨1, 4, .body, .rule, [.anyOf [.fact "אכל מצה בלא כוונה"], .anyOf [.fact "יודע שהלילה פסח"], .anyOf [.fact "יודע שחייב במצה"], .noneOf [.fact "סבור שחול", .fact "סבור שאין זו מצה"]], "יצא"⟩,
   ⟨5, 10, .body, .illustration, [], "כגון שאנסוהו עכו\"ם או לסטים לאכול"⟩,
-  ⟨11, 13, .body, .rule, [.anyOf [.fact "אכל מצה בלא כוונה"], .anyOf [.fact "יודע שהלילה פסח"], .anyOf [.fact "יודע שחייב במצה"]], "יצא ידי חובתו"⟩,
+  ⟨11, 13, .body, .rule, [.anyOf [.fact "אכל מצה בלא כוונה"], .anyOf [.fact "יודע שהלילה פסח"], .anyOf [.fact "יודע שחייב במצה"], .noneOf [.fact "סבור שחול", .fact "סבור שאין זו מצה"]], "יצא ידי חובתו"⟩,
   ⟨14, 22, .body, .reason, [], "כיון שהוא יודע שהלילה פסח ושהוא חייב באכילת מצה"⟩,
-  ⟨23, 34, .body, .exception, [.anyOf [.fact "היה סבור שהוא חול", .fact "שאין זו מצה"]], "לא יצא"⟩
+  ⟨23, 34, .body, .exception, [.anyOf [.fact "אכל מצה בלא כוונה"], .anyOf [.fact "סבור שחול", .fact "סבור שאין זו מצה"]], "לא יצא"⟩
 ]
 
 def oc475_5 : List Clause := [

@@ -894,11 +894,11 @@ def oc059_1 : List Clause := [
 ]
 
 def oc059_2 : List Clause := [
-  ⟨1, 17, .body, .rule, [.anyOf [.fact "טעה ואמר אשר בדברו מעריב ערבים"], .anyOf [.fact "ונזכר מיד ואמר יוצר אור"], .anyOf [.fact "וגם סיים יוצר המאורות"]], "יצא"⟩,
-  ⟨18, 34, .body, .rule, [.anyOf [.fact "אמר בדברו מעריב ערבים"], .anyOf [.fact "לא אמר יוצר אור", .fact "לא סיים יוצר המאורות"]], "לא יצא"⟩,
-  ⟨35, 50, .body, .rule, [.anyOf [.fact "אמר יוצר אור ובורא חושך אשר בדברו מעריב ערבים"], .anyOf [.fact "וגם סיים מעריב ערבים"]], "לא יצא"⟩,
-  ⟨51, 71, .gloss, .rule, [.anyOf [.fact "וה\"ה אם לא אמר תחלה רק יוצר אור"], .anyOf [.fact "סיים מעריב ערבים"]], "לא יצא"⟩,
-  ⟨72, 87, .body, .rule, [.anyOf [.fact "סיים יוצר המאורות"], .anyOf [.fact "כיון שפתח יוצר אור"]], "יצא אף על פי שהפסיק במעריב ערבים"⟩
+  ⟨1, 17, .body, .rule, [.anyOf [.fact "פתח במעריב ערבים"], .anyOf [.fact "תיקן מיד ליוצר אור"], .anyOf [.fact "אמר יוצר אור וחתם יוצר המאורות"], .anyOf [.fact "סיים יוצר המאורות"]], "יצא"⟩,
+  ⟨18, 34, .body, .rule, [.anyOf [.fact "פתח במעריב ערבים"], .noneOf [.fact "אמר יוצר אור וחתם יוצר המאורות"], .noneOf [.fact "פתח ביוצר אור"]], "לא יצא"⟩,
+  ⟨35, 50, .body, .rule, [.anyOf [.fact "פתח ביוצר אור"], .anyOf [.fact "אמר מעריב ערבים"], .anyOf [.fact "סיים מעריב ערבים"], .noneOf [.fact "סיים יוצר המאורות"]], "לא יצא"⟩,
+  ⟨51, 71, .gloss, .rule, [.anyOf [.fact "פתח ביוצר אור בלבד"], .anyOf [.fact "סיים מעריב ערבים"], .noneOf [.fact "סיים יוצר המאורות"]], "לא יצא"⟩,
+  ⟨72, 87, .body, .rule, [.anyOf [.fact "פתח ביוצר אור"], .anyOf [.fact "סיים יוצר המאורות"]], "יצא אף על פי שהפסיק במעריב ערבים"⟩
 ]
 
 def oc059_3 : List Clause := [
@@ -1221,9 +1221,9 @@ def oc063_9 : List Clause := [
 def chapter063 := [oc063_1, oc063_2, oc063_3, oc063_4, oc063_5, oc063_6, oc063_7, oc063_8, oc063_9]
 
 def oc064_1 : List Clause := [
-  ⟨7, 13, .body, .rule, [.anyOf [.fact "קראה למפרע"], .anyOf [.fact "סדר הפסוקים"]], "לא יצא"⟩,
+  ⟨7, 13, .body, .rule, [.anyOf [.fact "הפך סדר הפסוקים"]], "לא יצא"⟩,
   ⟨14, 27, .body, .exception, [.anyOf [.fact "הקדים פרשה לחברתה"]], "אינו רשאי"⟩,
-  ⟨14, 27, .body, .exception, [.anyOf [.fact "הקדים פרשה לחברתה"]], "יצא"⟩
+  ⟨14, 27, .body, .exception, [.anyOf [.fact "הקדים פרשה לחברתה"], .noneOf [.fact "הפך סדר הפסוקים"]], "יצא"⟩
 ]
 
 def oc064_2 : List Clause := [
@@ -1510,8 +1510,8 @@ def oc071_7 : List Clause := [
 def chapter071 := [oc071_1, oc071_2, oc071_3, oc071_4, oc071_5, oc071_6, oc071_7]
 
 def oc072_1 : List Clause := [
-  ⟨9, 27, .body, .rule, [.anyOf [.fact "נושאי המטה וחילופיהן וחילופי חילופיהן"], .anyOf [.fact "בין אותם שהם לפני המטה בין אותם שהם לאחריה מאחר שלמטה צורך בהם"]], "פטורים"⟩,
-  ⟨28, 36, .body, .rule, [.anyOf [.fact "ושאר המלוין את המת שאין למטה צורך בהם"]], "חייבים"⟩
+  ⟨9, 27, .body, .rule, [.anyOf [.fact "נושא המטה", .fact "מחליף", .fact "מחליף של המחליף"], .anyOf [.fact "המטה צריכה לו"]], "פטורים"⟩,
+  ⟨28, 36, .body, .rule, [.anyOf [.fact "מלווה את המת"], .noneOf [.fact "המטה צריכה לו"]], "חייבים"⟩
 ]
 
 def oc072_2 : List Clause := [
@@ -1533,8 +1533,8 @@ def oc072_4 : List Clause := [
 ]
 
 def oc072_5 : List Clause := [
-  ⟨1, 8, .body, .rule, [.anyOf [.fact "העומדים בשורה לנחמו"], .anyOf [.fact "הפנימים שרואים פני האבל"]], "פטורים"⟩,
-  ⟨9, 14, .body, .rule, [.anyOf [.fact "והחיצונים שאינם רואים פני האבל"]], "חייבים"⟩
+  ⟨1, 8, .body, .rule, [.anyOf [.fact "עומד בשורת המנחמים"], .anyOf [.fact "פנימי"], .anyOf [.fact "רואה פני האבל"]], "פטורים"⟩,
+  ⟨9, 14, .body, .rule, [.anyOf [.fact "עומד בשורת המנחמים"], .anyOf [.fact "חיצוני"], .noneOf [.fact "רואה פני האבל"]], "חייבים"⟩
 ]
 
 def chapter072 := [oc072_1, oc072_2, oc072_3, oc072_4, oc072_5]
@@ -1698,9 +1698,9 @@ def oc076_6 : List Clause := [
 ]
 
 def oc076_7 : List Clause := [
-  ⟨1, 6, .body, .rule, [.anyOf [.fact "ספק אם צואה בבית"]], "מותר לקרות"⟩,
+  ⟨1, 6, .body, .rule, [.anyOf [.fact "ספק צואה"], .anyOf [.fact "בבית"], .noneOf [.fact "באשפה"]], "מותר לקרות"⟩,
   ⟨7, 11, .body, .reason, [], "דחזקת בית שאין בה צואה"⟩,
-  ⟨12, 16, .body, .rule, [.anyOf [.fact "ספק אם צואה באשפ'"]], "אסור"⟩,
+  ⟨12, 16, .body, .rule, [.anyOf [.fact "ספק צואה"], .anyOf [.fact "באשפה"], .noneOf [.fact "בבית"]], "אסור"⟩,
   ⟨17, 22, .body, .reason, [], "משום דחזקת אשפה שיש בה צואה"⟩,
   ⟨23, 29, .body, .rule, [.anyOf [.fact "ספק מי רגלים אפילו באשפ'"]], "מותר"⟩,
   ⟨30, 42, .body, .reason, [], "משום דלא אסרה תור' לקרות כנגד מי רגלים אלא כנגד עמוד של קלוח"⟩,

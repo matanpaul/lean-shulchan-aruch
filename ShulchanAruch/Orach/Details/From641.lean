@@ -101,8 +101,8 @@ def oc645_3 : List Clause := [
 ]
 
 def oc645_4 : List Clause := [
-  ⟨1, 30, .body, .rule, [.anyOf [.fact "לא היו עליו זה על גב זה כדרך כל הלולבין"], .anyOf [.fact "אלא זה תחת זה"], .anyOf [.fact "ראש זה מגיע לעיקר שלמעלה ממנו"], .anyOf [.fact "עד שנמצא כל שדרו של לולב מכוסה בעלין"]], "כשר"⟩,
-  ⟨31, 60, .body, .rule, [.anyOf [.fact "אין ראשו של זה מגיע לצד עיקר של זה", .fact "שאין לו הרבה עלין זה על זה אלא מכל צד יוצא א' למטה סמוך לעיקרו ועולה על ראשו"]], "פסול"⟩
+  ⟨1, 30, .body, .rule, [.anyOf [.fact "עלים זה תחת זה"], .anyOf [.fact "השדרה מכוסה כולה"], .noneOf [.fact "ראש עלה אינו מגיע לעיקר הבא", .fact "עלה יחיד מכל צד"]], "כשר"⟩,
+  ⟨31, 60, .body, .rule, [.anyOf [.fact "ראש עלה אינו מגיע לעיקר הבא", .fact "עלה יחיד מכל צד"]], "פסול"⟩
 ]
 
 def oc645_5 : List Clause := [
@@ -127,18 +127,18 @@ def oc645_7 : List Clause := [
 ]
 
 def oc645_8 : List Clause := [
-  ⟨1, 12, .body, .rule, [.anyOf [.fact "יש לו כמין קוצים בשדרתו", .fact "שנצמת ונכווץ", .fact "שהוא עקום לפניו"]], "פסול"⟩,
+  ⟨1, 12, .body, .rule, [.anyOf [.fact "קוצים בשדרתו", .fact "נצטמק ונכווץ", .fact "עקום לפניו"]], "פסול"⟩,
   ⟨13, 17, .body, .reason, [], "שהרי שדרו כגב בעל חטוטרת"⟩,
-  ⟨18, 18, .body, .rule, [.anyOf [.fact "יש לו כמין קוצים בשדרתו", .fact "שנצמת ונכווץ", .fact "שהוא עקום לפניו"]], "פסול"⟩,
-  ⟨19, 24, .body, .rule, [.anyOf [.fact "נעקם מא' מצדדיו"]], "פסול"⟩,
-  ⟨25, 29, .body, .exception, [.anyOf [.fact "נעקם לאחוריו"]], "כשר"⟩,
+  ⟨18, 18, .body, .rule, [.anyOf [.fact "קוצים בשדרתו", .fact "נצטמק ונכווץ", .fact "עקום לפניו"]], "פסול"⟩,
+  ⟨19, 24, .body, .rule, [.anyOf [.fact "עקום לצדדים"]], "פסול"⟩,
+  ⟨25, 29, .body, .exception, [.anyOf [.fact "עקום לאחוריו"], .noneOf [.fact "עקום לצדדים", .fact "עקום לפניו", .fact "קוצים בשדרתו", .fact "נצטמק ונכווץ"]], "כשר"⟩,
   ⟨30, 32, .body, .reason, [], "שזו הוא ברייתו"⟩
 ]
 
 def oc645_9 : List Clause := [
   ⟨1, 4, .body, .rule, [.anyOf [.fact "כפוף בראשו"], .anyOf [.fact "שדרתו כפופה"]], "פסול"⟩,
   ⟨5, 7, .body, .definition, [], "ודוקא כששדרתו כפופה"⟩,
-  ⟨8, 17, .body, .exception, [.anyOf [.fact "עליו כפופים בראשו"], .anyOf [.fact "כמו שדרך להיות הרבה לולבים"]], "כשר"⟩
+  ⟨8, 17, .body, .exception, [.anyOf [.fact "עליו כפופים בראשו"], .noneOf [.fact "שדרתו כפופה"]], "כשר"⟩
 ]
 
 def chapter645 := [oc645_1, oc645_2, oc645_3, oc645_4, oc645_5, oc645_6, oc645_7, oc645_8, oc645_9]
@@ -149,9 +149,9 @@ def oc646_1 : List Clause := [
 ]
 
 def oc646_2 : List Clause := [
-  ⟨1, 7, .body, .rule, [.anyOf [.fact "היו ענביו מרובות מעליו"], .anyOf [.fact "ירוקות"]], "כשר"⟩,
-  ⟨8, 12, .body, .rule, [.anyOf [.fact "אדומות", .fact "שחורות"], .anyOf [.fact "ענבים מרובים"]], "פסול"⟩,
-  ⟨13, 15, .body, .exception, [.anyOf [.fact "מיעטן"]], "כשר"⟩,
+  ⟨1, 7, .body, .rule, [.anyOf [.fact "ענבים מרובים מהעלים"], .anyOf [.fact "ירוקים"]], "כשר"⟩,
+  ⟨8, 12, .body, .rule, [.anyOf [.fact "ענבים מרובים מהעלים"], .anyOf [.fact "אדומים", .fact "שחורים"], .noneOf [.fact "ירוקים"], .noneOf [.fact "מיעטם"]], "פסול"⟩,
+  ⟨13, 15, .body, .exception, [.anyOf [.fact "ענבים מרובים מהעלים"], .anyOf [.fact "מיעטם"]], "כשר"⟩,
   ⟨16, 19, .body, .rule, [], "ואין ממעטין אותם בי\"ט"⟩,
   ⟨20, 22, .body, .reason, [], "לפי שהוא כמתקן"⟩,
   ⟨23, 32, .body, .exception, [.anyOf [.fact "עבר וליקטן", .fact "שליקטן א' א' לאכילה"]], "הרי זה כשר"⟩,
@@ -185,8 +185,8 @@ def oc646_5 : List Clause := [
 ]
 
 def oc646_6 : List Clause := [
-  ⟨1, 3, .body, .rule, [.anyOf [.fact "יבשו עליו"]], "פסול"⟩,
-  ⟨4, 5, .body, .rule, [.anyOf [.fact "כמשו"]], "כשר"⟩
+  ⟨1, 3, .body, .rule, [.anyOf [.fact "יבשו העלים"]], "פסול"⟩,
+  ⟨4, 5, .body, .rule, [.anyOf [.fact "כמשו העלים"], .noneOf [.fact "יבשו העלים"]], "כשר"⟩
 ]
 
 def oc646_7 : List Clause := [
@@ -237,9 +237,9 @@ def oc647_1 : List Clause := [
 ]
 
 def oc647_2 : List Clause := [
-  ⟨1, 10, .body, .rule, [.anyOf [.fact "ערבה שיבשה", .fact "שנשרו רוב עליה", .fact "שנקטם ראשה"]], "פסולה"⟩,
-  ⟨11, 17, .body, .exception, [.anyOf [.fact "כמושה", .fact "שנשרו מקצת עליה"]], "כשרה"⟩,
-  ⟨18, 21, .body, .opinion, [], "והרמב\"ם מכשיר בנקטם ראשה"⟩
+  ⟨1, 10, .body, .rule, [.anyOf [.fact "יבשה", .fact "נשרו רוב העלים", .fact "נקטם הראש"]], "פסולה"⟩,
+  ⟨11, 17, .body, .exception, [.anyOf [.fact "כמושה", .fact "נשרו מקצת העלים"], .noneOf [.fact "יבשה", .fact "נשרו רוב העלים", .fact "נקטם הראש"]], "כשרה"⟩,
+  ⟨18, 21, .body, .opinion, [.anyOf [.fact "נקטם הראש"]], "לרמב״ם כשרה"⟩
 ]
 
 def chapter647 := [oc647_1, oc647_2]
@@ -278,19 +278,19 @@ def oc648_4 : List Clause := [
 ]
 
 def oc648_5 : List Clause := [
-  ⟨1, 9, .body, .rule, [.anyOf [.fact "נסדק כולו מראשו לסופו"], .anyOf [.fact "אינו חסר כלום"]], "פסול"⟩,
-  ⟨10, 19, .body, .exception, [.anyOf [.fact "נשאר בו שיור למעלה ולמטה"], .anyOf [.fact "כל שהוא"]], "כשר"⟩,
-  ⟨20, 24, .body, .opinion, [.anyOf [.fact "שיור מלמטה"]], "בזה נאמר ההכשר"⟩,
-  ⟨25, 30, .body, .opinion, [.anyOf [.fact "בחוטמו"]], "אפי' כל שהוא פסול"⟩,
-  ⟨31, 36, .gloss, .opinion, [], "ויש מחמירים לפסול בנסדק רובו"⟩,
+  ⟨1, 9, .body, .rule, [.anyOf [.fact "נסדק לכל אורכו"]], "פסול אף שאין בו חסרון"⟩,
+  ⟨10, 19, .body, .exception, [.anyOf [.fact "נסדק"], .noneOf [.fact "נסדק לכל אורכו"], .anyOf [.fact "נותר שיור למעלה ולמטה"]], "כשר"⟩,
+  ⟨20, 24, .body, .opinion, [.anyOf [.fact "נסדק מלמטה"], .noneOf [.fact "סדק בחוטם"], .anyOf [.fact "נותר שיור למעלה ולמטה"]], "בזה נאמר ההכשר"⟩,
+  ⟨25, 30, .body, .opinion, [.anyOf [.fact "סדק בחוטם"]], "פסול אפילו כל שהוא"⟩,
+  ⟨31, 36, .gloss, .opinion, [.anyOf [.fact "נסדק רובו"]], "יש מחמירים לפסול"⟩,
   ⟨37, 45, .gloss, .rule, [.anyOf [.fact "וכל שלא נסדק רוב קליפתו העבה"]], "לא מקרי נסדק"⟩,
   ⟨46, 47, .gloss, .reference, [], "רבינו נסים"⟩
 ]
 
 def oc648_6 : List Clause := [
-  ⟨1, 16, .body, .rule, [.anyOf [.fact "נקלף הקליפה החיצונה שלו"], .anyOf [.fact "שאינו מחסרו"], .anyOf [.fact "אלא נשאר ירוק כמות שהוא ברייתו"], .anyOf [.fact "נקלף כולו"]], "פסול"⟩,
-  ⟨17, 22, .body, .rule, [.anyOf [.fact "נשאר ממנו כל שהוא"]], "כשר"⟩,
-  ⟨23, 26, .body, .opinion, [], "וי\"א שצריך שישתייר כסלע"⟩
+  ⟨1, 16, .body, .rule, [.anyOf [.fact "נקלפה הקליפה החיצונית"], .anyOf [.fact "אין חסרון בפרי"], .anyOf [.fact "נשאר ירוק"], .noneOf [.fact "נשארה מקצת הקליפה"]], "פסול"⟩,
+  ⟨17, 22, .body, .rule, [.anyOf [.fact "נקלפה הקליפה החיצונית"], .anyOf [.fact "אין חסרון בפרי"], .anyOf [.fact "נשאר ירוק"], .anyOf [.fact "נשארה מקצת הקליפה"]], "כשר"⟩,
+  ⟨23, 26, .body, .opinion, [.anyOf [.fact "נקלפה הקליפה החיצונית"], .anyOf [.fact "אין חסרון בפרי"], .anyOf [.fact "נשאר ירוק"]], "יש מצריכים שיור כסלע"⟩
 ]
 
 def oc648_7 : List Clause := [
@@ -322,8 +322,8 @@ def oc648_9 : List Clause := [
 
 def oc648_10 : List Clause := [
   ⟨1, 16, .body, .opinion, [.anyOf [.fact "שני מקומות", .fact "שלושה מקומות"], .anyOf [.fact "פיזור ברוב"]], "פסול"⟩,
-  ⟨17, 25, .body, .opinion, [.anyOf [.fact "במיעוטו"], .anyOf [.fact "כגון שכולם מצד א' של אתרוג"]], "כשר"⟩,
-  ⟨26, 32, .body, .opinion, [], "ויש פוסלים אפי' במיעוטו של צד א'"⟩
+  ⟨17, 25, .body, .opinion, [.anyOf [.fact "שני מקומות", .fact "שלושה מקומות"], .noneOf [.fact "פיזור ברוב"], .anyOf [.fact "פיזור במיעוט"]], "כשר"⟩,
+  ⟨26, 32, .body, .opinion, [.anyOf [.fact "שני מקומות", .fact "שלושה מקומות"], .anyOf [.fact "פיזור במיעוט"]], "יש פוסלים אפילו במיעוט מצד אחד"⟩
 ]
 
 def oc648_11 : List Clause := [
@@ -388,23 +388,23 @@ def oc648_21 : List Clause := [
 ]
 
 def oc648_22 : List Clause := [
-  ⟨1, 6, .body, .rule, [.anyOf [.fact "שיעור אתרוג קטן"], .anyOf [.fact "פחות מכביצה"]], "פסול"⟩,
-  ⟨7, 19, .body, .rule, [.anyOf [.fact "הוא כביצה"]], "אפי' אם הוא בוסר שעדיין לא נגמר פריו כשר"⟩,
-  ⟨20, 25, .body, .rule, [.anyOf [.fact "היה גדול כל שהוא"]], "כשר"⟩
+  ⟨1, 6, .body, .rule, [.anyOf [.fact "פחות מכביצה"]], "פסול"⟩,
+  ⟨7, 19, .body, .rule, [.noneOf [.fact "פחות מכביצה"], .anyOf [.fact "כביצה בדיוק"]], "אפי' אם הוא בוסר שעדיין לא נגמר פריו כשר"⟩,
+  ⟨20, 25, .body, .rule, [.noneOf [.fact "פחות מכביצה"], .anyOf [.fact "יותר מכביצה"]], "כשר"⟩
 ]
 
 def chapter648 := [oc648_1, oc648_2, oc648_3, oc648_4, oc648_5, oc648_6, oc648_7, oc648_8, oc648_9, oc648_10, oc648_11, oc648_12, oc648_13, oc648_14, oc648_15, oc648_16, oc648_17, oc648_18, oc648_19, oc648_20, oc648_21, oc648_22]
 
 def oc649_1 : List Clause := [
-  ⟨8, 13, .body, .rule, [.anyOf [.fact "כל ארבעה המינים"], .anyOf [.fact "גזול", .fact "גנוב"], .noneOf [.fact "קנה בשינוי"]], "פסול"⟩,
+  ⟨8, 13, .body, .rule, [.anyOf [.fact "כל ארבעה המינים"], .anyOf [.fact "גזול", .fact "גנוב"], .noneOf [.fact "קנה בשינוי", .fact "קנה בלא סיוע המצוה"]], "פסול"⟩,
   ⟨14, 19, .body, .definition, [], "בין לפני יאוש בין לאחר יאוש"⟩,
-  ⟨20, 25, .body, .exception, [.anyOf [.fact "גזול וקנאו"], .anyOf [.fact "בלא סיוע המצוה"]], "כשר"⟩,
+  ⟨20, 25, .body, .exception, [.anyOf [.fact "גזול"], .anyOf [.fact "קנה בלא סיוע המצוה"]], "כשר"⟩,
   ⟨26, 29, .body, .illustration, [], "כגון גזל לולב ושיפהו"⟩,
   ⟨30, 30, .body, .rule, [.anyOf [.fact "קנה בשינוי"]], "כשר"⟩,
   ⟨31, 33, .body, .reason, [], "דקנייה בשינוי מעשה"⟩,
   ⟨34, 37, .body, .rule, [.anyOf [.fact "קנה בשינוי"]], "ומיהו לא יברך עליו"⟩,
-  ⟨38, 48, .body, .opinion, [.anyOf [.fact "גנב", .fact "גזלן"]], "פסול"⟩,
-  ⟨49, 53, .body, .opinion, [.anyOf [.fact "לאחרי'"], .noneOf [.fact "יום ראשון"]], "כשר בשאר הימי'"⟩,
+  ⟨38, 48, .body, .opinion, [.anyOf [.fact "גזול", .fact "גנוב"], .anyOf [.fact "הנוטל הוא הגנב", .fact "הנוטל הוא הגזלן"]], "פסול"⟩,
+  ⟨49, 53, .body, .opinion, [.anyOf [.fact "גזול", .fact "גנוב"], .noneOf [.fact "הנוטל הוא הגנב", .fact "הנוטל הוא הגזלן"], .noneOf [.fact "יום ראשון"]], "כשר בשאר הימי'"⟩,
   ⟨54, 56, .body, .definition, [], "חוץ מיום ראשון"⟩,
   ⟨57, 71, .gloss, .rule, [], "ומשום זה יש ליזהר שלא יקצץ הישראל בעצמו אחד מארבעה המינים שבלולב לצורך לולבו"⟩,
   ⟨72, 74, .gloss, .reason, [], "דקרקע אינה נגזלת"⟩,
@@ -792,10 +792,10 @@ def oc658_5 : List Clause := [
   ⟨1, 11, .body, .rule, [.anyOf [.fact "נתנו לו סתם"], .anyOf [.fact "אין לו אחר"]], "הוי כאלו אמר לו על מנת שתחזירוהו לי"⟩,
   ⟨12, 17, .body, .reason, [], "דמסתמא על דעת כן נתנו לו"⟩,
   ⟨18, 24, .body, .reason, [], "כיון שצריך לצאת בו שאין לו אחר"⟩,
-  ⟨25, 29, .body, .rule, [.anyOf [.fact "לא החזירו"]], "לא יצא"⟩,
+  ⟨25, 29, .body, .rule, [.anyOf [.fact "נתנו לו סתם"], .anyOf [.fact "אין לנותן אחר"], .noneOf [.fact "חזר לידי הבעלים"]], "לא יצא"⟩,
   ⟨30, 35, .gloss, .rule, [], "וצריך לחזור וליתנו לבעליו במתנה"⟩,
   ⟨36, 46, .gloss, .reason, [], "כדי שיהיה של בעלים ויצאו בו"⟩,
-  ⟨47, 59, .body, .exception, [.anyOf [.fact "ומיהו אפי' לא החזירו לידו אלא לאחר"], .anyOf [.fact "ואחר לאחר והאחרון מחזירו לבעלים"]], "יצא"⟩
+  ⟨47, 59, .body, .exception, [.anyOf [.fact "נתנו לו סתם"], .anyOf [.fact "אין לנותן אחר"], .anyOf [.fact "העביר לאחרים"], .anyOf [.fact "חזר לידי הבעלים"]], "יצא"⟩
 ]
 
 def oc658_6 : List Clause := [
@@ -816,14 +816,14 @@ def oc658_7 : List Clause := [
 ]
 
 def oc658_8 : List Clause := [
-  ⟨1, 19, .body, .rule, [.anyOf [.fact "האחים שקנו אתרוגים מתפיסת הבית"], .anyOf [.fact "ונטל א' מהם אתרוג ויצא בו"], .anyOf [.fact "יוכל לאוכלו"], .anyOf [.fact "ואין האחים מקפידים בכך"]], "יצא"⟩,
-  ⟨20, 24, .body, .rule, [.anyOf [.fact "היו מקפידים"], .noneOf [.fact "נתנו חלקם"]], "לא יצא"⟩,
-  ⟨25, 28, .body, .exception, [.anyOf [.fact "נתנו חלקם"]], "יוצא"⟩,
-  ⟨29, 45, .body, .rule, [.anyOf [.fact "קנה זה אתרוג וזה פריש או", .fact "שקנו כאחד אתרוג רמון ופריש מתפיסת הבית"], .noneOf [.fact "נתנו חלקם"]], "אינו יוצא באתרוג"⟩,
-  ⟨46, 50, .body, .exception, [], "עד שיתנו לו חלקם במתנה"⟩,
-  ⟨51, 56, .body, .rule, [], "ואע\"פ שאם אכלו אין מקפידים עליו"⟩,
+  ⟨1, 19, .body, .rule, [.anyOf [.fact "האחים קנו מתפיסת הבית"], .anyOf [.fact "נטל אתרוג"], .anyOf [.fact "יש שם מאותו המין"], .anyOf [.fact "רשאי לאוכלו"], .noneOf [.fact "האחים מקפידים"]], "יצא"⟩,
+  ⟨20, 24, .body, .rule, [.anyOf [.fact "האחים קנו מתפיסת הבית"], .anyOf [.fact "נטל אתרוג"], .anyOf [.fact "האחים מקפידים"], .noneOf [.fact "נתנו חלקם במתנה"]], "לא יצא"⟩,
+  ⟨25, 28, .body, .exception, [.anyOf [.fact "האחים קנו מתפיסת הבית"], .anyOf [.fact "נטל אתרוג"], .anyOf [.fact "נתנו חלקם במתנה"]], "יוצא"⟩,
+  ⟨29, 45, .body, .rule, [.anyOf [.fact "האחים קנו מתפיסת הבית"], .anyOf [.fact "נטל אתרוג"], .noneOf [.fact "יש שם מאותו המין"], .noneOf [.fact "נתנו חלקם במתנה"]], "אינו יוצא באתרוג"⟩,
+  ⟨46, 50, .body, .exception, [.anyOf [.fact "האחים קנו מתפיסת הבית"], .anyOf [.fact "נטל אתרוג"], .noneOf [.fact "יש שם מאותו המין"], .anyOf [.fact "נתנו חלקם במתנה"]], "יוצא"⟩,
+  ⟨51, 56, .body, .rule, [.anyOf [.fact "האחים קנו מתפיסת הבית"], .anyOf [.fact "נטל אתרוג"], .noneOf [.fact "יש שם מאותו המין"], .noneOf [.fact "נתנו חלקם במתנה"], .noneOf [.fact "האחים מקפידים"]], "אין מחילה בסתם מועילה"⟩,
   ⟨57, 66, .body, .reason, [], "מפני שכל שאין שם מאותו המין אין מחילתם בסתם מועלת"⟩,
-  ⟨67, 78, .body, .exception, [.anyOf [.fact "כשיש שם מאותו המין"], .anyOf [.fact "היה מעולה מאחרים מחילתן"]], "בסתם מועלת"⟩,
+  ⟨67, 78, .body, .exception, [.anyOf [.fact "יש שם מאותו המין"], .anyOf [.fact "האתרוג מעולה מאחרים"], .noneOf [.fact "האחים מקפידים"]], "מחילה בסתם מועילה"⟩,
   ⟨79, 81, .body, .reason, [], "לפי שאינם מקפידים"⟩
 ]
 
@@ -1060,14 +1060,14 @@ def oc664_11 : List Clause := [
 def chapter664 := [oc664_1, oc664_2, oc664_3, oc664_4, oc664_5, oc664_6, oc664_7, oc664_8, oc664_9, oc664_10, oc664_11]
 
 def oc665_1 : List Clause := [
-  ⟨8, 10, .body, .rule, [.anyOf [.fact "אתרוג בשביעי"]], "אסור"⟩,
+  ⟨8, 10, .body, .rule, [.anyOf [.number "יום החג" .eq 7]], "אסור"⟩,
   ⟨11, 14, .body, .reason, [], "שהרי הוקצה לכל שבעה"⟩,
-  ⟨15, 24, .body, .rule, [.anyOf [.fact "נפסל אחר שעשה בו מצוה"]], "אסור כל שבעת ימים"⟩,
-  ⟨25, 27, .body, .rule, [.anyOf [.fact "ובשמיני עצרת"], .noneOf [.fact "חוץ לארץ"]], "מותר"⟩,
-  ⟨28, 38, .body, .rule, [.anyOf [.fact "ובחוצה לארץ שעושים שני ימים טובים של גליות"]], "אסור אף בשמיני"⟩,
-  ⟨39, 40, .body, .rule, [.anyOf [.fact "יום תשיעי"]], "מותר"⟩,
-  ⟨41, 45, .body, .rule, [], "ואפי' חל להיות בא' בשבת"⟩,
-  ⟨46, 51, .body, .opinion, [.anyOf [.fact "בחל להיות בא' בשבת"]], "ויש אוסרים"⟩
+  ⟨15, 24, .body, .rule, [.anyOf [.fact "נפסל אחר שעשה בו מצווה"], .anyOf [.number "יום החג" .ge 1], .anyOf [.number "יום החג" .le 7]], "אסור"⟩,
+  ⟨25, 27, .body, .rule, [.anyOf [.number "יום החג" .eq 8], .noneOf [.fact "נוהגים שני ימים טובים של גליות"]], "מותר"⟩,
+  ⟨28, 38, .body, .rule, [.anyOf [.number "יום החג" .eq 8], .anyOf [.fact "נוהגים שני ימים טובים של גליות"]], "אסור אף בשמיני"⟩,
+  ⟨39, 40, .body, .rule, [.anyOf [.number "יום החג" .eq 9], .anyOf [.fact "נוהגים שני ימים טובים של גליות"]], "מותר"⟩,
+  ⟨41, 45, .body, .rule, [.anyOf [.number "יום החג" .eq 9], .anyOf [.fact "נוהגים שני ימים טובים של גליות"], .anyOf [.fact "יום ראשון בשבוע"]], "מותר"⟩,
+  ⟨46, 51, .body, .opinion, [.anyOf [.number "יום החג" .eq 9], .anyOf [.fact "נוהגים שני ימים טובים של גליות"], .anyOf [.fact "יום ראשון בשבוע"]], "יש אוסרים"⟩
 ]
 
 def oc665_2 : List Clause := [

@@ -15,6 +15,7 @@ check:
 	lake env lean Checks.lean
 	python3 tools/check.py
 	python3 tools/consistency.py --check
+	python3 tools/review.py --check
 
 generate:
 	python3 tools/generate.py --write
@@ -25,3 +26,4 @@ generate:
 consistency:
 	python3 tools/profiles.py --write
 	python3 tools/consistency.py --write
+	python3 tools/review.py --write

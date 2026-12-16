@@ -2222,8 +2222,8 @@ def oc160_1 : List Clause := [
 def oc160_2 : List Clause := [
   ⟨1, 15, .body, .rule, [.anyOf [.fact "עשה במים מלאכ'", .fact "ששרה בהם פתו"]], "פסולים"⟩,
   ⟨16, 20, .body, .rule, [.anyOf [.fact "צינן יין במים"]], "פסולים"⟩,
-  ⟨21, 25, .body, .rule, [.anyOf [.fact "הדיח בהם כלים"], .noneOf [.fact "כלים מודחים", .fact "חדשים"]], "פסולים"⟩,
-  ⟨26, 32, .body, .exception, [.anyOf [.fact "כלים מודחים", .fact "כלים חדשים"]], "כשרים"⟩,
+  ⟨21, 25, .body, .rule, [.anyOf [.fact "הדיח בהם כלים"], .noneOf [.fact "כלים מודחים", .fact "כלים חדשים"]], "פסולים"⟩,
+  ⟨26, 32, .body, .exception, [.anyOf [.fact "הדיח בהם כלים"], .anyOf [.fact "כלים מודחים", .fact "כלים חדשים"]], "כשרים"⟩,
   ⟨33, 37, .body, .rule, [.anyOf [.fact "הטביל בהם הנחתום הגלוסקין"]], "פסולים"⟩,
   ⟨38, 40, .gloss, .definition, [], "פי' ככרות לחם"⟩,
   ⟨41, 41, .body, .rule, [.anyOf [.fact "הטביל נחתום כיכרות"]], "פסולים"⟩,

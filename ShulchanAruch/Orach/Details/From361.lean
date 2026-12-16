@@ -278,9 +278,9 @@ def oc363_24 : List Clause := [
 ]
 
 def oc363_25 : List Clause := [
-  ⟨1, 34, .body, .rule, [.anyOf [.fact "נעץ שתי יתדות עקומות על שני כתלי המבוי"], .anyOf [.fact "ועקמימותיה נוטה לתוך המבוי"], .anyOf [.fact "ונתן הקורה עליהם"], .anyOf [.fact "ואין ביתידות טפח שהוא שיעור קורה להיות נחשבים כקורה"], .anyOf [.fact "אינם גבוהים מכתלי המבוי שלש'"], .anyOf [.fact "ואין בנטייתם שלשה"]], "כשרה"⟩,
+  ⟨1, 34, .body, .rule, [.anyOf [.fact "יתדות עקומות לתוך המבוי"], .anyOf [.fact "הקורה עליהן"], .noneOf [.fact "ביתדות רוחב טפח"], .anyOf [.number "גובה מהכתלים בטפחים" .lt 3], .anyOf [.number "נטייה בטפחים" .lt 3]], "כשרה"⟩,
   ⟨35, 41, .body, .reason, [], "שאנו רואים כאלו הם על כתלי המבוי"⟩,
-  ⟨42, 48, .body, .exception, [.anyOf [.fact "יש בגבהן או", .fact "בנטייתן שלשה"]], "פסולה"⟩
+  ⟨42, 48, .body, .exception, [.anyOf [.fact "יתדות עקומות לתוך המבוי"], .anyOf [.fact "הקורה עליהן"], .noneOf [.fact "ביתדות רוחב טפח"], .anyOf [.number "גובה מהכתלים בטפחים" .ge 3, .number "נטייה בטפחים" .ge 3]], "פסולה"⟩
 ]
 
 def oc363_26 : List Clause := [
@@ -445,10 +445,10 @@ def oc364_5 : List Clause := [
 def chapter364 := [oc364_1, oc364_2, oc364_3, oc364_4, oc364_5]
 
 def oc365_1 : List Clause := [
-  ⟨7, 22, .body, .rule, [.anyOf [.fact "מבוי שנפרץ בו פירצה מצידו כלפי ראשו"], .anyOf [.fact "נשאר עומד בראשו פס רחב ארבעה טפחים"], .anyOf [.number "פרצה באמות" .le 10]], "מותר"⟩,
+  ⟨7, 22, .body, .rule, [.anyOf [.fact "פרצה בצד המבוי כלפי ראשו"], .anyOf [.number "רוחב הפס בטפחים" .ge 4], .anyOf [.number "פרצה באמות" .le 10]], "מותר"⟩,
   ⟨23, 29, .body, .definition, [], "והוא שלא תהא הפרצה יתר על י'"⟩,
-  ⟨30, 35, .body, .rule, [.anyOf [.fact "לא נשאר פס ד'"], .anyOf [.number "פרצה בטפחים" .ge 3]], "אסור"⟩,
-  ⟨36, 42, .body, .exception, [.anyOf [.number "פרצה בטפחים" .lt 3]], "מותר"⟩
+  ⟨30, 35, .body, .rule, [.anyOf [.fact "פרצה בצד המבוי כלפי ראשו"], .anyOf [.number "רוחב הפס בטפחים" .lt 4], .anyOf [.number "פרצה בטפחים" .ge 3]], "אסור"⟩,
+  ⟨36, 42, .body, .exception, [.anyOf [.fact "פרצה בצד המבוי כלפי ראשו"], .anyOf [.number "רוחב הפס בטפחים" .lt 4], .anyOf [.number "פרצה בטפחים" .lt 3]], "מותר"⟩
 ]
 
 def oc365_2 : List Clause := [
@@ -492,17 +492,17 @@ def oc365_6 : List Clause := [
 
 def oc365_7 : List Clause := [
   ⟨1, 21, .body, .rule, [.anyOf [.fact "נפלו קורות המבוי בשבת", .fact "נפלו לחיי המבוי בשבת"]], "אף על פי שהותר למקצת שבת אסור משם ואילך בין פתוח לרה\"ר בין פתוח לכרמלית"⟩,
-  ⟨22, 30, .body, .opinion, [.anyOf [.fact "עיר שאינה מוקפת חומה"]], "אסור"⟩,
-  ⟨31, 35, .body, .opinion, [.anyOf [.fact "בעיר מוקפת חומה"]], "מותר"⟩,
-  ⟨36, 41, .gloss, .decision, [.anyOf [.fact "בעיר מוקפת חומה"], .anyOf [.fact "ראוי לעמוד כל השבת"]], "ויש לסמוך על זה להתיר"⟩,
+  ⟨22, 30, .body, .opinion, [.anyOf [.fact "נפלו קורות המבוי בשבת", .fact "נפלו לחיי המבוי בשבת"], .noneOf [.fact "עיר מוקפת חומה"]], "אסור"⟩,
+  ⟨31, 35, .body, .opinion, [.anyOf [.fact "נפלו קורות המבוי בשבת", .fact "נפלו לחיי המבוי בשבת"], .anyOf [.fact "עיר מוקפת חומה"]], "מותר"⟩,
+  ⟨36, 41, .gloss, .decision, [.anyOf [.fact "נפלו קורות המבוי בשבת", .fact "נפלו לחיי המבוי בשבת"], .anyOf [.fact "עיר מוקפת חומה"], .anyOf [.fact "ראוי לעמוד כל השבת"], .noneOf [.fact "עומד לסתור מערב שבת"]], "ויש לסמוך על זה להתיר"⟩,
   ⟨42, 48, .gloss, .definition, [], "וכל זה שהיה ראוי לעמוד כל השבת"⟩,
-  ⟨49, 57, .gloss, .exception, [.anyOf [.fact "היה עומד לסתור מע\"ש"]], "אסור לאחר שנסתר"⟩,
+  ⟨49, 57, .gloss, .exception, [.anyOf [.fact "נפלו קורות המבוי בשבת", .fact "נפלו לחיי המבוי בשבת"], .anyOf [.fact "עומד לסתור מערב שבת"]], "אסור לאחר שנסתר"⟩,
   ⟨58, 69, .gloss, .rule, [.anyOf [.fact "ספק סתירה מערב שבת"]], "אזלינן לקולא"⟩
 ]
 
 def oc365_8 : List Clause := [
-  ⟨1, 14, .body, .rule, [.anyOf [.fact "מבוי שנשתתפו בו"], .anyOf [.fact "ונשברה הקורה"], .anyOf [.fact "חצר העירוב", .fact "פתוחה לחצר העירוב"]], "מותרת"⟩,
-  ⟨15, 21, .body, .rule, [.anyOf [.fact "חצרות שאין פתוחות לאותו חצר"]], "אסורות"⟩
+  ⟨1, 14, .body, .rule, [.anyOf [.fact "מבוי שנשתתפו בו"], .anyOf [.fact "נשברה הקורה"], .anyOf [.fact "חצר העירוב", .fact "פתוחה לחצר העירוב"]], "מותרת"⟩,
+  ⟨15, 21, .body, .rule, [.anyOf [.fact "מבוי שנשתתפו בו"], .anyOf [.fact "נשברה הקורה"], .noneOf [.fact "חצר העירוב", .fact "פתוחה לחצר העירוב"]], "אסורות"⟩
 ]
 
 def chapter365 := [oc365_1, oc365_2, oc365_3, oc365_4, oc365_5, oc365_6, oc365_7, oc365_8]
