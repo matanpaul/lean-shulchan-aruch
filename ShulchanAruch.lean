@@ -9,3 +9,4 @@ import ShulchanAruch.Consistency.Registry
 import ShulchanAruch.Consistency.Proofs
 import ShulchanAruch.Consistency.Cases
 import ShulchanAruch.Consistency.Commentary
+import ShulchanAruch.Consistency.Experiments

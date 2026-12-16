@@ -1,5 +1,6 @@
 """Check every section of a registered volume or inspect one address in detail."""
 import argparse
+import itertools
 import json
 import operator
 import shlex
@@ -26,6 +27,22 @@ KINDS = {
 SERIOUS = {"conflict", "gap", "unreachable"}
 TOTALS = ("operational", "guarded", "tagged", "pairs", "overlaps", "comparable", "questions")
 COMPARE = {"≤": operator.le, "<": operator.lt, "=": operator.eq, "≥": operator.ge}
+
+
+def valuations(expressions):
+    # Include predecessors as well as cuts so boundary mistakes are observable.
+    domains = {}
+    for expr in expressions:
+        for group in expr.split("+") if expr else []:
+            for atom in group.lstrip("!").split("~"):
+                m = QUANTITY.fullmatch(atom)
+                if m:
+                    n = int(m[3])
+                    domains.setdefault(m[1], set()).update({0, max(n-1, 0), n, n+1})
+                else:
+                    domains[atom] = (False, True)
+    for values in itertools.product(*domains.values()):
+        yield dict(zip(domains, values))
 
 
 def matches(expr, facts):
@@ -191,6 +208,7 @@ def reports(code, results, rows, ps):
     if code == "oc":
         summary[2] += " · [בירור 141 ההתראות המקוריות](review.md)"
         summary[2] += " · [בירור 1,348 ההתראות הנוספות](expanded.md) · [פירושים](commentary.md)"
+        summary[2] += " · [בירור 190 מקרי ההקשר](context-review.md) · [ניסויים לפי זוג](experiments.md)"
     out = {}
     for kind, (title, description) in KINDS.items():
         if kind.startswith("context_") and not contextual_pairs:

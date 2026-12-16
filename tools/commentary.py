@@ -73,11 +73,14 @@ def render(links, entries):
         raise ValueError(f"Missing evidence review for {issues - entries.keys()}")
     lines = ["# פירושים לצד ממצאי הבדיקה", "", "[הסריקה](README.md) · [הבירור השני](expanded.md) · "
              "[מפתח הפירושים](../../../rules/commentary/links.tsv) · "
-             "[ניסויים ב־Lean](../../../ShulchanAruch/Consistency/Commentary.lean)", "",
+             "[תוצאות לכל זוג](experiments.md) · [ניסויים ב־Lean](../../../ShulchanAruch/Consistency/Experiments.lean)", "",
              f"עיינו ב־{sum(map(len, entries.values()))} הפניות ב־{len(entries)} סעיפים. "
              "נכללו כל הסעיפים שנותרו בהם חשדות מותנים, שלושת פערי הכיסוי וסעיף ביקורת שכ״ה י״א. "
              "הסיכומים הם קריאות מוצעות. קישור בספריא כשלעצמו אינו ראיה לעמדת הפרשן.", "",
              "## מה משתנה בניסויים", "",
+             "[הבדיקה המלאה](experiments.md) מכסה את כל הזוגות שנותרו אחרי [בירור ההקשר](context-review.md). "
+             "בטבלה הבאה מובאות שש דוגמאות ובדיקת כיסוי אחת. לכל זוג אפשר להריץ "
+             "`lake env lean --run Compare.lean SIMAN SEIF` עם נתוני המקרה.", "",
              "כל ניסוי משתמש בעותק של הכללים. הסריקה הראשית מייצגת את נוסח היסוד וההגהות בלבד. "
              "בכל ניסוי הבודק מחפש גם שורה שהתיקון הפך בלתי אפשרית.", "",
              "| סעיף | הנחת הפירוש | תוצאה בעותק |", "|---|---|---|",

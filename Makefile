@@ -12,12 +12,14 @@ check:
 	lake env lean --run Orach.lean 55 16 1 yes yes 9 1
 	lake env lean --run Orach.lean 437 1 2 yes yes
 	lake env lean --run Details.lean 671 2 --body 'לילה=3'
+	lake env lean --run Compare.lean 90 12 'כשיוצא מבית הכנסת=כן' 'לדבר מצווה=כן' 'הולך לבית המדרש ללמוד=כן'
 	lake env lean Checks.lean
 	python3 tools/check.py
 	python3 tools/consistency.py --check
 	python3 tools/review.py --check
 	python3 tools/expanded_review.py
 	python3 tools/commentary.py --check
+	python3 tools/experiments.py
 
 generate:
 	python3 tools/generate.py --write
@@ -31,3 +33,4 @@ consistency:
 	python3 tools/review.py --write
 	python3 tools/expanded_review.py --write
 	python3 tools/commentary.py --write
+	python3 tools/experiments.py --write

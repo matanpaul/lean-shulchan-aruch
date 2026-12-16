@@ -274,7 +274,7 @@ private def ocChapter25 : Array Profile := #[
   ⟨[⟨1, "main", "repeat", "exempt"⟩, ⟨2, "main", "answer", "forbidden"⟩, ⟨3, "main", "listen", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "head_before_wind", "required"⟩, ⟨2, "opinion", "remove_head", "forbidden"⟩, ⟨3, "gloss", "prepare_head", "forbidden"⟩, ⟨5, "gloss_opinion", "posture", "split"⟩, ⟨6, "gloss_custom", "posture", "standing"⟩], [], []⟩,
   ⟨[⟨1, "main", "bless_each", "required"⟩, ⟨2, "main", "bless_slip", "required"⟩, ⟨3, "gloss", "blessings", "single"⟩, ⟨5, "main", "replaced_tefillin_blessing", "recite"⟩, ⟨6, "gloss_opinion", "replaced_tefillin_blessing", "omit"⟩, ⟨7, "gloss_custom", "replaced_tefillin_blessing", "omit"⟩, ⟨9, "main", "repeat_distraction", "exempt"⟩, ⟨10, "main", "tighten_arm", "required"⟩, ⟨11, "main", "repeat_arm", "exempt"⟩, ⟨12, "main", "tighten_head", "required"⟩, ⟨13, "main", "repeat_head", "required"⟩, ⟨14, "main", "borrow_bless", "permitted"⟩, ⟨15, "main", "stolen_bless", "forbidden"⟩], [], []⟩,
-  ⟨[⟨1, "custom", "removal", "after_uva"⟩, ⟨2, "gloss_opinion", "removal", "after_kaddish"⟩, ⟨4, "gloss_custom", "removal", "after_kaddish"⟩, ⟨6, "custom", "wait_return", "practiced"⟩, ⟨7, "gloss", "removal", "after_return"⟩, ⟨8, "gloss", "removal", "usual"⟩, ⟨9, "main", "removal", "before_musaf"⟩, ⟨10, "gloss", "removal_deadline", "before_musaf"⟩, ⟨11, "gloss_custom", "removal", "before_musaf"⟩], [], []⟩
+  ⟨[⟨1, "custom", "removal", "after_uva"⟩, ⟨2, "gloss_opinion", "removal", "after_kaddish"⟩, ⟨4, "gloss_custom", "earliest_removal", "after_kaddish"⟩, ⟨6, "custom", "wait_return", "practiced"⟩, ⟨7, "gloss", "removal", "after_return"⟩, ⟨8, "gloss", "removal", "usual"⟩, ⟨9, "main", "removal", "before_musaf"⟩, ⟨10, "gloss", "removal_deadline", "before_musaf"⟩, ⟨11, "gloss_custom", "latest_removal", "before_musaf"⟩], [], []⟩
 ]
 
 private def ocChapter26 : Array Profile := #[
@@ -944,7 +944,7 @@ private def ocChapter90 : Array Profile := #[
   ⟨[⟨1, "opinion", "depart", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "sanctity", "higher"⟩, ⟨2, "main", "pray_study_hall", "required"⟩, ⟨3, "gloss_opinion", "alone", "preferred"⟩, ⟨5, "gloss", "habit", "forbidden"⟩, ⟨7, "gloss", "study", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "fixed_place", "required"⟩, ⟨2, "main", "move", "forbidden"⟩, ⟨3, "main", "building", "invalid"⟩, ⟨4, "main", "fixed_seat", "required"⟩], [], []⟩,
-  ⟨[⟨1, "main", "enter", "required"⟩, ⟨2, "main", "pray", "required"⟩, ⟨3, "opinion", "depth", "two"⟩, ⟨4, "main", "door", "forbidden"⟩, ⟨6, "main", "door", "permitted"⟩, ⟨7, "opinion", "avoid_looking", "required"⟩, ⟨8, "main", "door", "permitted"⟩, ⟨9, "opinion", "wait", "required"⟩, ⟨10, "main", "heed_all", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "enter", "required"⟩, ⟨2, "main", "pray", "required"⟩, ⟨3, "opinion", "depth", "two"⟩, ⟨4, "appearance", "door", "forbidden"⟩, ⟨6, "appearance", "door", "permitted"⟩, ⟨7, "opinion", "avoid_looking", "required"⟩, ⟨8, "distraction", "door", "permitted"⟩, ⟨9, "opinion", "wait", "required"⟩, ⟨10, "main", "heed_all", "preferred"⟩], [], []⟩,
   ⟨[⟨1, "main", "avoid_barrier", "required"⟩, ⟨2, "main", "fixed_barrier", "exempt"⟩, ⟨4, "gloss", "size", "large"⟩, ⟨5, "gloss", "barrier", "exempt"⟩, ⟨6, "main", "animal_barrier", "exempt"⟩, ⟨7, "main", "person_barrier", "exempt"⟩, ⟨8, "gloss_opinion", "animal_barrier", "required"⟩, ⟨9, "gloss", "person_barrier", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "opinion", "avoid", "required"⟩, ⟨2, "main", "heed", "preferred"⟩], [], []⟩,
   ⟨[⟨1, "main", "avoid_images", "preferred"⟩, ⟨2, "main", "close_eyes", "required"⟩, ⟨3, "gloss", "draw", "forbidden"⟩, ⟨5, "gloss", "sit", "forbidden"⟩], [], []⟩,
@@ -1562,7 +1562,7 @@ private def ocChapter154 : Array Profile := #[
   ⟨[⟨1, "main", "light", "forbidden"⟩, ⟨2, "gloss", "private", "permitted"⟩, ⟨4, "gloss", "light", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "light", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "read", "permitted"⟩], [], []⟩,
-  ⟨[⟨1, "main", "transfer", "forbidden"⟩, ⟨2, "opinion", "transfer", "limited"⟩, ⟨3, "opinion", "transfer", "permitted"⟩, ⟨4, "gloss_custom", "leniency", "practiced"⟩, ⟨5, "gloss_custom", "lighting", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "forbidden"⟩, ⟨2, "opinion", "transfer", "forbidden"⟩, ⟨3, "opinion", "transfer", "permitted"⟩, ⟨4, "gloss_custom", "leniency", "practiced"⟩, ⟨5, "gloss_custom", "lighting", "practiced"⟩], [], []⟩,
   ⟨[⟨1, "main", "refund", "principal"⟩], [], []⟩
 ]
 
@@ -1971,7 +1971,7 @@ private def ocChapter192 : Array Profile := #[
 
 private def ocChapter193 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "individual", "required"⟩, ⟨3, "main", "lead_known", "required"⟩, ⟨4, "main", "hearing", "fulfilled"⟩, ⟨6, "main", "listener_intent", "required"⟩, ⟨7, "gloss", "leader_intent", "required"⟩, ⟨8, "main", "hearing", "unfulfilled"⟩, ⟨9, "main", "split", "forbidden"⟩, ⟨10, "main", "seek_third", "required"⟩, ⟨11, "main", "split", "forbidden"⟩, ⟨13, "main", "split", "permitted"⟩, ⟨15, "main", "split", "permitted"⟩, ⟨16, "main", "split", "forbidden"⟩, ⟨18, "gloss", "split", "permitted"⟩, ⟨19, "gloss_opinion", "split", "exempt"⟩, ⟨20, "gloss", "split", "permitted"⟩, ⟨21, "main", "seek_ten", "required"⟩, ⟨22, "main", "split", "permitted"⟩, ⟨23, "main", "quiet_grace", "required"⟩, ⟨25, "main", "split", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "individual", "required"⟩, ⟨3, "main", "lead_known", "required"⟩, ⟨4, "main", "hearing", "fulfilled"⟩, ⟨6, "main", "listener_intent", "required"⟩, ⟨7, "gloss", "leader_intent", "required"⟩, ⟨8, "main", "hearing", "unfulfilled"⟩, ⟨9, "main", "split", "forbidden"⟩, ⟨10, "main", "seek_third", "required"⟩, ⟨11, "main", "split", "forbidden"⟩, ⟨13, "main", "split", "permitted"⟩, ⟨15, "main", "split", "permitted"⟩, ⟨16, "main", "split", "forbidden"⟩, ⟨18, "gloss", "split", "permitted"⟩, ⟨19, "gloss_opinion", "split", "exempt"⟩, ⟨20, "gloss", "split", "permitted"⟩, ⟨21, "main", "seek_ten", "required"⟩, ⟨22, "main", "split", "permitted"⟩, ⟨23, "main", "quiet_grace", "required"⟩, ⟨25, "main", "prefer_small_groups_to_missing_zimun", "preferred"⟩], [], []⟩,
   ⟨[⟨1, "main", "split", "forbidden"⟩, ⟨2, "main", "split", "forbidden"⟩, ⟨4, "main", "split", "permitted"⟩, ⟨5, "main", "split", "forbidden"⟩, ⟨6, "gloss", "zimun", "preferred"⟩], [], []⟩,
   ⟨[⟨1, "main", "join", "permitted"⟩, ⟨3, "main", "join", "forbidden"⟩, ⟨4, "main", "join", "forbidden"⟩, ⟨6, "main", "join", "forbidden"⟩, ⟨7, "gloss_custom", "zimun", "forbidden"⟩, ⟨12, "gloss", "change", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "split", "forbidden"⟩], [], []⟩,
@@ -3113,13 +3113,13 @@ private def ocChapter305 : Array Profile := #[
   ⟨[⟨1, "main", "bring_cushions", "required"⟩, ⟨2, "main", "place", "required"⟩, ⟨4, "main", "disable", "permitted"⟩, ⟨5, "gloss", "grooming", "festival"⟩], [], []⟩,
   ⟨[⟨1, "main", "request", "permitted"⟩, ⟨3, "main", "milk", "forbidden"⟩, ⟨4, "opinion", "purchase", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "cheese", "permitted"⟩], [], []⟩,
-  ⟨[⟨1, "main", "prevent", "exempt"⟩, ⟨3, "main", "prevent", "required"⟩, ⟨4, "main", "prevent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prevent_riding", "exempt"⟩, ⟨3, "main", "prevent_loading", "required"⟩, ⟨4, "main", "prevent_loading", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "entrust", "permitted"⟩, ⟨2, "main", "concern", "exempt"⟩, ⟨5, "main", "protest", "required"⟩, ⟨6, "gloss", "concern", "exempt"⟩], [], []⟩
 ]
 
 private def ocChapter306 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "private", "forbidden"⟩, ⟨4, "main", "workers", "forbidden"⟩, ⟨5, "main", "animal", "permitted"⟩, ⟨6, "opinion", "animal", "forbidden"⟩, ⟨8, "main", "animal", "forbidden"⟩, ⟨11, "gloss", "walk", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "private", "forbidden"⟩, ⟨4, "main", "workers", "forbidden"⟩, ⟨5, "main", "animal", "permitted"⟩, ⟨6, "opinion", "animal", "forbidden"⟩, ⟨8, "opinion", "animal", "forbidden"⟩, ⟨11, "gloss", "walk", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "call", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "wait", "permitted"⟩, ⟨3, "main", "request", "permitted"⟩, ⟨4, "main", "request", "permitted"⟩, ⟨5, "main", "redirect", "permitted"⟩, ⟨6, "main", "higher_price", "permitted"⟩, ⟨7, "main", "sum", "forbidden"⟩, ⟨9, "main", "total", "forbidden"⟩, ⟨10, "gloss", "sum", "permitted"⟩, ⟨12, "gloss_opinion", "sum", "forbidden"⟩, ⟨13, "gloss_decision", "sum", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "pay", "forbidden"⟩, ⟨2, "main", "responsibility", "exempt"⟩, ⟨3, "main", "pay", "permitted"⟩, ⟨4, "main", "responsibility", "required"⟩, ⟨5, "main", "daily_request", "forbidden"⟩, ⟨6, "main", "monthly_request", "required"⟩, ⟨7, "gloss", "employment", "daily"⟩, ⟨8, "main", "combined_request", "permitted"⟩], [], []⟩,
@@ -3127,7 +3127,7 @@ private def ocChapter306 : Array Profile := #[
   ⟨[⟨1, "main", "speech", "permitted"⟩, ⟨3, "main", "charity", "permitted"⟩, ⟨4, "main", "public", "permitted"⟩, ⟨5, "main", "match", "permitted"⟩, ⟨6, "main", "teach", "permitted"⟩, ⟨7, "main", "inquiry", "permitted"⟩, ⟨8, "main", "hire", "forbidden"⟩, ⟨9, "gloss_opinion", "pledge", "forbidden"⟩, ⟨10, "gloss_custom", "pledge", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "measure", "permitted"⟩, ⟨3, "main", "measure", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "thought", "permitted"⟩, ⟨2, "main", "avoid_thought", "preferred"⟩, ⟨3, "main", "work", "completed"⟩], [], []⟩,
-  ⟨[⟨1, "main", "request", "forbidden"⟩, ⟨2, "main", "request", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "request_eulogists", "forbidden"⟩, ⟨2, "main", "request_relatives_for_patient", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "exchange", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "buy", "permitted"⟩, ⟨2, "main", "register", "permitted"⟩, ⟨3, "gloss", "script", "foreign"⟩], [], []⟩,
   ⟨[⟨1, "main", "announce", "permitted"⟩, ⟨2, "gloss", "release", "permitted"⟩, ⟨5, "gloss", "ban", "forbidden"⟩], [], []⟩,
@@ -4651,7 +4651,7 @@ private def ocChapter447 : Array Profile := #[
   ⟨[⟨1, "main", "trace", "exempt"⟩, ⟨2, "main", "standard", "mixtures"⟩, ⟨3, "gloss", "spoiled", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "nullify", "permitted"⟩, ⟨2, "main", "taste", "renewed"⟩, ⟨3, "main", "amount", "any"⟩, ⟨4, "gloss", "secondary", "permitted"⟩, ⟨5, "gloss_opinion", "secondary", "forbidden"⟩, ⟨6, "gloss", "strict", "preferred"⟩], [], []⟩,
   ⟨[⟨1, "main", "reactivation", "no"⟩, ⟨2, "opinion", "reactivation", "yes"⟩, ⟨3, "gloss_custom", "reactivation", "no"⟩, ⟨4, "gloss", "mixture", "forbidden"⟩, ⟨6, "gloss", "mixture", "forbidden"⟩], [], []⟩,
-  ⟨[⟨1, "main", "eat", "permitted"⟩, ⟨2, "main", "avoid_fish", "required"⟩, ⟨5, "gloss_opinion", "avoid_meat", "required"⟩, ⟨6, "gloss_custom", "abstain", "practiced"⟩, ⟨7, "gloss_custom", "eat", "practiced"⟩, ⟨8, "gloss", "rinse", "invalid"⟩, ⟨9, "gloss", "soak", "forbidden"⟩, ⟨10, "gloss", "eat", "permitted"⟩, ⟨11, "gloss", "fat", "forbidden"⟩, ⟨15, "gloss", "food", "forbidden"⟩, ⟨16, "gloss", "last_day", "permitted"⟩, ⟨17, "gloss", "mixture", "permitted"⟩, ⟨18, "gloss_opinion", "avoid_vinegar", "required"⟩, ⟨20, "gloss_custom", "leniency", "practiced"⟩, ⟨21, "gloss_opinion", "avoid_wine", "required"⟩, ⟨22, "gloss_custom", "abstain_wine", "practiced"⟩, ⟨23, "gloss", "drink", "permitted"⟩, ⟨24, "gloss", "drink", "permitted"⟩, ⟨25, "gloss_decision", "drink", "permitted"⟩, ⟨26, "gloss", "seal", "soft"⟩, ⟨27, "gloss", "taste", "imparted"⟩, ⟨28, "gloss", "drink", "forbidden"⟩, ⟨29, "gloss", "seal", "dry"⟩, ⟨30, "gloss", "taste", "absent"⟩, ⟨31, "gloss", "drink", "permitted"⟩, ⟨32, "gloss", "remove", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eat", "permitted"⟩, ⟨2, "main", "avoid_fish", "required"⟩, ⟨5, "gloss_opinion", "avoid_meat", "required"⟩, ⟨6, "gloss_custom", "abstain", "practiced"⟩, ⟨7, "gloss_custom", "eat", "practiced"⟩, ⟨8, "gloss", "rinse", "invalid"⟩, ⟨9, "gloss", "soak", "forbidden"⟩, ⟨10, "gloss", "eat", "permitted"⟩, ⟨11, "gloss", "fat", "forbidden"⟩, ⟨15, "gloss", "food", "forbidden"⟩, ⟨16, "gloss", "last_day", "permitted"⟩, ⟨17, "gloss", "mixture", "permitted"⟩, ⟨18, "gloss_opinion", "avoid_vinegar", "required"⟩, ⟨20, "gloss_custom", "leniency", "practiced"⟩, ⟨21, "gloss_opinion", "avoid_wine", "required"⟩, ⟨22, "gloss_custom", "abstain_wine", "practiced"⟩, ⟨23, "gloss", "drink_after_filling", "permitted"⟩, ⟨24, "gloss", "drink_after_filling", "permitted"⟩, ⟨25, "gloss_decision", "drink_after_filling", "permitted"⟩, ⟨26, "gloss", "seal", "soft"⟩, ⟨27, "gloss", "taste", "imparted"⟩, ⟨28, "gloss", "drink", "forbidden"⟩, ⟨29, "gloss", "seal", "dry"⟩, ⟨30, "gloss", "taste", "absent"⟩, ⟨31, "gloss", "drink", "permitted"⟩, ⟨32, "gloss", "remove", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "salt", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "eat", "permitted"⟩, ⟨3, "gloss", "eat", "permitted"⟩, ⟨5, "gloss", "avoid_cut", "required"⟩, ⟨7, "gloss", "suspect", "required"⟩, ⟨8, "gloss", "mixture", "permitted"⟩, ⟨9, "gloss_decision", "mixture", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "eat", "permitted"⟩], [], []⟩,
@@ -5252,7 +5252,7 @@ private def ocChapter510 : Array Profile := #[
 private def ocChapter511 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "fire", "permitted"⟩, ⟨2, "gloss_opinion", "heating", "forbidden"⟩], [], []⟩,
-  ⟨[⟨1, "main", "hands", "permitted"⟩, ⟨2, "main", "body", "forbidden"⟩, ⟨3, "gloss", "infant", "permitted"⟩, ⟨4, "gloss", "heat_infant", "forbidden"⟩, ⟨5, "gloss", "extra", "permitted"⟩, ⟨6, "gloss", "tiberias", "shabbat"⟩, ⟨8, "main", "body", "permitted"⟩, ⟨10, "main", "bath", "forbidden"⟩, ⟨11, "gloss_opinion", "body", "forbidden"⟩, ⟨12, "gloss_custom", "body", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hands", "permitted"⟩, ⟨2, "main", "heat_for_body", "forbidden"⟩, ⟨3, "gloss", "infant", "permitted"⟩, ⟨4, "gloss", "heat_infant", "forbidden"⟩, ⟨5, "gloss", "extra", "permitted"⟩, ⟨6, "gloss", "tiberias", "shabbat"⟩, ⟨8, "main", "body", "permitted"⟩, ⟨10, "main", "bath", "forbidden"⟩, ⟨11, "gloss_opinion", "body", "forbidden"⟩, ⟨12, "gloss_custom", "body", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "immerse", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "incense", "forbidden"⟩, ⟨3, "main", "perfume", "forbidden"⟩, ⟨4, "main", "food", "permitted"⟩, ⟨5, "gloss", "scent_clothes", "forbidden"⟩], [], []⟩
 ]

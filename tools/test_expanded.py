@@ -35,8 +35,11 @@ class ExpandedReviewTests(unittest.TestCase):
         with (REPORT / "scan.jsonl").open(encoding="utf-8") as f:
             live = {(x["siman"], x["seif"], *v["rows"]) for x in map(json.loads, f)
                     for v in x["findings"] if v["kind"] == "conflict"}
-        self.assertEqual(live - baseline().keys(), expected)
-        self.assertEqual(len(live), 36)
+        self.assertEqual(len(expected), 31)
+        context = decisions(snapshot(context=True), REVIEW / "context.tsv")
+        promoted = {(*key, *p) for key, (_, _, ps) in context.items() for p in ps}
+        self.assertEqual(live - baseline().keys(), expected | promoted)
+        self.assertEqual(len(live), 43)
 
     def test_reject_unaccounted_evidence(self):
         lines = (REVIEW / "expanded.tsv").read_text(encoding="utf-8").splitlines()
@@ -51,7 +54,7 @@ class ExpandedReviewTests(unittest.TestCase):
         links = index()
         refs = notes(links)
         self.assertEqual(len(links), 4171)
-        self.assertEqual((len(refs), sum(map(len, refs.values()))), (33, 77))
+        self.assertEqual((len(refs), sum(map(len, refs.values()))), (40, 97))
         self.assertEqual(refs[345, 11]["Mishnah Berurah 345:42"][0], "direct")
         self.assertEqual(refs[298, 8]["Magen Avraham 624:7"][0], "cross")
         with tempfile.TemporaryDirectory() as folder:

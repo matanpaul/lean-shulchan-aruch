@@ -6,25 +6,9 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from consistency import matches, totals, verify
-from details import NOTES, QUANTITY
+from consistency import matches, totals, valuations, verify
+from details import NOTES
 from profiles import ROOT, COLUMNS, Profile, anchor, bind_tags, guards, load, profiles, registry
-
-
-def valuations(expressions):
-    # Include predecessors as well as cuts so boundary mistakes are observable.
-    domains = {}
-    for expr in expressions:
-        for group in expr.split("+") if expr else []:
-            for atom in group.lstrip("!").split("~"):
-                m = QUANTITY.fullmatch(atom)
-                if m:
-                    n = int(m[3])
-                    domains.setdefault(m[1], set()).update({0, max(n-1, 0), n, n+1})
-                else:
-                    domains[atom] = (False, True)
-    for values in itertools.product(*domains.values()):
-        yield dict(zip(domains, values))
 
 
 class ConsistencyTests(unittest.TestCase):
