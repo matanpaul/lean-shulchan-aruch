@@ -2,12 +2,13 @@
 import argparse
 import csv
 import io
+import json
 import re
 from collections import Counter
 from dataclasses import dataclass
 from html import escape
 from pathlib import Path
-from corpus import ROOT, book, plain
+from corpus import ROOT, plain, read_parts
 from orach import OUT, GROUP_SIZE, QUANTITY, lean_test, q
 
 SRC = ROOT / "rules/details"
@@ -36,6 +37,16 @@ class Edition:
 
 OC = Edition("oc", "Orach", "אורח חיים", SRC, PAGES)
 YD = Edition("yd", "Yoreh", "יורה דעה", ROOT / "rules/yoreh", ROOT / "results/yoreh")
+EDITIONS = {e.part: e for e in (
+    OC, YD,
+    Edition("eh", "EvenHaEzer", "אבן העזר", ROOT / "rules/eh", ROOT / "results/eh"),
+    Edition("get", "SederHaGet", "סדר הגט", ROOT / "rules/get", ROOT / "results/get"),
+    Edition("halitzah", "SederHalitzah", "סדר חליצה", ROOT / "rules/halitzah", ROOT / "results/halitzah"),
+    Edition("cm", "ChoshenMishpat", "חושן משפט", ROOT / "rules/cm", ROOT / "results/cm"),
+)}
+DRAFT = ("**טיוטת מחקר בסיוע בינה מלאכותית** · החלוקה, השיוך לגוף או להגהה, התנאים והתוצאות "
+         "טעונים בדיקה מול הסעיף השלם. המיפוי הסמנטי חלקי. אין להסיק מכאן פסק הלכה.")
+
 
 
 @dataclass(frozen=True)
@@ -176,6 +187,8 @@ def make(parts, edition=OC):
              "אין כאן הכרעה בין שיטות או אישור לנכונות הפירוש.", "",
              "| סימנים | סעיפים | עם תנאים | בהקשר הסעיף | מתוכן דעות | חריגים | קטעי הסבר |",
              "|---|---:|---:|---:|---:|---:|---:|"]
+    if edition not in (OC, YD):
+        index[4:4] = [DRAFT, "", f"[היקף המיפוי והבדיקות](../consistency/{edition.part}/README.md)", ""]
     if edition == YD:
         index[4:4] = ["כל סעיף פורק בנפרד בסיוע בינה מלאכותית. "
                       "השוו כל קריאה למלוא הסעיף לפני שימוש. "
@@ -196,6 +209,8 @@ def make(parts, edition=OC):
         if edition == OC:
             page.extend(["**קידוד מחקרי** · עמודת המקור מציגה את מילות המהדורה. "
                          "השיוך לגוף או להגהה, הסוג, התנאים והתוכן הם הצעת קריאה של העורכים.", ""])
+        if edition not in (OC, YD):
+            page.extend([DRAFT, ""])
         stats = Counter()
         for s in range(start, last+1):
             if not parts[s-1] and edition == YD and s == 169:
@@ -270,12 +285,19 @@ def make(parts, edition=OC):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
-    parser.add_argument("--part", choices=["oc", "yd"], default="oc")
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--part", choices=EDITIONS, default="oc")
+    group.add_argument("--additional", action="store_true", help="All registered parts beyond OC and YD")
     args = parser.parse_args()
-    edition = {"oc": OC, "yd": YD}[args.part]
-    for path, value in make(book(args.part, False), edition).items():
-        if args.write:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_bytes(value.encode())
-        elif not path.exists() or path.read_bytes() != value.encode():
-            raise SystemExit(f"Stale {path}. Run make generate.")
+    registered = json.loads((ROOT / "rules/consistency/books.json").read_text(encoding="utf-8"))
+    codes = [c for c in registered if c not in ("oc", "yd")] if args.additional else [args.part]
+    parts = read_parts(False)
+    for code in codes:
+        if code not in registered:
+            parser.error(f"No annotations registered for {code}")
+        for path, value in make(parts[code], EDITIONS[code]).items():
+            if args.write:
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(value.encode())
+            elif not path.exists() or path.read_bytes() != value.encode():
+                raise SystemExit(f"Stale {path}. Run make generate.")

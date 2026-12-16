@@ -8,6 +8,7 @@ from html.parser import HTMLParser
 from itertools import zip_longest
 
 from corpus import ROOT, read_parts
+from profiles import books
 
 
 class Reader(HTMLParser):
@@ -144,8 +145,8 @@ def check():
     if research != expected:
         sys.exit("Research-only pointers no longer match the checked extracted spans")
     check_orach(texts)
-    check_details(texts, "oc", "rules/details")
-    check_details(texts, "yd", "rules/yoreh")
+    for code, spec in books().items():
+        check_details(texts, code, spec["source"])
     for path in (ROOT / "ShulchanAruch").rglob("*.lean"):
         if re.search(r"\b(?:sorry|admit|axiom|native_decide)\b", path.read_text(encoding="utf-8")):
             sys.exit(f"Review proof bypass in {path}")

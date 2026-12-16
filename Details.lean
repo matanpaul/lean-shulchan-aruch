@@ -64,10 +64,20 @@ private def checkClause (c : Clause) : Bool := Id.run do
       return false
   return true
 
-private def dump (part : ShulchanAruch.Part) (chapters : List (List (List Clause))) : IO Unit := do
+private def sourceAt (code : String) (s k : Nat) : Option String :=
+  match code with
+  | "oc" => ShulchanAruch.read? .oc s k
+  | "yd" => ShulchanAruch.read? .yd s k
+  | "eh" => ShulchanAruch.read? .eh s k
+  | "cm" => ShulchanAruch.read? .cm s k
+  | "get" => if s == 1 then ShulchanAruch.Books.get.read k else none
+  | "halitzah" => if s == 1 then ShulchanAruch.Books.halitzah.read k else none
+  | _ => none
+
+private def dump (part : String) (chapters : List (List (List Clause))) : IO Unit := do
   for (seifim, s) in chapters.zipIdx do
     for (cs, k) in seifim.zipIdx do
-      let some source := ShulchanAruch.read? part (s+1) (k+1)
+      let some source := sourceAt part (s+1) (k+1)
         | throw (IO.userError s!"Missing {repr part} {s+1}.{k+1}")
       for (c, j) in cs.zipIdx do
         if !checkClause c then
@@ -104,24 +114,34 @@ private def invalid (msg : String) : IO UInt32 := do
   return 2
 
 def main (args : List String) : IO UInt32 := do
-  let yd := args.head? == some "yd"
-  let args := if yd || args.head? == some "oc" then args.drop 1 else args
-  let code := if yd then "yd" else "oc"
-  let part : ShulchanAruch.Part := if yd then .yd else .oc
-  let title := if yd then "יורה דעה" else "אורח חיים"
-  if !yd && args == ["dump-reviews"] then
+  let titles := [("oc", "אורח חיים"), ("yd", "יורה דעה"), ("eh", "אבן העזר"),
+                 ("cm", "חושן משפט"), ("get", "סדר הגט"), ("halitzah", "סדר חליצה")]
+  let requested := args.head?.getD ""
+  let explicitCode := (titles.lookup requested).isSome
+  let code := if explicitCode then requested else "oc"
+  let yd := code == "yd"
+  let title := (titles.lookup code).getD code
+  let some book := ShulchanAruch.Consistency.registry.find? (·.code == code)
+    | return ← invalid s!"No research annotations registered for {code}"
+  let args := if explicitCode then args.drop 1 else args
+  if code == "oc" && args == ["dump-reviews"] then
     dumpReviews
     return 0
   if args == ["dump"] then
-    dump part (if yd then ShulchanAruch.Yoreh.Detail.volume else volume)
+    dump code book.chapters
     return 0
+  -- The appendix reader also accepts a single seif number.
+  let args := if (code == "get" || code == "halitzah") &&
+      (args[1]?.bind String.toNat?).isNone then "1" :: args else args
   let s :: k :: rest := args
-    | return ← invalid "Usage: lake env lean --run Details.lean [oc|yd] SIMAN SEIF [--body|--gloss] [--matches] [--include-quarantined] ['NAME=yes|no|N|?' ...]"
+    | return ← invalid "Usage: lake env lean --run Details.lean [oc|yd|eh|cm|get|halitzah] SIMAN SEIF [--body|--gloss] [--matches] [--include-quarantined] ['NAME=yes|no|N|?' ...]"
   let some i := s.toNat? | return ← invalid "מספר סימן לא תקין"
   let some j := k.toNat? | return ← invalid "מספר סעיף לא תקין"
-  let some source := ShulchanAruch.read? part i j | return ← invalid "אין סעיף כזה"
+  let some source := sourceAt part i j | return ← invalid "אין סעיף כזה"
   let reviews := if code == "oc" then ShulchanAruch.Research.reviews i j else []
-  let cs := if yd then ShulchanAruch.Yoreh.Detail.atSeif i j else ShulchanAruch.Research.corrected reviews (atSeif i j)
+  let some raw := book.chapters[i-1]?.bind (·[j-1]?)
+    | return ← invalid "אין קידוד לסעיף זה"
+  let cs := ShulchanAruch.Research.corrected reviews raw
   let matchesOnly := rest.contains "--matches"
   let held := (reviews.filter (·.held)).map (·.row)
   let includeHeld := rest.contains "--include-quarantined"
@@ -141,8 +161,7 @@ def main (args : List String) : IO UInt32 := do
     let some t := tests.find? (·.label == name) | return ← invalid s!"תנאי לא מוכר בסעיף עבור {name}"
     let some v := parseValue t val | return ← invalid s!"ערך לא מתאים עבור {name}"
     fs := (name, v) :: fs
-  let volume? := ShulchanAruch.Consistency.registry.find? (·.code == code)
-  for gs in (volume?.map (fun v => (v.profile i j).avoid)).getD [] do
+  for gs in (book.profile i j).avoid do
     if ShulchanAruch.Consistency.violates [gs] fs then
       let labels := (gs.flatMap Group.tests).map Test.label
       let msg := if yd then "צירוף נתונים סותר באותו מקרה · " else "צירוף נתונים שנשלל בקידוד המחקרי · "
@@ -154,7 +173,9 @@ def main (args : List String) : IO UInt32 := do
   else
     IO.println s!"{title} {i}.{j} · נוסח המהדורה\n{source}"
     IO.println "קידוד מחקרי · השיוך לגוף או להגהה, התנאים והתוצאות הם הצעת קריאה. התאמה לדעה אינה פסק הלכה."
-  if !yd && i == 489 && j == 1 && layer != some .gloss then
+  if code != "oc" && !yd then
+    IO.println "טיוטה בסיוע בינה מלאכותית · המיפוי הסמנטי חלקי. יש לבדוק כל קריאה מול הסעיף השלם."
+  if code == "oc" && i == 489 && j == 1 && layer != some .gloss then
     if let some (.amount day) := fs.lookup "יום לעומר" then
       if let some (weeks, extra) := omerParts day then
         IO.println s!"חישוב במודל · יום {day} · שבועות שלמים {weeks} · ימים נוספים {extra}"

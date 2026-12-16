@@ -6,6 +6,7 @@ check:
 	python3 tools/orach.py
 	python3 tools/details.py
 	python3 tools/details.py --part yd
+	python3 tools/details.py --additional
 	python3 tools/profiles.py
 	python3 tools/adjudicate.py --verify-ledger
 	python3 -m unittest discover -s tools
@@ -49,6 +50,7 @@ generate:
 	python3 tools/orach.py --write
 	python3 tools/details.py --write
 	python3 tools/details.py --part yd --write
+	python3 tools/details.py --additional --write
 	$(MAKE) consistency
 
 consistency:
