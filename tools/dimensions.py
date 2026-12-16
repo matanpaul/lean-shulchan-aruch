@@ -110,10 +110,11 @@ def coverage(rows, p, projected, profile):
     return len(groups), missing
 
 
-def check_section(item, rows, p, notes, priority=False, screened=False):
+def check_section(item, rows, p, notes, priority=False, screened=False, reviewed=False):
     key = item["siman"], item["seif"]
     enabled = priority and key == SUKKAH
-    if item["origin"] != (INFERENCE if enabled else "editorial:screened" if screened else "editorial"):
+    origin = "editorial:adjudicated" if reviewed else "editorial:screened" if screened else "editorial"
+    if item["origin"] != (INFERENCE if enabled else origin):
         raise ValueError(f"Unexpected interpretation at {key}")
     cs, profile, expected = projection(rows, p, notes, enabled)
     if item["book"] != "oc" or item["outcomes"] != expected:
@@ -149,11 +150,16 @@ def check_section(item, rows, p, notes, priority=False, screened=False):
     return count
 
 
-def scan(rows, ps, notes, key=None, priority=False, keep=None):
+def scan(rows, ps, notes, key=None, priority=False, keep=None, reviewed=False):
+    if sum([reviewed, priority, keep is not None]) > 1:
+        raise ValueError("Choose one reading")
     subprocess.run(["lake", "build", "ShulchanAruch.Consistency.OCOutcomes",
+                    "ShulchanAruch.Research.Adjudicated",
                     "ShulchanAruch.Research.Sukkah", "ShulchanAruch.Research.Quarantine"],
                    cwd=ROOT, check=True, stdout=sys.stderr)
     cmd = ["lake", "env", "lean", "--run", "ActionScan.lean"]
+    if not reviewed and not priority and keep is None:
+        cmd.append("--legacy")
     if keep is not None:
         cmd.append("--screened")
     if priority:
@@ -173,7 +179,7 @@ def scan(rows, ps, notes, key=None, priority=False, keep=None):
             cs = [c if (*addr, j) in keep else replace(c, role="reference")
                   for j, c in enumerate(cs, 1)]
             p = replace(p, tags={j: t for j, t in p.tags.items() if (*addr, j) in keep})
-        item["groups"] = check_section(item, cs, p, notes.get(addr, {}), priority, keep is not None)
+        item["groups"] = check_section(item, cs, p, notes.get(addr, {}), priority, keep is not None, reviewed)
     return items
 
 

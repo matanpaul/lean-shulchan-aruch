@@ -2,7 +2,7 @@ import ShulchanAruch.Orach.Details
 import ShulchanAruch.Orach.Omer
 import ShulchanAruch.Consistency.Registry
 import ShulchanAruch.Library
-import ShulchanAruch.Research.Quarantine
+import ShulchanAruch.Research.Adjudicated
 
 open ShulchanAruch.Orach ShulchanAruch.Orach.Detail
 
@@ -76,6 +76,20 @@ private def dump : IO Unit := do
         IO.println (String.intercalate "\t" [toString (s+1), toString (k+1), toString (j+1),
           toString c.first, toString c.last, layer, role, renderGuards c, c.outcome, c.quote source])
 
+private def dumpReviews : IO Unit := do
+  for (seifim, s) in volume.zipIdx 1 do
+    for (cs, k) in seifim.zipIdx 1 do
+      let rs := ShulchanAruch.Research.reviews s k
+      if rs.isEmpty then continue
+      let revised := ShulchanAruch.Research.corrected rs cs
+      for r in rs do
+        let some c := revised[r.row-1]? | throw <| IO.userError "Unknown review row"
+        unless checkClause c do throw <| IO.userError s!"Invalid guards {s}.{k}.{r.row}"
+        let layer := if c.layer == .body then "M" else "G"
+        IO.println (String.intercalate "\t" [toString s, toString k, toString r.row,
+          (reprStr r.status).splitOn "." |>.getLast! , toString c.first, toString c.last,
+          layer, renderGuards c, c.outcome])
+
 private def parseValue (t : Test) (v : String) : Option Value :=
   match t, v with
   | _, "?" => some .missing
@@ -90,6 +104,9 @@ private def invalid (msg : String) : IO UInt32 := do
 
 def main (args : List String) : IO UInt32 := do
   let code := (args.head?.filter (·.toNat?.isNone)).getD "oc"
+  if args == ["dump-reviews"] then
+    dumpReviews
+    return 0
   if args == ["dump"] then
     dump
     return 0
@@ -98,9 +115,10 @@ def main (args : List String) : IO UInt32 := do
   let some i := s.toNat? | return ← invalid "מספר סימן לא תקין"
   let some j := k.toNat? | return ← invalid "מספר סעיף לא תקין"
   let some source := ShulchanAruch.read? .oc i j | return ← invalid "אין סעיף כזה"
-  let cs := atSeif i j
+  let reviews := if code == "oc" then ShulchanAruch.Research.reviews i j else []
+  let cs := ShulchanAruch.Research.corrected reviews (atSeif i j)
   let matchesOnly := rest.contains "--matches"
-  let held := if code == "oc" then ShulchanAruch.Research.quarantinedRows i j else []
+  let held := (reviews.filter (·.held)).map (·.row)
   let includeHeld := rest.contains "--include-quarantined"
   let mut fs : Facts := []
   let mut layer : Option Layer := none
@@ -144,13 +162,20 @@ def main (args : List String) : IO UInt32 := do
   if matchesOnly && visible.isEmpty then
     IO.println "אין התאמה בשורות המוצגות. אפשר להסיר את --matches לעיון בשאר השורות."
   for (c, idx) in visible do
-    let tag := if c.layer == .body then "גוף" else "הגהה"
+    let status := (reviews.find? (·.row == idx+1)).map (·.status)
+    let tag := if status == some .uncertain then "הייחוס אינו ודאי"
+               else if c.layer == .body then "גוף" else "הגהה"
     let state := match c.assess fs with
       | .needsReading => "לעיון"
       | .excluded => "תנאי נכשל"
       | .pending => "חסר נתון"
       | .supported => if c.guards.isEmpty then "בהקשר הסעיף" else "התאמה"
-    let mark := if held.contains (idx+1) then "הושהה לבירור · " else ""
+    let mark := match status with
+      | some .uncertain => "הושהה לבירור · "
+      | some .contextual => "תלוי בהקשר או בפרשנות · "
+      | some .correct => "קידוד מתוקן · "
+      | some .retain => "נבדק · "
+      | none => ""
     IO.println s!"\n{idx+1}. {mark}{tag} · {roleName c.role} · {state}"
     IO.println s!"  במודל · {renderGuards c} ← {c.outcome}"
     IO.println s!"  נוסח המהדורה [{c.first}–{c.last}] · {c.quote source}"

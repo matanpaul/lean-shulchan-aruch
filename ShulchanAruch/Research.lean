@@ -10,3 +10,4 @@ import ShulchanAruch.Consistency.Proofs
 import ShulchanAruch.Consistency.Cases
 import ShulchanAruch.Consistency.OCOutcomes
 import ShulchanAruch.Research.Quarantine
+import ShulchanAruch.Research.Adjudicated

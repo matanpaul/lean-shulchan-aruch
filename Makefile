@@ -6,6 +6,7 @@ check:
 	python3 tools/orach.py
 	python3 tools/details.py
 	python3 tools/profiles.py
+	python3 tools/adjudicate.py --verify-ledger
 	python3 -m unittest discover -s tools
 	lake build ShulchanAruch ShulchanAruch.Research.Interpretations
 	lake env lean --run Read.lean oc 1 6
@@ -27,6 +28,8 @@ check:
 	python3 tools/provenance.py --check
 	python3 tools/print_audit.py --check
 	python3 tools/screen_scan.py --check
+	python3 tools/adjudicate.py --check
+	lake env lean --run ReviewAssumptions.lean
 
 .PHONY: external check-external
 external:
@@ -45,6 +48,7 @@ generate:
 
 consistency:
 	python3 tools/profiles.py --write
+	python3 tools/adjudicate.py --generate-lean
 	python3 tools/consistency.py --write
 	python3 tools/review.py --write
 	python3 tools/expanded_review.py --write
@@ -56,3 +60,4 @@ consistency:
 	python3 tools/provenance.py --write
 	python3 tools/print_audit.py --write
 	python3 tools/screen_scan.py --write
+	python3 tools/adjudicate.py --write

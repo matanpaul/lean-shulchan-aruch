@@ -127,8 +127,8 @@ def render(rows, profiles, baseline, included, probes):
              "לתנאי חיובי יחיד, רווח ותוצאה, ללא אופרטור שלילה, חלופה, צירוף או מדידה. "
              "גם בחירת הגבול בין תנאי לתוצאה היא החלטה פרשנית.", "",
              *[f"* {s}.{k} שורה {j} · {note}" for (s, k, j), (_, note) in HOLDS.items()],
-             "", f"בפקודת Details.lean מוסתרות כברירת מחדל {original['operational'] - len(included['reviewed']):,} שורות מעשיות. "
-             "אפשר לעיין בהן עם `--include-quarantined`. טקסט המהדורה מוצג בשלמותו בשני המצבים.", "",
+             "", f"בסינון הראשוני הושהו {original['operational'] - len(included['reviewed']):,} שורות מעשיות. "
+             "ראו [הבדיקה הפרטנית והמצב הנוכחי](adjudicated.md). טקסט המהדורה נשמר בשלמותו.", "",
              "[מפתח כל השורות](screen-rows.tsv) · [סריקת הבסיס](scan.jsonl) · "
              "[סריקה לאחר סינון](screen-reviewed.jsonl) · [סינון מילולי](screen-literal.jsonl)", "",
              "## התראות באותה שיטה עם תנאים מפורשים", "",
