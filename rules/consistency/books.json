@@ -10,5 +10,23 @@
     "source": "rules/yoreh",
     "module": "ShulchanAruch.Yoreh.Details",
     "volume": "ShulchanAruch.Yoreh.Detail.volume"
+  },
+  "eh": {
+    "mapping": "partial",
+    "source": "rules/eh",
+    "module": "ShulchanAruch.EvenHaEzer.Details",
+    "volume": "ShulchanAruch.EvenHaEzer.Detail.volume"
+  },
+  "get": {
+    "mapping": "complete",
+    "source": "rules/get",
+    "module": "ShulchanAruch.SederHaGet.Details",
+    "volume": "ShulchanAruch.SederHaGet.Detail.volume"
+  },
+  "halitzah": {
+    "mapping": "complete",
+    "source": "rules/halitzah",
+    "module": "ShulchanAruch.SederHalitzah.Details",
+    "volume": "ShulchanAruch.SederHalitzah.Detail.volume"
   }
 }

@@ -7,3 +7,6 @@ import ShulchanAruch.Consistency.DimensionCases
 import ShulchanAruch.Yoreh.Cases
 import ShulchanAruch.Yoreh.ComparisonCases
 import ShulchanAruch.Yoreh.RefinementCases
+import ShulchanAruch.EvenHaEzer.Cases
+import ShulchanAruch.SederHaGet.Cases
+import ShulchanAruch.SederHalitzah.Cases

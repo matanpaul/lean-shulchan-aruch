@@ -157,10 +157,41 @@ def render_guards(guards):
     return "<br>".join(group(g) for g in guards.split("+"))
 
 
+def print_flags(parts, readings):
+    """Keep typography warnings visible, including in the untagged draft."""
+    from print_audit import inspect_seif
+    flags = {}
+    for (s, k), clauses in readings.items():
+        for r in inspect_seif(parts[s-1][k-1], (s, k), clauses):
+            if r["review"]:
+                flags[s, k, r["row"]] = r
+    return flags
+
+
+def layout_report(edition, flags):
+    lines = [f"# {edition.title} · בדיקת גבולות הדפוס", "",
+             f"[חזרה למפתח](README.md) · [כללי איתור](../../tools/print_audit.py)", "",
+             f"נמצאו {len(flags)} שורות לבירור לפי גבולות הדפוס, לשון התנאים או התוצאה. "
+             "השיוך המשוער לגוף או להגהה נשמר לעיון. גודל האותיות לבדו אינו מזהה את המחבר.", "",
+             "הבדיקה מזהה ערבוב דפוס רגיל וקטן, הבדל בין הדפוס לשיוך שהוצע, "
+             "סימן הגהה בתוך שורת גוף ומילים שהופעתן בדפוס קטן מצריכה בירור. "
+             "גם התאמה מקרית של מילה אחת יכולה לעורר התראה.", ""]
+    if flags:
+        lines += ["| כתובת ושורה | שיוך מוצע | דפוס | סיבות לבדיקה | חתימה |", "|---|---|---|---|---|"]
+        for (s, k, j), r in flags.items():
+            start = (s-1)//GROUP_SIZE*GROUP_SIZE + 1
+            link = f"[{s}.{k}.{j}](From{start:03}.md#סימן-{s})"
+            lines.append(f"| {link} | {r['layer']} | {r['print']} | {r['flags']} | {r['anchor']} |")
+        lines.append("")
+    return "\n".join(lines)
+
+
 def make(parts, edition=OC):
     readings = read(parts, edition.src, edition.part)
+    flags = {}
     mapped = set()
     if edition not in (OC, YD):
+        flags = print_flags(parts, readings)
         path = ROOT / "rules/consistency" / f"{edition.part}.tsv"
         with path.open(encoding="utf-8", newline="") as f:
             mapped = {(int(t["siman"]), int(t["seif"]), int(t["row"]))
@@ -194,7 +225,8 @@ def make(parts, edition=OC):
              "| סימנים | סעיפים | עם תנאים | בהקשר הסעיף | מתוכן דעות | חריגים | קטעי הסבר |",
              "|---|---:|---:|---:|---:|---:|---:|"]
     if edition not in (OC, YD):
-        index[4:4] = [DRAFT, "", f"[היקף המיפוי והבדיקות](../consistency/{edition.part}/README.md)", ""]
+        files[edition.pages / "layout.md"] = layout_report(edition, flags)
+        index[4:4] = [DRAFT, "", "[בדיקת גבולות הדפוס](layout.md)", "", f"[היקף המיפוי והבדיקות](../consistency/{edition.part}/README.md)", ""]
     if edition == YD:
         index[4:4] = ["כל סעיף פורק בנפרד בסיוע בינה מלאכותית. "
                       "השוו כל קריאה למלוא הסעיף לפני שימוש. "
@@ -243,6 +275,8 @@ def make(parts, edition=OC):
                     label = ("מ" if c.layer == "M" else "ה") + " · " + ROLES[c.role]
                     if edition not in (OC, YD) and c.role not in NOTES:
                         label += " · מופה" if (s, k, v) in mapped else " · טיוטה"
+                    if (s, k, v) in flags:
+                        label += " · [ייחוס לבירור](layout.md)"
                     page.append(f"| {link} | {label} | {render_guards(c.guards)} | "
                                 f"{escape(c.outcome, quote=False)} | {escape(c.excerpt, quote=False)} |")
                     stats[c.role] += 1

@@ -17,6 +17,32 @@ lake env lean --run Read.lean oc 55 16
 
 **Companion project.** [Lean Israel Law](https://matanpaul.github.io/lean-israel-law/) applies the same approach to Israeli legislation. Both projects connect formal claims to specific source passages and make the assumptions available for inspection. Here we can also compare how commentators read the same words. [Browse the legislation project on GitHub](https://github.com/matanpaul/lean-israel-law).
 
+## Research by seif
+
+Each seif has source quotations, editable readings and Lean checks. The new readings are AI-assisted drafts. Their word spans are checked against the edition. Their interpretation and the suggested division between body and gloss still need review.
+
+| Research volume | Seifim | Seifim with tags | Tagged / operational rows | Coverage questions | Checks |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Even HaEzer](results/eh/README.md) | 1,830 | 193 | 734 / 5,705 | 59 | [Scan](results/consistency/eh/README.md) · [Cases](ShulchanAruch/EvenHaEzer/Cases.lean) |
+| [Seder HaGet](results/get/README.md) | 101 | 100 | 309 / 309 | 4 | [Scan](results/consistency/get/README.md) · [Cases](ShulchanAruch/SederHaGet/Cases.lean) |
+| [Seder Halitzah](results/halitzah/README.md) | 57 | 57 | 143 / 143 | 1 | [Scan](results/consistency/halitzah/README.md) · [Cases](ShulchanAruch/SederHalitzah/Cases.lean) |
+
+A row marked **מופה** has a reading, question and result in the [semantic registry](rules/consistency). The scan compares different answers to the same question within a seif. A row marked **טיוטה** has no such mapping. A seif made up entirely of notes has no operational rows to tag. Only the listed coverage questions test for missing answers.
+
+The draft split uses wording, punctuation and printed gloss markers. Check the quoted words and surrounding seif before relying on any condition. A positive match means only that the supplied facts satisfy that row. No commentary resolution or practical ruling follows from it.
+
+```sh
+lake build ShulchanAruch.Research.Interpretations
+lake env lean --run Details.lean eh 1 5
+lake env lean --run Details.lean get 61
+lake env lean --run Details.lean halitzah 1
+python3 tools/consistency.py eh 27 8
+```
+
+The appendices retain their own numbering. Use `get 61` in the reader and `get 1 61` in a scan. The first coordinate is always 1 for an appendix.
+
+Edit `rules/<book>/FromNNN.txt` and the corresponding `rules/consistency/<book>.tsv` and `.json` files. The [format guide](rules/consistency/README.md) explains the anchors and the meaning of each report. Regenerate with `make generate` and verify with `make check-external`.
+
 ## מה אפשר ללמוד ממודל פורמלי?
 
 [באורח חיים נ״ה ט״ז](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.55.16?lang=he) מתוארות שתי חצרות סמוכות. תשעה בגדולה ואחד בקטנה מצטרפים למניין. חמישה בכל חצר אינם מצטרפים. ומה הדין בשישה וארבעה? הסעיף מזכיר את הרוב, אבל החלת הטעם על חלוקה נוספת היא צעד פרשני.
@@ -75,6 +101,14 @@ Nine additional English passages are AI-assisted project drafts translated from 
 [בדיקת מקור לכל שורה](results/consistency/oc/provenance.md) · [בדיקת גבולות הדפוס והייחוס](results/consistency/oc/print-audit.md) · [סריקות לאחר סינון](results/consistency/oc/screen.md) · [אימות שכבת המקור](tools/source_guard.py)
 
 [אורח חיים לפי קטעי המקור](results/details/README.md) · [יורה דעה לפי קטעי המקור](results/yoreh/README.md) · [מלאי אורח חיים](results/details/inventory.csv) · [בירור 15 ההפניות](results/README.md) · [המהדורות והמספור](SOURCES.md)
+
+### טיוטות המחקר הנוספות
+
+[אבן העזר](results/eh/README.md) · [דוח הדפוס](results/eh/layout.md) · [סדר הגט](results/get/README.md) · [דוח הדפוס](results/get/layout.md) · [סדר חליצה](results/halitzah/README.md) · [דוח הדפוס](results/halitzah/layout.md)
+
+הקריאות נוסחו בסיוע בינה מלאכותית. כל כתובת כוללת את מלוא מילות המהדורה. סימון ״מופה״ מציין שורה שנקשרה לשיטה, שאלה ותוצאה. סימון ״טיוטה״ מציין שורה מעשית שטרם מופתה. במקום שמופיע ״ייחוס לבירור״ יש לבדוק את הגבול בין הטקסט העיקרי לתוספת. היעדר התראה בסריקה אינו מעיד על שלמות המיפוי או על נכונות הקריאה.
+
+לשני הנספחים מספור עצמאי. לבדיקת סעיף בסדר הגט או בסדר חליצה משתמשים בסימן 1 לפני מספר הסעיף.
 
 ## בדיקת עקביות
 
@@ -372,7 +406,7 @@ def exampleSource : Citation := ⟨.oc, 47, 13, by decide +kernel⟩
 * [המפתח](ShulchanAruch/Index.lean) מייצג מספרי סעיפים בכל סימן. [ההוכחה הכללית](ShulchanAruch/Library.lean) קושרת בין המפתח לטקסט. לכל חלק ושני מספרים טבעיים, בדיקת הכתובת מצליחה אם ורק אם אפשר לקרוא את הסעיף מתוך כרך ה־Lean.
 * [מחלץ ההפניות](tools/references.py) מזהה ניסוחים כגון ״לעיל״, ״לקמן״, ״וע״ל״ ושמות של חלקים. מתוך 1,639 מועמדות, 600 מציינות סעיף מסוים ו־189 מפנות לחלק אחר או מנספח לחלק. Lean בודק כל כתובת מקור ואת הרשימה המדויקת של ההפניות שאין להן יעד בטווח. [1,624 הכתובות שנמצאו ו־15 הנותרות](results/references.csv) מתועדות עם הקשר.
 * איתור ההפניות חלקי. [2,237 מופעים נוספים של המילה ״סימן״ וקיצורה](results/unparsed.csv) נשארו מחוץ לבדיקה. חלקם מפנים לספרים אחרים ובחלקם המילה משמשת במשמעות אחרת, כמו סימן זיהוי של אבדה. בהפניה משורשרת ייתכן שרק היעד הראשון זוהה. כתובת קיימת אינה מבטיחה שהמחלץ זיהה את כוונת המחבר.
-* `make check` מריץ את הבנייה, בדיקות הפענוח, [מקרי הקצה](Checks.lean) והשוואה בין כל הטקסטים ש־Lean מחזיר לבין חילוץ נפרד מקובצי המקור. הבדיקה כוללת את מיקום הביטוי בכל הפניה ואת הקריאות באורח חיים וביורה דעה מול קובצי העריכה. `make generate` בונה מחדש את קובצי הטקסט, הכללים והדוחות.
+* `make check` מריץ את הבנייה, בדיקות הפענוח, [מקרי הקצה](Checks.lean) והשוואה בין כל הטקסטים ש־Lean מחזיר לבין חילוץ נפרד מקובצי המקור. הבדיקה כוללת את מיקום הביטוי בכל הפניה ואת הקריאות בכל החלקים הרשומים מול קובצי העריכה. `make generate` בונה מחדש את קובצי הטקסט, הכללים והדוחות.
 
 ## ההשוואה לדין הישראלי
 
