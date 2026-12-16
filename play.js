@@ -1,6 +1,7 @@
 'use strict'
 const attempts=new Map(), positions=new Map()
 let studyMode=false
+const guidedPath=(id,index,compare)=>'play/'+id+'/'+index+(compare?'/readings':'')
 const casePath=id=>'play/'+id+'/'+(positions.get(id)??desc[id].initial)
 function presentation(id,[v,custom]){
  const d=desc[id], opt=d.options?.[cases[id].axes[0].indexOf(v)]
@@ -84,24 +85,25 @@ function prediction(id,c,index,past,copy){
  ${excerpts.length?`<blockquote dir="rtl" lang="he">${excerpts.map(esc).join(' ⋯ ')}</blockquote>`:''}
  <p>${desc[id].note(st.choices,!!st.matches.length)}</p>
  ${!studyMode&&finished?`<p>${t('Correct predictions','תחזיות נכונות')} · <bdi>${score} / ${history.size}</bdi></p>`:''}
- <div class="result-links"><button data-side="lean">${icon('code',18)}${t('Inspect Lean','בדיקת הקוד')}</button><a href="${href(lastRead)}">${icon('book',17)}${t('Read the source','עיון במקור')}</a></div>
+ <div class="result-links">${id==='courts'?`<a class="court-open" href="${href(guidedPath(id,index,true))}">${icon('list',18)}${t('Compare readings','השוואת קריאות')}</a>`:''}<button data-side="lean">${icon('code',18)}${t('Inspect Lean','בדיקת הקוד')}</button><a href="${href(lastRead)}">${icon('book',17)}${t('Read the source','עיון במקור')}</a></div>
  ${!studyMode?`<button class="next" id="advance">${finished?t('Start again','מתחילים מחדש'):t('Try another case','למקרה הבא')}</button>`:''}</div>`
 }
-function controls(id,c,index){
+function controls(id,c,index,compare=false){
  const d=desc[id],st=c.states[index],votes=attempts.get(id)
  return c.axes.map((axis,i)=>{
   const numeric=typeof axis[0]==='number',label=i?d.second:d.label
   return `<fieldset><legend class="sr-only">${label}</legend>
    <div class="strip-head"><span>${id==='courts'?t('Choose a split','בחירת חלוקה'):label}</span>
-   ${!i?`<div>${!studyMode?`<span>${t('Tried','נבדקו')} <bdi>${votes.size} / ${c.states.length}</bdi></span>`:''}
+   ${!i?`<div>${compare?`<span class="court-key">${t('Readings differ','הקריאות חלוקות')}</span>`:!studyMode?`<span>${t('Tried','נבדקו')} <bdi>${votes.size} / ${c.states.length}</bdi></span>`:''}
    <button id="reset">${icon('reset',15)}${t('Reset','איפוס')}</button></div>`:''}</div>
    <div class="strip ${numeric?'numbers':''}" ${numeric?'dir="ltr"':''} style="--len:${axis.length}">
    ${axis.map((value,j)=>{
     const stateIndex=axisIndex(c,index,i,j),v=votes.get(stateIndex)
     const court=id==='courts'
     const word=court?`${value}<i>/</i>${10-value}`:numeric?value:d.options[j]
-    const aria=court?`aria-label="${value} · ${t('Large courtyard','חצר גדולה')}, ${10-value} · ${t('Small courtyard','חצר קטנה')}"`:''
-    return `<button data-axis="${i}" data-val="${j}" aria-pressed="${value===st.choices[i]}" ${aria}>${word}${v!=null&&!studyMode?`<small>${v===alternatives(id,c,stateIndex).correct?'✓':'×'}</small>`:''}</button>`
+    const differs=compare&&courtDiffers(c.states[stateIndex])
+    const aria=court?`aria-label="${value} · ${t('Large courtyard','חצר גדולה')}, ${10-value} · ${t('Small courtyard','חצר קטנה')}${differs?', '+courtPreview(c.states[stateIndex]):''}"`:''
+    return `<button ${differs?'class="court-diff" ':''}data-axis="${i}" data-val="${j}" aria-pressed="${value===st.choices[i]}" ${aria}>${word}${v!=null&&!studyMode&&!compare?`<small>${v===alternatives(id,c,stateIndex).correct?'✓':'×'}</small>`:''}</button>`
    }).join('')}</div></fieldset>`
  }).join('')
 }
@@ -110,44 +112,46 @@ function axisIndex(c,index,axis,j){
  desired[axis]=c.axes[axis][j]
  return c.states.findIndex(s=>s.choices.every((v,i)=>v===desired[i]))
 }
-function playMarkup(id,index){
+function playMarkup(id,index,compare=false){
  const c=cases[id],d=desc[id],st=c.states[index],copy=presentation(id,st.choices)
  const ids=Object.keys(cases),next=ids[(ids.indexOf(id)+1)%ids.length]
  const past=attempts.get(id).get(index)
  const mode=t('Experiment mode','מצב הניסוי')
  return `<section class="work">
- <div class="experiment-bar">
+ <div class="experiment-bar${id==='courts'?' court-bar':''}">
  <a id="choose" href="${href('play')}">${icon('gallery',18)}<span>${t('All experiments','כל הניסויים')}</span>${d.name}</a>
  <div role="group" class="modes" aria-label="${mode}">
- <button data-study="false" aria-pressed="${!studyMode}">${t('Predict','חיזוי')}</button>
- <button data-study="true" aria-pressed="${studyMode}">${t('Study','לימוד')}</button>
+ <button data-study="false" aria-pressed="${!compare&&!studyMode}">${t('Predict','חיזוי')}</button>
+ <button data-study="true" aria-pressed="${!compare&&studyMode}">${t('Study','לימוד')}</button>
+ ${id==='courts'?`<button data-study="readings" aria-pressed="${compare}">${t('Compare','השוואה')}</button>`:''}
  </div></div>
- <div class="experiment">
+ <div class="experiment${compare?' court-experiment':''}">
  <figure class="model-figure">
   <a class="incipit" dir="rtl" lang="he" href="${href(lastRead)}">${esc(copy.phrase)}</a>
   <div id="drawing" dir="ltr">${guidedDrawing(id,st.choices)}</div>
   <figcaption ${id==='courts'?'dir="ltr"':''}>${copy.caption}</figcaption>
   ${idleCue(copy.hint)}
  </figure>
- <section class="prediction">${prediction(id,c,index,past,copy)}</section>
+ <section class="prediction">${compare?courtPanel(st):prediction(id,c,index,past,copy)}</section>
  </div>
- <div class="axes ${c.axes.length>1?'paired':''}">${controls(id,c,index)}</div>
+ <div class="axes ${c.axes.length>1?'paired':''}">${controls(id,c,index,compare)}</div>
+ ${compare?courtSources():''}
  <div class="below"><div class="tabs">
  ${[['source',t('Source','מקור')],['study',t('English','אנגלית')],['lean','Lean 4']].map(([key,label])=>`<button data-side="${key}" aria-expanded="${side===key}">${label}</button>`).join('')}<a class="guided-lab" href="${href('lab/'+c.part+'/'+c.s+'/'+c.k+'/'+(ruleEngine.encode(ruleEngine.compile(c.page),st.facts)||'blank'))}">${t('Rule lab','מעבדת הכללים')}</a></div>
  <a class="another" href="${href(casePath(next))}">${t('Next experiment','הניסוי הבא')} · ${desc[next].name}</a></div>
  <section id="evidence" ${side?'':'hidden'}>${side?sourcePanel(id,c,st):''}</section>
  <div class="sr-only" role="status" id="status"></div></section>`
 }
-function playground(id,index){
+function playground(id,index,compare=false){
  const c=cases[id],d=desc[id]
  if(!attempts.has(id))attempts.set(id,new Map())
  const votes=attempts.get(id)
  positions.set(id,index)
  document.title=d.name+' · '+t('Shulchan Aruch Lab','מעבדת שולחן ערוך')
- app.innerHTML=playMarkup(id,index)
+ app.innerHTML=playMarkup(id,index,compare)
  const update=(j,focus)=>{
   if(j<0||j>=c.states.length)return
-  history.replaceState(null,'',href('play/'+id+'/'+j))
+  history.replaceState(null,'',href(guidedPath(id,j,compare)))
   render(false)
   if(focus)$(focus)?.focus({preventScroll:true})
   $('#status').textContent=$('figcaption').innerText+' · '+$('.prediction h1').textContent
@@ -162,8 +166,9 @@ function playground(id,index){
  $('#reset').onclick=()=>{votes.clear();side='';update(d.initial,'#reset')}
  app.querySelectorAll('[data-axis]').forEach(b=>b.onclick=e=>change(+b.dataset.axis,+b.dataset.val,!e.detail))
  app.querySelectorAll('[data-study]').forEach(b=>b.onclick=()=>{
-  studyMode=b.dataset.study==='true'
-  update(index,`[data-study="${studyMode}"]`)
+  compare=b.dataset.study==='readings'
+  if(!compare)studyMode=b.dataset.study==='true'
+  update(index,`[data-study="${b.dataset.study}"]`)
  })
  app.querySelectorAll('[data-vote]').forEach(b=>b.onclick=()=>{
   votes.set(index,+b.dataset.vote)

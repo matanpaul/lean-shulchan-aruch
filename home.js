@@ -4,7 +4,8 @@ const projectRepo='https://github.com/matanpaul/lean-shulchan-aruch'
 const companionSite='https://matanpaul.github.io/lean-israel-law/'
 const companionRepo='https://github.com/matanpaul/lean-israel-law'
 
-function homePage(start){
+const homeRoute=(n,compare)=>compare?'home/'+n+'/readings':n===9?'home':'home/'+n
+function homePage(start,compare=false){
  const c=cases.courts
  const source=readPath(c.part,c.s,c.k)
  const paths=[
@@ -33,14 +34,19 @@ function homePage(start){
     <button id="home-more" aria-label="${t('Move one person to the large courtyard','העברת אדם לחצר הגדולה')}">${icon('arrow',19)}</button>
    </div>
    <figcaption aria-live="polite" aria-atomic="true"></figcaption>
-   <a id="home-case" class="home-case"></a>
+   <div class="court-actions">
+    <button id="home-compare" aria-controls="home-readings"></button>
+    <a id="home-case" class="home-case"></a>
+   </div>
+   <div id="home-readings" hidden></div>
   </figure>
  </section>
  <section class="home-method">
   <div><h2>${t('Why Lean?','למה Lean?')}</h2>
    <p>${t('Lean is a programming language and proof assistant. To test a reading, we have to specify the facts it needs and the conclusion it gives. Lean can then check a proof or show us a case where a claim fails.','Lean היא שפת תכנות ומערכת לבדיקת הוכחות. כדי לבחון קריאה עלינו לפרט אילו עובדות נדרשות ומה נובע מהן. כך אפשר לבדוק הוכחה או להציג מקרה שבו הטענה אינה מתקיימת.')}</p>
-   <p>${t('In the courtyard passage, nine in the larger courtyard and one in the smaller count together. Five in each do not. The text mentions a majority. Does that cover six and four? The model of the explicit examples leaves that question open.','בסעיף החצרות, תשעה בגדולה ואחד בקטנה מצטרפים. חמישה בכל חצר אינם מצטרפים. הסעיף מזכיר רוב. האם הטעם חל גם על שישה וארבעה? המודל של הדוגמאות המפורשות משאיר את השאלה פתוחה.')}</p>
-   <a href="${href('play/courts/5')}">${t('Try 6 in the large courtyard and 4 in the small one','נסו שישה בחצר הגדולה וארבעה בחצר הקטנה')}${icon('arrow',17)}</a>
+   <p>${t('Does a majority in the larger courtyard suffice, or can only one person stand in the smaller one? Both readings fit all three examples in the passage. Move one person from an even split to the larger courtyard. With six on one side and four on the other, the readings part ways.','האם די ברוב בחצר הגדולה, או שרק אדם אחד יכול לעמוד בקטנה? שתי הקריאות מתאימות לשלוש הדוגמאות שבסעיף. התחילו בחמישה בכל חצר והעבירו אדם אחד לחצר הגדולה. כשיש שישה בגדולה וארבעה בקטנה, הקריאות חלוקות.')}</p>
+   <a href="${href('play/courts/5/readings')}">${t('Compare 6 in the large courtyard and 4 in the small one','השוו בין הקריאות כששישה בחצר הגדולה וארבעה בקטנה')}${icon('arrow',17)}</a>
+   ${courtCredit()}
   </div>
   <div><h2>${t('What we want to learn','מה אנחנו מבקשים לברר')}</h2>
    <p>${t('Which words support a rule? When do two readings yield different answers? What remains uncertain even when all the facts are known? Our goal is to make each of those questions easy to inspect and challenge.','על אילו מילים נשען כל כלל? מתי שתי קריאות מובילות לתוצאות שונות? מה נשאר בספק גם כשכל העובדות ידועות? המטרה היא לאפשר לכל קורא לבדוק את השאלות האלה ולהציע תיקונים.')}</p>
@@ -56,9 +62,8 @@ function homePage(start){
  function show(n,commit){
   const state=c.states[n-1]
   if(!state)return
-  const row=state.matches[0]
   if(commit){
-   route='home/'+n
+   route=homeRoute(n,compare)
    history.replaceState(null,'',href(route))
    chrome()
   }
@@ -68,7 +73,7 @@ function homePage(start){
    const next=+hit.dataset.n
    const anchor=hit.classList.contains('brass-mark')?hit:art.querySelector('.brass-mark[data-n="'+next+'"]')
    const change=next<n?t('Move to the small courtyard','מעבר לחצר הקטנה'):t('Move to the large courtyard','מעבר לחצר הגדולה')
-   return {key:String(next),anchor,html:transitionText(change,n+' / '+(10-n),next+' / '+(10-next),false),apply:()=>show(next,true)}
+   return {key:String(next),anchor,html:transitionText(change,n+' / '+(10-n),next+' / '+(10-next),false,compare?courtPreview(c.states[next-1]):''),apply:()=>show(next,true)}
   },item=>{
    for(const el of art.querySelectorAll('[data-n]'))el.classList.toggle('lit',el.dataset.n===item?.key)
   })
@@ -78,11 +83,21 @@ function homePage(start){
   $('#home-more').disabled=n===9
   $('#home-less').onclick=()=>show(n-1,true)
   $('#home-more').onclick=()=>show(n+1,true)
-  const outcome=row==null?t('No matching example','אין דוגמה מתאימה'):
-   t(english[c.page.rows[row].outcome],c.page.rows[row].outcome)
-  $('.home-demo figcaption').innerHTML=`<span class="sr-only">${n} / ${10-n}</span>${esc(outcome)}`
-  $('#home-case').href=href('play/courts/'+(n-1))
-  $('#home-case').innerHTML=t('Explore this arrangement','בדקו את החלוקה הזאת')+icon('arrow',16)
+  const toggle=$('#home-compare')
+  toggle.setAttribute('aria-expanded',String(compare))
+  toggle.innerHTML=icon('list',17)+(compare?t('Hide comparison','הסתרת ההשוואה'):t('Compare readings','השוואת קריאות'))
+  toggle.onclick=()=>{
+   compare=!compare
+   show(n,true)
+   if(compare)$('#home-readings').scrollIntoView({block:'nearest'})
+  }
+  const readings=$('#home-readings')
+  $('.home-method .court-credit').hidden=compare
+  readings.hidden=!compare
+  readings.innerHTML=compare?courtRows(state)+courtCredit():''
+  $('.home-demo figcaption').innerHTML=`<span class="sr-only"><bdi>${n} / ${10-n}</bdi> </span><span class="court-label">${t('Printed examples','הדוגמאות בסעיף')}</span>${courtPrinted(state)}${compare?'<span class="sr-only"> · '+courtPreview(state)+'</span>':''}`
+  $('#home-case').href=href(guidedPath('courts',n-1,compare))
+  $('#home-case').innerHTML=(compare?t('Explore the sources','למקורות ההשוואה'):t('Explore this split','בדקו את החלוקה'))+icon('arrow',16)
  }
  show(start,false)
 }

@@ -88,9 +88,10 @@ function render(scroll=true){
  if(scroll)window.scrollTo(0,0)
  if(view==='home'){
   const n=/^[1-9]$/.test(parts[1])?Number(parts[1]):9
-  route=n===9?'home':'home/'+n
+  const compare=parts[2]==='readings'
+  route=homeRoute(n,compare)
   chrome()
-  homePage(n)
+  homePage(n,compare)
  }else if(view==='studies'){
   route='study'
   chrome()
@@ -108,10 +109,11 @@ function render(scroll=true){
   if(active!==id)side=''
   active=id
   const index=Number.isInteger(+parts[2])&&cases[id].states[+parts[2]]?+parts[2]:desc[id].initial
-  route='play/'+id+'/'+index
+  const compare=id==='courts'&&parts[3]==='readings'
+  route=guidedPath(id,index,compare)
   lastRead=readPath(cases[id].part,cases[id].s,cases[id].k,cases[id].states[index].matches[0])
   chrome()
-  playground(id,index)
+  playground(id,index,compare)
  }else if(view==='comparisons'){
   route='compare'
   chrome()

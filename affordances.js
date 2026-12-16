@@ -118,7 +118,8 @@ function guidedTransition(id,c,index,axis,j,done=false){
  if(old===next)return ''
  const format=n=>id==='courts'?n+' / '+(10-n):typeof n==='number'?n:d.options[values.indexOf(n)]
  const title=id==='courts'?t('Large / small','גדולה / קטנה'):axis?d.second:d.label
- return transitionText(title,format(old),format(next),done)
+ const detail=id==='courts'&&$('.court-experiment')?courtPreview(c.states[j]):''
+ return transitionText(title,format(old),format(next),done,detail)
 }
 function confirmCue(message,selector){
  if(!message)return
