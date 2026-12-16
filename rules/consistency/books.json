@@ -10,5 +10,11 @@
     "source": "rules/yoreh",
     "module": "ShulchanAruch.Yoreh.Details",
     "volume": "ShulchanAruch.Yoreh.Detail.volume"
+  },
+  "cm": {
+    "mapping": "partial",
+    "source": "rules/cm",
+    "module": "ShulchanAruch.ChoshenMishpat.Details",
+    "volume": "ShulchanAruch.ChoshenMishpat.Detail.volume"
   }
 }
