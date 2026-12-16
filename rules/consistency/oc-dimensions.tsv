@@ -1,0 +1,292 @@
+siman	seif	row	anchor	result	answer	grounds	additional	rationale
+4	12	3	73a2c3df74a3ad1c	uncertain	uncertain	doubt	-	השאלה אם הועיל השכשוך להעברת רוח רעה נשארת פתוחה.
+4	13	1	7a1f6668196308f5	uncertain	uncertain	doubt	-	נסתפק אם צריך נטילה לנעור כל הלילה. נטילה בלי ברכה הובאה בשורה הבאה.
+4	13	2	1e9187784779a538	unblessed	unblessed	precaution	-	ההגהה מורה ליטול בלא ברכה אף שהצורך בנטילה לא הוכרע.
+4	14	1	dea13233c2ba66bd	uncertain	uncertain	doubt	-	הצורך בנטילה חוזרת בהאיר היום נשאר בספק.
+4	14	2	74043cc97a7776c7	unblessed	unblessed	precaution	-	ההגהה מורה על נטילה בלא ברכה כדרך לצאת מן הספק.
+4	15	1	28cb0fae670c9581	uncertain	uncertain	doubt	-	מסופק אם אחרי שנת יום צריך שלוש שפיכות.
+4	15	2	e832c6d7c91c06f4	unblessed	unblessed	precaution	-	מורים ליטול בלי ברכה בלי להכריע בשאלת מספר השפיכות.
+9	1	1	8af4189876142ab3	torah	required	torah	-	הפשתים וצמר הרחלים מחייבים ציצית מן התורה.
+9	1	2	1b8c7fd14865793d	rabbinic	required	rabbinic	-	בשאר מינים יש חיוב ציצית. המחלוקת היא על מקור החיוב.
+9	1	3	edf7d2817a8e2145	torah	required	torah	-	לדעה המובאת בהגהה כל המינים חייבים מן התורה.
+9	1	4	ab7c35719e2e9cd7	torah	required	torah	-	הכרעת ההגהה מאמצת את החיוב מן התורה לכל המינים.
+9	4	1	f46b0f44ec09ef34	uncertain	uncertain	doubt	-	שאלת הצירוף של חוטים מחומרים שונים לא הוכרעה.
+10	1	2	4ccf23513287f828	obligated	required	-	-	לשון חיוב באותה שאלת חובה.
+10	4	1	a6c47a69a1007408	obligated	required	-	-	לשון חיוב באותה שאלת חובה.
+10	7	2	05d5e45983397b80	obligated	required	-	-	לשון חיוב באותה שאלת חובה.
+10	7	3	a708d28356b98de0	required	required	precaution	-	בחצי פתוח וחצי סתום מטילים ציצית לחומרא.
+10	7	4	c7207482a38532a8	obligated	required	precaution	-	חיוב הבגד ממשיך את ההוראה להחמיר בשורה הקודמת.
+11	1	2	fdb49965289d8a6e	required	required	precaution	-	הדעה המחמירה דורשת לשמה אף בניפוץ.
+12	1	4	1da6083911e366dd	invalid	invalid	doubt	-	בשני ראשים בלי סימן חוששים ששניהם מאותו חוט כמבואר בנימוק הבא.
+12	1	11	9b348028b3f82e26	invalid	invalid	doubt	-	רבנו תם פוסל מספק שמא שלושה חוטים נפרדים נפגעו.
+12	1	14	91cf3d0e67f97f6e	invalid	invalid	doubt	-	גם בפסיקה בשני צדדים נותר חשש לשלושה חוטים והפסק הוא פסול.
+14	1	4	f1c82f1a306ef244	required	required	precaution	-	העשייה על ידי אנשים נדרשת לפי הדעה המחמירה.
+14	3	3	c09d0cf3b5605be5	required	required	rabbinic	-	חיוב הציצית לאחר שלושים יום מפורש כחיוב מדרבנן.
+15	5	4	2f53bef28422d415	uncertain	uncertain	doubt	-	אין הכרעת כשרות מפורשת כשנקרע ותוקן ואחר כך הטילו ציצית.
+15	6	1	9fe7919196bddfbf	required	required	precaution	-	ההוראה לחשוש לתפירה בתחום המסוים נאמרה בשיטת רש״י.
+17	2	10	fe54431d5b49b34f	required	required	doubt	-	הספק הוא טעם לחיוב ציצית. הברכה נידונה בנפרד.
+17	2	11	2910dc0ca55ca4ba	forbidden	forbidden	doubt	-	ההוראה להתעטף בלי ברכה מתלווה לחיוב מספק. מעמד הברכה נפרד מחיוב הציצית.
+17	3	1	2ca6638938fad00b	required	required	education	-	האב מצווה לקנות לצורך חינוך בנו היודע להתעטף.
+17	3	2	bdbc6cc16f0c25d7	required	required	education	-	ההגהה מפרטת את תנאי הידע של הקטן לחיוב האב בחינוכו.
+18	1	7	41e849f7218aa471	lenient	lenient	doubt	-	ספק ברכות להקל הוא כלל ההכרעה שמיושם בשורה הבאה.
+18	1	8	fce2f7a16f70cf47	day_only	day_only	doubt	-	מצמצמים את הברכה למקרה המקובל בשתי הדעות משום ספק ברכות.
+27	1	7	272ffbf78daa33f4	obligated	required	-	-	לשון חיוב באותה שאלת חובה.
+31	2	3	2e087e7953630b09	obligatory	required	-	-	לשון חיוב באותה שאלת חובה.
+32	18	5	a70fc3dc8d8ef194	forbidden	forbidden	precaution	-	מחמירים שלא להסתפק בתיקון חלקי של האות.
+33	1	6	ae0d342abc7af5e8	invalid	invalid	precaution	-	ההכרעה המחמירה מחילה פסול בשני המצבים החלוקים.
+37	3	1	fd38f3e7fb792fde	required	required	education	-	התנאים מפנים לחובת האב לקנות תפילין לחינוך בנו שבשורה השלישית.
+37	3	3	7000948bedfa3e7b	required	required	education	-	החיוב לקנות מוטל על האב לשם חינוך.
+37	3	4	0261249daa3408d2	required	required	education	-	הגיל המוצע מגביל את חובת החינוך הנזכרת קודם.
+38	1	3	5eea85b7bc992d0b	obligated	required	-	-	לשון חיוב באותה שאלת חובה.
+47	8	1	e1659e3a6dc1ac8e	uncertain	uncertain	doubt	-	נשאר ספק אם קריאת שמע מיד לאחריה מספקת.
+55	22	4	1055c0c0bc425380	yes	yes	custom	-	דין הכפייה בשלושה או ארבעה חסרים נשען על מנהג עיר קבוע ומפורסם.
+61	24	3	2a90ca903a50ec23	preferred	preferred	precaution	-	ההקפדה בניגון מתוארת כחומרת המדקדקים.
+72	1	2	e63c76a314098a62	obligated	required	-	-	לשון חיוב באותה שאלת חובה.
+72	5	2	4b90eddae9c88ad0	obligated	required	-	-	לשון חיוב באותה שאלת חובה.
+76	7	7	63d161f32c12c412	rabbinic	forbidden	rabbinic	-	האיסור לאחר נפילת מי הרגליים הוא מדרבנן. הדין בספק נפרד.
+76	7	8	8a16e1f465ca0292	exempt	exempt	doubt	-	גזירת חכמים אינה חלה בספק מי רגליים.
+79	5	3	40f6359640c3c4d5	required	required	precaution	-	יש דעה המחייבת לחשוש גם בסמוך לעיר.
+83	3	2	3756613de46c0ed8	uncertain	uncertain	doubt	-	הייעוד של הבית השני נותר בספק. תוצאות הקריאה מובאות בנפרד.
+83	3	3	ed25ead14b38cfd9	forbidden	forbidden	precaution	-	מחמת הספק בייעוד הבית נמנעים מקריאה לכתחילה. דין הקורא בדיעבד נפרד.
+90	15	3	be4911454c556d3b	required	required	precaution	-	הדעה המחמירה מחייבת להמתין גם ביום ובבית כנסת שבעיר.
+94	4	8	e9e198bae0e4c0a4	required	required	precaution	-	יש מחמירים לעמוד בברכת אבות.
+106	2	3	5f963749ecb203eb	required	required	education	-	מדובר בחובה לחנך קטנים לתפילה.
+124	8	11	732168cb1eafb6db	forbidden	forbidden	precaution	-	הדעה המחמירה אוסרת עניית אמן בלי ידיעת הברכה גם למי שאינו מחויב בה.
+128	1	6	240f9d0ef55afa7c	uncertain	uncertain	doubt	-	אפשרות ההיתר בעלייה עם כהנים אחרים נשארת בצריך עיון.
+128	5	3	aefd4d722607ffaa	forbidden	forbidden	precaution	-	הובאה חומרה מיוחדת בשל עור.
+128	34	2	2c3e52c06514d136	permitted	permitted	education	-	ההיתר לקטן לשאת כפיו עם כהנים גדולים הוא כדי ללמוד ולהתחנך.
+146	4	2	312187446ca9ea9e	required	required	precaution	-	העמידה מובאת כחומרה לצד הדעה שאינה מחייבת לעמוד.
+149	1	14	be2f90c9117d92af	required	required	education	-	נשיקת התורה בידי התינוקות מוסברת בחינוך ובזירוז במצוות.
+151	12	3	d00daa200ed648c9	uncertain	uncertain	doubt	-	הספק בשאר השימושים נשאר ללא הכרעה.
+159	15	1	f7654affb86cc7cf	uncertain	uncertain	doubt	-	בסעיף נשאלת שאלת טבילת הידיים במי גשמים זוחלים. לא נפסקה תוצאה.
+159	15	3	c6345c5da77d7681	uncertain	uncertain	doubt	-	אף בארבעים סאה נותר הספק בטבילת הידיים.
+160	11	3	e46de66dca2090d4	required	required	precaution	-	לדעה זו יש ליטול במים אחרים כדי לצאת מהספק אף שהוכרע דין הטהרה.
+167	19	2	021d2008626d2de7	permitted	permitted	education	-	ההיתר לברך לקטנים בלי לאכול עמהם נועד לחינוך במצוות.
+174	4	6	413f276c042d1e8f	required	required	precaution	-	הכוונה שלא לפטור את היין שבסעודה מונעת את הספק שבמחלוקת הקודמת.
+174	7	12	370baa7637bcc1a0	required	required	precaution	-	דעה מחמירה מוסיפה ברכה על כל שתייה.
+174	7	14	17ea1bc92d0ee41c	required	required	precaution	-	למבקש להסתלק מן הספק מוצע לשבת במקום הסעודה קודם נטילה.
+174	7	15	1ec2af8edac53e3f	required	required	precaution	-	הברכה בכוונה לשתות בסעודה ממשיכה את ההצעה להסתלק מן הספק.
+184	4	1	76cba47eabfdf5da	required	required	doubt+torah	-	החיוב לברך מספק מנומק במקור מצוות ברכת המזון מן התורה.
+185	5	1	cf6d62dd91978cc1	uncertain	uncertain	doubt	-	דין החזרה כשבירך מול צואה או בשכרות נשאר בספק.
+185	5	3	4af9d61293f6b202	uncertain	uncertain	doubt	-	התוספות והרא״ש הסתפקו בשאלת החזרה על הברכה.
+186	1	2	37b24f77c381c08a	uncertain	uncertain	doubt	-	עצם חיוב הנשים נזכר בשורה הראשונה. הספק במקור החיוב ובהוצאת אחרים.
+186	1	3	f525356fd0e7f322	uncertain	uncertain	doubt	-	חיוב מדרבנן הוא צד שני בספק. לא הוכרעה דרגת החיוב.
+186	2	1	9717b1d1daa65e55	rabbinic	required	rabbinic	-	הקטן חייב בברכת המזון מדרבנן לשם חינוך.
+188	7	7	d82bfc5f744f1e76	uncertain	uncertain	doubt	-	אמירת ההזכרה בתוך הרחמן מובאת כאפשרות מסויגת.
+188	7	9	1dc4c86882e4d937	uncertain	uncertain	doubt	-	ההגהה מעלה אפשרות להבחין בין המקרים בלי לקבוע דין עצמאי.
+190	3	1	2c3e9c66f27408a4	uncertain	uncertain	doubt	-	שיעור השתייה המחייב בברכה אחרונה נותר מסופק. ההמלצה נפרדת.
+190	3	2	49d3f79c97e34e8e	preferred	preferred	precaution	-	ההנחיה לשתות מחוץ לטווח המסופק נועדה להימנע מספק בברכה אחרונה.
+190	3	7	ba861cd8a7ab79fe	required	required	precaution	-	שתיית רביעית שלמה יוצאת מהספק במקרה שכבר נדרש מלוא לוגמיו.
+197	4	4	c550c1673134f0d9	exempt	exempt	torah	-	הפטור הוא מחיוב ברכה מן התורה בלבד.
+202	11	3	5a1a1ad408e09bcc	uncertain	uncertain	doubt	-	נשאר ספק בבחירת נוסח הברכה האחרונה.
+208	4	9	ff2046126967b470	uncertain	uncertain	doubt	-	התוספות מסתפקים בנוסח מעין שלוש לאחר האכילה.
+208	18	1	11e57705b81ba338	forbidden	forbidden	doubt	-	ההוראה שוללת הוספה מחמת הספק לברכת מעין שלוש.
+209	3	2	ed5461420989c16a	required	required	torah	-	חיוב החזרה על ברכת המזון מנומק במפורש בחיוב מן התורה.
+210	1	3	b028380a28b573f3	uncertain	uncertain	doubt	-	שאלת בריה שלמה בפחות מכזית נשארת בספק.
+210	1	5	dfe1a61bd42029dc	uncertain	uncertain	doubt	-	האפשרות לברך על בריה קטנה היא תוכן הספק שבשורה השלישית.
+210	1	6	8cb7284a80a2b9ab	preferred	preferred	precaution	-	הזהירות בבריה פחותה מכזית נועדה להימנע מהספק.
+210	1	9	56f8894151d7a6ab	uncertain	uncertain	doubt	-	נשאר ספק בשיעור ברכה אחרונה של יין.
+210	1	10	4ee02ebdcf13b2fe	preferred	preferred	precaution	-	מומלץ להימנע מכמות ביניים כדי לצאת מספק חיוב הברכה.
+210	2	5	d69521d3865dfa38	exempt	exempt	doubt	-	ההגהה מכריעה להקל בספק ברכת הטועם.
+215	3	3	41b50078730f8336	required	required	education	-	עונים אמן אחר ברכת קטנים הפוטרים את עצמם מפני שהם בני חינוך.
+216	6	7	24edf7ce93becad7	preferred	preferred	precaution	-	מחמת ספק הנוסח ממליצים להימנע מהרחה.
+235	1	2	525cdc937b811700	required	required	precaution	-	ביום מעונן ממתינים עד שיסתלק הספק בזמן.
+242	1	6	bdb8d9912162e548	required	required	rabbinic	-	כיבוס ביום חמישי מובא כתקנת עזרא.
+244	1	9	c71bb25e47bb7088	required	required	precaution	-	החשש לחשד אורחים ובני בית נותר גם כשהישראל דר בין נכרים.
+263	1	6	2c3d3b23c421ec03	practiced	permitted	custom	-	המנהג מוסב על הרשות להוסיף נרות.
+263	8	2	d75a6aa81bdba7cf	uncertain	uncertain	doubt	-	ההסתייגות אינה הכרעה. דין ברכה אחת נאמר בהמשך.
+263	8	3	e9901cf7f6eb1b10	preferred	preferred	precaution	-	נכון להיזהר בספק ברכות. ההוראה המעשית מפורטת בנפרד.
+265	4	10	59010f09bd237153	practiced	permitted	custom	-	המנהג מתייחס לדעה המתירה בשורה 8 בכוונה לכיבוי בעששית.
+268	8	4	aed77e0f21c748fa	practiced	permitted	custom	-	המנהג מאמץ את הרשות לומר עם שליח הציבור בלי פתיחה וחתימה.
+271	6	8	8277fa232d06db05	uncertain	uncertain	doubt	-	המחלוקת היא אם לטעום לפני הקידוש.
+271	6	9	a09cf783ebc429d6	uncertain	uncertain	doubt	-	חיוב אכילה אחרי הקידוש שנוי במחלוקת. ההוראה בשורה 14 היא בשיטה אחרת.
+272	4	4	0872c3b84ee0128a	practiced	permitted	custom	-	המנהג לקדש ביין לבן אף שלדעת הרמב״ן הקידוש פסול.
+272	8	4	77ca361d2d1ac41b	practiced	permitted	custom	-	המנהג מתיר קידוש במבושל או ביין שיש בו דבש גם כשהיין האחר פחות טוב.
+276	2	8	c4220f1bcdc3ff80	practiced	permitted	custom	-	מנהג מקל על סמך שיטת ההיתר לצורך סעודה.
+282	3	2	6702611da2ae4571	forbidden	forbidden	rabbinic	-	אמירת חכמים שלא תקרא בציבור נבדלת מן השאלה אם עולה למניין.
+282	4	8	ad18be2ef264a17c	practiced	permitted	custom	-	המנהג מאמץ את רשות הקריאה לקטן בשורה הקודמת למרות החולקים.
+291	4	5	18cf1276cc404467	practiced	permitted	custom	-	הקלה לבצוע על כיכר אחת שלמה ללא שלילת ההידור בשתיים.
+293	2	3	589e1293597af271	required	required	precaution	-	ביום מעונן ממתינים עד שיצא הספק.
+299	10	10	5466fe958a879460	practiced	permitted	custom	-	נזכרת הקלה בהדלקה עם אמירת ברכו.
+301	33	6	53f667f062fe14f9	required	required	precaution	-	יש להחמיר כשאין צורך ואפשר להניח בבית.
+303	18	21	8afb7af3a9905ea5	uncertain	uncertain	doubt	-	היתר טבעת חותם לאישה הועלה כהשערה בלבד.
+308	30	2	83e5dcaa049aff9b	required	required	precaution	-	האדם החשוב נדרש להחמיר על עצמו ולטלטל רק בשינוי.
+308	50	3	0196969c91f20d2b	uncertain	uncertain	doubt	-	ספק ברמב״ם על טלטול. היתר הרשב״א נפרד.
+308	51	1	bd513e9d841bdae4	uncertain	uncertain	doubt	-	ספק בטלטול כלי השעות. המנהג לאסור בשורה הבאה נפרד.
+316	3	5	29ce9fb14ec004ea	forbidden	forbidden	precaution	-	ההימנעות מסגירת כלי שיש בו זבובים מנוסחת כחובת זהירות.
+317	1	16	0534a04c40054b31	forbidden	forbidden	precaution	-	הדעה המחמירה דורשת זהירות בהתרת שני קשרים זה על זה.
+319	1	2	8ed34216abbed7d4	exempt_prohibited	forbidden	rabbinic	liability_exempt	פטור אבל אסור. הפטור מהחיוב אינו מתיר לברור בקנון או בתמחוי.
+321	16	15	130e9c957d76b42d	practiced	permitted	custom	-	המנהג מתיר במפורש באמצעות שינוי.
+325	9	3	0713bde37861cb83	permitted	permitted	doubt	-	אין לחוש מספק בתנאים אלה. אין קביעה ודאית בדבר מוצא הפירות.
+325	9	4	b0fedd92f5a9d0dc	permitted	permitted	doubt	-	תולין להקל הוא טעם להיתר אכילה גם למי שהובא בשבילו.
+325	10	9	4963198f3f884af2	practiced	permitted	custom	-	נהגו היתר באמירה האמורה גם לכתחילה.
+325	16	1	28fa685b2b005e8e	required	required	precaution	-	חוששים להבאה מחוץ לתחום בלי לקבוע שזו התרחשה.
+328	31	2	fd780374a751661e	forbidden	forbidden	rabbinic	liability_exempt	מסיר בכלי פטור אבל אסור. הפטור אינו היתר.
+328	31	3	3b92018aace1b0c5	forbidden	forbidden	rabbinic	liability_exempt	כשלא פרשו רובן ביד נאמר פטור אבל אסור.
+338	2	5	b3e77c38b894a15c	practiced	permitted	custom	-	הוזכר מנהג מקל בזמן הזה.
+339	3	12	cad962b84e89ca6a	uncertain	uncertain	doubt	-	הספק הוא בטעם המנהג המקל.
+339	4	8	becbd62c36d64a0e	uncertain	uncertain	doubt	-	הרחבת ההיתר לחופה הוצעה כאפשרות. הסתמכות בשעת הדחק נידונה בנפרד.
+341	3	1	4aec16a4454705c7	practiced	practiced	custom	-	המנהג הוא פעולה של התרת חרם ולא אמירה כללית בדבר היתר.
+343	1	6	c7f9b20eb386cdbd	exempt	exempt	education	-	לפי השיטה הראשונה פטור בית הדין מוגבל לקטן שטרם הגיע לחינוך.
+343	1	7	f4ae53d5a5126881	required	required	education	-	לפי אותה שיטה ההגעה לחינוך מחייבת את בית הדין להפריש.
+343	1	8	9c449c92d0954f96	exempt	exempt	education	-	השיטה השנייה מייחסת חינוך לאב בלבד ופוטרת את בית הדין.
+345	10	3	6118de2ff0d39140	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	10	7	b888d0b813e7d233	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	11	3	fe5d7ed3f1a69548	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	12	2	4dbcd713ff94ac0c	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	18	3	53f96ad8d9c78601	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	18	6	509bedce92631368	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	19	1	9e867eea75f0369c	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	19	2	3e9d0a181d9a3307	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	19	3	903374dd07aae571	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	19	4	b4480a057f0e6a74	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+345	19	6	9c4d5dcd137b6723	exempt	exempt_domain	-	-	מקום פטור הוא סיווג רשות. אין כאן קביעה על פטור אישי או היתר הוצאה.
+346	1	1	0d8b3754fe409d3c	torah	liable	torah	-	הוצאה והכנסה בין הרשויות נידונות בחיוב מן התורה.
+346	1	2	64c6cb5c963ca4d3	forbidden	forbidden	rabbinic	-	חכמים אסרו את ההעברה בכרמלית גם כשאין כאן חיוב תורה.
+346	1	4	41f7323c4806f37d	torah	liable	torah	-	המעביר בין הרשויות דרך מקום פטור חייב באותו דין תורה שבראש הסעיף.
+346	2	1	68b4c1fbfc64f004	torah	liable	torah	-	דין העברת ארבע אמות ברשות הרבים הוא חיוב מן התורה.
+346	2	2	53a1953dd79fd6a5	forbidden	forbidden	rabbinic	-	איסור העברת ארבע אמות בכרמלית הוא מדברי חכמים.
+347	1	1	49f6186f782a2f64	torah	liable	torah	-	חיוב מן התורה כשאדם אחד עקר והניח.
+347	1	2	158fd459bfbbb50f	exempt	exempt	torah	-	הפטור נוגע לחיוב התורה בפעולה מפוצלת. בשורה 3 נשמר האיסור.
+347	1	3	15c6871b9e4b594a	forbidden	forbidden	rabbinic	-	פעולה מפוצלת אסורה מדרבנן לצד הפטור מחיוב התורה.
+347	1	11	d8e66af6e535f8db	exempt	exempt	torah+rabbinic	forbidden	העומד בחוץ פטור מחיוב התורה אך השתתפותו אסורה.
+349	2	2	531ded00fd605d95	forbidden	forbidden	rabbinic	liability_exempt	לפי שיטה זו בטווח הביניים פטור אבל אסור.
+386	1	1	c3ba32a7ec0dd525	forbidden	forbidden	rabbinic	-	חכמים אסרו את הטלטול מן החצרות למבוי בתנאי הסעיף.
+404	1	3	9a8353efd9555888	uncertain	uncertain	doubt	-	ספק תחומין למעלה מעשרה. ההנהגה בדרבנן מפורשת בשורה 4.
+404	1	4	8cf3baba02182bdf	permitted	permitted	doubt	-	ספיקו להקל הוא כלל ההנהגה בדרבנן. השאלה העקרונית נשארת בספק.
+404	1	5	31036f1ac8b1d528	required	required	precaution	-	ההוראה להחמיר תלויה בדעה שתחום י״ב מיל מן התורה.
+404	1	10	775cab009c9d6f77	permitted	permitted	doubt	-	בספק הגובה נוהגים לקולא בלי לקבוע את גובה הספינה בפועל.
+418	4	5	553b714478308a9f	invalid	invalid	torah+doubt	-	הייחוס המסויג לשיטת הרמב״ם בעניין ראש חודש הוא ההנמקה לאי תחולת השבועה בקריאה זו.
+443	1	3	d0049e05eabd7261	forbidden	forbidden	rabbinic	-	ההקדמה בשתי שעות היא איסור אכילה מדברי חכמים.
+447	5	2	7130c993fc5bc724	required	required	precaution	-	ההוראה בדגים השרויים היא להחמיר ולהיזהר מהם.
+447	5	18	95d662c39cdf4d6e	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+447	5	21	a1d874ca99bdf68b	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+447	7	5	0371c80e0bcb24ce	required	required	precaution	-	בחיתוך בסכין חמץ בתוך הפסח נדרשת חומרה. לתערובת דין נפרד.
+447	7	8	5addda89d3fbe21a	permitted	permitted	doubt	-	ההיתר בתערובת מפורש בלשון שאין לאסור מספק.
+450	7	5	3ec60aa8440d48c6	practiced	permitted	custom	-	הסכמה במנהג לשאר צורכי הנאה שהותרו בשורה הקודמת.
+451	6	3	7f79a4c96f8f2813	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+451	6	7	b2f0abbb5cf45a6d	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+451	11	7	183a75e8c09e8898	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+451	16	6	62c05f278cb9ff43	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+451	18	9	f7398bc0d95d021a	practiced	permitted	custom	-	היתר מפורש לשימוש בשקים ישנים באמצעות כיבוס.
+451	25	5	a8d5c5af3fefd1c4	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+455	1	21	c68d68c59341f6ae	required	preferred	preference	-	טוב יותר לשאוב מן הבארות הוא דירוג של חלופות.
+459	2	5	801b27ab60744a44	required	required	precaution	-	החמרה לגבי מהירות עשיית המצות.
+463	2	3	f4600428d897f140	practiced	forbidden	custom	-	ההחמרה הנהוגה במי פירות מביאה כאן ללשון איסור מפורשת.
+466	2	4	83828e5c239a918c	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+467	9	4	f72e69f50241d9db	practiced	forbidden	custom	-	ההוראה במנהג מנוסחת כאיסור הכל במשהו.
+467	11	6	ce8928a32fadb5af	practiced	forbidden	custom	-	מנהג מפורש לאסור את המצה שבה נמצאה החיטה.
+467	11	7	8b70c3093ae9b6d9	practiced	permitted	custom	-	מנהג מפורש להתיר את שאר המצות.
+467	14	3	30c5abfedcd08385	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+468	1	5	f10752ed9e9b2d3d	practiced	permitted	custom	-	המנהג מאמץ את ההיתר לעשות את המלאכה באמצעות נכרי.
+471	2	10	4fd8dafda30ff813	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+471	2	13	18d9e4cbd81db90f	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+472	15	1	c8e54ff165284395	required	required	education	-	נתינת כוס לכל ילד נאמרה במפורש במי שהגיע לחינוך.
+495	2	1	43d8db2d39fe2ddd	forbidden	forbidden	rabbinic	-	האיסור במלאכות המנויות מיוחס לחכמים גם במלאכת אוכל נפש.
+502	1	5	2736561e0d629751	practiced	permitted	custom	-	לשון היתר מפורשת במנהג להפוך את המפוח הביתי.
+509	2	5	99a44577ca78976f	forbidden	forbidden	precaution	-	האיסור להורות לרבים נאמר כדי למנוע שימוש במשחזת.
+509	2	8	09cf041d841fa3e1	forbidden	forbidden	precaution	-	החשש שיבוא להשחיז במשחזת מנמק את האיסור.
+509	3	4	832038b97c1b0cb0	forbidden	forbidden	precaution	-	ויזהר שלא יחתוך היא אזהרה מעשית מפני חיתוך החוט.
+512	1	2	b1305ad25cc4be3b	forbidden	forbidden	precaution	-	האיסור להזמין נועד למנוע הוספה בשבילו.
+513	6	20	c75f321d36a47765	forbidden	forbidden	doubt+precaution	-	החשש שהביצה נולדה בשבת מנמק את דחיית העדות. הספק אינו דחיית דין הנאמנות עצמו.
+513	6	22	52fdc4e2577058d6	permitted	permitted	rabbinic	-	ביום השני מקבלים את הדברים מפני שמדובר באיסור דרבנן.
+514	6	1	614df2c769434d30	forbidden	forbidden	precaution	-	החשש שישתמש באילן מנמק את איסור נתינת הנר.
+515	4	4	b8409735d471b728	forbidden	forbidden	precaution	-	הכרעת ההחמרה בשבת שלאחר ראש השנה נשמרת בנפרד מדעת המתירים.
+517	1	5	04d72b7c0bdf529b	forbidden	forbidden	doubt+precaution	-	הטעם לאיסור הלקיחה הוא שמא נולדו הביצים היום.
+519	1	6	84a08a39883926e1	forbidden	forbidden	precaution+rabbinic	-	איסור ההחזרה מנומק בגזירה שמא יתקע.
+526	1	6	0adc2207bb3d1f0a	forbidden	forbidden	precaution	-	ההימנעות מסדינים מנומקת בחשש סחיטה.
+529	4	5	6feecd73b0ab9041	forbidden	forbidden	precaution	-	ההגבלה בשתיית יין נועדה למנוע עבירה.
+548	3	1	fbad02d5d6c45773	required	required	torah	-	הסעיף מנמק את החיוב באבלות יום ראשון של תורה מול יום טוב שני מדבריהם. הדעה החולקת נשמרת.
+551	3	17	f4ed6bb32fa6459d	uncertain	uncertain	doubt	-	אפשר שגם מעיקר הדין אסור. הספק הוא בבסיס האיסור מעבר למנהג שבשורות הקודמות.
+551	3	20	15a57c2dd702c6c6	uncertain	uncertain	doubt	-	האפשרות לדמות את הכיבוס לארץ ישראל מוצעת כטעם מסופק.
+551	4	3	760a483260efb74f	forbidden	forbidden	custom	-	מובא בשם דעה אחת שנהגו לאסור בשבוע שלפני הצום.
+551	7	2	fb13da3319d1e1ee	forbidden	forbidden	precaution	-	ההקדמה לראש חודש מנוסחת כהחמרה לעומת הדין בשבוע עצמו.
+551	18	1	85dd9b486ba40820	required	required	precaution	-	צריך להיזהר מהליכה ביחידות בזמנים המפורטים.
+552	3	2	f8d5a0f477fc4bb8	forbidden	forbidden	precaution	-	יש להחמיר ולהיזהר גם בשני מינים בקדרה אחת בכפוף לחריג שבהמשך.
+552	6	2	5c7f3640c33864c2	required	required	precaution	-	לשון יש מחמירים מציגה דרישה של שיטה מחמירה. אין להחילה על שאר השיטות.
+552	8	1	93ae77830b3780fb	forbidden	forbidden	precaution	-	ההימנעות מאכילת שלושה יחד נועדה למנוע חובת זימון.
+554	10	2	f7b5f07225d261db	required	required	precaution	-	יש להיזהר בגבול הנטילה אף כשהנטילה עצמה מותרת.
+554	21	1	367ad465423e78b8	forbidden	forbidden	precaution	-	הדעה אוסרת טיול בשוק מחשש לשחוק וקלות ראש.
+554	22	1	1ed1d0dcbd5862e5	permitted	permitted	custom	-	ההיתר לעשיית מלאכה נמסר במקום שנהגו לעשותה.
+554	22	2	1999f9bd8098e872	forbidden	forbidden	custom	-	ההימנעות ממלאכה תלויה במנהג המקום.
+554	22	6	e1a0d03e8333dc4b	forbidden	forbidden	custom	-	איסור מסחר לשם רווח כפוף למנהג המקום לגבי מלאכה.
+554	22	7	636ca2bb93e46fd7	permitted	permitted	custom	-	ההיתר כפוף למנהג המקומי ולעקרון המיעוט במסחר שבהמשך.
+560	1	1	dde22c8912fd1144	forbidden	forbidden	rabbinic	-	איסור הבנייה המעוטרת מיוחס לתקנת חכמים לאחר החורבן.
+562	8	1	d91d8ac1f8a4edf8	uncertain	uncertain	doubt	-	השאלה אם די בקבלה אחת נותרה בספק ואין בה הוראה נפרדת לכל צום.
+562	8	3	536f18872a2e798f	uncertain	uncertain	doubt	-	מובאות שתי אפשרויות בלי להכריע ביניהן.
+562	8	4	721682dc8b1d5ca2	practiced	valid	custom	-	ההגהה מתארת מנהג ומוסיפה במפורש שקבלה אחת מספיקה.
+565	3	1	f991d1552a2998f8	mincha	mincha	precaution	-	הטעם לצמצום אמירת עננו למנחה הוא חשש שייאלץ לאכול.
+566	4	4	e39e7f8068b9a0df	outside	outside	custom+preference	-	המיקום מחוץ לתפילה מקבל אישור כמנהג נכון.
+568	7	3	14d529caad989dbf	second	second	custom	-	המועד באדר השני נקבע בענף זה בלשון מנהג.
+568	7	5	682383cd119adad5	both	both	precaution	-	צום בשני החודשים נמסר כשיטת המחמירים.
+570	3	13	27f1bf1c6793d223	biblical	biblical	torah	-	השיטה עוסקת במעמד הימים. אין מסיקים מכאן הוראה לצום.
+581	2	3	bcc939fddd7675f4	required	preferred	preference	-	וכן נכון לעשות ממליץ על מנהג המדקדקים ואינו מוסיף חיוב כללי.
+590	2	1	8c8d57d2cc50922f	uncertain	uncertain	doubt	-	הספק נסוב על זיהוי התרועה. הוראות התקיעה באות בנפרד.
+590	2	2	313e9bc3d16f1f0e	uncertain	uncertain	doubt	-	היללה היא אחת החלופות לזיהוי התרועה.
+590	2	3	bdef7df0a792cfc2	uncertain	uncertain	doubt	-	השברים הם חלופה שנייה לפירוש התרועה.
+590	2	4	60ad2b84c45852a4	uncertain	uncertain	doubt	-	צירוף שני הקולות הוא חלופה שלישית.
+590	2	5	9be8d1606c5a35bc	required	required	doubt	-	כדי לצאת ידי ספק מחייבים שלוש סדרות תשר״ת.
+590	2	6	c45e77949317a6f4	required	required	doubt	-	הצורך לצאת ידי ספק חל גם על שלוש סדרות תש״ת באותה רשימה.
+590	2	7	17eb8ddc65863fd6	required	required	doubt	-	שלוש סדרות תר״ת משלימות את רשימת מעשי החיוב מחמת הספק.
+590	3	5	184397e67a1a7f25	required	required	precaution	-	האזהרה מקפידה על אורך השבר לפי הדעה הראשונה בלבד.
+603	1	1	77aa79500571a612	required	required	precaution	-	נדרשת זהירות בפת בעשרת ימי תשובה גם ממי שאינו נזהר בשאר השנה.
+604	2	7	4e8b7cca814fe8ff	uncertain	uncertain	doubt	-	נמסרה מחלוקת על אמירת אבינו מלכנו. בירור המנהג מופיע בנפרד.
+608	4	3	40bf1837518a459b	forbidden	forbidden	precaution	-	הימנעות ממאכלים מחממים מנומקת בחשש לקרי.
+610	1	1	1f4d8be573afcba3	required	required	custom	-	ההדלקה כפופה למנהג המקום להדליק.
+610	1	2	fcb80b613f5cccfe	exempt	exempt	custom	-	אי ההדלקה כפופה למנהג המקום ואינה פוטרת מהדין הנפרד בחדר.
+610	1	3	7179e383a3e87717	required	required	precaution	-	כשיש נר בבית נדרשת גם הדלקה בחדר מפני החשש הנזכר בסעיף.
+613	2	3	2a9935d0d21851c4	required	required	precaution	-	האזהרה מגבילה את הנטילה לעד סוף קשרי האצבעות.
+613	9	6	5706d5165b273728	forbidden	forbidden	precaution	-	ההימנעות מהשריית המפה מראש מנומקת בחשש סחיטה.
+616	2	1	3f17a35da9067016	required	required	education	-	השעות הן חינוך לקטן בריא לפי הגילים המנויים.
+616	2	2	08c4752423a7e466	third	third	education	-	שעת האכילה בדוגמה נקבעת במסגרת חינוך לשעות.
+616	2	3	3d7a1198382bcc0b	fourth	fourth	education	-	השעה הרביעית היא דוגמה נוספת לחינוך לשעות.
+616	2	4	083211f558a7761c	required	required	education	-	ההוספה לפי כוחו היא חלק מן החינוך לשעות.
+616	2	5	61a8a04efb733a4f	required	required	education	-	ההגהה מחילה את החינוך לשעות על קטנה בריאה.
+616	2	6	f495f954ee34d6e1	required	required	rabbinic+education	-	חובת ההשלמה נאמרה מדברי סופרים לשם חינוך במצוות.
+616	2	8	d7444b9e12c15916	exempt	exempt	rabbinic	-	הדעה החולקת שוללת את חיוב ההשלמה מדרבנן. אין בכך ביטול חינוך לשעות.
+616	2	9	9d151e97d937abf2	exempt	exempt	rabbinic	-	ההכרעה מסתמכת במקרה המסוים על הדעה הפוטרת מהשלמה מדרבנן.
+616	2	10	28db9825f804b3d3	required	required	education	-	ההגהה מחילה את החינוך גם על רחיצה וסיכה.
+616	2	11	f52d28f85f049d3b	required	required	torah	-	ההשלמה בגיל ובסימנים האמורים מיוחסת לתורה.
+616	2	13	f497aec8416bb150	required	required	rabbinic	-	בהעדר הסימנים הדין המפורש הוא השלמה מדברי סופרים.
+616	2	14	91ff3fa7abec001c	required	required	doubt+precaution	-	החשש שמא נשרו הסימנים משאיר את חיוב ההשלמה בהגהה.
+616	2	16	e6aa817a7174af52	forbidden	forbidden	precaution	-	מניעת העינוי מתחת לגיל הנקוב מוסברת בטעם של סכנה.
+624	5	17	ea395dfc9ea66f56	required	practiced	custom+precaution	-	מסופר שיש מחמירים לנהוג יומיים. ההמשך מזהיר מפני החומרה, ואין כאן חיוב כללי.
+624	5	19	0b3cd26a9aa1eaec	forbidden	forbidden	precaution	-	ההגהה שוללת את החומרה הנוספת מחשש סכנה.
+627	4	4	8913f54abfbc379a	required	required	precaution	-	האזהרה בדבר מרחק התלייה היא הוראת זהירות בנוי הסוכה.
+629	7	1	287e2e822a2f3ff8	uncertain	uncertain	doubt	-	השאלה בדבר סמיכה על הסולם נותרה מסופקת ללא הוראת היתר או איסור.
+629	14	1	09bcd07cedcf279b	forbidden	forbidden	precaution	-	האיסור לכתחילה מנומק בחשש שאדם יצא מן הסוכה בשל הריח או הנשירה.
+629	17	1	a1fa4a533be2a567	valid	valid	rabbinic	-	ההכשר לאחר התרת החבילה מנומק בכך שהאיסור במקרה הראשון משום גזירה.
+629	17	5	5f8ea8eb11d18ea8	invalid	invalid	torah	-	התרת הקשר לבדה אינה מתקנת את המקרה השני משום שהפסול בו מן התורה.
+632	4	1	2a6736a19772ef02	uncertain	uncertain	doubt	-	השאלה אם שיעורי הסכך הפסול מצטרפים נותרה בספק.
+634	4	1	5286c773d18c2cdb	unfulfilled	unfulfilled	precaution+rabbinic	-	אי היציאה כששולחנו בבית היא מגזירה שמא יימשך אחר שולחנו.
+640	1	2	436749095c9b1c34	uncertain	required	doubt	-	המילים חייבים מספק מורות על חיוב בסוכה. הספק הוא טעם החיוב.
+640	1	3	84c5b0766359614f	required	required	freeSide	-	החיוב מצד החירות נבדק לצד החיוב מספק, גם כששתי העילות חלות.
+640	2	1	c909c3174138acdf	required	required	rabbinic+education	-	החיוב מדברי סופרים משום חינוך. הוא נידון בנפרד מן הפטור שבסעיף א.
+649	1	11	96389c967052984b	forbidden	forbidden	precaution	-	יש להיזהר שהישראל לא יקצץ בעצמו לצורך הלולב.
+651	1	12	1e50121596f7dda6	required	required	precaution	-	ההקפדה על החוט שסביב ההדס נמסרה בלשון זהירות.
+653	1	3	ef6a1d6010a6f706	uncertain	uncertain	doubt	-	מחלוקת הברכה על האתרוג עומדת בפני עצמה. הוראת ההימנעות מהרחה באה בהמשך.
+653	1	4	7c13776d3cbdab05	preferred	preferred	preference+precaution	-	ההמלצה להימנע מהרחה נובעת ממחלוקת הברכה. ההיתר מן הדין בשורה השנייה נשמר.
+657	1	1	9649125bd8357412	required	required	education	-	חובת האב לקנות לולב לקטן היודע לנענע נומקה בחינוך.
+658	1	1	572cf821f27d35b9	first	first	torah	-	מחוץ למקדש השיעור מן התורה הוא היום הראשון בלבד.
+658	1	2	be0aa7bf5fe01e08	seven	seven	rabbinic	-	שבעת הימים בכל מקום מתוארים כתקנת חכמים.
+661	1	5	3f3257060d648c5f	required	preferred	preference	-	הסדר הקודם הומלץ בלשון וכן ראוי לנהוג.
+664	10	1	45621bcbeaf554b5	forbidden	forbidden	precaution	-	ההקפדה על זהות הקוצץ נמסרה בשם דעה אחת בלשון זהירות.
+664	11	2	f3104c5b15deac26	required	required	precaution	-	השורה המחמירה עוסקת בציווי מפורש ובפרהסיה לפי התנאים שפורטו.
+667	1	2	a211b3561b5cdc03	forbidden	forbidden	doubt	-	האיסור ביום התשיעי בחוץ לארץ נובע מספק שמיני.
+668	1	5	d0727625a5fe624b	required	required	doubt	-	האכילה בסוכה נדרשת בחוץ לארץ משום ספק שביעי. דין הברכה נפרד.
+671	1	1	d8d9562ee6ed0923	required	required	precaution	-	חובת הזהירות בהדלקת נרות חנוכה מפורשת בפתיחת הסימן.
+671	2	12	f104da818814dea6	required	required	precaution	-	הייחוד של מקום לכל מדליק נועד להבחין בין נרות בני הבית.
+671	4	4	14cd8051f3f2bdce	required	required	precaution	-	הזהירות בסידור שורה נועדה להבחין בין הנרות.
+671	4	9	bc50789ff068a61f	forbidden	forbidden	precaution	-	ההקפדה שלא לדבק את הנרות נאמרה בלשון אזהרה.
+671	4	11	1652737324e0b39f	forbidden	forbidden	precaution	-	האזהרה הקודמת מורחבת לנרות שבת ויום טוב.
+671	7	10	2d5f792db5500820	forbidden	forbidden	precaution	-	הקפדה על שינוי מקום ההדלקה לעומת שאר השנה.
+675	3	5	13f8c26d61279da8	required	required	education	-	חיוב ילד שהגיע לחינוך להדליק בעצמו תלוי גם במנהג של הדלקה נפרדת.
+677	2	1	dbc5115b2c346e23	required	required	education	-	חובת הקטן להדליק חלה משהגיע לחינוך.
+685	7	1	8f10eb5f9b9451e5	biblical	required	torah	-	לשיטת יש אומרים קריאת פרשת זכור חובה מן התורה. הייחוס לשיטה נשמר.
+685	7	2	32709d9ea7d91acb	biblical	required	torah	-	לשיטת יש אומרים גם קריאת פרשת פרה חובה מן התורה.
+685	7	5	4f16e040b0557a99	required	required	precaution	-	בהעדר אפשרות להגיע ההגהה מורה להיזהר בקריאה בנגינה ובטעמים.
+689	1	2	ba5ef5082e51b03d	required	required	education	-	חינוך הקטנים לקריאה נפרד מחובת הקריאה שברישא.
+690	18	3	12e4dea69b20e38b	uncertain	uncertain	doubt	-	צירוף נשים לעשרה נותר בספק. אין ללמוד מכך פטור מקריאה.
+695	2	12	0a098ffb309c7a92	required	preferred	preference	-	ההגהה ממליצה על לבישת בגדי שבת ויום טוב בפורים לאחר תיאור המנהג.
+695	4	17	f2e1cced45726b1d	forbidden	forbidden	precaution	-	הגבלת המשלוח נומקה בחשש שיבואו לידי ספק קידושין.
+696	1	2	b722f94c62e64cba	forbidden	forbidden	custom	-	איסור המלאכה המקומי נשען על קבלת המנהג.

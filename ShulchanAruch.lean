@@ -12,3 +12,4 @@ import ShulchanAruch.Consistency.Commentary
 import ShulchanAruch.Consistency.Experiments
 import ShulchanAruch.Consistency.ComparisonCases
 import ShulchanAruch.Consistency.RefinementCases
+import ShulchanAruch.Consistency.DimensionCases

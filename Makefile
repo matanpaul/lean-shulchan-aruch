@@ -22,6 +22,7 @@ check:
 	python3 tools/experiments.py
 	python3 tools/competition.py --check
 	python3 tools/refinements.py --check
+	python3 tools/dimensions.py --check
 
 generate:
 	python3 tools/generate.py --write
@@ -38,3 +39,4 @@ consistency:
 	python3 tools/experiments.py --write
 	python3 tools/competition.py --write
 	python3 tools/refinements.py --write
+	python3 tools/dimensions.py --write
