@@ -24,6 +24,14 @@ check:
 	python3 tools/refinements.py --check
 	python3 tools/dimensions.py --check
 
+.PHONY: external check-external
+external:
+	python3 tools/external.py --write
+
+check-external: check
+	python3 tools/external.py --check
+	PYTHONPATH=tools python3 -m unittest discover -s tests/external
+
 generate:
 	python3 tools/generate.py --write
 	python3 tools/orach.py --write
