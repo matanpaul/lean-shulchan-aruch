@@ -186,6 +186,7 @@ python3 tools/profiles.py --show yd 98 2
 | אבן העזר | [eh.tsv](eh.tsv) | [eh.json](eh.json) | [סריקה](../../results/consistency/eh/README.md) | [בירור שיוך](../../results/eh/layout.md) |
 | סדר הגט | [get.tsv](get.tsv) | [get.json](get.json) | [סריקה](../../results/consistency/get/README.md) | [בירור שיוך](../../results/get/layout.md) |
 | סדר חליצה | [halitzah.tsv](halitzah.tsv) | [halitzah.json](halitzah.json) | [סריקה](../../results/consistency/halitzah/README.md) | [בירור שיוך](../../results/halitzah/layout.md) |
+| חושן משפט | [cm.tsv](cm.tsv) | [cm.json](cm.json) | [סריקה](../../results/consistency/cm/README.md) | [בירור שיוך](../../results/cm/layout.md) |
 
 בסעיף שנבחר למיפוי כוללים את כל השורות המעשיות. [בדיקות החלקים](../../tools/test_book_research.py) בוחנות כל זוג ממופה וכל תחום כיסוי באמצעות מנייה עצמאית. סריקת תנאים אפשרית גם בסעיפים שאין בהם מיפוי סמנטי.
 

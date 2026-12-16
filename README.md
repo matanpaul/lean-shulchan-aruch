@@ -26,6 +26,7 @@ Each seif has source quotations, editable readings and Lean checks. The new read
 | [Even HaEzer](results/eh/README.md) | 1,830 | 193 | 734 / 5,705 | 59 | [Scan](results/consistency/eh/README.md) · [Cases](ShulchanAruch/EvenHaEzer/Cases.lean) |
 | [Seder HaGet](results/get/README.md) | 101 | 100 | 309 / 309 | 4 | [Scan](results/consistency/get/README.md) · [Cases](ShulchanAruch/SederHaGet/Cases.lean) |
 | [Seder Halitzah](results/halitzah/README.md) | 57 | 57 | 143 / 143 | 1 | [Scan](results/consistency/halitzah/README.md) · [Cases](ShulchanAruch/SederHalitzah/Cases.lean) |
+| [Choshen Mishpat](results/cm/README.md) | 3,692 | 292 | 849 / 11,643 | 90 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) |
 
 A row marked **מופה** has a reading, question and result in the [semantic registry](rules/consistency). The scan compares different answers to the same question within a seif. A row marked **טיוטה** has no such mapping. A seif made up entirely of notes has no operational rows to tag. Only the listed coverage questions test for missing answers.
 
@@ -37,6 +38,8 @@ lake env lean --run Details.lean eh 1 5
 lake env lean --run Details.lean get 61
 lake env lean --run Details.lean halitzah 1
 python3 tools/consistency.py eh 27 8
+lake env lean --run Details.lean cm 427 5 --matches 'גובה המעקה בטפחים=10'
+python3 tools/consistency.py cm 410 20
 ```
 
 The appendices retain their own numbering. Use `get 61` in the reader and `get 1 61` in a scan. The first coordinate is always 1 for an appendix.
@@ -104,7 +107,7 @@ Nine additional English passages are AI-assisted project drafts translated from 
 
 ### טיוטות המחקר הנוספות
 
-[אבן העזר](results/eh/README.md) · [דוח הדפוס](results/eh/layout.md) · [סדר הגט](results/get/README.md) · [דוח הדפוס](results/get/layout.md) · [סדר חליצה](results/halitzah/README.md) · [דוח הדפוס](results/halitzah/layout.md)
+[אבן העזר](results/eh/README.md) · [דוח הדפוס](results/eh/layout.md) · [סדר הגט](results/get/README.md) · [דוח הדפוס](results/get/layout.md) · [סדר חליצה](results/halitzah/README.md) · [דוח הדפוס](results/halitzah/layout.md) · [חושן משפט](results/cm/README.md) · [דוח הדפוס](results/cm/layout.md)
 
 הקריאות נוסחו בסיוע בינה מלאכותית. כל כתובת כוללת את מלוא מילות המהדורה. סימון ״מופה״ מציין שורה שנקשרה לשיטה, שאלה ותוצאה. סימון ״טיוטה״ מציין שורה מעשית שטרם מופתה. במקום שמופיע ״ייחוס לבירור״ יש לבדוק את הגבול בין הטקסט העיקרי לתוספת. היעדר התראה בסריקה אינו מעיד על שלמות המיפוי או על נכונות הקריאה.
 
