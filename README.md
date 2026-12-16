@@ -74,7 +74,7 @@ Nine additional English passages are AI-assisted project drafts translated from 
 
 [בדיקת מקור לכל שורה](results/consistency/oc/provenance.md) · [בדיקת גבולות הדפוס והייחוס](results/consistency/oc/print-audit.md) · [סריקות לאחר סינון](results/consistency/oc/screen.md) · [אימות שכבת המקור](tools/source_guard.py)
 
-[אורח חיים לפי קטעי המקור](results/details/README.md) · [מלאי לפי סעיף](results/details/inventory.csv) · [בירור 15 ההפניות](results/README.md) · [המהדורות והמספור](SOURCES.md)
+[אורח חיים לפי קטעי המקור](results/details/README.md) · [יורה דעה לפי קטעי המקור](results/yoreh/README.md) · [מלאי אורח חיים](results/details/inventory.csv) · [בירור 15 ההפניות](results/README.md) · [המהדורות והמספור](SOURCES.md)
 
 ## בדיקת עקביות
 
@@ -86,7 +86,7 @@ Nine additional English passages are AI-assisted project drafts translated from 
 
 ### סריקות קודמות להשוואה
 
-[דוח אורח חיים](results/consistency/oc/README.md) · [הפעלה, הנחות והוספת חלק](rules/consistency/README.md) · [מפת דרכים ושאלות מחקר](ROADMAP.md)
+[דוח אורח חיים](results/consistency/oc/README.md) · [דוח יורה דעה](results/consistency/yd/README.md) · [הפעלה, הנחות והוספת חלק](rules/consistency/README.md) · [מפת דרכים ושאלות מחקר](ROADMAP.md)
 
 הבודק מחפש קלט שמפעיל בו־זמנית שני כללים באותו סעיף. כדי לזהות חשד לסתירה נדרש מיפוי מפורש לאותה שאלה, לאותה שיטה ולתוצאות שמוציאות זו את זו. מחלוקות בין שיטות מדווחות בנפרד. הבדיקה הסמנטית מכסה רק את השורות שמופו, ובדיקת המקרים החסרים מוגבלת לתחומים שהוגדרו.
 
@@ -123,6 +123,95 @@ python3 tools/dimensions.py --sukkah-priority 640 1
 lake build ShulchanAruch.Research.Interpretations
 python3 tools/commentary.py 90 12
 lake env lean --run Compare.lean 90 12 'כשיוצא מבית הכנסת=כן' 'לדבר מצווה=כן' 'הולך לבית המדרש ללמוד=כן'
+```
+
+## יורה דעה ב־Lean
+
+[טבלת הקריאות](results/yoreh/README.md) · [מלאי לכל סעיף](results/yoreh/inventory.csv) · [בדיקת עקביות](results/consistency/yd/README.md) · [מקרי מבחן](ShulchanAruch/Yoreh/Cases.lean)
+
+במהדורת למברג משנת 1888 יש 3,701 סעיפים. הכותרת של קס״ח כוללת גם את קס״ט, ולכן אין סעיפים בכתובת 169. הכותרת הנוספת ברצ״ז נשמרה בסעיף 41. כל שורה בטבלה מקשרת למילות המקור ולהגדרה המתאימה ב־Lean.
+
+| סוג השורה | מספר שורות |
+|---|---:|
+| קריאות עם תנאי קלט | 11,695 |
+| קריאות בהקשר המקומי של הסעיף | 3,662 |
+| הסברים והפניות לעיון | 3,492 |
+| **סך הכול** | **18,849** |
+
+כל 3,701 הסעיפים [נערכו בנפרד](rules/yoreh/README.md) בסיוע בינה מלאכותית. ב־3,535 סעיפים יש לפחות קריאה אחת עם תנאי קלט. ב־165 נוספים כל הקריאות המעשיות תלויות בהקשר הסעיף. [שכ״א כ״ג](results/yoreh/From321.md#סימן-321) מפנה לשט״ו בלבד. [הוכחת הכיסוי](ShulchanAruch/Yoreh/Coverage.lean) מאמתת את ההפניה כשורת עיון ואת קיומה של קריאה ניתנת לבחירה בכל אחת מ־3,700 הכתובות האחרות.
+
+[בדיקת השחזור](tools/check.py) משווה את כל 198,819 המילים, כולל הכותרות, למהדורה השמורה במאגר. הבדיקות אינן מאשרות את הפרשנות ההלכתית. ייתכן שתנאי נשאר בנוסח התוצאה, שהגהה יוחסה לגוף הסעיף או שחריג מגביל גם שורה קודמת.
+
+### מספר התלמידים ומספר המלמדים
+
+ב[רמ״ה ט״ו](results/yoreh/From241.md#סימן-245) גוף הסעיף מבחין בין 25 תלמידים, 26 עד 40 תלמידים ו־41 תלמידים ומעלה. בהגהה יש שתי דעות על חובת השכירות בפחות מ־25. כדי לראות את ההבדל מריצים את הבדיקה בכל שכבה בנפרד.
+
+```sh
+lake env lean --run Details.lean yd 245 15 --body --matches 'תינוקות=40'
+lake env lean --run Details.lean yd 245 15 --body --matches 'תינוקות=41'
+lake env lean --run Details.lean yd 245 15 --gloss --matches 'תינוקות=24'
+```
+
+### תערובת שנשפכה
+
+```sh
+lake build
+lake env lean --run Details.lean yd 98 2
+lake env lean --run Details.lean yd 98 2 --body --matches 'מין במינו=כן' 'נשפך=כן' 'אפשר לשער=לא' 'נודע שרובו היתר=כן'
+lake env lean --run Details.lean yd 98 3 --matches 'התערובת לפנינו=כן' 'אפשר לשער=לא'
+lake env lean --run Details.lean yd 98 5 --gloss --matches 'כף ישנה=כן' 'בת יומה=כן'
+lake env lean --run Details.lean yd 120 3 --matches 'מספר כלים=2'
+python3 tools/consistency.py yd 98 2
+```
+
+ב[צ״ח ב׳](results/yoreh/From081.md#סימן-98), כשמין במינו נשפך ואי אפשר לשער את הכמויות, ״נודע שרובו היתר״ מפעיל את ענף ההיתר. הזנת `לא` מפעילה את הענף ״לא נודע״. השמטת העובדה או הזנת `?` משאירה את שני הענפים פתוחים. בסעיף ג׳ התערובת עדיין לפנינו. זהו מקרה נפרד גם כשאי אפשר לשער את הכמויות.
+
+### מיפוי ובירור ההתראות
+
+[המיפוי](rules/consistency/yd.tsv) משייך לכל 15,357 הקריאות המעשיות ב־3,700 סעיפים שאלה, שיטה ותוצאה. [דוח העקביות](results/consistency/yd/README.md) סוקר את כל 51,538 הזוגות בתוך הסעיפים. ב־27,309 זוגות שתי השורות מותנות וב־24,229 זוגות לפחות שורה אחת תלויה בהקשר.
+
+בבירור הסריקה המלאה הראשונה נבדקו [2,348 זוגות מותנים](results/consistency/yd/expanded.md) ו[255 זוגות תלויי הקשר](results/consistency/yd/context-review.md). בכל סעיף אפשר לראות את הקלט המקורי, את השינויים ואת הנימוק. נותרו [26 זוגות מותנים](results/consistency/yd/conflict.md) ו[זוג אחד תלוי הקשר](results/consistency/yd/context_conflict.md) לבירור. לדוגמה, ברמ״ו י״ד שאלה אחת עשויה להיות מעשית והשנייה שייכת יותר לעניין הנידון. סדר הקדימה בצירוף הזה נשאר פתוח במודל.
+
+מתוך 78 תחומי בדיקה נמצאו [שני מקרים ללא מענה](results/consistency/yd/gap.md). בל״ז ג׳ לא נקבעה תוצאה כשאבעבועה נראית כשתיים ואין בה מוגלה או מים וגם לא מדובר בצמחים קשים. בצ״ח ב׳ אין במודל מסקנה לתערובת שיש בה גם ממינו וגם משאינו מינו כשלא נודע שרוב ההיתר ממינו. הפערים מתייחסים לקידוד הנוכחי בלבד.
+
+```lean
+import ShulchanAruch
+open ShulchanAruch.Yoreh.Detail
+
+#eval Cases.mixture .same .spilled .no .yes     -- ["מותר"]
+#eval Cases.mixture .same .spilled .no .missing -- []
+#eval Cases.halfOlives 59                     -- ["אין שישים לבטלו"]
+#eval Cases.halfOlives 60                     -- ["יש שישים לבטלו"]
+#check Cases.sixty_rescale
+#check every_seif_has_reading
+#check every_seif_has_rule
+#check reference_only
+```
+
+הכמויות נמדדות במספרים טבעיים וביחידות הרשומות בשם העובדה. החישוב ב־`Cases.parts` מניח ששתי הכמויות באותה יחידה. המשפט `sixty_rescale` מוכיח שכפל שתי הכמויות באותו מספר שלם חיובי שומר על ההשוואה לשישים.
+
+### בירור לפי המפרשים
+
+[ההשוואה לפי ממצא](results/consistency/yd/competition.md) כוללת 72 קריאות מ־67 מראי מקום, לכל אחד מ־27 הזוגות ולשני פערי הכיסוי. בשישה זוגות נמצאה לפחות קריאה אחת שמשאירה תשובה יחידה בכל חיתוך התנאים. ב[רנ״ב ו׳](results/consistency/yd/competition.md#yd-252-6-4-5) יש סייג מפורש בערוך השולחן. בחמשת הזוגות האחרים התוצאה נשענת על הסקה, ובכלל זה השוואה לשיטת הרמב״ם במקום יישוב שתי ההגהות בקנ״ג ג׳.
+
+ב[ל״ז ג׳](results/consistency/yd/competition.md#yd-37-3) יש מחלוקת במלאות רוח. ב[צ״ח ב׳](results/consistency/yd/competition.md#yd-98-2) שתי הקריאות מתכנסות באיסור תורה כשמסופק אם היה שישים. שני המקרים המצומצמים אינם מכסים את מלוא הפערים. [סריקת היסוד](results/consistency/yd/README.md) נשמרת בנפרד.
+
+```sh
+python3 tools/yoreh_commentary.py 246 14 1 5
+python3 tools/yoreh_commentary.py 37 3
+lake build ShulchanAruch.Yoreh.ComparisonCases
+```
+
+### עיון נוסף בתשובות
+
+[בירור 15 הזוגות ושני הפערים](results/consistency/yd/refinements.md) מוסיף 60 קריאות מ־70 מראי מקום. לכל זוג נבדקו כל תנאי החפיפה וגם תרחיש מצומצם. ב[שס״ז ד׳](results/consistency/yd/refinements.md#yd-367-4-3-8) וב[שפ״א ב׳](results/consistency/yd/refinements.md#yd-381-2-1-2) נמצאה הסקה שנותנת תשובה יחידה בכל החיתוך. בשס״ז ד׳ קריאה אחרת מובילה בכיוון ההפוך במקרה של טלית קטן. בתשעה זוגות אחרים ההסקה מספיקה רק בתרחיש המצומצם. בשניים מצאנו רק הגבלה של תחולת אחת השורות ובשני זוגות נוספים לא נמצאה הכרעה. אין כאן פסק על המקרים המשולבים.
+
+למשל, [תשעת הצירופים ברמ״ו י״ד](results/consistency/yd/refinements.md#yd-246-14-1-2) מבחינים בין צורך מעשי דחוף לבין שאלה שאפשר לדחות. בתשובות נודע ביהודה נזכרים גם שואל העומד לצאת לדרך ודברי אגדה שיש להם נפקות לדין. בשני פערי הכיסוי נבדקו עובדות נוספות ונשמרה דוגמה שעדיין אין עליה תשובה.
+
+```sh
+python3 tools/yoreh_refinements.py 246 14 1 2
+python3 tools/yoreh_refinements.py 98 2
+lake build ShulchanAruch.Yoreh.RefinementCases
 ```
 
 ## אורח חיים ב־Lean
@@ -218,7 +307,9 @@ open ShulchanAruch.Orach
 #eval Cases.courtyards 6 4              -- []
 #eval Cases.chametzSearch (some true)   -- ["השוכר בודק"]
 #eval Cases.chametzSearch (some false)  -- ["המשכיר בודק"]
+#check every_seif_has_reading
 #check every_seif_has_rule
+#check reference_only
 #check Cases.gap_threshold
 #check Cases.small_dimensions_iff
 #check conclusion_iff_holds
@@ -281,7 +372,7 @@ def exampleSource : Citation := ⟨.oc, 47, 13, by decide +kernel⟩
 * [המפתח](ShulchanAruch/Index.lean) מייצג מספרי סעיפים בכל סימן. [ההוכחה הכללית](ShulchanAruch/Library.lean) קושרת בין המפתח לטקסט. לכל חלק ושני מספרים טבעיים, בדיקת הכתובת מצליחה אם ורק אם אפשר לקרוא את הסעיף מתוך כרך ה־Lean.
 * [מחלץ ההפניות](tools/references.py) מזהה ניסוחים כגון ״לעיל״, ״לקמן״, ״וע״ל״ ושמות של חלקים. מתוך 1,639 מועמדות, 600 מציינות סעיף מסוים ו־189 מפנות לחלק אחר או מנספח לחלק. Lean בודק כל כתובת מקור ואת הרשימה המדויקת של ההפניות שאין להן יעד בטווח. [1,624 הכתובות שנמצאו ו־15 הנותרות](results/references.csv) מתועדות עם הקשר.
 * איתור ההפניות חלקי. [2,237 מופעים נוספים של המילה ״סימן״ וקיצורה](results/unparsed.csv) נשארו מחוץ לבדיקה. חלקם מפנים לספרים אחרים ובחלקם המילה משמשת במשמעות אחרת, כמו סימן זיהוי של אבדה. בהפניה משורשרת ייתכן שרק היעד הראשון זוהה. כתובת קיימת אינה מבטיחה שהמחלץ זיהה את כוונת המחבר.
-* `make check` מריץ את הבנייה, בדיקות הפענוח, [מקרי הקצה](Checks.lean) והשוואה בין כל הטקסטים ש־Lean מחזיר לבין חילוץ נפרד מקובצי המקור. הבדיקה כוללת את מיקום הביטוי בכל הפניה ואת כל הרשומות באורח חיים מול מפתח הכללים. `make generate` בונה מחדש את קובצי הטקסט, הכללים והדוחות.
+* `make check` מריץ את הבנייה, בדיקות הפענוח, [מקרי הקצה](Checks.lean) והשוואה בין כל הטקסטים ש־Lean מחזיר לבין חילוץ נפרד מקובצי המקור. הבדיקה כוללת את מיקום הביטוי בכל הפניה ואת הקריאות באורח חיים וביורה דעה מול קובצי העריכה. `make generate` בונה מחדש את קובצי הטקסט, הכללים והדוחות.
 
 ## ההשוואה לדין הישראלי
 

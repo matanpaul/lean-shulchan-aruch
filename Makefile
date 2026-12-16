@@ -5,6 +5,7 @@ check:
 	python3 tools/generate.py
 	python3 tools/orach.py
 	python3 tools/details.py
+	python3 tools/details.py --part yd
 	python3 tools/profiles.py
 	python3 tools/adjudicate.py --verify-ledger
 	python3 -m unittest discover -s tools
@@ -15,6 +16,7 @@ check:
 	lake env lean --run Orach.lean 437 1 2 yes yes
 	lake env lean --run Details.lean 671 2 --body 'לילה=3'
 	lake env lean --run Compare.lean 90 12 'כשיוצא מבית הכנסת=כן' 'לדבר מצווה=כן' 'הולך לבית המדרש ללמוד=כן'
+	lake env lean --run Details.lean yd 98 2 --matches 'מין במינו=כן' 'נשפך=כן' 'אפשר לשער=לא' 'נודע שרובו היתר=כן'
 	lake env lean Checks.lean
 	python3 tools/check.py
 	python3 tools/consistency.py --check
@@ -30,6 +32,8 @@ check:
 	python3 tools/screen_scan.py --check
 	python3 tools/adjudicate.py --check
 	lake env lean --run ReviewAssumptions.lean
+	python3 tools/yoreh_commentary.py --check
+	python3 tools/yoreh_refinements.py --check
 
 .PHONY: external check-external
 external:
@@ -44,6 +48,7 @@ generate:
 	python3 tools/generate.py --write
 	python3 tools/orach.py --write
 	python3 tools/details.py --write
+	python3 tools/details.py --part yd --write
 	$(MAKE) consistency
 
 consistency:
@@ -61,3 +66,5 @@ consistency:
 	python3 tools/print_audit.py --write
 	python3 tools/screen_scan.py --write
 	python3 tools/adjudicate.py --write
+	python3 tools/yoreh_commentary.py --write
+	python3 tools/yoreh_refinements.py --write

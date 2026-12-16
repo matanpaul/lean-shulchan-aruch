@@ -1,4 +1,4 @@
-import ShulchanAruch.Research
+import ShulchanAruch.Research.Interpretations
 
 open ShulchanAruch
 
@@ -45,6 +45,10 @@ example : Orach.checkSiman 697
 #print axioms Orach.Detail.mem_select
 #print axioms Orach.Detail.no_trigger_without_facts
 #print axioms Orach.Detail.omerParts_iff
+#print axioms Yoreh.Detail.every_seif_has_reading
+#print axioms Yoreh.Detail.every_seif_has_rule
+#print axioms Yoreh.Detail.reference_only
+#print axioms Yoreh.Detail.Cases.sixty_rescale
 #print axioms Consistency.solve_none_iff
 #print axioms Consistency.conflict_exists_iff
 #print axioms Consistency.divergence_exists_iff

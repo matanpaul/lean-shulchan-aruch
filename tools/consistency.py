@@ -11,7 +11,7 @@ from html import escape
 
 from corpus import ROOT
 from details import NOTES, QUANTITY, ROLES
-from profiles import Profile, check_registry, load
+from profiles import Profile, books, check_book_registry, check_registry, load
 
 KINDS = {
     "context_conflict": ("בירור הקשר באותה שיטה", "לפחות שורה אחת תלויה בהקשר הסעיף. הקלט מספק רק את התנאים המפורשים ונדרש בירור תחולה."),
@@ -212,6 +212,9 @@ def reports(code, results, rows, ps):
         summary[2] += " · [בירור 141 ההתראות המקוריות](review.md)"
         summary[2] += " · [בירור 1,348 ההתראות הנוספות](expanded.md) · [פירושים](commentary.md)"
         summary[2] += " · [בירור 190 מקרי ההקשר](context-review.md) · [ניסויים לפי זוג](experiments.md)"
+    elif code == "yd":
+        summary[2] += " · [בירור 2,348 זוגות מותנים](expanded.md) · [בירור 255 מקרי הקשר](context-review.md)"
+        summary[2] += " · [בירור 27 זוגות ושני פערים לפי המפרשים](competition.md) · [עיון נוסף בתשובות](refinements.md)"
     out = {}
     for kind, (title, description) in KINDS.items():
         if kind.startswith("context_") and not contextual_pairs:
@@ -267,10 +270,13 @@ def main():
     mode.add_argument("--json", action="store_true", help="print one JSON object per seif")
     parser.add_argument("--strict", action="store_true", help="exit 1 on conflict, gap or unreachable rule")
     args = parser.parse_args()
-    catalog = load()
-    check_registry(catalog)
-    if args.book and args.book not in catalog:
-        parser.error("No encoded rules for this book. Available: " + ", ".join(catalog))
+    catalog = load(args.book)
+    if args.book:
+        if args.book not in catalog:
+            parser.error("No encoded rules for this book. Available: " + ", ".join(books()))
+        check_book_registry(args.book, catalog[args.book])
+    else:
+        check_registry(catalog)
     key = tuple(args.address) or None
     if key and (args.write or args.check or key not in catalog[args.book][1]):
         parser.error("Use BOOK SIMAN SEIF for an existing address without --write or --check")

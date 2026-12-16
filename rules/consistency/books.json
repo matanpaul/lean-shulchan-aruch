@@ -4,5 +4,11 @@
     "source": "rules/details",
     "module": "ShulchanAruch.Orach.Details",
     "volume": "ShulchanAruch.Orach.Detail.volume"
+  },
+  "yd": {
+    "mapping": "complete",
+    "source": "rules/yoreh",
+    "module": "ShulchanAruch.Yoreh.Details",
+    "volume": "ShulchanAruch.Yoreh.Detail.volume"
   }
 }

@@ -52,19 +52,19 @@ def check_orach(texts):
     print(f"All {len(rows):,} Lean readings agree with the index and all {len(seen):,} OC source addresses.")
 
 
-def check_details(texts):
+def check_details(texts, part, directory):
     """Reconstruct the annotation files from Lean and the independent source.
 
     Never use the annotation compiler's parser or its word offsets here.
     A repeated span emits an empty quote. Every fresh span must be contiguous.
     """
-    run = subprocess.run(["lake", "env", "lean", "--run", "Details.lean", "dump"],
+    run = subprocess.run(["lake", "env", "lean", "--run", "Details.lean", part, "dump"],
                          cwd=ROOT, stdout=subprocess.PIPE, check=True)
     lines = iter(run.stdout.decode("utf-8").splitlines())
-    addresses = iter((s, k) for part, s, k in texts if part == "oc")
+    addresses = iter((s, k) for code, s, k in texts if code == part)
     addr = None
     count = words = 0
-    for path in sorted((ROOT / "rules/details").glob("From*.txt")):
+    for path in sorted((ROOT / directory).glob("From*.txt")):
         for item in path.read_text(encoding="utf-8").splitlines():
             if item.startswith("@"):
                 if addr is not None and (not row or end != len(source)):
@@ -72,7 +72,7 @@ def check_details(texts):
                 addr = tuple(map(int, item[1:].split(".")))
                 if addr != next(addresses, None):
                     sys.exit(f"Out-of-sequence seif at {addr}")
-                source = texts[("oc", *addr)].split()
+                source = texts[(part, *addr)].split()
                 words += len(source)
                 row = start = end = 0
                 continue
@@ -100,7 +100,7 @@ def check_details(texts):
     if (not count or not row or end != len(source) or next(lines, None) is not None
             or next(addresses, None) is not None):
         sys.exit("Incomplete annotation round trip")
-    print(f"Checked {count:,} Lean clauses, their guards and spans across {words:,} OC words including headings.")
+    print(f"Checked {count:,} Lean clauses, their guards and spans across {words:,} {part.upper()} words including headings.")
 
 
 def check():
@@ -144,7 +144,8 @@ def check():
     if research != expected:
         sys.exit("Research-only pointers no longer match the checked extracted spans")
     check_orach(texts)
-    check_details(texts)
+    check_details(texts, "oc", "rules/details")
+    check_details(texts, "yd", "rules/yoreh")
     for path in (ROOT / "ShulchanAruch").rglob("*.lean"):
         if re.search(r"\b(?:sorry|admit|axiom|native_decide)\b", path.read_text(encoding="utf-8")):
             sys.exit(f"Review proof bypass in {path}")

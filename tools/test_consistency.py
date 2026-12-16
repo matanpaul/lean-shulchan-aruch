@@ -4,27 +4,21 @@ import json
 import math
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 from consistency import matches, totals, valuations, verify
 from details import NOTES
-from profiles import ROOT, COLUMNS, Profile, anchor, bind_tags, guards, load, profiles, registry
+from profiles import (ROOT, COLUMNS, Profile, anchor, bind_tags, check_book_registry,
+                      guards, load, profiles, registry)
 
 
-class ConsistencyTests(unittest.TestCase):
+class VolumeChecks:
     @classmethod
     def setUpClass(cls):
-        _, cls.rows, cls.ps = load()["oc"]
-        with (ROOT / "results/consistency/oc/scan.jsonl").open(encoding="utf-8") as f:
+        _, cls.rows, cls.ps = load(cls.code)[cls.code]
+        with (ROOT / "results/consistency" / cls.code / "scan.jsonl").open(encoding="utf-8") as f:
             cls.report = {(r["siman"], r["seif"]): r for r in map(json.loads, f)}
-
-    def test_three_valued_negation(self):
-        self.assertIsNone(matches("!A~B", {"A": False}))
-        self.assertIs(matches("!A~B", {"B": True}), False)
-        self.assertIs(matches("!A~B", {"A": False, "B": False}), True)
-        self.assertIs(matches("A+B", {"B": False}), False)
-        with self.assertRaises(ValueError):
-            matches("n<5", {"n": True})
 
     def test_volume(self):
         self.assertEqual(list(self.report), list(self.rows))
@@ -36,10 +30,6 @@ class ConsistencyTests(unittest.TestCase):
                   for key, rs in self.rows.items())
         self.assertEqual(stats["pairs"], sum(math.comb(n, 2) for n in paired))
         self.assertEqual(stats["unreachable"], 0)
-        self.assertEqual(stats["mapped_sections"], 4166)
-        self.assertEqual(stats["tagged"], 17452)
-        self.assertEqual(stats["tagged"], stats["operational"])
-        self.assertGreater(stats["comparable"], 300)
 
     def test_every_tagged_pair(self):
         for key, p in self.ps.items():
@@ -85,6 +75,63 @@ class ConsistencyTests(unittest.TestCase):
                 actual = any(x["kind"] == "gap" and (x["reading"], x["issue"]) == (r, i)
                              for x in self.report[key]["findings"])
                 self.assertEqual(gap, actual, (key, r, i))
+
+
+class YorehConsistencyTests(VolumeChecks, unittest.TestCase):
+    code = "yd"
+
+    def test_selected_registry(self):
+        data = load("yd")["yd"]
+        check_book_registry("yd", data)
+        with self.assertRaises(SystemExit):
+            check_book_registry("yd", (data[0], data[1], {}))
+        with patch("profiles.books", return_value={"yd": data[0]}), self.assertRaises(SystemExit):
+            check_book_registry("yd", data)
+
+    def test_question_and_outcome_alignment(self):
+        def disagreements(key):
+            return {tuple(f["rows"]) for f in self.report[key]["findings"]
+                    if f["kind"] in {"divergence", "context_divergence"}}
+
+        # The definition of pouring and its permissibility answer different questions.
+        self.assertNotIn((2, 6), disagreements((68, 10)))
+        # Matching practical outcomes in the two layers are not opposing rulings.
+        self.assertEqual(disagreements((2, 9)), {(3, 6), (4, 5), (5, 6)})
+        self.assertEqual(disagreements((105, 10)), {(2, 3), (3, 4)})
+        self.assertNotIn((5, 8), disagreements((201, 2)))
+        self.assertIn((5, 9), disagreements((201, 2)))
+
+    def test_mapped_questions(self):
+        stats = totals(list(self.report.values()))
+        self.assertEqual((stats["tagged"], stats["mapped_sections"], stats["questions"]),
+                         (15357, 3700, 78))
+        self.assertEqual(stats["tagged"], stats["operational"])
+        self.assertEqual(stats["pairs"], 51538)
+        self.assertEqual((stats["conflict"], stats["context_conflict"]), (26, 1))
+        self.assertEqual([(key, f["issue"]) for key, item in self.report.items()
+                          for f in item["findings"] if f["kind"] == "gap"],
+                         [((37, 3), "blisters"), ((98, 2), "spilled")])
+        self.assertEqual({f["kind"] for f in self.report[98, 5]["findings"]},
+                         {"divergence", "excluded"})
+
+
+class ConsistencyTests(VolumeChecks, unittest.TestCase):
+    code = "oc"
+
+    def test_three_valued_negation(self):
+        self.assertIsNone(matches("!A~B", {"A": False}))
+        self.assertIs(matches("!A~B", {"B": True}), False)
+        self.assertIs(matches("!A~B", {"A": False, "B": False}), True)
+        self.assertIs(matches("A+B", {"B": False}), False)
+        with self.assertRaises(ValueError):
+            matches("n<5", {"n": True})
+
+    def test_mapping_size(self):
+        stats = totals(list(self.report.values()))
+        self.assertEqual(stats["mapped_sections"], 4166)
+        self.assertEqual(stats["tagged"], 17452)
+        self.assertEqual(stats["tagged"], stats["operational"])
+        self.assertGreater(stats["comparable"], 300)
 
     def test_distinguish_issues(self):
         def kinds(s, k):

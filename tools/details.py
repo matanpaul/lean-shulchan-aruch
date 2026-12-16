@@ -6,6 +6,7 @@ import re
 from collections import Counter
 from dataclasses import dataclass
 from html import escape
+from pathlib import Path
 from corpus import ROOT, book, plain
 from orach import OUT, GROUP_SIZE, QUANTITY, lean_test, q
 
@@ -18,7 +19,23 @@ ROLES = dict(rule="דין", opinion="דעה", custom="מנהג", exception="חר
              illustration="דוגמה")
 NOTES = {"definition", "reason", "reference", "illustration"}
 LAYERS = dict(M="body", G="gloss")
-HEADER = "-- Generated from rules/details by tools/details.py. Editorial classifications, guards and outcomes."
+
+
+@dataclass(frozen=True)
+class Edition:
+    part: str
+    module: str
+    title: str
+    src: Path
+    pages: Path
+
+    @property
+    def out(self):
+        return ROOT / "ShulchanAruch" / self.module
+
+
+OC = Edition("oc", "Orach", "אורח חיים", SRC, PAGES)
+YD = Edition("yd", "Yoreh", "יורה דעה", ROOT / "rules/yoreh", ROOT / "results/yoreh")
 
 
 @dataclass(frozen=True)
@@ -54,7 +71,7 @@ def group_lean(g):
 def parse_seif(raw, lines):
     """Each quote consumes exactly the next words. Empty = reuse the SAME source span."""
     text = plain(raw)
-    title = re.match(r"^<b>(.*?)</b>\s*<br>", raw)
+    title = re.match(r"^(?:<i [^>]*></i>\s*)*<b>(.*?)</b>\s*<br>", raw)
     if title:
         if not lines or lines[0] != "H|" + plain(title[1]):
             raise ValueError("Missing or altered title")
@@ -99,7 +116,7 @@ def parse_seif(raw, lines):
     return entries
 
 
-def read(parts, src=None):
+def read(parts, src=None, part="oc"):
     expected = [(s, k) for s, row in enumerate(parts, 1) for k in range(1, len(row)+1)]
     rows = {}
     for path in sorted((SRC if src is None else src).glob("From*.txt")):
@@ -114,9 +131,9 @@ def read(parts, src=None):
             try:
                 rows[s, k] = parse_seif(parts[s-1][k-1], lines)
             except ValueError as err:
-                raise ValueError(f"OC {address} {err}") from err
+                raise ValueError(f"{part.upper()} {address} {err}") from err
     if len(rows) != len(expected):
-        raise ValueError(f"Missing OC {expected[len(rows)]}")
+        raise ValueError(f"Missing {part.upper()} {expected[len(rows)]}")
     return rows
 
 
@@ -129,44 +146,68 @@ def render_guards(guards):
     return "<br>".join(group(g) for g in guards.split("+"))
 
 
-def make(parts):
-    readings = read(parts)
+def make(parts, edition=OC):
+    readings = read(parts, edition.src, edition.part)
+    namespace = f"ShulchanAruch.{edition.module}.Detail"
+    src = edition.src.relative_to(ROOT)
+    header = f"-- Generated from {src} by tools/details.py. Read within the cited seif."
+    if edition == OC:
+        header = f"-- Generated from {src} by tools/details.py. Editorial classifications, guards and outcomes."
+    prelude = [f"namespace {namespace}", ""]
+    if edition != OC:
+        prelude.extend(["open ShulchanAruch.Orach.Detail", ""])
     files, imports, batches = {}, [], []
     counts = Counter()
     inventory = io.StringIO()
     writer = csv.writer(inventory, lineterminator="\n")
     writer.writerow(["siman", "seif", "words", "heading_words", "distinct_spans",
                      "guarded", "local", "notes", *ROLES, "source_file", "first_lean_line"])
-    index = ["# אורח חיים · קידוד מחקרי לצד קטעי המקור", "",
+    title = f"# {edition.title} לפי קטעי המקור"
+    legend = "האות מ מציינת את גוף הטקסט והאות ה מציינת הגהה או תוספת. "
+    if edition == OC:
+        title = "# אורח חיים · קידוד מחקרי לצד קטעי המקור"
+        legend = ("עמודת המקור מציגה את מילות המהדורה. העורכים סיווגו את הקטעים וניסחו את התנאים והתוצאות. "
+                  "האות מ מציינת שיוך לגוף הטקסט והאות ה מציינת שיוך להגהה או לתוספת. ")
+    index = [title, "",
              "[הסבר והרצה](../../README.md) · [עריכת הקריאות](../../rules/README.md) · "
              "[מלאי נפרד לכל סעיף](inventory.csv)", "",
-             "עמודת המקור מציגה את מילות המהדורה. העורכים סיווגו את הקטעים וניסחו את התנאים והתוצאות. "
-             "האות מ מציינת שיוך לגוף הטקסט והאות ה מציינת שיוך להגהה או לתוספת. "
+             legend +
              "כל שורה נקראת בתוך ההקשר המלא של הסעיף. הדעות מוצגות זו לצד זו. "
              "אין כאן הכרעה בין שיטות או אישור לנכונות הפירוש.", "",
              "| סימנים | סעיפים | עם תנאים | בהקשר הסעיף | מתוכן דעות | חריגים | קטעי הסבר |",
              "|---|---:|---:|---:|---:|---:|---:|"]
+    if edition == YD:
+        index[4:4] = ["כל סעיף פורק בנפרד בסיוע בינה מלאכותית. "
+                      "השוו כל קריאה למלוא הסעיף לפני שימוש. "
+                      "[דוח העקביות והיקף המיפוי](../consistency/yd/README.md)", ""]
     for start in range(1, len(parts)+1, GROUP_SIZE):
         last = min(start+GROUP_SIZE-1, len(parts))
         module = f"From{start:03}"
         batch = f"part{start:03}"
-        code = CODE / (module + ".lean")
-        imports.append(f"import ShulchanAruch.Orach.Details.{module}")
+        code = edition.out / "Details" / (module + ".lean")
+        imports.append(f"import {namespace}s.{module}")
         batches.append(batch)
-        lines = [HEADER, "import ShulchanAruch.Orach.Detail", "",
-                 "namespace ShulchanAruch.Orach.Detail", "",
+        lines = [header, "import ShulchanAruch.Orach.Detail", "",
+                 *prelude,
                  "set_option maxRecDepth 12000", "set_option maxHeartbeats 5000000", ""]
-        page = [f"# אורח חיים · {start}–{last}", "",
+        page = [f"# {edition.title} · {start}–{last}", "",
                 "[למפתח](README.md) · [מקרא](../../rules/README.md) · "
-                f"[לקובץ העריכה](../../rules/details/{module}.txt)", "",
-                "**קידוד מחקרי** · עמודת המקור מציגה את מילות המהדורה. "
-                "השיוך לגוף או להגהה, הסוג, התנאים והתוכן הם הצעת קריאה של העורכים.", ""]
+                f"[לקובץ העריכה](../../{src}/{module}.txt)", ""]
+        if edition == OC:
+            page.extend(["**קידוד מחקרי** · עמודת המקור מציגה את מילות המהדורה. "
+                         "השיוך לגוף או להגהה, הסוג, התנאים והתוכן הם הצעת קריאה של העורכים.", ""])
         stats = Counter()
         for s in range(start, last+1):
+            if not parts[s-1] and edition == YD and s == 169:
+                page.extend(["## סימן 169", "",
+                             "במהדורה זו הכותרת משותפת ל[סימנים קס״ח–קס״ט](#סימן-168). "
+                             "אין כתובות נפרדות בסימן קס״ט.", ""])
+                lines.extend(["def chapter169 : List (List Clause) := []", ""])
+                continue
             page.extend([f"## סימן {s}", "",
                          "| סעיף ושורה | סוג | תנאים מצטברים | תוכן | מקור |", "|---|---|---|---|---|"])
             for k, _ in enumerate(parts[s-1], 1):
-                lines.append(f"def oc{s:03}_{k} : List Clause := [")
+                lines.append(f"def {edition.part}{s:03}_{k} : List Clause := [")
                 stats["seifim"] += 1
                 rows = readings[s, k]
                 roles = Counter(c.role for c in rows)
@@ -188,16 +229,16 @@ def make(parts):
                 lines[-1] = lines[-1][:-1]
                 lines.extend(["]", ""])
             page.append("")
-            names = ", ".join(f"oc{s:03}_{k+1}" for k in range(len(parts[s-1])))
+            names = ", ".join(f"{edition.part}{s:03}_{k+1}" for k in range(len(parts[s-1])))
             lines.extend([f"def chapter{s:03} := [{names}]", ""])
         names = ", ".join(f"chapter{s:03}" for s in range(start, last+1))
-        lines.extend([f"def {batch} := [{names}]", "", "end ShulchanAruch.Orach.Detail", ""])
+        lines.extend([f"def {batch} := [{names}]", "", f"end {namespace}", ""])
         index.append(f"| [{start}–{last}]({module}.md) | {stats['seifim']} | "
                      f"{stats['guarded']} | {stats['local']} | {stats['opinion']} | "
                      f"{stats['exception']} | {stats['notes']} |")
         counts.update(stats)
         files[code] = "\n".join(lines)
-        files[PAGES / (module + ".md")] = "\n".join(page)
+        files[edition.pages / (module + ".md")] = "\n".join(page)
     index.extend([f"| **סך הכול** | {len(readings):,} | {counts['guarded']:,} | "
                   f"{counts['local']:,} | {counts['opinion']:,} | {counts['exception']:,} | "
                   f"{counts['notes']:,} |", "",
@@ -206,30 +247,33 @@ def make(parts):
                   "## סוגי הקריאות", "",
                   "| תפקיד | שורות |", "|---|---:|"])
     index.extend(f"| {title} | {counts[role]:,} |" for role, title in ROLES.items())
-    index.extend(["", "## סעיפים שכל תוכנם הוגדר לעיון", ""])
+    if any(all(c.role in NOTES for c in rs) for rs in readings.values()):
+        index.extend(["", "## סעיפים שכל תוכנם הוגדר לעיון", ""])
     for (s, k), rs in readings.items():
         if all(c.role in NOTES for c in rs):
             start = (s-1)//GROUP_SIZE*GROUP_SIZE+1
             index.append(f"* [{s}.{k}](From{start:03}.md#סימן-{s}) · "
                          + " · ".join(dict.fromkeys(ROLES[c.role] for c in rs)))
     index.append("")
-    files[PAGES / "README.md"] = "\n".join(index)
-    files[PAGES / "inventory.csv"] = inventory.getvalue()
-    files[OUT / "Details.lean"] = "\n".join([
-        HEADER, *imports, "", "namespace ShulchanAruch.Orach.Detail", "",
+    files[edition.pages / "README.md"] = "\n".join(index)
+    files[edition.pages / "inventory.csv"] = inventory.getvalue()
+    files[edition.out / "Details.lean"] = "\n".join([
+        header, *imports, "", *prelude,
         "def volume : List (List (List Clause)) := [" + ", ".join(batches) + "].flatten",
         "", "def atSeif (s k : Nat) : List Clause :=",
         "  if s = 0 || k = 0 then [] else (((volume[s-1]?).getD [])[k-1]?).getD []",
-        "", "end ShulchanAruch.Orach.Detail", ""])
-    print("Details", dict(counts))
+        "", f"end {namespace}", ""])
+    print(edition.part, "Details", dict(counts))
     return files
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write", action="store_true")
+    parser.add_argument("--part", choices=["oc", "yd"], default="oc")
     args = parser.parse_args()
-    for path, value in make(book("oc", False)).items():
+    edition = {"oc": OC, "yd": YD}[args.part]
+    for path, value in make(book(args.part, False), edition).items():
         if args.write:
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(value.encode())

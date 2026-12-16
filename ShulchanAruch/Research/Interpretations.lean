@@ -4,3 +4,6 @@ import ShulchanAruch.Consistency.Experiments
 import ShulchanAruch.Consistency.ComparisonCases
 import ShulchanAruch.Consistency.RefinementCases
 import ShulchanAruch.Consistency.DimensionCases
+import ShulchanAruch.Yoreh.Cases
+import ShulchanAruch.Yoreh.ComparisonCases
+import ShulchanAruch.Yoreh.RefinementCases

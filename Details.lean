@@ -1,5 +1,6 @@
 import ShulchanAruch.Orach.Details
 import ShulchanAruch.Orach.Omer
+import ShulchanAruch.Yoreh.Details
 import ShulchanAruch.Consistency.Registry
 import ShulchanAruch.Library
 import ShulchanAruch.Research.Adjudicated
@@ -63,14 +64,14 @@ private def checkClause (c : Clause) : Bool := Id.run do
       return false
   return true
 
-private def dump : IO Unit := do
-  for (seifim, s) in volume.zipIdx do
+private def dump (part : ShulchanAruch.Part) (chapters : List (List (List Clause))) : IO Unit := do
+  for (seifim, s) in chapters.zipIdx do
     for (cs, k) in seifim.zipIdx do
-      let some source := ShulchanAruch.read? .oc (s+1) (k+1)
-        | throw (IO.userError s!"Missing OC {s+1}.{k+1}")
+      let some source := ShulchanAruch.read? part (s+1) (k+1)
+        | throw (IO.userError s!"Missing {repr part} {s+1}.{k+1}")
       for (c, j) in cs.zipIdx do
         if !checkClause c then
-          throw (IO.userError s!"Failed OC {s+1}.{k+1}.{j+1} {renderGuards c}")
+          throw (IO.userError s!"Failed {repr part} {s+1}.{k+1}.{j+1} {renderGuards c}")
         let layer := if c.layer == .body then "M" else "G"
         let role := ((reprStr c.role).splitOn ".").getLast?.getD ""
         IO.println (String.intercalate "\t" [toString (s+1), toString (k+1), toString (j+1),
@@ -103,20 +104,24 @@ private def invalid (msg : String) : IO UInt32 := do
   return 2
 
 def main (args : List String) : IO UInt32 := do
-  let code := (args.head?.filter (·.toNat?.isNone)).getD "oc"
-  if args == ["dump-reviews"] then
+  let yd := args.head? == some "yd"
+  let args := if yd || args.head? == some "oc" then args.drop 1 else args
+  let code := if yd then "yd" else "oc"
+  let part : ShulchanAruch.Part := if yd then .yd else .oc
+  let title := if yd then "יורה דעה" else "אורח חיים"
+  if !yd && args == ["dump-reviews"] then
     dumpReviews
     return 0
   if args == ["dump"] then
-    dump
+    dump part (if yd then ShulchanAruch.Yoreh.Detail.volume else volume)
     return 0
   let s :: k :: rest := args
-    | return ← invalid "Usage: lake env lean --run Details.lean SIMAN SEIF [--body|--gloss] [--matches] [--include-quarantined] ['NAME=yes|no|N|?' ...]"
+    | return ← invalid "Usage: lake env lean --run Details.lean [oc|yd] SIMAN SEIF [--body|--gloss] [--matches] [--include-quarantined] ['NAME=yes|no|N|?' ...]"
   let some i := s.toNat? | return ← invalid "מספר סימן לא תקין"
   let some j := k.toNat? | return ← invalid "מספר סעיף לא תקין"
-  let some source := ShulchanAruch.read? .oc i j | return ← invalid "אין סעיף כזה"
+  let some source := ShulchanAruch.read? part i j | return ← invalid "אין סעיף כזה"
   let reviews := if code == "oc" then ShulchanAruch.Research.reviews i j else []
-  let cs := ShulchanAruch.Research.corrected reviews (atSeif i j)
+  let cs := if yd then ShulchanAruch.Yoreh.Detail.atSeif i j else ShulchanAruch.Research.corrected reviews (atSeif i j)
   let matchesOnly := rest.contains "--matches"
   let held := (reviews.filter (·.held)).map (·.row)
   let includeHeld := rest.contains "--include-quarantined"
@@ -140,10 +145,16 @@ def main (args : List String) : IO UInt32 := do
   for gs in (volume?.map (fun v => (v.profile i j).avoid)).getD [] do
     if ShulchanAruch.Consistency.violates [gs] fs then
       let labels := (gs.flatMap Group.tests).map Test.label
-      return ← invalid ("צירוף נתונים שנשלל בקידוד המחקרי · " ++ String.intercalate " / " labels)
-  IO.println s!"אורח חיים {i}.{j} · נוסח המהדורה\n{source}"
-  IO.println "קידוד מחקרי · השיוך לגוף או להגהה, התנאים והתוצאות הם הצעת קריאה. התאמה לדעה אינה פסק הלכה."
-  if i == 489 && j == 1 && layer != some .gloss then
+      let msg := if yd then "צירוף נתונים סותר באותו מקרה · " else "צירוף נתונים שנשלל בקידוד המחקרי · "
+      return ← invalid (msg ++ String.intercalate " / " labels)
+  if yd then
+    IO.println s!"{title} {i}.{j}\n{source}"
+    IO.println "הקריאות מתייחסות להקשר הסעיף. התאמה לדעה אינה פסק הלכה."
+    IO.println "הקריאות נוסחו בסיוע בינה מלאכותית. יש לבדוק את גבולות התנאי ואת ההקשר במקור."
+  else
+    IO.println s!"{title} {i}.{j} · נוסח המהדורה\n{source}"
+    IO.println "קידוד מחקרי · השיוך לגוף או להגהה, התנאים והתוצאות הם הצעת קריאה. התאמה לדעה אינה פסק הלכה."
+  if !yd && i == 489 && j == 1 && layer != some .gloss then
     if let some (.amount day) := fs.lookup "יום לעומר" then
       if let some (weeks, extra) := omerParts day then
         IO.println s!"חישוב במודל · יום {day} · שבועות שלמים {weeks} · ימים נוספים {extra}"
@@ -160,7 +171,8 @@ def main (args : List String) : IO UInt32 := do
     (includeHeld || !held.contains (idx+1)) &&
     (!matchesOnly || (!c.guards.isEmpty && c.assess fs == .supported))
   if matchesOnly && visible.isEmpty then
-    IO.println "אין התאמה בשורות המוצגות. אפשר להסיר את --matches לעיון בשאר השורות."
+    IO.println (if yd then "אין התאמה עם תנאים מפורשים. אפשר להסיר את --matches לעיון בכל השורות."
+      else "אין התאמה בשורות המוצגות. אפשר להסיר את --matches לעיון בשאר השורות.")
   for (c, idx) in visible do
     let status := (reviews.find? (·.row == idx+1)).map (·.status)
     let tag := if status == some .uncertain then "הייחוס אינו ודאי"
@@ -177,6 +189,10 @@ def main (args : List String) : IO UInt32 := do
       | some .retain => "נבדק · "
       | none => ""
     IO.println s!"\n{idx+1}. {mark}{tag} · {roleName c.role} · {state}"
-    IO.println s!"  במודל · {renderGuards c} ← {c.outcome}"
-    IO.println s!"  נוסח המהדורה [{c.first}–{c.last}] · {c.quote source}"
+    if yd then
+      IO.println s!"  {renderGuards c} ← {c.outcome}"
+      IO.println s!"  [{c.first}–{c.last}] {c.quote source}"
+    else
+      IO.println s!"  במודל · {renderGuards c} ← {c.outcome}"
+      IO.println s!"  נוסח המהדורה [{c.first}–{c.last}] · {c.quote source}"
   return 0
