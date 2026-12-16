@@ -56,6 +56,7 @@ def main (args : List String) : IO UInt32 := do
   IO.println s!"אורח חיים {i}.{j}\n{text}"
   let readings := atAddress i j
   let idx :: inputs := rest | do
+    IO.println s!"לקריאות המפורטות עם החריגים והדעות · lake env lean --run Details.lean {i} {j}"
     for (r, n) in readings.zipIdx do
       display r (n+1)
     return 0

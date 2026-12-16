@@ -52,6 +52,57 @@ def check_orach(texts):
     print(f"All {len(rows):,} Lean readings agree with the index and all {len(seen):,} OC source addresses.")
 
 
+def check_details(texts):
+    """Reconstruct the annotation files from Lean and the independent source.
+
+    Never use the annotation compiler's parser or its word offsets here.
+    A repeated span emits an empty quote. Every fresh span must be contiguous.
+    """
+    run = subprocess.run(["lake", "env", "lean", "--run", "Details.lean", "dump"],
+                         cwd=ROOT, stdout=subprocess.PIPE, check=True)
+    lines = iter(run.stdout.decode("utf-8").splitlines())
+    addresses = iter((s, k) for part, s, k in texts if part == "oc")
+    addr = None
+    count = words = 0
+    for path in sorted((ROOT / "rules/details").glob("From*.txt")):
+        for item in path.read_text(encoding="utf-8").splitlines():
+            if item.startswith("@"):
+                if addr is not None and (not row or end != len(source)):
+                    sys.exit(f"Incomplete seif at {addr}")
+                addr = tuple(map(int, item[1:].split(".")))
+                if addr != next(addresses, None):
+                    sys.exit(f"Out-of-sequence seif at {addr}")
+                source = texts[("oc", *addr)].split()
+                words += len(source)
+                row = start = end = 0
+                continue
+            if item.startswith("H|"):
+                if end or not item[2:]:
+                    sys.exit(f"Unexpected header at {addr}")
+                end = len(item[2:].split())
+                if item[2:] != " ".join(source[:end]):
+                    sys.exit(f"Header mismatch at {addr}")
+                continue
+            row += 1
+            count += 1
+            fields = next(lines, "").split("\t")
+            if len(fields) != 10:
+                sys.exit(f"Missing compiled clause at {addr} row {row}")
+            s, k, j, a, b, layer, role, tests, result, quote = fields
+            if not item.endswith("|"):
+                start = end + 1
+                end += len(item.split("|")[1].split())
+            expected = [*addr, row, start, end]
+            if (not start or list(map(int, [s, k, j, a, b])) != expected or
+                    quote != " ".join(source[start-1:end]) or
+                    item != f"{layer}.{role} {tests}>{result}|" + ("" if item.endswith("|") else quote)):
+                sys.exit(f"Compiled clause mismatch at {addr} row {row}")
+    if (not count or not row or end != len(source) or next(lines, None) is not None
+            or next(addresses, None) is not None):
+        sys.exit("Incomplete annotation round trip")
+    print(f"Checked {count:,} Lean clauses, their guards and spans across {words:,} OC words including headings.")
+
+
 def check():
     parts = read_parts(False)
     result = subprocess.run(["lake", "env", "lean", "--run", "Read.lean", "dump"],
@@ -83,6 +134,7 @@ def check():
             sys.exit(f"Wrong resolution: {r}")
     print(f"All {len(refs):,} citation spans and target statuses checked.")
     check_orach(texts)
+    check_details(texts)
     for path in (ROOT / "ShulchanAruch").rglob("*.lean"):
         if re.search(r"\b(?:sorry|admit|axiom|native_decide)\b", path.read_text(encoding="utf-8")):
             sys.exit(f"Review proof bypass in {path}")

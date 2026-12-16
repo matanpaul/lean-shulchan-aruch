@@ -40,3 +40,7 @@ example : Orach.checkSiman 697
 #print axioms Orach.Cases.small_dimensions_iff
 #print axioms Orach.every_seif_has_rule
 #print axioms Orach.Cases.gap_threshold
+#print axioms Orach.Detail.Group.eval_iff
+#print axioms Orach.Detail.Clause.match_iff
+#print axioms Orach.Detail.mem_select
+#print axioms Orach.Detail.no_trigger_without_facts
