@@ -1,5 +1,7 @@
 # שולחן ערוך ב־Lean 4
 
+[Open the Lab](https://matanpaul.github.io/lean-shulchan-aruch/#en/home) · [למעבדה בעברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/home) · [Data sources and license](#data-sources-and-license) · [מקורות ורישיון](#מקורות-ורישיון)
+
 ## What can a formal model tell us about a text?
 
 [Orach Chayim 55:16](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.55.16?lang=bi) describes two adjoining courtyards. Nine people in the larger courtyard and one in the smaller count together for a minyan. Five in each do not. What about six and four? The passage mentions a majority, but applying that reason to another division of the ten is an interpretive step.
@@ -22,6 +24,45 @@ lake env lean --run Read.lean oc 55 16
 המטרה היא לאפשר לקורא לחזור מלשון הטענה למילות הסעיף, לבחון את ההנחות של כל קריאה ולמצוא מקרים שבהם הקריאות חולקות או מותירות שאלה פתוחה. Lean בודק מה נובע מן ההנחות שקודדו. את התאמת ההנחות למקור צריך לבחון בלימוד הטקסט. המיזם נועד ללימוד ולמחקר ואינו פסק הלכה.
 
 [המיזם המקביל, Lean Israel Law](https://matanpaul.github.io/lean-israel-law/), משתמש באותה דרך עיון בחקיקה הישראלית. בשני המיזמים אפשר לעבור מהטענה הפורמלית אל הסעיף שעליו היא נשענת ולבדוק את ההנחות שביסודה. כאן אפשר גם להשוות בין קריאות של מפרשים שונים באותו סעיף.
+
+## Data sources and license
+
+The [MIT License](LICENSE) covers our original Lean, Python and website code and our original documentation. Source texts, third-party translations, link data and fonts retain their own terms.
+
+**Hebrew text.** We thank [Sefaria](https://www.sefaria.org/texts/Halakhah/Shulchan%20Arukh) for making the four Lemberg editions of Rabbi Yosef Karo’s *Shulchan Aruch*, including the printed glosses of Rabbi Moshe Isserles, available through [Sefaria-Export](https://github.com/Sefaria/Sefaria-Export). Sefaria marks all four as public domain. We preserve the [original exports](source/) and normalize markup and spacing for Lean. [SOURCES.md](SOURCES.md) records the editions, library catalog links and numbering decisions.
+
+| Volume | Lemberg edition | Export |
+| --- | --- | --- |
+| Orach Chayim | Maginei Eretz, 1893 | [Hebrew JSON](source/oc.json.gz) |
+| Yoreh De’ah | Ashlei Ravrevei, 1888 | [Hebrew JSON](source/yd.json.gz) |
+| Even HaEzer | Apei Ravrevei, 1886 | [Hebrew JSON](source/eh.json.gz) |
+| Choshen Mishpat | Hoshen ha-Mishpat, 1898 | [Hebrew JSON](source/cm.json.gz) |
+
+**Commentary and references.** We built the [commentary index](rules/commentary/links.tsv) from [Sefaria’s links dataset](https://developers.sefaria.org/docs/usage-of-our-name-and-logo#links-license), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected five works, grouped the links by passage and removed duplicate references. Our [comparison sources](rules/commentary/comparison-sources.tsv), [follow-up sources](rules/commentary/refinement-sources.tsv) and [external readings](rules/external/oc/sources.tsv) identify the editions consulted. The study summaries, assumptions and formal rules are our interpretations.
+
+We checked [unresolved references](results/README.md) against Torat Emet via Sefaria and Hebrew Wikisource. The Lab also cites [Torat Hayim](https://torat-hayim.com/) and [Yeshivat Birkat Moshe](https://www.ybm.org.il/) in its Yoreh De’ah studies. The Israeli law examples draw on [legislation and parliamentary records from the Knesset](SOURCES.md#ההשוואה-למשפט-הישראלי).
+
+**English translations in the Lab.** The [Explorer](https://matanpaul.github.io/lean-shulchan-aruch/#en/read/oc/55/16) credits each passage. Open **Editions & credits** there for version titles, source links and licenses. We normalized spacing, removed formatting, images and marked footnotes, and joined some split segments for display.
+
+| English text supplied through Sefaria | Terms listed for these editions |
+| --- | --- |
+| Sefaria Community Translation contributors | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Wikisource contributors](https://en.wikisource.org/wiki/Translation:Shulchan_Aruch) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| Hebrew Union College translations by [Jan M. Brahms](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim?tab=versions), [Steven H. Garten and Norman T. Roman](https://www.sefaria.org/Shulchan_Arukh%2C_Even_HaEzer?tab=versions) | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| [Chaim N. Denburg](https://www.nli.org.il/he/books/NNL_ALEPH002610264), *Code of Hebrew Law* | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| [Louis Feinberg, *Section on Charity*](https://www.nli.org.il/he/books/NNL_ALEPH002610269) | Public domain |
+
+Nine additional English passages are AI-assisted project drafts translated from the Lemberg Hebrew and await human review. The Lab uses [DM Sans](https://matanpaul.github.io/lean-shulchan-aruch/fonts/dm-sans-LICENSE.txt) and [Rubik](https://matanpaul.github.io/lean-shulchan-aruch/fonts/rubik-LICENSE.txt) under the SIL Open Font License 1.1.
+
+## מקורות ורישיון
+
+הקוד והתיעוד המקוריים של המיזם מופצים ב[רישיון MIT](LICENSE). לכל מהדורה, תרגום, מאגר קישורים וגופן תנאי שימוש משלו.
+
+תודה ל[ספריא](https://www.sefaria.org/texts/Halakhah/Shulchan%20Arukh) על ארבע [מהדורות למברג](SOURCES.md) של השולחן ערוך לרבי יוסף קארו, ובהן הגהות הרמ״א. ספריא מסמנת את ארבע המהדורות כנחלת הכלל. שמרנו את [קובצי המקור](source/) וניקינו תגיות ורווחים לצורך הקריאה ב־Lean.
+
+את [מפתח הפירושים](rules/commentary/links.tsv) בנינו מ[מאגר הקישורים של ספריא](https://developers.sefaria.org/docs/usage-of-our-name-and-logo#links-license) ברישיון [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). בחרנו חמישה חיבורים, קיבצנו את ההפניות לפי סעיף והסרנו כפילויות. ב[בירור ההפניות](results/README.md) נעזרנו גם בתורת אמת דרך ספריא ובוויקיטקסט. בלימוד יורה דעה נעזרנו גם באתרי תורת חיים וישיבת ברכת משה. [ההשוואה למשפט הישראלי](SOURCES.md#ההשוואה-למשפט-הישראלי) מסתמכת על חקיקה ועל דברי הכנסת. תמציות הפירושים, ההנחות והכללים ב־Lean הם פרי עבודת המיזם.
+
+ב[עמוד העיון](https://matanpaul.github.io/lean-shulchan-aruch/#he/read/oc/55/16) מופיע מקור התרגום לצד כל סעיף מתורגם. תחת **מהדורות וקרדיטים** מופיעים שמות המתרגמים, קישורים למקורות ורישיונות. תשעה תרגומים נוספים הם טיוטות שהכנו בסיוע בינה מלאכותית על פי נוסח למברג והם ממתינים לביקורת אנושית.
 
 ## קריאה במהדורה ובשכבת המחקר
 
