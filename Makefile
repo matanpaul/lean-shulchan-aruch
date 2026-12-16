@@ -21,6 +21,7 @@ check:
 	python3 tools/commentary.py --check
 	python3 tools/experiments.py
 	python3 tools/competition.py --check
+	python3 tools/refinements.py --check
 
 generate:
 	python3 tools/generate.py --write
@@ -36,3 +37,4 @@ consistency:
 	python3 tools/commentary.py --write
 	python3 tools/experiments.py --write
 	python3 tools/competition.py --write
+	python3 tools/refinements.py --write
