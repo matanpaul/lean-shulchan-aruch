@@ -45,7 +45,7 @@ EDITIONS = {e.part: e for e in (
     Edition("cm", "ChoshenMishpat", "חושן משפט", ROOT / "rules/cm", ROOT / "results/cm"),
 )}
 DRAFT = ("**טיוטת מחקר בסיוע בינה מלאכותית** · החלוקה, השיוך לגוף או להגהה, התנאים והתוצאות "
-         "טעונים בדיקה מול הסעיף השלם. המיפוי הסמנטי חלקי. אין להסיק מכאן פסק הלכה.")
+         "טעונים בדיקה מול הסעיף השלם. רק שורה המסומנת ״מופה״ קושרה לשיטה, שאלה ותוצאה. אין להסיק מכאן פסק הלכה.")
 
 
 
@@ -159,6 +159,12 @@ def render_guards(guards):
 
 def make(parts, edition=OC):
     readings = read(parts, edition.src, edition.part)
+    mapped = set()
+    if edition not in (OC, YD):
+        path = ROOT / "rules/consistency" / f"{edition.part}.tsv"
+        with path.open(encoding="utf-8", newline="") as f:
+            mapped = {(int(t["siman"]), int(t["seif"]), int(t["row"]))
+                      for t in csv.DictReader(f, delimiter="\t")}
     namespace = f"ShulchanAruch.{edition.module}.Detail"
     src = edition.src.relative_to(ROOT)
     header = f"-- Generated from {src} by tools/details.py. Read within the cited seif."
@@ -235,6 +241,8 @@ def make(parts, edition=OC):
                     lines.append("  " + c.lean() + ",")
                     link = f"[{k}.{v}](../../{code.relative_to(ROOT)}#L{len(lines)})"
                     label = ("מ" if c.layer == "M" else "ה") + " · " + ROLES[c.role]
+                    if edition not in (OC, YD) and c.role not in NOTES:
+                        label += " · מופה" if (s, k, v) in mapped else " · טיוטה"
                     page.append(f"| {link} | {label} | {render_guards(c.guards)} | "
                                 f"{escape(c.outcome, quote=False)} | {escape(c.excerpt, quote=False)} |")
                     stats[c.role] += 1

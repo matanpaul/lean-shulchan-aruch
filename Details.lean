@@ -137,7 +137,7 @@ def main (args : List String) : IO UInt32 := do
     | return ← invalid "Usage: lake env lean --run Details.lean [oc|yd|eh|cm|get|halitzah] SIMAN SEIF [--body|--gloss] [--matches] [--include-quarantined] ['NAME=yes|no|N|?' ...]"
   let some i := s.toNat? | return ← invalid "מספר סימן לא תקין"
   let some j := k.toNat? | return ← invalid "מספר סעיף לא תקין"
-  let some source := sourceAt part i j | return ← invalid "אין סעיף כזה"
+  let some source := sourceAt code i j | return ← invalid "אין סעיף כזה"
   let reviews := if code == "oc" then ShulchanAruch.Research.reviews i j else []
   let some raw := book.chapters[i-1]?.bind (·[j-1]?)
     | return ← invalid "אין קידוד לסעיף זה"
@@ -174,7 +174,7 @@ def main (args : List String) : IO UInt32 := do
     IO.println s!"{title} {i}.{j} · נוסח המהדורה\n{source}"
     IO.println "קידוד מחקרי · השיוך לגוף או להגהה, התנאים והתוצאות הם הצעת קריאה. התאמה לדעה אינה פסק הלכה."
   if code != "oc" && !yd then
-    IO.println "טיוטה בסיוע בינה מלאכותית · המיפוי הסמנטי חלקי. יש לבדוק כל קריאה מול הסעיף השלם."
+    IO.println "טיוטה בסיוע בינה מלאכותית · הסימון מופה מציין קישור לשיטה, שאלה ותוצאה. יש לבדוק כל קריאה מול הסעיף השלם."
   if code == "oc" && i == 489 && j == 1 && layer != some .gloss then
     if let some (.amount day) := fs.lookup "יום לעומר" then
       if let some (weeks, extra) := omerParts day then
@@ -209,6 +209,8 @@ def main (args : List String) : IO UInt32 := do
       | some .correct => "קידוד מתוקן · "
       | some .retain => "נבדק · "
       | none => ""
+    let mark := if code == "oc" || yd || !c.role.operational then mark
+      else if (book.profile i j).tags.any (·.row == idx+1) then "מופה · " else "טיוטה · "
     IO.println s!"\n{idx+1}. {mark}{tag} · {roleName c.role} · {state}"
     if yd then
       IO.println s!"  {renderGuards c} ← {c.outcome}"
