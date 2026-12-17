@@ -77,6 +77,15 @@
 - [Arukh HaShulchan, Even HaEzer 156:15](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.156.15) · ״וזהו דעת רבינו הרמ"א וכן יש להורות״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
 - [Arukh HaShulchan, Even HaEzer 156:16](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.156.16) · ״ולא בדקוהו אם גמרו שערו וצפרניו״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
 
+### ב״ח אבן העזר קנו, ח, טלטול בשבת ושהיית שלושים יום · פירוש מפורש
+
+לטענת הב״ח בפירוש התוספות, האיסור לטלטל בשבת בן שמונה ודאי שלא גמרו סימניו מעיד שאין אפשרות להוציאו מתורת נפל בשהייה. לכן לשיטה זו גם אם שהה הוא נפל ודאי, ואילו כשגיל ההיריון אינו ידוע הוא ספק. הב״ח מבחין בפירוש בין קריאתו בטור לבין פירושו ברמב״ם. הוא אינו מפרש כאן את דין הגט בקסד.
+
+- [Bach, Even HaEzer 156:8:1](https://www.sefaria.org/Bach,_Even_HaEzer.156.8.1) · ״אף בשהה ל' יום נמי הוי נפל ודאי בדלא גמרו״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+- [Bach, Even HaEzer 156:8:1](https://www.sefaria.org/Bach,_Even_HaEzer.156.8.1) · ״ואם אינו ידוע ספק נפל הוא״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+- [Bach, Even HaEzer 156:8:1](https://www.sefaria.org/Bach,_Even_HaEzer.156.8.1) · ״דהרמב"ם סובר כל ששהה ל' אינו נפל אפילו לא גמרו״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+- [Bach, Even HaEzer 156:8:1](https://www.sefaria.org/Bach,_Even_HaEzer.156.8.1) · ״אבל רבינו פוסק כדעת התוס' דבעינן תרתי״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+
 ### בית יוסף קנו, יב, לעומת הטור והגהת הרמ״א קנו, ד · פירוש מפורש
 
 הטור דן במי שאין ידוע לכמה נולד. אם חי שלושים יום וחסרים סימנים, התוצאה בטור היא ספק. הרמ״א מביא את דרישת הסימנים בתוך הדיון באותו ספק. הבית יוסף מקשה על הדרישה ומעלה שאפילו בבן שמונה ייתכן שלרשב״ג די בשהייה. לשון האפשרות שלו מחזקת את פירוש המגיד משנה בלי להכריע במפורש את תחום הסיפא בקסד.
@@ -86,6 +95,15 @@
 - [Shulchan Arukh, Even HaEzer 156:4](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.156.4) · ״וי"א דוקא שגמרו שעריו״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Beit Yosef, Even HaEzer 156:12:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.156.12.1) · ״ואפי' בבן ח' נמי איכא למימר״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
 - [Beit Yosef, Even HaEzer 156:12:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.156.12.1) · ״ואפילו לא גמרו שערו וצפרניו״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+
+### בני אהובה על הרמב״ם, יבום וחליצה א, ה · פירוש מפורש
+
+לדעת בעל בני אהובה, בבן שמונה ודאי גמר סימנים לבדו מעורר ספק אם התעכבה הלידה. את לשון ״ולד שלם״ בהלכות מילה הוא מפרש על פי ההלכה הסמוכה הדנה בספק. ביישוב דברי הטור הוא מפרש שאף לרשב״ג שהייה מועילה דווקא בגמר סימנים. כך הוא מסביר מדוע נזכרה השהייה לבדה בדברי רשב״ג.
+
+- [Benei Ahuvah on Mishneh Torah, Levirate Marriage and Release 1:5:1](https://www.sefaria.org/Benei_Ahuvah_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.1) · ״אבל אם נגמר בסימניו הרי כאן מקום ספק״ · Friedberg Edition · Public Domain
+- [Benei Ahuvah on Mishneh Torah, Levirate Marriage and Release 1:5:1](https://www.sefaria.org/Benei_Ahuvah_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.1) · ״אין הכוונה לודאי בר קיימא רק לספק״ · Friedberg Edition · Public Domain
+- [Benei Ahuvah on Mishneh Torah, Levirate Marriage and Release 1:5:1](https://www.sefaria.org/Benei_Ahuvah_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.1) · ״דאף רשב"ג מודה דבלי גמר סימנים לא מועיל שהייה״ · Friedberg Edition · Public Domain
+- [Benei Ahuvah on Mishneh Torah, Levirate Marriage and Release 1:5:1](https://www.sefaria.org/Benei_Ahuvah_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.1) · ״וכי מהני שהייה בגמר סימנים״ · Friedberg Edition · Public Domain
 
 ### שו״ת רבי עקיבא איגר, מהדורה קמא צח, מענה לחתנו · פירוש מפורש
 
@@ -136,6 +154,17 @@
 - [Mishneh Torah, Circumcision 1:13](https://www.sefaria.org/Mishneh_Torah,_Circumcision.1.13) · ״וּשְׂעָרוֹ לָקוּי וְאֵין צִפָּרְנָיו שְׁלֵמִין״ · Torat Emet 370 · CC-BY-NC
 - [Mishneh Torah, Circumcision 1:13](https://www.sefaria.org/Mishneh_Torah,_Circumcision.1.13) · ״אִם שָׁהָה שְׁלֹשִׁים יוֹם הֲרֵי הוּא וָלָד שֶׁל קַיָּמָא״ · Torat Emet 370 · CC-BY-NC
 
+### נימוקי יוסף יבמות כה ע״א בדפי הרי״ף, ד״ה בר ז׳, מול הריטב״א פ ע״ב · מובא בשם מקור אחר
+
+בנוסח נימוקי יוסף, לאחר הבאת הדעה המצריכה שני תנאים באה הגבלה לספק שמונה ספק תשעה. בבן שמונה ודאי כתוב במפורש ״או״. הקטע חתום בשם הריטב״א, אלא שבחידושיו בסוף אותו דיון נאמר ״וגמר״. גם ייחוס הדעה הראשונה שונה בין הנוסחים. אין למנות את הקטעים כשתי עדויות עצמאיות ללשון אחת.
+
+- [Nimukei Yosef on Yevamot 25a:15](https://www.sefaria.org/Nimukei_Yosef_on_Yevamot.25a.15) · ״וזה נראה דעת הרמב"ן ז"ל״ · Vilna Edition · Public Domain
+- [Nimukei Yosef on Yevamot 25a:15](https://www.sefaria.org/Nimukei_Yosef_on_Yevamot.25a.15) · ״דבעי תרתי בספק בן תשעה ספק בן ח'״ · Vilna Edition · Public Domain
+- [Nimukei Yosef on Yevamot 25a:15](https://www.sefaria.org/Nimukei_Yosef_on_Yevamot.25a.15) · ״סגי ליה בשהייה או בגמר סימנין״ · Vilna Edition · Public Domain
+- [Ritva on Yevamot 80b:4](https://www.sefaria.org/Ritva_on_Yevamot.80b.4) · ״וזה נראה דעת הרמב"ם ז"ל״ · Chidushei HaRitva Yevamot; Lvov, 1861. · Public Domain
+- [Ritva on Yevamot 80b:4](https://www.sefaria.org/Ritva_on_Yevamot.80b.4) · ״דסגי ליה בשהייה וגמר סמניו״ · Chidushei HaRitva Yevamot; Lvov, 1861. · Public Domain
+- [Ritva on Yevamot 80b:4](https://www.sefaria.org/Ritva_on_Yevamot.80b.4) · ״דבן ח' ודאי לא מהני לי' שהי' ולא גמר סימני'״ · Chidushei HaRitva Yevamot; Lvov, 1861. · Public Domain
+
 ### מגיד משנה, יבום וחליצה א, כב ובית יוסף קסד, יב–יד · פירוש מפורש
 
 המגיד משנה מפרש את ״אם הפילה״ של הרמב״ם על ולד שחסרים בו גם החודשים וגם הסימנים. את ״ואם ילדה״ הוא מפרש על גמר סימנים וספק חודשים. בסיום הוא מונה את השהייה ואת ודאות החודשים כשתי דרכים לפטור ומפנה לדבריו הקודמים. בבית יוסף ההסבר הראשון שייך לדין ״יחזור ויקיים״, הוא הדין שבסעיף ה. מכאן חשיבות קריאת סעיפים ה–ו ברצף.
@@ -153,9 +182,9 @@
 - [Rashba on Yevamot 80b:1](https://www.sefaria.org/Rashba_on_Yevamot.80b.1) · ״ומיהו אפשר דלרשב"ג אם נשתהה שלשים יום״ · Gerlitz edition, published by Oraita · Public Domain
 - [Rashba on Yevamot 80b:1](https://www.sefaria.org/Rashba_on_Yevamot.80b.1) · ״וכרשב"ג בשלא נגמרו סימניו כל ששהה שלשים יום״ · Gerlitz edition, published by Oraita · Public Domain
 
-### בית שמואל קנו ס״ק ג מול קסד ס״ק יא, תעתיק מהדורת וילנה · מובא בשם מקור אחר
+### בית שמואל קנו ס״ק ג מול קסד ס״ק יא, התעתיק המסומן וילנה · מובא בשם מקור אחר
 
-בתעתיק קנו נמסר בשם הריב״ש ״לרבנן ... מהני״ ואילו בקסד ס״ק יא, בדיבור המתחיל ״שלא נודע אם כלו חדשיו״, נמסר ״לרבנן לא מהני״. הנוסח השני מתאים לתשובה עצמה באשר לרבנן. באשר לרשב״ג הוא מסכם בהחלטיות מה שבתשובה נאמר גם בלשון אפשרות. יש לשמר את הפער בין הדיווחים ולוותר על ראיית הדיווח בקנו כעדות חיובית לשיטת רבנן. מכאן אין הוכחה מה גרם להבדל בנוסח.
+בתעתיק קנו נמסר בשם הריב״ש ״לרבנן ... מהני״ ואילו בקסד ס״ק יא, בדיבור המתחיל ״שלא נודע אם כלו חדשיו״, נמסר ״לרבנן לא מהני״. הנוסח השני מתאים לתשובה עצמה באשר לרבנן. באשר לרשב״ג הוא מסכם בהחלטיות מה שבתשובה נאמר גם בלשון אפשרות. יש לשמר את הפער בין הדיווחים ולוותר על ראיית הדיווח בקנו כעדות חיובית לשיטת רבנן. מכאן אין הוכחה מה גרם להבדל בנוסח. בדפוס פיורדא מופיעה השלילה בשני המקומות.
 
 - [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״לרבנן בן ח' בודאי מהני״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 164:11](https://www.sefaria.org/Beit_Shmuel.164.11) · ״לרבנן לא מהני אף שהה ואף גמרו״ · Vilna, 1876 · Public Domain
@@ -211,6 +240,36 @@
 
 - [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״ה"ה בוודאי בן ח' נמי סמכינן״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״אם שהה שלשים יום אפי' לא גמרו שערות״ · Vilna, 1876 · Public Domain
+
+### שו״ת התשב״ץ ג, רמב, בן שמונה בלא גמר סימנים · פירוש מפורש
+
+התשב״ץ מחיל במפורש את דברי הרמב״ם על הנולד בשמיני שחסרו לו סימנים. אחרי שלושים יום הוא ודאי ילוד. הוא דוחה את הצורך בשני התנאים מפני שהתוספתא מבחינה בין שלוש דעות. לדבריו, חומרת רבנן בבן שמונה ודאי וקולתם בספק חודשים יכולות לדור יחד. בנדון שלפניו לא נודע אם נגמרו הסימנים.
+
+- [Sefer HaTashbetz, Part III 242:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.242.3) · ״ולא נודע אם גמרו סימניו אם לא״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 242:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.242.3) · ״הוא הדין מי שנולד לח' ולא גמרו סימניו״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 242:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.242.3) · ״ואם שהה ל' יום הוי ודאי ילוד״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 242:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.242.3) · ״דשלש מחלוקת בדבר רבנן ור' ורשב"ג״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 242:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.242.3) · ״ומקילי בספק כלו לו חדשיו״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+
+### שו״ת התשב״ץ ג, רפה, ההבדל בין שהייה לאי־שהייה · פירוש מפורש
+
+התשב״ץ מבחין בין שתי תוצאות בבן שמונה חסר סימנים. מי שהתקיים שלושים יום הוא ודאי ילוד, ומי שלא התקיים נשאר בספק שאינו מתיר ייבום. בנדון שלו הבת חייתה שלושה ימים והסימנים לא נבדקו. את חיוב הגט הוא מנמק בכך שהיבם בא עליה דרך נישואין. אין להעתיק את החיוב למקרה של שהייה מלאה.
+
+- [Sefer HaTashbetz, Part III 285:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.285.3) · ״וילד' בת שנתקיימ' ג' ימים״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 285:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.285.3) · ״לא גמרו סימניו אם נתקיים ל' יום הוי ודאי ילוד״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 285:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.285.3) · ״אם לא נתקיים הוי ספק נפל״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 285:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.285.3) · ״וכן צריכה גט שכיון שדרך נישואין בא עליה״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+
+### שו״ת התשב״ץ ג, רנז ושכז, עדות על חסרון הסימנים · גבול הראיה
+
+בתשובה שכז התשב״ץ חוזר למעשה שברפה ומצטט את תשובתו ברנז. הוא מבדיל בין מומים אחרים לבין גמר השער והציפורניים. בהעדר בדיקה אינו מצרף חסרון סימנים לחסרון חודשים. ההקלה בדיעבד ברנז מוגבלת לעדות מפורשת ולמנהג קטלוניה לפי הרשב״א. באותה תשובה הוא מסביר כיצד אפשרית שהייה גם בחסרון סימנים.
+
+- [Sefer HaTashbetz, Part III 327:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.327.3) · ״בענין היבמה הנזכרת למעלה בסי' רפ"ה״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 327:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.327.3) · ״ועכשו שלא נבדקה נאסרה מן הספק״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 327:3](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.327.3) · ״ולמעלה בסי' רנ"ז כתבתי אל המתיר״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 257:1](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.257.1) · ״ואם יש עדים שהוא ודאי בן ח' שלא גמרו סימניו״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 257:1](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.257.1) · ״יש להקל בדיעבד ע"פ הרשב"א ז"ל בגליל קטלוני'״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
+- [Sefer HaTashbetz, Part III 257:1](https://www.sefaria.org/Sefer_HaTashbetz,_Part_III.257.1) · ״והוא דעת רשב"ג ז"ל שלא הזכיר אלא שיהוי״ · Sefer ha-tashbetz, Lemberg, 1891 · Public Domain
 
 ### משפטי עוזיאל ה, אבן העזר עו, מסגרת התשובה · גבול הראיה
 

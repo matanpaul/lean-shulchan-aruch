@@ -254,6 +254,44 @@ def render(code, kind, cases, sources):
     return "\n".join(out)
 
 
+SCAN = KEY + " witness page url reading note"
+
+
+def print_audit(reviews, topics, scans):
+    """Check the binding and render manual image observations separately from API quotes."""
+    grouped, seen = defaultdict(list), set()
+    for scan in scans:
+        addr = tuple(int(scan[k]) for k in KEY.split())
+        mark = scan["url"], scan["reading"]
+        require(addr in reviews and reviews[addr]["reason"] == "open" and mark not in seen
+                and re.fullmatch(r"https://[^\s()]+", scan["url"]) and re.search("[א-ת]", scan["reading"]),
+                f"Invalid printed witness {addr}")
+        seen.add(mark)
+        grouped[addr].append(scan)
+    require(set(grouped) == {k for k, r in reviews.items() if r["reason"] == "open"},
+            "Printed evidence required for every open pair")
+    out = ["# Even HaEzer · Printed witnesses", "",
+           "[Studies and digital texts](refinements.md) · [Observation ledger](../../../rules/commentary/eh/facsimiles.tsv)", "",
+           "These are manual readings of page images. The checks bind each observation to its pair. "
+           "They cannot verify the image or determine the author’s original wording. "
+           "The Hebrew snippets identify the lines, with punctuation and spacing normalized.", "",
+           "The title pages identify [Apei Ravrevei, Fürth](https://books.google.com/books?id=AGcZGIlZ5n4C&pg=PP5) "
+           "(1726 in the catalog), [Maharil, Kraków](https://www.daat.ac.il/daat/vl/mahril/mahril01.pdf#page=1) "
+           "and [Pesakim u-Khetavim, Venice](https://archive.org/details/pesakimukhetavim00isse/page/n4/mode/1up). "
+           "A commentary quoting a responsum is an indirect witness. Earlier prints cannot establish "
+           "what appeared in a later edition identified only by a digital label. In particular the "
+           "[catalog record](https://iiif.nli.org.il/IIIFv21/990017220450205171/manifest) says Lemberg "
+           "where the commentary transcription says Vilna 1876. The point at which any variation entered "
+           "the transmission remains unknown.", ""]
+    for topic in topics:
+        addr = tuple(int(topic[k]) for k in KEY.split())
+        out.extend([f"## {addr[0]}:{addr[1]} · {topic['title']}", "", topic["remaining"], ""])
+        for r in grouped[addr]:
+            out.extend([f"### [{r['witness']} · {r['page']}]({r['url']})", "",
+                        f"> {r['reading']}", "", r["note"], ""])
+    return "\n".join(out)
+
+
 def followup(reviews, sources, topics):
     """Read the three questions in the specified order, using the same evidence ledger."""
     out = ["# Even HaEzer · Three open questions", "",
@@ -262,8 +300,8 @@ def followup(reviews, sources, topics):
            "[Evidence](../../../rules/commentary/eh/sources.tsv)", "",
            "Each question starts with the original pair. The examples test specific readings. "
            "They leave the baseline unchanged and provide no practical ruling. "
-           "Differences in wording refer to the digital texts cited here. "
-           "They have not been checked against images of the printed editions.", ""]
+           "See the [printed witnesses](print-audit.md) for page images, variant readings "
+           "and the limits of each identification.", ""]
     seen = set()
     for topic in topics:
         key = tuple(int(topic[name]) for name in KEY.split())
@@ -298,7 +336,8 @@ def build(code, online=False):
     results = ROOT / "results/consistency" / code
     files = {results / path: render(code, kind, reviews, sources) for kind, path in KINDS.items()}
     if code == "eh":
-        topics = table(src / "followup.tsv", KEY + " title analysis remaining sequence")
+        topics = list(table(src / "followup.tsv", KEY + " title analysis remaining sequence"))
+        files[results / "print-audit.md"] = print_audit(reviews, topics, table(src / "facsimiles.tsv", SCAN))
         files[results / "refinements.md"] = followup(reviews, sources, topics)
     files[results / "review.jsonl"] = "".join(
         json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for _, r in sorted(reviews.items()))

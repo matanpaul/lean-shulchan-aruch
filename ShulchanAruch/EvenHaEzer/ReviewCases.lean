@@ -101,6 +101,41 @@ example : bothTests.map (·.assess (eighth .missing)) = [.excluded, .pending] :=
 example : bothTests.map (·.assess (eighth .yes)) = [.excluded, .supported] := by decide
 example : later.map (·.assess (eighth .yes)) = [.excluded, .supported] := by decide
 
+-- EH 50.1. Compare immediate protest after discovery of a defect with
+-- initial silence followed by protest, without a prior stipulation
+-- (Chelkat Mechokek 39.9). This supplies a premise to the proof test.
+private def defect (immediate proof : Value) :=
+  refund.map (·.assess (money immediate proof))
+example : defect .no .yes = [.supported, .excluded] := by decide
+example : defect .yes .missing = [.excluded, .pending] := by decide
+example : defect .missing .yes = [.pending, .pending] := by decide
+
+-- EH 118.19. In the two custody arrangements of Maharil 61, a trustee
+-- acting for the couple can count as receipt. Mere delayed payment cannot.
+-- Test the proposed application to conversion with no intervening death.
+private def trustee (forCouple : Value) :=
+  dowry.map (·.assess (payment forCouple .no .yes))
+example : trustee .yes = [.excluded, .supported] := by decide
+example : trustee .no = [.excluded, .excluded] := by decide
+example : trustee .missing = [.excluded, .pending] := by decide
+
+-- EH 164.6. Fix a known eighth-month birth, thirty days of survival
+-- and verified incomplete signs. Compare status alone before any
+-- inference about the marriage or a get. Unexamined signs are outside
+-- this test (Tashbetz III 257, 327).
+private inductive Status | viable | doubtful | nefel deriving DecidableEq
+private inductive Account | tashbetz | beitMeir | bachOnTosafot
+private def afterThirty (a : Account) (incompleteVerified : Value) : Option Status :=
+  match incompleteVerified, a with
+  | .yes, .tashbetz => some .viable      -- III 242, 285
+  | .yes, .beitMeir => some .doubtful    -- EH 156.5
+  | .yes, .bachOnTosafot => some .nefel  -- EH 156.8
+  | _, _ => none
+private def positions (v : Value) :=
+  [Account.tashbetz, .beitMeir, .bachOnTosafot].map (afterThirty · v)
+example : positions .yes = [some .viable, some .doubtful, some .nefel] := by decide
+example : positions .missing = [none, none, none] := by decide
+
 end FollowUp
 
 end ShulchanAruch.EvenHaEzer.Detail.ReviewCases
