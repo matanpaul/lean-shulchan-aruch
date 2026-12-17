@@ -166,6 +166,8 @@ async function explorer(parts,turn){
  const experiment=Object.keys(cases).find(id=>cases[id].part===p&&cases[id].s===s&&cases[id].k===k)
  const pairs=comparisons.filter(c=>c.part===p&&c.s===s&&c.k===k)
  const study=passageStudy(p,s,k,parts[8])
+ const question=[p,s,k].join('-')
+ const hasQuestion=library.meta.beyond.includes(question)
  const labLink=library.meta.rules[p]?.some(([i,j])=>s===i&&k===j)
  const appendix=b.sizes.length===1
  const opt=(v,x,label,disabled=false)=>`<option value="${v}" ${v===x?'selected':''} ${disabled?'disabled':''}>${label}</option>`
@@ -213,7 +215,8 @@ async function explorer(parts,turn){
  <div id="lean-margin"><h2 class="micro">${icon('list',19)}${t('Lean readings','קריאות ב־Lean')} ${page.rows?'· '+page.rows.length:''}</h2>
  <p>${t('Select a reading to see its conditions and the corresponding Hebrew words.','בחרו קריאה כדי לראות את התנאים ואת מילות המקור שלה.')}</p>
  ${p==='yd'?`<p class="warning">${t('Provisional readings, edited with AI assistance.','קריאות ראשוניות שנערכו בסיוע בינה מלאכותית.')}</p>`:''}
- ${labLink||pairs.length?`<div class="reader-labs">
+ ${labLink||hasQuestion||pairs.length?`<div class="reader-labs">
+ ${hasQuestion?`<a href="${href('beyond/'+question)}">${icon('arrow',17)}${t('Beyond the Example','מעבר לדוגמה')}</a>`:''}
  ${labLink?`<a id="to-lab" href="${href('lab/'+p+'/'+s+'/'+k)}">${icon('play',17)}${t('Test these rules','בדיקת הכללים')}</a>`:''}
  ${pairs.map(c=>`<a href="${href('compare/'+c.id)}">${icon('book',17)}${t('Compare','השוואה')} · ${esc(c.title[lang])}</a>`).join('')}
  </div>`:''}

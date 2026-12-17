@@ -3,6 +3,7 @@ function playgroundNav(){
  const total=Object.values(library.meta.rules).reduce((n,x)=>n+x.length,0)
  const sections=[
   ['gallery','play',t('Guided cases','ניסויים מודרכים'),Object.keys(cases).length],
+  ['beyond','beyond',t('Beyond the Example','מעבר לדוגמה'),library.meta.beyond.length],
   ['studies','study',t('Commentators','מפרשים'),studyList().length],
   ['comparisons','compare',t('Compare readings','השוואת קריאות'),comparisons.length],
   ['lab','lab',t('Rule lab','מעבדת הכללים'),total]
