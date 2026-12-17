@@ -2,7 +2,7 @@
 
 [חזרה למפתח](README.md) · [כללי איתור](../../tools/print_audit.py)
 
-נמצאו 17 שורות לבירור לפי גבולות הדפוס, לשון התנאים או התוצאה. השיוך המשוער לגוף או להגהה נשמר לעיון. גודל האותיות לבדו אינו מזהה את המחבר.
+נמצאו 19 שורות לבירור לפי גבולות הדפוס, לשון התנאים או התוצאה. השיוך המשוער לגוף או להגהה נשמר לעיון. גודל האותיות לבדו אינו מזהה את המחבר.
 
 הבדיקה מזהה ערבוב דפוס רגיל וקטן, הבדל בין הדפוס לשיוך שהוצע, סימן הגהה בתוך שורת גוף ומילים שהופעתן בדפוס קטן מצריכה בירור. גם התאמה מקרית של מילה אחת יכולה לעורר התראה.
 
@@ -21,7 +21,9 @@
 | [82.5.3](From081.md#סימן-82) | M | regular | small_guard_only | 908dd6f84a2477a6 |
 | [82.5.7](From081.md#סימן-82) | M | regular | small_guard_only | d200a7b48ea279f4 |
 | [82.5.9](From081.md#סימן-82) | M | regular | small_guard_only | ee0b2cc216e75ee9 |
+| [142.4.1](From121.md#סימן-142) | M | regular | small_outcome_only | 5accba557870665d |
 | [163.1.4](From161.md#סימן-163) | M | regular | small_outcome_only | 1589a9e29b6fa9e0 |
 | [163.2.1](From161.md#סימן-163) | M | regular | small_guard_only | c4bf5c582dcc6c2a |
 | [163.2.2](From161.md#סימן-163) | M | regular | small_guard_only | de21f76d9c72fb6c |
 | [163.2.3](From161.md#סימן-163) | M | regular | small_guard_only | c2ce561a922b9adf |
+| [164.6.6](From161.md#סימן-164) | M | regular | small_guard_only | 3fbaa0af57a46231 |

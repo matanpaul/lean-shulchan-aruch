@@ -12,7 +12,7 @@
     "volume": "ShulchanAruch.Yoreh.Detail.volume"
   },
   "eh": {
-    "mapping": "partial",
+    "mapping": "complete",
     "source": "rules/eh",
     "module": "ShulchanAruch.EvenHaEzer.Details",
     "volume": "ShulchanAruch.EvenHaEzer.Detail.volume"

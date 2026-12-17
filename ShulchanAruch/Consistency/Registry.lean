@@ -13410,6 +13410,141 @@ private def ehChapter1 : Array Profile := #[
   ⟨[⟨1, "main", "procreation", "exempt"⟩, ⟨3, "gloss_reported", "unmarried", "forbidden"⟩], [], []⟩
 ]
 
+private def ehChapter2 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "gloss", "offspring", "unfit"⟩, ⟨3, "gloss", "dowry", "permitted"⟩, ⟨4, "gloss", "litigation", "forbidden"⟩, ⟨5, "gloss", "relations", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "valid"⟩, ⟨2, "main", "marry", "permitted"⟩, ⟨3, "gloss", "dispute", "suspect"⟩, ⟨4, "main", "lineage", "suspect"⟩, ⟨5, "main", "distance", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lineage", "uncertain"⟩, ⟨2, "main", "investigation", "eight"⟩, ⟨3, "main", "investigation", "ten"⟩], [[.anyOf [.fact "משפחת כהנים"], .anyOf [.fact "משפחת לויים או ישראלים"]]], [⟨"investigation", "main", [.anyOf [.fact "יש ערער"], .anyOf [.fact "משפחת כהנים", .fact "משפחת לויים או ישראלים"]]⟩]⟩,
+  ⟨[⟨1, "main", "silence", "suspect"⟩, ⟨2, "gloss_opinion", "scope", "suspect_family"⟩, ⟨3, "gloss", "silence", "insufficient"⟩, ⟨5, "gloss", "early_admission", "yes"⟩, ⟨6, "gloss", "conduct", "praised"⟩, ⟨7, "gloss_opinion", "admission", "selective"⟩, ⟨8, "gloss", "admission", "no"⟩, ⟨9, "gloss", "family_admission", "no"⟩, ⟨10, "gloss", "caution", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "widow", "forbidden"⟩, ⟨2, "main", "exit", "no"⟩, ⟨5, "gloss_opinion", "presumption", "widow"⟩, ⟨6, "gloss", "daughter_exit", "yes"⟩, ⟨8, "main", "marry", "investigate"⟩, ⟨9, "main", "exit", "yes"⟩, ⟨10, "gloss", "disclosure", "restricted"⟩, ⟨11, "gloss", "private_disclosure", "preferred"⟩, ⟨12, "gloss", "scope", "assimilated"⟩], [], [⟨"exit", "main", [.anyOf [.fact "נשאה כהן"], .anyOf [.fact "אלמנה ממשפחת ספק חלל", .fact "נתערב חלל ודאי", .fact "נתערב ממזר או ספק ממזר"]]⟩]⟩,
+  ⟨[⟨1, "main", "match", "scholar"⟩, ⟨2, "main", "match", "charity"⟩, ⟨3, "main", "match", "teacher"⟩, ⟨4, "gloss", "designation", "curse"⟩, ⟨5, "gloss", "scope_unlearned", "limited"⟩, ⟨6, "gloss_opinion", "niece", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lepers", "forbidden"⟩, ⟨2, "main", "epilepsy", "forbidden"⟩, ⟨3, "main", "recurrence", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "main", "union", "risky"⟩, ⟨3, "main", "marry", "preferred"⟩], [[.anyOf [.fact "עם הארץ"], .anyOf [.fact "תלמיד חכם"]]], [⟨"marry", "main", [.anyOf [.fact "מבקש לשאת כהנת"], .anyOf [.fact "עם הארץ", .fact "תלמיד חכם"]]⟩]⟩,
+  ⟨[⟨1, "main", "age_mismatch", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "main", "marry", "permitted"⟩], [], [⟨"marry", "main", [.anyOf [.fact "דעתו לגרשה"]]⟩]⟩,
+  ⟨[⟨1, "main", "separate_cities", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter3 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "priest_claim", "no"⟩, ⟨2, "gloss_opinion", "honors", "permitted"⟩, ⟨4, "gloss_custom", "honors", "practiced"⟩, ⟨5, "main", "gifts", "forbidden"⟩, ⟨6, "main", "restrictions", "apply"⟩, ⟨7, "main", "lashes", "liable"⟩, ⟨8, "gloss", "partner", "scope"⟩, ⟨9, "main", "status", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness", "valid"⟩, ⟨2, "gloss_opinion", "signature", "evidence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priesthood", "witness"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "childhood_memory", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "father_status", "inherited"⟩, ⟨2, "gloss", "presumption", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priest_status", "demoted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priest_status", "uncertain"⟩, ⟨2, "main", "terumah", "forbidden"⟩, ⟨3, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "impurity", "forbidden"⟩, ⟨3, "main", "lashes", "liable"⟩, ⟨4, "gloss", "priesthood", "invalid"⟩], [], []⟩
+]
+
+private def ehChapter4 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marry", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "main", "marry", "permitted"⟩], [], [⟨"marry", "main", [.anyOf [.fact "עמוני או מואבי"]]⟩]⟩,
+  ⟨[⟨1, "main", "entry", "third"⟩], [], []⟩,
+  ⟨[⟨1, "main", "generation", "second"⟩], [], []⟩,
+  ⟨[⟨1, "main", "maternal_status", "inherited"⟩, ⟨2, "main", "paternal_case", "fit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "defective"⟩, ⟨2, "main", "daughter", "fit"⟩, ⟨3, "main", "second_father", "second"⟩, ⟨4, "opinion", "first_father", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "father"⟩, ⟨2, "main", "child", "stricter"⟩, ⟨3, "main", "daughter", "egyptian"⟩, ⟨4, "gloss", "daughter", "allowed"⟩, ⟨5, "gloss", "variant", "egyptian"⟩], [], [⟨"child", "main", [.anyOf [.fact "זוג עמוני ומצרי"]]⟩]⟩,
+  ⟨[⟨1, "main", "entry", "third"⟩], [], []⟩,
+  ⟨[⟨1, "main", "entry", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "entry", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kiddushin", "suspect"⟩, ⟨2, "opinion", "kiddushin", "suspect"⟩, ⟨3, "gloss", "kiddushin", "suspect"⟩], [], []⟩,
+  ⟨[⟨2, "main", "mamzer", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "mamzer"⟩, ⟨2, "opinion", "child", "uncertain"⟩, ⟨3, "gloss", "child", "fit"⟩, ⟨4, "gloss", "condition", "no_suspicion"⟩, ⟨5, "gloss", "suspicion", "yes"⟩, ⟨6, "gloss", "viability", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "children", "fit"⟩, ⟨2, "main", "woman", "suspect"⟩, ⟨3, "gloss", "children", "suspect"⟩, ⟨4, "main", "children", "suspect"⟩, ⟨5, "gloss", "mother", "credible"⟩], [], [⟨"children", "main", [.anyOf [.fact "יצא קול על אשת איש"]]⟩]⟩,
+  ⟨[⟨1, "main", "child", "mamzer"⟩, ⟨2, "main", "second_child_spouse", "allowed"⟩, ⟨3, "main", "first_child_spouse", "restricted"⟩, ⟨5, "gloss", "child", "fit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remedy", "none"⟩, ⟨3, "main", "maid", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "mamzer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "fit_impaired"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "gentile"⟩, ⟨2, "main", "child", "slave"⟩], [[.anyOf [.fact "האם נכרית"], .anyOf [.fact "האם שפחה"]]], [⟨"child", "main", [.anyOf [.fact "האב ממזר"], .anyOf [.fact "האם נכרית", .fact "האם שפחה"]]⟩]⟩,
+  ⟨[⟨1, "main", "entry", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "permitted"⟩, ⟨3, "main", "limit", "ten"⟩, ⟨4, "main", "marry", "forbidden"⟩], [], [⟨"marry", "main", [.anyOf [.fact "גר או עבד משוחרר"]]⟩]⟩,
+  ⟨[⟨1, "main", "child", "israel"⟩, ⟨2, "main", "marry", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "both_certain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "fit"⟩, ⟨2, "main", "child", "uncertain"⟩], [[.anyOf [.fact "לידה בספק תשעה לראשון או שבעה לאחרון"], .anyOf [.fact "לידה נוספת מן היבם"]]], [⟨"child", "main", [.anyOf [.fact "יבמה בתוך שלושה חדשים"], .anyOf [.fact "לידה בספק תשעה לראשון או שבעה לאחרון", .fact "לידה נוספת מן היבם"]]⟩]⟩,
+  ⟨[⟨1, "main", "paternity", "unproven"⟩, ⟨2, "main", "child", "fit"⟩, ⟨3, "main", "paternity", "unproven"⟩, ⟨4, "gloss", "paternity", "unproven"⟩, ⟨5, "main", "relatives", "forbidden"⟩, ⟨6, "gloss", "child", "fit"⟩, ⟨7, "gloss", "relatives", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "fit"⟩, ⟨2, "gloss", "inheritance", "yes"⟩, ⟨3, "main", "child", "mamzer"⟩, ⟨4, "main", "child", "uncertain"⟩, ⟨5, "main", "betrothed", "forbidden"⟩], [[.anyOf [.fact "הארוס מודה"], .anyOf [.fact "אינו בפנינו"]], [.anyOf [.fact "הארוס מכחיש"], .anyOf [.fact "הארוס מודה", .fact "אינו בפנינו"]]], [⟨"child", "main", [.anyOf [.fact "ארוסה שנתעברה"], .anyOf [.fact "אומרת שמהארוס"], .anyOf [.fact "הארוס מכחיש", .fact "הארוס מודה", .fact "אינו בפנינו"]]⟩]⟩,
+  ⟨[⟨1, "main", "suspicion", "promiscuity"⟩, ⟨2, "main", "child", "fit"⟩, ⟨3, "gloss", "child", "fit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mother_credibility", "no"⟩, ⟨2, "gloss_opinion", "scope", "married"⟩, ⟨3, "gloss", "fiancee", "restricted"⟩, ⟨4, "gloss_opinion", "child", "uncertain"⟩, ⟨5, "gloss_opinion", "father_credibility", "yes"⟩, ⟨6, "main", "child", "mamzer"⟩, ⟨7, "main", "father_credibility", "no"⟩, ⟨8, "main", "child", "fit"⟩, ⟨10, "gloss", "condition", "no_presumption"⟩, ⟨11, "gloss", "father_credibility", "no"⟩, ⟨12, "gloss", "father_credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_restriction", "yes"⟩, ⟨2, "main", "marry", "forbidden"⟩, ⟨3, "main", "descendants", "unaffected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foundling", "yes"⟩, ⟨2, "main", "foundling", "no"⟩], [], [⟨"foundling", "main", [.anyOf [.fact "נאסף מהשוק"]]⟩]⟩,
+  ⟨[⟨1, "main", "parents", "famine_exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "origin", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "carrion", "permitted"⟩, ⟨2, "gloss_opinion", "rescue_even_minority", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "midwife_credibility", "yes"⟩, ⟨4, "main", "midwife_credibility", "no"⟩], [], [⟨"midwife_credibility", "main", [.anyOf [.fact "לידות יחד"], .anyOf [.fact "מיילדת בחזקת נאמנות"]]⟩]⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kinship", "uncertain"⟩, ⟨2, "gloss", "intermarriage", "forbidden"⟩, ⟨3, "gloss", "return", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter5 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marry_israel", "forbidden"⟩, ⟨3, "main", "marry_mamzer", "forbidden"⟩, ⟨5, "gloss_opinion", "marry_mamzer", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fitness", "invalid"⟩, ⟨2, "main", "fitness", "valid"⟩], [], [⟨"fitness", "main", [.anyOf [.fact "נפגעה העטרה"]]⟩]⟩,
+  ⟨[⟨1, "main", "fitness", "pen_shape"⟩], [], []⟩,
+  ⟨[⟨1, "main", "emission", "condition"⟩, ⟨2, "main", "fitness", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fitness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fitness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "injury", "testicles"⟩, ⟨2, "gloss", "hole", "through"⟩, ⟨3, "main", "fitness", "invalid"⟩, ⟨4, "gloss_decision", "fitness", "invalid"⟩, ⟨5, "gloss", "leniency", "reported"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fitness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fitness", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cause", "human"⟩, ⟨2, "rambam", "fitness", "valid"⟩, ⟨3, "main", "alternate", "narrow"⟩, ⟨4, "rashi_rosh", "fitness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "castration", "forbidden"⟩, ⟨2, "main", "castration", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "potion", "prohibited_except_woman"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lashes", "exempt"⟩, ⟨2, "main", "discipline", "preferred"⟩, ⟨3, "gloss", "removal", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "forbidden"⟩, ⟨2, "main", "use", "permitted"⟩, ⟨3, "main", "fine", "required"⟩, ⟨4, "gloss", "fine", "required"⟩, ⟨5, "main", "sale", "permitted"⟩, ⟨6, "main", "minor_transfer", "forbidden"⟩, ⟨8, "gloss", "transfer", "permitted"⟩, ⟨9, "gloss", "sale", "permitted"⟩, ⟨10, "gloss_opinion", "sale", "forbidden"⟩, ⟨11, "gloss", "scope", "noncastration"⟩, ⟨12, "gloss", "plucking", "permitted"⟩, ⟨13, "gloss", "plucking_custom", "avoided"⟩], [], []⟩
+]
+
+private def ehChapter6 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "halutza", "forbidden"⟩, ⟨3, "main", "divorce", "required"⟩, ⟨4, "gloss", "disqualification", "yes"⟩, ⟨5, "main", "conditional_get", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "permitted"⟩, ⟨2, "main", "marry", "forbidden"⟩, ⟨3, "main", "marry", "permitted"⟩, ⟨4, "opinion", "marry", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exit", "no"⟩, ⟨2, "main", "exit", "yes"⟩], [[.anyOf [.fact "יושבת תחתיו"], .anyOf [.fact "מת ונשאת לכהן אחר"]]], [⟨"exit", "main", [.anyOf [.fact "קול גירושין לאחר נישואין"], .anyOf [.fact "יושבת תחתיו", .fact "מת ונשאת לכהן אחר"]]⟩]⟩,
+  ⟨[⟨1, "main", "rumor", "investigate"⟩, ⟨2, "main", "suspicion", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "marriage", "permitted"⟩, ⟨3, "main", "explanation", "effective"⟩, ⟨4, "main", "timing", "concurrent"⟩, ⟨5, "main", "suspicion", "no"⟩, ⟨7, "gloss_opinion", "suspicion", "no"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "קול קידושין וגירושין"]]⟩]⟩,
+  ⟨[⟨1, "main", "sanctions", "until_divorce"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence", "forbidden"⟩, ⟨2, "main", "relocation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "zonah"⟩, ⟨2, "main", "disqualification", "no"⟩, ⟨6, "main", "scope", "prohibitions"⟩, ⟨7, "main", "status", "zonah"⟩, ⟨8, "opinion", "status", "limited"⟩, ⟨9, "main", "yevama", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "age", "minimum"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priest_marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "later_priest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "marriage", "permitted"⟩, ⟨3, "main", "marriage", "forbidden"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "טענת דרוסת איש"]]⟩]⟩,
+  ⟨[⟨1, "main", "warning", "husband"⟩, ⟨2, "gloss", "warning", "court"⟩, ⟨3, "main", "marriage", "forbidden"⟩, ⟨4, "main", "priest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "suspicion", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "gloss", "scope", "both"⟩, ⟨3, "main", "marriage", "permitted"⟩, ⟨4, "main", "majorities", "two"⟩, ⟨5, "main", "marriage", "forbidden"⟩, ⟨6, "main", "exit", "no"⟩, ⟨7, "opinion", "marriage", "permitted"⟩, ⟨8, "main", "retention", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "uncertain"⟩, ⟨2, "main", "exit", "yes"⟩, ⟨3, "main", "exception", "two_majorities"⟩, ⟨4, "opinion", "marriage", "restricted"⟩], [], []⟩
+]
+
+private def ehChapter7 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨3, "main", "marriage", "permitted"⟩, ⟨4, "gloss", "witness", "valid"⟩, ⟨5, "main", "witness", "valid"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "נשבית מגיל שלוש שנים ויום"]]⟩]⟩,
+  ⟨[⟨1, "main", "husband", "invalid"⟩, ⟨2, "main", "maid", "invalid"⟩, ⟨3, "main", "husband_maid", "valid"⟩, ⟨4, "gloss", "gentile", "invalid"⟩, ⟨5, "gloss", "hearsay_leniency", "yes"⟩, ⟨6, "gloss", "hearsay_strictness", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "main", "marry", "permitted"⟩], [], [⟨"marry", "main", [.anyOf [.fact "כהן העיד לשבויה שטהורה"]]⟩]⟩,
+  ⟨[⟨1, "main", "credible", "yes"⟩, ⟨2, "main", "credible", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "permitted"⟩, ⟨2, "gloss_opinion", "credible", "yes"⟩, ⟨3, "gloss_opinion", "credible", "no"⟩], [[.anyOf [.fact "עד יחיד לטהרתה"], .anyOf [.fact "שני עדים לטהרתה"]]], [⟨"credible", "gloss_opinion", [.anyOf [.fact "אומרת נטמאתי"], .anyOf [.fact "עד יחיד לטהרתה", .fact "שני עדים לטהרתה"]]⟩]⟩,
+  ⟨[⟨1, "main", "permission", "court"⟩, ⟨2, "gloss", "permission", "implicit"⟩, ⟨3, "main", "marry", "permitted"⟩, ⟨4, "main", "exit", "yes"⟩, ⟨5, "main", "witness", "ineffective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "father", "no"⟩, ⟨2, "gloss", "father", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guard", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "captives", "restricted"⟩, ⟨2, "main", "escape", "excuse"⟩, ⟨4, "main", "suspicion", "yes"⟩, ⟨5, "main", "troops", "allowed"⟩, ⟨7, "main", "rescue", "restricted"⟩, ⟨8, "opinion", "scope", "foreign"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "permitted"⟩, ⟨2, "gloss", "condition", "debt"⟩, ⟨3, "gloss", "marry", "forbidden"⟩, ⟨4, "main", "marry", "forbidden"⟩, ⟨5, "main", "husband", "forbidden"⟩, ⟨6, "a", "husband", "forbidden"⟩, ⟨7, "gloss", "cause", "capital"⟩, ⟨8, "gloss_opinion", "relatives", "allowed"⟩, ⟨9, "b", "husband", "permitted"⟩, ⟨10, "gloss", "reunion", "permitted"⟩, ⟨11, "gloss", "reunion", "forbidden"⟩, ⟨12, "gloss", "reunion", "permitted"⟩, ⟨14, "main", "witness", "required"⟩, ⟨15, "gloss", "scope", "captivity"⟩, ⟨16, "gloss", "caution", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "halalah"⟩, ⟨2, "main", "child", "halal"⟩, ⟨3, "main", "marriage", "disqualifies"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priest_status", "retained"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "fit"⟩, ⟨2, "main", "status", "zonah"⟩, ⟨3, "main", "child", "halal"⟩], [], [⟨"child", "main", [.anyOf [.fact "ביאה ראשונה של כהן"], .anyOf [.fact "ערוה", .fact "יבמה לשוק", .fact "גיורת", .fact "משוחררת"]]⟩]⟩,
+  ⟨[⟨1, "main", "child", "fit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "halal"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "main", "child", "fit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "daughter", "impaired"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "fit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "rabbinic_halal"⟩, ⟨2, "main", "child", "fit"⟩], [], []⟩,
+  ⟨[⟨3, "gloss", "case", "uncertain_divorce_rite"⟩, ⟨4, "main", "status", "uncertain"⟩, ⟨5, "main", "lashes", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "main", "exit", "no"⟩, ⟨3, "main", "marry", "permitted"⟩, ⟨4, "main", "marry", "permitted"⟩], [], [⟨"marry", "main", [.anyOf [.fact "בת גרים"]]⟩]⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩
+]
+
 private def ehChapter8 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "marriage", "allowed"⟩, ⟨2, "main", "lineage", "paternal"⟩], [], []⟩,
@@ -13417,6 +13552,255 @@ private def ehChapter8 : Array Profile := #[
   ⟨[⟨1, "main", "marriage", "allowed"⟩, ⟨2, "main", "lineage", "israelite"⟩, ⟨3, "main", "lineage", "paternal"⟩], [[.anyOf [.fact "האב גר", .fact "האב משוחרר"], .anyOf [.fact "האב ישראל", .fact "האב לוי", .fact "האב חלל"]]], []⟩,
   ⟨[⟨1, "main", "lineage", "impaired"⟩, ⟨2, "main", "priesthood", "disqualified"⟩, ⟨3, "main", "congregation", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "lineage", "maternal"⟩], [], []⟩
+]
+
+private def ehChapter9 : Array Profile := #[
+  {},
+  ⟨[⟨3, "main", "marriage", "forbidden"⟩, ⟨4, "main", "exit", "no"⟩, ⟨5, "main", "ketubah", "conditional"⟩, ⟨6, "main", "second_ketubah", "yes"⟩, ⟨7, "gloss_opinion", "cause", "natural"⟩, ⟨8, "gloss", "violent_death", "ignored"⟩, ⟨9, "gloss", "leniency", "practiced"⟩, ⟨10, "gloss_opinion", "divorce_counts", "yes"⟩, ⟨11, "gloss", "divorce_counts", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter10 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "return", "permitted"⟩, ⟨2, "gloss", "return", "permitted"⟩, ⟨3, "main", "return", "forbidden"⟩, ⟨4, "gloss", "return", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "forbidden"⟩, ⟨2, "main", "return", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "forbidden"⟩, ⟨2, "a", "return", "forbidden"⟩, ⟨3, "a", "return", "permitted"⟩, ⟨4, "b", "return", "forbidden"⟩, ⟨5, "custom", "return", "forbidden"⟩], [], [⟨"return", "a", [.anyOf [.fact "הוציא מפני שם רע או נדרים או איילונית"]]⟩]⟩,
+  ⟨[⟨1, "main", "return", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exit", "no"⟩, ⟨2, "main", "return", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter11 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "exit", "yes"⟩, ⟨3, "gloss", "marriage", "forbidden"⟩, ⟨9, "gloss", "evaluation", "judges"⟩, ⟨10, "main", "marriage", "forbidden"⟩, ⟨11, "main", "exit", "no"⟩, ⟨14, "main", "exit", "no"⟩, ⟨15, "gloss_opinion", "husband_exit", "yes"⟩, ⟨16, "gloss", "husband_exit", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨3, "main", "exit", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "no"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "inquiry", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "main", "exit", "no"⟩, ⟨3, "gloss", "return", "forbidden"⟩, ⟨4, "gloss", "return", "permitted"⟩], [], [⟨"return", "gloss", [.anyOf [.fact "גירשה"]]⟩]⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "main", "exit", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exit", "yes"⟩, ⟨2, "gloss", "marriage", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter12 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨2, "main", "exit", "no"⟩, ⟨3, "main", "marry", "permitted"⟩, ⟨6, "gloss", "caution", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "forbidden"⟩, ⟨3, "main", "exit", "no"⟩, ⟨4, "main", "marry", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marry", "permitted"⟩, ⟨2, "gloss", "marry", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter13 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "waiting", "ninety"⟩, ⟨2, "main", "count", "exclude_endpoints"⟩, ⟨3, "gloss", "matchmaking", "permitted"⟩, ⟨4, "main", "start", "writing"⟩, ⟨6, "gloss_opinion", "start", "delivery"⟩, ⟨7, "main", "waiting", "ninety"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiting", "three_months"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiting", "ninety"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiting", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiting", "exempt"⟩, ⟨3, "main", "waiting", "exempt"⟩, ⟨4, "gloss_opinion", "waiting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiting", "exempt"⟩], [], []⟩,
+  ⟨[⟨2, "a", "start", "second"⟩, ⟨3, "b", "start", "first"⟩, ⟨4, "gloss", "caution", "preferred"⟩, ⟨5, "gloss", "waiting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ban", "yes"⟩, ⟨2, "a", "divorce", "required"⟩, ⟨3, "gloss", "return", "conditional"⟩, ⟨4, "gloss", "intent", "deliberate"⟩, ⟨5, "b", "divorce", "required"⟩, ⟨8, "main", "ban", "no"⟩, ⟨9, "gloss", "flight", "advised"⟩, ⟨10, "opinion", "escape", "limited"⟩], [], [⟨"ban", "main", [.anyOf [.fact "קידש בתוך תשעים יום"]]⟩]⟩,
+  ⟨[⟨1, "main", "waiting", "two_years"⟩, ⟨3, "main", "count", "exclude_endpoints"⟩, ⟨4, "gloss_opinion", "leap_month", "include"⟩, ⟨5, "main", "scope", "all"⟩, ⟨6, "gloss", "waiting", "lenient"⟩, ⟨7, "gloss_opinion", "exception", "promiscuity"⟩, ⟨8, "main", "marriage", "forbidden"⟩, ⟨9, "gloss_opinion", "exit", "no"⟩, ⟨10, "main", "oath", "ineffective"⟩, ⟨11, "main", "marriage", "permitted"⟩, ⟨12, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩, ⟨2, "main", "ketubah", "required"⟩, ⟨3, "main", "betrothal", "delay"⟩, ⟨4, "gloss_opinion", "divorce", "required"⟩, ⟨5, "gloss_decision", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nursing", "paid"⟩, ⟨2, "gloss", "start", "irrelevant"⟩], [], []⟩,
+  ⟨[⟨1, "a", "wait", "recognition"⟩, ⟨2, "main", "prior_nursing", "exempt"⟩, ⟨3, "b", "wait", "twenty_four"⟩], [], []⟩
+]
+
+private def ehChapter14 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter15 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mother", "biblical"⟩, ⟨2, "main", "grandmother", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "maternal_ancestor", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "paternal_grandmother", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "great_grandmother", "rabbinic"⟩, ⟨2, "gloss", "stepmother_mother", "permitted"⟩, ⟨3, "main", "paternal_assault", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "grandfather_wife", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "grandfather_wife", "rabbinic"⟩, ⟨2, "gloss_opinion", "ancestor_wife", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "paternal_brother", "biblical"⟩, ⟨2, "main", "maternal_brother", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "uncle_wife", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sister", "biblical"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "gloss", "relations", "forbidden"⟩, ⟨4, "gloss", "descent", "rabbinic"⟩, ⟨5, "gloss", "stringency", "preferred"⟩, ⟨6, "opinion", "scope", "slave"⟩, ⟨7, "main", "paternal_slave", "sister"⟩, ⟨8, "gloss", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stepsister", "permitted"⟩, ⟨3, "main", "appearance", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "descendants", "biblical"⟩, ⟨2, "main", "further", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stepdaughter", "biblical"⟩, ⟨2, "main", "scope", "marriage"⟩, ⟨3, "gloss", "separation", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "further", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mother_in_law", "biblical"⟩, ⟨2, "main", "further", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "aunts", "biblical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cousins", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "uncle_wife", "biblical"⟩, ⟨2, "main", "remote", "permitted"⟩, ⟨3, "opinion", "remote", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "daughter_in_law", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "granddaughter_in_law", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stepson_wife", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "brother_wife", "biblical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stepbrothers", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "in_law_wife", "permitted"⟩, ⟨2, "opinion", "in_law_wife", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nephew_wife", "permitted"⟩, ⟨2, "gloss", "niece", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sister", "forbidden"⟩, ⟨2, "main", "sister", "permitted"⟩, ⟨3, "gloss", "relatives", "permitted"⟩], [], [⟨"sister", "main", [.anyOf [.fact "אחות אשתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "sister", "marriage"⟩, ⟨2, "main", "both", "forbidden"⟩, ⟨3, "custom", "third", "permitted"⟩, ⟨4, "main", "spouse", "permitted"⟩, ⟨5, "main", "relatives", "permitted"⟩, ⟨6, "main", "second", "permitted"⟩, ⟨7, "gloss", "spouse", "permitted"⟩, ⟨8, "gloss", "relatives", "permitted"⟩, ⟨9, "main", "engagement", "appearance"⟩, ⟨10, "main", "marriage", "no_concern"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sister", "marriage"⟩, ⟨2, "main", "divorce", "required"⟩, ⟨3, "gloss", "divorce", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offspring", "legitimate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kin", "permitted"⟩, ⟨2, "main", "kin", "forbidden"⟩, ⟨3, "main", "declaration", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kin", "permitted"⟩, ⟨2, "gloss", "kin", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter16 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "intermarriage", "forbidden"⟩, ⟨3, "main", "punishment", "lashes"⟩, ⟨4, "gloss_opinion", "punishment", "disputed"⟩, ⟨5, "main", "casual", "rabbinic"⟩, ⟨6, "main", "regular", "multiple"⟩, ⟨7, "main", "priest", "lashes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consequence", "disqualification"⟩, ⟨2, "gloss", "severity", "high"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨2, "main", "congregation", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "uncertain"⟩, ⟨2, "main", "conversion", "uncertain"⟩], [], []⟩
+]
+
+private def ehChapter17 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "double_divorce", "required"⟩, ⟨3, "main", "biblical_defects", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "second", "valid"⟩, ⟨2, "a", "credibility", "limited"⟩, ⟨3, "gloss", "remarriage", "disputed"⟩, ⟨4, "b", "credibility", "strict"⟩, ⟨5, "main", "second", "invalid"⟩, ⟨7, "gloss_opinion", "presence", "required"⟩, ⟨8, "main", "assistance", "absent"⟩, ⟨9, "main", "credibility", "no"⟩, ⟨11, "opinion", "scope", "engaged"⟩, ⟨12, "main", "credibility", "no"⟩, ⟨13, "opinion", "credibility", "no"⟩, ⟨14, "a", "settlement", "yes"⟩, ⟨15, "b", "settlement", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "valid"⟩, ⟨2, "main", "testimony", "invalid"⟩, ⟨3, "main", "informal", "valid"⟩, ⟨4, "gloss", "timing", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "valid"⟩, ⟨2, "main", "testimony", "invalid"⟩, ⟨4, "gloss", "reciprocal", "forbidden"⟩], [], [⟨"testimony", "main", [.anyOf [.fact "עדות על מיתת בעל"]]⟩]⟩,
+  ⟨[⟨1, "main", "hearsay", "valid"⟩, ⟨2, "gloss", "source", "exempt"⟩, ⟨3, "main", "certainty", "required"⟩, ⟨4, "main", "testimony", "valid"⟩, ⟨5, "gloss", "voice", "warning"⟩, ⟨6, "gloss", "caution", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repentance", "conditional"⟩, ⟨2, "gloss", "discretion", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨3, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "exempt"⟩, ⟨2, "main", "credibility", "no"⟩, ⟨3, "gloss", "initial_request", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "marriage", "forbidden"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "שמעו קול ולא מצאו אדם"]]⟩]⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "gloss", "writing", "condition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hearsay", "valid"⟩, ⟨3, "main", "minor", "conditional"⟩, ⟨4, "gloss", "immediacy", "required"⟩, ⟨5, "gloss", "testimony", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "informal", "valid"⟩, ⟨2, "gloss", "informal", "valid"⟩, ⟨3, "gloss_opinion", "informal", "invalid"⟩, ⟨4, "main", "scope", "no_threat"⟩, ⟨5, "gloss", "court", "unreliable"⟩, ⟨6, "main", "threat", "excluded"⟩, ⟨7, "gloss_opinion", "scope", "court"⟩, ⟨8, "gloss", "informal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "gloss", "informal", "invalid"⟩, ⟨3, "gloss", "scope", "direct"⟩, ⟨4, "gloss_opinion", "question", "scope"⟩, ⟨5, "gloss", "presence", "condition"⟩, ⟨6, "gloss", "question", "qualified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "valid"⟩, ⟨2, "gloss", "testimony", "valid"⟩, ⟨3, "gloss_opinion", "testimony", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "opinion", "burial_statement", "required"⟩, ⟨3, "gloss", "scope", "unknown"⟩, ⟨4, "gloss", "burial_statement", "exempt"⟩, ⟨5, "gloss_custom", "custom", "lenient"⟩, ⟨6, "gloss", "certainty", "sufficient"⟩, ⟨7, "main", "group_marriage", "permitted"⟩, ⟨8, "opinion", "group_burial", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "identity", "unique"⟩, ⟨3, "gloss_opinion", "qualification", "scope"⟩, ⟨4, "gloss", "naming", "required"⟩, ⟨5, "gloss_opinion", "location_only", "sufficient"⟩, ⟨6, "gloss", "city", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "naming", "required"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "gloss", "extension", "same"⟩], [], []⟩,
+  ⟨[⟨2, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inquiry", "exempt"⟩, ⟨2, "main", "excessive_inquiry", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lighting", "moon"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "identification", "face"⟩, ⟨2, "main", "testimony", "no"⟩, ⟨3, "main", "signs", "yes"⟩, ⟨5, "gloss", "sign", "no"⟩, ⟨6, "gloss", "distinctive", "yes"⟩, ⟨7, "gloss", "sign", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recognition", "intact"⟩, ⟨2, "main", "scope", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "limit", "three_days"⟩, ⟨2, "main", "testimony", "no"⟩, ⟨5, "main", "testimony", "no"⟩, ⟨6, "gloss", "timing", "within_three"⟩, ⟨7, "main", "testimony", "no"⟩, ⟨9, "gloss", "leave", "required"⟩, ⟨10, "gloss", "signs", "permit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "time", "unknown"⟩, ⟨2, "a", "testimony", "yes"⟩, ⟨3, "b", "testimony", "no"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "wound", "scope"⟩, ⟨2, "main", "recognition", "yes"⟩, ⟨3, "gloss", "water", "included"⟩, ⟨4, "main", "dispute", "yes"⟩, ⟨5, "gloss", "familiarity", "yes"⟩, ⟨6, "gloss", "stranger", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "no"⟩, ⟨2, "main", "testimony", "yes"⟩], [[.anyOf [.fact "נפל לגוב אריות", .fact "נפל לגוב נמרים"], .anyOf [.fact "נפל לחפירת נחשים ועקרבים"]]], []⟩,
+  ⟨[⟨1, "main", "testimony", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "no"⟩, ⟨2, "main", "testimony", "yes"⟩], [], [⟨"testimony", "main", [.anyOf [.fact "ראו עוף אוכל"]]⟩]⟩,
+  ⟨[⟨1, "main", "testimony", "conditional"⟩, ⟨3, "main", "waiting", "year"⟩, ⟨4, "main", "identity", "required"⟩, ⟨5, "gloss_opinion", "clothing", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "main", "leave", "exempt"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "עד אחד במצב שרובו למיתה"]]⟩]⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "gloss", "marriage", "forbidden"⟩, ⟨3, "main", "leave", "exempt"⟩, ⟨4, "gloss", "marriage_basis", "permission"⟩, ⟨5, "gloss", "leave", "required"⟩, ⟨6, "gloss", "water", "unbounded"⟩, ⟨7, "gloss", "authority_exception", "required"⟩, ⟨8, "main", "marriage", "forbidden"⟩, ⟨9, "gloss", "ban", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "settlement", "yes"⟩, ⟨2, "gloss", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "alive"⟩, ⟨2, "main", "marriage", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "permission", "kept"⟩, ⟨3, "gloss", "caution", "avoid"⟩, ⟨4, "main", "marriage", "forbidden"⟩, ⟨5, "main", "leave", "required"⟩, ⟨6, "main", "leave", "exempt"⟩, ⟨7, "opinion", "leave", "required"⟩, ⟨8, "gloss", "scope", "women"⟩, ⟨9, "gloss", "husband_credibility", "no"⟩, ⟨10, "main", "majority", "denial"⟩, ⟨11, "main", "witness", "even"⟩, ⟨12, "gloss", "timing", "together"⟩, ⟨13, "gloss", "permission", "kept"⟩, ⟨14, "main", "conflicting_testimony_leave", "exempt"⟩, ⟨15, "gloss", "testimony", "strict_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "yes"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "main", "leave", "required"⟩, ⟨4, "main", "permission", "kept"⟩, ⟨5, "gloss", "permission", "kept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court_authorization", "required"⟩, ⟨2, "main", "retrospective_dispute", "required"⟩, ⟨3, "gloss", "court", "notice"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨3, "main", "marriage", "permitted"⟩, ⟨4, "main", "majority", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "leave", "required"⟩, ⟨3, "main", "leave", "exempt"⟩, ⟨4, "gloss", "separation_exception", "required"⟩], [], [⟨"leave", "main", [.anyOf [.fact "שניים כנגד שניים"], .anyOf [.fact "נישאה"]]⟩]⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "gloss", "credibility", "yes"⟩, ⟨3, "main", "marriage", "permitted"⟩, ⟨4, "main", "marriage", "forbidden"⟩, ⟨5, "gloss_opinion", "evidence", "no"⟩], [[.anyOf [.fact "ביקשה היתר נישואין בלבד"], .anyOf [.fact "ביקשה כתובה בלבד"]]], [⟨"marriage", "main", [.anyOf [.fact "אמרה מת בעלי"], .anyOf [.fact "ביקשה היתר נישואין בלבד", .fact "ביקשה כתובה בלבד"]]⟩]⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "marriage", "permitted"⟩, ⟨3, "main", "retain", "permitted"⟩, ⟨4, "opinion", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "hostility", "exception"⟩, ⟨3, "gloss", "abandonment", "required"⟩, ⟨4, "main", "credibility", "no"⟩, ⟨5, "gloss", "burial", "insufficient"⟩, ⟨6, "main", "witness", "concern"⟩, ⟨7, "main", "leave", "exempt"⟩, ⟨10, "main", "war", "denial"⟩, ⟨11, "opinion", "burial", "yes"⟩, ⟨12, "main", "credibility", "yes"⟩, ⟨13, "gloss", "scope", "battle"⟩, ⟨14, "gloss", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "leave", "exempt"⟩, ⟨3, "gloss_opinion", "leave", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "main", "leave", "exempt"⟩, ⟨4, "gloss", "two_witnesses", "yes"⟩, ⟨5, "gloss_opinion", "recognition", "yes"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "עד אחד במלחמה או במפולת"]]⟩]⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "credibility", "no"⟩, ⟨3, "gloss", "burial", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "gloss", "bed_death", "no"⟩, ⟨3, "main", "credibility", "yes"⟩, ⟨4, "gloss", "thirst", "same"⟩], [], [⟨"credibility", "main", [.anyOf [.fact "שנת רעבון"], .anyOf [.fact "אמרה מת בעלי"]]⟩]⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "gloss_opinion", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remarriage", "by_report"⟩, ⟨2, "main", "return", "consequences"⟩, ⟨3, "gloss", "consummation", "exempt"⟩, ⟨4, "main", "leave", "both"⟩, ⟨5, "gloss", "return_first", "included"⟩, ⟨6, "main", "claims", "none"⟩, ⟨7, "main", "assets", "used"⟩, ⟨8, "main", "existing", "return"⟩, ⟨9, "main", "status", "levite"⟩, ⟨10, "gloss", "inheritance", "yes"⟩, ⟨11, "main", "levirate", "conditional"⟩, ⟨12, "main", "offspring", "rabbinic"⟩, ⟨15, "main", "offspring", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "later_child", "legitimate"⟩, ⟨2, "opinion", "later_child", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "exempt"⟩, ⟨2, "gloss", "leave", "both"⟩, ⟨3, "gloss", "forced", "exception"⟩], [], []⟩
+]
+
+private def ehChapter18 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "gloss", "betrothal", "valid"⟩], [], []⟩
+]
+
+private def ehChapter19 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "presumption", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "yes"⟩], [], []⟩
+]
+
+private def ehChapter20 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss", "liability", "liable"⟩, ⟨3, "gloss", "status", "intercourse"⟩], [], []⟩,
+  ⟨[⟨3, "main", "conduct", "forbidden"⟩, ⟨4, "main", "discipline", "preferred"⟩], [], []⟩
+]
+
+private def ehChapter21 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "distance", "required"⟩, ⟨2, "main", "gestures", "forbidden"⟩, ⟨3, "main", "play", "forbidden"⟩, ⟨4, "main", "gaze", "forbidden"⟩, ⟨5, "main", "following", "forbidden"⟩, ⟨7, "main", "avoidance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hair_covering", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gaze", "permitted"⟩, ⟨2, "main", "improper_gaze", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wife_gaze", "permitted"⟩, ⟨2, "main", "levity", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "service", "forbidden"⟩, ⟨3, "gloss_opinion", "eating", "disputed"⟩, ⟨4, "gloss_opinion", "scope", "seclusion"⟩, ⟨5, "gloss", "bathing", "permitted"⟩, ⟨6, "gloss_custom", "custom", "lenient"⟩, ⟨7, "gloss_custom", "custom", "lenient"⟩, ⟨8, "gloss_opinion", "public_affection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "greeting", "forbidden"⟩, ⟨2, "main", "inquiry", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contact", "forbidden"⟩, ⟨2, "main", "family", "exempt"⟩, ⟨3, "main", "clothes", "required"⟩], [], []⟩
+]
+
+private def ehChapter22 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "general_seclusion", "forbidden"⟩, ⟨2, "main", "seclusion", "forbidden"⟩, ⟨3, "main", "seclusion", "permitted"⟩], [], [⟨"seclusion", "main", [.anyOf [.fact "אשתו נדה"]]⟩]⟩,
+  ⟨[⟨1, "main", "announcement", "required"⟩, ⟨2, "gloss", "evidence", "required"⟩, ⟨3, "gloss", "separation", "required"⟩, ⟨4, "main", "married_exception", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wife_present", "permitted"⟩, ⟨3, "main", "exception", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seclusion", "forbidden"⟩, ⟨2, "gloss_opinion", "group_men", "permitted"⟩, ⟨3, "gloss", "misconduct", "forbidden"⟩, ⟨4, "gloss", "field", "three"⟩, ⟨5, "gloss_opinion", "group_women", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seclusion", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seclusion", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seclusion", "permitted"⟩, ⟨3, "main", "seclusion", "forbidden"⟩], [], [⟨"seclusion", "main", [.anyOf [.fact "בעלה בעיר"]]⟩]⟩,
+  ⟨[⟨1, "main", "open_door", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rivals", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor_exception", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "women", "forbidden"⟩, ⟨2, "main", "lashes", "exempt"⟩, ⟨4, "main", "male", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "precaution", "required"⟩, ⟨2, "gloss_opinion", "scope", "field"⟩, ⟨3, "gloss", "city", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "market", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guardian", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "steward", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dog", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "teaching", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter23 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "waste", "forbidden"⟩, ⟨2, "main", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "severity", "grave"⟩], [], []⟩,
+  ⟨[⟨1, "main", "thought", "forbidden"⟩, ⟨2, "main", "gaze", "forbidden"⟩, ⟨3, "main", "herding", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contact", "forbidden"⟩, ⟨3, "main", "urination", "conditional"⟩, ⟨4, "main", "marriage_exception", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "conduct", "forbidden"⟩, ⟨2, "gloss", "exception", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "riding", "forbidden"⟩, ⟨4, "gloss_custom", "practice", "lenient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "restraint", "preferred"⟩], [], []⟩
+]
+
+private def ehChapter24 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "suspicion", "no"⟩, ⟨2, "main", "seclusion", "permitted"⟩, ⟨3, "main", "distance", "preferred"⟩], [], []⟩
+]
+
+private def ehChapter25 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "restraint", "preferred"⟩, ⟨3, "main", "idleness", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "speech", "forbidden"⟩, ⟨2, "main", "intimate_speech", "permitted"⟩, ⟨3, "main", "appeasement", "permitted"⟩, ⟨4, "gloss", "scope", "qualified"⟩, ⟨5, "main", "consent", "required"⟩, ⟨6, "main", "privacy", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "timing", "middle"⟩], [], []⟩,
+  ⟨[⟨1, "main", "conduct", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "light", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "famine", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "intercourse", "forbidden"⟩, ⟨2, "main", "intention", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "drunk", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "co_presence", "forbidden"⟩], [], []⟩
 ]
 
 private def ehChapter26 : Array Profile := #[
@@ -13437,22 +13821,77 @@ private def ehChapter27 : Array Profile := #[
   ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨3, "gloss", "betrothal", "invalid"⟩], [], []⟩,
   ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
   ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "doubtful"⟩, ⟨3, "main", "betrothal", "valid"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "נתן הוא ואמרה היא"]]⟩]⟩,
-  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨3, "main", "inquiry", "required"⟩, ⟨4, "gloss_reported", "strictness", "required"⟩], [], []⟩
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨3, "main", "inquiry", "required"⟩, ⟨4, "gloss_reported", "strictness", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal_silver", "half_barley_weight"⟩], [], []⟩
 ]
 
 private def ehChapter28 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "main", "betrothal", "invalid"⟩, ⟨4, "gloss", "betrothal", "valid"⟩, ⟨6, "gloss", "betrothal", "rabbinic"⟩], [[.anyOf [.fact "גזל נכרי", .fact "גניבת נכרי"], .anyOf [.fact "גזל ישראל"]]], [⟨"betrothal", "main", [.anyOf [.fact "גזל", .fact "גניבה", .fact "חמס"]]⟩]⟩
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "main", "betrothal", "invalid"⟩, ⟨4, "gloss", "betrothal", "valid"⟩, ⟨6, "gloss", "betrothal", "rabbinic"⟩], [[.anyOf [.fact "גזל נכרי", .fact "גניבת נכרי"], .anyOf [.fact "גזל ישראל"]]], [⟨"betrothal", "main", [.anyOf [.fact "גזל", .fact "גניבה", .fact "חמס"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "valid"⟩, ⟨4, "main", "betrothal", "valid"⟩, ⟨5, "main", "betrothal", "invalid"⟩, ⟨6, "gloss", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "main", "betrothal", "invalid"⟩, ⟨4, "gloss", "scope", "debt"⟩, ⟨5, "gloss", "betrothal", "valid"⟩, ⟨6, "gloss_opinion", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "פירש לשם פרעון"], .anyOf [.fact "אמר קודם נטילה"], .anyOf [.fact "שתקה"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "gloss_opinion", "hand_receipt", "required"⟩, ⟨3, "gloss", "thrown", "invalid"⟩, ⟨4, "gloss", "betrothal", "invalid"⟩, ⟨5, "gloss", "betrothal", "valid"⟩], [], [⟨"betrothal", "gloss", [.anyOf [.fact "קיבלה בתורת פקדון"], .anyOf [.fact "קידשה לאחר הנטילה"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩, ⟨2, "gloss", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "main", "scope", "unknown"⟩, ⟨4, "main", "betrothal", "invalid"⟩, ⟨5, "gloss", "consent", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "gloss", "betrothal", "invalid"⟩, ⟨3, "gloss_opinion", "betrothal", "strict"⟩, ⟨4, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "קידשה בשטר חוב ונתנו לה"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "conduct", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "valid"⟩, ⟨3, "main", "conduct", "forbidden"⟩, ⟨4, "opinion", "betrothal", "invalid"⟩, ⟨5, "gloss", "divorce", "both"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "pledge", "return"⟩, ⟨3, "main", "betrothal", "valid"⟩, ⟨4, "opinion", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨3, "gloss_opinion", "scope", "later"⟩, ⟨4, "gloss", "pledge", "scope"⟩, ⟨5, "gloss", "sale", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "opinion", "betrothal", "invalid"⟩, ⟨3, "main", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "קידשה בחוב אחרים"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "opinion", "betrothal", "valid"⟩, ⟨3, "gloss", "contractor", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "uncertain"⟩, ⟨2, "gloss", "concern", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩, ⟨3, "gloss", "guest", "valid"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "קידש בשל חברו בלא ידיעתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "gloss", "betrothal", "invalid"⟩, ⟨3, "main", "betrothal", "valid"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "חלק סחורה שלא מדעת שותפו"], .anyOf [.fact "צריכה שומת בית דין", .fact "הכל שווה"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩, ⟨3, "gloss", "rental", "analogous"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "שאל חפץ לקידושין"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩, ⟨3, "main", "betrothal", "invalid"⟩, ⟨4, "gloss", "communal", "uncertain"⟩, ⟨5, "gloss", "caution", "preferred"⟩, ⟨7, "gloss", "document", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩, ⟨3, "main", "betrothal", "invalid"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "קידש בדמי איסורי הנאה"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩], [], []⟩
 ]
 
 private def ehChapter29 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "gloss", "betrothal", "valid"⟩, ⟨3, "gloss_reported", "betrothal", "valid"⟩], [], []⟩
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "gloss", "betrothal", "valid"⟩, ⟨3, "gloss_reported", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "gloss", "gift_betrothal", "valid"⟩, ⟨3, "gloss", "scope", "request"⟩, ⟨4, "gloss", "intent", "condition"⟩, ⟨5, "gloss", "term_extension", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "gloss", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effect", "immediate"⟩, ⟨2, "gloss", "shortage", "valid"⟩, ⟨3, "gloss_opinion", "shortage", "invalid"⟩, ⟨4, "main", "counting", "specific"⟩, ⟨5, "gloss_opinion", "counting", "either"⟩, ⟨6, "main", "effect", "deferred"⟩, ⟨7, "main", "shortage", "invalid"⟩, ⟨8, "gloss", "reversal", "permitted"⟩, ⟨9, "gloss", "spendable", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "amount", "two_hundred"⟩, ⟨3, "main", "amount", "hundred"⟩], [], [⟨"amount", "main", [.anyOf [.fact "חזרו וקידשו"], .anyOf [.fact "האיש תבע את האשה", .fact "האשה תבעה את האיש"]]⟩]⟩,
+  ⟨[⟨1, "main", "value", "both"⟩, ⟨2, "main", "value", "cup"⟩, ⟨3, "main", "value", "contents"⟩, ⟨4, "main", "betrothal", "uncertain"⟩, ⟨5, "main", "betrothal", "valid"⟩, ⟨6, "opinion", "value", "cup"⟩], [[.anyOf [.fact "קידשה בכוס מלא יין"], .anyOf [.fact "קידשה בכוס מלא שמן"]], [.anyOf [.fact "קידשה בכוס מלא מים"], .anyOf [.fact "קידשה בכוס מלא יין", .fact "קידשה בכוס מלא שמן"]]], [⟨"betrothal", "main", [.anyOf [.fact "קידשה בכוס מלא שמן"]]⟩, ⟨"value", "main", [.anyOf [.fact "קידשה בכוס מלא מים", .fact "קידשה בכוס מלא יין", .fact "קידשה בכוס מלא שמן"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "gloss", "betrothal", "valid"⟩, ⟨4, "gloss", "betrothal", "invalid"⟩, ⟨5, "gloss", "scope", "request"⟩, ⟨6, "gloss", "exception", "intent"⟩, ⟨7, "main", "wine", "invalid"⟩, ⟨8, "main", "wine", "valid"⟩], [], []⟩
+]
+
+private def ehChapter30 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "delivery", "indirect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "premises", "valid"⟩, ⟨2, "gloss", "loan", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨3, "main", "betrothal", "valid"⟩, ⟨4, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "proximity"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "valid"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "הורתה לתת לאחרים"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "valid"⟩, ⟨3, "gloss_opinion", "designation", "required"⟩, ⟨4, "gloss", "betrothal", "invalid"⟩, ⟨5, "main", "betrothal", "uncertain"⟩, ⟨6, "gloss", "betrothal", "invalid"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "אמרה הניחהו על הסלע"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "gloss", "scope", "lap"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "main", "betrothal", "uncertain"⟩, ⟨4, "gloss", "scope", "lap"⟩, ⟨5, "gloss_opinion", "transfer", "analogous"⟩, ⟨7, "gloss", "caution", "preferred"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "אמרה תן לכלב"]]⟩]⟩
 ]
 
 private def ehChapter31 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "betrothal_initial", "forbidden"⟩, ⟨2, "main", "appraisal", "not_needed"⟩, ⟨3, "main", "betrothal", "valid"⟩, ⟨4, "main", "betrothal", "valid"⟩], [], []⟩
+  ⟨[⟨1, "main", "betrothal_initial", "forbidden"⟩, ⟨2, "main", "appraisal", "not_needed"⟩, ⟨3, "main", "betrothal", "valid"⟩, ⟨4, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "valuation", "required"⟩, ⟨2, "a", "appraisal", "required"⟩, ⟨3, "custom", "custom", "plain_ring"⟩, ⟨4, "gloss", "concern", "yes"⟩, ⟨5, "gloss", "caution", "preferred"⟩, ⟨6, "gloss", "value", "inquiry"⟩, ⟨7, "gloss_custom", "veil", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩, ⟨2, "opinion", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩, ⟨2, "main", "renewal", "required"⟩, ⟨3, "main", "sequence", "first"⟩, ⟨4, "gloss", "return_limit", "required"⟩, ⟨5, "gloss", "partner", "forbidden"⟩, ⟨6, "opinion", "offspring", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separate", "valid"⟩, ⟨2, "main", "separate", "uncertain"⟩, ⟨3, "main", "combined", "valid"⟩, ⟨4, "main", "combined", "uncertain"⟩, ⟨5, "main", "eaten", "uncertain"⟩], [], [⟨"combined", "main", [.anyOf [.fact "צירף באמירה אחת"]]⟩, ⟨"separate", "main", [.anyOf [.fact "אמר התקדשי לכל תמרה בנפרד"]]⟩]⟩,
+  ⟨[⟨1, "main", "combine", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩], [[.anyOf [.fact "אמר התקדשי לחציי"], .anyOf [.fact "אמר חצייך מקודשת לי", .fact "אמר מקודשת לי ולזה"]]], [⟨"betrothal", "main", [.anyOf [.fact "אמר התקדשי לחציי", .fact "אמר חצייך מקודשת לי", .fact "אמר מקודשת לי ולזה"]]⟩]⟩,
+  ⟨[⟨1, "main", "gift", "disregard"⟩, ⟨3, "main", "gift", "disregard"⟩, ⟨4, "main", "divorce", "required"⟩, ⟨5, "gloss", "concern", "yes"⟩, ⟨6, "gloss", "scope", "value"⟩, ⟨7, "gloss", "intercourse", "required"⟩], [], []⟩
 ]
 
 private def ehChapter32 : Array Profile := #[
@@ -13475,6 +13914,243 @@ private def ehChapter34 : Array Profile := #[
   ⟨[⟨1, "custom", "blessing_cup", "wine"⟩, ⟨2, "main", "blessing_cup", "none"⟩], [], []⟩,
   ⟨[⟨1, "main", "wedding_blessing", "omit"⟩, ⟨2, "gloss_reported", "wedding_blessing", "recite"⟩, ⟨3, "custom", "wedding_blessing", "recite"⟩, ⟨4, "gloss_reported", "repeat_betrothal", "yes"⟩, ⟨6, "gloss_reported", "wedding_blessing", "omit_name"⟩, ⟨7, "decision", "wedding_blessing", "omit_name"⟩], [], []⟩,
   ⟨[⟨1, "main", "quorum", "ten"⟩], [], []⟩
+]
+
+private def ehChapter35 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "agent", "permitted"⟩, ⟨2, "main", "unseen", "forbidden"⟩, ⟨3, "main", "personal", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness", "valid"⟩, ⟨3, "main", "money", "conditional"⟩, ⟨4, "gloss", "deed", "same"⟩, ⟨5, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "exempt"⟩, ⟨2, "gloss", "admission", "formal"⟩, ⟨3, "main", "receipt_witnesses", "required"⟩, ⟨4, "opinion", "witnesses", "required"⟩, ⟨5, "gloss_opinion", "appointment", "invalid"⟩, ⟨6, "gloss", "caution", "preferred"⟩, ⟨7, "gloss", "appointment", "disputed"⟩, ⟨8, "a", "betrothal", "uncertain"⟩, ⟨9, "b", "betrothal", "invalid"⟩, ⟨10, "gloss_decision", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent", "valid"⟩, ⟨2, "main", "agent", "invalid"⟩, ⟨3, "a", "delegation", "conditional"⟩, ⟨4, "gloss_opinion", "delivery", "required"⟩, ⟨5, "gloss", "appointment", "forbidden"⟩, ⟨6, "b", "delegation", "forbidden"⟩, ⟨7, "a", "letter", "divorce"⟩, ⟨8, "b", "letter", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent_role", "self"⟩, ⟨2, "custom", "conduct", "deceit"⟩, ⟨3, "gloss", "agent", "valid"⟩, ⟨4, "main", "scope", "notice"⟩, ⟨5, "main", "agent", "invalid"⟩, ⟨6, "gloss", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deceit", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "executed"⟩, ⟨2, "main", "marriage", "permitted"⟩, ⟨4, "gloss", "marriage", "permitted"⟩, ⟨6, "a", "mission", "presumed"⟩, ⟨7, "b", "mission", "denied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revocation", "initially_forbidden"⟩, ⟨2, "main", "revocation_effect", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "first", "valid"⟩, ⟨2, "gloss", "kin", "forbidden"⟩, ⟨3, "main", "divorce", "both"⟩, ⟨4, "gloss_opinion", "first", "valid"⟩, ⟨5, "gloss", "kin", "forbidden"⟩, ⟨6, "gloss", "testimony_exception", "required"⟩], [], []⟩
+]
+
+private def ehChapter36 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "appointment", "permitted"⟩, ⟨2, "main", "formula", "required"⟩, ⟨3, "main", "consent", "agent"⟩, ⟨4, "opinion", "consent", "woman"⟩], [], []⟩,
+  ⟨[⟨1, "main", "representation", "reciprocal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "delegation", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repeat", "forbidden"⟩, ⟨3, "main", "betrothal", "invalid"⟩, ⟨4, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "both"⟩, ⟨2, "main", "choice", "permitted"⟩, ⟨3, "gloss", "renewal", "required"⟩, ⟨4, "main", "scope", "kin"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent", "permitted"⟩, ⟨2, "opinion", "intent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "receipt", "own"⟩, ⟨3, "main", "intent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "agency", "disputed"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agency", "forbidden"⟩, ⟨2, "gloss", "betrothal", "uncertain"⟩], [], []⟩
+]
+
+private def ehChapter37 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "authority", "father"⟩, ⟨2, "main", "acceptance", "valid"⟩, ⟨3, "main", "age_exception", "invalid"⟩, ⟨4, "gloss_opinion", "unborn", "invalid"⟩, ⟨5, "gloss", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authority", "none"⟩, ⟨2, "gloss", "assent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authority", "none"⟩, ⟨2, "main", "authority", "restored"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "father_betrothal", "invalid"⟩, ⟨2, "a", "denial", "exempt"⟩, ⟨3, "b", "denial", "required"⟩, ⟨4, "main", "divorce", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authorization", "permitted"⟩, ⟨2, "gloss", "witnesses", "required"⟩, ⟨4, "gloss", "awareness", "required"⟩, ⟨7, "gloss_opinion", "agency", "forbidden"⟩, ⟨8, "gloss", "oral_formula", "valid"⟩, ⟨9, "gloss", "deed_formula", "daughter"⟩, ⟨10, "gloss", "variation", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiting", "preferred"⟩, ⟨2, "gloss_opinion", "early", "permitted"⟩, ⟨3, "gloss_custom", "early", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "first"⟩, ⟨2, "main", "divorce", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "opinion", "betrothal", "valid"⟩, ⟨3, "opinion", "retroactivity", "hearing"⟩, ⟨4, "gloss_opinion", "spent", "invalid"⟩, ⟨6, "main", "protest", "invalid"⟩, ⟨7, "gloss_opinion", "silence", "consent"⟩, ⟨8, "gloss", "divorce", "required"⟩, ⟨9, "gloss_opinion", "maturity_intercourse", "required"⟩, ⟨10, "gloss", "caution", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consent", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "invalid"⟩, ⟨2, "main", "inheritance", "no"⟩, ⟨3, "gloss_opinion", "scope", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "renewal", "required"⟩, ⟨2, "opinion", "divorce", "exempt"⟩, ⟨4, "gloss", "protest_effect", "required"⟩, ⟨5, "gloss", "caution", "preferred"⟩, ⟨7, "gloss", "explicit_authority", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "adult", "excluded"⟩, ⟨2, "main", "adult", "uncertain"⟩], [], [⟨"adult", "main", [.anyOf [.fact "קידש אחת מבנותיו סתם"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "all"⟩, ⟨2, "gloss", "correction", "invalid"⟩, ⟨3, "main", "adult", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "others", "permitted"⟩, ⟨2, "main", "eldest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "others", "permitted"⟩, ⟨2, "main", "youngest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "gloss_opinion", "recognition", "disputed"⟩, ⟨3, "gloss", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "presence", "required"⟩, ⟨3, "main", "credibility", "yes"⟩, ⟨4, "opinion", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "both"⟩, ⟨2, "main", "choice", "permitted"⟩, ⟨3, "gloss", "renewal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "opinion", "engagement", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "yes"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "gloss", "evidence", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "timing", "minority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "gloss", "timing", "immediate"⟩], [], []⟩
+]
+
+private def ehChapter38 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "המקדש על תנאי"]]⟩]⟩,
+  ⟨[⟨1, "main", "condition", "valid"⟩, ⟨2, "main", "condition", "invalid"⟩, ⟨3, "gloss", "repetition", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "formalities", "reduced"⟩, ⟨2, "main", "feasibility", "required"⟩, ⟨3, "opinion", "formalities", "full"⟩, ⟨4, "gloss_opinion", "shorthand", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "formalities", "stringent_only"⟩, ⟨2, "gloss_opinion", "separate_objects", "required"⟩, ⟨3, "gloss", "same_object", "invalid"⟩, ⟨4, "gloss", "feasibility", "no"⟩, ⟨5, "gloss", "feasibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support_waiver", "valid"⟩, ⟨2, "main", "intimacy_waiver", "invalid"⟩, ⟨3, "main", "intimacy", "required"⟩, ⟨5, "gloss_opinion", "enactment", "torah"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effect", "immediate"⟩, ⟨2, "main", "second", "invalid"⟩, ⟨3, "main", "effect", "retroactive"⟩, ⟨4, "main", "betrothal", "invalid"⟩, ⟨5, "main", "second", "uncertain"⟩, ⟨6, "main", "second_get", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effect", "deferred"⟩, ⟨2, "main", "second", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨3, "main", "instruct_father", "required"⟩, ⟨4, "a", "consent", "no_protest"⟩, ⟨5, "b", "consent", "silence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assent", "valid"⟩, ⟨2, "main", "silence", "valid"⟩, ⟨3, "gloss", "protest", "valid"⟩, ⟨5, "main", "silence", "invalid"⟩, ⟨6, "gloss_opinion", "protest", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruct_father", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "התנה בעבודה או דיבור לשלטון"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "על מנת שיש לי מנה"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "על מנת שיש לי מנה ביד פלוני"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "by_admission"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "התנה במנה במקום פלוני"]]⟩]⟩,
+  ⟨[⟨1, "main", "ownership", "required"⟩, ⟨2, "gloss_opinion", "undivided", "invalid"⟩, ⟨3, "gloss_opinion", "later_gain", "valid"⟩, ⟨4, "gloss", "ownership", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "התנה בבית כור"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], [⟨"betrothal", "main", [.anyOf [.fact "התנה בבית כור במקום פלוני"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "gloss", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "include", "no"⟩, ⟨3, "main", "include", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contiguity", "required"⟩, ⟨3, "gloss", "interruption", "no"⟩, ⟨4, "main", "combine", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "gloss", "express_consent", "required"⟩, ⟨4, "gloss", "deception", "valid"⟩, ⟨5, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reading", "translate"⟩, ⟨2, "gloss_opinion", "reading", "three"⟩, ⟨3, "main", "expert", "precise"⟩], [], []⟩,
+  ⟨[⟨1, "main", "study", "mishnah"⟩, ⟨2, "gloss_opinion", "study", "talmud"⟩, ⟨3, "main", "scholar", "tosefta"⟩], [], []⟩,
+  ⟨[⟨1, "main", "student", "common_law"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wisdom", "universal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "strength", "feared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wealth", "respected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "extra_trade", "valid"⟩, ⟨3, "main", "name", "valid"⟩, ⟨4, "main", "exclusive_trade", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "void"⟩, ⟨2, "main", "condition", "void"⟩, ⟨3, "main", "waiver", "presumed"⟩, ⟨4, "gloss", "divorce", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offer", "conditional"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "main", "divorce", "preferred"⟩, ⟨4, "main", "coercion", "deferred"⟩, ⟨5, "main", "halitzah", "exempt"⟩, ⟨6, "main", "betrothal", "valid"⟩, ⟨7, "main", "settlement", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨3, "gloss", "amendment", "permitted"⟩, ⟨4, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "husband_waiver", "permitted"⟩, ⟨2, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "formula", "standard"⟩, ⟨2, "main", "betrothal", "uncertain"⟩, ⟨3, "main", "betrothal", "valid"⟩, ⟨5, "gloss", "dispute", "action_proof"⟩, ⟨7, "gloss", "credibility", "yes"⟩, ⟨8, "gloss_opinion", "credibility", "yes"⟩], [], []⟩
+]
+
+private def ehChapter39 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "gloss", "divorce", "exempt"⟩, ⟨3, "main", "spousal_vow", "invalid"⟩, ⟨4, "main", "betrothal", "valid"⟩, ⟨5, "main", "specific_vow", "invalid"⟩, ⟨6, "opinion", "betrothal", "uncertain"⟩, ⟨7, "gloss", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨3, "opinion", "betrothal", "uncertain"⟩, ⟨4, "gloss", "vows", "check"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "odor", "defect"⟩, ⟨2, "gloss_opinion", "nasal_odor", "yes"⟩, ⟨3, "main", "body", "defect"⟩, ⟨7, "main", "forehead", "conditional"⟩, ⟨8, "main", "invisible", "no"⟩, ⟨9, "gloss", "bathhouse", "presumed"⟩, ⟨11, "gloss", "irregular", "visible"⟩, ⟨12, "gloss_opinion", "epilepsy", "always"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "valid"⟩], [[.anyOf [.fact "תנאי העדר מומים באשה"], .anyOf [.fact "תנאי העדר מומים באיש"]]], []⟩,
+  ⟨[⟨1, "main", "betrothal", "retroactive"⟩], [], []⟩
+]
+
+private def ehChapter40 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "effect", "deferred"⟩, ⟨2, "main", "withdrawal", "invalid"⟩, ⟨3, "gloss_opinion", "consumed", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "second", "valid"⟩, ⟨3, "gloss", "first_get", "required"⟩, ⟨4, "gloss_opinion", "first_get", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩, ⟨2, "main", "divorce", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "renewal", "uncertain"⟩, ⟨2, "main", "renewal", "invalid"⟩], [[.anyOf [.fact "נתן שתי פרוטות לקידושין עכשיו ולאחר גירושין"], .anyOf [.fact "נתן פרוטה לאשת איש לקידושין לאחר גירושין", .fact "נתן פרוטה לאשתו לקידושין לאחר גירושין"]]], []⟩,
+  ⟨[⟨1, "main", "fetus", "conditional"⟩, ⟨2, "main", "renewal", "required"⟩], [], []⟩
+]
+
+private def ehChapter41 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "multiple", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "divorce", "both"⟩, ⟨3, "main", "relations", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eligible", "valid"⟩, ⟨2, "main", "sisters", "invalid"⟩, ⟨3, "main", "unrelated", "valid"⟩, ⟨4, "opinion", "unrelated", "invalid"⟩, ⟨5, "main", "all", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "others", "valid"⟩, ⟨2, "main", "others", "uncertain"⟩], [], []⟩
+]
+
+private def ehChapter42 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "female_coercion", "invalid"⟩, ⟨2, "main", "male_coercion", "valid"⟩, ⟨3, "opinion", "male_coercion", "invalid"⟩, ⟨4, "gloss", "retraction", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "invalid"⟩, ⟨3, "gloss_opinion", "concern", "yes"⟩, ⟨4, "gloss", "concern", "no"⟩, ⟨5, "gloss", "related_witness", "single"⟩], [], []⟩,
+  ⟨[⟨1, "main", "visibility", "required"⟩, ⟨2, "main", "divorce", "exempt"⟩, ⟨3, "gloss", "jest_plea", "permitted"⟩, ⟨4, "gloss", "jest_scope", "explicit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "gloss", "testimony", "permitted"⟩, ⟨3, "gloss", "unseen", "invalid"⟩, ⟨4, "gloss", "proof", "insufficient"⟩, ⟨5, "gloss", "proof", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "renewal", "required"⟩, ⟨2, "main", "divorce", "required"⟩, ⟨3, "main", "divorce", "required"⟩, ⟨4, "main", "second", "valid"⟩, ⟨5, "main", "first_return", "forbidden"⟩, ⟨6, "gloss", "testimony", "invalid"⟩, ⟨7, "gloss_opinion", "concern", "yes"⟩, ⟨8, "lenient", "concern", "no"⟩, ⟨9, "gloss", "forced_converts", "invalid"⟩, ⟨10, "gloss_opinion", "scope", "biblical"⟩, ⟨11, "gloss", "concern", "no"⟩], [], []⟩
+]
+
+private def ehChapter43 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "gloss", "stay", "permitted"⟩, ⟨4, "main", "gifts", "invalid"⟩, ⟨5, "main", "divorce", "required"⟩, ⟨7, "main", "settlement", "base"⟩, ⟨8, "gloss", "settlement", "hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor_bride", "valid"⟩, ⟨3, "gloss", "minor_groom", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter44 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "biblical", "invalid"⟩, ⟨2, "main", "rabbinic", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "gloss", "partial", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "extreme", "review"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "opinion", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩, ⟨2, "opinion", "sex", "male"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩, ⟨2, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "maternal_origin", "required"⟩, ⟨3, "gloss", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩, ⟨2, "main", "both", "uncertain"⟩, ⟨3, "main", "levirate", "both"⟩], [], []⟩
+]
+
+private def ehChapter45 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "concern", "yes"⟩, ⟨2, "gloss", "dispatch_witness", "exempt"⟩, ⟨3, "main", "custom", "gifts_first"⟩, ⟨4, "gloss", "custom", "unaffected"⟩, ⟨5, "main", "concern", "no"⟩, ⟨6, "gloss", "concern", "yes"⟩, ⟨7, "gloss", "express_gift", "excluded"⟩, ⟨8, "gloss_opinion", "immediate", "excluded"⟩, ⟨9, "gloss", "divorce", "initial"⟩, ⟨10, "gloss", "leave", "exempt"⟩, ⟨11, "gloss_opinion", "unwitnessed", "excluded"⟩, ⟨12, "gloss_opinion", "dispatch", "sufficient"⟩, ⟨13, "gloss_opinion", "personal_receipt", "required"⟩, ⟨14, "gloss", "proxy", "excluded"⟩, ⟨15, "gloss_opinion", "delivery", "same"⟩, ⟨16, "gloss_decision", "delivery", "same"⟩, ⟨17, "gloss_opinion", "prohibited_time", "excluded"⟩, ⟨18, "gloss", "father", "excluded"⟩, ⟨19, "gloss", "rumor", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "concern", "local"⟩, ⟨2, "gloss", "custom", "current"⟩, ⟨3, "gloss_opinion", "concern", "yes"⟩], [], []⟩,
+  ⟨[⟨2, "main", "concern", "yes"⟩, ⟨3, "main", "concern", "no"⟩], [], [⟨"concern", "main", [.anyOf [.fact "כתב לה כתובה"]]⟩]⟩
+]
+
+private def ehChapter46 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "concern", "yes"⟩, ⟨2, "main", "concern", "no"⟩, ⟨3, "gloss", "rumor", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rumor", "valid"⟩, ⟨2, "gloss_opinion", "source", "double"⟩, ⟨3, "gloss", "single", "invalid"⟩, ⟨4, "gloss", "inquiry", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "betrothal", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "explanation", "accept"⟩, ⟨2, "main", "explanation", "reject"⟩, ⟨3, "gloss", "cancel", "yes"⟩, ⟨4, "gloss_opinion", "cancel", "no"⟩, ⟨5, "gloss", "stringency", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "second", "invalid"⟩, ⟨2, "main", "sequence", "first_divorce"⟩, ⟨3, "main", "first_return", "forbidden"⟩, ⟨5, "main", "second_continuation", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sequence", "either"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "concern", "no"⟩, ⟨2, "gloss", "concern", "no"⟩, ⟨3, "gloss", "stay", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter47 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "leave", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "main", "leave", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "credibility", "yes"⟩, ⟨3, "main", "credibility", "no"⟩, ⟨4, "main", "second", "uncertain"⟩, ⟨5, "main", "divorce", "required"⟩, ⟨6, "gloss_opinion", "scope", "unspecified"⟩, ⟨7, "gloss", "credibility", "no"⟩], [], []⟩
+]
+
+private def ehChapter48 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "kin", "man_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kin", "woman_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mother_kin", "man_only"⟩, ⟨2, "main", "daughter_kin", "neither"⟩], [], []⟩,
+  ⟨[⟨1, "main", "daughter_kin", "man_only"⟩, ⟨2, "main", "mother_kin", "woman_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "concern", "yes"⟩, ⟨2, "main", "concern", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "request"⟩, ⟨2, "gloss", "her_kin", "forbidden"⟩, ⟨3, "gloss", "his_kin", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kin", "both"⟩], [], []⟩
+]
+
+private def ehChapter49 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "shared"⟩, ⟨2, "main", "payment", "each"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter50 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "return", "no"⟩, ⟨2, "main", "return", "yes"⟩, ⟨3, "main", "return", "yes"⟩, ⟨4, "main", "return", "yes"⟩, ⟨5, "gloss", "scope", "engagement"⟩, ⟨6, "gloss", "return", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "money", "gift"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "yes"⟩, ⟨2, "main", "food", "exempt"⟩, ⟨3, "main", "return", "yes"⟩, ⟨4, "gloss_opinion", "jewelry", "no"⟩, ⟨5, "gloss", "consumption", "excludes"⟩, ⟨6, "gloss", "return", "yes"⟩, ⟨7, "main", "reimbursement", "discounted"⟩, ⟨8, "main", "custom", "local"⟩, ⟨10, "gloss_opinion", "scope", "engaged"⟩, ⟨11, "gloss", "return", "yes"⟩, ⟨12, "dissent", "return", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "withdraw", "permitted"⟩, ⟨4, "main", "deed", "invalid"⟩, ⟨5, "main", "withdraw", "permitted"⟩, ⟨6, "main", "withdraw", "permitted"⟩, ⟨7, "main", "deed", "invalid"⟩, ⟨8, "gloss_opinion", "scope", "before"⟩, ⟨9, "gloss", "withdrawal", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "security", "conditional"⟩, ⟨2, "main", "reciprocal_deed", "required"⟩, ⟨3, "gloss_opinion", "penalty_validity", "valid"⟩, ⟨4, "gloss_custom", "collection", "practiced"⟩, ⟨5, "gloss", "writing", "required"⟩, ⟨6, "gloss_opinion", "penalty", "exempt"⟩, ⟨7, "gloss", "penalty", "exempt"⟩, ⟨8, "gloss", "penalty", "exempt"⟩, ⟨9, "gloss", "heirs", "liable"⟩, ⟨10, "gloss", "penalty", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "conditional"⟩, ⟨2, "gloss", "oath", "individual"⟩], [], []⟩
+]
+
+private def ehChapter51 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "promise", "valid"⟩, ⟨2, "gloss", "parties", "equal"⟩, ⟨3, "main", "father", "valid"⟩, ⟨4, "gloss", "scope", "limited"⟩, ⟨6, "main", "verbal", "valid"⟩, ⟨7, "main", "lien", "no"⟩, ⟨9, "gloss_opinion", "immediate", "required"⟩, ⟨10, "gloss", "interruption", "invalid"⟩, ⟨11, "gloss", "subsequent", "invalid"⟩, ⟨12, "gloss_opinion", "joint", "required"⟩, ⟨13, "gloss", "unilateral", "invalid"⟩, ⟨14, "main", "sibling", "invalid"⟩, ⟨15, "gloss", "heirs", "liable"⟩, ⟨16, "gloss_opinion", "deduction", "no"⟩, ⟨17, "gloss", "enforcement", "exempt"⟩, ⟨18, "gloss", "penalty", "required"⟩, ⟨19, "gloss_custom", "agreement", "practiced"⟩, ⟨20, "gloss", "gift", "small"⟩, ⟨23, "gloss", "written", "liable"⟩, ⟨24, "gloss", "postpone", "forbidden"⟩, ⟨25, "gloss", "quarrel", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter52 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "choice", "marry_or_release"⟩, ⟨2, "main", "delay", "required"⟩, ⟨3, "main", "minor", "exempt"⟩, ⟨4, "gloss", "ability", "insufficient"⟩, ⟨5, "gloss", "payment", "required"⟩, ⟨6, "gloss", "timing", "before"⟩, ⟨7, "gloss", "neglect", "forbidden"⟩, ⟨9, "gloss", "couple_payment", "required"⟩], [], []⟩
 ]
 
 private def ehChapter53 : Array Profile := #[
@@ -13540,7 +14216,116 @@ private def ehChapter61 : Array Profile := #[
 
 private def ehChapter62 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "blessings", "six"⟩, ⟨2, "main", "cup", "wine"⟩, ⟨3, "main", "cup", "beer"⟩], [], []⟩
+  ⟨[⟨1, "main", "blessings", "six"⟩, ⟨2, "main", "cup", "wine"⟩, ⟨3, "main", "cup", "beer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "multiple", "permitted"⟩, ⟨2, "main", "joy", "seven"⟩, ⟨3, "main", "joy", "three"⟩, ⟨4, "gloss", "joint_ceremony", "forbidden"⟩, ⟨5, "gloss_opinion", "joint_ceremony", "forbidden"⟩, ⟨6, "gloss", "joint_custom", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "joint_blessing", "permitted"⟩, ⟨2, "gloss", "joint_blessing", "permitted"⟩, ⟨3, "gloss_opinion", "joint_blessing", "forbidden"⟩, ⟨4, "gloss_custom", "blessing", "separate"⟩, ⟨5, "gloss", "blessing", "joint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quorum", "ten"⟩, ⟨2, "main", "quorum", "ten_exempt"⟩, ⟨3, "gloss", "quorum", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quorum", "adults"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duration", "one"⟩, ⟨2, "main", "duration", "seven"⟩, ⟨3, "gloss", "start", "first_blessing"⟩], [], []⟩,
+  ⟨[⟨1, "main", "addition", "asher"⟩, ⟨2, "gloss_opinion", "guests", "required"⟩, ⟨3, "gloss", "household", "no"⟩, ⟨4, "gloss_custom", "household", "avoid"⟩, ⟨5, "main", "scope", "heard"⟩, ⟨6, "main", "blessings", "full"⟩, ⟨7, "custom", "blessings", "full"⟩, ⟨8, "gloss_opinion", "new_faces", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "new_faces", "honored"⟩, ⟨2, "opinion", "sabbath", "qualifies"⟩, ⟨3, "main", "third_meal", "no"⟩, ⟨4, "custom", "third_meal", "avoid"⟩, ⟨5, "gloss_custom", "third_meal", "include"⟩, ⟨6, "gloss_opinion", "sermon", "qualifies"⟩], [], []⟩,
+  ⟨[⟨1, "a", "cups", "two"⟩, ⟨2, "b", "cups", "one"⟩, ⟨3, "custom", "cups", "one"⟩, ⟨5, "gloss_custom", "cups", "two"⟩, ⟨6, "gloss_opinion", "asher_cups", "two"⟩, ⟨7, "main", "wedding_cups", "two"⟩, ⟨8, "gloss_custom", "interruption", "reading"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "blessings", "no"⟩, ⟨2, "main", "blessings", "yes"⟩, ⟨3, "gloss", "return_intent", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "blessings", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "blessings", "no"⟩, ⟨2, "opinion", "blessings", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "joy", "seven"⟩, ⟨2, "main", "widow", "three"⟩], [], []⟩
+]
+
+private def ehChapter63 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "first_intercourse", "permitted"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "bed", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "blessing", "yes"⟩, ⟨2, "gloss_opinion", "blessing", "no"⟩], [], []⟩
+]
+
+private def ehChapter64 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "joy", "seven"⟩, ⟨2, "gloss", "work", "forbidden"⟩, ⟨3, "gloss", "alone", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "joy", "three"⟩, ⟨2, "opinion", "joy", "seven"⟩, ⟨3, "gloss", "waiver", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "a", "marriage", "forbidden"⟩, ⟨3, "b", "marriage", "permitted"⟩, ⟨4, "custom", "marriage", "permitted"⟩, ⟨5, "custom", "weekday", "fixed"⟩, ⟨6, "gloss_custom", "timing", "avoid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "feast", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sabbath", "forbidden"⟩, ⟨3, "main", "seclusion", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "festival", "forbidden"⟩, ⟨2, "main", "remarriage", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter65 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rejoice", "required"⟩, ⟨3, "main", "praise", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gaze", "forbidden"⟩, ⟨2, "gloss", "ornaments", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ashes", "required"⟩, ⟨2, "gloss", "glass", "break"⟩, ⟨3, "gloss_custom", "glass", "break"⟩, ⟨4, "gloss_custom", "fast", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "precedence", "bride"⟩], [], []⟩
+]
+
+private def ehChapter66 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "seclusion", "forbidden"⟩, ⟨2, "gloss", "seclusion", "permitted"⟩, ⟨3, "main", "fee", "husband"⟩, ⟨4, "gloss_opinion", "witnesses", "insufficient"⟩, ⟨5, "gloss_decision", "custom", "preserve"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "permitted"⟩, ⟨2, "gloss", "writing", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "replacement", "required"⟩, ⟨3, "main", "receipt", "written"⟩, ⟨4, "gloss", "renewal", "required"⟩, ⟨5, "gloss", "evidence", "writings"⟩, ⟨6, "gloss", "elders", "required"⟩, ⟨7, "gloss_custom", "custom", "wealth"⟩, ⟨8, "gloss", "practice", "contrary"⟩, ⟨9, "gloss_decision", "custom", "preserve"⟩], [], []⟩,
+  ⟨[⟨1, "main", "date", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "replacement", "required"⟩, ⟨2, "main", "replacement", "exempt"⟩], [], [⟨"replacement", "main", [.anyOf [.fact "מכרה כתובתה"]]⟩]⟩,
+  ⟨[⟨1, "main", "amount", "base"⟩, ⟨2, "gloss", "conversion", "sela"⟩, ⟨3, "gloss_opinion", "amount", "gold"⟩, ⟨4, "gloss", "calculation", "biblical"⟩, ⟨5, "gloss_custom", "formula", "biblical"⟩, ⟨6, "gloss_opinion", "formula", "plain"⟩, ⟨7, "gloss_custom", "formula", "biblical"⟩, ⟨8, "gloss", "widow", "plain"⟩, ⟨9, "gloss", "amount", "custom"⟩, ⟨10, "gloss_custom", "amount", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "addition", "permitted"⟩, ⟨3, "gloss", "separation", "exempt"⟩, ⟨4, "gloss_custom", "separation", "practiced"⟩, ⟨5, "gloss_custom", "separation", "exempt"⟩, ⟨6, "gloss", "principal", "excluded"⟩, ⟨7, "gloss", "payment", "separate"⟩, ⟨8, "gloss_decision", "principal", "included"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "disclosure", "required"⟩, ⟨2, "gloss_opinion", "disclosure", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "intercourse", "illicit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "amount", "family"⟩, ⟨2, "main", "replacement", "family"⟩, ⟨3, "gloss", "amount", "family"⟩, ⟨4, "main", "amount", "higher"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dowry", "local"⟩, ⟨2, "custom", "dowry", "local"⟩, ⟨3, "gloss", "collection", "with_settlement"⟩, ⟨4, "gloss", "scope", "limited"⟩, ⟨5, "gloss_custom", "status", "iron"⟩, ⟨6, "gloss", "status", "alternative"⟩, ⟨7, "main", "collection", "local"⟩, ⟨8, "gloss", "proof", "required"⟩, ⟨9, "gloss", "proof", "exempt"⟩, ⟨11, "main", "custom", "local"⟩, ⟨12, "custom", "custom", "widespread"⟩, ⟨13, "gloss", "variation", "permitted"⟩, ⟨14, "gloss", "timing", "marriage"⟩, ⟨15, "gloss", "addition", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custom", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "terms", "binding"⟩, ⟨2, "gloss", "ignorance", "rejected"⟩], [], []⟩
+]
+
+private def ehChapter67 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "settlement", "two_hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "nonvirgin"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "age_dependent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "two_hundred"⟩, ⟨2, "main", "virginity_preserved", "required"⟩, ⟨3, "main", "settlement", "hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "hundred"⟩, ⟨2, "main", "settlement", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "two_hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "none"⟩, ⟨2, "main", "settlement", "hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "voluntary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "conditional"⟩, ⟨2, "main", "award", "full"⟩, ⟨3, "main", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "none"⟩, ⟨2, "main", "principal", "yes"⟩, ⟨3, "main", "addition", "no"⟩, ⟨4, "gloss", "court", "same"⟩, ⟨5, "main", "collection", "adulthood"⟩, ⟨6, "main", "lien", "no"⟩, ⟨7, "main", "convert", "same"⟩], [], []⟩
+]
+
+private def ehChapter68 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "claim", "ineligible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signs", "two"⟩, ⟨2, "main", "opening_claim", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "examination", "required"⟩, ⟨2, "gloss", "test", "wine"⟩, ⟨3, "main", "intercourse", "retry"⟩], [], []⟩,
+  ⟨[⟨1, "main", "family", "check"⟩, ⟨3, "main", "presumption", "yes"⟩, ⟨4, "main", "test", "bleeding"⟩, ⟨5, "main", "claim", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inquiry", "required"⟩, ⟨2, "main", "claim", "yes"⟩, ⟨3, "opinion", "claim", "no"⟩, ⟨4, "gloss_opinion", "experience", "required"⟩, ⟨5, "gloss", "lashes", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stay", "forbidden"⟩, ⟨2, "main", "stay", "permitted"⟩, ⟨3, "gloss_opinion", "scope", "israel"⟩, ⟨4, "gloss", "credibility", "yes"⟩, ⟨5, "gloss_opinion", "maturity", "assumed"⟩, ⟨6, "gloss", "stay", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "principal", "lost"⟩, ⟨2, "main", "addition", "kept"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "collection", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "credibility", "yes"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "gloss", "settlement", "hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deadline", "immediate"⟩, ⟨3, "main", "deadline", "extended"⟩], [], []⟩
+]
+
+private def ehChapter69 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "duties", "ten"⟩], [], []⟩,
+  ⟨[⟨1, "main", "obligations", "ten"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "four"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wife_waiver", "permitted"⟩, ⟨3, "a", "retract", "forbidden"⟩, ⟨4, "b", "retract", "permitted"⟩, ⟨5, "main", "husband_waiver", "forbidden"⟩, ⟨6, "gloss", "supplement", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redemption_waiver", "forbidden"⟩, ⟨2, "gloss", "burial_waiver", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "valid"⟩, ⟨2, "main", "exceptions", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "invalid"⟩, ⟨2, "main", "waiver", "valid"⟩], [], []⟩
+]
+
+private def ehChapter70 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "support", "standard"⟩, ⟨2, "main", "local_custom", "required"⟩, ⟨3, "gloss", "support", "paternal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separate_meals", "permitted"⟩, ⟨2, "gloss", "shared_meals", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allowance", "base"⟩, ⟨2, "gloss", "wine", "yes"⟩, ⟨3, "main", "sabbath", "three"⟩, ⟨4, "gloss", "extras", "required"⟩, ⟨6, "gloss", "surplus", "husband"⟩, ⟨7, "main", "divorce", "compel"⟩, ⟨8, "gloss", "settlement", "debt"⟩, ⟨9, "gloss_opinion", "sell_assets", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "wait"⟩, ⟨2, "gloss", "exception", "immediate"⟩, ⟨3, "gloss_opinion", "empty_house", "immediate"⟩, ⟨4, "main", "support", "pay"⟩, ⟨5, "main", "adornment", "exempt"⟩, ⟨6, "main", "surplus", "husband"⟩, ⟨7, "main", "labor", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "adornment", "required"⟩, ⟨2, "gloss", "support", "assets"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "deposit"⟩, ⟨2, "gloss", "instructions", "overridden"⟩, ⟨3, "gloss", "repayment", "liable"⟩, ⟨4, "main", "recovery", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment", "liable"⟩, ⟨2, "gloss", "claimant", "lender"⟩, ⟨3, "gloss", "waiver", "effective"⟩, ⟨4, "gloss", "exception", "claim"⟩, ⟨5, "main", "volunteer", "exempt"⟩, ⟨6, "gloss", "timing", "equal"⟩, ⟨7, "main", "debt_exception", "required"⟩, ⟨8, "main", "father", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "wife"⟩, ⟨4, "main", "oath", "husband"⟩, ⟨5, "gloss", "credibility", "no"⟩, ⟨6, "main", "movables", "oath"⟩, ⟨7, "gloss", "defense", "yes"⟩, ⟨8, "gloss", "sufficiency", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "none"⟩, ⟨2, "main", "surplus", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "required"⟩, ⟨2, "main", "arrears", "exempt"⟩, ⟨3, "gloss", "payment", "required"⟩, ⟨4, "gloss", "payment", "exempt"⟩, ⟨6, "gloss", "scope", "reason"⟩, ⟨7, "gloss", "labor", "exempt"⟩, ⟨8, "gloss", "tasks", "small"⟩, ⟨9, "gloss", "payment", "required"⟩], [], []⟩
 ]
 
 private def ehChapter71 : Array Profile := #[
@@ -13549,6 +14334,111 @@ private def ehChapter71 : Array Profile := #[
   ⟨[⟨1, "main", "maintenance_from_estate", "sell"⟩, ⟨2, "main", "maintenance_from_estate", "no"⟩, ⟨3, "gloss_reported", "maintenance_from_estate", "no"⟩, ⟨4, "gloss_reported", "maintenance_from_estate", "feed"⟩, ⟨6, "gloss_charity", "maintenance_from_estate", "feed"⟩], [], [⟨"maintenance_from_estate", "gloss_reported", [.anyOf [.fact "הלך למדינת הים והניח בניו כאן"], .anyOf [.number "גיל הילד בשנים" .ge 6]]⟩, ⟨"maintenance_from_estate", "main", [.anyOf [.fact "הלך למדינת הים והניח בניו כאן"]]⟩]⟩,
   ⟨[⟨1, "main", "maintenance_from_estate", "feed"⟩], [], []⟩,
   ⟨[⟨1, "main", "support", "required"⟩], [], []⟩
+]
+
+private def ehChapter73 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "clothes", "local"⟩, ⟨2, "main", "veil", "required"⟩, ⟨3, "gloss", "modesty", "required"⟩, ⟨4, "main", "bedding", "required"⟩, ⟨6, "main", "household", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence", "amenities"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cosmetics", "required"⟩, ⟨3, "main", "accessories", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "amount", "wealth"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "compel"⟩, ⟨2, "gloss", "settlement", "debt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "needs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "housing", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claims", "support_rules"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redemption", "payment"⟩], [], []⟩
+]
+
+private def ehChapter74 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "wait", "week"⟩, ⟨2, "opinion", "wait", "by_wealth"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "settlement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "immediate"⟩, ⟨2, "main", "divorce", "week"⟩, ⟨3, "main", "settlement", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "settlement"⟩, ⟨2, "main", "divorce", "settlement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "settlement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wait", "week"⟩, ⟨2, "main", "divorce", "settlement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exclude_kin", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "permitted"⟩, ⟨3, "gloss", "conflict_needed", "required"⟩, ⟨4, "gloss", "separation", "no"⟩, ⟨6, "gloss_custom", "mediation", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relocation", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relocation", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter75 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "regions", "three"⟩, ⟨2, "gloss", "borders", "custom"⟩, ⟨3, "main", "move", "compel"⟩, ⟨4, "gloss", "downgrade", "forbidden"⟩, ⟨5, "main", "interregional", "forbidden"⟩, ⟨6, "main", "local_move", "permitted"⟩, ⟨7, "gloss_opinion", "urban_change", "permitted"⟩, ⟨8, "gloss", "urban_change", "forbidden"⟩, ⟨9, "gloss", "refusal", "permitted"⟩, ⟨10, "gloss_opinion", "livelihood", "compel"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mixed_city", "forbidden"⟩, ⟨2, "main", "majority", "jewish"⟩, ⟨3, "gloss", "dangerous_rule", "forbidden"⟩, ⟨4, "gloss", "residence", "good"⟩, ⟨5, "gloss", "premarital_move", "forbidden"⟩, ⟨6, "gloss", "wedding", "local"⟩, ⟨7, "gloss", "agreement", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "aliyah", "compel"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "none"⟩, ⟨2, "gloss", "movables", "kept"⟩, ⟨3, "gloss", "lost", "conditional"⟩, ⟨4, "gloss", "stolen", "conditional"⟩, ⟨5, "gloss", "scope", "married"⟩, ⟨6, "main", "divorce", "settlement"⟩, ⟨7, "main", "jerusalem", "same"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "safety", "required"⟩], [], []⟩
+]
+
+private def ehChapter76 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "frequency", "daily"⟩], [], []⟩,
+  ⟨[⟨1, "main", "laborer", "weekly"⟩, ⟨2, "gloss_opinion", "laborer", "eight"⟩, ⟨3, "main", "occupation", "varies"⟩], [], []⟩,
+  ⟨[⟨2, "main", "frequency", "ability"⟩], [], []⟩,
+  ⟨[⟨1, "main", "journey", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "absence", "consent"⟩, ⟨2, "gloss", "absence", "limited"⟩, ⟨3, "main", "work", "veto"⟩, ⟨4, "gloss", "study", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "abstinence", "permitted"⟩, ⟨3, "main", "procreation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rotation", "divided"⟩, ⟨2, "main", "monthly", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "local_custom", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wait", "week"⟩, ⟨2, "main", "divorce", "settlement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "form"⟩, ⟨2, "main", "reverse_formula", "invalid"⟩, ⟨3, "gloss", "vow", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withholding", "forbidden"⟩, ⟨2, "main", "violation", "yes"⟩, ⟨3, "main", "illness", "delay"⟩, ⟨4, "main", "divorce", "settlement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "immediate"⟩, ⟨2, "gloss", "divorce", "immediate"⟩, ⟨3, "main", "divorce", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "husband", "divorce"⟩, ⟨2, "gloss", "wife", "loses"⟩], [], []⟩
+]
+
+private def ehChapter77 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "withholding", "forbidden"⟩, ⟨2, "main", "divorce", "compel"⟩, ⟨3, "opinion", "violation", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rebellion", "yes"⟩, ⟨2, "gloss", "aversion", "test"⟩, ⟨3, "main", "settlement", "none"⟩, ⟨4, "gloss_opinion", "iron", "seized"⟩, ⟨5, "gloss_opinion", "usufruct", "seized"⟩, ⟨6, "main", "warning", "required"⟩, ⟨7, "main", "announcement", "daily"⟩, ⟨8, "gloss_opinion", "announcement", "weekly"⟩, ⟨9, "main", "delay", "year"⟩, ⟨10, "gloss", "fruits", "husband"⟩, ⟨11, "main", "inheritance", "husband"⟩, ⟨12, "gloss", "redemption", "required"⟩, ⟨13, "main", "scope", "distress"⟩, ⟨14, "gloss", "return", "invalid"⟩, ⟨15, "gloss", "renewal", "required"⟩, ⟨16, "gloss", "return", "valid"⟩, ⟨17, "gloss", "death", "paid"⟩, ⟨18, "gloss", "early_divorce", "full"⟩, ⟨19, "gloss_opinion", "delay", "none"⟩, ⟨20, "gloss", "remarriage", "permitted"⟩, ⟨21, "gloss_opinion", "remarriage", "forbidden"⟩, ⟨22, "gloss_decision", "remarriage", "forbidden"⟩, ⟨23, "gloss", "betrothed_remarriage", "permitted"⟩, ⟨24, "gloss", "late_remarriage", "permitted"⟩, ⟨26, "gloss_decision", "late_remarriage", "permitted"⟩, ⟨27, "gloss_opinion", "divorce", "exempt"⟩, ⟨28, "main", "illness", "included"⟩, ⟨29, "gloss", "illness_timing", "irrelevant"⟩, ⟨30, "gloss_opinion", "illness_timing", "relevant"⟩, ⟨31, "main", "rebellion", "yes"⟩, ⟨32, "opinion", "yevama", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "possession", "keep"⟩, ⟨3, "main", "possession", "deny"⟩, ⟨4, "gloss", "land", "wife"⟩, ⟨5, "main", "compensation", "exempt"⟩, ⟨6, "gloss", "usufruct", "wife"⟩, ⟨7, "gloss", "restitution", "full"⟩, ⟨8, "gloss", "exhausted", "exempt"⟩, ⟨9, "gloss", "gifts", "return"⟩, ⟨10, "gloss", "divorce", "compel"⟩, ⟨11, "gloss_opinion", "seizure", "fraud"⟩, ⟨12, "gloss", "court", "discretion"⟩, ⟨13, "gloss", "inheritance", "husband"⟩], [], [⟨"possession", "main", [.anyOf [.fact "בלאות קיימים"]]⟩]⟩,
+  ⟨[⟨1, "main", "claims", "examine"⟩, ⟨2, "main", "admission", "required"⟩, ⟨3, "main", "inquiry", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dowry", "exempt"⟩], [], []⟩
+]
+
+private def ehChapter78 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "redemption", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "obligation", "market"⟩, ⟨2, "gloss_opinion", "permission", "unlimited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_redemption", "forbidden"⟩, ⟨3, "gloss", "repeat", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court", "sale"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redemption", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redemption", "required"⟩, ⟨2, "main", "stay", "permitted"⟩, ⟨3, "main", "divorce", "permitted"⟩, ⟨4, "gloss", "forbidden_redemption", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_redemption", "required"⟩, ⟨2, "gloss", "reimbursement", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redemption", "life"⟩, ⟨2, "main", "widow", "self"⟩], [], []⟩
+]
+
+private def ehChapter79 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "treatment", "required"⟩, ⟨2, "main", "widow", "variable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fix_price", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter80 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "labor", "local"⟩, ⟨2, "main", "surplus", "husband"⟩, ⟨3, "gloss", "allowance", "required"⟩, ⟨4, "gloss", "husband_opt_out", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "labor", "required"⟩, ⟨2, "main", "labor_scope", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "settlement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "service", "required"⟩, ⟨2, "gloss_opinion", "service", "required"⟩, ⟨3, "main", "attendance", "required"⟩, ⟨4, "main", "service", "exempt"⟩, ⟨5, "gloss_opinion", "scope", "table"⟩], [], []⟩,
+  ⟨[⟨1, "main", "personal_service", "required"⟩, ⟨2, "gloss", "dispute", "bed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "work", "required"⟩, ⟨2, "main", "cattle", "exempt"⟩, ⟨3, "gloss", "nursing", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "work", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "work", "exempt"⟩, ⟨2, "main", "nursing", "exempt"⟩, ⟨3, "gloss", "maid", "scope"⟩, ⟨4, "gloss_opinion", "personal_service", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custom", "family"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nursing_diet", "required"⟩, ⟨2, "gloss", "supplement", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "food", "additional"⟩, ⟨2, "a", "veto", "no"⟩, ⟨3, "b", "veto", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nursing", "one"⟩, ⟨2, "gloss_opinion", "nursing", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "veto", "yes"⟩, ⟨2, "gloss", "veto", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "labor", "compel"⟩, ⟨2, "gloss", "support", "withheld"⟩, ⟨3, "gloss_opinion", "coercion", "lashes"⟩, ⟨4, "gloss", "scope", "supported"⟩, ⟨5, "gloss", "waiver_exception", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "neighbors", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "labor", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "earnings", "wife"⟩, ⟨2, "gloss", "earnings", "wife"⟩, ⟨3, "gloss", "shortfall", "exempt"⟩, ⟨4, "gloss", "support", "kept"⟩, ⟨5, "gloss", "access", "required"⟩, ⟨6, "gloss", "support", "lost"⟩, ⟨8, "gloss", "oath", "required"⟩], [], []⟩
 ]
 
 private def ehChapter81 : Array Profile := #[
@@ -13575,27 +14465,239 @@ private def ehChapter83 : Array Profile := #[
   ⟨[⟨1, "main", "harm", "liable"⟩], [], []⟩
 ]
 
+private def ehChapter84 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "finding", "husband_unless_doubt"⟩], [], []⟩
+]
+
+private def ehChapter85 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "fruits", "husband"⟩, ⟨2, "main", "withdrawal", "forbidden"⟩, ⟨3, "main", "wife_waiver", "forbidden"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "iron", "guaranteed"⟩, ⟨3, "main", "risk", "husband"⟩, ⟨4, "gloss", "usufruct", "unguaranteed"⟩, ⟨5, "main", "loss", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "a", "guarantee", "explicit"⟩, ⟨2, "b", "guarantee", "writing"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authorization", "required"⟩, ⟨2, "main", "fruits_exception", "required"⟩, ⟨3, "gloss", "scope", "litigation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner_present", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שאלה פרה ואחר כך נשאת"]]⟩]⟩,
+  ⟨[⟨3, "main", "property", "usufruct"⟩, ⟨4, "main", "fruits", "no"⟩, ⟨5, "main", "fruits", "no"⟩, ⟨6, "main", "transfer", "forbidden"⟩, ⟨7, "main", "inheritance", "husband"⟩], [], []⟩,
+  ⟨[⟨2, "main", "gift", "wife"⟩, ⟨3, "main", "gift", "wife"⟩, ⟨4, "main", "settlement", "additional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "main", "purchase", "invalid"⟩, ⟨3, "gloss_opinion", "money", "husband"⟩], [], [⟨"purchase", "main", [.anyOf [.fact "מכירת קרקע לאשתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "proof", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "restriction", "conditional"⟩, ⟨2, "gloss", "father_gift", "conditional"⟩, ⟨3, "gloss", "death", "usufruct"⟩], [], []⟩,
+  ⟨[⟨1, "main", "money", "disputed"⟩, ⟨2, "main", "proof", "wife"⟩, ⟨3, "gloss_opinion", "credibility", "no"⟩, ⟨4, "gloss", "scope", "money"⟩, ⟨5, "gloss", "credibility", "conditional"⟩, ⟨6, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "investment", "land"⟩, ⟨2, "main", "choice", "productive"⟩, ⟨3, "main", "sale", "exempt"⟩, ⟨4, "main", "property", "usufruct"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "forbidden"⟩, ⟨4, "main", "sale", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "wife"⟩, ⟨2, "gloss", "text", "correction"⟩, ⟨3, "gloss", "reading", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "required"⟩, ⟨2, "main", "offspring", "husband"⟩, ⟨3, "main", "redemption", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "advance_sale", "forbidden"⟩, ⟨2, "main", "harvested_sale", "permitted"⟩, ⟨3, "main", "proceeds_sale", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "sale", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "service", "permitted"⟩, ⟨2, "main", "relocation", "forbidden"⟩, ⟨3, "gloss", "service_other_wife", "forbidden"⟩, ⟨4, "gloss_opinion", "jewelry", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter86 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "accept", "forbidden"⟩, ⟨2, "main", "return", "wife"⟩, ⟨3, "gloss", "instructions", "after_death"⟩, ⟨4, "main", "return", "designated"⟩, ⟨5, "main", "return", "heirs"⟩, ⟨6, "gloss", "return", "heirs"⟩, ⟨7, "opinion", "credibility", "no"⟩, ⟨8, "gloss", "return", "wife"⟩, ⟨9, "gloss", "release", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "none"⟩, ⟨2, "gloss", "claim", "none"⟩, ⟨3, "gloss_opinion", "scope", "concealed"⟩, ⟨4, "gloss", "repayment", "required"⟩, ⟨5, "gloss", "repayment", "required"⟩, ⟨6, "gloss", "credibility", "no"⟩, ⟨7, "gloss_opinion", "credibility", "husband"⟩, ⟨8, "gloss", "return_to_husband", "required"⟩, ⟨9, "gloss", "local_custom", "required"⟩], [], []⟩
+]
+
+private def ehChapter87 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss", "acts", "valid"⟩, ⟨3, "gloss", "reciprocal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "three_years"⟩], [], []⟩
+]
+
+private def ehChapter88 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "property", "wife"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "loss", "exempt"⟩, ⟨5, "main", "appreciation", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "depreciation", "pay"⟩, ⟨2, "custom", "valuation", "current"⟩, ⟨3, "main", "compensation", "initial"⟩, ⟨4, "main", "appreciation", "initial"⟩, ⟨6, "main", "valuation", "current"⟩, ⟨7, "main", "depreciation", "pay"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retention", "wife"⟩, ⟨2, "main", "offspring", "redeem"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "cash"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compensation", "value"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "attached_vs_detached"⟩], [], []⟩,
+  ⟨[⟨1, "main", "expenses", "recover"⟩, ⟨2, "main", "limit", "gain"⟩, ⟨3, "main", "threshold", "minimum"⟩, ⟨4, "main", "expense_oath", "required"⟩, ⟨5, "gloss", "proof", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consumption", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "expenses", "recover"⟩, ⟨2, "main", "award", "cost"⟩, ⟨3, "main", "award", "gain"⟩], [[.anyOf [.fact "השבח יתר על ההוצאה"], .anyOf [.fact "ההוצאה יתרה על השבח"]]], [⟨"award", "main", [.anyOf [.fact "השבח יתר על ההוצאה", .fact "ההוצאה יתרה על השבח"]]⟩]⟩,
+  ⟨[⟨1, "main", "entry", "authorized"⟩, ⟨2, "main", "gain", "permitted"⟩, ⟨3, "main", "consumption", "offset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heirs", "recover"⟩, ⟨2, "main", "heirs", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "lower"⟩, ⟨2, "main", "share", "tenant"⟩, ⟨3, "gloss_opinion", "notice", "required"⟩, ⟨4, "gloss", "title_unknown", "tenant"⟩], [], []⟩
+]
+
+private def ehChapter89 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "burial", "required"⟩, ⟨2, "main", "funeral", "local"⟩, ⟨3, "main", "standard", "wealth"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reimbursement", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court", "burial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burial", "heirs"⟩, ⟨2, "opinion", "burial", "husband_heirs"⟩], [], []⟩
+]
+
+private def ehChapter90 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "inheritance", "husband"⟩, ⟨3, "gloss", "half_share", "required"⟩, ⟨4, "gloss", "legacy", "exception"⟩, ⟨5, "main", "appreciation", "excluded"⟩, ⟨7, "gloss", "assets", "included"⟩, ⟨8, "main", "expectancy", "excluded"⟩, ⟨9, "main", "debt", "included"⟩, ⟨10, "gloss", "assets", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remainder", "descendants"⟩, ⟨2, "main", "inheritance", "grandson"⟩, ⟨3, "main", "inheritance", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inheritance", "yes"⟩, ⟨2, "gloss", "inheritance", "yes"⟩, ⟨3, "main", "inheritance", "yes"⟩, ⟨4, "main", "inheritance", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inheritance", "no"⟩, ⟨2, "gloss", "inheritance", "yes"⟩, ⟨4, "gloss_custom", "inheritance", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "estate", "divided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "no"⟩, ⟨2, "main", "inheritance", "no"⟩, ⟨5, "main", "inheritance", "no"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "evasion", "yes"⟩, ⟨2, "main", "perpetual_absent", "required"⟩, ⟨3, "main", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "recover"⟩, ⟨2, "main", "principal", "no"⟩, ⟨3, "main", "principal", "yes"⟩, ⟨4, "gloss_opinion", "refund", "exempt"⟩, ⟨5, "main", "refund", "yes"⟩, ⟨6, "gloss", "identification", "trace"⟩, ⟨7, "main", "refund", "yes"⟩, ⟨8, "gloss", "protest", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "gloss", "consent", "implied"⟩, ⟨3, "gloss", "retract", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "known"⟩, ⟨2, "main", "initial_sale", "forbidden"⟩, ⟨3, "main", "sale", "valid"⟩, ⟨4, "main", "sale", "valid"⟩, ⟨5, "gloss", "sale", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "usufruct"⟩, ⟨2, "gloss", "credibility", "no"⟩, ⟨3, "gloss", "admission", "required"⟩, ⟨4, "gloss", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨2, "gloss_opinion", "sale", "valid"⟩, ⟨3, "main", "sale", "invalid"⟩, ⟨4, "opinion", "protest", "permitted"⟩, ⟨5, "gloss", "cancel", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "forbidden"⟩, ⟨2, "main", "effect", "valid"⟩, ⟨3, "gloss_opinion", "effect", "invalid"⟩, ⟨5, "gloss", "clothes", "invalid"⟩, ⟨6, "gloss_opinion", "credibility", "oath"⟩, ⟨7, "gloss", "redemption", "movable"⟩, ⟨8, "gloss", "permanent", "land"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "forbidden"⟩, ⟨2, "main", "sale", "forbidden"⟩, ⟨3, "main", "sale", "permitted"⟩, ⟨4, "main", "sale", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquiescence", "no"⟩, ⟨2, "main", "acquiescence", "yes"⟩, ⟨3, "main", "transfer", "forbidden"⟩, ⟨4, "main", "exception", "usufruct"⟩, ⟨5, "gloss_opinion", "gift", "invalid"⟩, ⟨6, "gloss", "waiver", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "invalid"⟩, ⟨2, "main", "acquisition", "valid"⟩, ⟨3, "main", "acquiescence", "no"⟩, ⟨4, "main", "acquiescence", "no"⟩, ⟨5, "gloss_opinion", "acquiescence", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquiescence", "no"⟩, ⟨2, "main", "acquisition", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "priority", "levi"⟩], [], []⟩
+]
+
+private def ehChapter91 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "waiver", "invalid"⟩, ⟨3, "gloss", "waiver", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "buyer"⟩, ⟨2, "main", "residue", "only"⟩, ⟨4, "main", "bequest", "subordinate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redemption", "no"⟩, ⟨2, "main", "redemption", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "no"⟩, ⟨2, "gloss", "repayment", "liable"⟩, ⟨3, "gloss", "demand", "deferred"⟩, ⟨4, "main", "collection", "yes"⟩, ⟨5, "gloss", "payment", "liable"⟩], [], [⟨"collection", "main", [.anyOf [.fact "מלוה מלפני הנישואין"]]⟩]⟩,
+  ⟨[⟨1, "main", "debt", "written"⟩, ⟨2, "gloss", "excess", "return"⟩, ⟨3, "gloss", "tax", "written"⟩, ⟨5, "gloss", "damages", "excluded"⟩, ⟨6, "gloss", "collection", "full"⟩, ⟨8, "gloss", "collection", "no"⟩, ⟨10, "gloss", "return", "yes"⟩], [], []⟩
+]
+
+private def ehChapter92 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "gloss", "proceeds", "no"⟩, ⟨3, "main", "fruits", "yes"⟩, ⟨4, "main", "inheritance", "yes"⟩, ⟨5, "gloss", "timing", "betrothed"⟩, ⟨6, "gloss", "waiver", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "valid"⟩, ⟨2, "opinion", "waiver", "invalid"⟩, ⟨3, "gloss", "scope", "explicit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "no"⟩, ⟨2, "opinion", "fruits", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "no"⟩, ⟨2, "main", "secondary", "yes"⟩, ⟨3, "gloss", "inheritance", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "iterated"⟩], [], []⟩,
+  ⟨[⟨1, "main", "formula", "ambiguous"⟩, ⟨2, "a", "fruits", "yes"⟩, ⟨3, "b", "fruits", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inheritance", "no"⟩, ⟨2, "main", "fruits", "yes"⟩, ⟨4, "main", "inheritance", "yes"⟩, ⟨6, "gloss", "restitution", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "no"⟩, ⟨2, "main", "inheritance", "yes"⟩, ⟨3, "gloss", "return", "required"⟩], [], []⟩
+]
+
 private def ehChapter93 : Array Profile := #[
   {},
-  {},
+  ⟨[⟨1, "main", "collection", "deferred"⟩, ⟨2, "gloss", "included", "additional"⟩, ⟨3, "gloss_opinion", "gifts", "lifetime"⟩, ⟨4, "gloss", "custom", "local"⟩, ⟨5, "gloss_custom", "custom", "local"⟩, ⟨6, "gloss", "terms", "adjust"⟩, ⟨7, "gloss_custom", "amendment", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "maintenance", "no"⟩, ⟨3, "main", "maintenance", "yes"⟩], [], [⟨"maintenance", "main", [.anyOf [.fact "ספק גירושין"]]⟩]⟩,
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "support", "estate"⟩, ⟨2, "custom", "local_custom", "required"⟩, ⟨3, "gloss", "discharge", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "widow"⟩, ⟨2, "opinion", "priority", "shared"⟩, ⟨3, "main", "remainder", "widow"⟩, ⟨4, "main", "settlement", "claim"⟩, ⟨5, "gloss", "reserve", "required"⟩, ⟨6, "gloss", "reserve_interval", "monthly"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "lost"⟩, ⟨2, "gloss", "support", "kept"⟩, ⟨3, "opinion", "support", "kept"⟩, ⟨4, "main", "exception", "loss"⟩, ⟨5, "gloss", "oath", "claim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "bequest", "additional"⟩, ⟨2, "opinion", "support", "kept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "lost"⟩, ⟨2, "main", "support", "lost"⟩, ⟨3, "main", "support", "lost"⟩, ⟨4, "gloss_opinion", "support", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "lost"⟩, ⟨2, "main", "support", "kept"⟩, ⟨3, "opinion", "support", "kept"⟩, ⟨4, "gloss", "waiver", "scope"⟩], [], []⟩,
+  ⟨[⟨2, "main", "support", "kept"⟩, ⟨3, "main", "discharge", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "kept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "lost"⟩, ⟨2, "gloss", "support", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "support", "none"⟩], [], []⟩,
   ⟨[⟨1, "main", "waiver", "yes"⟩, ⟨2, "main", "waiver", "yes"⟩, ⟨3, "main", "waiver", "no"⟩, ⟨4, "main", "waiver", "no"⟩, ⟨5, "main", "waiver", "no"⟩], [[.anyOf [.fact "אלמנה ענייה"], .anyOf [.fact "אלמנה עשירה"]]], [⟨"waiver", "main", [.anyOf [.fact "אלמנה ענייה", .fact "אלמנה עשירה"]]⟩]⟩,
+  ⟨[⟨1, "main", "proof", "remarriage"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "land"⟩, ⟨2, "main", "supplement", "required"⟩, ⟨3, "main", "surplus", "all"⟩, ⟨4, "main", "land_only", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "yes"⟩, ⟨2, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "no"⟩, ⟨2, "opinion", "support", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "maintenance", "yes"⟩, ⟨2, "reported", "maintenance", "no"⟩, ⟨3, "decision", "maintenance", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "limited"⟩, ⟨2, "main", "scope", "gift"⟩, ⟨3, "gloss", "gift", "lifetime"⟩, ⟨4, "main", "support", "limited"⟩, ⟨5, "gloss", "deathbed", "collect"⟩, ⟨6, "gloss_opinion", "collection", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "movables", "heirs"⟩, ⟨3, "main", "land", "block"⟩, ⟨4, "main", "recovery", "remaining"⟩, ⟨5, "opinion", "proceeds", "collect"⟩, ⟨6, "gloss", "lien", "yes"⟩, ⟨7, "gloss", "scope", "explicit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "keep"⟩, ⟨2, "a", "location", "public"⟩, ⟨3, "gloss", "location", "excludes_private"⟩, ⟨4, "b", "location", "acquisition"⟩, ⟨5, "gloss", "possession", "return"⟩, ⟨6, "gloss", "timing", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "exempt"⟩, ⟨2, "main", "sale", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court", "sale"⟩, ⟨2, "main", "court", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_purchase", "invalid"⟩, ⟨2, "main", "appreciation", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "six_months"⟩, ⟨2, "gloss_opinion", "scope", "land"⟩, ⟨3, "gloss", "movables", "one"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "extra"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "month"⟩], [], []⟩
+]
+
+private def ehChapter94 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "housing", "required"⟩, ⟨2, "gloss", "sublet", "forbidden"⟩, ⟨3, "gloss_opinion", "sublet", "permitted"⟩, ⟨4, "main", "usage", "required"⟩, ⟨5, "gloss", "retained_use", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rebuild", "exempt"⟩, ⟨2, "main", "repair", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rent", "her_honor"⟩, ⟨2, "main", "rent", "his_honor"⟩], [], [⟨"rent", "main", [.anyOf [.fact "נפל הבית", .fact "גרו בשכירות"]]⟩]⟩,
+  ⟨[⟨1, "main", "support", "household"⟩, ⟨2, "main", "support", "savings"⟩, ⟨3, "main", "support", "full"⟩, ⟨4, "gloss_opinion", "support", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tax", "required"⟩, ⟨2, "main", "burial", "exempt"⟩], [], []⟩
+]
+
+private def ehChapter95 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "earnings", "heirs"⟩, ⟨2, "main", "heir_waiver", "forbidden"⟩, ⟨3, "main", "widow_waiver", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nursing", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "service", "required"⟩, ⟨2, "main", "intimate_service", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "widow"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "collect"⟩, ⟨2, "main", "support", "conditional"⟩], [], []⟩,
+  ⟨[⟨2, "a", "gain", "heirs"⟩, ⟨3, "b", "gain", "widow"⟩, ⟨5, "a", "independent", "widow"⟩, ⟨6, "main", "independent", "surplus"⟩, ⟨7, "b", "independent", "heirs"⟩, ⟨8, "gloss_decision", "gain", "heirs"⟩, ⟨9, "gloss", "collection", "principal"⟩], [], []⟩
+]
+
+private def ehChapter96 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "oath", "required"⟩, ⟨5, "gloss", "scope", "unseized"⟩, ⟨6, "gloss", "seizure", "exempt"⟩, ⟨7, "gloss_opinion", "seizure", "required"⟩, ⟨8, "main", "death_order", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "no_assets"⟩, ⟨2, "opinion", "oath", "sale"⟩, ⟨3, "gloss", "excess", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "movable"⟩, ⟨2, "main", "land", "court"⟩, ⟨3, "opinion", "sale", "court"⟩, ⟨4, "a", "sale", "oath"⟩, ⟨5, "b", "sale", "valid"⟩, ⟨6, "gloss", "transfer", "valid"⟩, ⟨7, "gloss", "oath", "later"⟩, ⟨8, "gloss", "heirs", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "gloss", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "object"⟩, ⟨2, "main", "reverse", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "opponent", "oath"⟩, ⟨2, "main", "payment", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "witness"⟩], [], []⟩,
+  ⟨[⟨2, "main", "oath", "exempt"⟩, ⟨3, "main", "collection", "no"⟩, ⟨4, "gloss", "oath", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "two_hundred"⟩, ⟨2, "main", "settlement", "hundred"⟩, ⟨3, "a", "oath", "biblical"⟩, ⟨4, "b", "oath", "rabbinic"⟩, ⟨5, "gloss_opinion", "oath", "local"⟩, ⟨6, "gloss", "admission", "partial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "priority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "hour"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "equal"⟩, ⟨2, "main", "division", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "venue", "outside"⟩, ⟨3, "main", "vow", "permitted"⟩, ⟨4, "main", "eligibility", "unmarried"⟩, ⟨5, "main", "vow", "invalid"⟩], [], [⟨"vow", "main", [.anyOf [.fact "מבקשים נדר"]]⟩]⟩,
+  ⟨[⟨1, "main", "venue", "court"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "venue", "court"⟩, ⟨3, "gloss", "judges", "qualified"⟩, ⟨4, "gloss", "repeat", "required"⟩, ⟨5, "gloss", "scope", "assets"⟩], [], []⟩
+]
+
+private def ehChapter97 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "maintenance", "yes"⟩, ⟨2, "reported", "maintenance", "no"⟩, ⟨3, "decision", "maintenance", "yes"⟩], [], []⟩
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "deferred"⟩, ⟨2, "opinion", "oath", "anytime"⟩, ⟨3, "gloss", "oath", "deferred"⟩], [], []⟩
+]
+
+private def ehChapter98 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "heirs", "oath"⟩, ⟨3, "main", "buyer_oath", "required"⟩, ⟨5, "gloss", "oath", "required"⟩, ⟨6, "gloss", "proof", "exception"⟩, ⟨7, "gloss", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heirs", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "heirs", "oath"⟩, ⟨3, "main", "heirs", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "extended"⟩, ⟨2, "main", "waiver", "invalid"⟩, ⟨3, "main", "oath", "exempt"⟩, ⟨4, "opinion", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "explicit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "buyer_oath", "required"⟩, ⟨2, "gloss_opinion", "heir_waiver", "invalid"⟩, ⟨3, "gloss", "waiver", "limited"⟩, ⟨4, "gloss", "ruling", "confirm"⟩], [], []⟩
+]
+
+private def ehChapter99 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "clothes", "deduct"⟩, ⟨2, "gloss", "clothes", "deduct"⟩, ⟨3, "main", "clothes", "keep"⟩, ⟨4, "main", "festival", "deduct"⟩, ⟨5, "gloss", "clothes", "value"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "kept"⟩, ⟨2, "gloss", "gift", "kept"⟩, ⟨3, "gloss", "ornaments", "return"⟩, ⟨4, "gloss", "gift", "kept"⟩], [], []⟩
+]
+
+private def ehChapter100 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "movables"⟩, ⟨2, "main", "terms", "included"⟩, ⟨3, "gloss", "land", "permitted"⟩, ⟨4, "main", "encumbered", "forbidden"⟩, ⟨5, "gloss_opinion", "gift", "excluded"⟩, ⟨6, "gloss", "heir_gift", "included"⟩, ⟨7, "main", "collection", "permitted"⟩, ⟨8, "custom", "lien", "practiced"⟩, ⟨9, "main", "buyer_collection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "held"⟩, ⟨2, "main", "prospective", "forbidden"⟩, ⟨3, "gloss", "gift", "deferred"⟩, ⟨4, "gloss", "collection", "forbidden"⟩, ⟨5, "gloss_opinion", "estate", "held"⟩, ⟨6, "gloss", "support", "condition"⟩, ⟨7, "gloss", "estate", "deferred"⟩, ⟨8, "gloss", "theft", "deferred"⟩, ⟨9, "gloss", "theft", "collectible"⟩, ⟨10, "main", "loan", "collectible"⟩, ⟨11, "gloss", "scope", "principal"⟩, ⟨12, "gloss", "dowry", "collectible"⟩, ⟨13, "gloss_opinion", "dowry", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "free_land", "permitted"⟩, ⟨2, "main", "lien", "permitted"⟩, ⟨3, "main", "later_buyer", "forbidden"⟩, ⟨4, "main", "first_buyer", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "first"⟩, ⟨2, "main", "recovery", "cycle"⟩], [], []⟩,
+  ⟨[⟨1, "main", "currency_rule", "lower"⟩, ⟨2, "gloss", "location", "marriage"⟩, ⟨3, "main", "currency", "divorce"⟩, ⟨4, "main", "currency", "marriage"⟩, ⟨5, "main", "value", "floor"⟩, ⟨6, "main", "minimum", "preserved"⟩, ⟨7, "gloss", "dowry", "received"⟩], [[.anyOf [.fact "מטבע מקום הנישואין עדיף"], .anyOf [.fact "מטבע מקום הגירושין עדיף"]]], [⟨"currency", "main", [.anyOf [.fact "מעות סתם"], .anyOf [.fact "מטבע מקום הנישואין עדיף", .fact "מטבע מקום הגירושין עדיף"]]⟩]⟩,
+  ⟨[⟨1, "main", "document", "required"⟩, ⟨2, "main", "document", "exempt"⟩, ⟨3, "gloss", "document", "exempt"⟩, ⟨4, "gloss_opinion", "addition", "local"⟩, ⟨5, "gloss_decision", "addition", "local"⟩, ⟨6, "gloss", "recovery", "forbidden"⟩, ⟨7, "gloss", "possession", "credible"⟩, ⟨9, "gloss_opinion", "recovery", "forbidden"⟩, ⟨10, "gloss", "oath", "required"⟩, ⟨11, "gloss", "heirs", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remarriage", "permitted"⟩, ⟨2, "main", "remarriage", "forbidden"⟩], [[.anyOf [.fact "ביקשה רק היתר נישואין"], .anyOf [.fact "ביקשה רק כתובה"]]], [⟨"remarriage", "main", [.anyOf [.fact "אמרה מת בעלי"], .anyOf [.fact "ביקשה רק היתר נישואין", .fact "ביקשה רק כתובה"]]⟩]⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "marriage", "permitted"⟩, ⟨3, "opinion", "marriage", "forbidden"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "אמרה מת בעלי"], .anyOf [.fact "ביקשה היתר נישואין וכתובה"]]⟩]⟩,
+  ⟨[⟨1, "main", "document", "depends"⟩, ⟨2, "opinion", "document", "required"⟩, ⟨3, "b", "document", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "principal", "collect"⟩, ⟨2, "main", "addition", "forbidden"⟩, ⟨3, "gloss_opinion", "divorce", "unproven"⟩, ⟨5, "gloss", "recovery", "forbidden"⟩, ⟨6, "gloss_decision", "recovery", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "wife"⟩, ⟨2, "decision", "oath", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "principal", "yes"⟩, ⟨2, "main", "principal", "no"⟩], [], [⟨"principal", "main", [.anyOf [.fact "הוציאה גט בלי שטר כתובה"]]⟩]⟩,
+  ⟨[⟨1, "main", "contracts", "two"⟩], [], []⟩,
+  ⟨[⟨1, "main", "date", "last"⟩, ⟨2, "main", "date", "choice"⟩, ⟨3, "main", "addition", "second"⟩, ⟨4, "main", "marriage_date", "marriage"⟩], [], [⟨"date", "main", [.anyOf [.fact "שתי כתובות וגט אחד"], .anyOf [.fact "לא כתב ואוסיפית"]]⟩]⟩,
+  ⟨[⟨1, "main", "contracts", "one"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contracts", "two"⟩, ⟨3, "main", "contracts", "one"⟩], [[.anyOf [.fact "גט קודם לכתובה"], .anyOf [.fact "כתובה קדמה לגט"]]], []⟩
 ]
 
 private def ehChapter101 : Array Profile := #[
@@ -13606,6 +14708,31 @@ private def ehChapter101 : Array Profile := #[
   ⟨[⟨1, "main", "waiver", "no"⟩], [], []⟩
 ]
 
+private def ehChapter102 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "claimant", "widow"⟩, ⟨2, "gloss", "claimant", "divorcee"⟩, ⟨3, "main", "priority", "earlier"⟩, ⟨4, "gloss", "delay", "forbidden"⟩, ⟨5, "gloss", "delay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "creditor"⟩, ⟨2, "main", "retention", "permitted"⟩, ⟨3, "gloss_opinion", "retention", "forbidden"⟩, ⟨4, "gloss", "debt", "challenge"⟩, ⟨5, "gloss_opinion", "lien", "forbidden"⟩, ⟨6, "gloss_custom", "lien", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "timing", "equal"⟩, ⟨2, "main", "priority", "creditor"⟩, ⟨3, "main", "retention", "permitted"⟩, ⟨4, "main", "retention", "conditional"⟩, ⟨5, "gloss", "surety", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "cash_creditor"⟩, ⟨2, "gloss", "allocation", "cash_creditor"⟩, ⟨3, "main", "cash", "return"⟩, ⟨4, "gloss", "allocation", "land_creditor"⟩, ⟨5, "main", "cash", "earlier"⟩, ⟨6, "main", "seizure", "disputed_creditor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dowry", "shared"⟩, ⟨2, "gloss", "creditor", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guaranty", "invalid"⟩, ⟨2, "main", "guaranty", "valid"⟩, ⟨3, "gloss_opinion", "guaranty", "valid"⟩, ⟨4, "gloss_opinion", "dowry", "invalid"⟩, ⟨5, "b", "dowry", "valid"⟩, ⟨6, "gloss", "retract", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "vow", "required"⟩, ⟨2, "main", "advice", "forbidden"⟩, ⟨3, "main", "remarriage", "risk"⟩, ⟨4, "main", "advice", "permitted"⟩, ⟨5, "gloss", "dowry", "claim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "vow", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "permitted"⟩, ⟨2, "main", "remarry", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter103 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sale", "permitted"⟩, ⟨2, "main", "lay_court", "required"⟩, ⟨3, "gloss", "scope", "principal"⟩, ⟨4, "main", "private_sale", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warranty", "heirs"⟩, ⟨2, "gloss", "lien", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "experts", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waste_oath", "exempt"⟩, ⟨2, "gloss", "receipt_oath", "required"⟩, ⟨3, "main", "waste_oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "opinion", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settled", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "last_invalid"⟩], [], []⟩
+]
+
 private def ehChapter104 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "announcement", "required"⟩, ⟨2, "main", "duration", "schedules"⟩, ⟨3, "main", "timing", "twice"⟩, ⟨4, "main", "content", "terms"⟩], [], []⟩,
@@ -13614,6 +14741,37 @@ private def ehChapter104 : Array Profile := #[
   ⟨[⟨1, "main", "sale", "void"⟩, ⟨2, "main", "sale", "valid"⟩, ⟨3, "main", "announcement", "no"⟩, ⟨5, "main", "procedure", "immediate"⟩, ⟨6, "main", "market", "bring"⟩, ⟨7, "main", "announcement", "no"⟩], [[.anyOf [.fact "טעות בשתות"], .anyOf [.fact "טעות פחות משתות"]]], [⟨"sale", "main", [.anyOf [.fact "נכס שאינו טעון הכרזה"], .anyOf [.fact "טעות בשתות", .fact "טעות פחות משתות"]]⟩]⟩,
   ⟨[⟨1, "main", "cure", "allowed"⟩, ⟨2, "reported", "cure", "disputed"⟩], [], []⟩,
   ⟨[⟨1, "main", "sale", "void"⟩, ⟨2, "main", "sale", "valid"⟩, ⟨3, "main", "surplus", "principal"⟩, ⟨4, "reported", "sale", "valid"⟩], [[.anyOf [.fact "נתאנה השליח"], .anyOf [.fact "הטעה את הלוקח עד שתות"]]], [⟨"sale", "main", [.anyOf [.fact "שליח מוכר"], .anyOf [.fact "נתאנה השליח", .fact "הטעה את הלוקח עד שתות"]]⟩]⟩
+]
+
+private def ehChapter105 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "assignment", "permitted"⟩, ⟨2, "main", "purchaser", "nothing"⟩, ⟨3, "main", "principal", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "buyer", "nothing"⟩, ⟨2, "main", "oath", "unavailable"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "seller_refusal", "loss"⟩, ⟨5, "main", "payment", "credible"⟩, ⟨6, "main", "payment", "untrusted"⟩], [], [⟨"payment", "main", [.anyOf [.fact "טענה לפירעון אחד"]]⟩]⟩,
+  ⟨[⟨1, "main", "share", "double"⟩], [], []⟩,
+  ⟨[⟨1, "main", "terms", "retained"⟩, ⟨2, "main", "terms", "lost"⟩, ⟨3, "gloss", "dowry", "lost"⟩, ⟨4, "gloss_opinion", "dowry", "retained"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kinyan", "exempt"⟩, ⟨2, "gloss", "waiver", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waive", "permitted"⟩, ⟨2, "main", "inheritance", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "contingent"⟩, ⟨2, "main", "risk", "accepted"⟩], [], []⟩
+]
+
+private def ehChapter106 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "claim", "lost"⟩, ⟨2, "gloss", "dowry", "retained"⟩, ⟨3, "main", "lien", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "retained"⟩, ⟨2, "gloss", "silence", "question"⟩, ⟨3, "gloss_opinion", "performance", "required"⟩, ⟨4, "b", "performance", "exempt"⟩, ⟨5, "gloss", "performance", "exempt"⟩, ⟨6, "gloss", "undertaking", "binding"⟩], [], []⟩
+]
+
+private def ehChapter107 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "appointment", "trustee"⟩, ⟨2, "main", "acquisition", "yes"⟩, ⟨3, "gloss", "claim", "retained"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "claim", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "lost"⟩, ⟨2, "main", "earlier_lien", "prevails"⟩, ⟨3, "main", "later_assets", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "waiver", "proportional"⟩, ⟨2, "main", "waiver", "none"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "claim", "retained"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "trustees"⟩, ⟨2, "main", "acquisition", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "trustee"⟩, ⟨2, "opinion", "appointment", "both"⟩, ⟨3, "gloss", "share", "son"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "gift"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "trustee"⟩, ⟨2, "gloss", "transfer", "gift"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reservation", "yes"⟩, ⟨2, "gloss", "charity", "yes"⟩, ⟨3, "gloss_opinion", "charity", "no"⟩], [], []⟩
 ]
 
 private def ehChapter108 : Array Profile := #[
@@ -13637,23 +14795,169 @@ private def ehChapter110 : Array Profile := #[
   ⟨[⟨1, "main", "receipt", "husband"⟩, ⟨2, "main", "receipt", "neither"⟩], [], []⟩
 ]
 
+private def ehChapter111 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sons_share", "dowry"⟩, ⟨2, "opinion", "addition", "included"⟩, ⟨3, "main", "balance", "equal"⟩, ⟨4, "main", "succession", "second"⟩, ⟨5, "main", "allocation", "unequal"⟩], [], []⟩,
+  ⟨[⟨2, "main", "ordinary_inheritance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "death"⟩], [], []⟩,
+  ⟨[⟨1, "main", "balance", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "death"⟩, ⟨2, "gloss", "depreciation", "later"⟩], [], []⟩,
+  ⟨[⟨1, "main", "maternal_share", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "maternal_share", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "second"⟩, ⟨3, "main", "first_sons", "inherit"⟩, ⟨4, "main", "balance", "equal"⟩, ⟨5, "main", "oath_failure", "excluded"⟩, ⟨7, "main", "divorce", "surplus"⟩, ⟨8, "main", "priority", "divorced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sons_share", "none"⟩, ⟨2, "gloss", "surplus", "condition"⟩, ⟨3, "main", "sons_share", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "succession", "mixed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wives", "survive"⟩, ⟨2, "main", "succession", "ordinary"⟩, ⟨3, "main", "priority", "first"⟩, ⟨4, "main", "division", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "balance", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "free_assets"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "land", "required"⟩, ⟨2, "main", "movables", "permitted"⟩, ⟨3, "b", "movables", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sons_share", "retained"⟩, ⟨2, "main", "sons_share", "lost"⟩, ⟨3, "main", "document", "required"⟩, ⟨4, "main", "document", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "invalid"⟩, ⟨2, "gloss", "stipulation", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "concurrent"⟩, ⟨2, "main", "sons_share", "yes"⟩, ⟨3, "main", "gift", "inter_vivos"⟩], [], []⟩
+]
+
 private def ehChapter112 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "maintenance", "yes"⟩, ⟨2, "main", "writing", "unnecessary"⟩, ⟨3, "reported", "maintenance", "yes"⟩, ⟨4, "main", "maintenance", "yes"⟩], [], []⟩,
   ⟨[⟨1, "main", "rights", "daughter"⟩], [], []⟩,
   ⟨[⟨1, "main", "brothers", "no"⟩, ⟨2, "main", "fiance", "yes"⟩, ⟨3, "reported", "brothers", "yes"⟩, ⟨4, "alternative", "brothers", "no"⟩, ⟨5, "alternative", "brothers", "yes"⟩], [[.anyOf [.fact "נתארסה מעצמה"], .anyOf [.fact "נתארסה מדעת אחיה"]]], [⟨"brothers", "alternative", [.anyOf [.fact "נתארסה בקטנותה"], .anyOf [.fact "נתארסה מעצמה", .fact "נתארסה מדעת אחיה"]]⟩]⟩,
-  ⟨[⟨1, "main", "maintenance", "yes"⟩, ⟨2, "reported", "maintenance", "yes"⟩, ⟨3, "reported", "maintenance", "no"⟩, ⟨4, "alternative", "maintenance", "yes"⟩, ⟨5, "alternative", "maintenance", "no"⟩, ⟨6, "decision", "maintenance", "no"⟩], [[.anyOf [.fact "התארסה לאחר מות האב"], .anyOf [.fact "חזרה לרשות האב בחייו"]], [.anyOf [.fact "חזרה מן האירוסין"], .anyOf [.fact "כבר נישאה"]]], []⟩
+  ⟨[⟨1, "main", "maintenance", "yes"⟩, ⟨2, "reported", "maintenance", "yes"⟩, ⟨3, "reported", "maintenance", "no"⟩, ⟨4, "alternative", "maintenance", "yes"⟩, ⟨5, "alternative", "maintenance", "no"⟩, ⟨6, "decision", "maintenance", "no"⟩], [[.anyOf [.fact "התארסה לאחר מות האב"], .anyOf [.fact "חזרה לרשות האב בחייו"]], [.anyOf [.fact "חזרה מן האירוסין"], .anyOf [.fact "כבר נישאה"]]], []⟩,
+  ⟨[⟨1, "main", "support", "exempt"⟩, ⟨2, "main", "support", "after_death"⟩, ⟨3, "main", "support", "lifetime"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "no_oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "free_assets"⟩, ⟨2, "main", "encumbered", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "encumbered", "forbidden"⟩, ⟨2, "opinion", "lien", "limited"⟩, ⟨3, "main", "encumbered", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "encumbered", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "invalid"⟩, ⟨2, "main", "stipulation", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "until_maturity"⟩, ⟨2, "gloss", "separation", "exempt"⟩, ⟨3, "gloss", "separation", "permitted"⟩, ⟨5, "main", "remainder", "sons"⟩, ⟨6, "main", "priority", "daughters"⟩, ⟨7, "gloss_opinion", "sale", "forbidden"⟩, ⟨8, "gloss", "sale", "forbidden"⟩, ⟨9, "gloss", "sale", "cross_reference"⟩], [], []⟩,
+  ⟨[⟨3, "main", "succession", "sons"⟩, ⟨4, "gloss", "custom", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "estate", "ample"⟩], [], []⟩,
+  ⟨[⟨1, "main", "estate", "ample"⟩, ⟨2, "gloss_opinion", "estate", "small"⟩, ⟨3, "main", "sale", "valid"⟩, ⟨4, "gloss", "daughters", "displaced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "estate", "ample"⟩, ⟨2, "main", "deductions", "ketubah"⟩, ⟨3, "opinion", "deductions", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "widow"⟩, ⟨2, "opinion", "priority", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "daughters"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "equal"⟩], [], []⟩
 ]
 
 private def ehChapter113 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "dowry", "estimated"⟩, ⟨3, "main", "evidence", "earlier_marriage"⟩, ⟨4, "main", "preference", "latest"⟩, ⟨5, "main", "dowry", "tenth"⟩, ⟨6, "main", "mother", "yes"⟩, ⟨7, "reported", "mother", "disputed"⟩, ⟨8, "reported", "lifetime_cap", "tenth"⟩, ⟨9, "custom", "lifetime_cap", "not_observed"⟩], [], [⟨"dowry", "main", [.anyOf [.fact "מת והניח בת"]]⟩]⟩
+  ⟨[⟨1, "main", "dowry", "estimated"⟩, ⟨3, "main", "evidence", "earlier_marriage"⟩, ⟨4, "main", "preference", "latest"⟩, ⟨5, "main", "dowry", "tenth"⟩, ⟨6, "main", "mother", "yes"⟩, ⟨7, "reported", "mother", "disputed"⟩, ⟨8, "reported", "lifetime_cap", "tenth"⟩, ⟨9, "custom", "lifetime_cap", "not_observed"⟩], [], [⟨"dowry", "main", [.anyOf [.fact "מת והניח בת"]]⟩]⟩,
+  ⟨[⟨1, "main", "dowry", "independent"⟩, ⟨2, "main", "rent", "permitted"⟩, ⟨3, "gloss", "rent", "uncollected"⟩, ⟨4, "main", "land", "calc"⟩, ⟨5, "gloss", "collection", "land"⟩, ⟨6, "gloss", "valuation", "all_assets"⟩, ⟨7, "gloss", "share", "limited"⟩, ⟨8, "gloss_opinion", "valuation", "land"⟩, ⟨9, "gloss", "estimate", "cap"⟩, ⟨10, "gloss_opinion", "estimate", "all"⟩, ⟨11, "gloss", "estimate", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debt", "brothers"⟩, ⟨2, "main", "collection", "medium"⟩, ⟨3, "main", "collection", "inferior"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tithe", "successive"⟩, ⟨2, "main", "division", "equal"⟩, ⟨3, "gloss", "valuation", "death"⟩, ⟨4, "gloss", "estimate", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dowry", "assessed"⟩, ⟨3, "gloss", "dowry", "assessed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dowry", "retained"⟩, ⟨2, "gloss", "silence", "effect"⟩, ⟨3, "main", "protest", "required"⟩, ⟨5, "main", "support", "continues"⟩, ⟨6, "gloss", "knowledge", "required"⟩, ⟨7, "main", "protest", "preserves"⟩, ⟨8, "main", "maturity", "retains"⟩, ⟨9, "gloss_opinion", "maturity", "loses"⟩, ⟨10, "main", "dowry", "lost"⟩, ⟨11, "main", "dowry", "retained"⟩, ⟨12, "main", "claim", "timely"⟩, ⟨14, "gloss", "payment", "later"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "none"⟩, ⟨2, "gloss_opinion", "priority", "tithe"⟩, ⟨3, "gloss", "division", "after"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dowry", "with_son"⟩, ⟨2, "main", "equalization", "forbidden"⟩, ⟨3, "main", "division", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "valid"⟩, ⟨2, "gloss", "stipulation", "binding"⟩], [], []⟩
 ]
 
 private def ehChapter114 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "maintenance", "yes"⟩, ⟨2, "main", "arrears", "high"⟩, ⟨3, "main", "arrears", "low"⟩, ⟨4, "main", "arrears", "low"⟩], [[.anyOf [.fact "הוא עיכב"], .anyOf [.fact "היא עיכבה"]], [.anyOf [.fact "הוזלו המזונות"], .anyOf [.fact "הוקרו המזונות"]]], [⟨"arrears", "main", [.anyOf [.fact "לא זנה"], .anyOf [.fact "הוזלו המזונות", .fact "הוקרו המזונות"], .anyOf [.fact "הוא עיכב", .fact "היא עיכבה"]]⟩]⟩,
-  ⟨[⟨1, "main", "earnings", "daughter"⟩], [], []⟩
+  ⟨[⟨1, "main", "earnings", "daughter"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "encumbered"⟩, ⟨2, "main", "acquisition", "required"⟩, ⟨3, "main", "encumbered", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "ends"⟩], [], []⟩,
+  ⟨[⟨1, "main", "standard", "his_means"⟩, ⟨2, "gloss_opinion", "standard", "household"⟩, ⟨3, "main", "medical", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "others"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "cash"⟩], [], []⟩,
+  ⟨[⟨1, "main", "choice", "daughter"⟩, ⟨2, "main", "rotation", "weekly"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "cash"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "ends"⟩, ⟨2, "main", "remarriage", "no_revival"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "food"⟩, ⟨2, "gloss", "inheritance", "exempt"⟩], [], []⟩
+]
+
+private def ehChapter115 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "ketubah", "lost"⟩, ⟨2, "main", "witnesses", "required"⟩, ⟨3, "main", "testimony", "credible"⟩, ⟨4, "main", "actual_violation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "lost"⟩, ⟨2, "gloss", "warning", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "breach", "exposure"⟩, ⟨2, "gloss", "habitual", "required"⟩, ⟨3, "main", "breach", "cursing"⟩, ⟨4, "gloss_opinion", "breach", "extended"⟩, ⟨5, "main", "warning", "required"⟩, ⟨6, "main", "oath", "required"⟩, ⟨7, "main", "divorce", "preferred"⟩, ⟨8, "gloss", "objection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "lost"⟩, ⟨2, "main", "property", "return"⟩, ⟨3, "main", "missing_assets", "exempt"⟩, ⟨4, "main", "misconduct", "same"⟩, ⟨5, "main", "scope", "double_exit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "confession", "untrusted"⟩, ⟨2, "gloss", "suspicion", "absent"⟩, ⟨3, "gloss", "confession", "credible"⟩, ⟨4, "main", "ketubah", "lost"⟩, ⟨5, "gloss", "retraction", "credible"⟩, ⟨6, "main", "divorce", "required"⟩, ⟨7, "main", "compulsion", "forbidden"⟩, ⟨8, "main", "permission", "israel"⟩, ⟨10, "gloss", "remarry", "forbidden"⟩, ⟨11, "gloss", "remarry", "concern"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩, ⟨2, "main", "relations", "forbidden"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "oath", "limited"⟩, ⟨5, "gloss", "relatives", "testimony"⟩, ⟨6, "gloss_opinion", "credibility", "general"⟩, ⟨7, "gloss", "credibility", "specific"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "lost"⟩, ⟨2, "main", "cohabitation", "forbidden"⟩, ⟨3, "gloss", "warning", "formal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relations", "forbidden"⟩, ⟨2, "main", "divorce", "required"⟩, ⟨3, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "explicit"⟩], [], []⟩
+]
+
+private def ehChapter116 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "ketubah", "full"⟩, ⟨2, "main", "support", "yes"⟩, ⟨3, "main", "support", "no"⟩, ⟨4, "gloss", "work", "husband"⟩, ⟨5, "main", "principal", "lost"⟩, ⟨6, "main", "addition", "retained"⟩], [], [⟨"support", "main", [.anyOf [.fact "חייבי לאוין שהכיר בה"]]⟩]⟩,
+  ⟨[⟨1, "main", "status", "known_prohibition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "ordinary"⟩, ⟨2, "main", "status", "unknown_prohibition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "unknown_prohibition"⟩, ⟨2, "main", "dowry", "ordinary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "principal", "lost"⟩, ⟨2, "main", "addition", "retained"⟩, ⟨3, "main", "maintenance", "required"⟩, ⟨4, "main", "travel", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "adult_divorce"⟩], [], []⟩
+]
+
+private def ehChapter117 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "blood", "test"⟩, ⟨3, "main", "ketubah", "lost"⟩, ⟨6, "main", "onset", "after_marriage"⟩, ⟨8, "main", "testing", "interruption"⟩, ⟨9, "main", "return", "forbidden"⟩, ⟨10, "gloss_opinion", "separation", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "lost"⟩, ⟨2, "main", "support", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hidden_claim", "forbidden"⟩, ⟨3, "main", "hidden_claim", "permitted"⟩, ⟨4, "main", "visible_claim", "forbidden"⟩, ⟨5, "gloss", "defect", "no"⟩, ⟨6, "gloss_opinion", "defect", "yes"⟩], [[.anyOf [.fact "יש מרחץ בעיר"], .anyOf [.fact "היו לו קרובים שם"], .anyOf [.fact "חסר מרחץ או אין לו קרובים שם"]]], []⟩,
+  ⟨[⟨2, "main", "visibility", "restricted"⟩, ⟨3, "main", "claim", "permitted"⟩, ⟨4, "main", "inspection", "permitted"⟩, ⟨5, "main", "claim", "permitted"⟩, ⟨6, "gloss_opinion", "inspection", "assumed"⟩], [], []⟩,
+  ⟨[⟨2, "main", "ketubah", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "father"⟩, ⟨2, "main", "proof", "husband"⟩, ⟨3, "gloss_opinion", "proof", "exception"⟩, ⟨4, "b", "proof", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "due"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defect", "hidden"⟩, ⟨3, "main", "acceptance", "presumed"⟩, ⟨4, "gloss", "intercourse", "presumed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "accept_get", "required"⟩, ⟨2, "gloss", "ban", "exempt"⟩, ⟨3, "main", "payment", "return"⟩, ⟨4, "gloss", "major_only", "yes"⟩, ⟨5, "gloss", "divorce", "forbidden"⟩, ⟨6, "gloss", "divorce_with_payment", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter118 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sabbath_clothes", "included"⟩, ⟨2, "main", "weekday", "excluded"⟩, ⟨3, "gloss", "reservation", "death"⟩, ⟨4, "gloss", "reservation", "levirate_excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "divorcee"⟩, ⟨2, "gloss", "rights", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "maintenance", "forbidden"⟩, ⟨2, "gloss", "half_share", "regulation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "doubt", "torah"⟩, ⟨2, "gloss", "inheritance", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "regulation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩, ⟨2, "main", "waiver", "valid"⟩, ⟨3, "gloss", "custom", "controls"⟩, ⟨4, "gloss", "inheritance", "custom"⟩, ⟨5, "gloss_custom", "claim", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "husband"⟩, ⟨2, "main", "lien", "forbidden"⟩, ⟨3, "main", "lien", "permitted"⟩, ⟨4, "main", "sale", "discounted"⟩, ⟨5, "main", "sale_husband", "forbidden"⟩, ⟨6, "gloss", "resale", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩, ⟨2, "gloss", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "property", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "torah_conflict", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burial", "required"⟩, ⟨2, "gloss", "charity", "last_resort"⟩, ⟨3, "gloss", "repayment", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "terms", "original"⟩, ⟨2, "gloss", "refund", "custom"⟩, ⟨4, "gloss_opinion", "scope", "dowry"⟩, ⟨5, "gloss", "inheritance", "excluded"⟩, ⟨6, "gloss_opinion", "recipient", "giver"⟩, ⟨7, "gloss_opinion", "recipient", "heirs"⟩, ⟨8, "gloss", "self_funding", "excluded"⟩, ⟨9, "gloss", "custom", "binding"⟩, ⟨11, "gloss_custom", "place", "marriage"⟩, ⟨12, "gloss", "death", "unusual"⟩, ⟨13, "gloss_opinion", "payment", "required"⟩, ⟨14, "gloss", "payment", "required"⟩, ⟨15, "gloss", "payment", "uncertain"⟩], [], []⟩
+]
+
+private def ehChapter119 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "marriage", "permitted"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "דעתו לגרשה"]]⟩]⟩,
+  ⟨[⟨1, "main", "cohabitation", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "restricted"⟩, ⟨2, "gloss", "divorce", "forbidden"⟩, ⟨3, "gloss", "divorce", "permitted"⟩, ⟨4, "main", "haste", "forbidden"⟩, ⟨5, "main", "second", "dismiss"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "advised"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consent", "exempt"⟩, ⟨2, "gloss", "payment", "deferred"⟩, ⟨3, "gloss", "ban", "applies"⟩, ⟨5, "gloss_opinion", "mitzvah_exception", "permitted"⟩, ⟨6, "main", "divorce", "permitted"⟩, ⟨7, "main", "divorce", "forbidden"⟩, ⟨8, "custom", "medical", "exempt"⟩, ⟨9, "gloss_opinion", "medical", "required"⟩, ⟨10, "gloss_decision", "medical", "required"⟩, ⟨11, "main", "redemption", "exempt"⟩, ⟨12, "gloss_opinion", "divorce", "restricted"⟩, ⟨13, "gloss", "care", "renewed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "courtyard", "forbidden"⟩, ⟨3, "main", "alley", "forbidden"⟩, ⟨4, "gloss", "alley", "forbidden"⟩, ⟨5, "gloss", "residence", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent", "required"⟩, ⟨2, "gloss", "agency", "limited"⟩, ⟨3, "gloss_opinion", "agency", "strict"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lashes", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence", "permitted"⟩, ⟨2, "main", "residence", "forbidden"⟩], [], [⟨"residence", "main", [.anyOf [.fact "נתגרשה מן האירוסין"]]⟩]⟩,
+  ⟨[⟨1, "main", "relocation", "wife_or_owner"⟩], [], []⟩
+]
+
+private def ehChapter120 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "materials", "transfer"⟩, ⟨2, "gloss_opinion", "tools", "transfer"⟩, ⟨3, "main", "ownership", "husband"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "gloss", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "identity", "required"⟩, ⟨2, "gloss_opinion", "scribe_identity", "required"⟩, ⟨3, "main", "testimony", "single"⟩, ⟨4, "gloss", "identification", "required"⟩, ⟨5, "gloss_custom", "father_name", "self"⟩, ⟨6, "gloss", "namesakes", "presence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oral_instruction", "required"⟩, ⟨2, "gloss", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mental_capacity", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mute", "test"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "one"⟩, ⟨2, "main", "writing", "one_before_all"⟩], [], [⟨"writing", "main", [.anyOf [.fact "אמר לעשרה לכתוב גט"]]⟩]⟩,
+  ⟨[⟨1, "main", "delivery", "one"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "first_two"⟩, ⟨2, "main", "others", "condition"⟩, ⟨3, "main", "divorce", "valid"⟩, ⟨4, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signing", "same_day"⟩, ⟨2, "opinion", "signing", "all_witnesses"⟩, ⟨3, "gloss", "signing", "strict"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "each"⟩, ⟨2, "main", "signatures", "two"⟩], [], []⟩
 ]
 
 private def ehChapter121 : Array Profile := #[
@@ -13668,13 +14972,113 @@ private def ehChapter121 : Array Profile := #[
   ⟨[⟨1, "main", "delivery", "yes"⟩, ⟨2, "main", "delivery", "yes"⟩, ⟨3, "main", "examination", "three"⟩], [], []⟩
 ]
 
+private def ehChapter122 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rewrite", "permitted"⟩, ⟨2, "main", "mandate", "completed"⟩, ⟨3, "main", "consent", "required"⟩, ⟨4, "gloss", "consent", "exempt"⟩, ⟨5, "main", "renewal", "broad"⟩, ⟨6, "gloss", "authorization", "explicit"⟩, ⟨7, "gloss_custom", "renewal", "practiced"⟩, ⟨8, "gloss_opinion", "renewal", "limited"⟩, ⟨9, "gloss", "consent", "required"⟩, ⟨10, "gloss_custom", "renewal", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consult", "required"⟩, ⟨2, "main", "divorce", "uncertain"⟩, ⟨3, "gloss_opinion", "defect", "same"⟩, ⟨4, "gloss", "scope", "instructions"⟩], [], []⟩
+]
+
+private def ehChapter123 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "writer", "eligible"⟩, ⟨2, "main", "exceptions", "excluded"⟩, ⟨3, "gloss", "husband", "avoid"⟩, ⟨4, "gloss_opinion", "right_hand", "required"⟩, ⟨5, "gloss", "left_handed", "own_right"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "gentile"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "gloss_opinion", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "supervised"⟩, ⟨2, "main", "writing", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨3, "gloss", "night", "forbidden"⟩, ⟨4, "gloss", "divorce", "invalid"⟩, ⟨5, "gloss", "late_delivery", "forbidden"⟩], [], []⟩
+]
+
 private def ehChapter124 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "validity", "valid"⟩, ⟨2, "gloss", "validity", "void"⟩], [], []⟩,
   ⟨[⟨1, "main", "writing", "allowed"⟩, ⟨3, "main", "cutting", "no"⟩, ⟨4, "main", "validity", "void"⟩, ⟨6, "main", "material", "allowed"⟩, ⟨7, "reported", "material", "durable_only"⟩, ⟨8, "reported", "validity", "invalid"⟩, ⟨9, "main", "parchment", "preferred"⟩, ⟨10, "main", "processing", "not_required"⟩, ⟨11, "main", "parchment", "not_essential"⟩, ⟨12, "main", "paper", "valid"⟩], [[.anyOf [.fact "לכתחילה"], .anyOf [.fact "בדיעבד"]]], []⟩,
   ⟨[⟨1, "main", "trimming", "before"⟩, ⟨2, "main", "restart", "trim_scribble"⟩, ⟨3, "main", "validity", "invalid"⟩, ⟨4, "main", "cutting", "no"⟩, ⟨5, "main", "embellishment", "yes"⟩, ⟨6, "main", "cutting_time", "before_ruling"⟩, ⟨8, "main", "book", "valid"⟩], [], []⟩,
   ⟨[⟨1, "main", "attached", "no"⟩, ⟨3, "main", "validity", "void"⟩, ⟨6, "main", "pot_leaf", "invalid"⟩, ⟨8, "main", "pottery", "allowed"⟩, ⟨10, "gloss", "pot_leaf", "invalid"⟩, ⟨11, "reported", "pot_leaf", "no_decree"⟩], [], []⟩,
-  ⟨[⟨1, "main", "form", "no"⟩, ⟨2, "main", "validity", "valid"⟩], [], []⟩
+  ⟨[⟨1, "main", "form", "no"⟩, ⟨2, "main", "validity", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "unproven"⟩, ⟨3, "main", "possession", "insufficient"⟩, ⟨5, "main", "possession", "no"⟩, ⟨6, "gloss", "possession", "no"⟩, ⟨7, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_writing", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "credit"⟩, ⟨2, "gloss", "gift", "separate"⟩, ⟨3, "gloss", "ketubah", "payment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter125 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "ink", "permanent"⟩, ⟨3, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨3, "gloss", "ink", "diluted"⟩, ⟨4, "gloss", "ink", "restricted"⟩, ⟨5, "gloss_custom", "ink", "practiced"⟩, ⟨6, "gloss_decision", "change", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "parchment", "untreated"⟩, ⟨3, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "gloss_opinion", "engraving", "forbidden"⟩, ⟨5, "gloss", "repair", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cut", "valid"⟩, ⟨2, "main", "mark", "invalid"⟩, ⟨3, "opinion", "validity", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "spacing", "practiced"⟩, ⟨2, "main", "separate", "permitted"⟩, ⟨3, "gloss_opinion", "separate", "forbidden"⟩, ⟨4, "gloss_custom", "separation", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ink", "drop"⟩, ⟨2, "gloss", "location", "inside"⟩, ⟨3, "main", "removal", "forbidden"⟩, ⟨4, "opinion", "removal", "forbidden"⟩, ⟨5, "custom", "removal", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "carving", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "ruling", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "lines", "twelve"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "witnesses", "vertical"⟩, ⟨2, "gloss", "lines", "alternate"⟩, ⟨3, "gloss", "divorce", "valid"⟩, ⟨4, "gloss", "extra_lines", "permitted"⟩, ⟨5, "gloss_opinion", "extra_lines", "forbidden"⟩, ⟨6, "gloss", "ruling", "flesh"⟩, ⟨7, "gloss", "margins", "clear"⟩, ⟨8, "gloss_custom", "margin", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "shape", "long"⟩, ⟨2, "gloss", "margin", "included"⟩, ⟨3, "main", "length", "greater"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "margin", "avoided"⟩, ⟨2, "gloss", "overflow", "permitted"⟩, ⟨3, "gloss", "basis", "editorial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "erasure", "forbidden"⟩, ⟨2, "gloss", "retrace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "clarity", "required"⟩, ⟨2, "gloss", "divorce", "invalid"⟩, ⟨3, "gloss", "rewrite", "required"⟩, ⟨4, "gloss", "scope", "ordinary"⟩, ⟨5, "gloss", "hardship", "permitted"⟩, ⟨6, "gloss", "repair", "required"⟩, ⟨7, "gloss", "elongation", "required"⟩, ⟨8, "gloss", "care", "required"⟩, ⟨9, "gloss", "disconnected", "defect"⟩, ⟨10, "gloss_opinion", "divorce", "invalid"⟩, ⟨11, "gloss_opinion", "divorce", "valid"⟩, ⟨12, "gloss", "formula", "exception"⟩, ⟨13, "gloss_opinion", "divorce", "valid"⟩, ⟨14, "gloss", "repair", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "legibility", "required"⟩, ⟨2, "opinion", "legibility", "required"⟩, ⟨3, "gloss", "cover", "exempt"⟩, ⟨4, "gloss", "divorce", "valid"⟩, ⟨5, "gloss_custom", "interweaving", "practiced"⟩, ⟨6, "gloss", "omission", "valid"⟩, ⟨7, "gloss", "divorce", "invalid"⟩, ⟨8, "gloss", "scope", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "main", "divorce", "valid"⟩, ⟨4, "custom", "correction", "avoided"⟩], [], [⟨"divorce", "main", [.anyOf [.fact "מחק או תלה אות או תיבה"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "no_witnesses"⟩, ⟨2, "main", "witnesses", "restore"⟩, ⟨3, "opinion", "divorce", "invalid"⟩, ⟨4, "gloss", "blur", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pen", "reed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "no"⟩], [], []⟩
+]
+
+private def ehChapter126 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "language", "any"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "gloss", "divorce", "valid"⟩, ⟨4, "gloss_custom", "combination", "practiced"⟩, ⟨5, "gloss", "additions", "permitted"⟩, ⟨6, "gloss", "usage", "local"⟩, ⟨7, "main", "language", "aramaic"⟩, ⟨8, "gloss", "exceptions", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "weekday", "spelling"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sunday", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "date", "first"⟩, ⟨2, "gloss_opinion", "date", "alternative"⟩, ⟨3, "main", "ordinal", "masculine"⟩, ⟨4, "gloss", "days", "plural"⟩, ⟨5, "main", "count", "units_first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "years", "feminine"⟩, ⟨2, "gloss", "order", "units_first"⟩, ⟨3, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "month", "second"⟩, ⟨2, "gloss_opinion", "divorce", "forbidden"⟩, ⟨3, "gloss", "caution", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "adar", "specified"⟩, ⟨2, "gloss", "divorce", "valid"⟩, ⟨3, "gloss", "second", "distinguish"⟩, ⟨4, "gloss", "spelling", "variant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "formula", "inaccurate"⟩, ⟨2, "main", "wording", "forbidden"⟩, ⟨3, "main", "wording", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wording", "vaigeret"⟩], [], []⟩,
+  ⟨[⟨1, "main", "yods", "three"⟩, ⟨2, "gloss", "spelling", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "vav", "long"⟩, ⟨2, "gloss_custom", "vav", "long"⟩, ⟨3, "gloss", "vav", "excessive_forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spelling", "full"⟩, ⟨2, "gloss_opinion", "spelling", "variant"⟩, ⟨3, "gloss_custom", "spelling", "variant"⟩, ⟨4, "gloss_custom", "order", "customary"⟩, ⟨5, "gloss", "order", "flexible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lemehach", "defective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "legs", "distinguish"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wording", "lehitnaseva"⟩, ⟨2, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ambiguity", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ending", "aleph"⟩, ⟨2, "gloss", "divorce", "valid"⟩, ⟨3, "gloss", "hardship", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ending", "midline"⟩, ⟨3, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "scope", "retrospective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "omission", "material"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "gloss", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "scope", "exception"⟩, ⟨3, "gloss_opinion", "divorce", "disputed"⟩, ⟨4, "opinion", "divorce", "valid"⟩, ⟨5, "opinion", "dictation", "condition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "iyyar", "double_yod"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kislev", "defective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "leminyan", "one_yod"⟩], [], []⟩,
+  ⟨[⟨1, "main", "count", "no_vav"⟩, ⟨2, "gloss", "divorce", "valid"⟩, ⟨3, "gloss", "divorce", "valid"⟩, ⟨4, "gloss", "variant", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spelling", "one_yod"⟩, ⟨2, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "city", "feminine"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "name_order", "local"⟩, ⟨2, "gloss_opinion", "name_order", "alternative"⟩, ⟨4, "gloss_custom", "name_order", "alternative"⟩, ⟨5, "gloss_custom", "patronymic", "ben"⟩, ⟨6, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "formula", "customary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "gloss", "spelling", "anisna"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "order", "patarit_first"⟩, ⟨2, "custom", "spelling", "vav"⟩], [], []⟩,
+  ⟨[⟨1, "main", "yods", "three_two"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "dehavit", "joined"⟩, ⟨2, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "antati", "no_yod"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nafshechi", "two"⟩, ⟨2, "gloss", "variant", "accepted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spelling", "no_yod"⟩, ⟨2, "gloss", "variant", "accepted"⟩, ⟨3, "gloss_opinion", "spelling", "yod"⟩], [], []⟩,
+  ⟨[⟨1, "main", "biydechi", "three_yods"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "formula", "from_today"⟩, ⟨2, "gloss_opinion", "shemi", "omit"⟩, ⟨3, "gloss_custom", "shemi", "omit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release_formula", "required"⟩, ⟨2, "gloss", "line", "preferred"⟩, ⟨3, "gloss", "delivery", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "muteret", "vav"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spacing", "two"⟩, ⟨2, "gloss", "hardship", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minai", "no_yod"⟩, ⟨2, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "sequence", "customary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "gloss_opinion", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hardship", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repair", "separate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "gloss", "divorce", "valid"⟩, ⟨3, "gloss", "divorce", "valid"⟩, ⟨4, "gloss", "divorce", "invalid"⟩, ⟨5, "gloss", "hardship", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wording", "forbidden"⟩], [], []⟩
 ]
 
 private def ehChapter127 : Array Profile := #[
@@ -13682,7 +15086,91 @@ private def ehChapter127 : Array Profile := #[
   ⟨[⟨1, "main", "date", "required"⟩, ⟨2, "main", "remarriage", "no"⟩, ⟨3, "main", "remarriage", "stay"⟩], [], [⟨"remarriage", "main", [.anyOf [.fact "נתגרשה בגט בלא זמן"]]⟩]⟩,
   ⟨[⟨1, "main", "validity", "invalid"⟩, ⟨2, "reported", "validity", "valid"⟩, ⟨3, "main", "second_divorce", "required"⟩, ⟨4, "main", "return", "no"⟩], [], []⟩,
   ⟨[⟨1, "main", "validity", "valid"⟩], [], []⟩,
-  ⟨[⟨1, "main", "validity", "valid"⟩], [], []⟩
+  ⟨[⟨1, "main", "validity", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "late_delivery", "agent"⟩, ⟨2, "gloss", "late_delivery", "rewrite"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dating", "actual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "validity", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effect", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "marriage", "retained"⟩, ⟨3, "opinion", "marriage", "restore"⟩], [], []⟩
+]
+
+private def ehChapter128 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "place", "required"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "main", "marriage", "retained"⟩, ⟨4, "main", "writing_place", "exempt"⟩, ⟨5, "main", "place", "signature"⟩, ⟨6, "opinion", "writing_place", "required"⟩, ⟨7, "main", "colocation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence", "omit"⟩, ⟨3, "main", "presence", "specify"⟩, ⟨4, "main", "absence", "mark"⟩, ⟨5, "main", "location", "omit"⟩, ⟨6, "gloss", "divorce", "valid"⟩, ⟨7, "gloss", "birthplace_change", "disputed"⟩, ⟨9, "gloss", "residence_change", "invalid"⟩, ⟨10, "gloss", "marriage", "ends"⟩, ⟨11, "gloss", "city_term_omission", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "alias", "formula"⟩, ⟨2, "gloss", "yod", "forbidden"⟩, ⟨3, "gloss", "variant", "permitted"⟩, ⟨4, "gloss", "river", "same"⟩, ⟨5, "gloss", "names", "both"⟩, ⟨6, "gloss", "spelling", "phonetic"⟩, ⟨7, "gloss", "names", "hebrew"⟩, ⟨8, "gloss", "names", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "river", "exempt"⟩, ⟨2, "custom", "river", "practiced"⟩, ⟨3, "gloss", "principal_supply", "required"⟩, ⟨4, "main", "sea", "specify"⟩, ⟨5, "custom", "wells", "practiced"⟩, ⟨6, "gloss", "spelling", "wells"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waters", "river_only"⟩, ⟨2, "gloss_opinion", "waters", "all"⟩, ⟨3, "gloss_custom", "waters", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waterworks", "current"⟩, ⟨2, "gloss", "rivers", "one"⟩, ⟨3, "gloss", "omission", "preferred"⟩], [], []⟩
+]
+
+private def ehChapter129 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "names", "full"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "gloss", "nickname", "optional"⟩, ⟨4, "gloss_opinion", "alias", "omit"⟩, ⟨5, "gloss_custom", "alias", "omit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "order", "flexible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "primary", "delivery"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "gloss", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "name", "hebrew"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "gloss", "formula", "alias"⟩, ⟨4, "gloss", "name", "alternative"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "name", "explicit"⟩, ⟨2, "gloss", "title", "omit"⟩, ⟨3, "gloss", "priesthood", "include"⟩, ⟨4, "gloss", "title_order", "last"⟩, ⟨5, "gloss", "title_order", "last"⟩, ⟨6, "gloss", "priesthood", "omitted"⟩, ⟨7, "gloss_opinion", "divorce", "invalid"⟩, ⟨8, "gloss", "priesthood", "include"⟩, ⟨9, "gloss", "uncertainty", "omit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "formula", "all_names"⟩, ⟨2, "gloss", "names", "explicit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "gloss", "nickname", "exempt"⟩, ⟨3, "gloss", "nickname", "required"⟩, ⟨4, "gloss", "nickname", "both"⟩, ⟨5, "gloss", "divorce", "valid"⟩, ⟨6, "gloss", "divorce", "invalid"⟩, ⟨7, "gloss", "name", "only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "opinion", "marriage", "retained"⟩, ⟨3, "gloss", "condition", "established"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "names", "local"⟩, ⟨2, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "connector", "demitkarei"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "gloss", "divorce", "valid"⟩, ⟨4, "gloss", "name", "hebrew"⟩], [], []⟩,
+  ⟨[⟨1, "main", "abbreviation", "omit"⟩, ⟨2, "gloss", "abbreviation", "omit"⟩, ⟨3, "gloss", "abbreviation", "permitted"⟩, ⟨4, "gloss", "shortening", "distinguish"⟩], [], []⟩,
+  ⟨[⟨1, "main", "connector", "demitkarei"⟩, ⟨2, "main", "connector", "mechuneh"⟩, ⟨4, "gloss", "connector", "demitkarei"⟩, ⟨5, "gloss", "language", "distinction"⟩, ⟨6, "gloss_custom", "language", "distinction"⟩, ⟨7, "gloss_decision", "connector", "demitkarei"⟩, ⟨8, "gloss", "primary", "hebrew"⟩, ⟨9, "gloss_opinion", "names", "both"⟩, ⟨10, "gloss", "connector", "deitkarei"⟩, ⟨11, "gloss", "unused", "omit"⟩, ⟨12, "gloss", "nickname", "exempt"⟩, ⟨13, "gloss", "family_name", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "alias", "mechuneh"⟩, ⟨2, "gloss", "alias", "other_custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "primary", "new"⟩, ⟨2, "gloss", "primary", "new"⟩, ⟨3, "main", "order", "new_first"⟩, ⟨4, "main", "unused", "omit"⟩, ⟨5, "opinion", "documents", "two"⟩, ⟨6, "main", "primary", "current"⟩, ⟨7, "gloss", "order", "torah"⟩, ⟨8, "gloss", "nickname", "include"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "delivery", "successive"⟩, ⟨2, "gloss", "simultaneous", "forbidden"⟩, ⟨3, "gloss", "procedure", "repeat"⟩, ⟨4, "gloss", "delivery_retrospective", "discussed"⟩, ⟨5, "gloss_custom", "multiple", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "patronymic", "abraham"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spelling", "eliyahu"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "gloss", "signature", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "vav", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "vav", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "yonatan", "usage"⟩], [], []⟩,
+  ⟨[⟨1, "main", "david", "no_yod"⟩, ⟨2, "gloss", "gedaliah", "default"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hezekiah", "spelling"⟩, ⟨2, "gloss", "divorce", "valid"⟩, ⟨3, "gloss", "reverse", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hillel", "full"⟩, ⟨2, "gloss", "spelling", "flexible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shabtai", "no_aleph"⟩], [], []⟩,
+  ⟨[⟨1, "main", "binyamin", "defective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "yerahmiel", "spelling"⟩, ⟨2, "gloss", "local", "spelling"⟩, ⟨3, "gloss", "nickname", "spelling"⟩, ⟨4, "gloss", "woman_name", "exception"⟩, ⟨5, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "line_break", "forbidden"⟩, ⟨2, "main", "single_line", "permitted"⟩, ⟨3, "gloss", "immanuel", "flexible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spacing", "split"⟩, ⟨2, "gloss", "spacing", "single_line"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "names", "practiced"⟩, ⟨2, "opinion", "ending", "aleph"⟩, ⟨3, "main", "ending", "he"⟩, ⟨4, "main", "ending", "aleph"⟩, ⟨5, "gloss", "pronunciation", "local"⟩, ⟨6, "gloss", "texts", "vary"⟩, ⟨7, "gloss_decision", "pronunciation", "local"⟩, ⟨8, "gloss", "pronunciation", "unknown"⟩, ⟨9, "gloss_decision", "usage", "traditional"⟩], [], []⟩
+]
+
+private def ehChapter130 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "witnesses", "two"⟩, ⟨2, "gloss", "placement", "vertical"⟩, ⟨3, "main", "gap", "restricted"⟩, ⟨4, "gloss", "divorce", "invalid"⟩, ⟨5, "gloss_opinion", "divorce", "valid"⟩, ⟨6, "gloss", "last_signature", "adjacent"⟩, ⟨7, "gloss", "spacing", "preferred"⟩, ⟨8, "gloss", "independence", "preferred"⟩, ⟨9, "gloss", "disqualification", "suspect"⟩, ⟨10, "gloss_opinion", "independence", "strict"⟩, ⟨11, "gloss", "caution", "preferred"⟩, ⟨12, "gloss_custom", "witnesses", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "alignment", "start"⟩], [], []⟩,
+  ⟨[⟨1, "main", "interruption", "forbidden"⟩, ⟨2, "main", "signature", "greeting"⟩, ⟨3, "main", "connector", "vav"⟩, ⟨4, "gloss", "recipient", "her"⟩, ⟨5, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "orientation", "head"⟩, ⟨2, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery_witnesses", "validate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "continuity", "visible"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "gloss", "witnesses", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "first", "valid"⟩, ⟨2, "main", "second", "invalid"⟩, ⟨3, "main", "second", "valid"⟩, ⟨4, "gloss", "delivery", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "individual"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "main", "divorce", "valid"⟩, ⟨4, "main", "divorce", "uncertain"⟩, ⟨5, "gloss", "validity", "last"⟩], [], []⟩,
+  ⟨[⟨1, "main", "documents", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signature", "full"⟩, ⟨2, "gloss_opinion", "patronymic", "optional"⟩, ⟨3, "gloss", "error", "correct"⟩, ⟨4, "gloss", "caution", "preferred"⟩, ⟨5, "gloss", "apostate_father", "forbidden"⟩, ⟨7, "gloss", "similar", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signature", "invalid"⟩, ⟨2, "gloss", "signature", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presence", "required"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "gloss", "third", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "language", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "literacy", "required"⟩, ⟨2, "main", "tracing", "permitted"⟩, ⟨3, "gloss_opinion", "tracing", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scribe", "avoid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "identity", "jewish"⟩, ⟨3, "main", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "priesthood", "disqualified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "forbidden"⟩, ⟨2, "gloss_opinion", "payment", "conditional"⟩, ⟨4, "gloss_custom", "payment", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "before_signature", "required"⟩], [], []⟩
 ]
 
 private def ehChapter131 : Array Profile := #[
@@ -13691,7 +15179,19 @@ private def ehChapter131 : Array Profile := #[
   ⟨[⟨1, "main", "validity", "void"⟩], [], []⟩,
   ⟨[⟨1, "main", "validity", "void"⟩], [], []⟩,
   ⟨[⟨1, "main", "validity", "doubt"⟩, ⟨2, "main", "validity", "doubt"⟩], [], []⟩,
-  ⟨[⟨1, "main", "validity", "void"⟩, ⟨2, "reported", "validity", "concern"⟩], [], []⟩
+  ⟨[⟨1, "main", "validity", "void"⟩, ⟨2, "reported", "validity", "concern"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "divorce", "rabbinic"⟩, ⟨3, "opinion", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "required"⟩, ⟨2, "gloss", "witnesses", "required"⟩, ⟨3, "main", "intention", "both"⟩, ⟨4, "gloss", "announcement", "required"⟩, ⟨5, "gloss", "divorce", "valid"⟩, ⟨6, "gloss_opinion", "pen", "preparation"⟩, ⟨7, "gloss", "omission", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "two"⟩], [], []⟩,
+  ⟨[⟨1, "main", "intention", "signing"⟩, ⟨2, "gloss", "signing", "disputed"⟩], [], []⟩
+]
+
+private def ehChapter132 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "writing_date", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "both"⟩, ⟨2, "main", "delivery", "forbidden"⟩, ⟨3, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loss", "crowded"⟩, ⟨3, "main", "identity", "proof"⟩, ⟨4, "main", "passage", "concern"⟩, ⟨5, "gloss", "names", "witnesses"⟩, ⟨6, "main", "signatures", "prove"⟩, ⟨7, "main", "mark", "before_view"⟩, ⟨8, "main", "recognition", "insufficient"⟩, ⟨9, "main", "return", "permitted"⟩, ⟨10, "main", "identity", "presumed"⟩, ⟨11, "main", "identity", "doubt"⟩, ⟨12, "main", "identity", "presumed"⟩, ⟨13, "gloss_opinion", "traffic", "ignore"⟩], [], []⟩
 ]
 
 private def ehChapter133 : Array Profile := #[
@@ -13699,6 +15199,20 @@ private def ehChapter133 : Array Profile := #[
   ⟨[⟨1, "main", "witnesses", "two"⟩, ⟨2, "main", "signature", "required"⟩, ⟨3, "main", "validity", "valid"⟩, ⟨4, "main", "validity", "valid"⟩, ⟨5, "reported", "validity", "invalid"⟩, ⟨6, "main", "presumption", "delivery"⟩, ⟨7, "main", "witness_identity", "same_group"⟩], [], []⟩,
   ⟨[⟨1, "main", "signatures", "dry"⟩], [], []⟩,
   ⟨[⟨1, "main", "delivery", "ten"⟩], [], []⟩
+]
+
+private def ehChapter134 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "revoke", "required"⟩, ⟨2, "main", "protest", "binding"⟩, ⟨3, "gloss", "witnesses", "valid"⟩, ⟨4, "main", "acquisition", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revoke", "explicit"⟩, ⟨2, "gloss_opinion", "revoke", "general"⟩, ⟨3, "gloss_custom", "revoke", "general"⟩, ⟨4, "gloss", "revoke", "explicit"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "revocation", "practiced"⟩, ⟨2, "gloss", "divorce", "valid"⟩, ⟨3, "gloss", "source", "practice"⟩, ⟨4, "gloss_custom", "revocation", "practiced"⟩, ⟨5, "gloss", "statement", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "noncoercive"⟩, ⟨2, "gloss", "penalty", "noncoercive"⟩, ⟨3, "gloss_opinion", "penalty", "coercive"⟩, ⟨4, "gloss", "divorce", "valid"⟩, ⟨5, "gloss", "willingness", "original"⟩, ⟨6, "gloss_opinion", "coercion", "indirect"⟩, ⟨7, "gloss", "coercion", "indirect"⟩, ⟨8, "gloss_opinion", "father", "strict"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "required"⟩, ⟨2, "main", "revocation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "mamzer"⟩, ⟨2, "gloss", "knowledge", "absent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priesthood", "disqualified"⟩, ⟨2, "main", "priesthood", "eligible"⟩, ⟨3, "main", "inducement", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "coercion", "israel"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "protested"⟩, ⟨2, "main", "retrieval", "exempt"⟩], [], []⟩
 ]
 
 private def ehChapter135 : Array Profile := #[
@@ -13710,22 +15224,250 @@ private def ehChapter135 : Array Profile := #[
   ⟨[⟨1, "main", "status", "no"⟩, ⟨3, "main", "status", "doubt"⟩, ⟨5, "main", "status", "doubt"⟩], [], [⟨"status", "main", [.anyOf [.fact "זרק בין החביות בחצרה בפני עדים"], .anyOf [.number "מזוזות או שטרות שנמצאו" .eq 1], .anyOf [.fact "נטלו מידם"]]⟩]⟩
 ]
 
+private def ehChapter136 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "declaration", "required"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "gloss", "formula", "explicit"⟩, ⟨4, "gloss_opinion", "wording", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "no_discussion"⟩, ⟨2, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "declaration", "direct"⟩, ⟨2, "main", "agent", "formula"⟩, ⟨3, "main", "divorce", "invalid"⟩, ⟨4, "opinion", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "invalid"⟩], [[.anyOf [.fact "אמר הרי את לעצמך"], .anyOf [.fact "אמר הרי את בת חורין"]]], [⟨"divorce", "main", [.anyOf [.fact "אמר הרי את לעצמך", .fact "אמר הרי את בת חורין"]]⟩]⟩,
+  ⟨[⟨1, "main", "intent", "required"⟩, ⟨2, "main", "debt_form", "restricted"⟩, ⟨3, "gloss", "knowledge", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "namesake", "presence"⟩, ⟨2, "gloss", "evidence", "notify"⟩, ⟨3, "gloss_opinion", "distinction", "priest"⟩, ⟨4, "gloss_custom", "witnesses", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "restricted"⟩, ⟨2, "main", "delivery", "hand"⟩, ⟨3, "gloss_opinion", "delivery", "permitted"⟩], [], []⟩
+]
+
 private def ehChapter137 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "validity", "void"⟩, ⟨2, "main", "remedy", "redeliver"⟩, ⟨3, "main", "condition", "ordinary"⟩, ⟨4, "reported", "condition", "strict"⟩, ⟨5, "decision", "condition", "strict"⟩, ⟨6, "main", "suspicion", "notify"⟩], [], []⟩
+  ⟨[⟨1, "main", "validity", "void"⟩, ⟨2, "main", "remedy", "redeliver"⟩, ⟨3, "main", "condition", "ordinary"⟩, ⟨4, "reported", "condition", "strict"⟩, ⟨5, "decision", "condition", "strict"⟩, ⟨6, "main", "suspicion", "notify"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "main", "minor", "invalid"⟩, ⟨4, "gloss_opinion", "minor", "uncertain"⟩], [], [⟨"divorce", "main", [.anyOf [.fact "שייר אדם בגט"]]⟩]⟩,
+  ⟨[⟨1, "main", "reservation", "kin"⟩, ⟨2, "main", "reservation", "intercourse"⟩, ⟨3, "gloss", "reservation", "mode"⟩, ⟨4, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "universal"⟩, ⟨2, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "uncertain"⟩], [], []⟩
+]
+
+private def ehChapter138 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "delivery", "active"⟩, ⟨2, "main", "delivery", "invalid"⟩, ⟨3, "opinion", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "closed_fist", "invalid"⟩, ⟨3, "opinion", "closed_fist", "valid"⟩, ⟨4, "gloss", "withdrawal", "involuntary"⟩, ⟨5, "gloss", "second_delivery", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retake", "exempt"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "main", "declaration", "required"⟩, ⟨4, "gloss", "divorce", "invalid"⟩, ⟨5, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "statement", "witnesses"⟩, ⟨2, "opinion", "declaration", "exempt"⟩, ⟨3, "main", "divorce", "uncertain"⟩, ⟨4, "main", "declaration", "required"⟩, ⟨5, "main", "retake", "exempt"⟩, ⟨6, "opinion", "formula", "debt"⟩, ⟨7, "main", "declaration", "required"⟩], [], []⟩
 ]
 
 private def ehChapter139 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "status", "divorced"⟩, ⟨2, "main", "status", "no"⟩], [], [⟨"status", "main", [.anyOf [.fact "זרק לחצר קנויה", .fact "זרק לחצר שאולה", .fact "זרק לחצר מושכרת"], .anyOf [.fact "משתמר לדעתה"]]⟩]⟩,
   ⟨[⟨1, "reported", "status", "no"⟩, ⟨4, "reported", "presence", "required"⟩, ⟨5, "dissent", "presence", "disputed"⟩], [], []⟩,
-  ⟨[⟨1, "main", "status", "doubt"⟩], [], []⟩
+  ⟨[⟨1, "main", "status", "doubt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨3, "main", "divorce", "invalid"⟩, ⟨4, "main", "landing", "possible"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "descent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "opinion", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "courtyard", "protected"⟩, ⟨3, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "space", "permission"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨4, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "opinion", "four_cubits", "condition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "roof", "no_objection"⟩, ⟨2, "opinion", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "hand"⟩, ⟨2, "main", "distance", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "hand"⟩, ⟨2, "gloss", "divorce", "valid"⟩, ⟨3, "gloss", "uninterrupted", "control"⟩, ⟨5, "gloss_custom", "delivery", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hand", "sloped"⟩, ⟨3, "main", "divorce", "valid"⟩, ⟨4, "main", "divorce", "invalid"⟩, ⟨5, "gloss", "divorce", "valid"⟩, ⟨7, "gloss", "hand", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "opinion", "divorce", "invalid"⟩], [], [⟨"divorce", "main", [.anyOf [.fact "נתן לעבדה הנעור והיא משמרתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "divorce", "valid"⟩], [], [⟨"divorce", "main", [.anyOf [.fact "נתן לעבד הישן והיא משמרתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "main", "divorce", "valid"⟩, ⟨4, "main", "divorce", "invalid"⟩], [], []⟩
+]
+
+private def ehChapter140 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "effect", "receipt"⟩, ⟨2, "main", "revoke", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent", "same"⟩, ⟨2, "gloss", "officiant", "procedure"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effect", "agent"⟩, ⟨2, "gloss", "formula", "release"⟩, ⟨3, "gloss", "delivery", "formula"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acceptance", "language"⟩, ⟨2, "gloss_opinion", "acceptance", "extended"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effect", "receipt"⟩, ⟨2, "main", "unilateral", "forbidden"⟩, ⟨3, "opinion", "divorce", "uncertain"⟩, ⟨4, "gloss", "apostate", "exception"⟩, ⟨5, "gloss", "levirate", "exception"⟩, ⟨6, "gloss", "replacement", "divorce"⟩, ⟨7, "gloss", "agency", "permitted"⟩, ⟨8, "gloss_opinion", "agency", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agency", "delivery"⟩, ⟨2, "main", "agency", "reception"⟩, ⟨3, "main", "agency", "delivery"⟩, ⟨4, "gloss_opinion", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effect", "receipt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effect", "receipt"⟩, ⟨2, "gloss", "agency", "delivery_document"⟩, ⟨3, "gloss", "reception", "canceled"⟩, ⟨4, "gloss", "divorce", "invalid"⟩, ⟨5, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩
+]
+
+private def ehChapter141 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "agency", "permitted"⟩, ⟨2, "main", "dual_role", "deposit"⟩, ⟨3, "gloss_opinion", "dual_role", "wording"⟩, ⟨4, "main", "divorce", "uncertain"⟩, ⟨5, "gloss", "proxy", "forbidden"⟩, ⟨6, "gloss", "proxy", "permitted"⟩, ⟨7, "opinion", "agency", "forbidden"⟩], [[.anyOf [.fact "אמרה לקבל מיד בעלה דווקא"], .anyOf [.fact "אמרה קבל גט מבעלי בלא מיד"]]], [⟨"proxy", "gloss", [.anyOf [.fact "אמרה לקבל מיד בעלה דווקא", .fact "אמרה קבל גט מבעלי בלא מיד"]]⟩]⟩,
+  ⟨[⟨1, "main", "father", "appoint"⟩, ⟨2, "main", "daughter", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agency", "forbidden"⟩, ⟨2, "main", "father", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor", "betrothed"⟩, ⟨2, "gloss", "scope", "father_alive"⟩, ⟨3, "main", "receipt", "father"⟩, ⟨4, "opinion", "receipt", "daughter"⟩], [], []⟩,
+  ⟨[⟨1, "main", "father_receipt", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "capacity", "discernment"⟩, ⟨2, "opinion", "capacity", "business"⟩, ⟨4, "main", "divorce", "invalid"⟩, ⟨5, "main", "father", "permitted"⟩, ⟨6, "opinion", "father", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "domain", "permitted"⟩, ⟨2, "gloss", "four_cubits", "permitted"⟩, ⟨3, "main", "receipt", "adult_equivalent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "witnesses"⟩, ⟨2, "main", "receipt", "witnesses"⟩, ⟨3, "gloss", "caution", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "two"⟩, ⟨2, "main", "scope", "unqualified"⟩, ⟨3, "main", "agent", "counts"⟩, ⟨4, "opinion", "agent", "excluded"⟩, ⟨5, "gloss", "delivery", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt_witnesses", "required"⟩, ⟨2, "main", "receipt_witnesses", "exempt"⟩], [[.anyOf [.fact "אבד הגט או נקרע"], .anyOf [.fact "הגט יוצא מתחת ידו"]]], [⟨"receipt_witnesses", "main", [.anyOf [.fact "שליח קבלה"], .anyOf [.fact "אבד הגט או נקרע", .fact "הגט יוצא מתחת ידו"]]⟩]⟩,
+  ⟨[⟨1, "main", "appointment_witnesses", "exempt"⟩, ⟨2, "main", "divorce", "uncertain"⟩, ⟨3, "opinion", "appointment_witnesses", "required"⟩, ⟨4, "gloss", "agent", "credible"⟩, ⟨5, "gloss", "proof", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "signed"⟩, ⟨2, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "a", "appointment", "exempt"⟩, ⟨2, "b", "appointment", "required"⟩, ⟨4, "a", "delivery", "valid"⟩, ⟨5, "b", "delivery", "invalid"⟩, ⟨6, "gloss", "application", "receipt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "direct_hearing", "exempt"⟩, ⟨2, "main", "written_appointment", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instructions", "accepted"⟩, ⟨2, "main", "instructions", "rejected_or_uncertain"⟩], [[.anyOf [.fact "לשון שמשמעה לגרש"], .anyOf [.fact "לשון פטרוה וכדומה", .fact "לשון עזבוה וכדומה"]]], []⟩,
+  ⟨[⟨1, "main", "write_only", "required"⟩, ⟨2, "main", "delivery", "invalid"⟩, ⟨3, "main", "delivery", "permitted"⟩], [[.anyOf [.fact "בריא"], .anyOf [.fact "מסוכן או יוצא בקולר או מפרש בים או יוצא בשיירא"]]], []⟩,
+  ⟨[⟨1, "main", "get", "valid"⟩, ⟨2, "main", "get", "invalid"⟩], [[.anyOf [.fact "הרג עצמו מיד"], .anyOf [.fact "דחפתו הרוח ונפל ומת"]]], []⟩,
+  ⟨[⟨1, "main", "get", "valid"⟩, ⟨2, "main", "get", "uncertain"⟩], [], [⟨"get", "main", [.anyOf [.fact "ספק מעצמו נפל ספק הרוח דחפתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "write", "permitted"⟩, ⟨2, "opinion", "write", "sighting"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signers", "two"⟩], [], []⟩,
+  ⟨[⟨1, "main", "carriers", "one"⟩, ⟨3, "main", "carriers", "two"⟩], [], [⟨"carriers", "main", [.anyOf [.fact "אמר לרבים להוליך"]]⟩]⟩,
+  ⟨[⟨1, "main", "delivery", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "carriers", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authorization", "form"⟩, ⟨2, "gloss", "delivery", "permitted"⟩, ⟨3, "gloss", "documentation", "required"⟩, ⟨6, "gloss", "appointment", "invalid"⟩, ⟨8, "gloss_custom", "certification", "rabbi"⟩, ⟨9, "gloss_opinion", "certification", "three"⟩, ⟨10, "gloss", "authentication", "sufficient"⟩, ⟨11, "gloss_custom", "authorization", "extra"⟩], [], []⟩,
+  ⟨[⟨1, "main", "age_check", "required"⟩, ⟨2, "main", "beard", "sufficient"⟩, ⟨3, "gloss", "witness_check", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "acquisition", "required"⟩, ⟨2, "main", "acquisition", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "valid"⟩, ⟨2, "main", "recognition", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "age_check", "required"⟩, ⟨2, "main", "maturity", "hairs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judges", "valid"⟩, ⟨2, "custom", "independence", "required"⟩, ⟨3, "main", "delivery", "required"⟩, ⟨4, "opinion", "record", "required"⟩, ⟨5, "gloss", "signatures", "required"⟩, ⟨6, "main", "handover", "required"⟩, ⟨7, "gloss", "formula", "reference"⟩, ⟨8, "gloss", "use", "forbidden"⟩, ⟨9, "gloss_custom", "use", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mandate", "form"⟩, ⟨2, "gloss", "speech", "equated"⟩, ⟨3, "gloss", "condition", "record"⟩, ⟨4, "main", "authority", "equated"⟩, ⟨5, "gloss", "document", "include"⟩, ⟨6, "a", "wording", "extended"⟩, ⟨7, "b", "wording", "brief"⟩, ⟨8, "gloss_opinion", "wording", "flexible"⟩, ⟨10, "gloss", "agent", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eligibility", "valid"⟩, ⟨2, "main", "eligibility", "restricted"⟩], [], [⟨"eligibility", "main", [.anyOf [.fact "שליחות הגט"]]⟩]⟩,
+  ⟨[⟨1, "main", "agent", "invalid"⟩, ⟨2, "main", "agent", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent", "valid"⟩, ⟨2, "gloss_opinion", "appointment", "restricted"⟩, ⟨3, "main", "agent", "valid"⟩, ⟨4, "main", "agent", "invalid"⟩, ⟨5, "main", "apostate", "disqualified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "permitted"⟩, ⟨3, "gloss_opinion", "appointment", "forbidden"⟩, ⟨5, "gloss_custom", "appointment", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "handover", "personal"⟩, ⟨2, "gloss", "delegation", "forbidden"⟩, ⟨3, "main", "carrier", "designated"⟩, ⟨4, "main", "divorce", "uncertain"⟩, ⟨5, "gloss", "identification", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delegation", "immediate"⟩, ⟨2, "opinion", "delegation", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delegation", "limited"⟩, ⟨3, "opinion", "delegation", "broader"⟩], [], []⟩,
+  ⟨[⟨1, "main", "substitute", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court", "required"⟩, ⟨2, "main", "court", "exempt"⟩, ⟨3, "main", "witnesses", "required"⟩], [], [⟨"court", "main", [.anyOf [.fact "כשממנה השליח שליח אחר"]]⟩]⟩,
+  ⟨[⟨1, "main", "continuation", "no"⟩, ⟨2, "main", "continuation", "yes"⟩], [], [⟨"continuation", "main", [.anyOf [.fact "שליח שמינה שליח"]]⟩]⟩,
+  ⟨[⟨1, "main", "replacement", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delegation", "forbidden"⟩, ⟨3, "opinion", "delegation", "permitted"⟩, ⟨4, "gloss", "procedure", "two"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "gloss", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mandate", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "delegation", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt", "invalid"⟩, ⟨2, "main", "receipt", "valid"⟩], [[.anyOf [.fact "אמרה קבל לי"], .anyOf [.fact "אמרה הבא לי"]]], [⟨"receipt", "main", [.anyOf [.fact "שינה ממקום פלוני"], .anyOf [.fact "אמרה קבל לי", .fact "אמרה הבא לי"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delegation", "forbidden"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "main", "divorce", "invalid"⟩, ⟨4, "main", "reverse_order", "valid"⟩, ⟨5, "opinion", "substitution", "strict"⟩, ⟨6, "opinion", "divorce", "invalid"⟩], [], [⟨"divorce", "main", [.anyOf [.fact "אמר טול ואחר כך תן"], .anyOf [.fact "שלחו ביד אחר"]]⟩]⟩,
+  ⟨[⟨1, "main", "conditions", "required"⟩, ⟨2, "gloss", "exception", "limited"⟩, ⟨3, "gloss", "caution", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "free"⟩, ⟨2, "main", "objection", "denied"⟩, ⟨3, "main", "confirmation", "required"⟩, ⟨4, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "credibility", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "agent", "credible"⟩, ⟨3, "opinion", "credibility", "husband"⟩, ⟨4, "main", "deposit", "limited"⟩, ⟨5, "main", "credibility", "agent"⟩, ⟨6, "gloss_opinion", "possession", "required"⟩, ⟨7, "gloss", "possession", "essential"⟩, ⟨8, "main", "caution", "preferred"⟩, ⟨10, "gloss", "agency_scope", "both"⟩, ⟨11, "gloss", "authorization", "exception"⟩, ⟨12, "main", "wife", "credible"⟩, ⟨13, "opinion", "possession", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "confirmation", "required"⟩, ⟨4, "main", "divorce", "invalid"⟩, ⟨5, "opinion", "deposit", "husband"⟩, ⟨6, "gloss", "possession", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "life", "required"⟩, ⟨2, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cancellation", "valid"⟩, ⟨2, "main", "cancellation", "invalid"⟩, ⟨3, "a", "apostate", "unable"⟩, ⟨6, "b", "apostate", "able"⟩, ⟨7, "gloss", "redelivery", "required"⟩, ⟨8, "gloss_custom", "order", "practiced"⟩, ⟨9, "gloss", "second_mandate", "required"⟩], [], [⟨"cancellation", "main", [.anyOf [.fact "ביטול גט שנשלח"]]⟩]⟩,
+  ⟨[⟨1, "main", "cancellation", "direct"⟩, ⟨2, "main", "witnesses", "two"⟩, ⟨3, "gloss", "husband", "untrusted"⟩, ⟨4, "gloss_opinion", "presence", "joint"⟩, ⟨5, "gloss", "separate", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cancellation", "partial"⟩, ⟨2, "opinion", "cancellation", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cancellation", "valid"⟩, ⟨2, "main", "cancellation", "invalid"⟩, ⟨3, "gloss", "request", "conditional"⟩, ⟨4, "gloss", "release", "required"⟩, ⟨5, "gloss", "absence", "delivery"⟩], [], [⟨"cancellation", "main", [.anyOf [.fact "ביטול גט"]]⟩]⟩,
+  ⟨[⟨1, "main", "cancellation", "valid"⟩, ⟨2, "main", "cancellation", "rejected_or_uncertain"⟩], [[.anyOf [.fact "לשון בטל הוא או לשון המבטלת להבא"], .anyOf [.fact "תיאור פסול בהווה", .fact "לשון בטל סתם או לשון עבר"]]], []⟩,
+  ⟨[⟨1, "opinion", "cancellation", "valid"⟩, ⟨2, "gloss", "get", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "challenge", "forgery"⟩, ⟨2, "main", "confirmation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reuse", "permitted"⟩, ⟨2, "main", "reuse", "forbidden"⟩, ⟨3, "main", "reuse", "forbidden"⟩, ⟨4, "main", "divorce", "uncertain"⟩], [[.anyOf [.fact "ביד השליח"], .anyOf [.fact "ביד הבעל"]]], [⟨"reuse", "main", [.anyOf [.fact "ביטול גט"], .anyOf [.fact "ביד השליח", .fact "ביד הבעל"]]⟩]⟩,
+  ⟨[⟨1, "main", "cancellation", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "alive"⟩, ⟨2, "gloss_opinion", "illness", "natural"⟩, ⟨3, "gloss", "injury", "dying"⟩, ⟨4, "main", "delivery", "forbidden"⟩, ⟨5, "main", "divorce", "uncertain"⟩, ⟨6, "opinion", "age", "limited"⟩, ⟨7, "main", "age", "under_eighty"⟩, ⟨8, "gloss", "threshold", "over_hundred"⟩, ⟨9, "main", "status", "dying"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "alive"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "main", "presumption", "uncertain"⟩, ⟨4, "main", "delivery", "forbidden"⟩, ⟨5, "main", "divorce", "uncertain"⟩, ⟨6, "main", "divorce", "invalid"⟩], [[.anyOf [.fact "מצור אותה מלכות או ספינה מטורפת או יוצא לידון"], .anyOf [.fact "עיר שנכבשה או מצור זר או ספינה שאבדה או שאר סכנות המנויות"]]], [⟨"divorce", "main", [.anyOf [.fact "מסר השליח את הגט"], .anyOf [.fact "מצור אותה מלכות או ספינה מטורפת או יוצא לידון", .fact "עיר שנכבשה או מצור זר או ספינה שאבדה או שאר סכנות המנויות"]]⟩]⟩
+]
+
+private def ehChapter142 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "declaration", "required"⟩, ⟨2, "main", "delivery", "two"⟩, ⟨3, "main", "challenge", "rejected"⟩, ⟨4, "main", "women", "credible"⟩, ⟨5, "main", "authentication", "required"⟩, ⟨6, "main", "get", "invalid"⟩, ⟨7, "main", "divorce", "invalid"⟩, ⟨9, "gloss", "declaration", "required"⟩, ⟨11, "a", "authorization", "sufficient"⟩, ⟨12, "b", "authorization", "insufficient"⟩, ⟨13, "gloss_custom", "declaration", "required"⟩, ⟨14, "gloss_decision", "declaration", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "forgery", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "confirmation", "exempt"⟩, ⟨2, "gloss", "witnesses", "required"⟩, ⟨3, "main", "credibility", "agent"⟩, ⟨6, "gloss_custom", "practice", "initial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "panel", "two"⟩, ⟨2, "main", "panel", "three"⟩, ⟨3, "gloss_opinion", "panel", "three"⟩, ⟨4, "gloss_custom", "panel", "three"⟩, ⟨6, "gloss_opinion", "paid_judge", "excluded"⟩], [], [⟨"panel", "main", [.anyOf [.fact "מסירת גט בפני בית דין"]]⟩]⟩,
+  ⟨[⟨1, "main", "standing", "agent"⟩, ⟨2, "opinion", "standing", "preferred"⟩, ⟨3, "gloss", "daytime", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "declaration", "immediate"⟩, ⟨2, "main", "confirmation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redelivery", "required"⟩, ⟨2, "gloss", "presence", "required"⟩, ⟨3, "main", "declaration", "required"⟩, ⟨4, "main", "get", "invalid"⟩, ⟨5, "gloss", "mute", "disqualified"⟩, ⟨6, "gloss_opinion", "oral", "required"⟩, ⟨7, "gloss", "layman", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "confirmation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delegation", "court"⟩, ⟨2, "gloss", "timing", "required"⟩, ⟨3, "main", "declaration", "court"⟩, ⟨4, "gloss", "formula", "flexible"⟩, ⟨5, "gloss_custom", "authorization", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presence", "exempt"⟩, ⟨2, "gloss_opinion", "formula", "insufficient"⟩], [], []⟩,
+  ⟨[⟨3, "main", "delivery", "forbidden"⟩, ⟨5, "main", "identification", "sufficient"⟩, ⟨6, "main", "identification", "insufficient"⟩, ⟨7, "gloss", "witnesses", "valid"⟩], [], [⟨"identification", "main", [.anyOf [.fact "נכתב ונחתם בפניו כשהוא פתוח ונסתמא"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "declaration", "credible"⟩, ⟨2, "gloss", "timing", "required"⟩, ⟨3, "main", "handover", "required"⟩, ⟨4, "main", "divorce", "presumed"⟩, ⟨5, "main", "declaration", "exempt"⟩], [], [⟨"declaration", "main", [.anyOf [.fact "הגט יוצא מתחת ידה"]]⟩]⟩,
+  ⟨[⟨1, "opinion", "confirmation", "required"⟩, ⟨2, "gloss", "delivery", "agent"⟩, ⟨3, "gloss", "declaration", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "partial"⟩, ⟨2, "main", "substitution", "unlikely"⟩, ⟨3, "main", "stringency", "rejected"⟩, ⟨4, "main", "signatures", "full"⟩], [], []⟩,
+  ⟨[⟨2, "main", "declaration", "insufficient"⟩, ⟨3, "main", "signature_proof", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "extra_signature", "immaterial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨4, "gloss_opinion", "confirmation", "required"⟩, ⟨5, "opinion", "declaration", "exempt"⟩, ⟨6, "opinion", "agency_proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "confirmation", "required"⟩, ⟨2, "main", "get", "valid"⟩, ⟨4, "gloss_opinion", "leniency", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter143 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "invalid"⟩], [], [⟨"divorce", "main", [.anyOf [.fact "המגרש על תנאי"]]⟩]⟩,
+  ⟨[⟨1, "main", "effect", "fulfillment"⟩, ⟨2, "main", "cancellation", "permitted"⟩, ⟨3, "main", "divorce", "invalid"⟩, ⟨4, "main", "marriage", "end"⟩, ⟨6, "main", "effect", "retroactive"⟩, ⟨7, "main", "cancellation", "forbidden"⟩, ⟨8, "main", "loss", "immaterial"⟩, ⟨9, "gloss", "death", "immaterial"⟩, ⟨10, "main", "fulfillment", "permitted"⟩, ⟨11, "main", "remarriage", "forbidden"⟩, ⟨12, "main", "violation", "unlikely"⟩, ⟨13, "main", "remarriage", "permitted"⟩, ⟨14, "opinion", "date", "effective"⟩, ⟨16, "gloss_opinion", "cancellation", "permitted"⟩, ⟨17, "gloss", "caution", "preferred"⟩], [], [⟨"cancellation", "main", [.anyOf [.fact "גט על תנאי"], .anyOf [.fact "הגיע לידה"], .noneOf [.fact "נתקיים התנאי"]]⟩, ⟨"effect", "main", [.anyOf [.fact "גט על תנאי"], .anyOf [.fact "נתקיים התנאי"]]⟩, ⟨"remarriage", "main", [.anyOf [.fact "גט על תנאי"], .anyOf [.fact "אמר מעכשיו או מהיום או על מנת"], .noneOf [.fact "נתקיים התנאי"]]⟩]⟩,
+  ⟨[⟨1, "main", "levirate", "allowed"⟩, ⟨2, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨3, "opinion", "divorce", "invalid"⟩, ⟨4, "opinion", "divorce", "valid"⟩, ⟨5, "opinion", "retaking", "exempt"⟩], [], [⟨"divorce", "opinion", [.anyOf [.fact "תנאי מאתים זוז תוך שלשים יום"], .anyOf [.fact "אמר מחולים לך"]]⟩]⟩,
+  ⟨[⟨1, "main", "substitution", "invalid"⟩, ⟨2, "opinion", "substitution", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duration", "day"⟩, ⟨2, "gloss_opinion", "duration", "full"⟩, ⟨3, "gloss", "started", "sufficient"⟩, ⟨4, "main", "divorce", "invalid"⟩, ⟨6, "gloss_opinion", "prevention", "disputed"⟩], [], []⟩,
+  ⟨[⟨2, "a", "duration", "partial"⟩, ⟨3, "b", "duration", "full_day"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "either"⟩, ⟨2, "main", "condition", "later"⟩, ⟨3, "gloss_opinion", "scope", "after_both"⟩, ⟨4, "gloss", "timing", "after_both"⟩, ⟨5, "gloss", "condition", "at_delivery"⟩], [[.anyOf [.fact "התנה אחר כך שימוש אביו"], .anyOf [.fact "התנה אחר כך שלש מאות זוז"]]], [⟨"condition", "main", [.anyOf [.fact "תנאי ראשון מאתים זוז"], .anyOf [.fact "התנה אחר כך שימוש אביו", .fact "התנה אחר כך שלש מאות זוז"]]⟩]⟩,
+  ⟨[⟨1, "main", "paper", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "invalid"⟩, ⟨2, "main", "condition", "binding"⟩, ⟨3, "main", "condition", "invalid"⟩], [], [⟨"condition", "main", [.anyOf [.fact "התנה על מעשה"]]⟩]⟩,
+  ⟨[⟨1, "main", "breach", "invalidating"⟩, ⟨2, "main", "presumption", "clean"⟩, ⟨3, "gloss", "remarriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "gloss", "restriction", "extended"⟩, ⟨4, "main", "separation", "exempt"⟩, ⟨5, "main", "marriage", "permitted"⟩, ⟨7, "gloss", "offspring", "legitimate"⟩, ⟨8, "gloss", "return", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "a", "marriage", "deferred"⟩, ⟨3, "b", "marriage", "allowed"⟩, ⟨4, "main", "remedy", "unavailable"⟩, ⟨6, "main", "remedy", "new_divorce"⟩, ⟨7, "gloss", "death", "releases"⟩, ⟨8, "main", "intermediate", "insufficient"⟩, ⟨9, "main", "breach", "invalidating"⟩], [], [⟨"remedy", "main", [.anyOf [.fact "מבקשת היתר לאותו פלוני"]]⟩]⟩,
+  ⟨[⟨1, "main", "child", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remarriage", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lifelong_condition", "invalid"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "opinion", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "conditional"⟩, ⟨2, "main", "condition", "avoid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "get", "invalid"⟩, ⟨2, "opinion", "get", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "severance", "no"⟩, ⟨2, "opinion", "severance", "yes"⟩], [], []⟩
+]
+
+private def ehChapter144 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "excuse", "rejected"⟩, ⟨2, "main", "exception", "levirate"⟩, ⟨3, "gloss", "captivity", "no_excuse"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "delay", "required"⟩, ⟨3, "main", "separation", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "divorce", "uncertain"⟩, ⟨3, "opinion", "explicit_now", "required"⟩], [[.anyOf [.fact "אמר על מנת"], .anyOf [.fact "אמר אם או לכשתצא"]]], [⟨"divorce", "main", [.anyOf [.fact "נתן גט בלילה ותלה בזריחה ומת בלילה"], .anyOf [.fact "אמר על מנת", .fact "אמר אם או לכשתצא"]]⟩]⟩,
+  ⟨[⟨1, "main", "writing", "deferred"⟩, ⟨2, "main", "divorce", "invalid"⟩, ⟨3, "gloss", "divorce", "valid"⟩, ⟨4, "main", "divorce", "uncertain"⟩, ⟨5, "gloss", "life", "required"⟩], [[.anyOf [.fact "כתבו ונתנו אחר הזמן וספק מה קדם"], .anyOf [.fact "כתבו בתוך שנים עשר חודש", .fact "כתבו ונתנו אחר הזמן והמיתה קדמה"]]], []⟩,
+  ⟨[⟨1, "main", "divorce", "uncertain"⟩, ⟨2, "gloss_opinion", "delay", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "assurance", "required"⟩, ⟨3, "main", "reconciliation", "concern"⟩, ⟨4, "main", "cancellation", "valid"⟩, ⟨5, "main", "reconciliation", "dismissed"⟩, ⟨6, "main", "divorce", "valid"⟩, ⟨7, "opinion", "assurance", "required"⟩, ⟨8, "main", "caution", "preferred"⟩, ⟨9, "main", "secret_return", "dismissed"⟩], [[.anyOf [.fact "גירושין מן האירוסין"], .anyOf [.fact "גירושין מן הנישואין"]]], []⟩
+]
+
+private def ehChapter145 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "opinion", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "wording", "preferred"⟩, ⟨3, "opinion", "timing", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "distinguished"⟩, ⟨2, "main", "retraction", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "formula", "required"⟩, ⟨2, "main", "wording", "required"⟩, ⟨3, "main", "condition", "required"⟩, ⟨4, "main", "date_limit", "required"⟩, ⟨5, "main", "death_clause", "required"⟩, ⟨6, "gloss", "wording", "required"⟩, ⟨7, "gloss", "future_tense", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "get", "invalid"⟩, ⟨2, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "get", "valid"⟩, ⟨2, "main", "get", "invalid"⟩, ⟨3, "main", "get", "valid"⟩], [], [⟨"get", "main", [.anyOf [.fact "מעכשיו אם מתי מחולי זה"], .anyOf [.fact "עמד והלך בשוק וחלה ומת"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "divorce", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "advised"⟩, ⟨3, "gloss_opinion", "condition", "forbidden"⟩, ⟨4, "gloss", "reliance", "forbidden"⟩, ⟨5, "gloss_opinion", "alternative", "vow"⟩, ⟨7, "gloss", "burial_mourning", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "uncertain"⟩], [], []⟩
+]
+
+private def ehChapter146 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "effect", "deferred"⟩, ⟨2, "main", "waiting", "required"⟩, ⟨3, "main", "divorce", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "valid"⟩, ⟨2, "main", "act", "distinct"⟩, ⟨4, "main", "timing", "conditional"⟩, ⟨5, "main", "possession", "exempt"⟩, ⟨7, "main", "timing", "deposit"⟩, ⟨8, "main", "possession", "required"⟩, ⟨9, "main", "effect", "at_act"⟩], [[.anyOf [.fact "מגרש על תנאי"], .anyOf [.fact "תלה בזמן או במעשה"]]], [⟨"timing", "main", [.anyOf [.fact "מגרש על תנאי", .fact "תלה בזמן או במעשה"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "declaration", "effective"⟩, ⟨3, "main", "divorce", "valid"⟩], [], [⟨"divorce", "main", [.anyOf [.fact "התנה בשלילה על מאתים זוז"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "second_get", "exempt"⟩, ⟨3, "main", "second_get", "required"⟩], [], [⟨"second_get", "main", [.anyOf [.fact "בטל הגט מחמת אי קיום התנאי"], .anyOf [.fact "נתקדשה לאחר"]]⟩]⟩,
+  ⟨[⟨1, "main", "retroactive_annulment", "no"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨3, "gloss", "fulfillment", "possible"⟩, ⟨4, "main", "betrothal", "valid"⟩], [], []⟩
+]
+
+private def ehChapter147 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "drafting", "unconditional"⟩, ⟨2, "main", "delivery", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "after_signing"⟩, ⟨2, "main", "divorce", "uncertain"⟩, ⟨4, "main", "divorce", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "all"⟩, ⟨2, "main", "divorce", "uncertain"⟩, ⟨3, "main", "redelivery", "required"⟩], [], []⟩
+]
+
+private def ehChapter148 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "new_document", "required"⟩, ⟨2, "main", "divorce", "valid"⟩, ⟨5, "opinion", "delivery", "direct"⟩, ⟨6, "main", "marriage", "forbidden"⟩, ⟨7, "main", "separation", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seclusion", "forbidden"⟩, ⟨2, "main", "supervision", "required"⟩, ⟨3, "gloss", "supervision", "intermittent"⟩, ⟨4, "main", "maid", "excluded"⟩], [], []⟩
 ]
 
 private def ehChapter149 : Array Profile := #[
   {},
   ⟨[⟨3, "main", "intent", "marriage"⟩, ⟨5, "main", "status", "certain"⟩], [], []⟩,
-  ⟨[⟨1, "main", "concern", "yes"⟩, ⟨2, "main", "status", "doubt"⟩, ⟨3, "main", "concern", "no"⟩, ⟨5, "main", "concern", "yes"⟩, ⟨6, "main", "betrothed_concern", "no"⟩], [[.anyOf [.fact "גרושה מן הנישואין"], .anyOf [.fact "גרושה מן האירוסין"]]], [⟨"concern", "main", [.anyOf [.fact "ייחוד בפני שני עדים יחד"], .anyOf [.fact "שניהם ראו את העדים"], .anyOf [.fact "גרושה מן הנישואין", .fact "גרושה מן האירוסין"]]⟩]⟩
+  ⟨[⟨1, "main", "concern", "yes"⟩, ⟨2, "main", "status", "doubt"⟩, ⟨3, "main", "concern", "no"⟩, ⟨5, "main", "concern", "yes"⟩, ⟨6, "main", "betrothed_concern", "no"⟩], [[.anyOf [.fact "גרושה מן הנישואין"], .anyOf [.fact "גרושה מן האירוסין"]]], [⟨"concern", "main", [.anyOf [.fact "ייחוד בפני שני עדים יחד"], .anyOf [.fact "שניהם ראו את העדים"], .anyOf [.fact "גרושה מן הנישואין", .fact "גרושה מן האירוסין"]]⟩]⟩,
+  ⟨[⟨1, "main", "seclusion", "after_cancellation"⟩, ⟨2, "main", "second_get", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "both_prohibited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "yes"⟩, ⟨4, "main", "presumption", "no"⟩], [], [⟨"presumption", "main", [.anyOf [.fact "בעל סתם"]]⟩]⟩,
+  ⟨[⟨1, "main", "betrothal_concern", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "forbidden"⟩, ⟨2, "main", "divorce", "uncertain"⟩], [], []⟩
 ]
 
 private def ehChapter150 : Array Profile := #[
@@ -13734,6 +15476,138 @@ private def ehChapter150 : Array Profile := #[
   ⟨[⟨1, "main", "remarriage", "no"⟩, ⟨2, "main", "remarriage", "leave"⟩, ⟨3, "main", "offspring", "doubt"⟩], [], [⟨"remarriage", "main", [.anyOf [.fact "ספק מגורשת"]]⟩]⟩,
   ⟨[⟨1, "main", "priesthood", "allowed"⟩, ⟨2, "main", "priesthood", "disqualified"⟩], [], [⟨"priesthood", "main", [.anyOf [.fact "גט בטל מן התורה"], .anyOf [.fact "בעלה כהן"]]⟩]⟩,
   ⟨[⟨1, "main", "return", "renew"⟩, ⟨2, "main", "blessings", "no"⟩, ⟨3, "main", "ketubah", "no"⟩], [], []⟩
+]
+
+private def ehChapter151 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "permission", "now"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "objection", "rejected"⟩], [], []⟩
+]
+
+private def ehChapter152 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "husband", "uncorroborated"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wife", "claim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "married"⟩, ⟨3, "main", "separation", "required"⟩, ⟨5, "main", "separation", "exempt"⟩, ⟨7, "main", "separation", "required"⟩, ⟨8, "main", "suspicion", "no"⟩], [[.anyOf [.fact "אמרו עכשיו נתגרשה"], .anyOf [.fact "אמרו מכמה ימים נתגרשה"]]], [⟨"separation", "main", [.anyOf [.fact "שני עדים נגד שנים"], .anyOf [.fact "נשאת"], .anyOf [.fact "אמרו עכשיו נתגרשה", .fact "אמרו מכמה ימים נתגרשה"]]⟩]⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "separation", "exempt"⟩, ⟨3, "gloss_opinion", "evidence", "conflicting"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "marriage", "permitted"⟩, ⟨4, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "opinion", "explanation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "priesthood", "forbidden"⟩, ⟨4, "main", "release", "required"⟩, ⟨5, "gloss", "document", "proof"⟩, ⟨6, "gloss", "signatures", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "rejected"⟩, ⟨3, "main", "authentication", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "invalid"⟩, ⟨2, "main", "priesthood", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter153 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "return", "wife"⟩, ⟨2, "main", "return", "withhold"⟩, ⟨3, "main", "delivery", "conditional"⟩, ⟨4, "main", "return", "wife"⟩, ⟨5, "main", "return", "withhold"⟩], [[.anyOf [.fact "אין לה סימן והבעל מכחיש"], .anyOf [.fact "הבעל מודה בגירושין וחולקים בפירעון"]], [.anyOf [.fact "נקב בצד אות מסוימת"], .anyOf [.fact "נתנה רק תיאור כללי"]]], [⟨"return", "main", [.anyOf [.fact "נמצא גט בשוק"], .anyOf [.fact "הבעל מודה בגירושין וחולקים בפירעון"], .anyOf [.fact "מדדה הגט או החוט במדויק", .fact "נתנה רק תיאור כללי"]]⟩]⟩
+]
+
+private def ehChapter154 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "compulsion", "required"⟩, ⟨2, "main", "residence", "permitted"⟩, ⟨3, "gloss", "acceptance", "required"⟩, ⟨4, "main", "compulsion", "required"⟩, ⟨5, "gloss", "agreement", "required"⟩, ⟨6, "main", "separation", "required"⟩, ⟨8, "main", "supervision", "accepted"⟩, ⟨9, "a", "apostate", "compel"⟩, ⟨10, "b", "apostate", "dispute"⟩, ⟨11, "gloss_opinion", "compulsion", "required"⟩, ⟨12, "gloss", "misconduct", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release_with_ketubah", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "required"⟩, ⟨2, "main", "divorce", "required"⟩, ⟨3, "main", "performance", "required"⟩, ⟨4, "gloss", "absence", "forbidden"⟩, ⟨6, "gloss", "warning", "required"⟩, ⟨7, "gloss", "disobedience", "response"⟩, ⟨8, "gloss_opinion", "compulsion", "required"⟩, ⟨9, "gloss", "fault", "exception"⟩, ⟨10, "gloss", "inquiry", "required"⟩, ⟨11, "gloss", "insults", "response"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence", "permitted"⟩, ⟨2, "main", "refusal", "rebellion"⟩, ⟨3, "gloss_opinion", "disability", "partial"⟩, ⟨4, "gloss", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compulsion", "limited"⟩, ⟨2, "gloss", "divorce", "compulsion_excluded"⟩, ⟨3, "gloss", "coercion", "forbidden"⟩, ⟨4, "gloss_opinion", "coercion", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "petition", "rejected"⟩, ⟨2, "main", "child_claim", "required"⟩, ⟨3, "gloss", "childless", "required"⟩, ⟨4, "main", "ketubah", "base"⟩, ⟨5, "main", "supplement", "exempt"⟩, ⟨6, "main", "payment", "after_ban"⟩, ⟨7, "main", "second_wife", "permitted"⟩, ⟨8, "main", "ketubah", "exempt"⟩, ⟨9, "main", "dissolution", "required"⟩, ⟨10, "gloss", "proof", "parallel"⟩], [], []⟩,
+  ⟨[⟨1, "main", "impotence", "claim"⟩, ⟨2, "opinion", "credibility", "yes"⟩, ⟨3, "gloss", "waiting", "exempt"⟩, ⟨4, "main", "divorce", "required"⟩, ⟨5, "main", "ketubah", "required"⟩, ⟨6, "gloss_opinion", "ketubah", "claims"⟩, ⟨7, "main", "coercion", "limited"⟩, ⟨8, "gloss_opinion", "credibility", "no"⟩, ⟨9, "gloss", "credibility", "yes"⟩, ⟨10, "gloss", "obstacle", "inquire"⟩, ⟨12, "gloss_opinion", "waiting", "required"⟩, ⟨13, "gloss", "childlessness", "analogy"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath_or_divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩, ⟨2, "gloss", "residence", "no_duty"⟩], [], []⟩,
+  ⟨[⟨1, "main", "new_marriage", "required"⟩, ⟨2, "main", "divorce", "required"⟩, ⟨3, "main", "refusal", "overridden"⟩, ⟨4, "gloss_opinion", "scope", "childless"⟩, ⟨5, "gloss", "prior_children", "exception"⟩, ⟨6, "gloss_custom", "coercion", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "count", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "count", "restart"⟩, ⟨2, "main", "remarriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remarriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "ketubah", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "forbidden"⟩, ⟨2, "main", "recovery", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "coercion", "permitted"⟩, ⟨2, "opinion", "coercion", "limited"⟩, ⟨3, "main", "rebuke", "permitted"⟩, ⟨4, "gloss", "caution", "preferred"⟩, ⟨5, "gloss", "coercion", "permitted"⟩, ⟨6, "gloss", "ban", "forbidden"⟩, ⟨7, "gloss", "distancing", "permitted"⟩, ⟨8, "gloss", "ban", "permitted"⟩, ⟨9, "gloss", "payment", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ban", "required"⟩, ⟨2, "gloss", "warning", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "binding"⟩, ⟨2, "main", "release", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "permitted"⟩, ⟨2, "main", "duplicate", "preferred"⟩], [], []⟩
+]
+
+private def ehChapter155 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "refusal", "required"⟩, ⟨3, "main", "refusal", "exempt"⟩, ⟨4, "gloss", "caution", "preferred"⟩], [], [⟨"refusal", "main", [.anyOf [.fact "קטנה יתומה או כיתומה בחיי האב"]]⟩]⟩,
+  ⟨[⟨1, "main", "refusal", "required"⟩, ⟨2, "main", "refusal", "exempt"⟩, ⟨3, "gloss_opinion", "consent", "limited"⟩, ⟨4, "gloss", "refusal", "exempt"⟩, ⟨5, "gloss_opinion", "refusal", "required"⟩], [], [⟨"refusal", "main", [.anyOf [.fact "מגיל שש עד עשר"]]⟩]⟩,
+  ⟨[⟨1, "main", "refusal", "words_or_betrothal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "panel", "two"⟩, ⟨2, "opinion", "panel", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refusal", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repeat", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "evidence"⟩, ⟨2, "main", "form", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recognition", "required"⟩, ⟨2, "main", "writing", "permitted"⟩, ⟨3, "gloss", "identification", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minority_proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "exempt"⟩, ⟨2, "main", "additions", "yes"⟩, ⟨3, "main", "maintenance", "required"⟩, ⟨4, "main", "return", "permitted"⟩, ⟨5, "main", "ketubah", "required"⟩, ⟨6, "main", "relatives", "forbidden"⟩, ⟨7, "main", "return", "forbidden"⟩, ⟨9, "main", "return", "forbidden"⟩, ⟨10, "main", "status", "divorced"⟩], [[.anyOf [.fact "יציאה אחרונה מן הראשון במיאון"], .anyOf [.fact "יציאה אחרונה מן הראשון בגט"]]], [⟨"ketubah", "main", [.anyOf [.fact "יציאה אחרונה מן הראשון במיאון", .fact "יציאה אחרונה מן הראשון בגט"]]⟩, ⟨"return", "main", [.anyOf [.fact "נשאת לאחר וגירשה או מת"], .anyOf [.fact "יציאה אחרונה מן הראשון במיאון", .fact "יציאה אחרונה מן הראשון בגט"]]⟩]⟩,
+  ⟨[⟨1, "main", "father", "forbidden"⟩, ⟨3, "main", "relatives", "permitted"⟩, ⟨4, "opinion", "relatives", "forbidden"⟩, ⟨5, "gloss", "scope", "kin"⟩, ⟨6, "gloss", "brothers", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minority", "ends"⟩, ⟨2, "gloss", "pregnancy", "maturity"⟩, ⟨3, "main", "minority", "continues"⟩, ⟨4, "main", "minority", "ends"⟩, ⟨5, "gloss", "effect", "retroactive"⟩, ⟨6, "main", "refusal", "forbidden"⟩, ⟨7, "opinion", "age", "twenty"⟩], [], []⟩,
+  ⟨[⟨1, "main", "majority", "age_limit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signs", "after_twelve"⟩, ⟨2, "main", "early_signs", "ignored"⟩, ⟨3, "gloss_opinion", "early_signs", "disputed"⟩, ⟨4, "main", "timing", "known"⟩, ⟨5, "opinion", "status", "split"⟩, ⟨6, "gloss", "age", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "women", "credible"⟩, ⟨2, "main", "absence", "proof"⟩], [], []⟩,
+  ⟨[⟨1, "main", "follicles", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "location", "same"⟩, ⟨2, "opinion", "refusal", "adult"⟩, ⟨3, "main", "release", "minor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "length", "cut"⟩, ⟨3, "main", "length", "fold"⟩], [[.anyOf [.fact "שיעור שתי שערות למיאון"], .anyOf [.fact "שיעור שתי שערות לחליצה"]]], [⟨"length", "main", [.anyOf [.fact "שיעור שתי שערות למיאון", .fact "שיעור שתי שערות לחליצה"]]⟩]⟩,
+  ⟨[⟨2, "main", "refusal", "forbidden"⟩, ⟨3, "main", "examination", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "refusal", "forbidden"⟩, ⟨3, "main", "get", "uncertain"⟩, ⟨4, "main", "get", "uncertain"⟩, ⟨5, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "uncertain"⟩, ⟨2, "main", "get", "rabbinic"⟩, ⟨3, "main", "get_parties", "both"⟩, ⟨4, "main", "choice", "first"⟩, ⟨6, "main", "separation", "required"⟩, ⟨7, "main", "child", "illegitimate"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "refusal_after_twelve", "forbidden"⟩, ⟨2, "gloss", "refusal_before_twelve", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter156 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "levirate", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "descendant", "exempts"⟩, ⟨2, "main", "exemption", "no"⟩, ⟨3, "gloss", "status", "bound"⟩, ⟨4, "a", "scope", "other_slave"⟩, ⟨5, "b", "exemption", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exemption", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "levirate", "permitted"⟩, ⟨2, "torah", "release", "exempt"⟩, ⟨3, "rabbinic", "release", "exempt"⟩, ⟨4, "gloss_opinion", "survival", "presumption"⟩, ⟨6, "gloss", "months", "count"⟩, ⟨7, "rabbinic", "release", "exempt"⟩, ⟨8, "gloss_opinion", "viability", "limited"⟩, ⟨9, "rabbinic", "release", "required"⟩, ⟨10, "main", "levirate", "forbidden"⟩, ⟨11, "gloss_opinion", "stillbirth", "strict"⟩, ⟨12, "gloss", "release", "required"⟩], [[.anyOf [.fact "הפילה"], .anyOf [.fact "נולד חי"]]], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "rumor", "disregarded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "father", "credible"⟩, ⟨2, "opinion", "credibility", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "statement", "timing"⟩, ⟨2, "gloss", "timing", "extended"⟩, ⟨3, "main", "restriction", "no"⟩, ⟨4, "opinion", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness", "credible"⟩, ⟨2, "gloss_opinion", "witness", "untrusted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "uncertain"⟩, ⟨2, "gloss", "paternity", "exempts"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨2, "main", "credibility", "yes"⟩, ⟨3, "main", "credibility", "no"⟩], [[.anyOf [.fact "לדבריה הבעל מת ראשון"], .anyOf [.fact "לדבריה הבן מת ראשון"]]], [⟨"credibility", "main", [.anyOf [.fact "יצאו היא ובעלה ובנה"], .anyOf [.fact "דיווחה שמתו שניהם"], .anyOf [.fact "לדבריה הבעל מת ראשון", .fact "לדבריה הבן מת ראשון"]]⟩]⟩,
+  ⟨[⟨2, "main", "credibility", "yes"⟩, ⟨3, "main", "credibility", "no"⟩, ⟨4, "main", "procedure", "release"⟩, ⟨5, "main", "procedure", "wait"⟩], [[.anyOf [.fact "לדבריה הבעל מת ראשון"], .anyOf [.fact "לדבריה הבן מת ראשון"]]], [⟨"credibility", "main", [.anyOf [.fact "יצאו היא ובעלה בלבד"], .anyOf [.fact "דיווחה שנולד בן ומתו שניהם"], .anyOf [.fact "לדבריה הבעל מת ראשון", .fact "לדבריה הבן מת ראשון"]]⟩, ⟨"procedure", "main", [.anyOf [.fact "יצאו היא ובעלה בלבד"], .anyOf [.fact "דיווחה שנולד בן ומתו שניהם"], .anyOf [.fact "לדבריה הבעל מת ראשון"]]⟩]⟩,
+  ⟨[⟨1, "main", "release", "deferred"⟩, ⟨2, "main", "waiting", "nine_months"⟩], [], []⟩
+]
+
+private def ehChapter157 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "brother", "binds"⟩, ⟨3, "main", "duration", "life"⟩, ⟨4, "main", "marriage", "permitted"⟩, ⟨5, "main", "birth", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relative", "credible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "brotherhood", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨2, "gloss", "caution", "required"⟩, ⟨3, "gloss", "separation", "exempt"⟩, ⟨4, "gloss_opinion", "scope", "limited"⟩, ⟨5, "gloss", "conditional_betrothal", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "bond", "yes"⟩, ⟨2, "gloss", "offspring", "counts"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "free"⟩, ⟨2, "gloss", "witness", "relative"⟩, ⟨3, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inquiry", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨3, "main", "suspicion", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "gloss", "residence", "forbidden"⟩, ⟨3, "gloss", "residence", "permitted"⟩], [], [⟨"residence", "gloss", [.anyOf [.fact "לבו גס בה"]]⟩]⟩
+]
+
+private def ehChapter158 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "credibility", "no"⟩, ⟨4, "main", "credibility", "no"⟩], [], [⟨"credibility", "main", [.anyOf [.fact "אמרה מת בעלי"]]⟩]⟩,
+  ⟨[⟨1, "main", "travel", "couple"⟩, ⟨2, "gloss", "scope", "alone"⟩, ⟨3, "main", "report", "sequence"⟩, ⟨4, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness", "credible"⟩, ⟨2, "main", "death_order", "accepted"⟩, ⟨3, "main", "evidence", "same"⟩, ⟨4, "gloss_opinion", "witness", "untrusted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "disqualified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "co_widow", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "preserved"⟩, ⟨2, "main", "marriage", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter159 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "get", "required"⟩, ⟨2, "main", "separation", "exempt"⟩, ⟨3, "gloss_opinion", "separation", "required"⟩, ⟨4, "gloss", "restriction", "limited"⟩, ⟨5, "gloss", "choice", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "child", "legitimate"⟩, ⟨2, "opinion", "child", "uncertain"⟩, ⟨3, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "gloss_opinion", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "get", "exempt"⟩, ⟨2, "gloss", "return", "permitted"⟩, ⟨3, "main", "get", "required"⟩, ⟨4, "gloss", "return", "forbidden"⟩], [[.anyOf [.fact "היתה נשואתו"], .anyOf [.fact "היתה ארוסתו"]]], [⟨"return", "gloss", [.anyOf [.fact "נתייבמה בטעות ובא הבעל"], .anyOf [.fact "היתה נשואתו", .fact "היתה ארוסתו"]]⟩, ⟨"get", "main", [.anyOf [.fact "נתייבמה בטעות ובא הבעל"], .anyOf [.fact "היתה נשואתו", .fact "היתה ארוסתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "relatives", "forbidden"⟩, ⟨2, "gloss", "doubt", "strict"⟩, ⟨3, "main", "marriage", "forbidden"⟩, ⟨5, "opinion", "scope", "betrothal"⟩, ⟨6, "main", "separation", "exempt"⟩, ⟨7, "gloss_opinion", "release", "required"⟩, ⟨8, "gloss", "priority", "limited"⟩, ⟨9, "gloss", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "required"⟩, ⟨2, "main", "choice", "required"⟩], [], []⟩
 ]
 
 private def ehChapter160 : Array Profile := #[
@@ -13753,7 +15627,7 @@ private def ehChapter161 : Array Profile := #[
   ⟨[⟨1, "main", "co_wives", "released"⟩, ⟨2, "main", "yibbum_limit", "one"⟩], [], []⟩,
   ⟨[⟨1, "main", "selection", "disqualified"⟩], [], []⟩,
   ⟨[⟨1, "main", "co_wives", "released"⟩], [], []⟩,
-  {},
+  ⟨[⟨1, "main", "priority", "eldest"⟩, ⟨2, "gloss", "release", "permitted"⟩, ⟨3, "main", "refusal", "redirect"⟩, ⟨4, "gloss", "impediment", "redirect"⟩, ⟨5, "main", "order", "return"⟩, ⟨6, "gloss", "compulsion", "eldest"⟩, ⟨7, "gloss", "permission", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "delay", "denied"⟩], [], []⟩,
   ⟨[⟨1, "main", "priority", "younger"⟩, ⟨2, "main", "priority", "elder"⟩, ⟨3, "main", "rite", "halitzah"⟩, ⟨4, "gloss", "priority", "elder"⟩], [], [⟨"priority", "main", [.anyOf [.fact "הגדול רוצה בחליצה"], .anyOf [.fact "הקטן רוצה ביבום", .fact "הקטן רוצה בחליצה"]]⟩]⟩,
   ⟨[⟨1, "main", "younger_yibbum", "effective"⟩, ⟨2, "main", "younger_halitzah", "effective"⟩, ⟨3, "main", "priority", "elder"⟩], [], []⟩,
@@ -13773,7 +15647,13 @@ private def ehChapter162 : Array Profile := #[
 private def ehChapter163 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "succession", "brother"⟩, ⟨2, "main", "succession", "brother"⟩, ⟨3, "main", "father_estate", "inherits"⟩, ⟨4, "main", "father_estate", "excluded"⟩, ⟨5, "main", "gain", "excluded"⟩, ⟨6, "first", "expectancy", "excluded"⟩, ⟨7, "second", "expectancy", "inherits"⟩, ⟨8, "decision", "expectancy", "excluded"⟩], [], []⟩,
-  ⟨[⟨1, "main", "share", "ordinary"⟩, ⟨2, "main", "succession", "father"⟩, ⟨3, "main", "succession", "brothers"⟩, ⟨4, "main", "share", "ordinary"⟩, ⟨5, "main", "possession", "father"⟩, ⟨6, "custom", "share", "half"⟩], [], [⟨"succession", "main", [.anyOf [.fact "חלץ"]]⟩]⟩
+  ⟨[⟨1, "main", "share", "ordinary"⟩, ⟨2, "main", "succession", "father"⟩, ⟨3, "main", "succession", "brothers"⟩, ⟨4, "main", "share", "ordinary"⟩, ⟨5, "main", "possession", "father"⟩, ⟨6, "custom", "share", "half"⟩], [], [⟨"succession", "main", [.anyOf [.fact "חלץ"]]⟩]⟩,
+  ⟨[⟨1, "main", "status", "doubt"⟩, ⟨2, "main", "division", "half"⟩, ⟨3, "opinion", "inheritance", "levir"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "conceded_then_split"⟩, ⟨2, "opinion", "division", "half"⟩], [], []⟩,
+  ⟨[⟨2, "main", "claim", "rejected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "rejected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "half"⟩], [], []⟩
 ]
 
 private def ehChapter164 : Array Profile := #[
@@ -13781,28 +15661,62 @@ private def ehChapter164 : Array Profile := #[
   ⟨[⟨1, "main", "initial", "forbidden"⟩, ⟨2, "main", "release", "effective"⟩, ⟨3, "main", "remarriage", "forbidden"⟩, ⟨4, "reported", "renewed_wait", "required"⟩, ⟨5, "main", "renewed_wait", "unnecessary"⟩, ⟨6, "reported", "release", "repeat"⟩, ⟨7, "reported", "release", "repeat"⟩], [], []⟩,
   ⟨[⟨1, "main", "effect", "none"⟩, ⟨2, "main", "repeat", "required"⟩, ⟨4, "main", "actor", "any_brother"⟩, ⟨5, "reported", "actor", "other_brother"⟩], [], []⟩,
   ⟨[⟨1, "main", "effect", "none"⟩, ⟨2, "main", "co_wife", "forbidden"⟩], [], []⟩,
-  ⟨[⟨1, "main", "yibbum", "forbidden"⟩, ⟨2, "main", "halitzah", "permitted"⟩, ⟨3, "main", "retrospective", "effective"⟩], [], []⟩
+  ⟨[⟨1, "main", "yibbum", "forbidden"⟩, ⟨2, "main", "halitzah", "permitted"⟩, ⟨3, "main", "retrospective", "effective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retention", "permitted"⟩, ⟨2, "gloss_opinion", "scope", "early"⟩, ⟨3, "gloss", "separation", "required"⟩, ⟨4, "gloss", "get_and_release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "viability", "no"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "marriage", "permitted"⟩, ⟨5, "gloss", "full_term", "alternative"⟩, ⟨6, "main", "viability", "yes"⟩], [[.anyOf [.fact "לא נגמרו סימניו ולא כלו חדשיו"], .anyOf [.fact "כלו לו חדשיו"]]], []⟩,
+  ⟨[⟨1, "main", "paternity", "uncertain"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "child", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retention", "permitted"⟩, ⟨2, "main", "priest", "exception"⟩, ⟨3, "gloss", "uncertainty", "exception"⟩, ⟨4, "main", "release", "required"⟩, ⟨5, "main", "marriage", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter165 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "priority", "levirate"⟩, ⟨2, "main", "refusal", "all"⟩, ⟨3, "gloss", "refusal", "eldest"⟩, ⟨4, "main", "rebellion", "yes"⟩, ⟨5, "gloss", "rebellion", "no"⟩, ⟨6, "gloss", "compulsion", "forbidden"⟩, ⟨7, "gloss", "exception", "coercion"⟩, ⟨9, "gloss", "intention", "required"⟩, ⟨10, "a", "coercion", "permitted"⟩, ⟨11, "b", "coercion", "permitted"⟩, ⟨12, "gloss_custom", "practice", "first"⟩, ⟨13, "gloss", "levirate", "possible"⟩, ⟨14, "gloss", "compulsion", "required"⟩, ⟨15, "gloss", "claim", "required"⟩, ⟨16, "gloss", "remedy", "deception"⟩], [[.anyOf [.fact "רוצה לייבם ויכול בהיתר"], .anyOf [.fact "מסרב לייבם ולחלוץ"]]], []⟩,
+  ⟨[⟨1, "main", "compulsion", "required"⟩, ⟨2, "main", "compulsion", "required"⟩, ⟨3, "gloss", "vow", "binding"⟩, ⟨4, "gloss", "coercion", "forbidden"⟩, ⟨5, "gloss_opinion", "priority", "levirate"⟩, ⟨6, "gloss", "rebellion", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refusal", "rejected"⟩, ⟨2, "gloss", "rebellion", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "required"⟩, ⟨2, "gloss", "valuation", "required"⟩, ⟨3, "main", "defect", "claim"⟩, ⟨4, "gloss", "payment", "immediate"⟩, ⟨6, "gloss", "division", "compromise"⟩, ⟨7, "gloss", "priority", "eldest"⟩, ⟨8, "gloss", "limit", "ketubah"⟩, ⟨10, "gloss_custom", "compromise", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release_and_ketubah", "required"⟩], [], []⟩
 ]
 
 private def ehChapter166 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "travel", "widow"⟩, ⟨2, "main", "counsel", "required"⟩, ⟨3, "main", "travel", "widow"⟩, ⟨4, "main", "compulsion", "no"⟩, ⟨5, "main", "court_travel", "no"⟩], [], []⟩
+  ⟨[⟨1, "main", "travel", "widow"⟩, ⟨2, "main", "counsel", "required"⟩, ⟨3, "main", "travel", "widow"⟩, ⟨4, "main", "compulsion", "no"⟩, ⟨5, "main", "court_travel", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "betrothal", "rabbinic"⟩, ⟨2, "gloss", "betrothal", "valid"⟩, ⟨4, "gloss", "acquisition", "yes"⟩, ⟨5, "gloss", "repetition", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "first_estate"⟩, ⟨2, "main", "ketubah", "levir"⟩], [], [⟨"ketubah", "main", [.anyOf [.fact "כתובת יבמה"]]⟩]⟩,
+  ⟨[⟨1, "main", "naming", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ruling", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "yes"⟩], [], []⟩,
+  ⟨[⟨2, "main", "acquisition", "no"⟩, ⟨3, "main", "acquisition", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "full"⟩, ⟨2, "main", "powers", "limited"⟩, ⟨3, "opinion", "preliminary", "same"⟩, ⟨4, "gloss_opinion", "blessing", "required"⟩], [], []⟩
 ]
 
 private def ehChapter167 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "yibbum", "ineffective"⟩, ⟨2, "main", "yibbum", "maamar"⟩, ⟨3, "main", "ordinary_marriage", "ineffective"⟩, ⟨4, "main", "release", "exempt"⟩], [], []⟩
+  ⟨[⟨1, "main", "yibbum", "ineffective"⟩, ⟨2, "main", "yibbum", "maamar"⟩, ⟨3, "main", "ordinary_marriage", "ineffective"⟩, ⟨4, "main", "release", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "deferred"⟩, ⟨2, "main", "get_and_release", "required"⟩, ⟨3, "main", "release", "required"⟩, ⟨4, "main", "multiple", "release"⟩], [], []⟩,
+  ⟨[⟨1, "main", "majority", "signs"⟩, ⟨2, "main", "examination", "prior"⟩, ⟨3, "main", "prior_signs", "qualified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "capacity", "age"⟩, ⟨2, "main", "majority", "signs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cohabitation", "permitted"⟩, ⟨2, "main", "get", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compulsion", "release"⟩, ⟨2, "main", "compulsion", "intercourse_or_release"⟩, ⟨3, "gloss", "get_and_release", "required"⟩, ⟨5, "main", "compulsion", "request"⟩, ⟨6, "main", "compulsion", "release"⟩, ⟨7, "gloss_opinion", "release_with_get", "required"⟩, ⟨8, "main", "cowife", "permitted"⟩, ⟨9, "gloss_opinion", "cowife", "forbidden"⟩], [], [⟨"compulsion", "main", [.anyOf [.fact "כנסה וטוענת לא נבעלתי"], .anyOf [.fact "בתוך שלשים יום"]]⟩]⟩
 ]
 
 private def ehChapter168 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "status", "wife"⟩, ⟨2, "main", "divorce", "permitted"⟩, ⟨3, "main", "remarriage", "permitted"⟩], [], []⟩
+  ⟨[⟨1, "main", "status", "wife"⟩, ⟨2, "main", "divorce", "permitted"⟩, ⟨3, "main", "remarriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "single"⟩], [], []⟩,
+  ⟨[⟨1, "main", "security", "brother"⟩, ⟨2, "main", "sale", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "levir"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "levir"⟩, ⟨2, "main", "fruits", "levir"⟩, ⟨3, "opinion", "use", "unrestricted"⟩, ⟨4, "main", "fruits", "levir"⟩, ⟨5, "gloss", "custody", "trustee"⟩, ⟨6, "gloss", "land", "fruits"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "land"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "estate", "levir"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "levir"⟩, ⟨3, "gloss", "writing", "exception"⟩, ⟨4, "gloss", "retention", "forbidden"⟩, ⟨5, "main", "rights", "parallel"⟩, ⟨6, "main", "maintenance", "widow"⟩, ⟨7, "gloss", "maintenance", "brothers"⟩, ⟨8, "gloss", "residence", "required"⟩], [], []⟩
 ]
 
 private def ehChapter169 : Array Profile := #[
   {},
-  {},
-  {},
+  ⟨[⟨1, "main", "judges", "required"⟩, ⟨2, "gloss", "eligibility", "forbidden"⟩, ⟨3, "gloss", "eligibility", "valid"⟩, ⟨4, "gloss", "release", "valid"⟩], [[.anyOf [.fact "נשואים לבנות אחים"], .anyOf [.fact "שני בשלישי"]]], [⟨"eligibility", "gloss", [.anyOf [.fact "קרבה דרך נשות הדיינים"], .anyOf [.fact "נשואים לבנות אחים", .fact "שני בשלישי"]]⟩]⟩,
+  ⟨[⟨1, "main", "release", "invalid"⟩, ⟨2, "gloss_opinion", "judge", "valid"⟩, ⟨3, "main", "release", "invalid"⟩, ⟨4, "gloss_opinion", "appointment", "forbidden"⟩, ⟨5, "gloss_decision", "ruling", "strict"⟩, ⟨6, "gloss", "caution", "preferred"⟩], [], []⟩,
   ⟨[⟨1, "main", "panel", "add_two"⟩, ⟨2, "main", "panel_validity", "valid"⟩, ⟨3, "main", "added_judges", "qualified"⟩, ⟨4, "main", "panel_validity", "valid"⟩], [], []⟩,
   ⟨[⟨1, "main", "venue", "required"⟩, ⟨2, "main", "retrospective", "valid"⟩], [], []⟩,
   ⟨[⟨1, "custom", "venue_time", "same_day"⟩, ⟨2, "reported", "venue_time", "previous_day"⟩], [], []⟩,
@@ -13811,64 +15725,263 @@ private def ehChapter169 : Array Profile := #[
   ⟨[⟨1, "main", "identity", "required"⟩, ⟨2, "main", "testimony", "accepted"⟩], [], []⟩,
   ⟨[⟨1, "main", "wait", "knowledge_required"⟩], [], []⟩,
   ⟨[⟨1, "main", "age", "knowledge_required"⟩, ⟨2, "main", "widow_exam", "unnecessary"⟩, ⟨3, "main", "brother_exam", "unnecessary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "age_proof", "required"⟩, ⟨2, "opinion", "presumption", "yes"⟩, ⟨3, "gloss", "reliance", "forbidden"⟩, ⟨4, "main", "signs", "long"⟩, ⟨5, "main", "adults", "presumed"⟩, ⟨6, "gloss", "evidence", "signs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judges", "seated"⟩, ⟨2, "main", "posture", "standing"⟩, ⟨3, "main", "validity", "valid"⟩, ⟨4, "main", "posture", "seated"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "invalid"⟩, ⟨2, "gloss", "coercion", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "required"⟩, ⟨2, "opinion", "walking", "required"⟩, ⟨3, "gloss", "release", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "leather", "required"⟩, ⟨2, "main", "sewing", "required"⟩, ⟨3, "gloss", "scope", "all"⟩, ⟨4, "main", "thread", "leather"⟩, ⟨5, "gloss_custom", "sewing", "practiced"⟩, ⟨6, "main", "straps", "exempt"⟩, ⟨7, "gloss_opinion", "straps", "required"⟩, ⟨8, "gloss_custom", "straps", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stiffness", "required"⟩, ⟨2, "a", "seam", "outside"⟩, ⟨3, "b", "seam", "inside"⟩, ⟨4, "opinion", "lining", "forbidden"⟩, ⟨5, "opinion", "pieces", "one"⟩, ⟨6, "gloss_custom", "pieces", "two"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "hide", "kosher"⟩, ⟨2, "gloss", "straps", "kosher"⟩, ⟨3, "gloss_custom", "practice", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "straps", "two"⟩, ⟨2, "opinion", "straps", "white"⟩, ⟨3, "gloss", "exterior", "black"⟩, ⟨4, "gloss_custom", "color", "practiced"⟩, ⟨5, "gloss", "darkening", "immaterial"⟩, ⟨6, "gloss_custom", "winding", "twice"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fastener", "required"⟩, ⟨2, "opinion", "knots", "three"⟩, ⟨3, "gloss_custom", "knots", "three"⟩, ⟨4, "gloss_custom", "seams", "external"⟩, ⟨5, "gloss_custom", "fasteners", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "layers", "forbidden"⟩, ⟨2, "gloss_opinion", "layers", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fit", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "invalid"⟩, ⟨2, "gloss", "release", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "use", "forbidden"⟩, ⟨2, "main", "release", "valid"⟩, ⟨3, "main", "release", "invalid"⟩], [], [⟨"release", "main", [.anyOf [.fact "חלצה"], .anyOf [.fact "מנעל המשמש להולכת הצורה", .fact "מנעל תקרובת או עיר הנדחת או תכריכי מת"]]⟩]⟩,
+  ⟨[⟨1, "main", "side", "right"⟩, ⟨2, "gloss", "side", "dominant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "side", "both"⟩, ⟨2, "opinion", "side", "uncertain"⟩, ⟨3, "gloss_custom", "side", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fitting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "expose", "required"⟩, ⟨2, "gloss", "visibility", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "knots", "required"⟩, ⟨2, "gloss", "tension", "moderate"⟩, ⟨3, "main", "bow", "required"⟩, ⟨4, "gloss", "location", "above"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recitation", "training"⟩, ⟨2, "opinion", "breath", "requirement"⟩, ⟨3, "gloss_opinion", "breath", "requirement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "posture", "required"⟩, ⟨2, "main", "removal", "right"⟩, ⟨3, "main", "standing", "required"⟩, ⟨4, "gloss", "release", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "teeth"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "release", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "invalid"⟩, ⟨2, "gloss_opinion", "scope", "loose"⟩, ⟨3, "gloss", "release", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "below_knee"⟩, ⟨2, "opinion", "interpretation", "knot"⟩, ⟨3, "main", "amputation", "forbidden"⟩, ⟨4, "gloss", "height", "below_knee"⟩, ⟨5, "opinion", "amputation", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "invalid"⟩, ⟨2, "gloss", "release", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spitting", "position"⟩, ⟨2, "main", "release", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repeat", "required"⟩, ⟨2, "main", "release", "valid"⟩, ⟨3, "main", "direction", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repeat", "exempt"⟩, ⟨2, "opinion", "saliva", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spitting", "invalid"⟩, ⟨2, "custom", "eating", "avoided"⟩, ⟨3, "gloss", "drinking", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recitation", "three"⟩, ⟨2, "opinion", "woman_recites", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "valid"⟩, ⟨2, "main", "speech", "capacity"⟩, ⟨4, "main", "mute", "invalid"⟩, ⟨5, "a", "mute", "void"⟩, ⟨6, "b", "mute", "defective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "invalid"⟩, ⟨2, "main", "brothers", "forbidden"⟩, ⟨3, "main", "levirate", "forbidden"⟩, ⟨4, "main", "levirate", "permitted"⟩], [], [⟨"levirate", "main", [.anyOf [.fact "גדלה בין האחים"]]⟩]⟩,
+  ⟨[⟨1, "main", "levirate", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "early_spitting", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "levirate", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release_initial", "forbidden"⟩, ⟨2, "main", "release", "valid"⟩, ⟨3, "opinion", "release_initial", "permitted"⟩, ⟨4, "gloss", "blindness", "bilateral"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "invalid"⟩, ⟨2, "gloss", "repeat", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "valid"⟩, ⟨2, "gloss", "condition", "invalid"⟩, ⟨3, "main", "payment", "required"⟩, ⟨4, "main", "payment", "exempt"⟩, ⟨6, "gloss", "recovery", "forbidden"⟩], [], [⟨"payment", "main", [.anyOf [.fact "התנו בחליצה מאתים זוז"]]⟩]⟩,
+  ⟨[⟨2, "main", "release", "invalid"⟩, ⟨3, "main", "repeat_release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "intent", "release"⟩, ⟨2, "opinion", "release", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "coercion", "same_as_get"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "void"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "defective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "certificate", "required"⟩, ⟨2, "main", "writing_later", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter170 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "judges", "seated"⟩, ⟨2, "main", "posture", "standing"⟩, ⟨3, "main", "validity", "valid"⟩, ⟨4, "main", "posture", "seated"⟩], [], []⟩
+  ⟨[⟨1, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "declaration", "partial"⟩, ⟨3, "main", "bond", "remains"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rejection", "partial"⟩, ⟨2, "main", "successive_acts", "effective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relatives", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "each"⟩, ⟨2, "opinion", "release", "disputed"⟩, ⟨3, "gloss", "scope", "weakened"⟩, ⟨4, "gloss", "repetition", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "declarations", "successive"⟩, ⟨2, "main", "get", "each"⟩, ⟨3, "main", "acts", "effective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "one"⟩, ⟨2, "opinion", "release", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "get_and_release", "required"⟩, ⟨2, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acts", "effective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "get_and_release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "get", "required"⟩, ⟨2, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "full"⟩, ⟨2, "main", "subsequent_acts", "void"⟩, ⟨3, "main", "brother_act", "void"⟩, ⟨4, "main", "repetition", "void"⟩, ⟨5, "main", "get", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "subsequent_acts", "void"⟩, ⟨2, "main", "relatives", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "valid"⟩, ⟨2, "main", "further_act", "effective"⟩, ⟨3, "main", "bond", "remains"⟩, ⟨4, "main", "release", "final"⟩, ⟨5, "main", "later_act", "void"⟩, ⟨6, "main", "betrothal", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨2, "gloss", "get", "scope"⟩, ⟨3, "main", "brothers", "permitted"⟩, ⟨4, "main", "return", "forbidden"⟩, ⟨5, "opinion", "return", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "brothers", "forbidden"⟩, ⟨2, "main", "intercourse", "disqualifying"⟩, ⟨3, "main", "effect", "disqualifying"⟩, ⟨4, "main", "effect", "void"⟩, ⟨5, "main", "effect", "possible"⟩], [[.anyOf [.fact "מאמר ראשון"], .anyOf [.fact "קדם מאמר של גדול", .fact "קדם מאמר של בן תשע"]], [.anyOf [.fact "קדם מאמר של גדול"], .anyOf [.fact "קדם מאמר של בן תשע"]]], [⟨"effect", "main", [.anyOf [.fact "מאמר בן תשע"], .anyOf [.fact "מאמר ראשון", .fact "קדם מאמר של גדול", .fact "קדם מאמר של בן תשע"]]⟩]⟩,
+  ⟨[⟨1, "main", "exemption", "no"⟩, ⟨2, "main", "exemption", "yes"⟩, ⟨3, "main", "choice", "either"⟩], [], [⟨"exemption", "main", [.anyOf [.fact "גט או מאמר באחת בלבד"], .anyOf [.fact "חלץ לבעלת הגט או המאמר", .fact "חלץ לצרה"]]⟩]⟩,
+  ⟨[⟨1, "main", "eligibility", "mixed"⟩, ⟨2, "gloss", "choice", "restricted"⟩, ⟨3, "gloss_opinion", "exemption", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exemption", "yes"⟩, ⟨2, "main", "release", "each"⟩, ⟨3, "main", "cowife", "bound"⟩, ⟨5, "dissent", "release", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "order"⟩, ⟨2, "main", "priority", "first"⟩], [], []⟩
+]
+
+private def ehChapter171 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "minor", "orphan"⟩, ⟨2, "gloss", "status", "rabbinic"⟩, ⟨3, "main", "marriage", "deaf"⟩, ⟨4, "main", "divorce", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exemption", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exemption", "adult_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exemption", "competent_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "first", "prohibited"⟩, ⟨2, "main", "retention", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "timing", "after"⟩, ⟨2, "main", "retention", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩, ⟨2, "gloss", "attribution", "reported"⟩], [], []⟩,
+  ⟨[⟨1, "main", "get_and_release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retention", "adult"⟩], [], []⟩
+]
+
+private def ehChapter172 : Array Profile := #[
+  {},
+  ⟨[⟨5, "main", "eligibility", "no"⟩, ⟨6, "gloss", "doubt", "criteria"⟩, ⟨7, "gloss", "concern", "required"⟩, ⟨8, "gloss", "release", "required"⟩, ⟨9, "main", "cowife", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨3, "main", "eligibility", "limited"⟩, ⟨4, "main", "acquisition", "yes"⟩, ⟨5, "gloss", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signs", "combined"⟩, ⟨2, "opinion", "signs", "single"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signs", "criteria"⟩, ⟨2, "gloss", "signs", "all"⟩, ⟨3, "gloss", "signs", "partial"⟩], [], [⟨"signs", "gloss", [.noneOf [.fact "שתי שערות בשאר הגוף"]]⟩]⟩,
+  ⟨[⟨1, "main", "age", "threshold"⟩, ⟨2, "gloss", "proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "majority", "thirteen"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eligibility", "exempt"⟩, ⟨2, "opinion", "eligibility", "male"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨3, "main", "status", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retention", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "divorce", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divorce", "forbidden"⟩, ⟨2, "main", "divorce", "permitted"⟩, ⟨3, "main", "release", "required"⟩], [[.anyOf [.fact "נפלה מאחיו פיקח"], .anyOf [.fact "נפלה מאחיו חרש"]]], [⟨"divorce", "main", [.anyOf [.fact "יבם חרש"], .anyOf [.fact "נפלה מאחיו פיקח", .fact "נפלה מאחיו חרש"]]⟩]⟩,
+  ⟨[⟨1, "main", "retention", "permanent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "required"⟩, ⟨2, "main", "choice", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "required"⟩, ⟨2, "main", "choice", "required"⟩, ⟨3, "gloss", "release", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exemption", "yes"⟩, ⟨2, "main", "exemption", "no"⟩], [], [⟨"exemption", "main", [.anyOf [.fact "אשת קטן או שוטה", .fact "אשת חרש", .fact "זקנה", .fact "עקרה"]]⟩]⟩
+]
+
+private def ehChapter173 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "exemption", "yes"⟩, ⟨2, "main", "cowives", "exempt"⟩, ⟨3, "main", "successive", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cowife", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨2, "main", "disqualification", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wife", "no"⟩, ⟨2, "main", "cowife", "choice"⟩, ⟨3, "main", "marriage", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "choice", "either"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cowife", "release"⟩], [], []⟩,
+  ⟨[⟨3, "main", "cowife", "permitted"⟩, ⟨4, "main", "cowife", "release"⟩], [[.anyOf [.fact "מתה הערוה או התגרשה או מיאנה בחיי הבעל"], .anyOf [.fact "מיאנה רק לאחר מות הבעל"]]], [⟨"cowife", "main", [.anyOf [.fact "צרת ערוה"], .anyOf [.fact "מתה הערוה או התגרשה או מיאנה בחיי הבעל", .fact "מיאנה רק לאחר מות הבעל"]]⟩]⟩,
+  ⟨[⟨1, "main", "cowife", "release"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cowife", "choice"⟩, ⟨2, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "mistaken"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "cowife", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exemption", "yes"⟩, ⟨2, "main", "choice", "either"⟩, ⟨3, "gloss_opinion", "scope", "extended"⟩, ⟨4, "gloss", "cowife", "release"⟩, ⟨5, "gloss", "cowife", "permitted"⟩], [[.anyOf [.fact "זינתה ברצון ובעדים"], .anyOf [.fact "נישאה בהיעדר בעלה וחזר ומת"]]], []⟩,
+  ⟨[⟨1, "main", "status", "predeceased"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨3, "main", "cowife", "exempt"⟩, ⟨4, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refusal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "levirate", "forbidden"⟩, ⟨2, "main", "scope", "personal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨2, "main", "levirate", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "levirate", "permitted"⟩, ⟨2, "main", "levirate", "forbidden"⟩, ⟨3, "main", "cowife", "permitted"⟩], [[.anyOf [.fact "גדולה או קטנה שהשיאוה אחיה"], .anyOf [.fact "קטנה שהשיאה אביה וגירשה על ידו ומת בעודה קטנה"]]], [⟨"levirate", "main", [.anyOf [.fact "גירשה והחזירה ומת"], .anyOf [.fact "גדולה או קטנה שהשיאוה אחיה", .fact "קטנה שהשיאה אביה וגירשה על ידו ומת בעודה קטנה"]]⟩]⟩,
+  ⟨[⟨1, "main", "levirate", "permitted"⟩], [], []⟩
+]
+
+private def ehChapter174 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨2, "main", "cowife", "exempts"⟩, ⟨3, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cowife", "permitted"⟩, ⟨2, "main", "choice", "either"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "levirate", "permitted"⟩, ⟨2, "main", "levirate", "forbidden"⟩], [], [⟨"levirate", "main", [.anyOf [.fact "גט אחר מאמר"], .anyOf [.fact "פירש שהוא למאמרו", .fact "נתן סתם"]]⟩]⟩,
+  ⟨[⟨1, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "levirate", "permitted"⟩, ⟨2, "main", "betrothal", "mutually_exclusive"⟩], [], []⟩
+]
+
+private def ehChapter175 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "prohibition", "permanent"⟩, ⟨2, "main", "intervening", "temporary"⟩, ⟨3, "main", "prohibition", "permanent"⟩, ⟨4, "main", "order", "last"⟩, ⟨7, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "siblings", "restricted"⟩, ⟨3, "main", "choice", "either"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "separation", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eligibility", "asymmetric"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eligibility", "one"⟩, ⟨2, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sisters", "bound"⟩, ⟨2, "main", "levirate", "forbidden"⟩, ⟨3, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cowife", "exempt"⟩, ⟨2, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "permitted"⟩, ⟨2, "main", "marriage", "forbidden"⟩, ⟨4, "gloss", "scope", "extended"⟩, ⟨5, "main", "cowife", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prohibition", "permanent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "required"⟩, ⟨2, "main", "divorce", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩], [], []⟩
+]
+
+private def ehChapter176 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "betrothal", "valid"⟩, ⟨2, "main", "get", "required"⟩, ⟨3, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨2, "main", "first_step", "release"⟩, ⟨3, "main", "second_step", "levirate"⟩, ⟨4, "main", "separation", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remarriage", "mistaken"⟩, ⟨2, "main", "release", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "choice", "either"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sequence", "release_then_marriage"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sequence", "release_then_marriage"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sequence", "four_release"⟩, ⟨2, "main", "marriage", "one"⟩, ⟨3, "main", "release", "required"⟩], [], []⟩
+]
+
+private def ehChapter177 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "claim", "scope"⟩, ⟨2, "gloss", "age", "threshold"⟩, ⟨3, "main", "compensation", "required"⟩, ⟨4, "main", "pain", "required"⟩, ⟨5, "gloss", "fine", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "procedure", "enforcement"⟩, ⟨2, "gloss", "entitlement", "father"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "required"⟩, ⟨2, "main", "ketubah", "exempt"⟩, ⟨3, "main", "restoration", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "divorce", "required"⟩, ⟨3, "gloss", "fine", "exempt"⟩, ⟨4, "gloss", "rumor", "insufficient"⟩, ⟨5, "gloss", "consent", "later"⟩], [], []⟩,
+  ⟨[⟨1, "a", "marriage", "forbidden"⟩, ⟨2, "b", "marriage", "required"⟩, ⟨3, "gloss_decision", "marriage", "discouraged"⟩, ⟨4, "gloss", "marriage", "required"⟩, ⟨5, "gloss", "compulsion", "exempt"⟩, ⟨6, "gloss", "marriage", "required"⟩, ⟨7, "gloss", "marriage", "required"⟩, ⟨9, "gloss", "humiliation", "forbidden"⟩], [], []⟩
+]
+
+private def ehChapter178 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨3, "main", "witnesses", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "warning", "required"⟩, ⟨3, "gloss", "marriage", "permitted"⟩, ⟨4, "gloss", "claim", "rejected"⟩, ⟨5, "a", "credibility", "yes"⟩, ⟨6, "b", "entitlement", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seclusion", "established"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "invalid"⟩, ⟨2, "main", "marriage", "permitted"⟩, ⟨3, "main", "warning", "invalid"⟩, ⟨4, "main", "seclusion", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "forbidden"⟩, ⟨2, "gloss", "waters", "unavailable"⟩, ⟨3, "gloss", "marriage", "forbidden"⟩, ⟨4, "gloss", "remedy", "waiver"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "marriage", "permitted"⟩, ⟨3, "main", "observation", "forbidden"⟩, ⟨4, "gloss", "location", "immaterial"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "עד אחד על סתירה כשיעור אחר קינוי"]]⟩]⟩,
+  ⟨[⟨1, "main", "marriage", "forbidden"⟩, ⟨2, "main", "marriage", "permitted"⟩, ⟨3, "gloss", "confession", "same"⟩, ⟨4, "a", "credibility", "no"⟩, ⟨6, "gloss", "scope", "extended"⟩, ⟨7, "gloss_opinion", "compulsion", "permitted"⟩, ⟨8, "b", "credibility", "yes"⟩, ⟨9, "gloss", "hostility", "disqualifies"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "אין קינוי ועד אחד מעיד והיא שותקת"]]⟩]⟩,
+  ⟨[⟨2, "main", "marriage", "permitted"⟩, ⟨3, "main", "marriage", "forbidden"⟩], [], [⟨"marriage", "main", [.anyOf [.fact "חזר בו מן הקול"]]⟩]⟩,
+  ⟨[⟨1, "main", "divorce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "valid"⟩, ⟨2, "main", "waiver", "invalid"⟩, ⟨3, "main", "renewal", "required"⟩], [], [⟨"waiver", "main", [.anyOf [.fact "מחל על הקינוי"]]⟩]⟩,
+  ⟨[⟨1, "main", "court_warning", "required"⟩, ⟨2, "main", "prohibition", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ketubah", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prohibition", "required"⟩, ⟨2, "main", "ketubah", "preserved"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "required"⟩, ⟨2, "custom", "conduct", "evidence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partner", "forbidden"⟩, ⟨2, "main", "separation", "required"⟩, ⟨3, "main", "exception", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "marriage", "permitted"⟩, ⟨2, "gloss", "marriage", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "ban", "required"⟩, ⟨3, "main", "rebuke", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "required"⟩, ⟨2, "main", "omission", "reproached"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rebuke", "private"⟩], [], []⟩
 ]
 
 private def ehTable : Array (Array Profile) := #[
   #[],
   ehChapter1,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter2,
+  ehChapter3,
+  ehChapter4,
+  ehChapter5,
+  ehChapter6,
+  ehChapter7,
   ehChapter8,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter9,
+  ehChapter10,
+  ehChapter11,
+  ehChapter12,
+  ehChapter13,
+  ehChapter14,
+  ehChapter15,
+  ehChapter16,
+  ehChapter17,
+  ehChapter18,
+  ehChapter19,
+  ehChapter20,
+  ehChapter21,
+  ehChapter22,
+  ehChapter23,
+  ehChapter24,
+  ehChapter25,
   ehChapter26,
   ehChapter27,
   ehChapter28,
   ehChapter29,
-  #[],
+  ehChapter30,
   ehChapter31,
   ehChapter32,
   ehChapter33,
   ehChapter34,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter35,
+  ehChapter36,
+  ehChapter37,
+  ehChapter38,
+  ehChapter39,
+  ehChapter40,
+  ehChapter41,
+  ehChapter42,
+  ehChapter43,
+  ehChapter44,
+  ehChapter45,
+  ehChapter46,
+  ehChapter47,
+  ehChapter48,
+  ehChapter49,
+  ehChapter50,
+  ehChapter51,
+  ehChapter52,
   ehChapter53,
   ehChapter54,
   ehChapter55,
@@ -13879,113 +15992,122 @@ private def ehTable : Array (Array Profile) := #[
   ehChapter60,
   ehChapter61,
   ehChapter62,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter63,
+  ehChapter64,
+  ehChapter65,
+  ehChapter66,
+  ehChapter67,
+  ehChapter68,
+  ehChapter69,
+  ehChapter70,
   ehChapter71,
   #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter73,
+  ehChapter74,
+  ehChapter75,
+  ehChapter76,
+  ehChapter77,
+  ehChapter78,
+  ehChapter79,
+  ehChapter80,
   ehChapter81,
   ehChapter82,
   ehChapter83,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter84,
+  ehChapter85,
+  ehChapter86,
+  ehChapter87,
+  ehChapter88,
+  ehChapter89,
+  ehChapter90,
+  ehChapter91,
+  ehChapter92,
   ehChapter93,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter94,
+  ehChapter95,
+  ehChapter96,
+  ehChapter97,
+  ehChapter98,
+  ehChapter99,
+  ehChapter100,
   ehChapter101,
-  #[],
-  #[],
+  ehChapter102,
+  ehChapter103,
   ehChapter104,
-  #[],
-  #[],
-  #[],
+  ehChapter105,
+  ehChapter106,
+  ehChapter107,
   ehChapter108,
   ehChapter109,
   ehChapter110,
-  #[],
+  ehChapter111,
   ehChapter112,
   ehChapter113,
   ehChapter114,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter115,
+  ehChapter116,
+  ehChapter117,
+  ehChapter118,
+  ehChapter119,
+  ehChapter120,
   ehChapter121,
-  #[],
-  #[],
+  ehChapter122,
+  ehChapter123,
   ehChapter124,
-  #[],
-  #[],
+  ehChapter125,
+  ehChapter126,
   ehChapter127,
-  #[],
-  #[],
-  #[],
+  ehChapter128,
+  ehChapter129,
+  ehChapter130,
   ehChapter131,
-  #[],
+  ehChapter132,
   ehChapter133,
-  #[],
+  ehChapter134,
   ehChapter135,
-  #[],
+  ehChapter136,
   ehChapter137,
-  #[],
+  ehChapter138,
   ehChapter139,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter140,
+  ehChapter141,
+  ehChapter142,
+  ehChapter143,
+  ehChapter144,
+  ehChapter145,
+  ehChapter146,
+  ehChapter147,
+  ehChapter148,
   ehChapter149,
   ehChapter150,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  ehChapter151,
+  ehChapter152,
+  ehChapter153,
+  ehChapter154,
+  ehChapter155,
+  ehChapter156,
+  ehChapter157,
+  ehChapter158,
+  ehChapter159,
   ehChapter160,
   ehChapter161,
   ehChapter162,
   ehChapter163,
   ehChapter164,
-  #[],
+  ehChapter165,
   ehChapter166,
   ehChapter167,
   ehChapter168,
-  ehChapter169
+  ehChapter169,
+  ehChapter170,
+  ehChapter171,
+  ehChapter172,
+  ehChapter173,
+  ehChapter174,
+  ehChapter175,
+  ehChapter176,
+  ehChapter177,
+  ehChapter178
 ]
 
 def ehProfile (s k : Nat) : Profile :=
