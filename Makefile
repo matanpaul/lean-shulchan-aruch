@@ -35,6 +35,7 @@ check:
 	lake env lean --run ReviewAssumptions.lean
 	python3 tools/yoreh_commentary.py --check
 	python3 tools/yoreh_refinements.py --check
+	python3 tools/book_review.py --check
 
 .PHONY: external check-external
 external:
@@ -70,3 +71,4 @@ consistency:
 	python3 tools/adjudicate.py --write
 	python3 tools/yoreh_commentary.py --write
 	python3 tools/yoreh_refinements.py --write
+	python3 tools/book_review.py --write
