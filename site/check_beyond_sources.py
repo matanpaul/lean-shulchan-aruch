@@ -106,7 +106,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--online", action="store_true")
     parser.add_argument("--scans", action="store_true",
-                        help="download and hash the additional print files (over 500 MB)")
+                        help="download and hash the additional print files (over 1.5 GB)")
     args = parser.parse_args()
 
     def load(name):
@@ -114,13 +114,15 @@ if __name__ == "__main__":
 
     followup = load("followup")
     printed = load("print-review")
-    scans = [s for entry in printed.values() for s in entry["scans"]]
+    revisited = load("oc-yd-review")
+    scans = [s for group in (printed, revisited) for entry in group.values() for s in entry["scans"]]
     check_scans(scans, args.scans)
     print(len(scans), "print references,", "files checked" if args.scans else "metadata checked")
     for entries, voices, ledger in (
         (load("commentary-additions"), {**load("views-eh"), **load("views-cm")}, "beyond-sources.tsv"),
         (followup, {k: v.get("views", []) for k, v in followup.items()}, "beyond-followup-sources.tsv"),
         (printed, {k: v.get("views", []) for k, v in printed.items()}, "beyond-print-sources.tsv"),
+        (revisited, {k: v.get("views", []) for k, v in revisited.items()}, "beyond-oc-yd-sources.tsv"),
     ):
         count = verify(entries, voices, args.online, ledger)
         print(len(entries), "questions,", sum(len(r["sources"]) for r in entries.values()),

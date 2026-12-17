@@ -82,7 +82,7 @@ def attach(notes, questions):
         notes[key]['review'] = item
     check_beyond_sources.verify(additions, views)
 
-    def extend(updates, ledger, printed=False):
+    def extend(updates, ledger, min_scans=0):
         for key, update in updates.items():
             positions = update.pop('views', [])
             if not isinstance(positions, list) or len(positions) == 1:
@@ -90,8 +90,8 @@ def attach(notes, questions):
             scans = update.pop('scans', [])
             print_note = update.pop('printNote', {})
             validate(key, update, positions, scans)
-            if printed:
-                if not bilingual(print_note) or len(scans) < 2:
+            if min_scans:
+                if not bilingual(print_note) or len(scans) < min_scans:
                     raise ValueError(f"Missing print comparison at {key}")
                 check_beyond_sources.check_scans(scans)
                 update.update(scans=scans, printNote=print_note)
@@ -118,4 +118,11 @@ def attach(notes, questions):
     printed = load('beyond-print-review.json')
     if set(printed) != {key for key, item in followups.items() if item['cat'] == 'R'}:
         raise ValueError("Check print evidence for each remaining question")
-    extend(printed, 'beyond-print-sources.tsv', printed=True)
+    extend(printed, 'beyond-print-sources.tsv', min_scans=2)
+
+    revisited = load('beyond-oc-yd-review.json')
+    expected = {key for key, review in reviews.items()
+                if key not in additions and review['cat'] == 'R'}
+    if set(revisited) != expected or len(expected) != 72:
+        raise ValueError("Check all 72 related-only OC and YD readings")
+    extend(revisited, 'beyond-oc-yd-sources.tsv', min_scans=1)

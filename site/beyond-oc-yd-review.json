@@ -1,0 +1,2648 @@
+{
+  "oc-8-4": {
+    "cat": "G",
+    "en": "The Gra cites a description of placing two corners behind and in front during prayer. Uziel separately objects to two people sharing a tallit because each wears only part. A single wearer with one fringe in front and three behind avoids that defect and has fringes on both sides. That supports surrounding in a minimal sense. It does not establish that the prescribed balance is optional.",
+    "he": "הגר״א מביא תיאור של השלכת שתי כנפות מאחור ומלפנים בתפילה. הרב עוזיאל דן בשניים המתעטפים יחד ופוסל משום שכל אחד מתכסה רק במקצת הטלית. לובש יחיד שציצית אחת לפניו ושלוש מאחוריו מתכסה בכולה ויש לו ציציות משני צדדיו. במובן מצומצם זה הוא מוקף, אך אין מכאן ראיה שאפשר לוותר על החלוקה השווה.",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Orach Chayim 8:4:1",
+        "he": "ביאור הגר\"א על שולחן ערוך אורח חיים ח׳:ד׳:א׳",
+        "quote": "מאחורי ומלפני השלכתי ב' כנפות של טלית",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Orach_Chayim.8.4.1"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume VIII, Orach Chayim 4:23",
+        "he": "משפטי עוזיאל, חלק ח, אורח חיים מהד' תליתאה ד׳:כ״ג",
+        "quote": "אלא כל אחד מתכסה במקצתו",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_VIII%2C_Orach_Chayim.4.23"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 8:4 · Jerusalem 5721, vol. 1 · PDF 24",
+        "he": "או״ח 8:4 · ירושלים תשכ״א, חלק 1 · עמוד 24 בקובץ",
+        "quote": "כדי שיהא מסובב במצות",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=24",
+        "sha256": "fe8f67ae05149b874014d0bc4973a571623266a2f46abbfd7699f2102ab31946"
+      }
+    ],
+    "printNote": {
+      "en": "The instruction gives a two-and-two arrangement before explaining why the wearer should be surrounded.",
+      "he": "הסעיף מקדים את החלוקה לשניים מלפנים ושניים מאחור לטעם של הקפה במצוות."
+    },
+    "evidenceSha256": "582a186593790017da0e4b041b4dc1dc0e65ebbbb6d4a4cfe71f663ebff52be4"
+  },
+  "oc-32-23": {
+    "cat": "G",
+    "en": "Eliyah Rabbah reports Radbaz using slight thickening to keep a word visually intact. Mishnah Berurah explains that erasing a surplus letter does not carve the retained letters. Uziel insists on the order of writing when one letter is transformed into another. If erasure alone leaves ordinary spacing and every retained letter intact, neither reshaping nor a visible split is needed. This assumes no surviving letter acquires its form through erasure.",
+    "he": "אליה רבה מביא בשם הרדב״ז עיבוי קל כדי שהתיבה תיראה אחת. המשנה ברורה מסביר שבגרירת המיותר אין פעולה בגוף האותיות הנותרות. הרב עוזיאל מקפיד על הסדר בהפיכת אות אחת לאחרת. אם הגרירה לבדה משאירה רווח רגיל וכל האותיות עומדות בצורתן, אין צורך לעצב אות מחדש ואין מראית שתי תיבות. ההסקה מותנית בכך ששום אות אינה מקבלת את צורתה מכוח הגרירה.",
+    "sources": [
+      {
+        "ref": "Eliyah Rabbah on Shulchan Arukh, Orach Chayim 32:40",
+        "he": "אליה רבה על שלחן ערוך אורח חיים ל״ב:מ׳",
+        "quote": "לא יראה כשני תיבות ואין בזה שינוי אות",
+        "url": "https://www.sefaria.org/Eliyah_Rabbah_on_Shulchan_Arukh%2C_Orach_Chayim.32.40"
+      },
+      {
+        "ref": "Mishnah Berurah 32:111",
+        "he": "משנה ברורה ל״ב:קי״א",
+        "quote": "כיון שאינו עושה מעשה בגוף התיבות והאותיות",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.32.111"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume IX, Yoreh De'ah 3:91",
+        "he": "משפטי עוזיאל, חלק ט, יורה דעה ג׳:צ״א",
+        "quote": "צריך להקדים תקון היו״ד לקו״ף",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_IX%2C_Yoreh_De%27ah.3.91"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 32:23 · Jerusalem 5721, vol. 1 · PDF 63",
+        "he": "או״ח 32:23 · ירושלים תשכ״א, חלק 1 · עמוד 63 בקובץ",
+        "quote": "משום דכשיגרור יהיה נראה כשתי תיבו׳",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=63",
+        "sha256": "fe8f67ae05149b874014d0bc4973a571623266a2f46abbfd7699f2102ab31946"
+      }
+    ],
+    "printNote": {
+      "en": "The consequence of erasure is visual. The reader might see two words where there should be one.",
+      "he": "החשש לאחר הגרירה הוא למראה הכתב, שמילה אחת תיראה כשתיים."
+    },
+    "evidenceSha256": "2c55e7220d0105a0050872d3f86582b88f63a75fdeb4a88f57088b1d4c980a47"
+  },
+  "oc-54-3": {
+    "cat": "G",
+    "en": "Taz counts asking for the return of lost property as a mitzvah in the Shabbat discussion. B’Mareh HaBazak allows a prayer explanation between Yishtabbach and Kaddish only if it matters then. By analogy, an announcement needed before the finder leaves has a stronger claim under the permissive view than one that can wait. Kaf HaChayim advises avoiding even mitzvah interruptions.",
+    "he": "הט״ז בהלכות שבת מונה בקשה להשבת אבידה כדבר מצווה. במראה הבזק מתירים להסביר את התפילה בין ישתבח לקדיש רק כשיש חשיבות לכך באותו רגע. לפי הדרך המתירה יש אפוא טעם חזק יותר להכריז לפני שהמוצא יעזוב מאשר כשהדבר סובל דיחוי. כף החיים ממליץ להימנע מהפסק אפילו לדבר מצווה.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Orach Chayim 306:3",
+        "he": "טורי זהב על שולחן ערוך אורח חיים ש״ו:ג׳",
+        "quote": "דהשבת אבידה מצוה לומ' מי שיודע שישיבנה",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Orach_Chayim.306.3"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume I 1:9",
+        "he": "שו\"ת במראה הבזק חלק ראשון א׳:ט׳",
+        "quote": "יש להפסיק רק אם חשוב באותו רגע",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_I.1.9"
+      },
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 54:11:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים נ״ד:י״א:א׳",
+        "quote": "שלא להפסיק בדיבור בין ישתבח ליוצר אפילו לצורך מצוה",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.54.11.1"
+      }
+    ],
+    "views": [
+      {
+        "source": 1,
+        "kind": "direct",
+        "en": "B’Mareh HaBazak allows a timely explanation before Kaddish under conditions.",
+        "he": "במראה הבזק מתירים בתנאים מסוימים הסבר הנחוץ לפני קדיש.",
+        "quote": "יש להפסיק רק אם חשוב באותו רגע"
+      },
+      {
+        "source": 2,
+        "kind": "direct",
+        "en": "Kaf HaChayim recommends silence even for a mitzvah.",
+        "he": "כף החיים מורה להחמיר אפילו לצורך מצווה.",
+        "quote": "שלא להפסיק בדיבור בין ישתבח ליוצר אפילו לצורך מצוה"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 54:3 · Jerusalem 5721, vol. 1 · PDF 94",
+        "he": "או״ח 54:3 · ירושלים תשכ״א, חלק 1 · עמוד 94 בקובץ",
+        "quote": "דכל זה מקרי לצורך מצוה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=94",
+        "sha256": "fe8f67ae05149b874014d0bc4973a571623266a2f46abbfd7699f2102ab31946"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss groups the examples under the needs of a mitzvah. Announcing lost property is the proposed addition.",
+      "he": "ההגהה כוללת את הדוגמאות בצורך מצווה. ההכרזה על אבדה היא התוספת שבשאלה."
+    },
+    "evidenceSha256": "f17dfbcde3b1941733146f446d4b622dd8bd96d63720c1c49c7b9284dfc0476d"
+  },
+  "oc-114-9": {
+    "cat": "G",
+    "en": "Mishnah Berurah explains why consecutive practice can train the tongue at least as well as spaced prayers. On a ninety-use count, thirty correct prayers plus sixty drills of the same wording supply the total, assuming both modes combine. Chatam Sofer recommends 101 initially. He declines to require a repeat prayer after ninety when the speaker is unsure. Neither addresses this precise sequence.",
+    "he": "המשנה ברורה מסביר מדוע אמירות רצופות מרגילות את הלשון לפחות כאמירות מפוזרות. לפי מניין תשעים, שלושים תפילות בנוסח הנכון ועוד שישים חזרות על אותו נוסח משלימות את המניין, בהנחה ששתי הדרכים מצטרפות. החתם סופר מורה לכתחילה לומר מאה ואחת, אך אינו מחייב את המסופק לחזור ולהתפלל אחרי תשעים. הסדר המסוים לא נידון כאן.",
+    "sources": [
+      {
+        "ref": "Mishnah Berurah 114:42",
+        "he": "משנה ברורה קי״ד:מ״ב",
+        "quote": "דאם הורגל בלשונו כשאומר במפוזרין ק\"ו ברצופין",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.114.42"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Orach Chayim 20:1",
+        "he": "שו\"ת חתם סופר, אורח חיים כ׳:א׳",
+        "quote": "לכתחלה לאומרו מאה פעמים וא'",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Orach_Chayim.20.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 114:9 · Jerusalem 5721, vol. 1 · PDF 154",
+        "he": "או״ח 114:9 · ירושלים תשכ״א, חלק 1 · עמוד 154 בקובץ",
+        "quote": "כנגד ל׳ יום שאומר אותה ג׳ פעמים בכל יום",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=154",
+        "sha256": "fe8f67ae05149b874014d0bc4973a571623266a2f46abbfd7699f2102ab31946"
+      }
+    ],
+    "printNote": {
+      "en": "The calculation links ninety repetitions to three prayers a day for thirty days. Combining practice with ordinary prayers is a separate step.",
+      "he": "החשבון קושר תשעים חזרות לשלוש תפילות ביום במשך שלושים יום. צירוף תרגול לתפילות רגילות הוא צעד נוסף."
+    },
+    "evidenceSha256": "040f4fe6c68df864be2f8f3bff9ae21b027f73b98524c58ca129810b3d2575be"
+  },
+  "oc-168-3": {
+    "cat": "G",
+    "en": "Terumat HaDeshen prefers detaching the cut piece so the intact loaf looks whole. Mishnah Berurah ranks wholeness above size. If either outer roll will be chosen for the blessing, detaching that roll removes the misleading join. The reason gives no independent need to detach the other unless it too is to be presented as whole.",
+    "he": "תרומת הדשן מעדיף להפריד את החתיכה כדי שהכיכר השלמה תיראה שלמה. המשנה ברורה מקדים שלמות לגודל. אם בוחרים באחת החיצוניות לברכה, ניתוקה מסיר את מראה החיבור לפרוסה. מן הטעם הזה לא עולה צורך נפרד לנתק גם את האחרת אלא אם רוצים להציג אף אותה כשלמה.",
+    "sources": [
+      {
+        "ref": "Mishnah Berurah 168:10",
+        "he": "משנה ברורה קס״ח:י׳",
+        "quote": "דמעלת שלם עדיף ממעלת גדול",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.168.10"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part II 106:1",
+        "he": "תרומת הדשן, חלק ב' ק״ו:א׳",
+        "quote": "טוב יותר להפריד החתיכה מן השלימה",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_II.106.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 168:3 · Jerusalem 5721, vol. 1 · PDF 236",
+        "he": "או״ח 168:3 · ירושלים תשכ״א, חלק 1 · עמוד 236 בקובץ",
+        "quote": "כדי שתהא נראית שלימה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=236",
+        "sha256": "fe8f67ae05149b874014d0bc4973a571623266a2f46abbfd7699f2102ab31946"
+      }
+    ],
+    "printNote": {
+      "en": "The reason concerns how the intact loaf looks while attached to the cut one.",
+      "he": "הטעם עוסק במראה הכיכר השלמה בעודה מחוברת לפרוסה."
+    },
+    "evidenceSha256": "d4417a8c10709d86b1b39b9a254eab9b93b9939b77bb89393ffd52a8dbfee961"
+  },
+  "oc-170-15": {
+    "cat": "G",
+    "en": "Kaf HaChayim reports that even the larger piece left after a bite may trouble a companion. In a different food case Uziel considers whether the particular diner is disgusted. A bitten apple returned to the shared bowl could raise the same concern even if the person returning it sees no problem. Fruit cut with a knife lacks the relevant contact.",
+    "he": "כף החיים מביא שהחשש כלפי החבר נוגע גם לחתיכה הגדולה שנותרה לאחר הנשיכה. במקרה אחר של אכילה הרב עוזיאל מתחשב במיאוסו של הסועד המסוים. תפוח נגוס המוחזר לקערה משותפת עלול לעורר אותו חשש גם אם הנוגס אינו נרתע מכך. בפרי שנחתך בסכין חסר המגע שבו מדובר.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 170:57:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים ק״ע:נ״ז:א׳",
+        "quote": "דלפני חבירו אסור ליתן אותה חתיכה גדולה",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.170.57.1"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume IX, Yoreh De'ah 11:59",
+        "he": "משפטי עוזיאל, חלק ט, יורה דעה י״א:נ״ט",
+        "quote": "כל דבר המאוס לו לאדם",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_IX%2C_Yoreh_De%27ah.11.59"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 170:15 · Jerusalem 5721, vol. 1 · PDF 245",
+        "he": "או״ח 170:15 · ירושלים תשכ״א, חלק 1 · עמוד 245 בקובץ",
+        "quote": "לפי שאין דעת כל הבריות שוה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=245",
+        "sha256": "fe8f67ae05149b874014d0bc4973a571623266a2f46abbfd7699f2102ab31946"
+      }
+    ],
+    "printNote": {
+      "en": "The passage focuses on different diners’ reactions to a bite returned to the dish.",
+      "he": "הסעיף מדגיש את השוני בין הסועדים בתגובתם להחזרת פת נגוסה לקערה."
+    },
+    "evidenceSha256": "d04ca4375d0059a9221529d5f474a658c3554ab9bd8bef5b5c56cdc195e79331"
+  },
+  "oc-193-6": {
+    "cat": "G",
+    "en": "Biur Halacha emphasizes that the departing diners each already owe zimmun. Chatam Sofer explains why diners who have blessed separately cannot add zimmun retrospectively. Before anyone blesses, one from each group of five can join two others already obligated while leaving four capable of zimmun at each table. This assumes the three can form a group and no original table has yet recited zimmun.",
+    "he": "הביאור הלכה מדגיש שכל אחד מן הפורשים כבר חייב בזימון. החתם סופר מסביר מדוע מי שבירכו כל אחד לעצמו אינם יכולים להוסיף זימון למפרע. לפני שבירכו, אחד מכל חמישייה יכול להצטרף לשני חייבים ולהשאיר ארבעה היכולים לזמן בכל שולחן. ההסקה מניחה שהשלושה יכולים להצטרף ושאף חבורה מקורית עדיין לא זימנה.",
+    "sources": [
+      {
+        "ref": "Biur Halacha 193:6:2",
+        "he": "ביאור הלכה קצ״ג:ו׳:ב׳",
+        "quote": "כאו\"א מחויב מאחר שנפרש מן חבורה",
+        "url": "https://www.sefaria.org/Biur_Halacha.193.6.2"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Orach Chayim 17:4",
+        "he": "שו\"ת חתם סופר, אורח חיים י״ז:ד׳",
+        "quote": "והיינו אין זימון למפרע",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Orach_Chayim.17.4"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 193:6 · Jerusalem 5721, vol. 1 · PDF 273",
+        "he": "או״ח 193:6 · ירושלים תשכ״א, חלק 1 · עמוד 273 בקובץ",
+        "quote": "דהרי השנים הנשארים בכל חבורה אינן יכולים לזמן",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=273",
+        "sha256": "fe8f67ae05149b874014d0bc4973a571623266a2f46abbfd7699f2102ab31946"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss counts the diners left at each table and asks whether they can still form a zimmun.",
+      "he": "ההגהה מונה את הנשארים בכל חבורה ובוחנת אם יוכלו לזמן."
+    },
+    "evidenceSha256": "833febb056a753df326d204b4a115779068c984908208ab48609a855ed9b8876"
+  },
+  "oc-212-2": {
+    "cat": "G",
+    "en": "Rema quotes Kol Bo on bread that no one came to eat and a wafer that keeps honey off the fingers. Kaf HaChayim distinguishes eating the wafer later on its own. A different edible handle should likewise be secondary if it serves only to hold the food and is eaten with it. Saving the handle as a snack changes both purpose and timing.",
+    "he": "הרמ״א בתשובה מביא מן הכלבו פת שלא באו לאכול ורקיק המונע לכלוך הידיים בדבש. כף החיים מבחין באכילת הרקיק אחר כך בפני עצמו. לפי זה גם מאכל אחר המשמש רק לאחיזה ונאכל עם העיקר עשוי להיחשב טפל. שמירתו לאכילה נפרדת משנה הן את המטרה הן את העיתוי.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 212:14:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים רי״ב:י״ד:א׳",
+        "quote": "ואוכלן בפני עצמן צריכין ברכה הראויה להם",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.212.14.1"
+      },
+      {
+        "ref": "Responsa of Rema 1:3",
+        "he": "שאלות ותשובות רמ\"א א׳:ג׳",
+        "quote": "שאין באים שם לאכול לחם",
+        "url": "https://www.sefaria.org/Responsa_of_Rema.1.3"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 212:2 · Jerusalem 5721, vol. 1 · PDF 304",
+        "he": "או״ח 212:2 · ירושלים תשכ״א, חלק 1 · עמוד 304 בקובץ",
+        "quote": "שהדבר ידוע שאין מתכוונים לאכול לחם",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=304",
+        "sha256": "fe8f67ae05149b874014d0bc4973a571623266a2f46abbfd7699f2102ab31946"
+      }
+    ],
+    "printNote": {
+      "en": "The printed reason turns on whether the person intends to eat the bread for its own sake.",
+      "he": "הטעם בדפוס תלוי בשאלה אם כוונת האוכל לאכול את הלחם עצמו."
+    },
+    "evidenceSha256": "3b64d84da3b2f8aa10faa3e68f332ed081cd4a4e1062fe518a2067aac5602386"
+  },
+  "oc-259-2": {
+    "cat": "G",
+    "en": "Magen Avraham allows moving stove stones already set aside for use. The responsum in the Rosh distinguishes leftover bricks commonly used for sitting from stones needing preparation. A clay support molded for the pot has evidence of its function from manufacture, even if discarded afterward. A random shard picked for this one meal lacks that evidence. Neither passage decides whether manufacture alone confers utensil status.",
+    "he": "המגן אברהם מתיר לטלטל אבנים שעל הכירה המיוחדות לשימוש. בתשובות הרא״ש מובחנות לבנים שנותרו מבנייה ורגילים לשבת עליהן מאבנים הצריכות הכנה. בתומך חרס שעוצב לקדירה ייעודו ניכר מיצירתו גם אם ייזרק אחר כך. בשבר מזדמן שנבחר לסעודה אחת אין ראיה כזאת. עדיין לא הוכרע אם עצם העיצוב מקנה לו שם כלי.",
+    "sources": [
+      {
+        "ref": "Magen Avraham 259:7",
+        "he": "מגן אברהם רנ״ט:ז׳",
+        "quote": "שרי לטלטלינהו דמיוחדין לתשמיש",
+        "url": "https://www.sefaria.org/Magen_Avraham.259.7"
+      },
+      {
+        "ref": "Teshuvot HaRosh 22:8:18",
+        "he": "תשובות הרא\"ש כ״ב:ח׳:י״ח",
+        "quote": "ולבני דאשתייר מבנינא דחזו למזגא עלייהו",
+        "url": "https://www.sefaria.org/Teshuvot_HaRosh.22.8.18"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 259:2 · Jerusalem 5721, vol. 2 · PDF 38",
+        "he": "או״ח 259:2 · ירושלים תשכ״א, חלק 2 · עמוד 38 בקובץ",
+        "quote": "אינם חשובים לו ומשליכן",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=38",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The text connects the value of loose materials to whether they were set aside for this use.",
+      "he": "הסעיף קושר את חשיבות החומרים לשאלה אם ייחדו אותם לשימוש הזה."
+    },
+    "evidenceSha256": "b69408e2d7bd302a63a1f44b7f4cffef98b07ffaa57b31db447371ab7faf749f"
+  },
+  "oc-303-12": {
+    "cat": "G",
+    "en": "Rashi links a mismatch to ridicule and removal. Uziel endorses a different explanation, that gold might be removed to show friends. A conspicuous but unattractive substitute could prompt removal from embarrassment without inviting display. An attractive substitute could reverse those expectations. Both inferences assume it can actually be taken out.",
+    "he": "רש״י קושר שינוי במראה ללעג ולהסרה. הרב עוזיאל מצדד בהסבר אחר, שהזהב עשוי להביא להסרה כדי להראותו לחברות. תחליף בולט שאינו נאה עלול להביא להסרה מבושה בלי לעורר רצון להציגו. בתחליף נאה ייתכן ההפך. שני היישומים מניחים שאכן אפשר להסיר את השן.",
+    "sources": [
+      {
+        "ref": "Rashi on Shabbat 65a:8:1",
+        "he": "רש\"י על שבת ס״ה א:ח׳:א׳",
+        "quote": "שמשונה במראה משאר שינים ודילמא מבזו לה",
+        "url": "https://www.sefaria.org/Rashi_on_Shabbat.65a.8.1"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume IX, Yoreh De'ah 28:15",
+        "he": "משפטי עוזיאל, חלק ט, יורה דעה כ״ח:ט״ו",
+        "quote": "משום דילמא משלפא לה להראות לחברותיה",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_IX%2C_Yoreh_De%27ah.28.15"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "direct",
+        "en": "Rashi identifies ridicule as the incentive to remove the tooth.",
+        "he": "רש״י תולה את החשש בלעג שעלול להביא להסרה.",
+        "quote": "ודילמא מבזו לה ושקלה לה בידה"
+      },
+      {
+        "source": 1,
+        "kind": "direct",
+        "en": "Uziel favors the concern about showing an ornament to friends.",
+        "he": "הרב עוזיאל מצדד בחשש שתראה את הנוי לחברות.",
+        "quote": "משום דילמא משלפא לה להראות לחברותיה"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 303:12 · Jerusalem 5721, vol. 2 · PDF 107",
+        "he": "או״ח 303:12 · ירושלים תשכ״א, חלק 2 · עמוד 107 בקובץ",
+        "quote": "דכיון שמשונה במראה משאר שינים",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=107",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The comparison is with the other teeth. The risk of removal depends on what the difference in appearance might provoke.",
+      "he": "ההשוואה היא לשאר השיניים. חשש ההסרה קשור לתגובה שעלול לעורר השוני במראה."
+    },
+    "evidenceSha256": "00713a4b3c65a029a319bbee716fc97cdb552b60b6472d87173071160477d0d1"
+  },
+  "oc-305-19": {
+    "cat": "G",
+    "en": "Uziel requires using a permitted way to prevent suffering when available. Kaf HaChayim records two reasons the cushions might become unavailable, the animal staying on them and water soaking them. A dry pit removes the second problem. If feeding is impossible and cushions are the only means of escape, the first problem and the reason for allowing that rescue can remain. This does not address lifting the animal by hand.",
+    "he": "הרב עוזיאל מחייב למנוע צער בדרך מותרת כשאפשר. כף החיים מביא שני טעמים לביטול הכרים מהיכנם, שמא הבהמה לא תעלה ושהמים מרטיבים אותם. בבור יבש הטעם השני נופל. אם אי אפשר להאכיל והכרים הם דרך המילוט היחידה, החשש הראשון והטעם להתיר את ההצלה עשויים לעמוד בעינם. אין מכאן ראיה להעלאה בידיים.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 305:79:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים ש״ה:ע״ט:א׳",
+        "quote": "דדילמא לא תעלה",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.305.79.1"
+      },
+      {
+        "ref": "Machatzit HaShekel on Orach Chayim 305:11:7",
+        "he": "מחצית השקל על אורח חיים ש״ה:י״א:ז׳",
+        "quote": "להעלותה ולהתיר טלטול מוקצה בידים לא התירו",
+        "url": "https://www.sefaria.org/Machatzit_HaShekel_on_Orach_Chayim.305.11.7"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume III, Orach Chayim 47:9",
+        "he": "משפטי עוזיאל, חלק ג, אורח חיים מהד' תניינא מ״ז:ט׳",
+        "quote": "דכל מקום שאפשר למנוע צערה על ידי מלאכה מותרת",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_III%2C_Orach_Chayim.47.9"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 305:19 · Jerusalem 5721, vol. 2 · PDF 111",
+        "he": "או״ח 305:19 · ירושלים תשכ״א, חלק 2 · עמוד 111 בקובץ",
+        "quote": "משום צער בעלי חיים",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=111",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The passage names animal suffering in a case where the animal cannot be cared for in place.",
+      "he": "הסעיף מזכיר צער בעלי חיים במקרה שבו אי אפשר לפרנס את הבהמה במקומה."
+    },
+    "evidenceSha256": "410a209d2878efb7e0fdcb7d533f9af1583c9afc8ac93f4f7195da961f98a870"
+  },
+  "oc-314-8": {
+    "cat": "G",
+    "en": "Kaf HaChayim allows cutting palm wrappers made solely to ship already ripe dates and figs and then discarded. A responsum collected under Rashi applies the wrapper analogy to a tie securing meat on a spit. The shipping example makes ripening unnecessary on that reading. For another dried fruit the stronger analogy is a disposable binding made only to carry the fruit. A reusable basket differs.",
+    "he": "כף החיים מתיר לחתוך חותלות מכפות תמרים שנועדו רק למשלוח תמרים וגרוגרות בשלים ונזרקות אחר כך. בתשובות רש״י מובאת ראיה מחותלות לחיתוך קשר של בשר בשפוד. לפי דוגמת המשלוח אין צורך בהבשלה בתוך העטיפה. בפרי יבש אחר ההשוואה חזקה בכריכה חד פעמית המיועדת להובלה בלבד. סל לשימוש חוזר שונה.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 314:69:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים שי״ד:ס״ט:א׳",
+        "quote": "עשויין כדי לשלוח בהם ואח\"כ חותכין וזורקין אותם",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.314.69.1"
+      },
+      {
+        "ref": "Teshuvot Rashi 283:1",
+        "he": "תשובות רש\"י רפ״ג:א׳",
+        "quote": "לחתוך קשור כבש או גדי שהוא מקושר בשפוד",
+        "url": "https://www.sefaria.org/Teshuvot_Rashi.283.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 314:8 · Jerusalem 5721, vol. 2 · PDF 142",
+        "he": "או״ח 314:8 · ירושלים תשכ״א, חלק 2 · עמוד 142 בקובץ",
+        "quote": "שכל זה כמו ששובר אגוזים או שקדים",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=142",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The comparison to breaking a shell explains why the wrapping may be opened to reach the food.",
+      "he": "הדימוי לשבירת קליפה מסביר את פתיחת העטיפה כדי להגיע למאכל."
+    },
+    "evidenceSha256": "0d24bccdc0afc3d68659cb0b4fc165491ba1e5a7f1fa05b0f455d7b88b404d39"
+  },
+  "oc-319-3": {
+    "cat": "G",
+    "en": "Terumat HaDeshen treats taking from both kinds together as comparable to selection within one kind. The same argument can cover three if all three remain mixed on both sides and size alone guides the choice. Taz urges caution even within one kind. On his approach the timing of consumption still matters. Taking only large pieces from one kind would also change the premise.",
+    "he": "תרומת הדשן מדמה לקיחה משני המינים יחד לברירה במין אחד. אותו נימוק עשוי לחול בשלושה אם כל השלושה נשארים מעורבים בשתי הקבוצות והגודל לבדו קובע את הבחירה. הט״ז מחמיר אפילו במין אחד ולשיטתו עדיין חשוב מועד האכילה. לקיחת הגדולות ממין אחד בלבד משנה גם את ההנחה.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Orach Chayim 319:2",
+        "he": "טורי זהב על שולחן ערוך אורח חיים שי״ט:ב׳",
+        "quote": "יש להחמיר אפי' במין אחד",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Orach_Chayim.319.2"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part I 57:2",
+        "he": "תרומת הדשן, חלק א' נ״ז:ב׳",
+        "quote": "הואיל ובורר משני המינים הוה כאלו בורר ממין אחד",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_I.57.2"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "direct",
+        "en": "Taz counsels taking only what is wanted now when selecting large pieces.",
+        "he": "הט״ז מצריך זהירות לבחור גדולות רק לצורך אכילה עכשיו.",
+        "quote": "ואפי' גדולות מתוך קטנות רק מה שהוא רוצה לאכול עתה"
+      },
+      {
+        "source": 1,
+        "kind": "direct",
+        "en": "Terumat HaDeshen tentatively treats joint selection like taking from one kind.",
+        "he": "תרומת הדשן מציע לדמות לקיחה משני המינים יחד ללקיחה ממין אחד.",
+        "quote": "הואיל ובורר משני המינים הוה כאלו בורר ממין אחד"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 319:3 · Jerusalem 5721, vol. 2 · PDF 160",
+        "he": "או״ח 319:3 · ירושלים תשכ״א, חלק 2 · עמוד 160 בקובץ",
+        "quote": "הואיל ואינו בורר מין אחד מתוך חבירו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=160",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss explains the selection by whether one kind is separated from another.",
+      "he": "ההגהה מנמקת את הבחירה בשאלה אם בוררים מין אחד מתוך חברו."
+    },
+    "evidenceSha256": "9076e2960ac2c1fcf25d99c0e8dc54aa87a027bb8dd5743f09a61fcebf369828"
+  },
+  "oc-320-17": {
+    "cat": "G",
+    "en": "Mishnah Berurah reports two tests. On Rashi and Rambam’s account, ask if the handle lets the user wipe without compressing the wet pad. On Raavad’s account, ask if liquid comes out as from a vessel. Uziel invokes the sponge when discussing liquid extracted to waste. Discarding the water alone therefore supplies no safe inference. A handle that still forces compression fails the first test.",
+    "he": "המשנה ברורה מביא שני מבחנים. לרש״י ולרמב״ם יש לברר אם הידית מאפשרת קינוח בלי לדחוס את הכרית הרטובה. לראב״ד יש לברר אם המים יוצאים כדרך הרקה מכלי. הרב עוזיאל מביא את הספוג בדיון על פירוק לאיבוד. לכן עצם אובדן המים אינו בסיס מספיק להקלה. ידית המחייבת דחיסה אינה עומדת במבחן הראשון.",
+    "sources": [
+      {
+        "ref": "Mishnah Berurah 320:47",
+        "he": "משנה ברורה ש״כ:מ״ז",
+        "quote": "אפשר לקנח בלי סחיטה",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.320.47"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume III, Orach Chayim 48:17",
+        "he": "משפטי עוזיאל, חלק ג, אורח חיים מהד' תניינא מ״ח:י״ז",
+        "quote": "וספוג אם יש לו בית אחיזה מקנחין בו",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_III%2C_Orach_Chayim.48.17"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 320:17 · Jerusalem 5721, vol. 2 · PDF 166",
+        "he": "או״ח 320:17 · ירושלים תשכ״א, חלק 2 · עמוד 166 בקובץ",
+        "quote": "גזירה שמא יסחוט",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=166",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The sponge example names the concern about squeezing and distinguishes a grip.",
+      "he": "בדוגמת הספוג נזכר חשש סחיטה ונעשית הבחנה לפי קיומו של בית אחיזה."
+    },
+    "evidenceSha256": "e70d04007b0fc2c78dcdfde94df73418c85941097b8961635873f4dd17bfeda8"
+  },
+  "oc-323-6": {
+    "cat": "G",
+    "en": "Meiri lists flasks as well as cups and explains that drinking has no fixed time. Kaf HaChayim requires possible use later that day. B’Mareh HaBazak identifies unnecessary work preparing for weekdays as a concern here. If the jug may still be needed to pour drinks on Shabbat, its serving role fits the reason. Washing it solely for tomorrow lacks that premise.",
+    "he": "המאירי מונה צלוחיות לצד כוסות ומסביר שאין קבע לשתייה. כף החיים מצריך אפשרות שימוש בהמשך היום. במראה הבזק מציינים את טורח ההכנה לחול בהקשר זה. אם עוד ייתכן שיצטרכו את הקנקן למזיגת משקאות בשבת, תפקידו מתאים לטעם גם כשאין שותים ממנו ישירות. בהדחה המיועדת רק למחר חסרה ההנחה הזאת.",
+    "sources": [
+      {
+        "ref": "Meiri on Shabbat 118a:4",
+        "he": "מאירי על שבת קי״ח א:ד׳",
+        "quote": "אבל כוסות וקיתוניות וצלוחיות מדיח והולך כל היום",
+        "url": "https://www.sefaria.org/Meiri_on_Shabbat.118a.4"
+      },
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 323:43:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים שכ״ג:מ״ג:א׳",
+        "quote": "היינו אם אפשר שיצטרך לו",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.323.43.1"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume IV 36:11",
+        "he": "שו\"ת במראה הבזק חלק רביעי ל״ו:י״א",
+        "quote": "הכנה מקודש לחול שאסור משום טורח",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_IV.36.11"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 323:6 · Jerusalem 5721, vol. 2 · PDF 174",
+        "he": "או״ח 323:6 · ירושלים תשכ״א, חלק 2 · עמוד 174 בקובץ",
+        "quote": "שכל היום ראוי לשתיה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=174",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The reason concerns the possibility of drinking throughout the day. The jug tests which utensils that includes.",
+      "he": "הטעם הוא האפשרות לשתות במשך כל היום. שאלת הקנקן בוחנת אילו כלים נכללים בכך."
+    },
+    "evidenceSha256": "dde2947a0e747c7e5d2625ebf869b9bbf664ee392a5768da5a387e3e523f58ac"
+  },
+  "oc-339-2": {
+    "cat": "R",
+    "en": "B’Mareh HaBazak contrasts Rashi’s resemblance to a vessel with Rif’s account of water returning inside. A slope might return every splash yet leave the pool looking like a natural bank. Taz calls a pool with a rim vessel-like. Both explanations still describe a rim. Neither establishes whether the slope itself counts as one.",
+    "he": "במראה הבזק מבחינים בין הדמיון לכלי בפירוש רש״י לבין חזרת המים פנימה בפירוש הרי״ף. שיפוע יכול להחזיר כל נתז ובכל זאת להיראות כגדה טבעית. הט״ז מדמה בריכה שיש לה שפה לכלי. שני ההסברים עוסקים בבריכה עם שפה, ועדיין לא ברור אם השיפוע עצמו נחשב שפה.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Orach Chayim 339:1",
+        "he": "טורי זהב על שולחן ערוך אורח חיים של״ט:א׳",
+        "quote": "ובריכה שיש לה שפה ה\"ל ככלי",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Orach_Chayim.339.1"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume IX 10:5",
+        "he": "שו\"ת במראה הבזק חלק תשיעי י׳:ה׳",
+        "quote": "גם אם המים נעקרים החוצה, מיד הם חוזרים לפנים",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_IX.10.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 339:2 · Jerusalem 5721, vol. 2 · PDF 204",
+        "he": "או״ח 339:2 · ירושלים תשכ״א, חלק 2 · עמוד 204 בקובץ",
+        "quote": "השפה מחזרת אותם למקומם",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=204",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The text names both the rim and the return of displaced water. A slope separates those two features.",
+      "he": "הסעיף מזכיר הן את השפה הן את החזרת המים שנעקרו. המדרון מפריד בין שתי התכונות."
+    },
+    "evidenceSha256": "a95a90703b454d7fa90a4a079007c4f7446e49777de8d99aeb906b0348b60423"
+  },
+  "oc-363-12": {
+    "cat": "G",
+    "en": "Magen Avraham still requires some visible distinction even if a lechi works as a partition. Tashbetz accepts a thick coating projecting beyond the wall but doubts mere color on the wall. If two flush posts look like one continuous projection, that distinction weighs against relying on paint alone. A separate post already has substance, so his wall case does not settle whether color can mark its boundary.",
+    "he": "המגן אברהם מצריך היכר כלשהו אף אם לחי משום מחיצה. התשב״ץ מקבל שכבת צבע עבה הבולטת מן הכותל ומפקפק בצביעה גרידא. אם שני העמודים נראים כבליטה רצופה אחת, הבחנה זו מקשה לסמוך על הצבע לבדו. לעמוד נפרד כבר יש ממשות, ולכן המקרה של צביעת הכותל אינו מכריע אם צבע יכול לסמן את גבולו.",
+    "sources": [
+      {
+        "ref": "Magen Avraham 363:10",
+        "he": "מגן אברהם שס״ג:י׳",
+        "quote": "הכירא קצת בעי'",
+        "url": "https://www.sefaria.org/Magen_Avraham.363.10"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part II 34:1",
+        "he": "ספר התשב\"ץ, חלק שני ל״ד:א׳",
+        "quote": "אלא צביעה בכותל לא משמע דליסגי",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_II.34.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 363:12 · Jerusalem 5721, vol. 2 · PDF 230",
+        "he": "או״ח 363:12 · ירושלים תשכ״א, חלק 2 · עמוד 230 בקובץ",
+        "quote": "כדי שיהא ניכר שהוא לשם לחי",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=230",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The stated aim is recognition of the post as a lechi. The example changes its thickness.",
+      "he": "המטרה המפורשת היא שיהיה ניכר שהעמוד משמש לחי. בדוגמה משנים את עוביו."
+    },
+    "evidenceSha256": "e3f835dbfa397d6d586001c85462b3ef5a711e0e37e605071b5ea0ec509740ed"
+  },
+  "oc-372-13": {
+    "cat": "G",
+    "en": "The Rosh records the test of whether the foot can climb in the middle. Eliyah Rabbah explains that straw at the sides can provide handholds. In a discussion of sukkah roofing Terumat HaDeshen distinguishes climbing a ladder from standing on a platform. If fixed rungs turn the whole four-handbreadth width into one climbable ladder with central footing, the objection to straw falls away. A loose connecting strip would not establish that.",
+    "he": "הרא״ש מביא את המבחן אם כף הרגל עולה באמצע. אליה רבה מסביר שקש בצדדים מאפשר אחיזה בידיים. בדיון על סכך תרומת הדשן מבחין בין שימוש בסולם לעלייה וירידה לבין מדרס. אם שליבות קבועות הופכות את כל רוחב ארבעת הטפחים לסולם אחד שאפשר לטפס במרכזו, החיסרון שבקש מסתלק. רצועה רופפת המחברת בין הסולמות אינה מעידה על כך.",
+    "sources": [
+      {
+        "ref": "Rosh on Eruvin 7:4:1",
+        "he": "פסקי הרא\"ש על עירובין ז׳:ד׳:א׳",
+        "quote": "הרי כף הרגל עולה בו",
+        "url": "https://www.sefaria.org/Rosh_on_Eruvin.7.4.1"
+      },
+      {
+        "ref": "Eliyah Rabbah on Shulchan Arukh, Orach Chayim 372:19",
+        "he": "אליה רבה על שלחן ערוך אורח חיים שע״ב:י״ט",
+        "quote": "וראויין הקשין לאחוז היד בהן",
+        "url": "https://www.sefaria.org/Eliyah_Rabbah_on_Shulchan_Arukh%2C_Orach_Chayim.372.19"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part I 90:2",
+        "he": "תרומת הדשן, חלק א' צ׳:ב׳",
+        "quote": "אלא כדי לעלות ולירד בהן",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_I.90.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 372:13 · Jerusalem 5721, vol. 2 · PDF 246",
+        "he": "או״ח 372:13 · ירושלים תשכ״א, חלק 2 · עמוד 246 בקובץ",
+        "quote": "שמקום מעמד הרגלים הוא באמצע הסולם",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=246",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The middle of the ladder is singled out as the place where the foot rests.",
+      "he": "מרכז הסולם נזכר כמקום שבו מניחים את הרגל."
+    },
+    "evidenceSha256": "3c89ec5735b4e00c49e5c531b65ef6513be9322e350112e8a7ac6186c84b5ffd"
+  },
+  "oc-399-2": {
+    "cat": "G",
+    "en": "Kaf HaChayim explains that the river cannot fit in the remaining rope in the example. Noda BiYehudah discusses the distinct option of spanning an obstacle elsewhere and returning to the survey line. Here assume a straight line and a river wider than twenty but no wider than fifty cubits. After measuring fifty, step back twenty to thirty. A full fifty reaches eighty and the next rope can span the river. A narrower river might already fit.",
+    "he": "כף החיים מסביר שבדוגמה הנהר אינו נבלע בשארית החבל. הנודע ביהודה דן באפשרות אחרת, להבליע מכשול מן הצד ולחזור לקו המדידה. נניח כאן קו ישר ונהר שרוחבו יותר מעשרים אמה ועד חמישים. אחרי מדידת חמישים חוזרים עשרים לנקודת השלושים. חבל מלא של חמישים מגיע לשמונים ובחבל הבא אפשר להבליע את הנהר. נהר צר יותר עשוי להיבלע כבר בשארית החבל.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 399:4:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים שצ״ט:ד׳:א׳",
+        "quote": "שאינו יכול להבלע בתוך חבל זה שאנחנו מודדין ביבשה",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.399.4.1"
+      },
+      {
+        "ref": "Mishnah Berurah 399:4",
+        "he": "משנה ברורה שצ״ט:ד׳",
+        "quote": "אם הנהר מחזיק רק עד חמשים אמה",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.399.4"
+      },
+      {
+        "ref": "Noda BiYehudah II, Orach Chaim 50:5",
+        "he": "נודע ביהודה מהדורא תנינא, אורח חיים נ׳:ה׳",
+        "quote": "הולך למקום שיכול להבליעו ומבליעו",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_II%2C_Orach_Chaim.50.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 399:2 · Jerusalem 5721, vol. 2 · PDF 262",
+        "he": "או״ח 399:2 · ירושלים תשכ״א, חלק 2 · עמוד 262 בקובץ",
+        "quote": "כדי שיהא החבל של נ׳ אמה שלם עד הנהר",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=262",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The full rope is to reach the riverbank. The change in distance tests that same measurement.",
+      "he": "החבל השלם צריך להגיע עד לנהר. שינוי המרחק בוחן את אותו אופן מדידה."
+    },
+    "evidenceSha256": "95ef0e62cae7f1d3a83411768a0b9b747e25b6445fbf7e1926c9d18650c84544"
+  },
+  "oc-409-3": {
+    "cat": "G",
+    "en": "Taz makes ease of snapping the reason for exceptional caution at twilight. Maharsham discusses the analogy to another twilight restriction and its dependence on the Talmudic explanation adopted. Applying the soft-reed reading to a similar rooted stalk requires a serious risk of breaking it while retrieving the eruv. Mishnah Berurah excludes growth as tender as a vegetable from this concern. Softness by itself is insufficient.",
+    "he": "הט״ז תולה את החומרה בבין השמשות בקלות הקטימה. המהרש״ם דן בהשוואה לגזרה אחרת בבין השמשות ובתלותה בפירוש הסוגיה. לפי הקריאה העוסקת בקנה רך יש מקום להשוות גבעול מחובר אחר אם נטילת העירוב עלולה בסבירות גבוהה לקטום אותו. המשנה ברורה מוציא מן החשש את הרך כירק. הרכות לבדה אינה מספיקה.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Orach Chayim 409:3",
+        "he": "טורי זהב על שולחן ערוך אורח חיים ת״ט:ג׳",
+        "quote": "מ\"מ חשו כאן כיון שנוח לקטום",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Orach_Chayim.409.3"
+      },
+      {
+        "ref": "Mishnah Berurah 409:12",
+        "he": "משנה ברורה ת״ט:י״ב",
+        "quote": "קרוב שיבוא לידי קטימה בשעה שיבוא ליטול עירובו",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.409.12"
+      },
+      {
+        "ref": "Teshuvot Maharsham Volume III 97:5",
+        "he": "שו\"ת מהרש\"ם חלק ג צ״ז:ה׳",
+        "quote": "דמי לקנה רך וגם רבי מודה דגזרו ביה\"ש",
+        "url": "https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.97.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 409:3 · Jerusalem 5721, vol. 2 · PDF 267",
+        "he": "או״ח 409:3 · ירושלים תשכ״א, חלק 2 · עמוד 267 בקובץ",
+        "quote": "מפני שמאחר שהם רכים ונוחים לקטום",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=267",
+        "sha256": "5df36d889341e6bf21c6259aa9a063d4713dc3bcdccaa25de04738a45a20ff34"
+      }
+    ],
+    "printNote": {
+      "en": "The printed explanation links softness with how easily the growing stalk can be snapped.",
+      "he": "הטעם בדפוס קושר בין רכות הקנה לבין הקלות שבה אפשר לקטום אותו."
+    },
+    "evidenceSha256": "bbc7ec23fc045d9d2caab25d6336ca34b179fe0b5ca2c1369cf6c366551fab7f"
+  },
+  "oc-438-1": {
+    "cat": "G",
+    "en": "Chok Yaakov quotes Tosafot on evidence connecting the crumbs to this loaf. Radbaz requires enough time for the child to eat and scatter crumbs, even when the search follows closely. If the creature habitually scatters crumbs, enough time has elapsed and the amount matches, the same evidentiary argument becomes plausible. Finding old crumbs immediately would not supply that connection.",
+    "he": "חק יעקב מביא מתוספות את הצורך ברגליים לדבר שהפירורים מכיכר זו. הרדב״ז מצריך שהות לתינוק לאכול ולפרר גם כשנכנסו אחריו בסמוך. כשדרך בעל החיים לפרר, עבר זמן מספיק וכמות הפירורים תואמת, יש מקום להחיל אותו שיקול ראייתי. אם נמצאו מיד פירורים ישנים אין ראיה כזאת.",
+    "sources": [
+      {
+        "ref": "Chok Yaakov on Shulchan Arukh, Orach Chayim 438:6",
+        "he": "חק יעקב על שולחן ערוך אורח חיים תל״ח:ו׳",
+        "quote": "יש רגלים לדבר שפירורין מן הככר",
+        "url": "https://www.sefaria.org/Chok_Yaakov_on_Shulchan_Arukh%2C_Orach_Chayim.438.6"
+      },
+      {
+        "ref": "Teshuvot HaRadbaz Volume 5 1511:2",
+        "he": "תשובות הרדב\"ז חלק ה א׳תקי״א:ב׳",
+        "quote": "שאם לא היה לו שהות לאכול ולפרר צריך בדיקה",
+        "url": "https://www.sefaria.org/Teshuvot_HaRadbaz_Volume_5.1511.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 438:1 · Jerusalem 5721, vol. 3 · PDF 28",
+        "he": "או״ח 438:1 · ירושלים תשכ״א, חלק 3 · עמוד 28 בקובץ",
+        "quote": "שדרך התינוק לפרר",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=28",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The contrast turns on a child’s usual habit of leaving crumbs.",
+      "he": "ההבחנה תלויה בדרכו של התינוק לפרר."
+    },
+    "evidenceSha256": "c0cd40b94ae247325ebe36f86e14426cb26b7c9cdabea2214df06bdb59439fd3"
+  },
+  "oc-439-3": {
+    "cat": "G",
+    "en": "Shoel uMeshiv emphasizes a deliberate count that the owner would remember. Chok Yaakov favors the view distinguishing tied loaves. Holding the binding fixed, a known eight becoming seven creates the same one-loaf discrepancy as ten becoming nine. Extending the first view’s concern to all eight depends on treating that discrepancy as evidence of possible replacement. A remembered count alone does not prove replacement.",
+    "he": "השואל ומשיב מדגיש מניין מכוון שבעל הבית היה זוכר. חק יעקב מצדד בדעה המבחינה בכיכרות קשורות. כשהקשירה נשארת זהה, שמונה שנמנו ונמצאו שבע יוצרות אותו פער של כיכר אחת כמו עשר שנמצאו תשע. הרחבת חשש הדעה הראשונה לכל השמונה תלויה בהבנת הפער כסימן להחלפה אפשרית. זיכרון המניין כשלעצמו אינו מוכיח שהכיכרות הוחלפו.",
+    "sources": [
+      {
+        "ref": "Chok Yaakov on Shulchan Arukh, Orach Chayim 439:10",
+        "he": "חק יעקב על שולחן ערוך אורח חיים תל״ט:י׳",
+        "quote": "מבואר שדעה זו עיקר להלכה",
+        "url": "https://www.sefaria.org/Chok_Yaakov_on_Shulchan_Arukh%2C_Orach_Chayim.439.10"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura V 70:25",
+        "he": "שואל ומשיב מהדורא חמישאה ע׳:כ״ה",
+        "quote": "דהא ידע היטב כמה הניח והיה זוכר",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_V.70.25"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 439:3 · Jerusalem 5721, vol. 3 · PDF 29",
+        "he": "או״ח 439:3 · ירושלים תשכ״א, חלק 3 · עמוד 29 בקובץ",
+        "quote": "שאנו אומרים מה שהניח נטל ואלו אחרים הם",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=29",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The first reading treats the original loaves and the ones now present as potentially different sets.",
+      "he": "לפי הקריאה הראשונה ייתכן שהכיכרות המונחות כעת שונות מאלו שהונחו בתחילה."
+    },
+    "evidenceSha256": "3939499836bf9a3ed66494369fcb7e96a0e81f5191565060b14bea94702b99a5"
+  },
+  "oc-442-8": {
+    "cat": "G",
+    "en": "Kaf HaChayim describes sweeping the dough into an olive’s bulk in one place. Three thirds lying in the same sweep path can reach that total just as two halves do. Radbaz also considers the independent risk of eating loose pieces even after nullification. If the thirds are stuck in separate cracks, the sweeping analogy weakens and their accessibility must be assessed separately.",
+    "he": "כף החיים מתאר כיבוד הבית המביא את הבצק לכזית במקום אחד. שלושה שלישים הנמצאים במסלול טאטוא אחד עשויים להגיע לאותו שיעור כשני חצאים. הרדב״ז דן גם בחשש נפרד שיאכל חתיכות שאינן דבוקות אפילו אחרי ביטול. אם השלישים דבוקים בסדקים נפרדים, ההשוואה לטאטוא נחלשת ויש לבחון בנפרד את נגישותם.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 442:86:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים תמ״ב:פ״ו:א׳",
+        "quote": "כשמכבד את הבית והוי כזית במקום אחד",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.442.86.1"
+      },
+      {
+        "ref": "Teshuvot HaRadbaz Volume 1 135:2",
+        "he": "תשובות הרדב\"ז חלק א קל״ה:ב׳",
+        "quote": "אבל בזמן שאינם דבוקים דאיכא למיחש שמא יבוא לאוכלו",
+        "url": "https://www.sefaria.org/Teshuvot_HaRadbaz_Volume_1.135.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 442:8 · Jerusalem 5721, vol. 3 · PDF 37",
+        "he": "או״ח 442:8 · ירושלים תשכ״א, חלק 3 · עמוד 37 בקובץ",
+        "quote": "מפני שפעמים מקבץ אותם",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=37",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The possibility of gathering the pieces together supplies the link between the two halves.",
+      "he": "האפשרות לקבץ את הפירורים מחברת בין שני החצאים שבדוגמה."
+    },
+    "evidenceSha256": "61f74eb11c17b60994548435dd638d91355c715f6b5baba9863e2d6287e44ad0"
+  },
+  "oc-451-14": {
+    "cat": "G",
+    "en": "The Gra draws on the treatment of condensation in the laws of impurity. B’Mareh HaBazak reports R. Rosen’s example of vapor rising to a lid and carrying a drop back into the broth. A copper lid with the same hot return flow presents the same transfer concern. Equal visible moisture alone would not show that it drips back. The analogy concerns transfer and does not by itself determine the kashering procedure.",
+    "he": "הגר״א לומד מדין זיעה בהלכות טומאה. במראה הבזק מביאים את הדוגמה של הרב רוזן לזיעה העולה לכיסוי ומורידה טיפה בחזרה אל הרוטב. במכסה נחושת שבו מתרחשת אותה חזרה של נוזל חם עולה חשש העברה דומה. כמות לחות נראית שווה אינה מוכיחה שהנוזל מטפטף חזרה. ההשוואה נוגעת להעברה ואינה קובעת לבדה כיצד להכשיר.",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Orach Chayim 451:14:1",
+        "he": "ביאור הגר\"א על שולחן ערוך אורח חיים תנ״א:י״ד:א׳",
+        "quote": "וילפינן איסור מטומאה",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Orach_Chayim.451.14.1"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume VIII 31:9",
+        "he": "שו\"ת במראה הבזק חלק שמיני ל״א:ט׳",
+        "quote": "הזיעה עולה ויורדת ומגיעה אל הכיסוי",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_VIII.31.9"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 451:14 · Jerusalem 5721, vol. 3 · PDF 71",
+        "he": "או״ח 451:14 · ירושלים תשכ״א, חלק 3 · עמוד 71 בקובץ",
+        "quote": "כיון שמזיע בכל שעה מחום הקדרה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=71",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "Repeated condensation from the pot’s heat is the reason given for the lid.",
+      "he": "הטעם שניתן לכיסוי הוא הזיעה החוזרת מחום הקדרה."
+    },
+    "evidenceSha256": "d15167ae703ff9782405d58a38f50c15cbe69e4fa395d4f853b524e77e495e88"
+  },
+  "oc-498-16": {
+    "cat": "G",
+    "en": "The Gra requires a large quantity specifically when earth was brought for the garden. Mishnah Berurah describes a heap still intact. In a Shabbat case about sand, B’Mareh HaBazak looks for an act expressing intended use. If the baskets form one substantial stock freely drawn on for other needs, the heap rationale fits. Storing small garden allotments side by side proves little. No source sets a number.",
+    "he": "הגר״א מצריך כמות גדולה דווקא כשהעפר הובא לגינה. המשנה ברורה מתאר עפר שעדיין צבור יחד. בתשובת במראה הבזק על חול בשבת מחפשים מעשה המעיד על כוונת השימוש. אם הסלים יוצרים מלאי גדול אחד שנוהגים ליטול ממנו גם לצרכים אחרים, מסתבר ששייך טעם הצבירה. סמיכות של מנות קטנות לגינה לבדה אינה מוכיחה זאת. אין כאן מניין סלים.",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Orach Chayim 498:16:1",
+        "he": "ביאור הגר\"א על שולחן ערוך אורח חיים תצ״ח:ט״ז:א׳",
+        "quote": "דלצורך גינתו צריך הרבה",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Orach_Chayim.498.16.1"
+      },
+      {
+        "ref": "Mishnah Berurah 498:82",
+        "he": "משנה ברורה תצ״ח:פ״ב",
+        "quote": "כמו שהכניסם בצבור אחד",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.498.82"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume VIII 28:18",
+        "he": "שו\"ת במראה הבזק חלק שמיני כ״ח:י״ח",
+        "quote": "לעשות מעשה שמעיד על כוונה זו",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_VIII.28.18"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 498:16 · Jerusalem 5721, vol. 3 · PDF 148",
+        "he": "או״ח 498:16 · ירושלים תשכ״א, חלק 3 · עמוד 148 בקובץ",
+        "quote": "שכל זמן שהוא צבור דעתו עליו לכל מה שיצטרך",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=148",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The phrase about the heap describes continuing intent to use the earth.",
+      "he": "הלשון בעניין הצבור מתארת את המשך דעתו להשתמש בעפר."
+    },
+    "evidenceSha256": "3aba7cfc22073e0bfef326af47c1596d3ef34a19d0586e190b600f9af92d198d"
+  },
+  "oc-510-8": {
+    "cat": "G",
+    "en": "Mishnah Berurah suggests the basket numbers describe ordinary practice. Machatzit HaShekel reads the rule as favoring a lighter load even with more trips. Uziel distinguishes a household delivery that looks commercial from actual business. If carrying three by hand still looks like one ordinary household trip, the appearance argument weakens. If three make a conspicuously heavy load, the lighter-load concern remains.",
+    "he": "המשנה ברורה מציע שמספר הכדים בסל מתאר את הרגיל. מחצית השקל לומד שמעדיפים להקל במשא אף בריבוי הליכות. הרב עוזיאל מבחין בין הבאה לבית הנראית כמסחר לבין מסחר ממש. אם נשיאת שלושה ביד עדיין נראית כהבאה רגילה לבית, החשש מצד המראה נחלש. אם זהו משא כבד באופן בולט, נותר הטעם של מיעוט במשא.",
+    "sources": [
+      {
+        "ref": "Mishnah Berurah 510:28",
+        "he": "משנה ברורה תק״י:כ״ח",
+        "quote": "אלא נקט דבר ההוה",
+        "url": "https://www.sefaria.org/Mishnah_Berurah.510.28"
+      },
+      {
+        "ref": "Machatzit HaShekel on Orach Chayim 510:15:1",
+        "he": "מחצית השקל על אורח חיים תק״י:ט״ו:א׳",
+        "quote": "משמע דלמעט במשא עדיף",
+        "url": "https://www.sefaria.org/Machatzit_HaShekel_on_Orach_Chayim.510.15.1"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume III, Orach Chayim 39:20",
+        "he": "משפטי עוזיאל, חלק ג, אורח חיים מהד' תניינא ל״ט:כ׳",
+        "quote": "שמביא כדי יין ממקום למקום לצורך ביתו",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_III%2C_Orach_Chayim.39.20"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 510:8 · Jerusalem 5721, vol. 3 · PDF 172",
+        "he": "או״ח 510:8 · ירושלים תשכ״א, חלק 3 · עמוד 172 בקובץ",
+        "quote": "דמוכח שלצורך י״ט הביאם",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=172",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "How the jars are carried can signal their intended use on the festival.",
+      "he": "אופן נשיאת הכדים עשוי להראות שהם מיועדים לשימוש ביום טוב."
+    },
+    "evidenceSha256": "d61d48ea368dec47dac1c4f77cb996e60160357323ef1fb5c803903d09cf58e3"
+  },
+  "oc-539-3": {
+    "cat": "G",
+    "en": "Biur Halacha says the exception for actual loss reaches all debts. Rav Pealim separately explains why converting the sale price into a debt before the festival matters. Under the first opinion, a resident about to depart resembles the visitor if waiting risks losing payment and there is no reliable way to collect later. A long but secure delay alone does not show that risk.",
+    "he": "הביאור הלכה כותב שבדבר האבד מותרים כל החובות. רב פעלים מסביר בנפרד את חשיבות זקיפת דמי המקח במלווה לפני המועד. לדעה הראשונה, תושב העומד לצאת דומה לאורח אם ההמתנה מסכנת את התשלום ואין דרך בטוחה לגבות אחר כך. עיכוב ממושך כשהתשלום מובטח אינו מוכיח סכנה כזאת.",
+    "sources": [
+      {
+        "ref": "Biur Halacha 539:3:1",
+        "he": "ביאור הלכה תקל״ט:ג׳:א׳",
+        "quote": "דבדבר האבד הלא מותרין כל החובות",
+        "url": "https://www.sefaria.org/Biur_Halacha.539.3.1"
+      },
+      {
+        "ref": "Responsa Rav Pealim, Volume IV, Orach Chayim 26:4",
+        "he": "שו\"ת רב פעלים, חלק ד, אורח חיים כ״ו:ד׳",
+        "quote": "מעות הפרקמטיא בחוב קודם המועד דהו\"ל כהלואה",
+        "url": "https://www.sefaria.org/Responsa_Rav_Pealim%2C_Volume_IV%2C_Orach_Chayim.26.4"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 539:3 · Jerusalem 5721, vol. 3 · PDF 208",
+        "he": "או״ח 539:3 · ירושלים תשכ״א, חלק 3 · עמוד 208 בקובץ",
+        "quote": "ונזדמן לו בחול המועד דהוי דבר האבד",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=208",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The first opinion characterizes the missed transaction as a potential loss.",
+      "he": "הדעה הראשונה מגדירה את החמצת העסקה כדבר האבד."
+    },
+    "evidenceSha256": "3af849940265008ba89a0b2e9dc18b184b492b58e5fc65b7b5f5c1c506346970"
+  },
+  "oc-587-2": {
+    "cat": "G",
+    "en": "B’Mareh HaBazak reads the pit passage as allowing that a listener at the rim hears the shofar itself. Magen Avraham accepts hearing inside when the shofar is outside. If direct sound is independently established from start to finish, reversing the walk changes neither segment. The inference fails if the listener first heard an echo. The authorities do not give that assurance merely because the listener entered.",
+    "he": "במראה הבזק למדים מסוגיית הבור שגם העומד בשפתו עשוי לשמוע קול שופר ממש. המגן אברהם מכשיר שמיעה בפנים כשהשופר בחוץ. אם ברור שנשמע קול שופר ישיר מתחילה ועד סוף, היפוך כיוון ההליכה אינו משנה את טיב השמיעה בשני השלבים. אם בתחילה נשמע הד, ההסקה נופלת. הכניסה לבור כשלעצמה אינה מוכיחה מה נשמע קודם לכן.",
+    "sources": [
+      {
+        "ref": "Magen Avraham 587:4",
+        "he": "מגן אברהם תקפ״ז:ד׳",
+        "quote": "דכשאדם בבור והשופר בחוץ שומע קול שופר",
+        "url": "https://www.sefaria.org/Magen_Avraham.587.4"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume X 28:5",
+        "he": "שו\"ת במראה הבזק חלק עשירי כ״ח:ה׳",
+        "quote": "אין זה בהכרח שישמעו קול הברה",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_X.28.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 587:2 · Jerusalem 5721, vol. 3 · PDF 265",
+        "he": "או״ח 587:2 · ירושלים תשכ״א, חלק 3 · עמוד 265 בקובץ",
+        "quote": "בין בפנים בין בחוץ היה קול שופר",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=265",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The printed reason follows what the listener actually heard inside and outside the pit.",
+      "he": "הטעם בדפוס עוקב אחר הקול ששמע המאזין בפועל בתוך הבור ומחוצה לו."
+    },
+    "evidenceSha256": "021b1302c54b0c70017a5d99b01b7fb454fd91897fbd8edcc5e9266fb26eed98"
+  },
+  "oc-607-2": {
+    "cat": "G",
+    "en": "Machatzit HaShekel describes the public confession as both general and arranged in the prayer. Benei Banim distinguishes Yom Kippur’s formula from the personal detail he requires in repentance. A different fixed list that everyone recites regardless of conduct would likewise disclose no individual admission. Reciting a list prepared around identifiable incidents together need not protect privacy. This says nothing about permission to change the liturgy.",
+    "he": "מחצית השקל מתאר וידוי כללי המסודר בתפילה. בני בנים מבחין בין נוסח יום הכיפורים לבין הפירוט שהוא מצריך בתשובה האישית. גם רשימה קבועה אחרת שהכול אומרים בלי קשר למעשיהם אינה מגלה הודאה אישית. לעומת זאת, אמירה משותפת של רשימה שחוברה סביב מעשים מזוהים עלולה לגלותם. אין מכאן היתר לשנות את התפילה.",
+    "sources": [
+      {
+        "ref": "Machatzit HaShekel on Orach Chayim 607:3:1",
+        "he": "מחצית השקל על אורח חיים תר״ז:ג׳:א׳",
+        "quote": "אלא דוקא הוידוי שהכל אומרים בשוה",
+        "url": "https://www.sefaria.org/Machatzit_HaShekel_on_Orach_Chayim.607.3.1"
+      },
+      {
+        "ref": "Responsa Benei Banim, Volume II 25:4",
+        "he": "שו\"ת בני בנים, חלק שני כ״ה:ד׳",
+        "quote": "ומה שאומרים על חטא שחטאנו וכו' אינו נקרא לפרט את החטא",
+        "url": "https://www.sefaria.org/Responsa_Benei_Banim%2C_Volume_II.25.4"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 607:2 · Jerusalem 5721, vol. 3 · PDF 283",
+        "he": "או״ח 607:2 · ירושלים תשכ״א, חלק 3 · עמוד 283 בקובץ",
+        "quote": "הואיל והכל אומרים בשוה אינו אלא כנוסח תפלה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=283",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss links the character of the confession to everyone saying the same words.",
+      "he": "ההגהה קושרת את אופי הווידוי לאמירה השווה בפי כולם."
+    },
+    "evidenceSha256": "ed2a39c1be07c8aa7d2219c2d72152ff3cb5a462275835a938b6d6ff5a9f5c92"
+  },
+  "oc-634-4": {
+    "cat": "G",
+    "en": "Machatzit HaShekel explains why enough usable table space inside weakens the pull to follow the table. Uziel discusses the space for a table in the minimum sukkah. A trolley from which the diner repeatedly eats outside could function as that table. If someone serves from it onto the diner’s table inside and the diner never reaches outside, that analogy is much weaker.",
+    "he": "מחצית השקל מסביר מדוע די במקום שימושי על השולחן בפנים כדי שלא יימשך אחריו. הרב עוזיאל דן במקום לשולחן בשיעור הסוכה. עגלה בחוץ שהסועד נוטל ממנה שוב ושוב בשעת אכילתו עשויה לשמש כשולחנו. אם מגישים ממנה לשולחן שבפנים והסועד אינו מושיט יד החוצה, הדמיון נחלש מאוד.",
+    "sources": [
+      {
+        "ref": "Machatzit HaShekel on Orach Chayim 634:2:1",
+        "he": "מחצית השקל על אורח חיים תרל״ד:ב׳:א׳",
+        "quote": "כיון דדי לו באותו מקצת שלחן שהוא בסוכה",
+        "url": "https://www.sefaria.org/Machatzit_HaShekel_on_Orach_Chayim.634.2.1"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume VIII, Orach Chayim 57:19",
+        "he": "משפטי עוזיאל, חלק ח, אורח חיים מהד' תליתאה נ״ז:י״ט",
+        "quote": "שיעור סוכה היינו כדי שיכנס ראשו ורובו ושלחנו",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_VIII%2C_Orach_Chayim.57.19"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 634:4 · Jerusalem 5721, vol. 3 · PDF 308",
+        "he": "או״ח 634:4 · ירושלים תשכ״א, חלק 3 · עמוד 308 בקובץ",
+        "quote": "גזירה שמא ימשך אחר שלחנו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=308",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The text describes a diner being drawn after the table outside the sukkah.",
+      "he": "הסעיף מתאר את החשש שהסועד יימשך אחר שולחנו שמחוץ לסוכה."
+    },
+    "evidenceSha256": "3a5039582b6691a5c73456804977965d6971a029e51d5433caa2abc4102809f6"
+  },
+  "oc-671-2": {
+    "cat": "G",
+    "en": "Maharshal describes increasing the count each night for each participant. The Gra reports the reasoning that indoor viewers know the household and that distinct places make the groups recognizable. A divider visible from the viewing position could mark separate places if each group can be counted without knowing the layout. A hidden seam gives no such cue. Neither specifies a divider height.",
+    "he": "המהרש״ל מתאר הוספת נר בכל לילה לכל אחד. הגר״א מביא את הטעם שבפנים יודעים כמה בני הבית ושמקום נפרד יוצר היכר. מחיצה הנראית ממקום הצופה עשויה לייחד מקום לכל קבוצה אם אפשר למנותה בלי להכיר מראש את הסידור. חיבור נסתר אינו נותן היכר כזה. אין כאן שיעור לגובה המחיצה.",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Orach Chayim 671:2:3",
+        "he": "ביאור הגר\"א על שולחן ערוך אורח חיים תער״א:ב׳:ג׳",
+        "quote": "ויכולין להדליק כ\"א במקום מיוחד ואיכא היכרא",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Orach_Chayim.671.2.3"
+      },
+      {
+        "ref": "Teshuvot Maharshal 85:5",
+        "he": "תשובות מהרש\"ל פ״ה:ה׳",
+        "quote": "מוסיפין נר בכל לילה וגם נר לכל אחד",
+        "url": "https://www.sefaria.org/Teshuvot_Maharshal.85.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 671:2 · Jerusalem 5721, vol. 3 · PDF 352",
+        "he": "או״ח 671:2 · ירושלים תשכ״א, חלק 3 · עמוד 352 בקובץ",
+        "quote": "כדי שיהיה היכר כמה נרות מדליקין",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=352",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The purpose of separate places is to make the number of lights distinguishable.",
+      "he": "מטרת המקומות הנפרדים היא שיהיה אפשר להבחין במספר הנרות."
+    },
+    "evidenceSha256": "3e5b9ab4d9df139acf8713fc56aed8d11cab3b688a07bc0455bdb35fb9313518"
+  },
+  "oc-671-8": {
+    "cat": "G",
+    "en": "Magen Avraham explains that a neighbor passing the unlit entrance on the same side can see the light. The question put to Rivash invokes suspicion at entrances facing two ways even after synagogue lighting. For one dwelling, two lights could therefore cover three doors if a passerby at either same-side door sees the common light and the other side has its own. A recess blocking that view defeats the inference.",
+    "he": "המגן אברהם מסביר שהעובר בפתח שלא הדליקו בו באותה רוח רואה את הנר. השואל בריב״ש מזכיר חשד בשני פתחים משתי רוחות גם בדיונו בהדלקה בבית הכנסת. בבית אחד מסתבר אפוא שדי בשתי הדלקות לשלושה פתחים אם משני הפתחים שבאותה רוח רואים את הנר המשותף וברוח השנייה יש נר משלה. שקע המסתיר את הנר מערער את ההסקה.",
+    "sources": [
+      {
+        "ref": "Magen Avraham 671:12",
+        "he": "מגן אברהם תער״א:י״ב",
+        "quote": "אבל כשהם מרוח א' חזי ליה",
+        "url": "https://www.sefaria.org/Magen_Avraham.671.12"
+      },
+      {
+        "ref": "Teshuvot HaRivash 111:1",
+        "he": "תשובות הריב\"ש קי״א:א׳",
+        "quote": "משום חשד שמא לא הדליק",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.111.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 671:8 · Jerusalem 5721, vol. 3 · PDF 353",
+        "he": "או״ח 671:8 · ירושלים תשכ״א, חלק 3 · עמוד 353 בקובץ",
+        "quote": "צריך להדליק בשתיהן מפני החשד",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=353",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The printed concern is suspicion at the other entrance. Visibility from a third entrance is the new fact.",
+      "he": "החשש בדפוס הוא חשד בפתח האחר. הראות מפתח שלישי היא הפרט החדש."
+    },
+    "evidenceSha256": "11d435fc0bd874e307851e12f52ce8b88eb9304dda276371322660a511d00b02"
+  },
+  "oc-690-18": {
+    "cat": "G",
+    "en": "Magen Avraham sees no obligation here to trouble the latecomer to assemble ten. Benei Banim limits the proof from the gloss to the proper reading date. On that date the town’s publicity is the same for both absentees. Under the gloss each could invoke it independently. This does not decide whether the two should prefer a joint reading or answer the dissent about seeking ten.",
+    "he": "המגן אברהם מסביר שאין מטריחים את המאחר לאסוף עשרה. בני בנים מגביל את הראיה מן הרמ״א לקריאה בזמנה. בזמנה פרסום הנס בעיר שווה לשני הנעדרים. לפי ההגהה מסתבר שכל אחד יכול להסתמך עליו בפני עצמו. אין בכך הכרעה אם עדיפה קריאה משותפת לשניים או תשובה לחולקים בעניין חיזור אחר עשרה.",
+    "sources": [
+      {
+        "ref": "Magen Avraham 690:25",
+        "he": "מגן אברהם תר״צ:כ״ה",
+        "quote": "לא מטרחי' ליה למכנף עשרה",
+        "url": "https://www.sefaria.org/Magen_Avraham.690.25"
+      },
+      {
+        "ref": "Responsa Benei Banim, Volume III 7:11",
+        "he": "שו\"ת בני בנים, חלק שלישי ז׳:י״א",
+        "quote": "ובדוקא הביא הרמ\"א דבריו על הקורא בזמנה",
+        "url": "https://www.sefaria.org/Responsa_Benei_Banim%2C_Volume_III.7.11"
+      }
+    ],
+    "scans": [
+      {
+        "en": "OC 690:18 · Jerusalem 5721, vol. 3 · PDF 375",
+        "he": "או״ח 690:18 · ירושלים תשכ״א, חלק 3 · עמוד 375 בקובץ",
+        "quote": "הואיל וקורין אותה באותה העיר בעשרה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%90%D7%95%D7%A8%D7%97_%D7%97%D7%99%D7%99%D7%9D_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=375",
+        "sha256": "4a15204769a6f7d89df12c8a7f1566d24dff86e37836a1845f5c47a75d6153cc"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss points to a reading by ten in the same town even when the individual missed it.",
+      "he": "ההגהה מצביעה על הקריאה בעשרה באותה העיר אף שהיחיד החמיץ אותה."
+    },
+    "evidenceSha256": "6fcc1a307e92511fe637dcce2f47b9f39aafd419d126c38175808cbc8cc9cc80"
+  },
+  "yd-58-8": {
+    "cat": "G",
+    "en": "Yam Shel Shlomo records the distinction between one trapped wing and two. Discussing impact on water, Radbaz argues that a forced impact suggests the wings failed to protect the bird, whatever the cause. If the injury prevented even a partial check on the fall, the reason for relying on the second wing disappears. An inability to sustain flight alone would not establish that. This inference concerns the need for examination.",
+    "he": "ים של שלמה מביא את ההבחנה בין כנף אחת שנדבקה לשתיים. בדיון על חבטה במים הרדב״ז מסביר שחבטה בעל כורחו מלמדת שהכנפיים לא הגנו על העוף, תהא הסיבה אשר תהא. אם הפגיעה מנעה אפילו בלימה חלקית, נשמט הטעם לסמוך על הכנף השנייה. חוסר יכולת להתמיד בתעופה לבדו אינו מוכיח זאת. ההסקה נוגעת לצורך בבדיקה.",
+    "sources": [
+      {
+        "ref": "Yam shel Shelomoh on Chullin 3:67:2",
+        "he": "ים של שלמה על חולין ג׳:ס״ז:ב׳",
+        "quote": "והלכתא בחד גפא שרי בב' גפא אסור",
+        "url": "https://www.sefaria.org/Yam_shel_Shelomoh_on_Chullin.3.67.2"
+      },
+      {
+        "ref": "Teshuvot HaRadbaz Volume 5 1403:2",
+        "he": "תשובות הרדב\"ז חלק ה א׳ת״ג:ב׳",
+        "quote": "שהכנפים לא הגינו עליו לאיזה סיבה שתהיה",
+        "url": "https://www.sefaria.org/Teshuvot_HaRadbaz_Volume_5.1403.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 58:8 · Jerusalem 5718, vol. 1 · PDF 225",
+        "he": "יו״ד 58:8 · ירושלים תשי״ח, חלק 1 · עמוד 225 בקובץ",
+        "quote": "שהוא פורח מעט בכנף השני",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A8%D7%90%D7%A9%D7%95%D7%9F.pdf#page=225",
+        "sha256": "1b0464d23ef2eba6c93c76c49ad09baff923302f758608b3c366a0c3fe4f2fae"
+      }
+    ],
+    "printNote": {
+      "en": "The reason says the bird flies a little with its other wing. The degree of help it provides matters to the analogy.",
+      "he": "הלשון היא שהעוף פורח מעט בכנף השנייה. לעניין ההשוואה יש לברר כמה היא מסייעת."
+    },
+    "evidenceSha256": "4df94ecfb6e484e82bf1ed5a6ee9ff34d96d80c4485e82e8bb2317537a728710"
+  },
+  "yd-83-4": {
+    "cat": "G",
+    "en": "Taz cites Rashi’s test of pieces that match and join. Be’er Yitzchak invokes this case as evidence that matching can suffice for identifying permitted food. If the three pieces fit uniquely and agree in appearance, the fourth piece supplies no reason on its own to undo their identification. The inference reaches only those three. If the fourth competes for one of the joins, even that identification needs review.",
+    "he": "הט״ז מביא מרש״י מבחן של חתיכות שוות המתחברות יחד. באר יצחק מסתייע במקרה זה כדי ללמד על כוח ההתאמה בזיהוי לעניין איסור והיתר. אם שלוש החתיכות שוות במראה ומתחברות באופן חד־משמעי, עצם הימצאות הרביעית אינה מערערת את זיהוין. ההסקה חלה רק על השלוש. אם הרביעית מתאימה אף היא לאחד החיבורים, גם הזיהוי הזה טעון בדיקה.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Yoreh De'ah 83:4",
+        "he": "טורי זהב על שולחן ערוך יורה דעה פ״ג:ד׳",
+        "quote": "שהחתיכות שוות וכשמניחין יחד מתחברות",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Yoreh_De%27ah.83.4"
+      },
+      {
+        "ref": "Be'er Yitzchak, Even HaEzer 6:64",
+        "he": "באר יצחק, אבן העזר ו׳:ס״ד",
+        "quote": "דבחתיכות מתאימות כולן מותרות",
+        "url": "https://www.sefaria.org/Be%27er_Yitzchak%2C_Even_HaEzer.6.64"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 83:4 · Jerusalem 5718, vol. 2 · PDF 88",
+        "he": "יו״ד 83:4 · ירושלים תשי״ח, חלק 2 · עמוד 88 בקובץ",
+        "quote": "כולן מותרות חזקה מדג אחד באו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=88",
+        "sha256": "de54c077b7ab66687b0e162b6125924a60e68b238a1bc959589c75d9f88e4a7b"
+      }
+    ],
+    "printNote": {
+      "en": "The inference about a single fish depends on the pieces fitting together.",
+      "he": "החזקה שמקור החתיכות בדג אחד נסמכת על ההתאמה ביניהן."
+    },
+    "evidenceSha256": "2118a02f57fbceb0b19f00d86182a2f0ef0f195a0fb9f244ca1af8f399b67cd6"
+  },
+  "yd-87-3": {
+    "cat": "G",
+    "en": "Bach cites the visible almonds as a precaution. Be’er Sheva places them at the rim. LaKelal VeLaPerat tentatively reads the gloss as requiring them inside. B’Mareh HaBazak reports R. Ovadia Yosef on familiar plant milk in coffee after meat, a different case. Oats beside the dish could work on the first reading only if diners would recognize them as identifying the drink. They might look like a garnish.",
+    "he": "הב״ח מביא את הנחת השקדים כהיכר. באר שבע מציבם בשפת הקערה. בכלל ובפרט מציע לקרוא את ההגהה כמצריכה אותם בפנים. במראה הבזק מובאים דברי הרב עובדיה יוסף על חלב צמחי מצוי בקפה לאחר בשר, מקרה שונה. שיבולת שועל בצד עשויה להועיל לפי הקריאה הראשונה רק אם הסועדים יבינו שהיא מזהה את המשקה. אולי יראו בה קישוט.",
+    "sources": [
+      {
+        "ref": "Bach, Yoreh De'ah 66:8:1",
+        "he": "ב\"ח, יורה דעה ס״ו:ח׳:א׳",
+        "quote": "הניחו מן השקדים אצלו משום מראית העין",
+        "url": "https://www.sefaria.org/Bach%2C_Yoreh_De%27ah.66.8.1"
+      },
+      {
+        "ref": "Be'er Sheva 17:2",
+        "he": "באר שבע י״ז:ב׳",
+        "quote": "שמניח השקדים בשפת הקערה למעלה",
+        "url": "https://www.sefaria.org/Be%27er_Sheva.17.2"
+      },
+      {
+        "ref": "LaKelal VeLaPerat, Volume II, 16 Kashrut 13:6",
+        "he": "לַכְּלָל וְלַפְּרָט, חלק ב, שער טז; על משמר הכשרות י״ג:ו׳",
+        "quote": "שיש להניח אצלו שקדים, שר\"ל בתוכו",
+        "url": "https://www.sefaria.org/LaKelal_VeLaPerat%2C_Volume_II%2C_16_Kashrut.13.6"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume X 33:5",
+        "he": "שו\"ת במראה הבזק חלק עשירי ל״ג:ה׳",
+        "quote": "חלב צמחי (כגון חלב סויה וכדומה) שכיח מאוד",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_X.33.5"
+      }
+    ],
+    "views": [
+      {
+        "source": 1,
+        "kind": "direct",
+        "quote": "בשפת הקערה למעלה",
+        "en": "Be’er Sheva describes the almonds at the upper rim.",
+        "he": "באר שבע מתאר את השקדים למעלה בשפת הקערה."
+      },
+      {
+        "source": 2,
+        "kind": "direct",
+        "quote": "שר\"ל בתוכו",
+        "en": "LaKelal VeLaPerat tentatively suggests putting the almonds in the liquid, by analogy with fish scales.",
+        "he": "בכלל ובפרט מציע בדרך אפשר להניח את השקדים בתוך המשקה, בדומה לקשקשי דגים."
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 87:3 · Jerusalem 5718, vol. 2 · PDF 112",
+        "he": "יו״ד 87:3 · ירושלים תשי״ח, חלק 2 · עמוד 112 בקובץ",
+        "quote": "להניח אצל החלב שקדים משום מראית העין",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=112",
+        "sha256": "de54c077b7ab66687b0e162b6125924a60e68b238a1bc959589c75d9f88e4a7b"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss specifies almonds beside the milk and gives the reason of appearance.",
+      "he": "ההגהה מציינת שקדים ליד החלב ומנמקת במראית העין."
+    },
+    "evidenceSha256": "742c281adcd16c103a53cb73fd9b85e1001fb3e31f21ccb3242583af871fda48"
+  },
+  "yd-88-2": {
+    "cat": "G",
+    "en": "Kaf HaChayim objects to a spoon carrying residue through the salt. A responsum in the Rashba collection attributed to Ramban explains how actual food on a tablecloth can cling to bread even when cold. If bitten bread or bread that touched meat or cheese returns to the oil, that transfer route exists again. Oil poured onto clean individual plates lacks this route.",
+    "he": "כף החיים מסתייג משימוש בכף המעבירה שיירי מאכל דרך המלח. בתשובת הרשב״א המיוחסת לרמב״ן מוסבר כיצד לכלוך ממשי שעל המפה נדבק ללחם גם בצונן. אם פת שנגסו בה או שנגעה בבשר או בגבינה חוזרת אל השמן, יש שוב דרך להעברת שיירים. במזיגת שמן לצלחות אישיות נקיות דרך זו אינה קיימת.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 88:32:1",
+        "he": "כף החיים על שולחן ערוך יורה דעה פ״ח:ל״ב:א׳",
+        "quote": "לפי שאותו המלח בולעת מבשר או מחלב",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Yoreh_De%27ah.88.32.1"
+      },
+      {
+        "ref": "Teshuvot haRashba Meyuchas LehaRamban 172:2",
+        "he": "תשובות הרשב\"א מיוחס להרמב\"ן קע״ב:ב׳",
+        "quote": "או בלחם אשר הוא אוכל ויאכל בשר וגבינה",
+        "url": "https://www.sefaria.org/Teshuvot_haRashba_Meyuchas_LehaRamban.172.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 88:2 · Jerusalem 5718, vol. 2 · PDF 120",
+        "he": "יו״ד 88:2 · ירושלים תשי״ח, חלק 2 · עמוד 120 בקובץ",
+        "quote": "לפעמים טובלים במלח ונשארו שיורי מאכל במלח",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=120",
+        "sha256": "de54c077b7ab66687b0e162b6125924a60e68b238a1bc959589c75d9f88e4a7b"
+      }
+    ],
+    "printNote": {
+      "en": "The residue in the salt comes from dipping food into it. That physical detail matters for the proposed oil dish.",
+      "he": "שיירי המאכל נשארים במלח בעקבות הטבילה בו. פרט זה חשוב לבחינת צלוחית השמן."
+    },
+    "evidenceSha256": "e07a938d3bde813bb175ef377ac8645dcae4d888a54a8f950631db1acabc41f6"
+  },
+  "yd-94-1": {
+    "cat": "G",
+    "en": "Radbaz reports stringent practice even for metal utensils whose long handles are attached with rivets. On that approach a one-piece ladle fits readily. With hinged tongs, the riveted handle is a precedent for considering attached metal, but it does not establish that flavor crosses a movable joint. Shakh explains the gloss’s preferred practice of measuring the immersed portion. Heat can travel farther than absorbed flavor.",
+    "he": "הרדב״ז מעיד על מנהג להחמיר גם בכלי מתכת שידם הארוכה מחוברת במסמרים. לפי גישה זו קל לדמות מצקת העשויה מקשה אחת. במלקחיים בעלי ציר יש תקדים לדיון במתכת מחוברת, אך אין בו הוכחה שהטעם עובר דרך מפרק נע. הש״ך מסביר את המנהג שההגהה מעדיפה לשער בחלק שנתחב. החום עשוי להתפשט מעבר לבליעה.",
+    "sources": [
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 94:3:1",
+        "he": "שפתי כהן על שולחן ערוך יורה דעה צ״ד:ג׳:א׳",
+        "quote": "מ\"מ אינו מוליך בליעתו בכולו",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Yoreh_De%27ah.94.3.1"
+      },
+      {
+        "ref": "Teshuvot HaRadbaz Volume 6 2308:2",
+        "he": "תשובות הרדב\"ז חלק ו ב׳ש״ח:ב׳",
+        "quote": "אלא שהוא מחובר במסמרים נהגו להחמיר",
+        "url": "https://www.sefaria.org/Teshuvot_HaRadbaz_Volume_6.2308.2"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "direct",
+        "quote": "אינו מוליך בליעתו בכולו",
+        "en": "Shakh accepts the distinction between conducting heat and spreading absorbed flavor.",
+        "he": "הש״ך מקבל את ההבחנה בין הולכת החום להתפשטות הבליעה."
+      },
+      {
+        "source": 1,
+        "kind": "reported",
+        "quote": "אבל נהגו העם כדברי המחמירין",
+        "en": "Radbaz reports a stringent custom even for joined pieces.",
+        "he": "הרדב״ז מעיד על מנהג להחמיר גם בחלקים מחוברים."
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 94:1 · Jerusalem 5718, vol. 2 · PDF 148",
+        "he": "יו״ד 94:1 · ירושלים תשי״ח, חלק 2 · עמוד 148 בקובץ",
+        "quote": "משום דחם מקצתו חם כולו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=148",
+        "sha256": "de54c077b7ab66687b0e162b6125924a60e68b238a1bc959589c75d9f88e4a7b"
+      }
+    ],
+    "printNote": {
+      "en": "The argument about heat traveling through metal belongs to one view. The gloss records a different practice.",
+      "he": "הטענה על התפשטות החום במתכת שייכת לדעה אחת. ההגהה מתעדת מנהג אחר."
+    },
+    "evidenceSha256": "919e319f1512fa37672a7641e7a8ba1b533e3eeb2dddea4859f96ad8d5314e31"
+  },
+  "yd-98-4": {
+    "cat": "G",
+    "en": "Terumat HaDeshen reports the stringent reading that measures the entire spoon even after partial immersion. Peleti records the prevailing reading that measures the part inserted, then raises doubts. If one assumes the stricter theory and the tips conduct heat through a single metal body, the fork’s narrow tines would not by themselves limit the measure. This is a test of that theory. The gloss favors the immersed portion.",
+    "he": "תרומת הדשן מביא את השיטה המחמירה המשערת בכל הכף גם כשנתחבה רק מקצתה. הפלתי מביא את ההבנה המקובלת שמשערים בחלק שנתחב ומעלה ספקות. אם מניחים את שיטת המחמירים ושהחום מתפשט מהקצוות בגוף מתכת אחד, צרות שיני המזלג לבדה לא תגביל את השיעור. זהו בירור בשיטה זו. ההגהה מעדיפה את החלק שנתחב.",
+    "sources": [
+      {
+        "ref": "Peleti on Shulchan Arukh, Yoreh De'ah 94:3",
+        "he": "פלתי על שולחן ערוך יורה דעה צ״ד:ג׳",
+        "quote": "אף במתכת לא משערינן אלא כנגד תחיבה",
+        "url": "https://www.sefaria.org/Peleti_on_Shulchan_Arukh%2C_Yoreh_De%27ah.94.3"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part II 151:1",
+        "he": "תרומת הדשן, חלק ב' קנ״א:א׳",
+        "quote": "ומשערינן כנגד כל הכף אפי' לא נתחב כי אם מקצתו",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_II.151.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 98:4 · Jerusalem 5718, vol. 2 · PDF 189",
+        "he": "יו״ד 98:4 · ירושלים תשי״ח, חלק 2 · עמוד 189 בקובץ",
+        "quote": "משום דחם מקצתו חם כולו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=189",
+        "sha256": "de54c077b7ab66687b0e162b6125924a60e68b238a1bc959589c75d9f88e4a7b"
+      }
+    ],
+    "printNote": {
+      "en": "The same phrase about heat appears at 94:1. Here it explains the stricter way of measuring the spoon.",
+      "he": "אותו ביטוי על החום מופיע בסימן צד סעיף א. כאן הוא מבאר את שיטת המדידה המחמירה בכף."
+    },
+    "evidenceSha256": "f6b558ba180532cc46b172b1ce16c728a1a646d982be9a489e7bb3fd9ca21302"
+  },
+  "yd-115-1": {
+    "cat": "G",
+    "en": "Kaf HaChayim connects intermittent supervision to fear of detection. B’Mareh HaBazak explicitly compares surprise entry in a wine case to this milking rule. If the observer can silently open the shutter at any moment, see the entire operation and catch an addition before it can be concealed, a milker aware of that possibility faces the same deterrent. A shutter that signals its opening or leaves a blind spot changes the inference.",
+    "he": "כף החיים קושר השגחה לסירוגין לחשש מפני גילוי. במראה הבזק משווים במפורש כניסה מפתיעה במקרה של יין לדין החליבה. אם המשגיח יכול לפתוח את התריס בשקט בכל רגע, לראות את כל הפעולה ולגלות תוספת לפני שתוסתר, מסתבר שחולב היודע זאת יירתע באותה מידה. תריס שמתריע בפתיחתו או משאיר שטח נסתר משנה את ההסקה.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 115:10:1",
+        "he": "כף החיים על שולחן ערוך יורה דעה קט״ו:י׳:א׳",
+        "quote": "כיון דטעמא הוא משום דמירתת",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Yoreh_De%27ah.115.10.1"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume IX 18:9",
+        "he": "שו\"ת במראה הבזק חלק תשיעי י״ח:ט׳",
+        "quote": "זה דומה לדין בעניין חלב גויים",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_IX.18.9"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 115:1 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 14",
+        "he": "יו״ד 115:1 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 14 בקובץ",
+        "quote": "שירא שמא יעמוד ויראהו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=14",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The milker anticipates being seen if the observer stands. A shutter changes the means of observation.",
+      "he": "החולב חושש שהמשגיח יעמוד ויראה אותו. התריס משנה את דרך ההשגחה."
+    },
+    "evidenceSha256": "43a25443438e8401b917f84c6eba52995b3c3d32a2c3fd2a6099f2758946c058"
+  },
+  "yd-118-3": {
+    "cat": "G",
+    "en": "Kaf HaChayim cites Meiri on several letters attached as one slip. B’Mareh HaBazak counts a vacuum seal and a label separately and considers the difficulty of reproducing each. Two marks restored with one movement resemble the single slip. If opening destroys two independent safeguards that must be recreated separately, their simultaneous creation is weaker evidence of unity. The sources do not isolate timing.",
+    "he": "כף החיים מביא מהמאירי דין כמה אותיות המודבקות בנייר אחד. במראה הבזק מונים סגירת ואקום ומדבקה בנפרד ובוחנים את הקושי לשחזר כל אחת. שני סימנים שאפשר להחזיר בתנועה אחת דומים לנייר אחד. אם הפתיחה פוגעת בשתי הגנות עצמאיות שצריך לשחזר בנפרד, יצירתן בו בזמן היא ראיה חלשה יותר לאחדותן. המקורות אינם מבודדים את גורם הזמן.",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 118:37:1",
+        "he": "כף החיים על שולחן ערוך יורה דעה קי״ח:ל״ז:א׳",
+        "quote": "כל מה שכתוב באותו ניר אינו אלא חותם א'",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Yoreh_De%27ah.118.37.1"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume X 36:20",
+        "he": "שו\"ת במראה הבזק חלק עשירי ל״ו:כ׳",
+        "quote": "הסגירה בוואקום נחשבת חותם, והמדבקה היא חותם נוסף",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_X.36.20"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 118:3 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 27",
+        "he": "יו״ד 118:3 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 27 בקובץ",
+        "quote": "כיון שקובעין אותם בבת אחת",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=27",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The text links the letters to a single act of stamping. The proposed marks test whether timing alone matters.",
+      "he": "הסעיף קושר את האותיות למעשה החתמה אחד. הסימנים שבשאלה בוחנים אם די בעיתוי משותף."
+    },
+    "evidenceSha256": "40c724c5d7cab3e5e61dfab06bb96d10c9157de722eed5fe446422136acce42b"
+  },
+  "yd-118-5": {
+    "cat": "G",
+    "en": "Shakh notes that the inference can survive a broken seal. Terumat HaDeshen assumes the best cheeses would be taken and discounts a conjecture about finding substitutes. Be’er Sheva considers the actual profit from counterfeiting a cheese mark. A known price inversion matters if the person can sell locally and gain more after replacement costs. Then the intact premium cheeses offer weaker reassurance. A price difference irrelevant to that person changes little.",
+    "he": "הש״ך מציין שאפשר להסתמך על הסברה גם כשהחותם שבור. תרומת הדשן מניח שהיו נוטלים את המשובחות ודוחה השערה על קושי במציאת תחליף. באר שבע בוחן את הרווח בפועל מזיוף חותם גבינה. היפוך מחירים ידוע חשוב אם המחליף יכול למכור במקום ולהרוויח יותר גם אחרי עלות התחליף. אז הישארות המשובחות היא ראיה חלשה יותר. פער מחירים שאינו נוגע למחליף משנה מעט.",
+    "sources": [
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 118:24:1",
+        "he": "שפתי כהן על שולחן ערוך יורה דעה קי״ח:כ״ד:א׳",
+        "quote": "שהיה החותם נשבר ומקולקל לגמרי",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Yoreh_De%27ah.118.24.1"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part I 206:2",
+        "he": "תרומת הדשן, חלק א' ר״ו:ב׳",
+        "quote": "אם היו מחליפים הטובים והמשובחים היו מחליפים",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_I.206.2"
+      },
+      {
+        "ref": "Be'er Sheva 44:3",
+        "he": "באר שבע מ״ד:ג׳",
+        "quote": "שאינו מרויח כלום במה שיזייף",
+        "url": "https://www.sefaria.org/Be%27er_Sheva.44.3"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 118:5 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 28",
+        "he": "יו״ד 118:5 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 28 בקובץ",
+        "quote": "דודאי אם החליף היה לוקח הטובים שבהם",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=28",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss assumes that someone making a substitution would take the best cheeses.",
+      "he": "ההגהה מניחה שמי שמחליף את הגבינות ייקח את הטובות שבהן."
+    },
+    "evidenceSha256": "bdef226339f8cd46c16040789cc696fb9356d199b6cadb56aa02e54948bc1adf"
+  },
+  "yd-129-6": {
+    "cat": "G",
+    "en": "Rosh invokes the boat for a wine store left unkeyed, noting a bolt, sealed barrels and Jewish residents nearby. Rashba uses the boat to explain why a night visit can still be feared where owners actually go. Taz on 129:1 points out that a shop window can give advance warning. For a distant warehouse, the analogy depends on credible surprise access even on Shabbat and the absence of warning. Distance and a hidden route alone cannot establish that expectation.",
+    "he": "הרא״ש מסתייע בספינה בדין אוצר יין שלא ננעל במפתח, ומציין בריח, חביות סתומות ויהודים בעיר. הרשב״א מסביר מהספינה מדוע חוששים לביקור גם בלילה במקום שרגלי הבעלים מצויות בו. הט״ז בתחילת הסימן מציין שחלון החנות עלול להתריע מראש. במחסן רחוק הדמיון תלוי בציפייה ממשית לביקור פתע אפילו בשבת בלי התרעה. המרחק ודרך נסתרת לבדם אינם מוכיחים ציפייה כזאת.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Yoreh De'ah 129:2",
+        "he": "טורי זהב על שולחן ערוך יורה דעה קכ״ט:ב׳",
+        "quote": "שיכול העובד כוכבים לראות ממנו אם בא הישראל",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Yoreh_De%27ah.129.2"
+      },
+      {
+        "ref": "Teshuvot HaRosh 19:13:2",
+        "he": "תשובות הרא\"ש י״ט:י״ג:ב׳",
+        "quote": "שהיה אוצר היין סגור בבריח והחביות מגופות",
+        "url": "https://www.sefaria.org/Teshuvot_HaRosh.19.13.2"
+      },
+      {
+        "ref": "Teshuvot haRashba part V 120:3",
+        "he": "שו\"ת הרשב\"א חלק ה ק״כ:ג׳",
+        "quote": "אבל במקום שרגלי הבעלים שם",
+        "url": "https://www.sefaria.org/Teshuvot_haRashba_part_V.120.3"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 129:6 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 89",
+        "he": "יו״ד 129:6 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 89 בקובץ",
+        "quote": "שאין אנו בעיניהם בחזקת שומרי שבת כראוי",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=89",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The expectation of return depends on what the people left behind believe about the owner’s Shabbat observance.",
+      "he": "הציפייה לחזרה תלויה במה שסבורים הנשארים על שמירת השבת של הבעלים."
+    },
+    "evidenceSha256": "ee9062d8ef02ff977fb5acdc62119236dc1b8152591c23ba8eb425b417b38532"
+  },
+  "yd-134-13": {
+    "cat": "G",
+    "en": "Machatzit HaShekel traces the distinction between ink made with beer before Passover and ink containing prohibited wine. Terumat HaDeshen separates accidental tasting from a prohibition on deriving benefit. A large roller used exclusively for printing removes the specific habit of holding a quill in the mouth, assuming no smaller tool carries the ink to the lips. Any independent restriction on using the ink would still need analysis.",
+    "he": "מחצית השקל מבאר את ההבחנה בין דיו שהוכן בשכר לפני פסח לבין דיו שיש בו יין אסור. תרומת הדשן מבחין בין טעימה בלא כוונה לבין איסור הנאה. בגליל גדול המיועד לדפוס בלבד אין דרך להחזיק קולמוס בפה, בהנחה שאין כלי קטן יותר המעביר דיו לשפתיים. כל איסור עצמאי על השימוש בדיו עדיין טעון בירור.",
+    "sources": [
+      {
+        "ref": "Machatzit HaShekel on Orach Chayim 442:15:1",
+        "he": "מחצית השקל על אורח חיים תמ״ב:ט״ו:א׳",
+        "quote": "שמא יתן קולמסו לתוך פיו",
+        "url": "https://www.sefaria.org/Machatzit_HaShekel_on_Orach_Chayim.442.15.1"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part I 129:2",
+        "he": "תרומת הדשן, חלק א' קכ״ט:ב׳",
+        "quote": "ואגב זה טועם מן הדיו בלא כוונה",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_I.129.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 134:13 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 107",
+        "he": "יו״ד 134:13 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 107 בקובץ",
+        "quote": "מפני שלפעמים נותן קולמסו לתוך פיו והדיו עליו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=107",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The cited opinion describes putting a quill into the mouth while ink is still on it.",
+      "he": "הדעה המובאת מתארת הכנסת קולמוס לפה כשהדיו עדיין עליו."
+    },
+    "evidenceSha256": "3381558ead62290319b4ff5d3e6278e2c17cfb0d0190b04b50ccd923e7b6f928"
+  },
+  "yd-136-1": {
+    "cat": "G",
+    "en": "Bach quotes the contrast between small barrels easily filled and emptied and large barrels left briefly for repair. He stresses sealing where possible. Taz on 122:9 asks how often that kind of vessel sees casual use. An empty vat just as difficult to fill and drain during a short repair shares the reason for reduced suspicion. A large tank fitted with a convenient tap could fail the test despite its size.",
+    "he": "הב״ח מביא את ההבדל בין חביות קטנות שנוח למלא ולערות לבין חביות גדולות שנמסרו לתיקון לזמן קצר, ומדגיש שראוי לחתום ככל האפשר. הט״ז בסימן קכב בוחן את שכיחות השימוש הארעי בסוג הכלי. מכל ריק שקשה באותה מידה למלא ולרוקן בזמן תיקון קצר דומה לחבית לעניין הפחתת החשש. מכל גדול עם ברז נוח עשוי להיות שונה למרות גודלו.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Yoreh De'ah 122:7",
+        "he": "טורי זהב על שולחן ערוך יורה דעה קכ״ב:ז׳",
+        "quote": "אלא העיקר שכל דבר לפי עניינו",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Yoreh_De%27ah.122.7"
+      },
+      {
+        "ref": "Teshuvot Bayit Chadash, HaYeshanot 116:2",
+        "he": "תשובות בית חדש, הישנות קט״ז:ב׳",
+        "quote": "שהם קטנים ונוחין לתת בהם יין ולערותן",
+        "url": "https://www.sefaria.org/Teshuvot_Bayit_Chadash%2C_HaYeshanot.116.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 136:1 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 113",
+        "he": "יו״ד 136:1 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 113 בקובץ",
+        "quote": "דבכלי גדול כזה אין רגילים להשתמש בו לפי שעה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=113",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss connects the size of the vessel to the likelihood of temporary use.",
+      "he": "ההגהה קושרת את גודל הכלי לסבירות השימוש בו לפי שעה."
+    },
+    "evidenceSha256": "7c37111dacc9d81bc375fb7bca993284e7e0bc04670fbaa7c69f3d4573e69d0e"
+  },
+  "yd-174-1": {
+    "cat": "G",
+    "en": "Shakh directs attention to which terms undo a sale. Noda BiYehudah tentatively extends a different arrangement to movable goods. The sale stands until the buyer resells to the seller. If local custom instead requires return that cancels the original transfer retroactively, the gloss’s reasoning could extend to other goods. The word “buyback” alone does not distinguish these arrangements.",
+    "he": "הש״ך מפנה לבירור אילו תנאים מבטלים את המקח. הנודע ביהודה מציע בזהירות הסדר אחר גם במיטלטלין. המכר הראשון עומד עד שהקונה מוכר בחזרה. אם מנהג המקום מחייב השבה המבטלת למפרע את ההעברה הראשונה, טעם ההגהה עשוי לחול גם בנכסים אחרים. הכינוי ״קנייה חוזרת״ לבדו אינו מבחין בין ההסדרים.",
+    "sources": [
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 174:2:1",
+        "he": "שפתי כהן על שולחן ערוך יורה דעה קע״ד:ב׳:א׳",
+        "quote": "איזה תנאי מבטל המקח ואיזה אינו מבטל",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Yoreh_De%27ah.174.2.1"
+      },
+      {
+        "ref": "Noda BiYehudah II, Yoreh Deah 75:3",
+        "he": "נודע ביהודה מהדורא תנינא, יורה דעה ע״ה:ג׳",
+        "quote": "הוא חוזר ומכרה לו מכאן ולהבא",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_II%2C_Yoreh_Deah.75.3"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 174:1 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 211",
+        "he": "יו״ד 174:1 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 211 בקובץ",
+        "quote": "דכל המוכר אדעתא דמנהגא מוכר",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=211",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The reference to customary terms appears in a sale involving land. Its scope in other sales needs interpretation.",
+      "he": "ההפניה למנהג מופיעה במכירת קרקע. היקפה במכירות אחרות טעון בירור."
+    },
+    "evidenceSha256": "a14669b411438c9131931c8cf8b5ac872f739e26108d776afa1a1d48a5eb0315"
+  },
+  "yd-190-28": {
+    "cat": "R",
+    "en": "Tosafot HaRosh explains R. Yannai by subtracting a gris for the crushed louse before testing what remains. Melammed Lehoil invokes the crushed louse to explain attribution beyond a gris. If each of two crushed lice independently accounts for a separate gris, three minus two leaves one gris. The weak step is allowing the second subtraction. Neither source establishes it for a single continuous stain.",
+    "he": "תוספות הרא״ש מסביר שלרבי ינאי מפחיתים גריס למאכולת המעוכה לפני בחינת השאר. מלמד להועיל מזכיר את הכינה המעוכה להסברת תלייה ביותר מגריס. אם לכל אחת משתי הכינים המעוכות מייחסים גריס נפרד, משלושה יישאר גריס אחד. השלב הטעון בירור הוא עצם ההפחתה השנייה. שני המקורות אינם מבססים אותה בכתם רצוף אחד.",
+    "sources": [
+      {
+        "ref": "Tosafot HaRosh on Niddah 59a:3",
+        "he": "תוספות הרא\"ש על מסכת נדה נ״ט א:ג׳",
+        "quote": "דכי מדלת כגריס של מאכולת לא נשאר בו גריס ועוד",
+        "url": "https://www.sefaria.org/Tosafot_HaRosh_on_Niddah.59a.3"
+      },
+      {
+        "ref": "Melammed Lehoil Part II 66:2",
+        "he": "מלמד להועיל חלק ב ס״ו:ב׳",
+        "quote": "אם נמצא כנה מעוכה בו תולין אפילו יתר מכגריס",
+        "url": "https://www.sefaria.org/Melammed_Lehoil_Part_II.66.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 190:28 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 298",
+        "he": "יו״ד 190:28 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 298 בקובץ",
+        "quote": "ודאי מכינה המעוכה בו",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=298",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The text attributes one gris to the crushed louse. The proposed second attribution requires independent support.",
+      "he": "הסעיף מייחס גריס אחד לכינה המעוכה. ייחוס גריס שני דורש ראיה נוספת."
+    },
+    "evidenceSha256": "029ee45c3b3f211816cb2e577b4cdec4714b32340c7ca1ceafdf79342e0537f5"
+  },
+  "yd-198-34": {
+    "cat": "G",
+    "en": "HaElef Lekha Shlomo discusses a river where fear can interfere with careful immersion and emphasizes someone checking that it is done properly. Be’er HaGolah separately discusses a woman who knows afterward that she immersed properly. If a bell actually causes haste that jeopardizes full immersion, the preventive concern can arise even in private. Hearing a bell alone does not establish a defect after the event.",
+    "he": "האלף לך שלמה דן בטבילה בנהר כשפחד עלול לפגוע בזהירות ומדגיש את הצורך שמישהי תראה שהטבילה כראוי. באר הגולה דן בנפרד במי שיודעת לאחר מעשה שטבלה כהוגן. אם הצלצול אכן גורם לחיפזון המסכן את שלמות הטבילה, יש מקום לחשש לכתחילה גם בפרטיות. שמיעת צלצול לבדה אינה מוכיחה פגם בדיעבד.",
+    "sources": [
+      {
+        "ref": "Be'er HaGolah on Shulchan Arukh, Yoreh De'ah 198:66",
+        "he": "באר הגולה על שולחן ערוך יורה דעה קצ״ח:ס״ו",
+        "quote": "שאם היא יודעת שטבלה כהוגן כשרה",
+        "url": "https://www.sefaria.org/Be%27er_HaGolah_on_Shulchan_Arukh%2C_Yoreh_De%27ah.198.66"
+      },
+      {
+        "ref": "HaElef Lekha Shlomo, Yoreh Deah 235:1",
+        "he": "האלף לך שלמה, יורה דעה רל״ה:א׳",
+        "quote": "דמכח חשש ביעתותא לא תטבול היטב",
+        "url": "https://www.sefaria.org/HaElef_Lekha_Shlomo%2C_Yoreh_Deah.235.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 198:34 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 334",
+        "he": "יו״ד 198:34 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 334 בקובץ",
+        "quote": "מפני שמתוך כך ממהרת לטבול ואינה מדקדקת בטבילה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=334",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The printed reason connects haste with insufficient care in immersion. The proposed bell changes what causes the haste.",
+      "he": "הטעם קושר בין חיפזון לחוסר דקדוק בטבילה. הצלצול שבשאלה משנה את גורם החיפזון."
+    },
+    "evidenceSha256": "8b370f81d0fe00a969d7903f8a9d37e6d40ac4ad6ef6ecd4929c68cf064eb5dc"
+  },
+  "yd-201-55": {
+    "en": "Rash of Sens counts the forty se’ah in the two valid pools together. The Rosh explains that a middle pool of drawn water prevents those two from mixing. With drawn water on the side, eighteen plus twenty-two should satisfy the same volume condition if a valid connection actually joins them before drawn water enters. The sum alone tells us nothing about that sequence.",
+    "he": "הר״ש משאנץ מונה את ארבעים הסאה בשני המקוואות הכשרים יחד. הרא״ש מסביר שכאשר השאוב באמצע הוא מונע את עירוב שני הכשרים. כשהשאוב בצד, שמונה עשרה ועוד עשרים ושתיים אמורות להשלים את אותו שיעור אם נוצר חיבור כשר בין השניים לפני שנכנסו לתוכם השאובים. הסכום לבדו אינו מלמד על סדר החיבור.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Rash MiShantz on Mishnah Mikvaot 6:3:1",
+        "he": "ר\"ש משאנץ על משנה מקואות ו׳:ג׳:א׳",
+        "quote": "שני הכשרים מתערבין יחד ויש בהם ארבעים סאה מים כשרים",
+        "url": "https://www.sefaria.org/Rash_MiShantz_on_Mishnah_Mikvaot.6.3.1"
+      },
+      {
+        "ref": "Teshuvot HaRosh 31:2:2",
+        "he": "תשובות הרא\"ש ל״א:ב׳:ב׳",
+        "quote": "המקואות הכשרים לא נתערבו בשביל השאוב שבאמצע",
+        "url": "https://www.sefaria.org/Teshuvot_HaRosh.31.2.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 201:55 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 358",
+        "he": "יו״ד 201:55 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 358 בקובץ",
+        "quote": "כיון שפעם אחת היו מחוברים ביחד",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=358",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The passage looks back to a moment when forty se’ah were connected. The order of events matters.",
+      "he": "הסעיף מתייחס לרגע שבו היו ארבעים סאה מחוברות. סדר האירועים חשוב."
+    },
+    "evidenceSha256": "e991a9fba7924a640fa374c85873b34d9884d2dbfaad4f16329f46c63ddce02f"
+  },
+  "yd-201-68": {
+    "en": "Rash of Sens asks whether the drawn water could have fallen somewhere harmless. Noda BiYehudah explains why timing matters. Rain later filling the deficient pools leaves the original doubt relevant. If all three were possible destinations and one already held forty se’ah at the time, that one still offers a harmless explanation, assuming the rabbinic doubt described by Shakh. A pool filled only later cannot play that role.",
+    "he": "הר״ש משאנץ בוחן אם אפשר לתלות את הנפילה במקום שלא גרמה בו פסול. הנודע ביהודה מבאר שהדיון בחסרים נוגע גם כשנתמלאו אחר כך בגשמים. אם ייתכן שנפלו המים לכל אחד מהשלושה ובשעת הנפילה היו באחד ארבעים סאה, עדיין אפשר לתלות בו בלי לפסול, בהנחת הספק מדרבנן שתיאר הש״ך. מקווה שנתמלא רק אחר כך אינו ממלא תפקיד זה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Rash MiShantz on Mishnah Mikvaot 2:3:3",
+        "he": "ר\"ש משאנץ על משנה מקואות ב׳:ג׳:ג׳",
+        "quote": "שיש לו מקום לתלות נפילתם",
+        "url": "https://www.sefaria.org/Rash_MiShantz_on_Mishnah_Mikvaot.2.3.3"
+      },
+      {
+        "ref": "Noda BiYehudah I, Yoreh Deah 65:3",
+        "he": "נודע ביהודה מהדורא קמא, יורה דעה ס״ה:ג׳",
+        "quote": "בירדו גשמים אח\"כ ונתמלאו",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Yoreh_Deah.65.3"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 201:68 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 360",
+        "he": "יו״ד 201:68 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 360 בקובץ",
+        "quote": "מפני שיש לו במה יתלה",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=360",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The clause explains why there is a pool to which the doubtful occurrence can be attributed.",
+      "he": "הלשון מסבירה מדוע יש מקווה שאפשר לתלות בו את המאורע המסופק."
+    },
+    "evidenceSha256": "0bd3b9f0a7371c9b287c2cbab66411d9f0e555a4de8273da2c3799d071055e9d"
+  },
+  "yd-201-71": {
+    "en": "The Gra limits his reading of the stringent result to a Torah-level doubt. Noda BiYehudah distinguishes a possible shortage from doubt about drawn water in two full pools. Rav Pealim discusses fixed shops where the status of one shop itself is doubtful. Here the deficient pool is known and each pool stays in place. Whether the fixed-location rule blocks counting the two full pools still needs a source on immersion.",
+    "he": "הגר״א מפרש את ההחמרה בספק דאורייתא. הנודע ביהודה מבחין בין ספק חסרון בשיעור לספק שאובים בשני מקוואות מלאים. רב פעלים דן בחנויות קבועות כשמעמדה של אחת מהן מוטל בספק. כאן המקווה החסר ידוע וכל מקווה קבוע במקומו. עדיין דרוש מקור בדיני טבילה שיברר אם דין קבוע מונע הליכה אחר רוב המקוואות המלאים.",
+    "cat": "R",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Yoreh De'ah 201:122",
+        "he": "ביאור הגר\"א על שולחן ערוך יורה דעה ר״א:קכ״ב",
+        "quote": "דבדאורייתא ספיקו טמא",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Yoreh_De%27ah.201.122"
+      },
+      {
+        "ref": "Noda BiYehudah I, Yoreh Deah 65:4",
+        "he": "נודע ביהודה מהדורא קמא, יורה דעה ס״ה:ד׳",
+        "quote": "שהרי הספק במקוה חסר",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Yoreh_Deah.65.4"
+      },
+      {
+        "ref": "Responsa Rav Pealim, Volume I, Yoreh Deah 23:52",
+        "he": "שו\"ת רב פעלים, חלק א, יורה דעה כ״ג:נ״ב",
+        "quote": "אי דיינינן ביה דין קבוע מד\"ת או לאו",
+        "url": "https://www.sefaria.org/Responsa_Rav_Pealim%2C_Volume_I%2C_Yoreh_Deah.23.52"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 201:44",
+        "he": "פתחי תשובה על שולחן ערוך יורה דעה ר״א:מ״ד",
+        "quote": "וגם המחבר שהעתיק לשונו מיירי דוקא בטומאה דאורייתא",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Yoreh_De%27ah.201.44"
+      }
+    ],
+    "views": [
+      {
+        "source": 3,
+        "kind": "reported",
+        "quote": "לפי שכאן מיירי אפילו בטמא טומאה דרבנן",
+        "en": "Pitchei Teshuva quotes Taz applying the presumption even to someone whose impurity is rabbinic.",
+        "he": "פתחי תשובה מביא בשם הט״ז שהחזקה נוגעת אף למי שטומאתו מדרבנן."
+      },
+      {
+        "source": 3,
+        "kind": "reported",
+        "quote": "וגם המחבר שהעתיק לשונו מיירי דוקא בטומאה דאורייתא",
+        "en": "Pitchei Teshuva reports Mishneh LaMelekh limiting this text to impurity imposed by Torah law.",
+        "he": "פתחי תשובה מביא ממשנה למלך שהמחבר דן כאן דווקא בטומאה דאורייתא."
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 201:71 · Jerusalem reprint (Commons catalog), vol. 3 · PDF 361",
+        "he": "יו״ד 201:71 · דפוס ירושלים לפי קטלוג ויקישיתוף, חלק 3 · עמוד 361 בקובץ",
+        "quote": "לפי שהטמא בחזקתו עד שיודע שטבל כראוי",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%99%D7%95%D7%A8%D7%94_%D7%93%D7%A2%D7%94_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=361",
+        "sha256": "528e360478115af0c70632ed080fc37dfd41103f01cd007033d2bd4e4c4611a1"
+      }
+    ],
+    "printNote": {
+      "en": "The text preserves the prior status until proper immersion is known. A majority of pools is the added issue.",
+      "he": "הלשון משאירה את הטמא בחזקתו עד שייוודע שטבל כראוי. שאלת רוב המקוואות היא התוספת."
+    },
+    "evidenceSha256": "e7932fbb66dc2428f48d2bd555621621b97e0abb801c24289ac8d3b26d740b5b"
+  },
+  "yd-216-7": {
+    "en": "Rashba’s responsum interprets the two names in the permission clause itself. Taz explains that the death of one person was incidental to that case. On this reading the change from lending to selling leaves the same wording and either person could still give permission. This assumes ordinary usage does not signal joint approval for a sale, a point raised by the earlier discussion of R. Elijah Mizrahi.",
+    "he": "תשובת הרשב״א מפרשת את צירוף שני השמות בתנאי הרשות עצמו. הט״ז מסביר שמיתת אחד מהם הייתה פרט במעשה שהיה. לפי קריאה זו המעבר מהלוואה למכירה משאיר את אותו נוסח, ודי לכאורה ברשות אחד מהם. ההסקה מניחה שבלשון בני אדם אין במכר משמעות מיוחדת המחייבת הסכמה משותפת, על רקע דברי רבי אליהו מזרחי שנזכרו בעיון הקודם.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Teshuvot haRashba part V 260:2",
+        "he": "שו\"ת הרשב\"א חלק ה ר״ס:ב׳",
+        "quote": "עד שיפרוט לך הכתוב יחדיו",
+        "url": "https://www.sefaria.org/Teshuvot_haRashba_part_V.260.2"
+      },
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Yoreh De'ah 216:11",
+        "he": "טורי זהב על שולחן ערוך יורה דעה רט״ז:י״א",
+        "quote": "אף אם שניהם חיים די לו אם עושה ברשות אחד מהם",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Yoreh_De%27ah.216.11"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 216:7 · Amsterdam 1746 · NLI image 338",
+        "he": "יו״ד 216:7 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 338",
+        "quote": "דכל מקום שנאמר פלוני ופלוני",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169711/full/max/0/default.jpg",
+        "sha256": "dff6cebf022dcc58243d16f59e542971151038d41d095b1186ad06ecc5f88847"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss discusses how two named people are joined in a permission clause. The transaction is a loan.",
+      "he": "ההגהה עוסקת בצירוף שני שמות בתנאי של רשות. המקרה הוא הלוואה."
+    },
+    "evidenceSha256": "a4d84b2ef32433eb563ab6f7a47128bd697dc40fa4f3ba406052ef3605a03eb4"
+  },
+  "yd-221-5": {
+    "en": "The Ran worries that one diner may eat more because the other eats less. The commentary attributed to Rashi worries that the host serves more for one diner’s sake. Tashbetz discusses a shared bowl in a different prohibition, where intimacy matters. A fixed divider and independently measured portions would remove the Ran’s concern if food cannot pass between portions. A divider alone does not explain how the host decided how much to serve.",
+    "he": "הר״ן חושש שאחד ירבה לאכול מפני שחברו ממעט. הפירוש המיוחס לרש״י חושש שבעל הבית מרבה בשבילו. התשב״ץ דן בקערה אחת באיסור אחר, שבו החשש הוא קירוב הדעת. מחיצה קבועה ומנות שנמדדו בנפרד יסלקו לכאורה את חשש הר״ן אם אין אפשרות לאכול מן המנה האחרת. המחיצה לבדה אינה מבררת כיצד קבע המארח את הכמות.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Ran on Nedarim 41b:6:4",
+        "he": "ר\"ן על נדרים מ״א ב:ו׳:ד׳",
+        "quote": "שאם האחד אוכל מעט והשני הרבה",
+        "url": "https://www.sefaria.org/Ran_on_Nedarim.41b.6.4"
+      },
+      {
+        "ref": "Rashi on Nedarim 41b:6:1",
+        "he": "רש\"י על נדרים מ״א ב:ו׳:א׳",
+        "quote": "מפני שמרבה בעל הבית בשבילו",
+        "url": "https://www.sefaria.org/Rashi_on_Nedarim.41b.6.1"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part III 279:2",
+        "he": "ספר התשב\"ץ, חלק שלישי ער״ט:ב׳",
+        "quote": "בקערה אחת מביא לידי הרגל וחבוב",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_III.279.2"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "direct",
+        "quote": "נמצא מהנהו משל חבירו",
+        "en": "The Ran looks at how much each diner actually eats.",
+        "he": "הר״ן בוחן כמה אוכל כל אחד בפועל."
+      },
+      {
+        "source": 1,
+        "kind": "direct",
+        "quote": "מפני שמרבה בעל הבית בשבילו",
+        "en": "The commentary attributed to Rashi looks at how much food the host provides.",
+        "he": "הפירוש המיוחס לרש״י בוחן כמה נותן המארח."
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 221:5 · Amsterdam 1746 · NLI image 349",
+        "he": "יו״ד 221:5 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 349",
+        "quote": "שמא יאכל מחלקו",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169722/full/max/0/default.jpg",
+        "sha256": "bc69402f40c6cd68c38a8b13151dba941963c3c824053e9bb72c51109a1d4119"
+      }
+    ],
+    "printNote": {
+      "en": "The text names the risk of eating from the other person’s portion. It matters when and how each share was fixed.",
+      "he": "החשש הוא שאחד יאכל מחלקו של האחר. יש לברר מתי וכיצד נקבע כל חלק."
+    },
+    "evidenceSha256": "c0e2430d8dc1f5f0354d2647e5af1aa5ac58d46e528a8dc9b154414dbd95b38f"
+  },
+  "yd-228-21": {
+    "en": "Ba’er Hetev reports Maharik’s emphasis on three people who have a stake in the vow. Noda BiYehudah considers many participants jointly adopting one agreement, even without naming the group. This is one argument in his discussion of a signed text. For five people each expressly relying on all four others in one undertaking, the required three are still present. Five independent promises made in the same room would leave that premise unproved.",
+    "he": "באר היטב מביא בשם מהרי״ק את חשיבות זיקתם של השלושה לנדר. הנודע ביהודה דן ברבים שנדרו יחד בהסכמה אחת גם בלי להזכיר בפירוש את הרבים, כאחד השיקולים בדיונו במסמך חתום. בחמישה שכל אחד מהם נשבע במפורש על דעת ארבעת האחרים בעניין משותף, עדיין יש שלושה בעלי עניין. חמש הבטחות עצמאיות באותו חדר אינן מוכיחות זיקה זו.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 228:49",
+        "he": "באר היטב יורה דעה רכ״ח:מ״ט",
+        "quote": "אם אותן הג' שייכי באותו נדר",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Yoreh_De%27ah.228.49"
+      },
+      {
+        "ref": "Noda BiYehudah II, Yoreh Deah 145:7",
+        "he": "נודע ביהודה מהדורא תנינא, יורה דעה קמ״ה:ז׳",
+        "quote": "כיון שהנודרים המה הרבה יחד בשעת הסכמה זו",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_II%2C_Yoreh_Deah.145.7"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 228:21 · Amsterdam 1746 · NLI image 358",
+        "he": "יו״ד 228:21 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 358",
+        "quote": "ועל דעתן נשבע",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169731/full/max/0/default.jpg",
+        "sha256": "4644ac522a647776164b5c87e589ae37c120a8a2803bb6fe737155b71ad9ff35"
+      }
+    ],
+    "printNote": {
+      "en": "Each person in the example swears with three others in mind. The gloss makes their role explicit.",
+      "he": "בדוגמה כל אחד נשבע על דעת שלושת חבריו. ההגהה מדגישה את תפקידם."
+    },
+    "evidenceSha256": "c475da5b167b172b0408a4632f6829671cf9fc071128a5bb83734117b84d9371"
+  },
+  "yd-239-14": {
+    "en": "The Gra questions the gloss and quotes the argument from repeated Nazirite undertakings. Rashba shows that a second identical oath can matter if the first is later annulled. Thus repetition can have a purpose even without adding days. If the speaker meant two successive periods, the gloss’s arithmetic yields fourteen. Saying “seven days” twice on one day does not by itself establish that intention.",
+    "he": "הגר״א מקשה על ההגהה ומביא את הסברה מקבלת נזירות כפולה. הרשב״א מראה ששבועה שנייה זהה עשויה לחול אם נשאל על הראשונה. מכאן שהחזרה יכולה להועיל גם בלי הוספת ימים. אם הכוונה לשתי תקופות רצופות, לפי חשבון ההגהה יתקבלו ארבעה עשר יום. עצם אמירת ״שבעה ימים״ פעמיים ביום אחד אינה מוכיחה כוונה זו.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Yoreh De'ah 239:30",
+        "he": "ביאור הגר\"א על שולחן ערוך יורה דעה רל״ט:ל׳",
+        "quote": "דברי הרב ג\"כ תמוהין",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Yoreh_De%27ah.239.30"
+      },
+      {
+        "ref": "Teshuvot haRashba part V 218:2",
+        "he": "שו\"ת הרשב\"א חלק ה רי״ח:ב׳",
+        "quote": "נשאל על הראשונה, שניה חלה עליו",
+        "url": "https://www.sefaria.org/Teshuvot_haRashba_part_V.218.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 239:14 · Amsterdam 1746 · NLI image 384",
+        "he": "יו״ד 239:14 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 384",
+        "quote": "נדרו למה לי",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169757/full/max/0/default.jpg",
+        "sha256": "151bdf7e9654504922630b461fa922fff188eda198bffb214fced5a5c678dee5"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss asks what the second declaration would add if it covered only the original days.",
+      "he": "ההגהה שואלת מה תוסיף האמירה השנייה אם היא מתייחסת לאותם הימים בלבד."
+    },
+    "evidenceSha256": "931a0a43e51a87a30f1b5ded809e988f6d9840325360d2c2858aee232ae95b0b"
+  },
+  "yd-240-9": {
+    "en": "Shakh distinguishes the two formulas by when one may say them. Tashbetz reports scholars using the atonement formula for a teacher even in their books. A recording has two moments. Under the durability argument, the archived version resembles writing because it will be heard later. The speaker’s original live delivery still occurs during the first year. Neither source treats replay as a new act of speech by the speaker.",
+    "he": "הש״ך מבחין בין הנוסחים לפי זמן אמירתם. התשב״ץ מעיד על חכמים שהזכירו את רבם בנוסח הכפרה אף בספריהם. בהקלטה יש שני זמנים. לפי סברת הקיום לאורך זמן, העותק השמור דומה לכתיבה מפני שישמעו אותו גם בעתיד. האמירה החיה עצמה מתקיימת בתוך השנה. אין במקורות אלה דיון בשמיעה חוזרת כאמירה חדשה של המדבר.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 240:13:1",
+        "he": "שפתי כהן על שולחן ערוך יורה דעה ר״מ:י״ג:א׳",
+        "quote": "לאחר י\"ב חודש לא יאמר הכ\"מ",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Yoreh_De%27ah.240.13.1"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part I 122:2",
+        "he": "ספר התשב\"ץ, חלק ראשון קכ״ב:ב׳",
+        "quote": "וכן ראיתי לקצת חכמים כשמזכירים שם רבם בספריהם",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_I.122.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 240:9 · Amsterdam 1746 · NLI image 386",
+        "he": "יו״ד 240:9 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 386",
+        "quote": "מתקיימת לאחר י״ב חדש",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169759/full/max/0/default.jpg",
+        "sha256": "52c92f8f667928a089540cf8b53478bb78779439e792a444f209a38b425d21af"
+      }
+    ],
+    "printNote": {
+      "en": "The print abbreviates twelve as י״ב. The reason concerns the survival of writing beyond that period.",
+      "he": "בדפוס המספר נכתב י״ב. הטעם נוגע לקיום הכתב לאחר אותה תקופה."
+    },
+    "evidenceSha256": "24b0b6b9eb6615b2ab74e06ce257ecdd7d044cabbeb514042058e6bd1ab116b9"
+  },
+  "yd-245-17": {
+    "en": "Maharam of Rothenburg gives a further example. The employer can object to a teacher rising early to copy texts even for personal use if that impairs daytime teaching. Pitchei Teshuva cites a concern for the public even where the fast is penitential. This supports including another regular commitment if it predictably costs pupils instruction. It gives no automatic test for dismissal.",
+    "he": "מהר״ם מרוטנבורג מוסיף דוגמה. בעל הבית יכול למחות במלמד המשכים לכתוב אפילו לעצמו כשייפגע לימוד היום. פתחי תשובה מביא חשש לגזל הרבים אף בתענית על חטא. נראה שיש יסוד לכלול גם עיסוק קבוע אחר אם צפוי שיגרע מלימוד התלמידים. אין בכך מבחן אוטומטי לסילוק המלמד.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Teshuvot Maharam, Prague Edition 667:1",
+        "he": "תשובות מהר\"ם, דפוס פראג תרס״ז:א׳",
+        "quote": "שלא ישכים לכתוב לאחרים או לעצמו",
+        "url": "https://www.sefaria.org/Teshuvot_Maharam%2C_Prague_Edition.667.1"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 245:9",
+        "he": "פתחי תשובה על שולחן ערוך יורה דעה רמ״ה:ט׳",
+        "quote": "וגם גוזל את הרבים",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Yoreh_De%27ah.245.9"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 245:17 · Amsterdam 1746 · NLI image 398",
+        "he": "יו״ד 245:17 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 398",
+        "quote": "כי כל אלו הדברים גורמים",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169771/full/max/0/default.jpg",
+        "sha256": "f212d92b465bb593f38c890f02f00aabbea386fffd58baf7e9f2aebf72e948dc"
+      }
+    ],
+    "printNote": {
+      "en": "The examples share an effect on the teacher’s ability to teach well.",
+      "he": "המשותף לדוגמאות הוא הפגיעה ביכולת המלמד ללמד היטב."
+    },
+    "evidenceSha256": "d3d6a5eb4be5bffc040cdd08da90fab0c97bfa2d112d10979451249c43801679"
+  },
+  "yd-249-6": {
+    "en": "Netiv Chesed counts a loan that steadies someone at risk of poverty as charity. B’Mareh HaBazak invokes Rambam’s preventive aim when discussing an employer facing layoffs. A course fee could serve that aim before a vacancy exists if it removes a concrete obstacle to earning a living in an accessible trade. No source here guarantees that rank for any educational expense.",
+    "he": "נתיב חסד כולל בצדקה הלוואה המחזקת את ידי המתמוטט. במראה הבזק מביא את תכלית המניעה שברמב״ם בדיון על מעסיק הנאלץ לפטר עובדים. תשלום שכר לימוד עשוי לשרת תכלית זו עוד בטרם התפנתה משרה אם הוא מסיר מכשול ממשי לפרנסה במקצוע נגיש. מכאן אין לתת לכל הוצאת לימודים אותה מעלה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Netiv Chesed on Ahavat Chesed, Part I, Laws of Loans 1:19",
+        "he": "נתיב חסד על אהבת חסד, חלק ראשון, דיני מצות הלואה א׳:י״ט",
+        "quote": "דהחזקת ידי המתמוטטים בהלואת מעות הוא בכלל צדקה",
+        "url": "https://www.sefaria.org/Netiv_Chesed_on_Ahavat_Chesed%2C_Part_I%2C_Laws_of_Loans.1.19"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume VII 107:8",
+        "he": "שו\"ת במראה הבזק חלק שביעי ק״ז:ח׳",
+        "quote": "המעלה העליונה בצדקה היא לתת עבודה לאדם כדי שלא יהיה עני",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_VII.107.8"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 249:6 · Amsterdam 1746 · NLI image 404",
+        "he": "יו״ד 249:6 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 404",
+        "quote": "כדי לחזק ידו",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169777/full/max/0/default.jpg",
+        "sha256": "4d2ee3074456f6748032b9136937b2e23ff2184310713d9563da0ddbf8492bc4"
+      }
+    ],
+    "printNote": {
+      "en": "The purpose of strengthening the recipient’s position is to prevent future dependence.",
+      "he": "חיזוק ידו של המקבל נועד למנוע את תלותו באחרים בעתיד."
+    },
+    "evidenceSha256": "27f8870553f687a77ac45e0c53e6dc813ac5b79b6fd2b490aa161f8aac8414a0"
+  },
+  "yd-251-12": {
+    "en": "Kaf HaChayim describes reciprocal Purim gifts involving one poor person and two others. Bach distinguishes an ordinary charity pledge from a penalty meant to secure performance. If each payment is conditional on a guaranteed equal return around the triangle, each person escapes the intended cost. Without such an arrangement, three independent gifts of the same amount do not demonstrate evasion.",
+    "he": "כף החיים מתאר החלפה במתנות לאביונים בין עני אחד לשני עניים אחרים. הב״ח מבחין בין נדר צדקה רגיל לקנס הבא להבטיח קיום התחייבות. אם כל תשלום מותנה בהחזר מובטח ושווה דרך השלישי, כל אחד חומק מן המחיר המבוקש. בהיעדר הסדר כזה, שלוש מתנות עצמאיות בסכום זהה אינן מוכיחות הערמה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Kaf HaChayim on Shulchan Arukh, Orach Chayim 694:2:1",
+        "he": "כף החיים על שולחן ערוך אורח חיים תרצ״ד:ב׳:א׳",
+        "quote": "שזה העני יתן שתי מתנות לשני עניים",
+        "url": "https://www.sefaria.org/Kaf_HaChayim_on_Shulchan_Arukh%2C_Orach_Chayim.694.2.1"
+      },
+      {
+        "ref": "Teshuvot Bayit Chadash, HaYeshanot 37:5",
+        "he": "תשובות בית חדש, הישנות ל״ז:ה׳",
+        "quote": "דעיקר הכוונה בנדר לא היתה אלא להבטיח את ראובן",
+        "url": "https://www.sefaria.org/Teshuvot_Bayit_Chadash%2C_HaYeshanot.37.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 251:12 · Amsterdam 1746 · NLI image 407",
+        "he": "יו״ד 251:12 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 407",
+        "quote": "דא״כ אין כאן קנס",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169780/full/max/0/default.jpg",
+        "sha256": "668028ccd48eddd360980dac04935ba1e5e295c3cf9c213d5ceecbb970eb4bbd"
+      }
+    ],
+    "printNote": {
+      "en": "The printed objection concerns a payment arrangement that would eliminate the penalty. The Amsterdam printing shortens דאם כן to דא״כ.",
+      "he": "ההתנגדות שבדפוס נוגעת להסדר תשלומים שיבטל למעשה את הקנס. בדפוס אמשטרדם ״דאם כן״ מקוצר לדא״כ."
+    },
+    "evidenceSha256": "cdc272727ef9d68813f14ee72a49416ea50864ae80a1b73689bcbe02f6439bdf"
+  },
+  "yd-256-3": {
+    "en": "The Gra records two explanations for the three collectors. Discretion over individual contributions would carry over to the new fund. Immediate distribution might not. R. Uziel describes managers of charitable and educational institutions as judges. This supports the judicial analogy when the collectors themselves assess liabilities. A team merely receiving sums fixed by others does different work.",
+    "he": "הגר״א מביא שני טעמים לגביית התמחוי בשלושה. קביעת החיוב לכל תורם קיימת גם בקרן החדשה, ואילו חלוקה מיידית אינה הכרחית בה. הרב עוזיאל מגדיר ממונים על מוסדות צדקה וחינוך כדיינים. הדבר מחזק את ההשוואה לדין כשהגובים עצמם קובעים את החיובים. צוות שרק מקבל סכומים שקבעו אחרים ממלא תפקיד שונה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Yoreh De'ah 256:6",
+        "he": "ביאור הגר\"א על שולחן ערוך יורה דעה רנ״ו:ו׳",
+        "quote": "כפי' הרי\"ף ורמב\"ם",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Yoreh_De%27ah.256.6"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume IV, Choshen Mishpat 4:12",
+        "he": "משפטי עוזיאל, חלק ד, חושן משפט ד׳:י״ב",
+        "quote": "שהרי כל פעולות הצדקה הן בכלל דין",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_IV%2C_Choshen_Mishpat.4.12"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "reported",
+        "quote": "כפי' הרי\"ף ורמב\"ם",
+        "en": "The Gra associates the variable assessment explanation with Rif and Rambam.",
+        "he": "הגר״א מייחס את טעם חיוב הסכום המשתנה לרי״ף ולרמב״ם."
+      },
+      {
+        "source": 0,
+        "kind": "reported",
+        "quote": "תמחוי בג' מפני שהוא על אתר",
+        "en": "The Gra cites the Jerusalem Talmud’s emphasis on immediacy alongside Rashi.",
+        "he": "הגר״א מציין את טעם המיידיות בירושלמי בהתאם לפירוש רש״י."
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 256:3 · Amsterdam 1746 · NLI image 411",
+        "he": "יו״ד 256:3 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 411",
+        "quote": "לפי שאינו דבר קצוב",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169784/full/max/0/default.jpg",
+        "sha256": "90203e5fbcc404214877171a6384d0bd2f0c27eaee6f4e369542cdd4a6d8bb72"
+      }
+    ],
+    "printNote": {
+      "en": "The amount is variable, so the collectors must consider what each person should give.",
+      "he": "הסכום אינו קצוב ולכן על הגבאים לבחון כמה ראוי שייתן כל אחד."
+    },
+    "evidenceSha256": "7c442fc9c65f360d9e90fc574fc77117cf1d30861b894b063e5518711458a8c0"
+  },
+  "yd-259-2": {
+    "en": "The Gra asks whether a donor knew the custom or it was public knowledge. Eliyah Rabbah treats a prevailing practice about scrolls as an implied condition. Maharik infers intent from established dowry practice. By analogy, a well-known practice specifically covering benches could support the same inference. Evidence about scrolls alone cannot establish what donors expect for furnishings.",
+    "he": "הגר״א בוחן אם הנותן ידע על המנהג או שהמנהג מפורסם. אליה רבה רואה במנהג הנוגע לספרי תורה תנאי משתמע. מהרי״ק מסיק על דעת הנותן ממנהג קבוע בנדוניות. בדומה לכך מנהג ידוע החל במפורש על ספסלים עשוי לשמש אומדנה. מנהג בספרי תורה לבדו אינו מלמד מה מצפה תורם רהיטים.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Yoreh De'ah 259:11",
+        "he": "ביאור הגר\"א על שולחן ערוך יורה דעה רנ״ט:י״א",
+        "quote": "דוקא שידע מהתקנה או שהוא מפורסם",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Yoreh_De%27ah.259.11"
+      },
+      {
+        "ref": "Eliyah Rabbah on Shulchan Arukh, Orach Chayim 153:21",
+        "he": "אליה רבה על שלחן ערוך אורח חיים קנ״ג:כ״א",
+        "quote": "כיון דהמנהג כן הוה ליה כאילו התנה בתחילה",
+        "url": "https://www.sefaria.org/Eliyah_Rabbah_on_Shulchan_Arukh%2C_Orach_Chayim.153.21"
+      },
+      {
+        "ref": "Teshuvot Maharik 73:1",
+        "he": "שו\"ת מהרי\"ק ע״ג:א׳",
+        "quote": "שכל הנושא ונותן על מנהג המדינה הוא סומך",
+        "url": "https://www.sefaria.org/Teshuvot_Maharik.73.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 259:2 · Amsterdam 1746 · NLI image 416",
+        "he": "יו״ד 259:2 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 416",
+        "quote": "ולב ב״ד מתנה על זה",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169789/full/max/0/default.jpg",
+        "sha256": "7756b202cb3fb321805675114a24b0b4e68c96c8ce25a96b053bc46506619b09"
+      }
+    ],
+    "printNote": {
+      "en": "The gloss links the donor’s intention to settled custom and mentions a court stipulation.",
+      "he": "ההגהה קושרת את דעת המקדיש למנהג קבוע ומזכירה תנאי בית דין."
+    },
+    "evidenceSha256": "261434a3bf52b37334974a79427e83103c2d84fbc174817e3a8277ac2a63ee4c"
+  },
+  "yd-280-2": {
+    "en": "R. Akiva Eiger reports She’erit Yosef distinguishing conspicuous age from a defect in one sheet. Taz discusses validity after replacement, and LaKelal VeLaPerat combines little visible difference with urgency. An unused sheet from the same batch might look new beside worn sheets. An actual match strengthens the case for leniency after the fact. It leaves the initial choice outside urgent circumstances uncertain.",
+    "he": "רבי עקיבא איגר מביא משארית יוסף הבחנה בין יושן ניכר לפסול ביריעה אחת. הט״ז דן בכשרות בדיעבד, ולכלל ולפרט מצרף שינוי קטן לשעת הדחק. יריעה שנשמרה מאותה אצווה עלולה להיראות חדשה לצד יריעות שהתבלו. התאמה בפועל מחזקת את הצד להקל בדיעבד. הבחירה לכתחילה שלא בשעת הדחק עדיין טעונה בירור.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Rabbi Akiva Eiger on Shulchan Arukh, Yoreh De'ah 280:6",
+        "he": "הגהות רבי עקיבא איגר על שלחן ערוך יורה דעה ר״פ:ו׳",
+        "quote": "דדוקא בבלה שהיא ישינה עד מאד",
+        "url": "https://www.sefaria.org/Rabbi_Akiva_Eiger_on_Shulchan_Arukh%2C_Yoreh_De%27ah.280.6"
+      },
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Yoreh De'ah 280:5",
+        "he": "טורי זהב על שולחן ערוך יורה דעה ר״פ:ה׳",
+        "quote": "נראה דבדיעבד אינו פוסל בזה",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Yoreh_De%27ah.280.5"
+      },
+      {
+        "ref": "LaKelal VeLaPerat, Volume III, 21 Sefer Torah 2:14",
+        "he": "לַכְּלָל וְלַפְּרָט, חלק ג, שער כא; ספר התורה וקריאתו ב׳:י״ד",
+        "quote": "אין השינוי גדול והשעה דחוקה",
+        "url": "https://www.sefaria.org/LaKelal_VeLaPerat%2C_Volume_III%2C_21_Sefer_Torah.2.14"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 280:2 · Amsterdam 1746 · NLI image 443",
+        "he": "יו״ד 280:2 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 443",
+        "quote": "שא״א שיהיו אותם שמחליף דומות",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169816/full/max/0/default.jpg",
+        "sha256": "21e7b6bada01379e4f32caacba1d2400b841554a8f862f681aa560896cc47754"
+      }
+    ],
+    "printNote": {
+      "en": "The difficulty of matching the replacement sheets is the reason for requiring a group of similar ones. The Amsterdam printing abbreviates שאי אפשר as שא״א.",
+      "he": "הקושי להתאים את היריעות החלופיות הוא הטעם לדרישת קבוצה של יריעות דומות. בדפוס אמשטרדם ״שאי אפשר״ מקוצר לשא״א."
+    },
+    "evidenceSha256": "ef21cabaab65d629ff42eb69e99e91d37bd616900a72db403e39cdd7b0c989cb"
+  },
+  "yd-286-6": {
+    "en": "Rashi describes the posts as having no entrance function. B’Mareh HaBazak likewise exempts columns used exclusively to brace a ceiling. An intentional doorway already marking passage would remove that factual premise even if it also supports a roof. A plan for a gate someday leaves a different question. Neither source decides when a planned entrance acquires its present function.",
+    "he": "רש״י מתאר פצימין שאינם לשם פתח. גם במראה הבזק פוטר עמודים שנועדו לחיזוק התקרה בלבד. אם העמודים כבר מגדירים מעבר שנועד לפתח, הנחת הפטור הזו חסרה גם כשהם תומכים בגג. תכנון שער לעתיד מעורר שאלה אחרת. אין כאן הכרעה מתי תכנון פתח מקנה לו תפקיד בהווה.",
+    "cat": "R",
+    "sources": [
+      {
+        "ref": "Rashi on Menachot 33b:9:4",
+        "he": "רש\"י על מנחות ל״ג ב:ט׳:ד׳",
+        "quote": "חיזוק לתקרה הוא דעבידי הפצימין ולא לשום פתח",
+        "url": "https://www.sefaria.org/Rashi_on_Menachot.33b.9.4"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume V 90:7",
+        "he": "שו\"ת במראה הבזק חלק חמישי צ׳:ז׳",
+        "quote": "נועדו אך ורק לחיזוק התקרה",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_V.90.7"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 286:6 · Amsterdam 1746 · NLI image 447",
+        "he": "יו״ד 286:6 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 447",
+        "quote": "מפני שהפצימין להעמיד התקרה",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169820/full/max/0/default.jpg",
+        "sha256": "97799cb1605bd0692538cc30b457bc42bd487df7b07baaed16b1c671d594aa26"
+      }
+    ],
+    "printNote": {
+      "en": "The posts in the example support the roof. The proposal adds a future use as a doorway.",
+      "he": "הפצימין שבדוגמה מעמידים את התקרה. בשאלה נוסף ייעוד עתידי לפתח."
+    },
+    "evidenceSha256": "23422f3d3ae835ddf611e7bff18618e915ba8a889ca3b4598245a8a06adf15d5"
+  },
+  "yd-295-4": {
+    "en": "Taz explains that roots penetrate to the vine. Shakh distinguishes planting directly above it from planting beside it by the direction of root growth. R. Uziel considers nourishment through an intervening medium in a different question about growing on water. If roots actually reach the vine through the barrier, the concern remains. Mere passage of moisture or nutrients cannot establish that penetration or assign the barrier the reduced soil depth allowed for hard rock.",
+    "he": "הט״ז מסביר שהשורשים חודרים עד הגפן. הש״ך מבחין בין זריעה מעליה לזריעה בצדה לפי כיוון השורשים. הרב עוזיאל דן ביניקה דרך מצע אחר בשאלה שונה על זריעה במים. אם השורשים מגיעים בפועל מבעד לחציצה אל הגפן, החשש עומד בעינו. מעבר לחות או חומרי הזנה לבדו אינו מוכיח חדירה זו ואינו מקנה לחומר את שיעור העפר המופחת של סלע קשה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Yoreh De'ah 295:3",
+        "he": "טורי זהב על שולחן ערוך יורה דעה רצ״ה:ג׳",
+        "quote": "משום דזרעים מפלשי' עד הגפן",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Yoreh_De%27ah.295.3"
+      },
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 295:5:1",
+        "he": "שפתי כהן על שולחן ערוך יורה דעה רצ״ה:ה׳:א׳",
+        "quote": "לפי ששרשי הזרעים יורדים כנגדן ונכנסין בתוך הגפן",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Yoreh_De%27ah.295.5.1"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume VI, Addenda 6:21",
+        "he": "משפטי עוזיאל, חלק ו, מלואים ו׳:כ״א",
+        "quote": "ויונקים ממנו בדרך ישרה, או בעקיפין",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_VI%2C_Addenda.6.21"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 295:4 · Amsterdam 1746 · NLI image 457",
+        "he": "יו״ד 295:4 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 457",
+        "quote": "מפני שנשרש בה",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169830/full/max/0/default.jpg",
+        "sha256": "33ee5453f12038656596e94a8f39ac1d4a249ff16248ce3edf96cd099b9afa0b"
+      }
+    ],
+    "printNote": {
+      "en": "The text ties the distinction to whether the plant takes root in the intervening material.",
+      "he": "ההבחנה בסעיף תלויה בשאלה אם הצמח משתרש בחומר החוצץ."
+    },
+    "evidenceSha256": "2d7a4050a981be3d536671b2be52c6a1545d14d583e73b9ce21631d4f035e377"
+  },
+  "yd-297-23": {
+    "en": "Rambam explains that a single furrow yields too little to be worthwhile. Tosafot Yom Tov requires genuine testing intent and notes the separate problem of appearances. In a different planting pattern R. Uziel asks how intertwined leaves make the rows look. Where growers regularly harvest one furrow, its size no longer signals a test. On the appearance reading, the planter’s private intention alone would be insufficient.",
+    "he": "הרמב״ם מסביר שהתועלת מתלם בודד מועטת מכדי להצדיק את זריעתו. תוספות יום טוב מצריך כוונת בדיקה ממש ומציין גם חשש מראית עין. בצורת זריעה אחרת הרב עוזיאל בוחן כיצד הסתבכות העלים משפיעה על מראה השורות. במקום שבו רגילים לקצור תלם בודד, גודלו כבר אינו מעיד על בדיקה. לפי חשש מראית עין לא תספיק כוונת הזורע לבדה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Rambam on Mishnah Kilayim 2:7:2",
+        "he": "רמב\"ם על משנה כלאים ב׳:ז׳:ב׳",
+        "quote": "שאין אדם זורע תלם אחד של פשתן",
+        "url": "https://www.sefaria.org/Rambam_on_Mishnah_Kilayim.2.7.2"
+      },
+      {
+        "ref": "Tosafot Yom Tov on Mishnah Kilayim 2:7:6",
+        "he": "תוספות יום טוב על משנה כלאים ב׳:ז׳:ו׳",
+        "quote": "דוקא במתכוין לבדוק שרי",
+        "url": "https://www.sefaria.org/Tosafot_Yom_Tov_on_Mishnah_Kilayim.2.7.6"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume VI, Yoreh De'ah 85:22",
+        "he": "משפטי עוזיאל, חלק ו, יורה דעה חלק ג פ״ה:כ״ב",
+        "quote": "מסתבכין העלין ונראה כאלו נזרע בערבוביא",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_VI%2C_Yoreh_De%27ah.85.22"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 297:23 · Amsterdam 1746 · NLI image 468",
+        "he": "יו״ד 297:23 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 468",
+        "quote": "שהרואה יודע שאין דרך לזרוע תלם אחד",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169841/full/max/0/default.jpg",
+        "sha256": "30a6f575d6dbd91b3c1ed0ff9d25e29482d0dd88c0f25234e33df1d09023d829"
+      }
+    ],
+    "printNote": {
+      "en": "The observer recognizes an unusual pattern of sowing. Local practice supplies that expectation.",
+      "he": "הרואה מזהה דפוס זריעה חריג. ההרגל המקומי הוא הבסיס לציפייה זו."
+    },
+    "evidenceSha256": "8f335139b094b35fde736d2ba5c5d3347fccdc85190651d22d0e9644d1887528"
+  },
+  "yd-300-4": {
+    "en": "Taz asks whether the outer garment must be taken off even partly before the inner can be removed. Havot Yair compares a lower cap trapped by the upper cap’s fastening and records varied stocking practice. If the side opening lets the inner stocking slide out while the outer stays fully in place, that form of connection appears absent. Having to roll down the outer stocking first would change the test.",
+    "he": "הט״ז בוחן אם צריך להתחיל להפשיט את הבגד העליון אפילו במקצת כדי להסיר את התחתון. חוות יאיר משווה למצנפת תחתונה המעוכבת בקשר העליונה ומתעד מנהגים שונים בבתי שוקיים. אם הפתח הצדדי מאפשר להוציא את הגרב התחתונה כשהעליונה נשארת כולה במקומה, לכאורה אין כאן חיבור מסוג זה. צורך להפשיל תחילה את העליונה משנה את המבחן.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Yoreh De'ah 300:10",
+        "he": "טורי זהב על שולחן ערוך יורה דעה ש׳:י׳",
+        "quote": "דכל שצריך הפשטת העליון תחלה אפילו מקצת ממנו יש איסור",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Yoreh_De%27ah.300.10"
+      },
+      {
+        "ref": "Havot Yair 143:8",
+        "he": "חוות יאיר קמ״ג:ח׳",
+        "quote": "עד שיתיר קשר של העליונה",
+        "url": "https://www.sefaria.org/Havot_Yair.143.8"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 300:4 · Amsterdam 1746 · NLI image 474",
+        "he": "יו״ד 300:4 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 474",
+        "quote": "הוי כחבור ולא דמי",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169847/full/max/0/default.jpg",
+        "sha256": "d1836981568e4d53c7d5b93106c5439d91671302003d2cacfc32581af6b7236d"
+      }
+    ],
+    "printNote": {
+      "en": "The cited view treats the order in which the stockings can be removed as evidence of connection.",
+      "he": "הדעה המובאת לומדת מסדר הפשטת הגרביים על החיבור ביניהם."
+    },
+    "evidenceSha256": "49dce2debc60ef9ed6808f3583ae7af8ca283a84c78567b77604abdc095220c9"
+  },
+  "yd-331-89": {
+    "en": "Rash of Sens allows gathering figs in one’s lap at the top of the tree provided they are not brought down into the courtyard. Maharit considers how the courtyard acquires its role in fixing tithes under the dispute about entering a house. That leaves two possible boundaries. Is descent into the courtyard measured by height or by leaving the tree for an independent support? A ladder level with the branches tests precisely that distinction.",
+    "he": "הר״ש משאנץ מתיר למלא את חיקו בראש התאנה בתנאי שלא יוריד את הפירות לחצר. המהרי״ט דן במקור כוחה של החצר לקבוע למעשר במחלוקת על ראיית פני הבית. עדיין יש לברר מה נחשב ירידה לחצר. האם הגובה קובע או המעבר מן האילן אל משען עצמאי? סולם בגובה הענפים מעמיד את ההבחנה הזו למבחן.",
+    "cat": "R",
+    "sources": [
+      {
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:8:5",
+        "he": "ר\"ש משאנץ על משנה מעשרות ג׳:ח׳:ה׳",
+        "quote": "ובלבד שלא יוריד למטה בחצר",
+        "url": "https://www.sefaria.org/Rash_MiShantz_on_Mishnah_Maasrot.3.8.5"
+      },
+      {
+        "ref": "Teshuvot Maharit, I 76:2",
+        "he": "שו\"ת מהרי\"ט, חלק א ע״ו:ב׳",
+        "quote": "אפילו חצר קובעת למעשרות",
+        "url": "https://www.sefaria.org/Teshuvot_Maharit%2C_I.76.2"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 331:89 · Amsterdam 1746 · NLI image 508",
+        "he": "יו״ד 331:89 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 508",
+        "quote": "שאין אויר חצר קובע למעשר",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169881/full/max/0/default.jpg",
+        "sha256": "ebf81a3ab8339dda85516dc9715463c1be6857ef0c2bf24e6d624798b84c5a6e"
+      }
+    ],
+    "printNote": {
+      "en": "The explanation expressly refers to the air above the courtyard. The example places the picker in the tree.",
+      "he": "הטעם מזכיר במפורש את אוויר החצר. בדוגמה הקוטף בראש התאנה."
+    },
+    "evidenceSha256": "9cb8f918879497f1d1f846dbbe95f6ec1411ab1744b77e730ec54ab53da59a7c"
+  },
+  "yd-331-117": {
+    "en": "Rambam records R. Yose’s permission to send definite untithed produce with notice and rejects it as the governing view. Tosafot Yom Tov identifies the risk that a sender might omit notice. Shoel uMeshiv discusses a fig case where anticipated reliance shapes conduct. Written acceptance addresses reliance in this delivery. A general safeguard against other deliveries without notice could still apply. These sources give no written exception.",
+    "he": "הרמב״ם מביא את היתר רבי יוסי לשלוח טבל ודאי בהודעה ופוסק שאין הלכה כמותו. תוספות יום טוב מבהיר את החשש שהשולח ישמיט את ההודעה. השואל ומשיב דן בתאנים כשהציפייה שאחר יסמוך עליו משפיעה על המעשה. קבלת אחריות בכתב מטפלת בהסתמכות במשלוח הזה. עדיין עשוי לעמוד חשש כללי למשלוחים אחרים בלי הודעה. אין כאן היתר מיוחד לכתב.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Rambam on Mishnah Demai 3:3:3",
+        "he": "רמב\"ם על משנה דמאי ג׳:ג׳:ג׳",
+        "quote": "ואין הלכה כר' יוסי",
+        "url": "https://www.sefaria.org/Rambam_on_Mishnah_Demai.3.3.3"
+      },
+      {
+        "ref": "Tosafot Yom Tov on Mishnah Demai 3:3:5",
+        "he": "תוספות יום טוב על משנה דמאי ג׳:ג׳:ה׳",
+        "quote": "שמא אם נתיר לו זה ישלח לו ולא יודיענו",
+        "url": "https://www.sefaria.org/Tosafot_Yom_Tov_on_Mishnah_Demai.3.3.5"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura I 3:115:2",
+        "he": "שואל ומשיב מהדורא קמא ג׳:קט״ו:ב׳",
+        "quote": "ומטעם דחש שמא יסמוך עליו",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.3.115.2"
+      }
+    ],
+    "views": [
+      {
+        "source": 0,
+        "kind": "reported",
+        "quote": "מותר לו לשלוח טבל ולהודיע",
+        "en": "Rambam reports R. Yose’s permission with notice for definite untithed produce.",
+        "he": "הרמב״ם מביא את היתר רבי יוסי בטבל ודאי בהודעה."
+      },
+      {
+        "source": 0,
+        "kind": "direct",
+        "quote": "ואין הלכה כר' יוסי",
+        "en": "Rambam declines to follow R. Yose.",
+        "he": "הרמב״ם פוסק שלא כרבי יוסי."
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 331:117 · Amsterdam 1746 · NLI image 510",
+        "he": "יו״ד 331:117 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 510",
+        "quote": "שמא יסמכו זה על זה ויאכל טבל",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169883/full/max/0/default.jpg",
+        "sha256": "17021595caef70813072eee8ee2c1b40c06b68877b12cd994cc101f320807f79"
+      }
+    ],
+    "printNote": {
+      "en": "The printed warning concerns each party relying on the other to tithe the produce.",
+      "he": "האזהרה מתייחסת לכך שכל צד עלול לסמוך על האחר שיעשר את הפירות."
+    },
+    "evidenceSha256": "905c522be7577ab748ce3d241730f52ca4629578c4d3b688674bad75726ddcab"
+  },
+  "yd-335-4": {
+    "en": "The Ran pinpoints the visitor’s mistaken belief that the patient has recovered. B’Mareh HaBazak cites Ramban on the visitor’s obligation to pray. Knowing the pattern of evening deterioration weakens that mistaken inference if the visitor remembers it at the bedside. Knowledge alone does not ensure prayer and neither source explicitly changes the recommended hours.",
+    "he": "הר״ן ממקד את החשש בטעות המבקר הסבור שהחולה נתרפא. במראה הבזק מביא את דברי הרמב״ן על חובת המבקר להתפלל. ידיעת ההחמרה הקבועה בערב מחלישה את החשש לטעות אם המבקר זוכר זאת ליד מיטת החולה. ידיעה בלבד אינה מבטיחה תפילה ואין כאן שינוי מפורש בשעות הביקור המומלצות.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Ran on Nedarim 40a:8:2",
+        "he": "ר\"ן על נדרים מ׳ א:ח׳:ב׳",
+        "quote": "וכסבור המבקר שנתרפא ואין צריך לבקש רחמים עליו",
+        "url": "https://www.sefaria.org/Ran_on_Nedarim.40a.8.2"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume II 86:5",
+        "he": "שו\"ת במראה הבזק חלק שני פ״ו:ה׳",
+        "quote": "לא יצא ידי חובת מצוות ביקור-חולים",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_II.86.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 335:4 · Amsterdam 1746 · NLI image 521",
+        "he": "יו״ד 335:4 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 521",
+        "quote": "מפני שכל חולה מיקל עליו",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169894/full/max/0/default.jpg",
+        "sha256": "a8f9471054ce2e3c7110e627de729afcfd79b07153a155c479208c051f2f0070"
+      }
+    ],
+    "printNote": {
+      "en": "The concern is what the visitor might conclude from the patient’s morning improvement.",
+      "he": "החשש הוא מפני המסקנה שיסיק המבקר מההקלה שחלה אצל החולה בבוקר."
+    },
+    "evidenceSha256": "6d22975e5796b67551ccf9c34560983210f007adaa4e393dd69ea89da55c39a4"
+  },
+  "yd-378-1": {
+    "en": "Ba’er Hetev reports Taz placing responsibility on the neighbors to prevent the mourner having to use personal food. LaKelal VeLaPerat considers even a dependent son preparing the meal for his father and draws on Jacob’s example. If a colleague supplies the meal from independent resources without expecting repayment, that meets the practical aim. Who must see to the meal if nobody volunteers is a separate question.",
+    "he": "באר היטב מביא בשם הט״ז שעל השכנים לדאוג שלא ייאלץ האבל לאכול משלו. לכלל ולפרט דן אפילו בבן הסמוך על שולחן אביו המכין לו את ההבראה ולומד ממעשה יעקב. אם עמית מספק את הסעודה משלו בלי ציפייה לתמורה, לכאורה מתקיימת התכלית המעשית. השאלה מי חייב לדאוג לסעודה בהיעדר מתנדב עומדת בפני עצמה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 378:1",
+        "he": "באר היטב יורה דעה שע״ח:א׳",
+        "quote": "דעיקר מצוה על השכנים שלא יגרמו שיצטרך לאכול משלו",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Yoreh_De%27ah.378.1"
+      },
+      {
+        "ref": "LaKelal VeLaPerat, Volume II, 15 Mourning and Burial 15:21",
+        "he": "לַכְּלָל וְלַפְּרָט, חלק ב, שער טו; אבלות וקבורה ט״ו:כ״א",
+        "quote": "בעת שהכין סעודת הבראה לאביו",
+        "url": "https://www.sefaria.org/LaKelal_VeLaPerat%2C_Volume_II%2C_15_Mourning_and_Burial.15.21"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 378:1 · Amsterdam 1746 · NLI image 557",
+        "he": "יו״ד 378:1 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 557",
+        "quote": "כדי שלא יאכל משלו",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169930/full/max/0/default.jpg",
+        "sha256": "ed624f13ae199993ebd5c33b9b8aa6104546afa4c77dc96ec9894a76b027e272"
+      }
+    ],
+    "printNote": {
+      "en": "The stated purpose of the first meal is that the mourner should eat food supplied by someone else.",
+      "he": "הטעם שניתן לסעודה הראשונה הוא שלא יאכל האבל משלו."
+    },
+    "evidenceSha256": "9b91778d47c8394abb9c151697b5e317b9b8dd0185e92022a510937c08652c15"
+  },
+  "yd-380-21": {
+    "en": "Pitchei Teshuva reports Ra’anach rejecting a private profit arrangement because outsiders do not know of it. Halakhot Ketanot distinguishes unidentifiable tools from a recognizable business location. If the shop is publicly associated with the mourner, two other partners at the counter leave that association intact. The inference depends on what outsiders can identify and takes no position on the separate dispute over work in private.",
+    "he": "פתחי תשובה מביא בשם הראנ״ח שהסדר רווחים פרטי אינו מועיל מפני שאינו ידוע לכול. הלכות קטנות מבחין בין כלים שאינם ניכרים למקום עסק מוכר. אם החנות מזוהה בציבור עם האבל, נוכחות שני השותפים האחרים בדלפק אינה מוחקת זיקה זו. ההסקה תלויה במה שניכר לאחרים ואינה מכריעה במחלוקת הנפרדת על מלאכה בצנעה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 380:6",
+        "he": "פתחי תשובה על שולחן ערוך יורה דעה ש״פ:ו׳",
+        "quote": "דלאו כולי עלמא ידעי שהתנו מתחלה",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Yoreh_De%27ah.380.6"
+      },
+      {
+        "ref": "Halakhot Ketanot, Part I 157:1",
+        "he": "הלכות קטנות, חלק א קנ״ז:א׳",
+        "quote": "ולא דמי לשותפין (יו\"ד סי' ש\"פ סעיף כ\"א) דהתם מקומו ניכר",
+        "url": "https://www.sefaria.org/Halakhot_Ketanot%2C_Part_I.157.1"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 380:21 · Amsterdam 1746 · NLI image 560",
+        "he": "יו״ד 380:21 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 560",
+        "quote": "שלא יעשה השותף בפרהסיא",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169933/full/max/0/default.jpg",
+        "sha256": "488aaf44e0a917c40752cbeb27889c6e8ceb7ee342a463e21245277973b8bde4"
+      }
+    ],
+    "printNote": {
+      "en": "The restriction on a partner names work in public. The next words distinguish activity in private.",
+      "he": "ההגבלה על השותף מזכירה עשייה בפרהסיה. ההמשך מבחין בינה לבין עשייה בצנעה."
+    },
+    "evidenceSha256": "e5fb452f6c371cfbf21260c607161848964f777de6c8e9d5e9cbf1f27a2fa40a"
+  },
+  "yd-400-1": {
+    "en": "Pitchei Teshuva reports Chatam Sofer’s counterexample of a priest who regularly leaves before the Torah reading. B’Mareh HaBazak treats a rabbi’s conspicuous absence from a communal Purim meal as significant. If everyone recognizes the same ark opener every Shabbat and substitutes are virtually unknown, the absence could communicate mourning. Routine rotation would weaken that inference. The sources do not assign the ark opening the status of an aliyah.",
+    "he": "פתחי תשובה מביא בשם החתם סופר דוגמה הפוכה של כהן שרגיל לצאת לפני הקריאה. במראה הבזק מייחס משקל להיעדרות הבולטת של רב מסעודת פורים קהילתית. אם הכול מכירים את הפותח הקבוע של הארון בכל שבת וכמעט לעולם אין לו מחליף, היעדרותו עשויה להעיד על אבלות. תורנות רגילה מחלישה את ההסקה. אין במקורות אלה השוואה של מעמד הפתיחה למעמד העלייה.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 400:4",
+        "he": "פתחי תשובה על שולחן ערוך יורה דעה ת׳:ד׳",
+        "quote": "במקום דכהן רגיל לצאת מבהכ\"נ",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Yoreh_De%27ah.400.4"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume IX 16:5",
+        "he": "שו\"ת במראה הבזק חלק תשיעי ט״ז:ה׳",
+        "quote": "כיוון שחסרונו של הרב יהיה בולט מאוד",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_IX.16.5"
+      }
+    ],
+    "scans": [
+      {
+        "en": "YD 400:1 · Amsterdam 1746 · NLI image 575",
+        "he": "יו״ד 400:1 · אמשטרדם תק״ו · הספרייה הלאומית, תצלום 575",
+        "quote": "שלישי בכל שבת",
+        "url": "https://iiif.nli.org.il/IIIFv21/FL90169948/full/max/0/default.jpg",
+        "sha256": "3b529c37a6c85da75cfe000cf44128eb76458ebc7ffa2d9616812b8fa2dd9008"
+      }
+    ],
+    "printNote": {
+      "en": "The passage ties the public signal to a practice repeated every Shabbat, specifically the third aliyah.",
+      "he": "הסעיף קושר את ההיכר הציבורי לנוהג שחזר בכל שבת, קריאת השלישי."
+    },
+    "evidenceSha256": "f36fe364d713acdc00b71bbf0f0146034a85cd6a1a7dfdf58efe4d01654e4822"
+  }
+}

@@ -91,7 +91,7 @@ def fetch(lookup):
         path = "v3/texts/" + quote(slug) + "?version=hebrew"
         with urlopen("https://www.sefaria.org/api/" + path, timeout=45) as stream:
             return list(text_passages(json.load(stream)))
-    require(re.fullmatch(r"[A-Za-z_,.0-9]+", lookup), f"Invalid lookup {lookup}")
+    require(re.fullmatch(r"[A-Za-z_,.0-9']+", lookup), f"Invalid lookup {lookup}")
     url = "https://www.sefaria.org/api/links/" + quote(lookup) + "?with_text=1"
     with urlopen(url, timeout=45) as stream:
         return json.load(stream)
