@@ -1,0 +1,130 @@
+{
+  "eh-2-11": [
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "For Tashbetz, divorce alone cannot prevent a meeting between unrecognized siblings.",
+      "he": "לתשב״ץ גירושין לבדם אינם מונעים מפגש בין אחים שאינם מכירים.",
+      "quote": "אם כן הכל תלוי בבנים ולא באשה"
+    },
+    {
+      "source": 2,
+      "kind": "direct",
+      "en": "Beit Meir suggests restricting the rule to concurrent marriages, since young children usually accompany their father.",
+      "he": "בית מאיר מציע לצמצם לנישואין במקביל כי הילדים הקטנים הולכים בדרך כלל עם האב.",
+      "quote": "על הרוב מוליך בניו הקטנים עמו"
+    }
+  ],
+  "eh-17-26": [
+    {
+      "source": 0,
+      "kind": "direct",
+      "en": "In the cold he assumes freezing prevented the change.",
+      "he": "בקור הוא מניח שהקיפאון מנע את השינוי.",
+      "quote": "בימי הקור מעידין עליו אפילו אחר כמה ימים"
+    },
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "Chelkat Mechokek questioned whether later observation of freezing proved continuous preservation after removal from water.",
+      "he": "חלקת מחוקק הסתפק אם קיפאון שנצפה אחר כך מוכיח שימור רצוף מעת ההוצאה מהמים.",
+      "quote": "אולי בעת שהוציאוהו לא היה נקרש"
+    }
+  ],
+  "eh-22-8": [
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "Beit Shmuel reads Tosafot as removing the prohibition in the ordinary case.",
+      "he": "בית שמואל קורא בתוספות שאין איסור במקרה הרגיל.",
+      "quote": "כשטו' תוס' דליכ' איסור"
+    },
+    {
+      "source": 3,
+      "kind": "reported",
+      "en": "Ba’er Hetev reports that Rashi retains the prohibition but excludes lashes.",
+      "he": "באר היטב מביא בשם רש״י שהאיסור נשאר אך אין לוקים.",
+      "quote": "ולרש\"י אסור ואין לוקין"
+    }
+  ],
+  "eh-31-3": [
+    {
+      "source": 0,
+      "kind": "reported",
+      "en": "Rambam’s test concerns the ability to transport the object.",
+      "he": "לפי הרמב״ם בודקים אם החפץ יכול להגיע למקום אחר.",
+      "quote": "דוקא בדבר המתקיים להוליך אותו למקום אחר"
+    },
+    {
+      "source": 1,
+      "kind": "reported",
+      "en": "Tosafot consider what a visitor from the other place might infer.",
+      "he": "לתוספות חוששים למסקנה שיסיק אורח מהמקום האחר.",
+      "quote": "יש חשש קידושין כי חיישינן שמא יש"
+    }
+  ],
+  "eh-38-10": [
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "Beit Shmuel traces the exception in the Rema to a responsum of Rivash.",
+      "he": "בית שמואל מייחס את חריג הרמ״א ללימוד מתשובת הריב״ש.",
+      "quote": "דין זה הוציא הרב מתשו' ריב\"ש"
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "He objects that fulfillment of the express silence condition should control here.",
+      "he": "הוא מקשה שכאן קיום התנאי המפורש של שתיקה הוא הקובע.",
+      "quote": "אבל אם מתנה על מנת שישתוק כל שנתקיים התנאי מקודשת"
+    }
+  ],
+  "eh-50-3": [
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "Taz reports Raavad’s objection that indirect causation does not make the other side pay for an expense voluntarily incurred.",
+      "he": "הט״ז מביא את השגת הראב״ד שגרימה עקיפה אינה מחייבת בתשלום מה שהוציא אדם מרצונו.",
+      "quote": "איבוד ממון שבעל הממון עושה אעפ\"י שזה גורם לו פטור"
+    },
+    {
+      "source": 3,
+      "kind": "reported",
+      "en": "Beit Shmuel reports Maggid Mishneh’s distinction between investing for profit and spending to follow custom.",
+      "he": "בית שמואל מביא את הבחנת המגיד משנה בין הוצאה לשם רווח להוצאה מכוח מנהג.",
+      "quote": "אבל כאן לא היה כוונתו להרויח אלא להתנהג כמנהג"
+    }
+  ],
+  "eh-119-7": [
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "Terumat HaDeshen allows the residence arrangement in the specified small town with distant houses.",
+      "he": "תרומת הדשן מתיר את סידור המגורים שנשאל עליו בעיירה בבתים מרוחקים.",
+      "quote": "יראה דאין איסור בדבר במה שהם דרים בעניין זה"
+    },
+    {
+      "source": 3,
+      "kind": "direct",
+      "en": "Chelkat Mechokek questions the proof for leniency, especially where suspicion has arisen.",
+      "he": "חלקת מחוקק מפקפק בראיה להקל ובייחוד במקום חשד.",
+      "quote": "נראה דאין להקל בפשיטות בזה"
+    }
+  ],
+  "eh-169-12": [
+    {
+      "source": 0,
+      "kind": "direct",
+      "en": "Beit Shmuel proposes supported standing for a weak levir.",
+      "he": "בית שמואל מציע עמידה בסיוע ליבם חלש.",
+      "quote": "ואם יבם חלש או זקן נותנין לו מקל בידו לסמוך עליו"
+    },
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "He also reports a view allowing removal of the shoe while seated from the outset.",
+      "he": "הוא מביא גם דעה המתירה מלכתחילה את חליצת המנעל בישיבה.",
+      "quote": "אפילו לכתחלה חליצת המנעל מות' בישיבה"
+    }
+  ]
+}

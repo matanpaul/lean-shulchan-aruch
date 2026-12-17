@@ -7,7 +7,7 @@ const endpoint='https://api.github.com/repos/matanpaul/lean-shulchan-aruch/issue
 const script=fs.readFileSync(__dirname+'/src/community.js','utf8')
 const library={}
 vm.runInNewContext(fs.readFileSync(__dirname+'/dist/data/meta.js','utf8'),{window:{library}})
-assert.equal(library.meta.beyond.length,143)
+assert.equal(library.meta.beyond.length,213)
 
 const time=n=>new Date(Date.UTC(2025,0,1,0,n)).toISOString()
 const seed={asOf:time(2),items:[{
@@ -91,6 +91,12 @@ async function run(){
    assert.ok(c.badge(key).includes(c.label(key)))
   }
  }
+ const expanded=setup(url=>url.pathname.endsWith('/comments')?response([]):
+  response([issue(25,'eh-12-2',['bte: source proposed']),issue(26,'cm-308-4',['bte: disputed']),issue(27,'cm-999-4')]))
+ await expanded.community.refresh(true)
+ assert.equal(expanded.community.status('eh-12-2'),'proposed')
+ assert.equal(expanded.community.status('cm-308-4'),'disputed')
+ assert.equal(expanded.community.snapshot().items.length,2)
  const activity=[]
  c.onChange(()=>activity.push(c.snapshot().busy))
  await Promise.all([c.refresh(true),c.refresh(true)])

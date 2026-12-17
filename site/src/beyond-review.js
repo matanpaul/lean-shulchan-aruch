@@ -93,7 +93,9 @@ const beyondReview=(()=>{
  }
  function citation(s){
   const via=s.url.startsWith('https://www.sefaria.org/')?t(' · Sefaria',' · ספריא'):''
-  return `<span class="bx-cite">${external(s.url,t(s.ref,s.he)+via)}${icon('open',15)}</span>`
+  const type=s.category==='Responsa'?t('Responsum','תשובה'):t('Commentary','פירוש')
+  const edition=s.edition?`<small>${type} · <bdi dir="auto">${esc(s.edition)}</bdi>${s.license==='unknown'?'':' · '+esc(s.license)}</small>`:''
+  return `${edition}<span class="bx-cite">${external(s.url,t(s.ref,s.he)+via)}${icon('open',15)}</span>`
  }
  function differences({views,sources}){
   if(!views.length)return ''

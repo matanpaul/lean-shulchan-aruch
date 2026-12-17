@@ -141,3 +141,73 @@ yd331.117:3|Each person might rely on the other and end up eating untithed produ
 yd335.4:2|A patient may seem better in the morning, so a visitor may neglect to pray for mercy.
 yd379.4:2|Saying grace with only the mourners present counts as private in this case.
 yd400.1:21|Rabbenu Tam explained that people expected him to receive the third aliyah every Shabbat. His absence would reveal that he was mourning and make it public.
+eh1.9:3|The advice aims to ensure a monthly turn for each wife.
+eh2.11:2|Children raised far apart may marry without knowing they share a father.
+eh12.2:2|People might say he left the vow in force so he could marry her.
+eh17.26:3|The time limit addresses changes to facial appearance.
+eh22.8:2|The text attributes the restraint to apprehension of her husband.
+eh31.3:3|The item would lose its value before reaching the other place.
+eh38.10:4|The gloss attributes his initial silence to being away from home.
+eh50.3:9|The text links reimbursement to the loss she caused and proof of the expense.
+eh62.2:7|One concern is that one bride might receive more honor than the other.
+eh64.3:2|The restrictive opinion fears that preparing the feast might lead to a violation of Shabbat.
+eh71.2:5|One view treats his earlier support as evidence that he wants it to continue.
+eh88.3:3|The preference for keeping the actual articles honors her family home.
+eh101.2:2|The widow’s silence may stem from embarrassment at their attentions rather than waiver.
+eh119.7:2|The rule seeks to prevent renewed intimacy after divorce.
+eh120.3:7|One husband might use a get written in his own name for the other man’s wife.
+eh139.10:3|The bed is a distinct domain and he does not mind the space occupied by its legs.
+eh145.9:2|Someone might influence the physician to attribute the death to a different illness and cast doubt on the get.
+eh169.12:5|An unavoidable limitation can be treated like a situation judged after the fact.
+cm3.1:3|The gloss assumes that at least one of three will know how to reason about law.
+cm7.8:2|Hostility inclines each judge to contradict the other.
+cm11.3:6|The neighbors may assume he already stopped at court and was released.
+cm18.1:17|The gloss restricts ordinary majority voting here to a court.
+cm28.25:2|An admission might spare the court the work of hearing witnesses.
+cm29.3:3|A witness does not ordinarily pay close attention to who else was there.
+cm35.14:6|In a sudden quarrel, summoning qualified witnesses is unusual and there is no time to do so.
+cm41.1:10|A creditor might obtain another certification elsewhere and collect twice.
+cm46.11:2|Three quarters of the recovery would depend on a single witness.
+cm67.20:2|Scholars know that remission of debts today is rabbinic and can be displaced by words alone.
+cm72.15:2|The lender might want to keep the pledged object for himself.
+cm81.1:7|The gloss says a community does not ordinarily make a mock admission.
+cm91.2:3|The employer makes only one payment.
+cm97.2:2|Seeing the creditor embarrasses a borrower who cannot repay.
+cm103.2:2|Where the three valuations differ, the text takes the midpoint between the extremes.
+cm104.5:7|Coins ordinarily lack marks by which witnesses can identify those very coins.
+cm121.1:5|The permission did not extend to sending money under those risky conditions.
+cm129.2:3|The gloss treats the assurance relied on by the lender like a guarantee.
+cm143.1:8|An owner may count on returning to protest at the end and then be prevented.
+cm155.7:2|The setback is explained by shaking the wall or startling the neighbor with noise.
+cm155.36:4|A permanent nuisance of this severity is ordinarily intolerable, so silence does not imply waiver.
+cm156.5:2|The same trade already operates in the alley.
+cm163.3:12|One view treats even a bread embargo as endangering life and assesses by head.
+cm171.3:14|Thirty-six trees provide one person with a full day of work.
+cm171.8:14|Each partner can ask to use a shareable item every day.
+cm179.1:2|Witnesses recognize the goods as the joint purchase.
+cm182.3:2|The principal can say the agent was sent to improve the situation, not impair it.
+cm198.5:2|If the buyer bears the risk before taking the goods, the seller may delay rescuing them.
+cm207.4:2|A purpose left unexpressed at the sale normally does not undo it.
+cm209.2:2|The buyer cannot commit when the contents could be straw or gold.
+cm227.10:2|The buyer objects to the seller gaining a right of withdrawal through his own overcharge.
+cm227.12:2|The purchase already took effect, so the subsequent gain belongs to the buyer.
+cm232.1:2|The passage distinguishes errors in quantity from errors in price.
+cm232.5:2|The building with the missing doors still answers to the name of a house.
+cm237.1:5|The gloss compares an otherwise unavailable bargain to a find.
+cm264.4:3|The unpaid attempt described here gave the owner no benefit.
+cm290.15:3|These obligations have no fixed limit.
+cm291.8:2|Failing to call out is negligent where help would have arrived.
+cm292.18:2|The owners might collect their goods before the loss occurs.
+cm300.1:2|The custodian should have written each depositor’s name on that person’s purse.
+cm308.4:2|Barley takes up more space for the same weight, making the load harder to carry.
+cm311.6:5|The shipowner must now deal with someone whose ways are unfamiliar.
+cm312.7:3|Notice gives the owner time to find another tenant and avoid a vacancy.
+cm321.1:4|The gloss speaks of complete loss through a regional calamity.
+cm333.4:10|The text limits this payment because only half the work was done.
+cm334.4:5|The gloss assumes that Torah scholars would rather study than be idle.
+cm346.12:4|The cited view relies on the worker’s inability to decline service when needed.
+cm348.1:3|Even playful theft risks forming a habit.
+cm360.5:2|The box can be dismantled and the boards restored to their earlier form.
+cm363.6:4|The occupant benefits while the owner forgoes no rent.
+cm363.7:3|The gloss asks whether a person who would not rent derived a benefit at all.
+cm381.1:3|Those seated could have stood up before the break had the newcomer not held them down.

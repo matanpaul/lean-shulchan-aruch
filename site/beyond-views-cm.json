@@ -1,0 +1,274 @@
+{
+  "cm-3-1": [
+    {
+      "source": 0,
+      "kind": "direct",
+      "en": "The Rosh requires at least one with learning.",
+      "he": "הרא״ש מצריך לפחות אחד שלמד.",
+      "quote": "אבל אי לית בהו חד דגמיר פסולי לדינא"
+    },
+    {
+      "source": 3,
+      "kind": "reported",
+      "en": "Tumim contrasts this with Ramah’s requirement that all three have learning.",
+      "he": "התומים מעמיד מנגד את שיטת הרמ״ה המצריכה שלושה שלמדו.",
+      "quote": "ודלא כרמ\"ה דא\"צ ג' גמירי רק בחד סגי"
+    }
+  ],
+  "cm-7-8": [
+    {
+      "source": 0,
+      "kind": "reported",
+      "en": "Beit Yaakov 67 extends the ban to sitting silently beside an enemy.",
+      "he": "בית יעקב סז אוסר גם ישיבה בשתיקה לצד השונא.",
+      "quote": "דאסור אפי' לישב ולשתוק"
+    },
+    {
+      "source": 0,
+      "kind": "reported",
+      "en": "Shevut Yaakov I 141 restricts this ban to judging, while still excluding outsiders from deliberations.",
+      "he": "שבות יעקב א קמא מצמצם איסור זה לדין ממש, אך עדיין מוציא זרים בשעת המשא ומתן.",
+      "quote": "דוקא לדון ממש אסור אבל לא לישב אצלו"
+    }
+  ],
+  "cm-18-1": [
+    {
+      "source": 0,
+      "kind": "direct",
+      "en": "Sema distinguishes communal selection from a panel picked by the litigants.",
+      "he": "הסמ״ע מבחין בין בחירת הקהל לבחירת בעלי הדין.",
+      "quote": "ובין בעלי דינים שבררו בעצמם"
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "Rabbi Akiva Eiger treats the two arrangements alike in this discussion.",
+      "he": "רבי עקיבא איגר משווה כאן את שתי דרכי הבחירה.",
+      "quote": "או בע\"ד שביררו הכל א' הוא"
+    }
+  ],
+  "cm-67-20": [
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "Tumim reports that Rabbi Yechiel requires the declaration in court.",
+      "he": "התומים מביא שרבי יחיאל מצריך מסירה בפני בית דין.",
+      "quote": "דאין מועיל כ\"א בפני ב\"ד"
+    },
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "Mordechai disagrees about distance. Tumim questions his proof.",
+      "he": "המרדכי חולק לעניין הריחוק. התומים מפקפק בראייתו.",
+      "quote": "והמרדכי חולק עליו מדברי ירושלמי"
+    }
+  ],
+  "cm-72-15": [
+    {
+      "source": 0,
+      "kind": "direct",
+      "en": "Sema focuses on suspicion that the lender covets the pledge.",
+      "he": "לסמ״ע המוקד הוא החשד שהמלוה חומד את המשכון.",
+      "quote": "ליכא לחושדו שמא עיניו נתן בה"
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "Urim also considers why the borrower would mind substitution.",
+      "he": "האורים בוחן גם אם יש ללווה סיבה להקפיד על החלפה.",
+      "quote": "תו ליכא לגבי לוה קפידא"
+    }
+  ],
+  "cm-81-1": [
+    {
+      "source": 0,
+      "kind": "direct",
+      "en": "Urim likens a communal undertaking to a formal act of acquisition.",
+      "he": "האורים מדמה דברי קהל לקבלת קניין.",
+      "quote": "ודברי קהל ה\"ל כקנו"
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "Shakh reads the reason attributed to Rivash as only supplementary.",
+      "he": "הש״ך קורא את הנימוק המיוחס לריב״ש כסניף בלבד.",
+      "quote": "לא כתב טעם זה אלא סניף לטעמים אחרים"
+    }
+  ],
+  "cm-121-1": [
+    {
+      "source": 2,
+      "kind": "direct",
+      "en": "For a specifically named messenger Sema puts the complaint about the route to that messenger.",
+      "he": "כשהשליח נקוב בשמו הסמ״ע מפנה את התלונה על הדרך לאותו שליח.",
+      "quote": "לא על המשלח התלונה כ\"א אשליח"
+    },
+    {
+      "source": 3,
+      "kind": "direct",
+      "en": "Shakh questions the distinction, since permission may still cover only the usual road.",
+      "he": "הש״ך מקשה על החילוק, שכן גם אז ייתכן שהורשה רק בדרך הרגילה.",
+      "quote": "לא הרשהו אלא בדרך שבני אדם רגילים"
+    }
+  ],
+  "cm-155-36": [
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "Terumat HaDeshen rejects an objection even at the outset to smoke that is not regular.",
+      "he": "תרומת הדשן שולל גם התנגדות לכתחילה לעשן שאינו תדיר.",
+      "quote": "שאפי' לכתחילה לא מצי מעכב"
+    },
+    {
+      "source": 2,
+      "kind": "direct",
+      "en": "Shakh favors the Mechaber’s permission to object initially.",
+      "he": "הש״ך מעדיף את דעת המחבר שאפשר לעכב לכתחילה.",
+      "quote": "ולי נרא' כמ\"ש המחבר"
+    }
+  ],
+  "cm-156-5": [
+    {
+      "source": 0,
+      "kind": "reported",
+      "en": "Beit Yosef reads Aviasaf as following the view rejected in ordinary competition.",
+      "he": "לפי הבית יוסף אביאסף סובר כשיטה שלא נפסקה בתחרות רגילה.",
+      "quote": "לא מצי מעכב עליו עכ\"ל"
+    },
+    {
+      "source": 0,
+      "kind": "reported",
+      "en": "Darkei Moshe makes the unavoidable passage past the new door a distinct case.",
+      "he": "דרכי משה מבחין במקרה שבו חייבים לעבור על פני הפתח החדש.",
+      "quote": "לא היה שום אדם יכול לעבור לראובן"
+    }
+  ],
+  "cm-171-3": [
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "For a day and a half of work per share, Sema allows division of the whole.",
+      "he": "ביום ומחצה לכל חלק הסמ״ע מתיר לחלק את הכול.",
+      "quote": "פעולת יום ומחצה חולקים"
+    },
+    {
+      "source": 2,
+      "kind": "reported",
+      "en": "Taz leans toward dividing the full workdays while keeping the surplus joint.",
+      "he": "הט״ז נוטה לחלק כדי יום לכל אחד ולהשאיר את העודף בשותפות.",
+      "quote": "והמותר הוא בשותפות"
+    }
+  ],
+  "cm-209-2": [
+    {
+      "source": 1,
+      "kind": "reported",
+      "en": "Mekor Chayim, quoted by Be’er Yitzchak, calls for listing each kind.",
+      "he": "לפי מקור חיים המובא בבאר יצחק צריך לפרט כל מין.",
+      "quote": "דצריך לפרש כל מין ומין"
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "Be’er Yitzchak allows leniency after the fact when the list lacks detail.",
+      "he": "באר יצחק מקל בדיעבד כשהמינים לא פורטו.",
+      "quote": "אך בדיעבד יש להקל אף בלא פירש המינין בפרטות"
+    }
+  ],
+  "cm-232-1": [
+    {
+      "source": 1,
+      "kind": "reported",
+      "en": "Noda BiYehudah cites Rambam and most authorities for completing a shortfall where possible.",
+      "he": "הנודע ביהודה מביא בשם הרמב״ם ורוב הפוסקים השלמה כשאפשר.",
+      "quote": "דעת הרמב\"ם ורוב הפוסקים שבדבר שאפשר להשלים"
+    },
+    {
+      "source": 1,
+      "kind": "reported",
+      "en": "In his account, Raavad distinguishes an express sale of this particular sack.",
+      "he": "לדבריו הראב״ד מבחין במכירה מפורשת של שק זה.",
+      "quote": "שאם אמר בפירוש שק זה גם המקח חוזר"
+    }
+  ],
+  "cm-237-1": [
+    {
+      "source": 0,
+      "kind": "reported",
+      "en": "Netivot reports Ramban’s dissent on the discounted purchase.",
+      "he": "הנתיבות מביא את מחלוקת הרמב״ן בקנייה בזול.",
+      "quote": "והרמב\"ן חולק"
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "en": "Bach treats otherwise unavailable lease profits as comparable to a find under the underlying rule.",
+      "he": "הב״ח מדמה מעיקר הדין רווח חכירה שאינו מצוי במקום אחר למציאה.",
+      "quote": "דלא נמצא במקום אחר חשיב כהפקר"
+    }
+  ],
+  "cm-290-15": [
+    {
+      "source": 0,
+      "kind": "reported",
+      "quote": "אבל אם לטלו רשות מב\"ד רשאין",
+      "en": "Maggid Mishneh as quoted by Sema allows action with the court’s leave. Its scope is disputed.",
+      "he": "לשון המגיד משנה בסמ״ע מתירה ברשות בית דין. היקף ההיתר שנוי במחלוקת."
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "quote": "אין חילוק בין ב\"ד לאפטרופס",
+      "en": "Taz includes the court itself in the restriction on assessing charity.",
+      "he": "הט״ז כולל גם את בית הדין באיסור פסיקת הצדקה."
+    }
+  ],
+  "cm-312-7": [
+    {
+      "source": 0,
+      "kind": "reported",
+      "quote": "שאם השוכר כבר הקדים השכר שא\"י להעמיד אחר במקומו",
+      "en": "Mahara Sasson, as cited here, limits substitution after prepayment. Pitchei Teshuva notes dissent.",
+      "he": "מהר״א ששון המצוטט כאן מגביל את ההחלפה לאחר תשלום מראש. פתחי תשובה מציין מחלוקת."
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "quote": "יכול להשכירו לאדם אחר במקומו אם ירצה",
+      "en": "Maharam permits replacement in the rental before him. His answer does not settle the additional condition.",
+      "he": "המהר״ם מתיר החלפה בשכירות שנשאל עליה. אין בדבריו הכרעה בתנאי הנוסף."
+    }
+  ],
+  "cm-334-4": [
+    {
+      "source": 0,
+      "kind": "reported",
+      "quote": "ואם לאו נותן לו שכרו כפועל בטל",
+      "en": "Rashba, quoted by Taz, allows an idle-worker valuation where the preference is absent.",
+      "he": "לפי הרשב״א המובא בט״ז, בהעדר ההעדפה שמים כפועל בטל."
+    },
+    {
+      "source": 1,
+      "kind": "direct",
+      "quote": "דנותן לו שכרו משלם דיותר נח",
+      "en": "Chatam Sofer uses the general preference for study. He does not test a known exception.",
+      "he": "החתם סופר משתמש בהעדפה הכללית ללימוד ואינו בוחן חריג ידוע."
+    }
+  ],
+  "cm-360-5": [
+    {
+      "source": 0,
+      "kind": "reported",
+      "quote": "דעת רש\"י דהוי שינוי וקנאו",
+      "en": "Ketzot attributes acquisition through this change to Rashi.",
+      "he": "הקצות מייחס לרש״י קניין בשינוי זה."
+    },
+    {
+      "source": 0,
+      "kind": "reported",
+      "quote": "ודעת תוספת דלא הוי שינוי",
+      "en": "Ketzot attributes rejection of this change to Tosafot.",
+      "he": "הקצות מייחס לתוספות שלילה של שינוי זה."
+    }
+  ]
+}

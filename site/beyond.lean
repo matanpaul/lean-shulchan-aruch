@@ -1,5 +1,7 @@
 import ShulchanAruch.Orach.Details
 import ShulchanAruch.Yoreh.Details
+import ShulchanAruch.EvenHaEzer.Details
+import ShulchanAruch.ChoshenMishpat.Details
 
 /-!
 Run from the full local repository with lake env lean site/beyond.lean
@@ -10,6 +12,7 @@ count-specific wording also changes, so both associated Boolean facts change.
 -/
 namespace ReasonSurvey
 open ShulchanAruch.Orach ShulchanAruch.Orach.Detail ShulchanAruch.Yoreh.Detail
+open ShulchanAruch.EvenHaEzer.Detail ShulchanAruch.ChoshenMishpat.Detail
 def answer (cs : List Clause) (fs : Facts) :=
   ((triggered cs none fs).filter (fun c => c.role != .classification)).map Clause.outcome
 structure Probe where
@@ -29,7 +32,16 @@ def probes : List Probe := [
   ⟨"OC 372:12", oc372_12, fun n => [("גובה הכותל",.amount n)],20,21⟩,
   ⟨"OC 397:5", oc397_5, fun n => [("מספר רועים",.amount n)],2,3⟩,
   ⟨"OC 439:3", oc439_3, fun n => [("כיכרות שהונחו",.amount n),("כיכרות שנמצאו",.amount (n-1)),("אינם קשורי' יחד",.no)],10,8⟩,
-  ⟨"YD 279:3", yd279_3, fun n => [("טעויות",.amount n)],3,4⟩
+  ⟨"YD 279:3", yd279_3, fun n => [("טעויות",.amount n)],3,4⟩,
+  -- Two experts are no longer a lone expert. Leave court membership unknown.
+  ⟨"EH 12:2", eh012_2, fun n => [("אסר אותה בנדר",.yes),("יחיד מומחה",if n=1 then .yes else .no)],1,2⟩,
+  -- Probe the fair-specific opinion, without imputing war or road conditions.
+  ⟨"CM 143:1", cm143_1, fun n => [("שהה בשוק בסוף שלוש השנים בימים",.amount n),("היה לו בית אחר לדור",.yes)],30,60⟩,
+  ⟨"CM 227:10", cm227_10, fun n => [("שווי",.amount 4),("מחיר",.amount 5),("שווי לאחר עלייה",.amount n),("טרם הספיק להראות לתגר או לקרובו",.yes)],7,6⟩,
+  ⟨"CM 227:12", cm227_12, fun n => [("שווי",.amount 5),("מחיר",.amount 6),("שווי לאחר עלייה",.amount n),("טרם הספיק להראות",.yes)],8,7⟩,
+  ⟨"CM 232:1", cm232_1, fun n => [("אגוזים מוסכמים",.amount 100),("אגוזים שנמסרו",.amount n),("דינרים",.amount 1)],99,98⟩,
+  -- The contract and the actual load keep equal weight.
+  ⟨"CM 308:4", cm308_4, fun n => [("שכרה לחטים",.yes),("ליטרין מוסכמים",.amount n),("ליטרין של שעורים",.amount n),("מתה",.yes)],200,180⟩
 ]
 def run (p : Probe) (n : Nat) := answer p.clauses (p.facts n)
 #eval show IO Unit from do

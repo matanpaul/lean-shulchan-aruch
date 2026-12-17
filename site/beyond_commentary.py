@@ -5,6 +5,8 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
+import check_beyond_sources
+
 HERE = Path(__file__).resolve().parent
 
 
@@ -35,10 +37,14 @@ def bilingual(record, field='en'):
 
 def attach(notes, questions):
     reviews = load('beyond-commentary.json')
-    if set(reviews) != set(questions) or len(questions) != 143:
-        raise ValueError("Commentary must cover exactly the 143 Beyond the Example questions")
+    additions = load('beyond-commentary-additions.json')
+    if set(reviews) & set(additions) or len(additions) != 70:
+        raise ValueError("Check the Even HaEzer and Choshen Mishpat question IDs")
+    reviews.update(additions)
+    if set(reviews) != set(questions) or len(questions) != 213:
+        raise ValueError("Commentary must cover all 213 Beyond the Example questions")
     views = {}
-    for part in ('oc', 'yd'):
+    for part in ('oc', 'yd', 'eh', 'cm'):
         for key, positions in load(f'beyond-views-{part}.json').items():
             if (key not in reviews or notes[key]['part'] != part
                     or not isinstance(positions, list) or len(positions) < 2):
@@ -67,3 +73,4 @@ def attach(notes, questions):
                     or view['kind'] not in ('direct', 'reported') or not re.search('[א-ת]', view['quote'])):
                 raise ValueError(f"Check viewpoint attribution for {key}")
         note['review'] = item
+    check_beyond_sources.verify(additions, views)

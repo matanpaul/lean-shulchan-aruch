@@ -4,17 +4,18 @@ const root=__dirname+'/dist/'
 const library={}
 const ctx=vm.createContext({assert,window:{library},library,console,document:{querySelector(){}},addEventListener(){}})
 const read=file=>fs.readFileSync(root+file,'utf8')
-for(const file of ['data/oc.js','data/yd.js','data/beyond.js',...Array.from(read('index.html').matchAll(/<script defer src="([^"?]+)/g),m=>m[1])]){
+for(const file of ['data/oc.js','data/yd.js','data/eh.js','data/cm.js','data/get.js','data/halitzah.js','data/beyond.js',...Array.from(read('index.html').matchAll(/<script defer src="([^"?]+)/g),m=>m[1])]){
  const code=read(file)
  vm.runInContext(file==='app.js'?code.replace(/\nrender\(\)\s*$/,''):code,ctx,{filename:file})
 }
 vm.runInContext(`
 const all=library.beyond
-assert.equal(all.length,1341)
-assert.equal(new Set(all.map(d=>d.id)).size,1341)
+assert.equal(all.length,2212)
+assert.equal(new Set(all.map(d=>d.id)).size,2212)
 assert.equal(all.filter(d=>d.stage===2).length,1227)
-assert.equal(all.filter(d=>d.test).length,10)
-assert.equal(all.filter(d=>!!d.links).length,142)
+assert.equal(all.filter(d=>d.stage===3).length,871)
+assert.equal(all.filter(d=>d.test).length,16)
+assert.equal(all.filter(d=>!!d.links).length,277)
 for(const d of all){
  const page=library[d.part][d.s-1][d.k-1],row=page.rows[d.i]
  assert.equal(row.role,'reason')
@@ -25,30 +26,45 @@ for(const d of all){
 }
 for(lang of ['en','he']){
  const find=(mode,q='',volume='',stage='')=>beyond.find(all,{mode,q,volume,stage})
- for(const [cat,total] of Object.entries({N:59,A:84,P:142,R:930,E:126,illustrated:143,questions:143,new:75,all:1341})){
+ for(const [cat,total] of Object.entries({N:80,A:133,P:277,R:1457,E:265,illustrated:213,questions:213,new:70,all:2212})){
   assert.equal(find(cat).length,total)
  }
  assert.equal(find('questions','','oc',2).length,39)
  assert.equal(find('questions','','yd',2).length,36)
  assert.equal(find('questions','YD 87:3')[0].id,'yd-87-3')
- assert.equal(find('new','OC 399:2')[0].id,'oc-399-2')
+ assert.equal(find('questions','OC 399:2')[0].id,'oc-399-2')
  assert.ok(find('questions','חצר').some(d=>d.id==='oc-55-16'))
  const questions=find('questions')
- assert.equal(all.filter(d=>d.review).length,143)
- assert.equal(questions.filter(d=>d.review.views.length).length,50)
- assert.equal(questions.flatMap(d=>d.review.views).length,102)
+ assert.equal(all.filter(d=>d.review).length,213)
+ assert.equal(questions.filter(d=>d.review.views.length).length,75)
+ assert.equal(questions.flatMap(d=>d.review.views).length,152)
  const citations=questions.flatMap(d=>d.review.sources)
- assert.equal(citations.length,197)
- assert.equal(new Set(citations.map(s=>s.url)).size,197)
- for(const [cat,n] of Object.entries({D:17,G:54,R:72}))
+ assert.equal(citations.length,377)
+ assert.equal(new Set(citations.map(s=>s.url)).size,373)
+ for(const [cat,n] of Object.entries({D:41,G:80,R:92}))
   assert.equal(questions.filter(d=>d.review.cat===cat).length,n)
  assert.deepEqual(Object.keys(beyondRequests).sort(),find('open').map(d=>d.id).sort())
- assert.equal(find('open').length,72)
+ assert.equal(find('open').length,92)
+ for(const [part,count] of [['eh',18],['cm',52]]){
+  const fresh=find('questions','',part,3)
+  assert.equal(fresh.length,count)
+  for(const d of fresh){
+   const refs=d.review.sources
+   assert.ok(refs.some(r=>r.category==='Responsa'),d.id)
+   assert.ok(refs.some(r=>r.category.endsWith('Commentary')),d.id)
+   assert.ok(refs.every(r=>r.edition&&r.license))
+   assert.ok(find('questions',refs[0].ref,part).includes(d))
+   assert.ok(bxScenes.has(d.id))
+   if(d.test)assert.deepEqual(beyond.choices(d),d.test.values)
+  }
+ }
+ assert.ok(find('new','אה״ע י״ב ב׳').some(d=>d.id==='eh-12-2'))
+ assert.ok(find('new','CM 308:4').some(d=>d.id==='cm-308-4'))
  const findings=homeResearch(),activity=homeCommunity()
  assert.ok(!/undefined|NaN/.test(findings+activity))
  assert.deepEqual(research.keys,['explicit','inferred','related','disagreements'])
  const categories={explicit:'D',inferred:'G',related:'R'}
- const overlap={explicit:5,inferred:18,related:27}
+ const overlap={explicit:17,inferred:27,related:31}
  const idsOf=rows=>rows.map(d=>d.id).sort()
  for(const key of research.keys){
   const mode='research-'+key
@@ -63,7 +79,7 @@ for(lang of ['en','he']){
   assert.equal(research.counts[key],expected.length,mode)
   assert.deepEqual(idsOf(find(mode)),idsOf(expected),mode)
   assert.deepEqual(idsOf(questions.filter(d=>research.matches(d,key))),idsOf(expected),mode)
-  for(const part of ['oc','yd']){
+  for(const part of ['oc','yd','eh','cm','get','halitzah']){
    assert.deepEqual(idsOf(find(mode,'',part)),idsOf(expected.filter(d=>d.part===part)))
   }
   if(key!=='disagreements'){
@@ -84,7 +100,7 @@ for(lang of ['en','he']){
   const matches=find('community-'+key)
   assert.equal(matches.length,state.counts[key])
   assert.ok(matches.every(d=>community.status(d.id)===key))
-  for(const part of ['oc','yd']){
+  for(const part of ['oc','yd','eh','cm','get','halitzah']){
    assert.deepEqual(find('community-'+key,'',part),matches.filter(d=>d.part===part))
   }
   return matches
@@ -132,7 +148,7 @@ for(lang of ['en','he']){
    assert.ok(find('open',q).includes(d))
   }
  }
- assert.equal(bxScenes.size,131)
+ assert.equal(bxScenes.size,201)
  assert.deepEqual(find('illustrated').map(d=>d.id).sort(),find('questions').map(d=>d.id).sort())
  assert.equal(find('illustrated','','oc').length,77)
  assert.equal(find('illustrated','','yd').length,66)
@@ -172,7 +188,7 @@ for(lang of ['en','he']){
   })
   assert.equal(new Set(drawings).size,values.length)
  }
- assert.equal(stateCount,296)
- console.log(lang, 'verified 1,341 reviews, 143 illustrated questions and all',stateCount,'states')
+ assert.equal(stateCount,436)
+ console.log(lang, 'verified 2,212 reviews, 213 illustrated questions and all',stateCount,'states')
 }
 `,ctx)

@@ -74,3 +74,86 @@ const beyondRequests={
  'yd-380-21':['Who discusses two partners keeping a shared shop open while their third partner is in mourning?','מי דן בשני שותפים שממשיכים לפתוח את החנות המשותפת בזמן שהשותף השלישי באבל?'],
  'yd-400-1':['Look for a mourner whose absence from opening the ark every Shabbat would attract attention.','חפשו דיון באבל הרגיל לפתוח את ארון הקודש בכל שבת והיעדרו יורגש בציבור.']
 }
+
+Object.assign(beyondRequests, {
+ "eh-62-2": [
+  "Who examines unequal honors at a shared banquet after two separate weddings?",
+  "מי דן בחשש להבדל בכבוד בסעודה משותפת לאחר שתי חופות נפרדות?"
+ ],
+ "eh-64-3": [
+  "Who treats a Sunday wedding for which the whole meal was ready before Shabbat?",
+  "מי דן בנישואין ביום ראשון כשכל הסעודה הוכנה לפני שבת?"
+ ],
+ "eh-139-10": [
+  "Who compares a broad bed base with small bed legs for use of the husband’s floor space?",
+  "מי משווה בסיס מיטה רחב לכרעיים צרות לעניין הקפדת הבעל על מקום המיטה?"
+ ],
+ "cm-11-3": [
+  "Who discusses reliance on neighbors who know the usual route past court is blocked?",
+  "מי דן בהסתמכות על שכנים היודעים שהדרך הרגילה ליד בית הדין חסומה?"
+ ],
+ "cm-28-25": [
+  "Does imminent departure permit taking evidence before a present defendant answers?",
+  "האם נסיעה קרובה של העדים מתירה לגבות עדות בטרם ישיב נתבע שנמצא לפנינו?"
+ ],
+ "cm-35-14": [
+  "Who addresses sudden violence where qualified witnesses are routinely on duty?",
+  "מי דן בהכאה פתאומית במקום שעדים כשרים מוצבים בו בקביעות?"
+ ],
+ "cm-41-1": [
+  "Can a record of permanent court custody substitute for a record of tearing the note?",
+  "האם רישום שהשטר שמור לצמיתות בבית הדין יכול להחליף רישום קריעה?"
+ ],
+ "cm-72-15": [
+  "Does an identical pledge deliverable only next month count as readily available?",
+  "האם משכון זהה שיסופק רק בחודש הבא נחשב מצוי בשוק?"
+ ],
+ "cm-81-1": [
+  "Who treats three private partners making a joint admission as a community for this plea?",
+  "מי דן בשלושה שותפים פרטיים המודים יחד כציבור לעניין טענת השטאה?"
+ ],
+ "cm-97-2": [
+  "Who addresses an unavoidable encounter with a borrower unable to pay on the only road home?",
+  "מי דן בפגישה שאין מנוס ממנה עם לווה חסר אמצעים בדרך היחידה הביתה?"
+ ],
+ "cm-104-5": [
+  "Does a dated register of marks establish the identity and date of holding of specific coins?",
+  "האם פנקס סימנים מתוארך מוכיח את זהות המטבעות ומועד החזקתם?"
+ ],
+ "cm-121-1": [
+  "Who treats danger arising after the funds have already left with the messenger?",
+  "מי דן בסכנה שהתעוררה אחרי שהכסף כבר יצא לדרך עם השליח?"
+ ],
+ "cm-143-1": [
+  "Who considers a landowner busy at the fair for the final sixty days?",
+  "מי דן בבעל קרקע הטרוד ביריד בשישים הימים האחרונים?"
+ ],
+ "cm-163-3": [
+  "Who treats a bread embargo when a second market remains accessible?",
+  "מי דן באיסור מכירת לחם כששוק אחר נותר נגיש?"
+ ],
+ "cm-207-4": [
+  "Does an earlier letter specifying a sale’s purpose supply compelling evidence when nothing is said at closing?",
+  "האם מכתב מוקדם המפרש את מטרת המכר יוצר אומדנה מוכחת כששתק במכירה?"
+ ],
+ "cm-237-1": [
+  "Who weighs travel distance in deciding whether an equally cheap purchase is available?",
+  "מי משקלל מרחק נסיעה בקביעה אם מצוי מקח זול באותה מידה?"
+ ],
+ "cm-264-4": [
+  "Who apportions a rescue fee when one person keeps the animal afloat and a second pulls it out?",
+  "מי מחלק שכר הצלה כשאחד מונע טביעה ואחר מעלה את הבהמה?"
+ ],
+ "cm-321-1": [
+  "Who discusses a regional drought where a second canal saves only part of the leased field?",
+  "מי דן בבצורת אזורית כשתעלה נוספת מצילה רק חלק מהשדה החכור?"
+ ],
+ "cm-333-4": [
+  "Who calculates a quarter harvest at a fixed contract price when the remaining three quarters cost only two dinars?",
+  "מי מחשב שכר קבלן שקצר רבע והשלמת שלושת הרבעים עולה רק שני דינרים?"
+ ],
+ "cm-363-7": [
+  "Does one free alternative negate rental benefit for a person who ordinarily pays rent?",
+  "האם חדר חלופי בחינם בפעם אחת שולל הנאת שכירות ממי שרגיל לשכור?"
+ ]
+})

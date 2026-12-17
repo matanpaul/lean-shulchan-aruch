@@ -4,6 +4,8 @@
 
 [Build the four-book playground](site/README.md) to explore the Hebrew text, 10,515 interactive Rule Lab passages and the linked [Even HaEzer](results/consistency/eh/refinements.md) and [Choshen Mishpat](results/consistency/cm/competition.md) reviews locally.
 
+[Beyond the Example](site/README.md#beyond-the-example--מעבר-לדוגמה) includes 70 additional questions from Even HaEzer and Choshen Mishpat. Each invites a prediction before revealing the sources, including a commentary and a responsum.
+
 ## What can a formal model tell us about a text?
 
 [Orach Chayim 55:16](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.55.16?lang=bi) describes two adjoining courtyards. Nine people in the larger courtyard and one in the smaller count together for a minyan. Five in each do not. What about six and four? The passage mentions a majority, but applying that reason to another division of the ten is an interpretive step.

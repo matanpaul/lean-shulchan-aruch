@@ -1340,3 +1340,874 @@ oc547.1	yd	401	1	2	M	שלא להרגיל את ההספד	P	The same wording occu
 	yd	401	4	10	M	שהכל כקרוביו:	R	The wording defines a term or category. No new case was selected.	הניסוח מגדיר מונח או קטגוריה. לא נבחר מקרה חדש.	2
 	yd	402	8	3	M	שאין הרגל עולה למי שלא נהג אבלות קודם לו כלל	R	The passage limits the reason to particular conditions. No clear extension was selected.	הסעיף תוחם את הטעם לתנאים מסוימים. לא נבחרה הרחבה ברורה.	2
 	yd	403	8	2	M	"ר""א אומר סוף אפרסקל להתעכל וסוף עצמות להתעכל ונמצאו עצמות שני מתים מתערבים"	R	The concern depends on circumstances that would need to be established in another case.	החשש תלוי בנסיבות שצריך לברר גם במקרה אחר.	2
+	cm	1	1	7	M	מפני שהוא ממון ואינו קנס:	R	Half damages for pebbles constitute compensation.	חצי נזק צרורות מסווג כממון.	3
+	cm	1	3	2	M	מפני שהוא דבר שאינו מצוי	R	This injury is deemed uncommon.	הנזק המתואר נחשב בלתי שכיח.	3
+	cm	2	1	9	G	דאין כח ביד טובי העיר באלה רק להכריח הציבור במה שהיה	R	Dissenters limit communal enforcement to existing practice.	החולקים מגבילים את כפיית הקהל למנהג הקיים.	3
+	cm	3	1	3	G	(דאי אפשר דלית בהו חד דיודע סברות בדינים	N	If none of three lay judges knows legal reasoning, would adding two equally inexperienced judges cure the problem?	אם אין בשלושה הדיוטות אחד היודע סברות בדינים, האם הוספת שניים חסרי ידע כמותם תועיל?	3
+	cm	3	4	5	M	"שמא ישב עם אנשים שאינם הגונים ונמצא בכלל קשר בוגדים לא בכלל ב""ד"	R	The warning concerns joining an unfit bench.	האזהרה נוגעת להצטרפות להרכב שאינו הגון.	3
+	cm	7	8	2	M	שמפני השנאה שביניהם דעת כל אחד מהם לסתור דברי חבירו:	A	Two scholars are enemies. What changes if one sits beside the judges in silence without voting?	שני חכמים שונאים זה את זה. מה משתנה אם אחד מהם יושב ליד הדיינים בשתיקה בלי להצביע?	3
+	cm	7	12	5	M	מפני שיש להם או לקרוביהם חלק בו	R	Judges or their relatives share the tax burden.	לדיינים או לקרוביהם חלק בנטל המס.	3
+	cm	8	2	3	G	"(שמא יאמר הדיין מה לי לצרה הזאת ת""ל ועמכם בדבר המשפט אין לדיין אלא מה שעיניו רואות) (טור):"	R	The judge may rely on what is evident.	הדיין רשאי לסמוך על מה שעיניו רואות.	3
+	cm	9	1	4	M	שהרי גם זה שואל ממנו:	R	Reciprocal borrowing explains the judge’s eligibility.	השאלה הדדית מסבירה את כשרות הדיין.	3
+	cm	11	3	6	M	"שהרי הם אומרים דרכו על פתח ב""ד וכבר הלך (אליהם) ונפטר"	A	The defendant usually passes the court on his way home. If the neighbors know the road is closed today, may the court rely on them to pass on its summons?	הנתבע רגיל לעבור ליד בית הדין. אם השכנים יודעים שהדרך סגורה היום, האם אפשר לסמוך עליהם שימסרו את ההזמנה?	3
+	cm	12	1	2	M	שמא יתחייב הקשה ונמצא רודף אחר הדיין	R	The concern is retaliation against the judge.	החשש הוא מרדיפת הדיין.	3
+	cm	13	6	2	M	דהא בעינן שיהיו בעלי הדין עומדים לפני הדיינים:	R	The parties’ presence distinguishes consultation from judgment.	נוכחות בעלי הדין מבדילה בין התייעצות לפסיקה.	3
+	cm	17	5	4	G	"משום שאח""כ יטעון השני בדרך אחר ויצטרך לכתוב להיפך ואיכא זילותא לחכם (רשב""א וריב""ש סי' קע""ט)"	R	Changing a written opinion may discredit the scholar.	שינוי תשובה כתובה עלול לבזות את החכם.	3
+	cm	18	1	17	G	"שאין רוב אלא בב""ד"	N	The community chose five representatives without specifying a voting rule. If it chose three instead, would two votes then suffice?	הקהל בחר חמישה נציגים בלי לקבוע דרך הכרעה. אילו בחר שלושה בלבד, האם יספיקו אז שני קולות?	3
+	cm	20	1	13	M	מפני שלא היו מצויים אצלו	R	Unavailable evidence explains the earlier denial.	היעדר ראיות זמינות מסביר את ההכחשה הקודמת.	3
+	cm	25	2	7	G	דכל היכא דאיכא ספיקא דדינא אין מוציאין ממון מיד המוחזק (טור)	E	Protection of possession in legal doubt is generalized.	הסעיף מכליל את הגנת המוחזק בספק בדין.	3
+	cm	27	2	5	M	"מפני שהפקיר בב""ד ורצו ב""ד למחול על כבודם ולא נידוהו הרשות בידם והוא שלא יהיה בדבר הפסד בכבוד הבורא כגון שהיו העם מבעטין בכבוד התורה ובדיינים הואיל ופקרו העם בדבר צריכי' לחזק ולענוש כפי מה שירא' להם:"	E	Court discretion ends where Torah is publicly disparaged.	שיקול דעת בית הדין מוגבל כשהציבור מזלזל בתורה.	3
+	cm	28	4	3	G	"שהרי גם בדין ישראל יתחייב על פיהם וכן במקום שאין מוציאין ממון על פי עד אחד יכולים להעיד (שם בגמרא) ב' קרובים הרי הם כעד א' דהרי בדינינו אין אנו מוציאין ממון על פי עד אחד (הגהות מרדכי דב""ק):"	E	The gloss counts two related witnesses as one.	ההגהה מחשיבה במפורש שני קרובים כעד אחד.	3
+cm110.1	cm	28	19	2	M	"דכיון דקטן הוא בפניו כשלא בפניו דמי ויתבארו פרטי דין זה בסי' ק""י:"	P	The minor’s presence is compared to absence. See estate rules.	נוכחות הקטן נחשבת כהיעדרו. ראו דיני נכסי יתומים.	3
+	cm	28	25	2	M	לפי שאולי יודה הנתבע ולא יהא צריך עדים ואטרוחי בית דין לא מטרחינן:	A	Should witnesses still wait for the defendant’s answer if they leave for a distant country tomorrow?	האם גם כשעדים יוצאים מחר למדינת הים יש להמתין לתשובת הנתבע לפני גביית עדותם?	3
+	cm	29	1	6	M	משום דמסתמ' אין אדם מביא עד להעיד חובתו ובודאי טעו וכן בכל טעות שהעדים מצויים לטעות בו נאמנים הם בעצמם ואין בזה משום חוזר ומגיד	E	Other common witness errors are expressly included.	הכלל כולל גם טעויות מצויות אחרות של עדים.	3
+	cm	29	3	3	G	"דאין עד מדקדק מי עמו בשעת עדות (תשובת הרא""ש כ' נ""ט סי' א'):"	A	A witness names a companion who denies being present. What if the companion was specifically summoned to witness the transaction?	עד מציין שחברו היה עמו והחבר מכחיש. מה אם החבר הוזמן במיוחד להיות עד לעסקה?	3
+	cm	30	2	4	M	שהרי הכחישו בדרישה	R	Wine and oil contradict the substance of the loan.	יין ושמן סותרים זה את זה בעיקר ההלוואה.	3
+	cm	30	11	3	G	"דהוי עד מפי עד (ב""י בשם מרדכי ישן פרק גט פשוט):"	R	The additional listeners have only secondhand testimony.	השומעים הנוספים מעידים רק מפי עד.	3
+	cm	30	13	3	M	שהרי כל כת לא העידו אלא על חצי דבר	R	Each pair saw only part of the matter.	כל כת ראתה רק חלק מן הדבר.	3
+	cm	31	1	2	M	שהרי בודאי א' מהן שקר באה כת זו בפני עצמה והעידה עדות ובאה כת זו והעידה עדות אחרת בפני עצמה מקבלים כל אחת מהן בפני עצמה:	E	Each conflicting pair is also considered separately.	הסעיף דן גם בכל כת סותרת כשהיא לעצמה.	3
+cm81.1 cm81.14	cm	32	1	2	M	"לפי שאפשר לו להפטר בטענת משטה הייתי בו או בטענות שלא להשביע את עצמי נתכוונתי על הדרך שיתבאר בסי' פ""א וב""ד יבחינו הדברים אם הם בענין שיועילו טענות אלו או לאו:"	P	The court distinguishes mock admission from concealing wealth.	בית הדין מבחין בין השטאה להודאה שלא להשביע.	3
+	cm	33	2	4	M	מפני שאב ובנו ראשון בראשון כמו אח ואחיו ועם בן בן בנו שהוא רביעי ממנו כשר	E	The genealogy explicitly reaches the great-grandson.	מניין הקורבה מגיע במפורש עד הנין.	3
+	cm	33	3	2	M	מפני שהוא מופלג	R	The exception turns on remoteness through marriage.	החריג תלוי בריחוק הקורבה דרך נישואין.	3
+	cm	33	4	4	M	דאמרינן בהו תרי בעל כאשתו ואף בראשון בשני אמרינן בהו תרי בעל כאשתו שכשם שהוא פסול להעיד לבן אחות אשתו כך הוא פסול להעיד לבעל בת אחות אשתו	E	Spousal identification extends across two marriages.	הסעיף מחיל בעל כאשתו גם בשני קשרי נישואין.	3
+	cm	33	10	2	M	שהרי פסולין להעיד לו בין לזכותו בין לחובתו ואפי' משה ואהרן אינם כשרי' להעיד זה לזה אלא גזירת הכתוב הוא:	E	Kinship disqualifies even testimony against a relative.	הקרבה פוסלת גם עדות לחובת הקרוב.	3
+	cm	33	12	2	M	"מפני שהוא בעל קרובתך אם מתה אשתו אע""פ שהניחה לו בנים ה""ז נתרחק וכשר:"	E	Surviving children do not preserve this marital tie.	הילדים שנותרו אינם משמרים קורבה זו.	3
+	cm	33	15	2	M	מפני שהי' לו הנאה בדבר יכול להסתלק בענין שלא יהי' לו הנאה בדבר ויעיד:	R	Removing financial benefit addresses the witness’s personal stake.	סילוק ההנאה מסיר את נגיעת העד.	3
+	cm	34	4	2	M	מפני שהם סוברי' שמצוה הם עושים ושלא נידו אותם אלא לכפרה:	E	The burial example includes repeated conduct after censure.	דוגמת הקבורה כוללת גם חזרה למעשה אחרי נידוי.	3
+	cm	34	11	2	M	משום דסבר מצוה קעבידנא להרויח נכסי היתומים:	R	The lender thinks increasing orphan funds fulfills a mitzvah.	המלוה סבור שהגדלת נכסי היתומים היא מצווה.	3
+	cm	34	14	2	M	מפני שחזקתן ליקח יותר מהקצוב להם בדין המלכות	R	Officials are presumed to exceed authorized customs rates.	החזקה עוסקת במוכסים החורגים מהקצבה הרשמית.	3
+	cm	34	17	5	M	"שהרי מאבד ממונן של ישראל ע""פ רשעים"	R	The warning concerns monetary damage from unreliable witnesses.	האזהרה עוסקת בהפסד ממון על פי עדים רשעים.	3
+	cm	34	24	5	M	מפני שרוב העם אינם יודעים זה	E	The passage distinguishes familiar prohibitions from obscure ones.	הסעיף מבחין בין איסורים ידועים לשאינם ידועים.	3
+	cm	35	9	3	G	שהרי יש נכפים שגם בעת בריאותם דעתם מטורפת	R	Lucidity between seizures requires separate assessment.	צלילות הדעת בין התקפים טעונה בדיקה נפרדת.	3
+	cm	35	11	5	M	לפי שבעגונה הקילו:	E	The text explicitly relaxes the rule for an agunah.	הסעיף מחריג במפורש עדות להתרת עגונה.	3
+	cm	35	14	6	G	"לפי שאין דרך להזמין עדים כשרים לזה ואין פנאי להזמין (מהרי""ק שורש קע""ט ומהר""ם מריזבורג וכלבו סי' קט""ז) והוא שהתובע טוען ברי (מהרי""ק שורש כ""ג) (וע""ל סכ""ח סט""ו בהג""ה):"	A	If a claimant is certain about an assault, can the exceptional testimony rule still apply where qualified witnesses regularly stand guard?	בתביעה ודאית על הכאה, האם התקנה המיוחדת לעדות חלה גם במקום שבו עדים כשרים עומדים דרך קבע על המשמר?	3
+	cm	36	2	6	G	(כיון שהעיד הפסול עמו בבית דין) (טור):	R	The dispute concerns joint testimony with a disqualified witness.	המחלוקת היא על עדות משותפת עם פסול.	3
+	cm	37	2	2	M	שהרי רוצה האריס להעמידה ביד בעלי' כדי שיטול חלקו בפירות	R	The sharecropper stands to gain part of the crop.	האריס עשוי לזכות בחלק מהיבול.	3
+	cm	37	17	2	M	שהרי שמעון רוצה להעמיד שדה זו או טלית זו ביד ראובן מפני שאפשר שנוח לו להוציאה מיד ראובן יותר מלהוציאה מיד יהודה	E	The example covers both land and a garment.	הדוגמה כוללת שדה וטלית.	3
+	cm	38	1	5	G	"משום שהוא קנס מ""מ איכא נפקותא דעד זומם פסול להעיד"	R	Disqualification remains relevant without collecting the penalty.	פסלות העד נותרת נפקות גם בלי גביית הקנס.	3
+	cm	39	3	5	M	דחיישינן שמא פרע:	R	After maturity the debt may have been paid.	לאחר המועד ייתכן שהחוב כבר נפרע.	3
+	cm	39	5	4	M	משום דריע טענתו של מלוה כשלא הוציא שטר	E	The missing deed matters even before maturity.	היעדר השטר משפיע אפילו בתוך הזמן.	3
+cm39.8	cm	39	7	2	M	שמא יתן לו ונמצא זה תובע אותו בשטר	P	The next seif revisits duplicate collection after acknowledgment.	הסעיף הבא חוזר לחשש גבייה כפולה אחרי הודאה.	3
+cm39.7	cm	39	8	3	M	שמא יתן לו ונמצא תובעו פעם שניה:	P	Express writing instructions change the earlier collection concern.	הוראה מפורשת לכתוב משנה את חשש הגבייה הקודם.	3
+	cm	39	13	11	M	אבל) לא ימסור לו השטר ונמצא המלוה טורף בשטר זה מניסן שלא כדין שלא הגיע לידו עד תשרי:	R	Late delivery could expose earlier purchasers unfairly.	מסירה מאוחרת עלולה לפגוע בלקוחות קודמים שלא כדין.	3
+	cm	40	1	3	M	שהרי חייב עצמו כמו שישתעבד הערב	R	A guarantor illustrates liability without a prior debt.	הערב מדגים התחייבות גם ללא חוב קודם.	3
+	cm	41	1	10	M	"שמא ילך לב""ד אחר ויעשו לו קיום אחר ויגבה ויחזור ויגבה"	A	Would recording that the first court permanently retained the fading debt note serve the same purpose as recording that it tore it up?	האם תיעוד שהשטר הנמחק נשאר לצמיתות בידי בית הדין הראשון ימלא את תפקיד התיעוד שנקרע?	3
+	cm	41	2	3	M	דכיון שהניחו במקום שראוי להמחק ודאי פרעיה:	R	Careless storage is treated as evidence of repayment.	שמירה לקויה נחשבת סימן לפירעון.	3
+	cm	41	3	6	G	"דהא לאו לגוביינא קאי דהרי לאו שטרא הוא והיתומים יכולים למימר פרענו (תשובת הרשב""א סי' תתקע""ח ותשובת הרמב""ן סי' פ""ג)"	R	This gift record is not intended for collection.	רישום מתנה זה אינו עומד לגבייה.	3
+	cm	42	4	2	M	שמא יעשה מעשר עשרים ומשלש שלשים:	E	Forgery concerns expressly extend to letter numerals.	חשש הזיוף מוחל במפורש גם על ספרות באותיות.	3
+	cm	42	15	3	M	"לפי שאין עושים סכום חשבון מפרוטות לשון שרגילים לכתוב בשטרות אע""פ שאינו מתיקון חכמים אלא לשון שנהגו ההדיוטות לכתוב במקום ההוא הולכים אחריו ואפי' לא נכתב דנין אותו כאלו נכתב:"	E	Local drafting custom also governs omitted standard wording.	מנהג המקום חל גם על נוסח מקובל שהושמט.	3
+cm43.8	cm	43	7	2	M	שהרי טורף בהם לקוחות שלא כדין	P	Compare intentionally antedated deeds.	השוו לדין הקדמת התאריך בכוונה.	3
+cm43.7	cm	43	8	7	M	שהרי העדים פסולים שחתמו שקר:	P	Deliberate antedating compromises the signers’ credibility.	הקדמת התאריך במזיד פוגעת בכשרות החותמים.	3
+	cm	43	12	2	M	"שהרי הורע כוחו של בעל השטר שאינו טורף אלא מזמן השטר ואע""פ שלא כתבו בו שהוא מאוחר ה""ז כשר"	R	Postdating limits recovery against purchasers.	איחור התאריך מגביל גבייה מלקוחות.	3
+	cm	43	21	4	M	ואם יכתבו מקום אחר היה משתעבד ממטבע היוצא במקום כתיבת השטר:	R	The recorded location determines the applicable currency.	המקום הרשום קובע את המטבע הרלוונטי.	3
+	cm	44	1	4	M	מפני שאין העדים יכולים לצמצם שיחתמו מיד סמוך לכתב ויש לחוש שמא הניחו שם כדי שיטה וכתב המזייף שם מה שרצה	R	The signature gap leaves room for forgery.	המרווח לפני החתימות מאפשר הוספת שורה מזויפת.	3
+	cm	45	10	4	G	"דאין לחוש לשום דבר (ב""י בשם רשב""ץ):"	R	Signature placement removes this forgery risk.	סידור החתימות מסיר את חשש הזיוף המסוים.	3
+cm51.4	cm	45	12	2	M	"שהרי נתכוונו להעיד ה""ז בטל"	P	Compare intent to testify when several sign together.	השוו לכוונת העדות בחתימה משותפת.	3
+	cm	45	14	2	M	שהרי אינו יכול להזדייף	R	Additional signatures physically fill the exploitable space.	החתימות הנוספות ממלאות את הרווח הניתן לזיוף.	3
+	cm	45	18	3	G	"דחיישינן שמא סיימו השטר באמצע שטה והניחו הנשאר חלק וגם שטה שתחתיה וחתמו וחתך כל השטר וזייף בשטה ומחצה מה שרצה והרי העדים חתומים עליו (מרדכי פ' ג""פ):"	R	A cut sheet could conceal a substituted opening.	חיתוך הקלף עשוי להסתיר החלפת תחילת השטר.	3
+	cm	45	21	2	M	שמא ימחוק השטר ויזייפו ונמצא הוא ועידיו על המחק	R	Erasing the body could disguise the alteration.	מחיקת גוף השטר עלולה להסוות את השינוי.	3
+	cm	46	4	2	M	מפני שהוא דין	R	The three-person requirement follows from judicial status.	מניין השלושה נובע ממעמד הקיום כדין.	3
+	cm	46	6	3	M	ומיהו נפקא מינה בקיום כיון שחתומים עליו ב' עדים וג' דיינים יותר בקל ימצא מי שיכיר החתימות:	R	Extra signatures ease later identification of handwriting.	ריבוי החתימות מקל על זיהוי הכתב בהמשך.	3
+cm46.11	cm	46	9	2	M	לפי שצריך שני עדים על חתימת כל א'	P	Each signature needs adequate independent verification.	כל חתימה טעונה אימות עצמאי מספיק.	3
+	cm	46	10	5	M	וכל מי שאינו דן כן לא ידע בדיני ממונות בין ימינו לשמאלו	R	The rebuke stresses the need for recollection.	התוכחה מדגישה את הצורך בזכירת העדות.	3
+	cm	46	11	2	M	"לפי שג' רביעי הממון יוצאים ע""י עד אחד:"	N	One signer identifies his own signature and helps identify the other. What if two outsiders, rather than one, can identify the second signature without his help?	חותם אחד מזהה את חתימתו ומסייע בזיהוי חתימת השני. מה אם שניים מבחוץ במקום אחד מזהים את חתימת השני גם בלי עזרתו?	3
+cm46.11	cm	46	12	2	M	שהרי ג' רביעי הממון יוצאים על ידי קרובים:	P	The same three-quarter problem arises through relatives.	אותה בעיית שלושת הרבעים מתעוררת דרך קרובים.	3
+cm46.11	cm	46	13	4	M	כדי שלא יצטרך להעיד על חתימתו	P	Independent authentication avoids reliance on the surviving signer.	קיום נפרד מונע תלות בעד שנותר.	3
+	cm	46	26	2	M	שהרי ג' היו	E	The text contrasts rehabilitation before and after signing.	הסעיף משווה בין תשובה לפני החתימה ולאחריה.	3
+cm46.32	cm	46	31	4	M	שמא יחתוך השטר שנתקיים ויזייף באותה שטה שטר ושני עדים ונמצא הקיום על שטר מזוייף:	P	The next seif addresses a gap filled with ink.	הסעיף הבא עוסק במרווח שמולא בדיו.	3
+cm46.31	cm	46	32	3	M	"שהרי אינו יכול לזייף ואין חוששין לב""ד שקיימו קיום על השריטות אלא על גופו של שטר"	P	Ink strokes prevent reuse of the authentication gap.	שריטות דיו מונעות ניצול המרווח שלפני הקיום.	3
+	cm	48	1	4	M	דהוי נמחל שעבודו לאותו מקצת:	E	Partial repayment likewise releases the corresponding lien.	גם פירעון חלקי משחרר את השעבוד כנגדו.	3
+	cm	49	2	6	G	"משום דאין דרכן להסתכל בנשים כמו שנתבאר בא""ה סי' ק""י"	R	The dispute concerns whom a scholar typically recognizes.	המחלוקת נוגעת למי שחכם רגיל לזהות.	3
+	cm	49	7	15	G	דחיישינן שמא השני הערים לכתוב כך והעדים לא דקדקו בכך	R	Signers may have overlooked identifying details.	ייתכן שהחותמים לא דקדקו בפרטי הזיהוי.	3
+	cm	49	10	3	M	"לפי שאין נכסי בעל חוב משועבדים אלא מטעם ערב והערב אינו משתעבד אלא במקום שיכול לתבוע מהלוה עצמו וכיון שאינו יכול לתבוע מהלוה עצמו אינו יכול לגבות מנכסיו נמצא שהערב לשני יב""ש בין לשני מלוים בין למלוה א' כשם שאינו יכול לתבוע מהם כך אינו יכול לתבוע מהערב:"	E	The namesake problem extends to the guarantor.	הסעיף מרחיב את בעיית השמות הזהים לערב.	3
+cm45.12	cm	51	4	2	M	"שהרי נתכוונו להעיד ה""ז בטל"	P	Joint intent to attest recurs in the signature rules.	כוונה משותפת להעיד חוזרת בדיני חתימות.	3
+	cm	51	6	2	M	"מפני שהוא עדות אחת אא""כ נסתלק אותו שהעדים פסולים לו מאותו ממון"	R	One shared attestation links both beneficiaries.	עדות משותפת קושרת את שני מקבלי המתנה.	3
+	cm	51	7	4	M	מפני שהוא מזוייף מתוכו:	E	The defect persists even with valid delivery witnesses.	הפגם נותר גם כשעדי המסירה כשרים.	3
+	cm	52	1	4	M	מפני שיבא לגבות בו הרבית:	R	Combining principal and interest could enable prohibited collection.	צירוף הקרן והריבית עלול לאפשר גבייה אסורה.	3
+	cm	55	1	11	G	"דהוי גרמא בנזקין (תשו' רשב""א אלף נ""ב):"	R	Unauthorized release by the trustee is indirect harm.	החזרה שלא כדין בידי השליש מסווגת כגרמא.	3
+	cm	56	3	2	M	שמא יפול ביניהם מחלוקת	R	Court supervision anticipates disagreement over deposit terms.	פיקוח בית הדין נועד למנוע מחלוקת בתנאי השלישות.	3
+	cm	58	1	14	G	"שהרי פשע (ב""י ס""ס פ""ד בשם הריטב""א וכ""כ עוד הריטב""א כתובות פרק הכותב ע""ש)"	R	The depositor’s negligence explains the allocation.	פשיעת המפקיד מסבירה את חלוקת האחריות.	3
+	cm	58	2	7	M	שהרי לא פרעו בעדים מתוך שיכול לומר מתנה נתנם לי נאמן לומר פרעון של חוב אחר הוא:	R	Unwitnessed payment leaves a possible gift defense.	פירעון ללא עדים מאפשר גם טענת מתנה.	3
+	cm	60	6	2	M	"דאין אדם מקנה דבר שלא בא לעולם ה""מ כשהקנה לו בלשון מכר או בלשון מתנה ואפי' כתב לו שעבוד על שדה או קבל אחריות על כל נכסיו ואפי' נתן לו משכון אינו כלום"	E	The contrast includes sale and gift wording.	ההבחנה כוללת במפורש לשון מכר ומתנה.	3
+	cm	61	2	4	G	דהוי מפי כתבן	R	A memorandum raises the issue of written testimony.	רישום לזיכרון מעורר חשש עדות מפי הכתב.	3
+	cm	62	1	13	M	משום דאימור מעיסתו קימץ ואפי' אומר מבית אבי אמי נפלו נאמן במגו:	R	Food allowance savings could explain separate assets.	חיסכון מהעיסה עשוי להסביר נכסים נפרדים.	3
+	cm	65	3	2	M	דחיישינן לקנוניא ויש מי שאומר דלא חיישי'	R	The text records disagreement over suspected collusion.	הסעיף מביא מחלוקת בחשש לקנוניה.	3
+	cm	65	6	2	M	דחיישינן לפרעון ולקנוניא ואפי' אמר הלוה או המלוה נקב יש בו בצד אות פלוני לא יחזיר לא לזה ולא לזה	E	Even an identifying hole does not dispel collusion concerns.	אפילו נקב מזוהה אינו מסיר את חשש הקנוניה.	3
+cm65.3	cm	65	19	6	M	לפי שחוששין לקנוניא	P	Compare suspected collusion despite agreement of both parties.	השוו לחשש קנוניה למרות הסכמת שני הצדדים.	3
+	cm	66	9	4	M	משום דבעי דעת אחרת מקנה	R	Delivery language signals another party’s intent to transfer.	לשון מסירה מציינת דעת אחרת מקנה.	3
+	cm	66	11	3	M	שהרי הנתבע אומר לו מי יאמר לי שבעל דברים שלי כתב ומסר לך	R	Acquisition and authority to sue require different proof.	יש הבחנה בין הוכחת הקנייה לזכות התביעה.	3
+	cm	66	21	2	M	לפי שהעד האחר לא היה מסכים עמו להעיד שקר בשביל הנאתו של לוי	R	The other witness lacks incentive to corroborate a lie.	לעד השני אין תמריץ לאשר עדות שקר.	3
+cm37.17	cm	66	22	2	M	לפי ששמעון הוא נוגע בעדות שרוצה להעיד כדי שיפטר מבעל דינו שהשני נוח לו הדין עמו והרי הוא חשוב נוגע בדבר:	P	Preference for an easier adversary creates personal interest.	העדפת יריב נוח יותר יוצרת נגיעה.	3
+	cm	66	28	2	M	דאין קנין לאשה בלא בעלה ואפילו היו נכסי מלוג	R	The spouse’s property rights limit unilateral forgiveness.	זכויות הבעל מגבילות מחילה חד־צדדית.	3
+	cm	66	32	2	M	שהרי גרם לו לאבד השטר והרי הוא כמו ששרפו	R	Loss of the debt is compared to burning its deed.	אובדן החוב מושווה לשרפת השטר.	3
+	cm	67	6	4	M	לפי שהם פקדון ולא מלוה אין שביעית משמטת שבועתו:	R	A deposit differs from a loan for debt remission.	פיקדון שונה ממלוה לעניין שמיטת כספים.	3
+	cm	67	9	4	G	"דהוי כאלו נכתב אע""פ שלענין שאר דברים אמרי' כן"	R	The omitted stipulation is expressly exceptional.	התנאי החסר נדון במפורש כחריג.	3
+	cm	67	20	2	M	מפני שהם יודעים ששמיטת כספים בזמן הזה מדבריהם ובדברים בלבד היא נדחת:	A	If a scholar sends the court a signed letter declaring his debts instead of making an oral declaration, does the same reasoning suffice?	אם תלמיד חכם שולח לבית הדין הצהרה חתומה על חובותיו במקום למסור את דבריו בעל פה, האם אותו טעם מספיק?	3
+	cm	68	1	23	G	"משום דינא דמלכותא אם לא נכתב כהוגן לפי דיניהם אע""פ שנכתב כהוגן לפי דינינו פסול דלא נכשיר יותר מהם (ריב""ש סי' נ""א) וכן להפך אם פסול לפי דינינו וכשר לפי דיניהם (מהרי""ק שורש קפ""ח)"	E	Recognition under local law requires compliance with its forms.	הכרה בדין המקום דורשת עמידה בדרישותיו.	3
+	cm	70	1	3	G	"דהוי כשטר דכל קנין לכתיבה עומד (ב""י בשם התרומות בשער כ""ה ומרדכי פ""ק דכתובות)"	R	Formal acquisition anticipates a written record.	הקניין עומד לכתיבה.	3
+	cm	70	4	5	M	שהרי אמר שקיים תנאו	E	Death and distant travel of named witnesses both appear.	מיתה ונסיעה למרחק של העדים המיוחדים נזכרות שתיהן.	3
+	cm	71	3	7	G	"דכל תנאי שבממון קיים (כלל הנ""ל סי' ח' והביאו הטור):"	E	The monetary stipulation expressly reaches expenses.	התנאי שבממון מורחב במפורש להוצאות.	3
+	cm	71	5	2	M	מפני שפרעתיך שני פעמים אם הודה ישלם	R	The second payment forms part of the litigant’s claim.	התשלום השני הוא חלק מטענת בעל הדין.	3
+cm29.1	cm	71	14	4	M	דכיון שהגיד שוב אינו חוזר ומגיד לכך מנהג	P	The bar on retracting testimony informs this challenge.	האיסור לחזור מעדות משמש בסיס לבירור זה.	3
+cm65.6	cm	71	21	3	M	דחיישינן לקנוניא ואם טען הלוה בשטר זה ואמר פרעתי מקצתו או כולו והמלוה אומר לא פרע כלום משלם המקצת שהוד' בו ונשבע היסת	P	Collusion concerns protect purchasers despite the debtor’s admission.	חשש הקנוניה מגן על לקוחות אף כשהלווה מודה.	3
+	cm	72	1	2	M	מפני שהוא כמו ריבית	R	Using collateral resembles taking interest.	שימוש במשכון דומה לנטילת ריבית.	3
+	cm	72	10	3	M	שהרי הודה במקצתו וישלם הדינר:	R	The disputed dinar follows from partial admission.	הדינר שבמחלוקת נובע מהודאה במקצת.	3
+cm72.14	cm	72	11	2	M	שהרי הוא יודע בודאי שהוא חייב ואינו יודע אם פרעו אם לאו	P	A certain debt meets uncertain repayment.	חוב ודאי עומד מול ספק פירעון.	3
+cm72.11	cm	72	14	2	M	שהרי אין הלוה יודע כיצד נאבד והוה ליה כהלויתני ואיני יודע אם החזרתים לך:	P	Uncertainty about loss parallels uncertainty about repayment.	ספק באופן האובדן מקביל לספק פירעון.	3
+	cm	72	15	2	M	דחיישינן שמא עיניו נתן בו	A	Only the lender owes an oath. If an identical pledge is for sale at the offered price but available only next month, can payment replace that oath?	רק המלוה חייב בשבועה. אם אפשר לקנות משכון זהה בסכום המוצע אך לקבלו רק בחודש הבא, האם תשלום יחליף את השבועה?	3
+	cm	72	18	5	G	"שהרי אין כאן מיגו דיוכל לומר החזרתים דירא לשנות הידוע (הגהות אשיר""י סוף פרק המקבל) ואפי' אמר בשעה שראו עדים שחייב לו כך וכך כמו שטוען עכשיו בב""ד לא מהימן (תשובת הרא""ש כלל ק""ו סי' ב')"	R	Witnesses to possession undermine a possible return defense.	עדים להחזקה מחלישים את טענת ההחזרה האפשרית.	3
+	cm	72	20	2	M	"לפי שהוא שוה בעיני כדי חובי והאחר כופר שאינו חייב לו כלום ואומר אע""פ שאיני חייב לו אני רוצה לסלקו בדמים שהוא שוה לשאר בני אדם הדין עם בעל הכלי"	R	Personal value conflicts with the experts’ market estimate.	השווי האישי מתנגש בשומת הבקיאים.	3
+	cm	72	21	4	M	"לפי שאין תפיסתן תפיסה שמעצמם הולכים אנה ואנה ובכ""מ ברשות בעלים הם"	E	The text contrasts free movement with guarded animals.	הסעיף מבדיל בין בעלי חיים משוטטים לשמורים.	3
+	cm	72	27	4	M	שהרי המשכון הילך הוא אבל המלוה אינו נשבע	E	Depreciation is tested at several initial collateral values.	הפחת נבחן בכמה שוויים התחלתיים של המשכון.	3
+	cm	72	40	4	G	"דהא לא משך (ב""י בשם הרשב""א)"	R	The second recipient had not taken possession.	המקבל השני טרם משך את המשכון.	3
+	cm	73	1	5	G	"כי מסתמא לא הלוה לו אלא שיכתוב לו שטר ומאחר שאינו רוצה יחזיר לו מעותיו (טור בשם הרא""ש):"	R	The assumed loan terms included a deed.	ההלוואה נעשתה על דעת כתיבת שטר.	3
+	cm	73	7	4	G	"דכל שפטור מדין הפרעון אינו חייב לשלם מכח השבועה (תשובת רמב""ן סי' רנ""ו ומהרי""ק שורש פ""א בשם תשובת רשב""א וב""י ד""מ סי' ס""ז וע""ש):"	E	Remission and forgiveness both illustrate release from repayment.	שמיטה ומחילה מדגימות פטור מפירעון.	3
+	cm	73	8	5	G	"כי אדעתא דהכי נשבע תחלה (מהרי""ק שורש י""ז)"	R	The original location informs the oath’s scope.	המקום המקורי קובע בהבנת השבועה.	3
+	cm	73	10	9	G	שלא יהא כל אחד ואחד לוה והולך למדינת הים	R	The concern is evading creditors by moving abroad.	החשש הוא התחמקות מנושים בנסיעה לחו״ל.	3
+	cm	73	19	2	M	משום דבאדם שחייב לחבירו מעות שייך לשון מחילה	R	The language of waiver presupposes a debt.	לשון מחילה מתאימה לחוב קיים.	3
+	cm	74	2	6	M	מפני שקביעות הזמן לתקנת הלוה היא:	E	The passage distinguishes visible risks from later changes.	הסעיף מבחין בין סיכון ניכר לשינוי עתידי.	3
+	cm	75	1	5	G	דאין אומרים לו ברר דבריך אלא משום כדי להוציא הדין לאמיתו	E	Clarification serves truth even where full particulars are unavailable.	הבירור נועד לאמת גם כשאין אפשרות לפרט הכל.	3
+	cm	75	5	3	M	"שהרי הב""ד עדים במה שהודה שנשאר עליו וישבע שבועה מן התורה על השאר:"	R	Judges themselves ascertain the remaining balance from admissions.	הדיינים עצמם מסיקים את היתרה מההודאות.	3
+cm88.12	cm	75	11	2	M	דהוי כאילו מחל לו:	P	The creditor’s denial is likened to waiver.	הכחשת הנושה נחשבת כמחילה.	3
+	cm	75	19	6	M	שהרי אין הודאתו פחות משוה פרוט':	R	One view presumes admission of at least a perutah.	דעה אחת מניחה הודאה בפרוטה לפחות.	3
+	cm	75	23	3	G	"דהוי טענת ספק (טור בשם הראב""ד)"	R	A secondhand report leaves the claim uncertain.	שמועה מאחרים משאירה את התביעה בספק.	3
+cm77.9	cm	76	1	5	G	"הגה דכיון שנעשו שותפין בהלואה אחת ויכול אותו שהשטר יוצא מתחת ידו לגבות בו בלא הרשאה הרי לא פשע הלוה בכלום דלא הוי ליה למידק (טור) (וע' לקמן סי' ע""ז סעיף ט' מאלו הדינין)"	P	The joint loan explains why separate shares went unrecorded.	ההלוואה המשותפת מסבירה מדוע לא הופרדו החלקים.	3
+	cm	77	11	3	M	לפי שלוי לא גבה מנכסי ראובן כלום אלא מנכסי אשתו:	R	The payment came from the wife’s property.	הגבייה היתה מנכסי האשה.	3
+cm79.3	cm	79	1	2	G	הגה דכל האומר לא לויתי כאלו אומר לא פרעתי דמי ונאמן על עצמו יותר מק' עדים ומה שאומר לא לוה הרי הוכחש בעדים (טור) ואין המלו' חייב שבועה	P	Denying the loan implicitly denies its repayment.	הכחשת ההלוואה כוללת הכחשת הפירעון.	3
+cm79.1	cm	79	3	2	M	שהרי לא הכחיש עדות ואינו כאומר לא לויתי מעולם	P	This wording stops short of denying any loan.	לשון זו אינה שוללת עצם הלוואה.	3
+	cm	80	1	8	M	לפי שאין אדם מגלה טענותיו אלא לבית דין	E	Even inconsistent pleas outside court are considered.	הסעיף עוסק אף בטענות סותרות מחוץ לבית דין.	3
+	cm	81	1	7	G	"דאין דרכן להשטות (ריב""ש סי' שע""ו) מי שאמר לחתנו העשיר תלמוד עם בנך ואני משלם לך פטור כיון דלאו עני הוא ובלא""ה חייב ללמוד עם בנו יכול לומר משטה הייתי בך ואע""ג דלא טעין טענינן ליה אע""ג דלא טענינן ליה בשאר משטה (מרדכי פרק זה בורר ואגודה בתשובת מהר""ם):"	N	If three private partners acknowledge a debt together, can they plead that they were joking, as an individual can?	אם שלושה שותפים פרטיים הודו בחוב יחד, האם יוכלו לטעון שהשטו כדרך שיחיד יכול לטעון?	3
+	cm	81	7	5	G	"דהוי ליה לאב לאסוקי אדעתיה ולמחות (מרדכי פרק זה בורר ע""ל ר""ס של""ו) וכמו שיתבאר בסמוך סי""ג:"	R	The father’s silence mattered because protest was expected.	שתיקת האב משמעותית משום שהיה צפוי למחות.	3
+	cm	81	14	10	G	שהרי היתה שם קצת תביעה גם לא יוכל לומר משטה הייתי	R	A third party’s demand affects possible explanations for admission.	דרישת צד שלישי משפיעה על הסברי ההודאה.	3
+	cm	81	23	3	G	"דהוי הודאה מיהו יוכל אח""כ לומר טעיתי בהודאתי ושל אחרים הם במגו דהחזרתים לאותו פלוני"	R	Possible return supports a claim of mistaken acknowledgment.	אפשרות ההחזרה מחזקת טענת טעות בהודאה.	3
+	cm	82	12	6	G	"דאין [אומרים] מיגו להוציא (טור סי""ט וב""י ותוס' פ' חזקת הבתים ורמב""ם סוף שבועות ומרדכי ריש ב""מ ואשירי פרק הכותב)"	R	The gloss rejects using an alternative plea to collect.	ההגהה דוחה שימוש במיגו להוצאת ממון.	3
+	cm	85	3	10	M	שהרי עדיין לא הגיע זמנו אפי' היה ביום אחרון כגון שראובן הלוה לשמעון בשטר לחמשה שנים וביום שנשלמו הה' שנים בא ראובן ולוה משמעון לעשר שנים אין שמעון יכול לומר לראובן אלו חייב הייתי לך למה שעבדת עצמך בשביל יום אחד וגובה זה שלו לסוף חמש שנים וזה שלו לסוף י' שנים:	E	The rule reaches even the final day before maturity.	הדין כולל אף את היום האחרון לפני הפירעון.	3
+	cm	85	6	3	M	שהרי הוא משועבד לו לחובו	R	The existing lien explains renewed collection.	השעבוד הקיים מסביר את הגבייה החוזרת.	3
+	cm	86	4	2	M	דכל שיש לו מעות אינו יכול לומר לו טול קרקע:	E	The preference for available cash is stated generally.	העדפת מעות זמינות מנוסחת ככלל.	3
+	cm	86	5	2	G	(שהרי)	R	The marked word merely introduces the lien explanation.	המילה המסומנת רק פותחת את הסבר השעבוד.	3
+	cm	87	11	6	M	דאין שבוע' מתהפכת אלא של היסת בלבד ואף היסת אין מהפכים אלא כשאין בה גלגול אצל הנתבע	E	The gloss specifies which oath can be reversed.	ההגהה מפרטת איזו שבועה אפשר להפוך.	3
+	cm	87	31	3	M	"שהרי לא העידו שלא פרע ולא טען הנתבע להד""מ"	R	The later evidence leaves repayment possible.	הראיה המאוחרת אינה שוללת פירעון.	3
+	cm	87	35	3	G	שהרי אין לתובע בזה אלא טובת הנאה (מרדכי פרק הדיינים):	R	The claimant retains only discretion in charitable distribution.	לתובע נותרת רק טובת הנאה בחלוקת הצדקה.	3
+	cm	88	7	4	M	שהקטנית בכלל פירות:	R	Legumes fall within the stated category of produce.	קטנית נכללת במונח פירות.	3
+	cm	88	8	2	M	שכל דבר הוא בכלל שוה	E	A claim framed as equivalent value covers every kind.	תביעת שווי כוללת כל מין.	3
+	cm	88	9	2	M	דהא אמרי' בסתמא שוה דינר קאמר לפי שאדם עשוי לשום כל דבר במטבע	R	Current coin serves as a general unit of valuation.	מטבע היוצא משמש יחידת שומה כללית.	3
+	cm	88	12	12	G	דאין אדם מוחל על שאר תביעות אם לא תבע אלא אחת) (טור)	E	The text distinguishes simultaneous loans from independent claims.	הסעיף מבחין בין הלוואות בו זמניות לתביעות נפרדות.	3
+	cm	88	14	2	M	דחשבי' ליה כאילו תבעו כבר שניהם	R	A strategic interruption is treated as a completed demand.	הפסקה מכוונת נידונה כאילו התביעה הושלמה.	3
+	cm	88	18	9	M	שהרי טענו הכדים והשמן:	R	The claim encompasses both jars and oil.	התביעה כוללת גם כדים וגם שמן.	3
+	cm	88	21	2	M	"דהא הילך הוא אבל אם הודאתו יותר מהודאת הראשון (אז גם הוא) חייב שבועה דאורייתא כיון שלא אמר ליה בשעה שתבעו להד""מ"	E	The second admission is compared at equal and higher values.	ההודאה השנייה נבחנת בסכום שווה וגבוה יותר.	3
+	cm	88	32	3	M	משום דהוי כמשיב אבידה דאם רצה היה אומר שנים	E	The passage already compares admissions of two and three.	הסעיף כבר משווה הודאה בשתיים ובשלוש.	3
+	cm	90	2	2	M	שהרי מכחיש את העדים הרי זה פטור שאם אמר נכנסתי ולא נטלתי נשבע היסת שלא נטל כלום והולך שאפשר שנכנס לגזול ולא גזל	R	The disagreement concerns contradicting witnesses about entry.	המחלוקת נוגעת לסתירת העדים על הכניסה.	3
+	cm	90	5	2	M	"מפני שהוא חשוד על השבועה אלא מחרימים חרם סתם על כל מי שנטל כלים מביתו ואינו מודה בב""ד ואפי' אם הודה הגזלן שגזל מקצת מחזיר מה שהודה בלבד שהרי אין בעה""ב טוענו טענת ודאי:"	R	The owner cannot specify what was taken with certainty.	בעל הבית אינו יודע בוודאות מה ניטל.	3
+	cm	90	11	4	M	לפי שלא הצניעם אלא לכפור בהם	E	The text contrasts concealed and openly carried objects.	הסעיף משווה בין חפצים מוסתרים לגלויים.	3
+	cm	91	2	3	M	שהרי אינו משלם אלא תשלום אחד:	A	The workers alone seek payment. Does a living shopkeeper’s express waiver remove their oath as his death would?	רק הפועלים תובעים שכר. האם ויתור מפורש של החנוני בחייו פוטר אותם משבועה כמו מיתתו?	3
+	cm	91	4	2	M	שהרי צוהו בעל הבית לתת לפועלים	E	The gloss extends reliance to other trustworthy ledger entries.	ההגהה מרחיבה את ההסתמכות לרישומים אמינים אחרים בפנקס.	3
+	cm	92	3	5	M	מלוה ישנה יש לו עליו שבשביל כך תפס אותו:	R	An earlier debt may explain the seizure.	הלוואה ישנה עשויה להסביר את התפיסה.	3
+cm92.10	cm	92	8	2	M	שהרי אינו טוען ודאי שאכלו	P	The depositor lacks certainty about consumption of the deposit.	המפקיד אינו יודע בוודאות אם הפיקדון נאכל.	3
+cm92.8	cm	92	10	3	M	שהרי לא טענו טענת ודאי:	P	The claimant’s uncertainty also prevents a substituted oath.	ספק התובע מונע גם שבועה חלופית.	3
+cm87.11	cm	92	13	2	M	שהרי אין יכול לישבע אלא ישלם או ישבע היסת	P	Compare limits on reversing an oath to another party.	השוו להגבלות על הפיכת שבועה לצד שכנגד.	3
+	cm	93	2	5	G	"(דאין אומרים) מיגו ליפטר מן השבועה (טור בשם הרמב""ם והר""י הלוי פ' הנשבעין):"	R	The dispute concerns avoiding an oath through an alternative plea.	המחלוקת נוגעת לפטור משבועה באמצעות מיגו.	3
+	cm	93	8	2	M	שהרי חלקו והחוב שנשאר להם אצל אחרים דבר ידוע הוא בכל מה שיפרעו יקח כל אחד חלקו וכחלוק דמי	R	Fixed shares make the outstanding debt effectively divided.	חלקים קבועים הופכים את החוב הנותר לכמחולק.	3
+	cm	93	9	3	M	לפי שאין משביעין היסת ולא מגלגלין אלא טענה שאם יודה בה חייב ממון	E	The monetary consequence requirement extends to joined claims.	דרישת חיוב ממוני חלה גם על גלגול שבועה.	3
+	cm	93	11	2	M	שהרי הוחזק כפרן לשבועה זו וישבע שבועות השותפין וכן כל כיוצא בזה:	E	Similar inconsistent accounts of partnership are expressly included.	תיאורים סותרים דומים של השותפות נכללים במפורש.	3
+cm96.2	cm	96	1	7	M	לפי שאינו נשבע מחמת טענה:	P	A guardian’s oath differs from one triggered by a minor’s claim.	שבועת השומר שונה משבועה מכוח טענת קטן.	3
+	cm	96	2	3	M	לפי שאינו יודע עונש השבועה	E	A minor is exempt even from a general ban here.	הקטן פטור כאן אפילו מחרם סתם.	3
+cm91.2	cm	96	3	7	G	שהרי הוא חייב לפועליו ונשבעין ונוטלין ממנו וזה החנוני הפסיד על עצמו שנתן ממונו על פי הקטן:	P	Paying workers at a minor’s request changes the shopkeeper’s recovery.	תשלום לפועלים בהוראת קטן משנה את גביית החנוני.	3
+	cm	97	2	2	M	מפני שהוא נכלם בראותו למלוה ואין ידו משגת לפרוע:	A	If a lender knows the borrower cannot pay, does the concern about embarrassment also cover an unavoidable meeting on their only road home?	המלוה יודע שאין ללווה לשלם. האם החשש לבושה חל גם בפגישה בלתי נמנעת בדרך היחידה לביתם?	3
+	cm	97	23	15	M	לפי שהם כשאר נכסים שבעל חוב גובה מהם	E	Even a Torah scroll counts among collectible assets.	גם ספר תורה כלול בנכסים הנגבים.	3
+	cm	98	7	3	M	שמא יאכל אותם ויביא זה ראיה ויבטל השטר	E	Even land backing the creditor may deteriorate.	גם קרקע שבידי המלוה עלולה להיפגע.	3
+	cm	99	1	14	G	דהוי מיגו במקום חזקה דכל מה שנמצא ביד אדם בחזקת שהוא שלו (המגיד פרק א' דמלוה דין ד')	R	Presumed ownership limits reliance on an alternative plea.	חזקת הבעלות מגבילה הסתמכות על מיגו.	3
+	cm	99	8	2	G	"הגה דכל מי שבא להפקיע תקנת חכמים בערמה ובתחבולה וכ""ש לגזול של חבירו חייבים חכמי הדור לבטל כוונתו אע""פ שאין כאן ראייה רק אומדנות המוכיחות היטב (טור בשם תשובת הרא""ש):"	E	The gloss generalizes the response to deliberate evasion.	ההגהה מכלילה את ההתמודדות עם הערמה מכוונת.	3
+	cm	100	1	6	M	שאלו היו שם מטלטלים מיד היו בית דין גובים מהם	R	Available movables would already have been collected.	מטלטלין זמינים היו נגבים מיד.	3
+	cm	101	9	2	M	דאם כן נעלת דלת בפני לווים:	R	Forced delay could discourage future lending.	עיכוב כפוי עלול להרתיע מלווים.	3
+	cm	103	2	2	M	"מפני שאנו ממצעים מה שיש בין המועט למרובה ומוסיפין על המועט המחצית וגורעין מהמרובה המחצית וכיון שבין האומר שמנים לאומר ק""כ יש ארבעים כשאתה מוסיף על המועט המחצית וגורעין מהמרובה המחצית נמצא שהוא נידון במאה ולפי זה אם אחד אומר במנה וא' אומר בצ' וא' אומר בק""ל נידון בק""י ועל דרך זו שמין ביניהם לעולם:"	N	Three appraisers split two to one between 100 and 200. If five split three to two at the same prices, does the majority still decide?	שלושה שמאים נחלקו שניים מול אחד בין מאה למאתיים. אם חמישה נחלקו באותם סכומים שלושה מול שניים, האם עדיין הרוב קובע?	3
+	cm	103	5	4	G	"משום דבר מועט (הגהות רשב""א סי' אל""ף קמ""ג) אם היה הדבר בהפך שלא נשאר ללוה כשיעור אינו יכול לכוף למלוה שיקחנו במעות אם היה טורף מלוה קרקע מהלוקח וכשיגבה חובו לא נשאר ללוקח כשיעור יכול לכופו שיקחנו ממנו במעות:"	R	A small balance does not justify judicial favoritism.	יתרה קטנה אינה מצדיקה משוא פנים בדין.	3
+	cm	104	5	7	M	שהרי מטבע אין בו סימן שיוכלו העדים להעיד על אלו המעות שראו אותם עצמם ביד הלוה והוי להו כמו לוה ולוה באגב וקנה וחזר וקנה שזכה התופס בין אם הוא ראשון או אחרון	A	If a later creditor collected coins, would a dated list of their individual marks substitute for witnesses who saw the coins before both loans?	אם בעל חוב מאוחר גבה מטבעות, האם רשימה מתוארכת של סימניהם תחליף עדים שראו אותם לפני שתי ההלוואות?	3
+	cm	104	15	2	M	לפי שלא חל חוב הרבית מזמן השטר אלא בכל יום הוא מתרבה אין בדברי שמעון כלום:	R	Daily accrual underlies the rival creditor’s argument.	הצטברות יומית היא יסוד טענת הנושה המתחרה.	3
+	cm	104	16	3	M	"(שהרי אין בעל חוב נוטל בראוי) (טור ס""ס ז') והמלוה אומר המוריש מת ראשון ונמצא שזכה הלוה בנכסי' מחיים ובע""ד גובה מהיורשים הדין עם היורשים:"	R	Inheritance order determines whether the property was merely prospective.	סדר הפטירות קובע אם הנכס היה רק ראוי.	3
+	cm	105	6	9	G	"(דהא אף אם היה מחזירו למפקיד הוא היה צריך לשלם למלוה) (טור ס""ה):"	E	The deposit example explicitly includes a paid custodian.	דוגמת הפיקדון כוללת במפורש שומר שכר.	3
+	cm	107	3	2	M	לפי שנכסיו אינם משועבדים לחוב אביו ואפי' של אביו זיבורית ושלו עידית אינו יכול לסלקו בעידית שלו שלא מדעתו	E	The heir’s superior personal land is also considered.	גם קרקע עידית של היורש עצמו נידונה.	3
+	cm	108	3	2	M	"שמא יש להם ראיה ששוברים בה השטר אלא א""כ היה במלוה זו אחד מג' דרכים הנזכרים לעיל בסמוך"	R	The heirs may hold evidence invalidating the deed.	ייתכן שבידי היורשים ראיה לביטול השטר.	3
+cm108.13	cm	108	11	4	M	שהרי כבר נתחייב המלוה שבועה ליורשי הלוה כדין הבא ליפרע מנכסי יתומים:	P	Compare the creditor who never incurred an oath.	השוו למלוה שלא התחייב בשבועה כלל.	3
+cm108.11	cm	108	13	3	M	שהרי אביהם לא היה צריך לישבע לא ללוה ולא ליורשים	P	The father’s exemption explains collection by his heirs.	פטור האב מסביר את גביית היורשים.	3
+cm28.15	cm	108	16	2	M	לפי שאין מקבלים עדות שלא בפני בעל דין ואפי' מתקיים השובר בחותמיו ואפי' מפי עדים שאמרו אנו חתמנוהו ונקב יש בו בצד אות פלוני אין מקבלי' מהם	P	Presence requirements apply even to witnesses remembering repayment.	דרישת הנוכחות חלה גם על עדים הזוכרים פירעון.	3
+	cm	109	3	3	G	"דאין לב""ד למכור אלא בשעת הגבייה"	E	War and epidemic illustrate a shortage of buyers.	מלחמה ומגפה מדגימות מחסור בקונים.	3
+	cm	111	7	4	M	"שהרי טורף מהשני מי שנמחק שטר חובו וכתבו לו בית דין שטר אחר וכן מי שהלוה את חבירו מלוה על פה ונתחייב לו בדין ולא היה לו מה לפרוע וכתבו לו מעשה ב""ד אם טורפין מהלקוחות נתבאר בסי' ע' ס""ו:"	R	Recovery from the second purchaser explains the oath.	הטריפה מן הקונה השני מסבירה את השבועה.	3
+	cm	111	13	2	M	מפני שמצויים הם בעלי זרוע ליפול וסוף שיגבה חובו:	R	A violent possessor may eventually lose power.	בעל הזרוע עשוי לאבד את כוחו.	3
+	cm	112	5	2	M	משום דבעל בנכסי אשתו לוקח הוי.	R	The husband’s status as purchaser governs collection.	מעמד הבעל כלוקח קובע לעניין הגבייה.	3
+	cm	114	3	7	G	"דלאו בעל דברים דידיה הוא (נ""י פ' מי שהיה נשוי ור' ירוחם):"	R	The objection concerns standing to negotiate substitution.	ההתנגדות נוגעת למעמד הצד המציע תחליף.	3
+	cm	116	2	4	M	שהרי קנה בפירוש שלא באחריות:	R	The purchaser expressly waived recourse.	הקונה קנה במפורש ללא אחריות.	3
+cm117.5	cm	117	3	2	M	מפני שאין להם קול ואפי' עשאם אפותיקי בשטר ואפי' ידע הלוקח שעשאה אפותיקי דלא פלוג רבנן:	P	Even actual knowledge leaves the movable-property rule intact.	גם ידיעת הקונה אינה משנה את דין המטלטלין.	3
+cm117.3	cm	117	5	2	M	מפני שיש לו קול:	P	Public notice distinguishes this security from ordinary movables.	פרסום השעבוד מבדיל מקרה זה ממטלטלין רגילים.	3
+cm118.2	cm	118	1	2	M	שהרי אומר לו הנחתי לך מקום לגבות אצל בעל חובך מהנכסים שקנה לוקח שני אחרי ואתה הפסדת על עצמך שהרי סילקת עצמך מהם	P	The creditor relinquished another available collection source.	הנושה ויתר על מקור גבייה אחר.	3
+	cm	118	2	3	M	שהרי כתב לו (דין ודברים אין לי עמך) ולוקח ראשון חוזר וטורף משני וחוזרים חלילה עד שיעשו פשרה ביניהם וכן האשה בכתובתה והוא שהיה החוב כנגד שתי השדות:	E	The recovery cycle is expressly extended to a ketubah.	מעגל הטריפות מורחב במפורש לכתובה.	3
+	cm	120	1	4	M	שהרי הרשהו בכך אמר לו זרוק לי חובי בתורת גיטין היו המעות קרובות ללוה עדיין הם באחריותו היו קרובות למלוה נפטר הלוה מחצה על מחצה אם אבדו משם או נגנבו משלם הלוה מחצה:	E	The passage distinguishes degrees of proximity after throwing payment.	הסעיף מבחין בדרגות קרבה אחרי זריקת התשלום.	3
+	cm	121	1	5	M	שעל דעת כן לא הרשהו	A	The creditor left the choice of messenger open. What if the ordinary route became dangerous only after dispatch?	המלוה השאיר את בחירת השליח ללווה. מה אם הדרך המקובלת נעשתה מסוכנת רק אחרי המשלוח?	3
+	cm	121	5	6	G	"דהוי מצי למימר נאנסו בידי (טור ס""ח)"	R	An unavoidable-loss defense distinguishes a deposit from a loan.	אפשרות טענת אונס מבדילה פיקדון ממלוה.	3
+cm121.9	cm	121	7	2	M	מפני שהם נוגעים בדבר אלא שהשליח נשבע היסת ונפטר והלוה או הנפקד מקבלים חרם סתם שמסרו ליד השליח:	P	Even two messengers may have a personal stake.	גם לשני שליחים עשויה להיות נגיעה אישית.	3
+cm121.7	cm	121	9	4	M	לפי שהוא נוגע בעדות שהרי צריך לישבע ליפטר ואפי' יפטר הלוה או הנפקד את השליח משבועה כדי שלא יהיה נוגע בעדות אינו מועיל	P	Waiving the messenger’s oath does not cure this interest.	פטור השליח משבועה אינו מסיר נגיעה זו.	3
+	cm	121	10	3	M	שהרי אין שם טוען עליו ודאי שלא עשה שליחותו	R	No one asserts definite knowledge of nonperformance.	איש אינו טוען בוודאות שהשליחות לא בוצעה.	3
+	cm	121	11	4	G	דהוי ליה למשכנו בעדים	R	Failure to pledge before witnesses explains liability.	היעדר עדים בשעת המשכון מסביר את החיוב.	3
+	cm	122	1	4	M	והטעם מפני שיש לחוש שמא ימות המלוה קודם שיתן לשליח	R	The creditor might die before delivery to the agent.	המלוה עלול למות לפני המסירה לשליח.	3
+	cm	122	3	4	M	שהרי זה אומר לו תן לי מה שיש בידך וזאת הרשאתי תהיה אצלך	E	The text also addresses actual revocation of authority.	הסעיף עוסק גם בביטול הרשאה בפועל.	3
+	cm	122	7	2	M	מפני שאין כתוב בה וזכי דסב וזכי חדא מילתא היא וכן אין לפסלה	E	Several equivalent authorization formulas are examined.	נבחנים כמה נוסחי הרשאה שווי משמעות.	3
+cm176.25 cm176.26	cm	122	9	6	M	"שהרי ממון שניכם בידי ושניכם בעלי דיני ולמחר יבוא אחיך או שותפך ויתבע גם הוא ויתבאר זה עוד בסימן קע""ו סעיף כ""ה וסעיף כ""ו:"	P	Separate demands by partners explain the authorization requirement.	תביעות נפרדות של השותפים מסבירות את דרישת ההרשאה.	3
+	cm	123	12	2	M	שהרי יבטל העדות:	R	The representative’s share raises kinship problems for witnesses.	חלק המורשה בתביעה מעורר בעיית קרבה לעדים.	3
+	cm	123	13	3	M	שהרי גופו קנוי לו וידו כידו נמצא שאינו אלא שלוחו ויכול הנתבע לומר לאו בעל דברים דידי את	E	The passage contrasts capacity to acquire from the principal.	הסעיף משווה את היכולת לקנות מידי המרשה.	3
+	cm	123	14	2	M	"דאין שליחות וזכייה לעכו""ם אלא יכתוב וקנה העכו""ם:"	R	The authorization wording reflects limits on agency.	נוסח ההרשאה משקף מגבלות שליחות.	3
+	cm	123	15	6	G	דאין חבין לאדם שלא מדעתו והרי כתיב אשר לא טוב עשה בעמיו	R	Appointment may disadvantage an absent representative.	המינוי עלול לחוב למורשה שלא בפניו.	3
+	cm	125	3	2	M	שהרי המשלח יאמר אף אם היו עדיין בידי היו מוציאין מידי מדרבי נתן הואיל ואין לך נכסים אחרים	R	The original sender would also face the creditor’s demand.	גם המשלח המקורי היה חשוף לתביעת הנושה.	3
+cm129.2	cm	126	2	5	G	"דהא לא גרע מערב דעלמא (נ""י ומרדכי פ' איזהו נשך):"	P	Ordinary suretyship supplies the comparison for this undertaking.	ערבות רגילה משמשת בסיס להשוואה להתחייבות זו.	3
+	cm	126	9	9	G	"דהוי ליה כאילו הראה לו מעות ליטלן בחובו ולא נטלן דפטור (נימוקי יוסף פ' המקבל וכ""כ בתשו' הרמב""ן שבבעל התרומות שער נ""א ח""ו בשם רב האי גאון)"	R	Failure to collect available funds explains lost recourse.	אי גביית מעות זמינות מסבירה את אובדן זכות החזרה.	3
+	cm	126	10	2	M	מפני שהטעהו ואם ידע לוי שהוא עני או שהיה עשיר באותה שעה והעני אינו יכול לחזור בו:	E	Known poverty and later impoverishment are both addressed.	עוני ידוע והתרוששות מאוחרת נידונים שניהם.	3
+	cm	126	13	8	M	דאין כאן מגו דהוי כמגו במקום עדים דלא שכיח שיטעה אלא אדרבה אדם מדקדק היטב קודם שיודה:	R	Expected care before admission weakens the mistake defense.	הדקדוק הצפוי לפני הודאה מחליש טענת טעות.	3
+cm129.2	cm	126	19	2	M	דהוי כערב בשעת מתן המעות	P	The guarantor is compared to one joining at disbursement.	ההתחייבות מושווית לערבות בשעת מתן מעות.	3
+	cm	126	22	11	M	"לפי שבדיניהם הוא חייב ליתן כיון שאמר ליתן לו יתן לעכו""ם והוא פטור מהמפקיד"	R	Local legal compulsion explains the depositary’s exemption.	חיוב בדין המקומי מסביר את פטור הנפקד.	3
+	cm	128	2	10	G	דאין אדם נתפס על חבירו היינו שאין תקנה בעיר	E	The gloss distinguishes towns with and without an enactment.	ההגהה מבחינה בין עיר שיש בה תקנה לעיר שאין בה.	3
+	cm	129	2	3	G	"דהוי כאילו נתערב לו (מהרי""ו סי' פ')"	A	Someone falsely calls a borrower creditworthy and urges the loan. What changes if the lender had already made an irrevocable commitment?	אדם המליץ במרמה על הלווה כבטוח ועודד את ההלוואה. מה משתנה אם המלוה כבר התחייב להלוות בלי יכולת לחזור בו?	3
+	cm	129	7	3	M	מפני שהוא כתחלת דבר ואינו מעורב עם הלוה והמלוה	R	Separate wording detaches the guarantee from the loan.	ניסוח נפרד מנתק את הערבות מגוף ההלוואה.	3
+	cm	129	12	3	M	"דחיישינן שמא פרעו אא""כ הוא תוך הזמן"	R	Possible prior repayment complicates collection from the guarantor.	חשש לפירעון קודם מקשה על גבייה מהערב.	3
+cm39.7	cm	130	5	3	M	שהרי פשע במה שהניח השטר ביד המלוה:	P	Leaving the deed with the creditor creates risk of repeat collection.	השארת השטר בידי המלוה יוצרת חשש גבייה חוזרת.	3
+	cm	130	7	2	M	"מפני שהעכו""ם תובע את הערב תחלה"	R	Expected collection order explains possible advance funding.	סדר התביעה הצפוי מסביר מסירת כסף מראש לערב.	3
+	cm	131	10	3	M	מפני שלא גמר והקנה	E	Both occurrence and nonoccurrence illustrate conditional commitment.	קיום תנאי ואי קיומו מדגימים התחייבות מותנית.	3
+	cm	134	3	3	G	הגה דאין כאן מיגו	R	The artisan lacks the alternative plea supporting purchase.	לאומן חסרה טענה חלופית לחיזוק טענת הקנייה.	3
+	cm	134	6	9	G	"דהוי כאיש אחר לגמרי אם אינו סומך על שלחן אביו וכמו שיתבאר לקמן סי' קמ""ט:"	R	Household dependence qualifies the artisan’s son’s separate status.	מעמדו הנפרד של בן האומן תלוי בסמיכות לשולחן אביו.	3
+	cm	139	2	4	M	שהרי אינו יודע למי ישיב	E	Uncertainty extends repayment to fruit as well.	ספקו של החוטף מחייבו לשלם גם על הפירות.	3
+	cm	140	9	4	M	מפני שהם נוגעים בדבר שחפצים להחזיקו בבית שאם יצא מתחת ידו צריכים ליתן השכר פעם אחרת למערער	R	Tenants who paid the occupant risk paying twice.	השוכרים ששילמו למחזיק מסתכנים בתשלום כפול.	3
+	cm	141	1	6	M	שהרי סופן ליבש הואיל ואכלן שלש' [תבואות] החזיק:	E	The harvest test includes crowded trees despite eventual drying.	מבחן התבואות כולל אילנות רצופים אף שסופם להתייבש.	3
+	cm	141	3	2	M	שהרי הוא אומר לא הוברתי אותה אלא כדי שתעשה הרבה בשעת הזריעה:	R	A fallow year can improve the next crop.	שנת הוברת השדה עשויה להגדיל את היבול הבא.	3
+	cm	141	6	2	M	שהרי לא נהנה	R	Harvesting only the seed quantity yields no benefit here.	קציר בכמות הזרעים בלבד אינו נחשב כאן להנאה.	3
+	cm	141	10	4	M	מפני שדמיו יקרים הרי זה חזקה:	R	Local fodder prices explain early cutting.	מחיר השחת המקומי מסביר את מנהג הקצירה המוקדמת.	3
+	cm	143	1	8	G	"דמה שלא מיחה בתחלה יש לומר שסמך למחות בסוף ולשוב אלא שלא נזדמן לו (נ""י פרק חזקת):"	N	Instead of the last thirty days, the owner spends sixty days at the fair as the three years end. Can business still explain the silence?	בעל הקרקע שהה ביריד בשישים הימים האחרונים של שלוש השנים במקום בשלושים. האם טרדת המסחר עדיין מסבירה את שתיקתו?	3
+	cm	143	3	2	M	שירא למחות פן יודע מקומו וירדפו אחריו	E	Flight for debts differs from hiding to survive.	הסעיף מבחין בין בריחה מחמת ממון להתחבאות מפני סכנה.	3
+	cm	143	4	4	G	"הגה דכל הני אינן יכולין למחות או משום שאינן יודעים מי מחזיק בשלהן דנפיש טרדייהו (טור ס""ס זה):"	R	Absence or incapacity can explain missing protests.	היעדרות או חוסר כשירות מסבירים את היעדר המחאה.	3
+	cm	144	4	2	M	שהרי לא הכיר המחזיק שנמכרה	R	Sale among other fields can escape notice.	מכירה בכלל שדות אחרים עלולה לחמוק מידיעת המחזיק.	3
+	cm	146	4	5	M	שהרי המחזיק אומר כששמעתי (זה) אמרתי שמא חירף אותי בלבד	R	Calling someone a robber might sound like abuse.	כינוי אדם גזלן עשוי להישמע כחרפה בלבד.	3
+	cm	146	5	4	G	"דהוי עדות מפי כתבם (נ""י פ' חזקת הבתים)"	R	The wording distinguishes authorized recording from written testimony.	נוסח הרישום מבחין בין תיעוד מורשה לעדות בכתב.	3
+	cm	146	8	3	M	לפי שהלוקח הזה אינו בא אלא מכח הראשון וכבר מיחה זה בראשון:	R	The later purchaser derives title through the original holder.	זכות הלוקח המאוחר נובעת מכוח המחזיק הראשון.	3
+cm146.24	cm	146	9	2	M	שהרי לא טען שלקחה ולא שנתנה לו ולא שירשה	P	Compare possession without a claim of title.	השוו מקרה נוסף של חזקה בלי טענת בעלות.	3
+	cm	146	13	3	M	מפני שיאמר לו אילו לא הודית לו שהיתה שלו לא היו מוציאין אותה מידך:	R	The purchaser’s admission explains the loss of recourse.	הודאת הלוקח מסבירה מדוע אינו חוזר על המוכר.	3
+	cm	146	14	5	M	שהרי יש לו שני חזקה	R	Completed possession supports an alternative claim of direct purchase.	שני החזקה מאפשרות טענה חלופית של קנייה ישירה.	3
+	cm	146	19	4	M	שהרי מכרה בשטר קודם שנגמרה החזקה והיה לו ליזהר בשטרו לעולם	R	A documented sale warns the holder to retain proof.	מכירה בשטר בטרם השלמת החזקה מחייבת שמירת ראיה.	3
+cm146.9	cm	146	24	2	M	שהרי לא טען כלום ואין אכילתו ראיה שכל חזקה שאין עמה טענה על הבעלים אינה כלום:	P	Possession cannot supply a missing claim of title.	החזקה לבדה אינה משלימה טענת בעלות חסרה.	3
+	cm	146	25	4	M	"שהרי מקוים הוא ה""ז נאמן ואין מוציאין השדה מתחת ידו וישבע היסת:"	R	Authentication explains why the holder could stand by his deed.	קיום השטר מסביר מדוע יכול היה לעמוד בטענתו.	3
+	cm	147	3	5	G	"משום שהוא שלו רק שהנכסים נקראים כך שהיו שלו תחלה טענתיה טענה אא""כ פי' בהדיא שהם שלו (ב""י בשם הריטב""א בשם הרמ""ה):"	R	Land names may preserve an earlier owner’s identity.	שם הנחלה עשוי לשמר את זכר בעליה הקודמים.	3
+	cm	147	4	2	M	מפני שיכול לומר לא ידעתי מה היה כתוב בשטר	R	Judges can authenticate signatures without reading the deed.	דיינים יכולים לקיים חתימות בלי לקרוא את השטר.	3
+	cm	147	5	2	M	שהרי לא עשה מעשה	R	Advising a purchase falls short of acting on the property.	עצה לקנות אינה בגדר מעשה בנכס.	3
+	cm	148	2	2	M	שהרי אומר לו עתה אם אחזיר לכל אחד שטרו אין אתה יכול לעבור על אחד מהם ואני קניתי מכל אחד מהם כל זכות שיש לו	R	Returning each deed would revive separate defenses against passage.	החזרת השטרות תחזיר לכל מוכר טענה נפרדת נגד המעבר.	3
+	cm	149	15	3	G	"שמא ישראל ראשון ראה שטר אצל העכו""ם או שבפניו לקחה העכו""ם דאז מהני חזקה כמו שיתבאר בסמוך וכל מקום דיכולין לכוף העכו""ם בדיניהם [שם בשם ראבי""ה] אם בא להחזיק בשל ישראל שלא כדין יש לישראל הבא מכחו חזקה מומר לעכו""ם דינו כעכו""ם (שם) והבא מכחו אין לו חזקה"	R	An intermediate buyer may have seen proof of purchase.	ייתכן שהלוקח הראשון ראה ראיה לקנייה.	3
+	cm	149	18	2	M	מפני שאין להם טענה כדי שתעמוד הקרקע בידם אלא תחזור לבעלים וכן המחזיק בנכסיהם אין אכילתם ראי':	R	Enjoyment without capacity to plead title proves little.	אכילת פירות בידי מי שחסר טענה אינה ראיה.	3
+	cm	149	21	2	M	שהרי אינה מוחזקת שהיתה לאביו של זה והרי זה גובה (משבחה) מה שטען ותחזור ליתומים	R	The father’s prior ownership changes the available claim.	בעלות קודמת מוכחת של האב משנה את הטענה האפשרית.	3
+	cm	149	31	4	G	"משום שלא מיחה הגזבר שאין לו חלק בהקדש (ב""י בשם הרשב""א ותשובת הרשב""א סי' תרמ""א) המחזיק בשל קהל"	R	The treasurer’s silence cannot forfeit the poor’s interest here.	שתיקת הגזבר אינה מפסידה כאן את זכות העניים.	3
+cm153.5	cm	153	1	5	G	"מפני שמזיק לבעל החצר בראייה ובעל החצר משתמש בו (טור סעי""ד):"	P	Compare a ledge where a window already allows sight.	השוו זיז הנוסף לחלון שכבר מאפשר ראייה.	3
+cm153.1	cm	153	5	3	M	שהרי מחלונו רואה בו ומה יעשה לו היזק וגם לבנות כנגדו בלא הזיז אינו יכול לבנות מפני חלונותיו:	P	An existing window changes the intrusion the ledge adds.	החלון משנה את תוספת היזק הראייה שבזיז.	3
+	cm	153	13	5	M	שהרי אומרים לו אין לך הפסד בזה כל זמן שתרצה תטלנו:	R	The owner can remove a small ladder at will.	בעל החצר רשאי לסלק סולם קטן כרצונו.	3
+	cm	153	17	2	M	שהרי ראובן אומר לא מחלתי והנחתיך אלא מפני שהוא עראי לאחר ל' יום החזיק שאין זה עראי	E	Separate limits cover a festival shelter and mortar.	הסעיף מייחד דינים לסוכת החג ולחיבור בטיט.	3
+	cm	153	18	2	M	שהרי לא מחל לו אלא על אחת	R	Permission for one beam has a defined scope.	המחילה על קורה אחת מוגבלת בהיקפה.	3
+	cm	153	19	2	M	שהרי אין לו בו תשמיש ויכול ראובן לטעון אני חפרתי מקומות אלו מצדך כדי שיהיו מוכנים עד שתקנה ממני או שתבקש ממני ואמחול לך ותכנס הקורות בלא חפירה בכותל כדי שלא יתמטמט כותלי בעת החפירה:	R	Unused beam sockets alone cannot prove shared ownership.	נקבים שלא שימשו לקורות אינם מוכיחים שותפות לבדם.	3
+cm162.4	cm	154	2	2	M	מפני שמרבה עליו את הדרך וכן המשכיר ביתו לבעל הבית אחד	P	Compare extra traffic from another alley.	השוו תוספת עוברים ושבים ממבוי אחר.	3
+	cm	154	3	14	M	"מפני שזה היזק קבוע תמיד שבני ר""ה עוברים ושבים ואינם מביטים בו תמיד וזה יושב בחנותו כל היום ומביט בפתח או בחלון חבירו"	R	A fixed viewpoint differs from passing street traffic.	מקום תצפית קבוע שונה ממעבר מזדמן ברחוב.	3
+	cm	154	4	4	M	"שהרי אומר לו בפתח אחד אני יכול להסתר בשנים איני יכול אבל מי שהיה לו פתח קטן לר""ה ורצה להרחיבו או היה רחב ורצה לעשותו שנים אין חבירו שכנגדו מעכב עליו ואצ""ל בני ר""ה שאינם יכולים לעכב עליו"	E	Two entrances and the public street receive separate treatment.	הסעיף דן בנפרד בשני פתחים וברשות הרבים.	3
+	cm	154	7	3	G	"דאין חזקה מהני בהיזק ראיה ואפי' למ""ד יש לו חזקה היינו לגופו של חלון דלא יוכל בעל החצר לסתמו או למחות בו"	R	Keeping an opening and looking through it differ.	קיום חלון והסתכלות דרכו הן שאלות נפרדות.	3
+	cm	154	10	2	M	שהרי טוען ואומר לא הנחתיך לפתוח אלא מפני שהיא קטנה וגבוה	R	Tolerance of a high small window may be limited.	הסכמה לחלון קטן וגבוה עשויה להיות מוגבלת.	3
+	cm	154	16	2	M	מפני שכיון שעכשיו אינו מזיקו אינו יכול לעכב עליו דזה נהנה וזה אינו חסר הוא וכיון שאינו יכול לעכב עליו אין לו חזקה וכשיבנ' הלה יכפנו לסתמו כדי שלא יזיקנו בהיזק ראייה וכן יכול לבנות כנגד אותו חלון בלא הרחקה ועל פי הדברים האלה פסק בראובן שהוציא עלייתו לחוץ ופתח בו חלון ולסוף נמלך שמעון שכנו שכנגדו להוציא גם הוא בליטת עלייתו וטוען ראובן שירחיק בניינו מכנגד חלונו כדי שלא יאפיל שהדין עם שמעון	R	This argument requires absence of present injury.	הטענה כאן תלויה בהיעדר נזק בהווה.	3
+	cm	154	21	2	M	"שהרי החזיק בהיזק זה אם בא חבירו לבנות כותלו כנגד החלון כדי שיסיר היזק ראייתו צריך להרחיק את כותלו מכנגד החלון ד' אמות כדי שלא יאפיל עליו וכיון שהרחיק ארבע אמות אף על פי שמאפיל אינו צריך להרחיק יותר היתה החלון למטה בכותל כופה את חבירו לבנות כנגדה ברחוק ד' אמות ולהגביה בנין ד' אמות כדי שלא יביט בו מהחלון היתה החלון למעלה בכותל ובנה חבירו כותל כנגד החלון מלמטה אם היה מראש הכותל שבנה עד החלון גובה ד' אמות או יותר אינו יכול למנעו אע""פ שלא הרחיק מהכותל כלום"	R	Blocking sight and blocking light differ.	חסימת הראייה והאפלה הן פגיעות שונות.	3
+	cm	154	27	2	M	שהרי לא שמו האויר	E	The omitted valuation of airspace extends to windows.	אי שומת האוויר מיושמת גם בחלונות.	3
+cm155.8	cm	155	1	2	M	(שלא ישרף העלייה)	P	Compare clearance to protect a wall from heat.	השוו הרחקה שנועדה למנוע חימום הכותל.	3
+	cm	155	2	7	M	מפני שמפסיד ריח היין	E	The gloss includes wine sensitive to sound and shaking.	ההגהה דנה גם ביין הרגיש לקול ולרעד.	3
+	cm	155	7	2	M	כדי שלא יניד אותו או כדי שלא יבהלנו בקול הריחיים:	A	A hand mill stands at the prescribed distance. What if padding stops the vibration but the noise still startles the neighbor?	ריחיים של יד עומדות במרחק הקבוע. מה הדין כשריפוד עוצר את הרעד אך הקול עדיין מבהיל את השכן?	3
+cm155.1	cm	155	8	2	M	כדי שלא יחם הכותל	P	Wall distance differs from overhead fire clearance.	מדידת המרחק מהכותל שונה מן המרווח למניעת שרפה למעלה.	3
+cm155.7	cm	155	15	8	M	שהרי מכחו בא הנזק:	P	Compare a mill’s vibrations and resulting damage.	השוו תנודות ריחיים ושומת הנזק הנובע מהן.	3
+	cm	155	19	2	M	שהרי בשלו חפר:	E	The gloss extends lawful prior placement to other nuisances.	ההגהה מרחיבה סמיכה מוקדמת בהיתר לנזקים נוספים.	3
+	cm	155	30	3	M	שמא ייבש אילן של חבירו שזה בתוך שלו הוא חופר:	R	Cutting roots turns on digging on one’s own land.	קציצת השורשים קשורה לחפירה בתוך שלו.	3
+	cm	155	36	4	M	לפי שאין דעתו של אדם סובלת נזקין אלו וחזקתו שאינו מוחל שהזיקו היזק קבוע	A	If smoke enters every evening but the air clears each morning, can years of silence establish consent?	אם בכל ערב העשן חודר ובכל בוקר האוויר מתנקה, האם שתיקה של שנים מעידה על מחילה?	3
+cm156.5	cm	156	4	2	M	שהרי הוחזק והיו העם נכנסים ויוצאין לקנות (ושתקו לא החזיק בדבר זה) ויש להם בכל עת לעכב ולומר אין אנו יכולים לישן מקול הנכנסים והיוצאים שהיזק זה הוא כמו העשן והאבק שאין להם חזקה:	P	Compare objections to another artisan in the alley.	השוו מחאה בכניסת אומן נוסף לאותו מבוי.	3
+	cm	156	5	2	M	שהרי יש ביניהם אותה אומנות:	A	A local artisan already works in the alley. Can he object to a second workshop if its location at the entrance would divert every customer?	אומן מקומי כבר עובד במבוי. האם יוכל למחות בסדנה שנייה בפתח המבוי אם היא תמשוך את כל לקוחותיו?	3
+	cm	157	7	4	G	שמא יקלפנו חבירו דקליפה ידוע):	R	Removing plaster would leave detectable marks.	קילוף הסיד משאיר סימנים הניתנים לזיהוי.	3
+	cm	157	10	6	M	שהרי גילה דעתו שהוא רוצה בכל הגובה הזה:	E	The gloss applies revealed intent to wall length too.	ההגהה מחילה גילוי דעת גם על אורך הכותל.	3
+	cm	158	6	2	M	"שהרי לא הועיל לו והרי חורבתו פתוחה לר""ה כמו שהיתה"	R	Three walls still leave access from the street.	גידור משלושה צדדים מותיר את החורבה פתוחה לרחוב.	3
+cm154.2	cm	162	4	2	M	מפני שמרבה עליהם דריסת הרגל של בני מבוי אחר לבא שם דרך פתחו:	P	Compare traffic from admitting another household.	השוו ריבוי דרך מהכנסת בני בית אחר.	3
+	cm	163	3	12	G	"דכל שיש בו סכנת נפשות ואפי' רק ציוו שלא למכור לחם ליהודים או אסרו השחיטה וכדומה גובין לפי נפשות (תשו' רשב""א סי' אלף צ""א) ולי נראה דדנין בזה לפי ענין הנראה לדיינים שומרי העיר ששומרין בעצמן בלילות ונתפשרו עם המושל לתת קצבה לשנה גובין לפי ממון אע""פ שמתחלה הוצרכו לשמור בשוה (מרדכי פ""ק דב""ב)"	A	If the ban on selling bread to Jews spares a nearby market with ample supplies, should the levy still be per person under the danger test?	אם איסור מכירת לחם ליהודים אינו חל בשוק סמוך שיש בו שפע לחם, האם לשיטה התולה בסכנה עדיין גובים לפי נפשות?	3
+	cm	163	4	8	G	"דלאו בני מיעבד מצות נינהו (נ""י פרק השותפין)"	R	Minors’ obligations explain the synagogue assessment exception.	מעמד הקטנים במצוות מסביר את החריג בגביית בניין בית הכנסת.	3
+	cm	164	2	3	M	שהרי אומר לו איני רוצה שאטרח ממקום למקום כדי שתתקן ביתך התנו ביניהם דבר זה אם נשאר בגובה הבית שיקח אדם חבילה בינונית על ראשו ויכנס בה תחת קורות אלו שנתעקמו אינו סותר	E	The burden of moving extends to stored wood.	טרחת הפינוי נבחנת אפילו בשימוש לאחסון עצים.	3
+	cm	164	7	3	M	מפני שהוא מכביד על כותל התחתון	E	The added load test also covers beams.	מבחן תוספת העומס מוחל גם על הקורות.	3
+cm155.36	cm	171	2	3	M	כדי שלא יזיקו זה את זה בראיה:	P	Compare partition for privacy despite prolonged silence.	השוו חלוקה למניעת היזק ראייה גם אחרי שתיקה ממושכת.	3
+	cm	171	3	14	M	כדי עבודת אדם א' ביום א'	N	In a Babylonian orchard, what if thirty-five trees in the smaller share take a full day of work instead of thirty-six?	בפרדס בבבל, מה הדין כששלושים וחמישה אילנות בחלק הקטן מצריכים יום עבודה מלא במקום שלושים ושישה?	3
+	cm	171	6	4	M	שהרי חבירו יכול לומר לו איני רוצה שאקנה אלא שאמכור	R	Offering to sell leaves out the reciprocal option.	הצעת מכירה לבדה אינה מקנה אפשרות הדדית.	3
+	cm	171	8	14	M	שהרי אומר לו בכל יום אני רוצה להשתמש בו	A	Two partners can normally use a shared book each day. What if both need it at precisely the same hour and cannot read together?	שני שותפים יכולים בדרך כלל להשתמש בספר בכל יום. מה הדין אם שניהם זקוקים לו באותה שעה ממש ואינם יכולים לקרוא יחד?	3
+	cm	171	13	2	M	לפי שכל א' צריך לשניהם	E	The need for both uses extends to field and vineyard.	הצורך בשני שימושים נבחן גם בשדה וכרם.	3
+	cm	175	12	4	M	שמא יפול חלקך מצד אחר וכן שדה הנמכרת של שנים ומכר א' מהם חלקו לאחר המצרן מסלקו ואין הלוקח יכול לומר כיון שאין החלק שקניתי מסויים	E	A share’s location may change on either side of the sale.	הסעיף בוחן שינוי מיקום החלק משני צדי המכירה.	3
+	cm	175	28	2	M	שהרי הוא עצמו בן המצר הוא מפני אותו מעט שקנה באמצע	E	The gloss tests circumvention through an apparent gift too.	ההגהה בוחנת הערמה גם באמצעות מתנה לכאורה.	3
+	cm	175	36	2	M	"שהרי היא ואחרת קנה כאחד ואפי' אם המצרן ג""כ רוצה לקנות כל נכסיו בכל מקום שהן אינו יכול לסלקו:"	R	The adjoining field was purchased within one package.	השדה הגובל נקנה כחלק מעסקה אחת.	3
+	cm	175	43	4	M	משום דין המצר	R	The passage names a preemption exception for specific debts.	הסעיף מחריג מדין מצרן חובות מסוימים.	3
+	cm	175	47	4	M	לפי שהם ספק אשה:	R	Uncertain status explains limits on displacing this buyer.	ספק המעמד מסביר את ההגבלה על סילוק הלוקח.	3
+	cm	175	55	2	M	משום דינא דבר מצרא:	R	The poor’s endowment is exempted without further explanation.	הסעיף מחריג הקדש לעניים בלי לפרש את הטעם.	3
+	cm	176	7	5	G	"שהרי לא נדר לו רק חלק בגביית החוב ולא במה שהרויח אח""כ"	R	Sharing collections excludes later profits on a purchase.	חלק בגביית החוב אינו כולל רווח מאוחר בקנייה.	3
+	cm	176	10	4	G	"דכל שותף כיורד ברשות דמי (מרדכי פ' חזקת) בני חבורה האוכלין יחד וא' אוכל הרבה יכולין אחרים לסלקו (אגודה דפסחים פ' האשה דף פ""ט)"	R	Authority to act explains reimbursement between partners.	רשות הפעולה מסבירה את ההשתתפות בהוצאות השותף.	3
+	cm	176	12	6	G	"דכל שטר פרוע אינו שוה רק דמי הנייר ולכך מי שהחזירו לעכו""ם אינו חייב לשלם לחבירו ואפי' לכתחילה נמי שרי (תשובת רשב""א אלף י""ד והריטב""א):"	R	A paid note retains only paper value.	שטר פרוע שווה רק את דמי הנייר.	3
+	cm	176	38	2	M	שמא יזכור טעותו	E	Concern over a remembered error extends to pledged items.	לחשש שיזכור את הטעות מצטרף חשש מנזק במשכונות.	3
+	cm	176	48	7	G	דהוי ליה עליו כשואל שחייב באונסין (מרדכי פ' האומנים והגהות שניות)	R	One view compares unpaid service to borrowing.	דעה אחת משווה שליחות בחינם לשאילה.	3
+	cm	179	1	2	M	דהא עיסקא דזבנו תרווייהו:	N	Witnesses identify goods bought jointly but cannot tell the contributions. Does equal division extend from two partners to three if the holder claims half?	עדים מזהים סחורה שנקנתה במשותף אך אינם יודעים כמה שילם כל שותף. האם חלוקה שווה נוהגת גם בשלושה כשהמחזיק טוען למחצית?	3
+	cm	182	3	2	M	שיאמר לו לתקוני שדרתיך ולא לעוותי	A	An agent pays in goods instead of the instructed cash payment with the recipient’s consent. Does the change alone count as harming the principal?	שליח שילם בסחורה במקום במזומן לפי רצון המקבל ובניגוד להוראה. האם השינוי לבדו נחשב עיוות למשלח?	3
+	cm	182	10	2	M	שהרי עבר על דבריו	R	Selling to two departs from express instructions.	מכירה לשניים חורגת מההוראה המפורשת.	3
+	cm	185	5	2	M	שהרי הודה במקצת	R	The broker’s partial admission determines the oath.	הודאת הסרסור במקצת קובעת את השבועה.	3
+	cm	185	7	2	M	מפני שהוא נושא שכר:	E	Paid custody includes the outward journey here.	שמירה בשכר כוללת כאן גם את שעת ההליכה.	3
+	cm	190	16	4	M	דכל דפרע ביומיה כפורע מיד דמי:	R	Same-day payment counts as immediate here.	תשלום באותו יום נחשב כאן לתשלום מידי.	3
+	cm	190	17	2	M	לפי שאינו ראוי ליחלק והמוכר אינו רוצה להיות שותף עמו	R	Indivisibility makes partial payment problematic without partnership.	מניעת חלוקה מקשה על קנייה חלקית בלי שותפות.	3
+	cm	192	11	3	G	"דאין קונין בחזקות אלו לא באכילת פירות ולא בהעמדת בהמה וכיוצא בזה שאינו מועיל לקרקע והכי מסתברא (טור בשם הראב""ד ור""ן פ""ק דקידושין והמגיד היה גבשושית בשדה ונטלה או גומא וסתמה הוי חזקה ונ""ל"	E	The dissent includes both grazing and eating produce.	החולקים כוללים העמדת בהמה ואכילת פירות.	3
+	cm	192	12	2	M	שהרי אין תשמיש של זו כתשמיש של זו	R	Even radically different uses of parcels are addressed.	הסעיף דן בהבדלי שימוש קיצוניים בין חלקות.	3
+	cm	195	5	3	M	מפני שבשעה שיש לו לקנות כבר החזיר הסודר לקונה	R	The cloth is returned before the deferred acquisition.	הסודר הוחזר לפני מועד הקניין הדחוי.	3
+	cm	195	10	2	G	"הגה משום דהויין כמכר ואין קונים במלוה אפילו בתורת כסף (וע' לקמן סי' ר""ד סעיף י'):"	E	The sale analogy covers both leases and pledges.	ההשוואה למכר כוללת שכירות ומשכונה.	3
+	cm	197	5	7	M	לפי שאין דרך בני אדם לרכוב בעיר	E	Riding customs account for exceptions within the city.	מנהג הרכיבה מסביר את החריגים בתוך העיר.	3
+	cm	198	1	4	M	שהרי אפשר להתירו ולהגביהו עץ עץ	R	Unbundling wood is contrasted with lifting loose nuts.	התרת צרור עצים מושווית להגבהת אגוזים בתפזורת.	3
+	cm	198	5	2	M	גזירה שמא יתן הלוקח דמי החפץ וקודם שיקחנו יאבד באונס כגון שתפול דליקה וישרף או יבואו לסטים ויטלוהו	A	The storeroom is fireproof but theft is frequent. Under the gloss’s fire exception, can payment alone transfer the goods?	המחסן חסין אש אך הגנבות שכיחות. לדעה שבהגהה המחריגה מקום בלי חשש דליקה, האם מעות לבדן קונות?	3
+	cm	198	7	3	M	שהרי הקפיד המוכר שלא יקנה זה אלא במשיכה:	R	The seller specified pulling the whole vessel.	דרישת המוכר קובעת משיכה של הספינה כולה.	3
+	cm	199	1	2	M	מפני שהוא דבר שאינו מצוי לא גזרו ביה רבנן:	R	The exception rests on an uncommon transaction.	החריג נשען על נדירות העסקה.	3
+	cm	200	7	3	M	דכל זמן שלא פסק לא סמכה דעת שניהם שמא לא יסכימו על הסכום	R	An unsettled price undermines mutual commitment.	מחיר שלא הוסכם פוגע בגמירת דעת שני הצדדים.	3
+	cm	200	10	2	M	שהרי כל אחד מהם הוא המדה והוא סומך על הרשמים שבה	R	Individual markings may count as separate measures.	כל סימון עשוי להיחשב מידה בפני עצמה.	3
+	cm	202	3	3	M	שהרי תפסן אחר שקנה חבירו הקרקע שנקנו אלו על גבו	R	Timing of possession relative to land acquisition matters.	עיתוי התפיסה נבחן ביחס לקניין הקרקע.	3
+	cm	203	2	2	M	מפני שאין כאן משיכ' גמורה	R	Pulling the cow alone leaves the exchange incomplete.	משיכת הפרה בלבד אינה משלימה את החליפין.	3
+cm209.2	cm	203	10	6	G	דהוי קנין דברים שנים שקנו מזה לזה להחליף על כל אשר להן	P	Compare exchanging all possessions without identifying them.	השוו החלפת כלל הנכסים בלי לפרטם.	3
+	cm	204	8	4	M	שהרי לא האמין זה שיתן לו דברים אלו עד שיקנה אותו בדברים שהם נקנים בהם :	R	A large promised gift creates less reliance.	הבטחת מתנה מרובה יוצרת פחות הסתמכות.	3
+	cm	205	4	2	M	לפי שאין אונאה לקרקע	E	The text contrasts land with movable goods on overcharge.	הסעיף מבחין באונאה בין קרקע למטלטלין.	3
+	cm	205	7	6	M	"שהרי יש לו עדים שהוא אנוס והם העדים שכפר בב""ד והם הם עידי המודעא וכן כל כיוצא בזה:"	R	Witnesses to the denial also establish coercion.	עדי הכפירה מוכיחים גם את האונס.	3
+	cm	206	4	2	M	שהרי קנו מידו תחלה שמכר מעכשיו:	R	An immediate sale forecloses demanding new appraisers.	מכירה מעכשיו מונעת דרישת שמאים חדשים.	3
+cm207.4	cm	207	3	3	M	שהרי פירש שאינו מוכר אלא לעשות דבר פלוני והרי לא נעשה וכן כל כיוצא בזה:	P	Contrast a purpose left unstated at sale.	השוו מטרה שלא פורשה בשעת המכר.	3
+	cm	207	4	2	M	"שהרי לא פירש ודברים שבלב אינם דברים ואע""פ שקודם מכירה אמר שהוא מוכר על דעת לעשות כך וכך כיון דבשעת המכירה לא אמר אינו חוזר:"	A	The seller mentioned a purpose before the sale but stayed silent at closing. Does a written statement sent beforehand carry more weight than a conversation?	המוכר ציין את המטרה לפני המכירה ושתק בשעתה. האם הודעה מוקדמת בכתב חזקה משיחה בעל פה?	3
+	cm	207	8	2	M	שהרי לא סמכה דעתו של קרוב זה על דברי השליח	R	An incomplete answer undermines reliance on the agent.	תשובה חלקית פוגעת בהסתמכות על השליח.	3
+	cm	207	10	3	M	מפני שהם רבית של תורה	R	Deducting fruit addresses interest on the loan.	ניכוי הפירות נועד למנוע ריבית על ההלוואה.	3
+	cm	207	11	2	M	שהרי הוא תחת ידו	R	Holding the deposit differs from promising double.	החזקת העירבון שונה מהבטחת כפל.	3
+	cm	207	13	3	M	שהרי דעתו עדיין סומכת שמא יהיה או שמא לא יהיה:	R	Uncertain future events affect present commitment.	ספק בדבר העתיד משליך על גמירת הדעת כעת.	3
+cm209.2	cm	209	1	3	M	לפי שער שבשוק:	P	Compare an estimate with a wholly unknown assortment.	השוו אומדן לתכולה שמינה אינו ידוע.	3
+	cm	209	2	2	M	שהרי אינו יודע מה שיש בו אם תבן או זהב ואין זה אלא כמשחק בקוביא וכן כל כיוצא בזה:	A	Instead of unknown contents, a sealed chest is described as containing only leavened foods. Does that description suffice without listing each kind?	במקום תיבה סגורה שתוכנה אינו ידוע, נאמר שבתיבה רק מאכלי חמץ. האם די בכך בלי לפרט את המינים?	3
+	cm	209	4	10	G	"דאין אדם יכול להקנות דבר שלא בא לעולם מ""מ יכול לשעבדו (תוספות פ' מי שמת)"	R	Encumbering future property differs from transferring it.	שעבוד נכס עתידי שונה מהקנאתו.	3
+	cm	211	3	3	M	שהרי אביו מכר דבר שלא בא עדיין לרשותו ונמצאו הנכסים ברשות האב וזה יורש אבי אביו:	R	The father purported to sell before obtaining title.	האב מכר לפני שהנכסים הגיעו לרשותו.	3
+	cm	211	7	2	M	לפי שהפקדון ברשות בעליו הוא והרי הוא בחזקת שהוא קיים	E	Presumed continued deposit supports sale and gift alike.	חזקת קיום הפיקדון מועילה למכר ולמתנה.	3
+	cm	212	7	2	M	"לפי שאינו בעול' ה""ז חייב לקיים דברו שנא' ככל היוצא מפיו יעש' והואיל והדבר כן אם צוה אדם כשהוא שכ""מ ואמר כל מה שיוציא אילן זה לעניים או כל שכר בית זה לעניים זכו בהם העניים:"	R	Vow fulfillment is distinguished from present dedication.	קיום הנדר נבדל מחלות ההקדש בהווה.	3
+cm220.18	cm	213	1	2	M	לפי שאינו מוכר יונים שיולדו או דבש שיבוא לכוורת אלא הוא מוכר שובך לפירותיו או כוורת לדבשה שהרי הוא כמוכר אמת המים לחבירו שהוא נהנה בכל מה שיצוד בה כך זה הקנה שובך זה לפירותיו כמו שמוכר אילן לפירותיו:	P	Compare what a sale of dovecote produce reserves.	השוו את השיור במכירת פירות השובך.	3
+	cm	214	4	8	M	שהרי אין עשוים לבנות על גביהם ואינו משיירו	R	Ordinary building and digging practices explain retained rights.	מנהגי בנייה וחפירה מסבירים את הזכויות הנשמרות.	3
+	cm	214	11	5	M	מפני שהם לנוי	R	Decorative fittings receive specific treatment despite attachment.	אביזרי נוי נידונים בנפרד למרות חיבורם.	3
+	cm	216	7	3	M	"שהרי הם שנים זה כנגד זה והשלישי מכוון ביניהם ומרוחק מהם והוא שיהיה בין כל אילן ואילן מארבע אמות ועד י""ו ומהיכן הוא מודד מהעיקר הרחב של אילנות"	R	The third tree’s position defines the planting pattern.	מקום האילן השלישי מגדיר את צורת הנטיעה.	3
+cm216.10	cm	216	8	6	M	שהרי יש לו קרקע:	P	Compare shoots where the tree buyer lacks soil rights.	השוו צמיחה כשאין לקונה האילן זכות בקרקע.	3
+	cm	216	10	2	M	לפי שאין לו גזע:	R	The palm’s distinct trunk determines rights to growth.	ייחוד גזע הדקל קובע את הדין בצמיחה.	3
+	cm	216	13	3	M	"דאין לבעל אילנות בקרקע כלום רק אם יבשו יוכל ליטע אחרים תחתיהם (טור בשם ר""י והרא""ש):"	R	The alternative view retains only replanting rights.	הדעה החולקת משאירה רק זכות נטיעה מחדש.	3
+	cm	216	14	2	M	לפי שאין גזעם מחליף:	E	Palms and cedars share the nonregrowth rationale.	בדקלים ובארזים הטעם משותף משום שהגזע אינו מתחדש.	3
+	cm	217	2	3	M	שהזרעי' מלחלחים את הקרקע ומקלקלים את אמת המים:	R	Sowing adds moisture that damages the channel.	זריעה מוסיפה לחות הפוגעת באמת המים.	3
+	cm	217	3	3	M	"שע""מ כן קבל עליו המוכר להיות אמת המים בתוך שדהו:"	R	Local repair soil falls under the original undertaking.	עפר מקומי לתיקון נכלל בהתחייבות המקורית.	3
+	cm	217	4	2	M	כדי שיעמוד חמור במשאו על אורך הדרך	R	A loaded donkey explains the private path width.	חמור טעון מסביר את רוחב דרך היחיד.	3
+	cm	218	16	2	M	"שהרי ידעה וקיבל עליו ומה שאמר ליה חשבון ק""ק כלו' שהיא שוה כמו אחרת שיש במדתה מאתים:"	R	Familiarity with the parcel affects how stated area is understood.	הכרת הקרקע משפיעה על פירוש המידה שנאמרה.	3
+	cm	218	22	4	G	"דכל המוקף במצר אחד נקרא שדה אחד (הרא""ש ס""כ וטור)"	R	One boundary identifies one field for this sale.	מצר אחד מגדיר שדה אחד לעניין המכירה.	3
+cm147.3	cm	218	24	7	G	"דאין מטלטלין נקראים על שם המוכר) (טור בשם הר""י):"	P	Compare how land retains a former owner’s name.	השוו השתמרות שם הבעלים הקודם בקרקע.	3
+	cm	220	13	2	M	שהרי ראשה נמכרה תמיד בבית המטבחיים:	R	Slaughterhouse sales explain treating the head separately.	מנהג בית המטבחיים מסביר מכירת הראש בנפרד.	3
+cm213.1	cm	220	18	7	M	מפני שהאמהו' בורחות נמצא שהחריב כל השובך אלא מניח מהם כדי ליישב השובך וכמה מניח אם היו בו אמהות ובנות בעת מכירת הפירות מניח בריכה	P	Compare selling future yield through the dovecote itself.	השוו מכירת התפוקה העתידית באמצעות השובך עצמו.	3
+	cm	222	1	3	M	שהרי אינו נוגע בעדותו	R	The seller’s lack of personal interest explains witness status.	היעדר נגיעה מסביר את מעמד המוכר כעד.	3
+	cm	222	3	2	M	מפני שעבר עבירה:	R	Prior wrongdoing explains liability to each claimant.	העבירה הקודמת מסבירה חיוב כלפי כל תובע.	3
+	cm	224	2	5	M	שהרי ברשותו נולד הספק	R	Where uncertainty arose determines the butcher’s burden.	הרשות שבה נולד הספק קובעת את נטל הראיה לטבח.	3
+	cm	225	1	2	M	"שהרי נלקח המקח מחמתו כך הדין בכל ממכר אע""פ שלא פירש הלוקח דבר זה אלא קנה סתם אפילו מכר הקרקע בשטר ולא הזכיר בו אחריות ה""ז חייב באחריות שאחריות שלא נזכר טעות סופר הוא:"	E	Recovery for seizure through the seller extends across sales.	השבה כשהמקח נלקח מחמת המוכר חלה בכל ממכר.	3
+	cm	226	1	2	M	שהרי ראובן אומר לו אין רצוני שיהיה לשמעון תרעומת עלי שהפסיד בגללי	R	Potential resentment explains intervention despite excluded warranty.	חשש תרעומת מסביר התערבות אף כשאין אחריות.	3
+	cm	227	3	2	M	שכל פחות משתות דרך הכל למחול בו:	E	Customary waiver expressly covers differences below one sixth.	מחילה מקובלת חלה במפורש על פחות משתות.	3
+	cm	227	4	7	G	דטעו אינשי במקח ולא במעות) (מרדכי פ' הזהב):	R	This view distinguishes mistakes in goods from cash errors.	שיטה זו מבחינה בטעות בין המקח למעות.	3
+	cm	227	8	1	M	"בד""א בלוקח שהרי המקח בידו ומראהו"	R	A buyer can present the item for appraisal.	הקונה יכול להציג את החפץ להערכה.	3
+	cm	227	9	3	G	"דדרך השערים להשתנות תמיד (מרדכי ס""פ המדיר)"	R	Changing prices explain the burden of proof.	תנודות השער מסבירות את נטל הראיה.	3
+	cm	227	10	2	M	שהרי הלוקח אומר למוכר אלו לא הוניתני לא היית יכול לחזור ועתה שהוניתני תחזור היאך יהא חוטא נשכר:	N	Before the buyer can consult a dealer, goods worth four sold for five rise to six instead of seven. Can the seller retract?	לפני שהקונה הספיק לשאול תגר, חפץ שווה ארבע שנמכר בחמש התייקר לשש במקום לשבע. האם המוכר יכול לחזור בו?	3
+cm227.10	cm	227	11	2	M	שהרי אומר לו המוכר ללוקח לא מפני שהוניתני תחזור בי:	P	Compare a seller attempting withdrawal after appreciation.	השוו מוכר המבקש לחזור אחרי התייקרות.	3
+	cm	227	12	2	M	שהרי נקנה המקח וחייב להחזיר וכשהוקר ברשות לוקח הוקר:	N	Goods worth five sold for six rise to seven instead of eight before inspection. Does the buyer still recover one?	חפץ שווה חמש שנמכר בשש התייקר לשבע במקום לשמונה לפני הבדיקה. האם הקונה עדיין מקבל אחד בחזרה?	3
+cm227.12	cm	227	13	2	M	שהרי נקנה המקח וברשות לוקח הוזל:	P	Compare appreciation after a binding purchase.	השוו התייקרות ברשות הלוקח אחרי גמר המקח.	3
+	cm	227	15	3	M	שאין הכל בקיאין בדברים אלו	R	Specialist appraisal explains additional time to complain.	הצורך בבקיאות מיוחדת מסביר הארכת זמן החזרה.	3
+cm227.15	cm	227	17	3	M	שאין מכיר הסלע וחסרונה ודמיה אלא השולחני	P	Compare access to specialists for valuing other goods.	השוו נגישות לבקיאים בשומת סחורות אחרות.	3
+cm228.12	cm	227	18	2	M	מפני שבקל מרמין בה ולא ימכרנ' לאנס או לתגר	P	Compare resale to a dealer who may deceive others.	השוו מכירה לתגר העלול להטעות אחרים.	3
+cm227.22	cm	227	21	3	M	שהרי יש בו	P	Compare disclosure needed for informed waiver.	השוו פירוט הנדרש למחילה מדעת.	3
+cm227.21	cm	227	22	2	M	שהרי אומר כיון שראיתי שאמר שאינו שוה אלא זוז ידעתי שאינו מכוין אלא להשביח דעתי עד שיפרש כדי האונא' שיש במקחו בודאי או קרוב לה בכדי שהדעת [טועה]	P	Compare a general waiver with specified disclosure.	השוו מחילה כללית לפירוט האונאה.	3
+	cm	227	33	2	M	מפני שהוא כקונה אותו לזמן ועבדים אין בהם אונאה:	E	Temporary hiring covers labor on land and movable goods.	שכירות הפועל לזמן כוללת מלאכה בקרקע ובמטלטלין.	3
+	cm	228	1	3	M	שזה ניתן להשבון וזה לא ניתן להשבון זה בגופו וזה בממונו	R	Verbal injury resists restitution in a way money does not.	קשה להשיב פגיעה בדיבור כפי שמשיבים ממון.	3
+	cm	228	2	2	M	לפי שהוזהר עליו בכמה מקומות:	E	Repeated warnings encompass personal and financial mistreatment.	ריבוי האזהרות כולל פגיעה בגר בגוף ובממון.	3
+	cm	228	3	2	M	לפי שדמעת' מצוי':	R	The warning invokes a spouse’s particular distress.	האזהרה מתייחסת במפורש לצער האישה.	3
+cm227.18	cm	228	12	2	M	שמא ירמה בו אחרים:	P	Compare the downstream risk from a deficient coin.	השוו חשש הטעיית קונה נוסף במטבע חסר.	3
+	cm	229	1	7	G	דכל זה שמוכר לו פירות סתם או שאמר פירות יפות אלו	R	The wording of the produce sale limits this explanation.	נוסח מכירת הפירות תוחם את הפירוש הזה.	3
+	cm	230	6	3	M	שהרי אומר לו למה לא שתית אותו ולא היה לך להשהותו עד שיחמיץ:	R	Delayed drinking is assessed against the agreed use.	השהיית היין נבחנת לפי השימוש שסוכם.	3
+	cm	230	9	2	M	מפני שהחבית והיין שלו:	R	Ownership of wine and barrel explains transit risk.	הבעלות ביין ובחבית מסבירה את האחריות בדרך.	3
+	cm	231	3	2	M	שמא יבא מי שאינו יודע וימדוד בה	E	Misuse remains possible even after repurposing a measure.	חשש מדידה מוטעית נשאר גם בשינוי ייעוד הכלי.	3
+	cm	231	5	4	M	מפני שהוא כבד ורע ללוקח אלא עושין משל אגוז שקמה ואשכרוע	E	The text contrasts materials that disadvantage opposite parties.	הסעיף משווה חומרים המפסידים צדדים מנוגדים בעסקה.	3
+	cm	231	9	3	M	מפני שמטעים בהם:	R	Several fractional weights are specified as confusing.	נמנו כמה משקולות חלקיות העלולות להטעות.	3
+	cm	231	14	3	M	שמא יפיל רביע הליטרא ולא יראהו הלוקח:	R	A concealed dropped weight could cheat the buyer.	השמטת המשקולת בלי שיבחין הקונה עלולה להטעותו.	3
+	cm	231	17	2	M	"מפני שהם של בני ר""ה:"	R	Public rights exclude the riverbank from measurement.	זכות הרבים מוציאה את שפת הנהר מהמדידה.	3
+	cm	231	18	2	M	מפני שהחבל מתקצר בימות החמה	E	Rods and chains explicitly address seasonal rope shrinkage.	הסעיף דן בקנה ובשלשלת כחלופה לחבל המתקצר בקיץ.	3
+	cm	232	1	2	M	שאין אונאה אלא בדמים אבל בחשבון חוזר	N	A seller promises one hundred nuts for a dinar and delivers ninety-eight instead of ninety-nine. Is only the shortfall corrected?	מוכר הבטיח מאה אגוזים בדינר ומסר תשעים ושמונה במקום תשעים ותשעה. האם מתקנים רק את החסר?	3
+	cm	232	5	2	G	הגה שהרי בית מכר לו ועדיין נקרא בית וכן מום שאינו בגוף הבית כגון שיש לאחר דרך עליו או אמת המים עוברת שם מסלק המום והמקח קיים	A	If the doors can be replaced but the repair requires tearing open part of the wall, does the house still qualify for repair instead of cancellation?	אם אפשר להחזיר את הדלתות רק בפריצת חלק מהכותל, האם עדיין מתקנים את הבית במקום לבטל את המכירה?	3
+	cm	232	9	2	M	שהרי לא הטעהו שלא הזכיר לו אלא מומין שבה:	R	Accurate disclosure of existing defects precludes this deception.	גילוי מדויק של המומים הקיימים שולל כאן הטעיה.	3
+	cm	232	10	7	M	מפני שמבטלו ממלאכתו	R	Interference with work explains the particular defect.	הפגיעה ביכולת לעבוד מסבירה את הגדרת המום.	3
+	cm	232	18	7	M	"מפני שהיה על הלוקח לבדוק השור בפ""ע ולהחזירו לו קודם שימות ויהיה הספסר מחזירו על הלוקח הראשון והואיל ולא עשה כן הוא הפסיד על עצמו:"	R	Delayed inspection prevented returning the ox alive.	איחור בבדיקה מנע החזרת השור בחיים.	3
+	cm	232	23	8	G	"דהוי כבעל חוב (נ""י ריש פ' המוכר פירות) ודלא כי""א דיכול ליתן לו קרקע (תשובת מיימוני דמשפטים סי' י""ג):"	R	Debtor status explains the form of repayment.	מעמד בעל חוב מסביר את צורת ההחזר.	3
+	cm	234	3	4	G	"שהרי הבדיקה היא מדברי סופרים (ריב""ש סי' תצ""ט):"	R	The inspection requirement determines the prohibition’s level.	מקור חיוב הבדיקה קובע את דרגת האיסור.	3
+	cm	235	1	6	M	ודבר זה מתקנת חכמים והכל במטלטלים	E	The enactment addresses gifts of different sizes and circumstances.	התקנה כוללת מתנות בגדלים ובנסיבות שונים.	3
+	cm	235	6	3	M	מפני שנתרבה מדין שליחות ואין שליחות לקטן ולא יהיה הקנין או שכירות המקום גדולים מחצירו	R	The agency rationale explains this minor’s courtyard limitation.	טעם השליחות מסביר את המגבלה בחצר הקטן.	3
+	cm	235	9	4	M	מפני שדעתו נוטה אחר המעות ועדיין לא נתיישבה דעתו בדרכי העולם וכשהוא בן עשרים שנה שלימות והביא שתי שערות מוכר בין במטלטלים בין בקרקעות בין שלו בין של אביו ואפי' אינו יודע בטיב משא ומתן	R	Attraction to cash explains concern over an undervalued sale.	משיכה אחר הכסף מסבירה את החשש למכירה בזול.	3
+	cm	235	13	3	G	"דאין מנוולין את המת (שם ברמב""ם):"	R	Respect for the deceased limits physical examination.	כבוד המת מגביל בדיקת סימנים.	3
+	cm	236	1	4	M	"מפני שזה המציק מוכר בזול הואיל וקרקע שאינו שלו הוא מוכר ה""ז מוכר בפחות רביע או קרוב לו וזה רביע של בעלים"	R	The reduced sale price explains compensation to original owners.	מחיר מוזל מסביר את הפיצוי לבעלים הראשונים.	3
+	cm	236	7	3	M	"שהרי אומר הלוקח לבעלים אם גזלן הוא העכו""ם למה לא תבעתה אותו בדיניה':"	R	Failure to sue bears on the buyer’s defense.	ההימנעות מתביעה משמשת בטענת ההגנה של הקונה.	3
+	cm	236	8	6	G	"דאין מייאש מינייהו דידעינן דאין מוכרין רק לישראל (מרדכי פ' הכונס והגהות מרדכי דב""מ):"	R	The limited market for books affects presumed despair.	צמצום קהל הקונים בספרים משליך על חזקת הייאוש.	3
+	cm	236	9	5	G	דהא כדין מכרה	R	A fair-price sale after redemption expires is distinguished.	המכירה בשווי אחרי תום הפדיון נידונה בנפרד.	3
+	cm	237	1	5	G	"דהוי כמציאה (ב""י בשם מרדכי פ""ק דמציעא) וכן אם קונה דבר אחד ובא חבירו ויוכל לקנותו בזול שאינו מוצא לקנותו כך במקום אחר הוי כמו מציאה ויוכל לקנותו כל זמן שלא זכה בו הקונה) (תשו' מהרד""ך בית ל""א)"	A	A second buyer can find the same bargain elsewhere, but only after a long journey. Does the bargain still resemble a unique find?	קונה שני יכול להשיג את אותה מציאה במקום אחר רק אחרי נסיעה ממושכת. האם המחיר המוזל עדיין דומה למציאה ייחודית?	3
+	cm	238	3	6	G	"הגה שהרי שטר זה אינו מכריח הלוקח שיקנה דאינו אלא לראיה (טור שם בשם הרמב""ן)"	R	The document supplies evidence without forcing purchase.	השטר משמש ראיה בלי לכפות קנייה.	3
+	cm	240	1	2	M	משום דין בן המצר:	E	The gloss adds advantages of gift beyond preemption.	ההגהה מרחיבה ליתרונות נוספים של מתנה מלבד דין מצרן.	3
+	cm	242	5	2	M	משום דנהיגי למיכתב בכל שטרי מתנתא הכי הילכך כשמצוה לכתוב שטר מתנה סתם דעתו שיכתבו כמנהג הסופרים הילכך הוי כאילו אמר כתבוהו בשוקא וחתמוה בפרהסיא	R	Customary drafting explains the donor’s implicit instruction.	מנהג כתיבת השטר מסביר את ההוראה המשתמעת של הנותן.	3
+cm242.10	cm	242	9	2	G	"(מפני שהיא מסותרת והשנייה) (רמב""ם)"	P	Compare the secret gift used to show reluctance.	השוו מתנה נסתרת המעידה על חוסר רצון.	3
+cm242.9	cm	242	10	3	M	"שהרי לא ברצונו כתב לה וכאנוס בדבר הוא שהרי גילה דעתו במתנה הראשונה אע""פ שהיא בטלה"	P	Compare the earlier hidden gift as evidence of intent.	השוו את המתנה הנסתרת הראשונה כראיה לכוונה.	3
+	cm	243	24	2	M	משום דמוקמינן ליה בחזק' מריה קמא	R	Prior ownership controls uncertainty during the object’s flight.	בעלות קודמת מכריעה בספק כשהחפץ באוויר.	3
+	cm	245	11	2	M	מפני שעדיין לא הגיע לידו כלום וזה שצווח הוכיח סופו על תחלתו	R	Later protest may explain the recipient’s initial silence.	מחאה מאוחרת עשויה להסביר שתיקה בתחילה.	3
+	cm	246	1	3	M	שהדברים מוכיחים שאלו ידע שבנו קיים לא היה נותן כל נכסיו	R	The son’s return exposes the donor’s mistaken premise.	שיבת הבן מגלה את ההנחה המוטעית של הנותן.	3
+	cm	248	3	6	G	שהרי לא נתן לו מתנה גמורה רק לזמן (טור):	R	The first recipient received a limited term.	המקבל הראשון זכה לזמן מוגבל בלבד.	3
+	cm	248	7	5	G	"דאין לחלק בין אמר מהיום או לא (שם בשם תשו' הרשב""א סימן תש""ד וכ""כ הנ""י בשמו ס""פ י""נ) אבל הסברא ראשונה נראה עיקר"	R	The dissent rejects distinguishing an immediate commencement clause.	החולקים דוחים הבחנה לפי אמירת מהיום.	3
+	cm	248	9	2	M	מפני שהם ראויים לאשתו ולא זכתה בהם האשה אלא אחר שמתה	R	Death preceded the wife’s actual acquisition.	האישה מתה לפני שזכתה בנכסים בפועל.	3
+	cm	248	10	5	M	שהרי היא מחוברת לארץ	R	The attached millstone tests the precise gift wording.	אבן הריחיים המחוברת בוחנת את נוסח המתנה המדויק.	3
+	cm	248	12	2	M	מפני שאין קרקע נקנה באגב ולא עבדים	R	The acquisition method limits which assets pass.	דרך הקניין מגבילה את סוגי הנכסים הנקנים.	3
+	cm	249	2	2	M	משום דרכי שלום:	R	Preserving peace is identified as an independent exception.	דרכי שלום נזכרו כחריג עצמאי.	3
+	cm	250	12	4	G	"דהוי מתנה במקצת ולא קנו מיניה מ""מ בשעה שנתן לו הוי מתנה בכל ולא היה צריך קנין (נ""י פ' מי שמת)"	R	The extent of the original gift matters before revocation.	היקף המתנה המקורית נבחן לפני החזרה החלקית.	3
+	cm	250	15	2	M	לפי שיצא עליו קול שהוא בן חורין	R	Public notice of freedom distinguishes person from property.	פרסום השחרור מבדיל את העבד משאר הנכסים.	3
+	cm	250	16	2	M	מפני שזכו הם בשני שלישי הממון אין בדבריהם כלום וצוואתו קיימת:	R	The two-thirds argument is raised and rejected.	טענת האחים לזכייה בשני שלישים נדחית.	3
+	cm	250	22	5	M	לפי שנמצאו מבטלים בכך המתנה:	R	Witnesses must avoid wording that defeats the gift.	העדים נמנעים מנוסח שיבטל את המתנה.	3
+	cm	252	1	3	M	שהרי במיתתו נתחייבו הנכסים בכתובה ובמזונות ואלו שנתן להם לא יקנו אלא לאחר מיתה:	R	Estate obligations arise before the recipients acquire.	חיובי העיזבון חלים לפני זכיית המקבלים.	3
+	cm	253	11	2	M	שהרי גילה דעתו שממה שיש לו רוצה לתת לו לפי חשבון:	R	The donor’s wording ties payment to proportional collections.	לשון המצווה קושרת את התשלום לגבייה לפי חשבון.	3
+	cm	253	12	5	G	"דהוי כאלו אמר שני צוואות ואע""פ שאי אפשר לקיים לקנות בהן חגורה מ""מ מתנה ראשונה קיימת (ת""ה סי' ש""ן):"	R	Giving money and buying a belt are separable instructions.	מסירת הכסף וקניית החגורה הן הוראות הניתנות להפרדה.	3
+	cm	253	15	2	M	שהרי לא אמר ת' סתם:	R	Dowry valuation depends on local drafting practice.	שומת הנדוניה תלויה במנהג הכתיבה המקומי.	3
+	cm	253	25	4	M	שהרי גילה דעתו שלחלק מועט נתכוין ואין למדים מהשעורים האילו לדין אחר:	R	The text explicitly warns against generalizing these fractions.	הסעיף מזהיר במפורש שלא ללמוד מהשיעורים האלה למקרים אחרים.	3
+cm257.2	cm	253	26	2	M	"מפני שדעתו של אדם קרובה אצל בנו כמו שנתבאר בסי' ר""י:"	P	Compare paternal intent regarding attached fruit.	השוו אומדן דעת האב בפירות מחוברים.	3
+	cm	253	29	12	G	"דהא ליכא אומדנא מאחר שחייב להן (ר""ן פ' הכותב ):"	R	A debt changes how two identical names are treated.	חיוב חוב משנה את הדין בשניים ששמם זהה.	3
+	cm	255	3	3	M	שהרי הוא הולך למות	R	Impending death weakens suspicion of deceiving the endowment.	קרבת המיתה מחלישה חשש להערמה על ההקדש.	3
+	cm	255	4	2	M	שהרי לא אמר תנו ומנין ידעו שחייבים ליתן	R	An acknowledgment need not direct the heirs to pay.	הודאה אינה בהכרח הוראת תשלום ליורשים.	3
+	cm	257	1	3	M	מפני שהם נתונים לבן והבן אינו יכול למכור	R	The split between title and fruits limits each seller.	הפרדת הגוף מהפירות מגבילה כל צד במכירה.	3
+cm253.26	cm	257	2	2	M	מפני שדעתו של אדם קרובה אצל בנו היו תלושים או שהגיעו ליבצר הרי הם של יורשים:	P	Compare the father’s presumed intent toward his unborn child.	השוו דעת האב כלפי עובר שהוא בנו.	3
+	cm	257	7	4	G	"דאין אדם מקנה דבר שלא ברשותו ואין מהני אלא דרך הודאה שמודה שחייב לכל אחד מהן כפי מה שירצה (ב""י סי' ר""נ בשם הרשב""א ומהרי""ק שורש צ""ד ומהר""ם פאדוואה סי' נ""ב)"	R	An acknowledged debt differs from transferring unavailable property.	הודאת חוב נבדלת מהקנאת נכס שאינו ברשותו.	3
+	cm	258	2	2	G	הגה דכל קנין מעכשיו הוא והא דאמרי' זמנו של שטר מוכיח עליו היינו בכותב לו לאחר מיתה	R	A present acquisition can dispense with dating the deed.	קניין מידי עשוי לייתר את תאריך השטר.	3
+	cm	260	3	4	M	מפני שאין אחר יכול לטעון שהם שלו או שהוא טמון	R	The inn setting affects claims to concealed objects.	השימוש כפונדק משליך על טענות בעלות בחפצים טמונים.	3
+	cm	260	5	6	M	מפני שהם צרורים יש בהם סימן:	R	The wrapping supplies an identifying feature.	הצרירה מספקת סימן לזיהוי.	3
+	cm	260	6	2	M	מפני שהתאנה וכיוצא בה עם נפילתה נמאסת	E	The text distinguishes fallen figs from olives and carobs.	הסעיף מבחין בין תאנים שנפלו לזיתים ולחרובים.	3
+	cm	260	7	2	M	מפני שאין הבעלים מטפלים באסיפתן היו מפוזרים בפחות מד' אמות לא יגע בהם שמא הבעלים הניחו שם	E	Several combinations of quantity and area are expressly uncertain.	כמה צירופי כמות ושטח נידונים במפורש כספק.	3
+	cm	260	10	15	G	"שהרי אין המקום משתמר היטב ויהא מונח עד שיבא אליהו וכן נ""ל עיקר (טור והמגיד):"	R	Inadequate protection affects whether to replace the find.	שמירה לקויה משפיעה על החזרת המציאה למקומה.	3
+	cm	260	11	5	G	(שאפשר כשכיבדו הבית השליכן שם) (טור):	R	Sweeping explains accidental disposal of household implements.	כיבוד הבית מסביר השלכת כלים בטעות.	3
+	cm	262	3	3	M	שהרי נתייאש מיד כשידע שנפל כיון שאין בו סימן ובא לידו בהיתר כיון שנתייאשו בעליו	R	Prompt detection affects when despair precedes finding.	גילוי מידי משליך על קדימת הייאוש למציאה.	3
+cm260.5	cm	262	9	2	M	שהרי אין בהם סימן	P	Compare what makes a tied find identifiable.	השוו צרירה המשמשת סימן במציאה.	3
+	cm	262	13	2	M	מפני שמטבע ניתן להוצאה ושמא הוציאה ומאחר נפלו	R	A name on currency may identify a previous holder.	שם על מטבע עשוי לזהות מחזיק קודם.	3
+	cm	263	2	2	M	שהרי נכנס בהם לעיר ואין דרכו בכך	R	Entering town changes the dignity concern already in play.	הכניסה לעיר משנה את שיקול כבוד המוצא.	3
+	cm	264	4	3	G	דהא לא הועיל לו	A	An uncommissioned rescuer fails to pull out the donkey but keeps it afloat until someone else succeeds. Has the first rescuer provided a compensable benefit?	מציל שלא התנה עם הבעלים לא העלה את החמור אך החזיקו מעל המים עד שאחר העלהו. האם הראשון הועיל באופן המזכה אותו בשכר?	3
+cm264.4	cm	264	6	2	M	שהרי לא הפסידו כלום:	P	Compare payment for an unsuccessful rescue.	השוו תשלום בעד ניסיון הצלה שלא צלח.	3
+	cm	266	1	2	M	מפני שהוא מחזיק ידי עוברי עבירה	R	The text separately considers sanctifying God’s name.	הסעיף דן בנפרד בהשבה לשם קידוש השם.	3
+	cm	267	1	3	M	"שהרי הבעלים רואים אותה אע""פ שאינו מקום המשתמר"	E	Morning visibility differs from the risk with live animals.	נראות החפץ בבוקר נבדלת מן הסיכון בבעלי חיים.	3
+	cm	267	14	3	G	שאין דרך לשקול טלית לפיכך הוי סימן מובהק (טור):	R	Unusual weighing explains why garment weight identifies strongly.	נדירות שקילת טלית מסבירה את כוח המשקל כסימן.	3
+	cm	267	19	8	M	מפני שמפחיתן מצא כלי זהב וכלי זכוכית וכסות של פשתן הרי זה לא יגע בהן עד שיבא אליהו:	R	Hard use can reduce the recovered tool’s value.	שימוש בחומר קשה מפחית את ערך הכלי שנמצא.	3
+	cm	267	21	2	M	שדבר מצוי הוא לקנות בכל שעה:	R	Ready replacement explains immediate valuation of tefillin.	זמינות הרכישה מסבירה שומה מידית של תפילין.	3
+	cm	268	1	4	G	"משום דנפל עליה (טור וב""י בשם הרי""ף והרא""ש וכן נ""ל דעת הרמב""ם ור""ן בשם הרא""ה) ודלא כיש חולקין (ר""ן בשם הרשב""א ונ""י פ""ב דמציעא והמ""מ בפי""ז לדעת הרמב""ם):"	R	Falling on the item need not impair spatial acquisition.	נפילה על המציאה אינה בהכרח פוגמת בקניין ארבע אמות.	3
+	cm	269	3	2	M	לפי שאין להם דעת:	R	The lifter’s capacity matters when acquiring for another.	כשרות המגביה חשובה בזכייה לאחר.	3
+	cm	272	9	4	G	"דהוי דאורייתא וכן בכל מקום דפטור לפרוק מ""מ משום צער ב""ח"	E	Animal suffering can matter even where unloading is otherwise exempt.	צער בעלי חיים נידון גם במקום פטור מפריקה.	3
+	cm	272	10	5	G	"דהא יפה עושה ששונאו (נ""י פ' אלו מציאות):"	R	This gloss distinguishes the reason for enmity.	ההגהה מבחינה לפי סיבת השנאה.	3
+	cm	272	11	2	M	שמא ישהה בשביל ממונו ויבא לידי סכנה והתורה הקפידה על נפשות ישראל בין רשעים בין צדיקים מאחר שהם נלוים אל ה' ומאמינים בעיקר הדת שנאמר אמור אליהם חי אני נאם ה' אלהים אם אחפוץ במות הרשע כי אם בשוב רשע מדרכו וחיה:	R	Delay over property could endanger the owner.	שהייה בגלל הממון עלולה לסכן את הבעלים.	3
+	cm	272	16	4	M	כדי שיזדרז עצמו וישמור בהמתו ואפילו היתה לו בהמה אחרת בשיירא שיותר מוסר נפשו לשמור על שנים:	E	The duty to replace extends to owners already guarding another animal.	ההחלפה נדרשת גם למי ששומר כבר על בהמה אחרת.	3
+	cm	273	17	4	M	מפני שהם הפקר שמפסידים הפשתן	R	Damage to flax explains abandonment within the field.	הפגיעה בפשתן מסבירה הפקר בתוך השדה.	3
+	cm	274	1	3	G	משום שאינן שכיחין שרובם אינן רק במקום שיש לישראל שדות וכרמים וזה אינו שכיח בגלות והרוצה לעמוד על דיניהן יעיין בפנים מי שהיה לו נחיל של דבורים ויצאו וישבו על אילן של חבירו	R	Rarity is offered tentatively to explain editorial omission.	נדירות המקרים מוצעת בזהירות כהסבר להשמטתם.	3
+	cm	275	8	3	M	מפני שלא החזיק בה ואותה	R	Possession and intent concern different parcels here.	מעשה החזקה וכוונת הקניין מתייחסים לחלקות שונות.	3
+	cm	275	21	2	M	שהרי לא הועיל בגדר זה	R	An open enclosure may provide no practical improvement.	גידור מפולש עשוי שלא להועיל כלל.	3
+	cm	276	3	3	M	שאנו רואים כאילו הבנים קיימים ויורשים בשוה וכל אחד מוריש לבניו חלקו	E	Branch-based division expressly extends to collateral descendants.	החלוקה לפי בתי אב מוחלת במפורש גם בבני אחים.	3
+	cm	277	7	2	M	לפי שלא נולד ונאמר וילדו לו בנים והשני	R	The two births fail different firstborn requirements.	לכל אחד מהשניים חסר תנאי אחר בבכורה.	3
+	cm	280	2	2	M	שהרי הודה שהם שלשה אחים ולוי נוטל שתות מת לוי יחזיר השתות לראובן נפל ללוי נכסים אחרים יחלקו אותם ראובן ושמעון	R	Acknowledging another brother affects the admitting heir’s share.	הודאה באח נוסף משנה את חלקו של המודה.	3
+cm284.1	cm	280	7	5	G	"שמא ילדו ואחי ראובן יורשין את ראובן (ת""ה סי' שמ""ט):"	P	Compare uncertainty about a potentially closer relative.	השוו ספק בדבר קרוב עדיף שאינו ידוע.	3
+	cm	280	12	3	G	דכל קבוע כמחצה על מחצה דמי	R	The fixed-group principle controls this inheritance doubt.	דין קבוע קובע את היחס לספק ירושה זה.	3
+	cm	283	1	2	M	"שמא יחזיר למרדו ותנאי מועיל בירושה זו הואיל ואין העכו""ם מחויב לעמוד בתקנת חכמים ולא העכו""ם יורש את אביו הגר ולא גר את גר לא מדברי תורה ולא מדברי סופרים אפי' היה לו בן שלידתו בקדושה מאחר שהורתו שלא בקדושה אינו יורש את אביו ולא אביו יורשו:"	R	Concern over reversion explains the rabbinic inheritance provision.	חשש חזרה לסורו מסביר את תקנת הירושה.	3
+	cm	283	2	7	G	"דכל המוחזק בנכסיו יכול לזכות בהן כל זמן שהוא חי (מרדכי פ""ק דקידושין בשם רש""י) ישראל מומר שמתה לו אמו ויש לו קרובים מן האב אם המומר גדול שראוי לקנסו בירושתו גם יורשיו אינן יורשין ונשארה הירושה כשאר יורשי האם אם המומר קטן שאינו ראוי לקנוס יורשיו יורשין אמו ובעל יורש במקום אשתו המומרת אע""פ שמת אביה לאחר שהמירה לעכו""ם ומתה אח""כ הבעל יורש מאחר דידו כידה אין שייך קנס (מרדכי פ' הנ""ל ות""ה סי' שמ""ט):"	R	This gloss ties acquisition to possession during life.	ההגהה קושרת זכייה להחזקה בחיים.	3
+cm280.7	cm	284	1	3	G	"שמא יש קרוב יותר ממנו כל זמן שלא יודעין (הרא""ש כלל פ""ו סי' ט' ואגודה)"	P	Compare uncertainty over a possible birth abroad.	השוו ספק לידת בן במדינת הים.	3
+	cm	284	3	2	M	שנאמר יקום על שם אחיו המת והרי קם:	R	The inheritance follows the established levirate marriage here.	הירושה נובעת כאן מקיום הייבום.	3
+cm285.4	cm	285	2	8	M	לפי שאין בית דין חייבים להעמיד אפוטרופוס לגדולים שהם בני דעת:	P	Compare the distinct reason for voluntary departure.	השוו טעם נפרד ביציאה מרצון.	3
+	cm	285	3	4	M	"שהרי גובה השכר ואוכל אלא כיצד עושין ב""ד מעמידין להם גבאי ויהיה השכר מונח בב""ד עד שיביא ראיה שמת או עד שיבא ויטול שלו ואין מורידין הקרוב לעולם אלא לשדות וגנות וכרמים וכיוצא בהם שיהיו בהם כאריס כדי שלא יפסדו ונמצאו בורים"	R	Rental income calls for collection rather than cultivation.	הכנסה מדמי שכירות מצריכה גבייה במקום עבודת אריס.	3
+cm285.2	cm	285	4	3	M	שהרי לדעתו יצא והניח נכסיו וכיצד יהיה דין נכסי זה מטלטלין יעמדו ביד זה שהם תחת ידו עד שיבא זה ויתבע או עד שימות ויתבעו היורשים והקרקעות מי שהניחו שכן	P	Compare limits on appointing guardians for capable adults.	השוו הגבלות על מינוי אפוטרופוס לגדולים בני דעת.	3
+cm285.7	cm	285	6	2	M	שמא יפסיד הנכסים ואין מורידין קרוב לנכסי קטן שמא יטעון ויאמר זה חלקי המגיע לי בירושתי ואפי' קרוב מחמת קרוב אין מורידין כיצד היו שני אחים אחד גדול ואחד קטן ונשבה הקטן או ברח אין מורידין הגדול לתוך שדהו	P	Compare safeguards against a relative claiming inherited ownership.	השוו הגנות מפני טענת ירושה של קרוב.	3
+	cm	285	7	4	M	שמא יאבדו השטרות ויאריכו הימי' ויטעון ויאמר שזה חלק ירושה בא לו מחמתו או מחמת מורישו:	E	Risk of losing documents includes a written tenancy arrangement.	חשש אובדן שטרות כולל גם שטר אריסות.	3
+cm285.6	cm	285	8	5	G	"דאין מורידין קרוב לנכסי קטן אלא ב""ד מעמידין לו אפוטרופוס"	P	Compare the general exclusion of relatives from minors’ estates.	השוו את ההגבלה הכללית על הורדת קרובים לנכסי קטנים.	3
+	cm	286	3	4	G	"שהרי לא זכה בה בחיי אביו (תשובת מהרי""ו סי' קי""ד) מי שפדאו אביו מן התפיסה מנכין לו אח""כ מחלק ירושתו ולא אמרינן שאביו נתן לו מתנה רק הלוה לו אא""כ יש אומדן דעת שהאב נתן לו במתנה (שם סי' ק""י):"	R	Timing of acquisition limits the claim against the estate.	מועד הזכייה קובע את התביעה מן העיזבון.	3
+	cm	286	5	3	M	שהרי כלם שושבינים שבשם כלם נשתלחה	R	The original wedding gift went in all their names.	מתנת השושבינות נשלחה בשם כולם.	3
+	cm	287	3	4	M	שהרי לא ברשות ירד:	R	The improving heir entered without authorization.	היורש שהשביח ירד ללא רשות.	3
+	cm	289	1	4	M	"שהרי ע""פ ב""ד חלקו להם"	R	The court supervised the partition for minors.	חלוקת נכסי הקטנים נעשתה בפיקוח בית דין.	3
+	cm	290	10	2	M	שמא יחמיץ כמו שנתבאר וכן כל כיוצא בזה:	E	The exception for beer at risk of souring expressly covers similar goods.	החריג לשכר העלול להחמיץ כולל במפורש גם את הדומה לו.	3
+	cm	290	12	2	M	שמא יתחייב בדין	R	Litigation could create a liability for the orphans.	ההתדיינות עלולה להביא לחיוב היתומים.	3
+	cm	290	15	3	M	מפני שמצות אלו אין להם קצבה	A	If a court authorizes a charitable assessment that gives the orphans no special standing, does permission alone suffice?	אם בית דין התיר לקצוב צדקה ליתומים בלי להחשיבם, האם די ברשות זו?	3
+	cm	291	8	2	M	דכיון שלא צווח פשע ואפי' אם באו אנסים צריך לצעוק ולבקש אנשים שיעזרוהו לעמוד כנגדם.	A	If a bell would bring the same free rescuers as a shout, does failing to ring it count as the same lapse?	אם פעמון היה מזעיק אותם מצילים בחינם כמו צעקה, האם אי צלצול הוא אותה פשיעה?	3
+	cm	291	9	5	M	שאפי' לא מתה הרי היא אבודה ביד הגנב ויציאתה גרמה לה להיגנב וכן כל כיוצא בזה:	E	The departure exposed the animal to theft. The text includes analogous chains of loss.	היציאה חשפה את הבהמה לגניבה והסעיף מרחיב למקרים דומים.	3
+	cm	291	15	3	M	"שמא יחפרו הגנבים ויגנבו אפי' נעל עליהם כראוי בתיבה או החביא אותם במקום שאין אדם מכירו ולא מרגיש בו ה""ז פושע"	R	Risk of digging explains the specified hiding places.	חשש חפירה מסביר את מקומות ההטמנה שנקבעו.	3
+	cm	291	20	3	M	שהרי תחילתו בפשיעה:	R	The fault lies in the initial way the money was carried.	הפשיעה נעוצה בדרך נשיאת הכסף בתחילה.	3
+cm291.23	cm	291	21	6	G	"דהוי פשיעה (ת""ה סי' של""ג):"	P	The household rule recurs in the case of the mother.	כלל ההפקדה על דעת בני הבית חוזר במעשה באם.	3
+cm291.21	cm	291	23	2	M	"מפני שנתנם לאמו שכל המפקיד על דעת בניו ובני ביתו הוא מפקיד ואע""פ שלא אמר להם פקדון הם יש לו לטעון כל שכן שהיתה נזהרת בהם אם היתה סבורה שהם שלו וכן אין אמו חייבת לשלם"	P	The mother’s role illustrates the household presumption.	מסירת הכסף לאם מדגימה את חזקת בני הבית.	3
+	cm	291	25	2	M	שהרי לא אמר מזה תשליך ומזה אל תשליך ודימה שהוא מראה מקום ואינו מקפיד על זה וכן בעל הבית פטור	R	Pointing to one batch of hops need not exclude another.	הצבעה על כשות מסוימת אינה בהכרח שוללת כשות אחרת.	3
+	cm	292	1	5	M	שהרי אינו שולח בו יד כיון שאינו מחסרו אלא מפני שהוא שואל שלא מדעת	R	Unauthorized borrowing and depletion are separate issues.	שאילה ללא רשות וחיסרון הפיקדון הם עניינים נפרדים.	3
+	cm	292	12	3	M	מפני שהם מותירות:	R	Seasonal expansion explains the grain measure.	שינוי נפח התבואה בעונה מסביר את המידה.	3
+	cm	292	14	3	M	שהרי חייב עצמו בתשלומין ואינו יודע כמה הוא חייב ונמצא חייב שבועה שאינו יכול לישבע:	R	The amount remains unknown after liability is acknowledged.	גובה התשלום נותר לא ידוע לאחר ההודאה בחיוב.	3
+	cm	292	18	2	M	שמא יבואו בעליהם קודם ויטלו ממנו:	A	What if the threatened collapse in price has already begun and the owner has yet to return?	מה אם ירידת המחיר כבר החלה והבעלים טרם חזרו?	3
+	cm	293	3	2	M	"שמא יארע לו אונס ויהיה חייב באחריותו ב""ד מפקידים ביד אדם נאמן אצלם מפני השבת אבידה לבעלים:"	R	The traveling custodian seeks relief from continuing responsibility.	השומר היוצא לדרך מבקש להשתחרר מן האחריות.	3
+	cm	296	4	3	M	מפני שהודה במקצת לא משום שבועת השומרים מאה כור של חטים הפקדתי אצלך והוא אומר לא הפקדת אצלי אלא מאה של שעורים נשבע היסת כשאר כל הנשבעים בטענה כזו:	R	Partial admission supplies the basis of this oath.	הודאה במקצת היא יסוד השבועה כאן.	3
+	cm	296	8	5	M	שהרי אין כאן מגו:	R	The alternative plea cannot establish credibility here.	טענת המיגו אינה עומדת כאן.	3
+	cm	300	1	2	M	"מפני שפשע שה""ל לכתוב שם כל א' על כיס שלו ואי אינהו לא תבעו ליה כל חד בברי אם בא לצאת ידי שמים חייב"	N	With two separate purses of one and two hundred, is marking just the larger one enough?	בשני כיסים נפרדים של מאה ומאתיים, האם די בסימון הכיס הגדול בלבד?	3
+	cm	303	3	2	M	לפי שהליסטים מוסר נפשו יותר:	R	The robber’s readiness to risk his life explains the armed case.	נכונות הליסטים להסתכן מסבירה את דין השוד המזוין.	3
+	cm	303	5	2	M	דאמרינן דלא הוי אונס	R	The question is whether this specific event was unavoidable.	הדיון הוא בהגדרת אירוע זה כאונס.	3
+cm291.20	cm	303	10	4	G	"דהוי תחילתו בפשיעה וסופו באונס (טור והראב""ד)"	P	An initial lapse precedes the later accident, as with money in transit.	הפשיעה קודמת לאונס כמו בהולכת הכספים.	3
+cm304.4	cm	304	3	2	M	"שהרי לא היה לכל א' להעביר אלא משוי שהיה יכול להעביר בפ""ע:"	P	Each porter’s individual capacity also matters in the single-carrier case.	יכולת הסבל היחיד נבחנת גם בהעברת חבית לבד.	3
+cm304.3	cm	304	4	4	G	"דכל שהוא קל לשנים אע""פ שהוא כבד לאחד לא מיקרי פושע גמור ואינו משלם רק מחצה (טור ס""ג והמגיד פ""ד דשכירות):"	P	The gloss contrasts a manageable two-person load with one porter’s burden.	ההגהה מבחינה בין משא קל לשניים למשא כבד לאחד.	3
+	cm	305	7	2	G	הגה דהוי ליה השאילני ואשאילך דהוי שאלה בבעלים	R	Reciprocal borrowing differs from mutual paid custody.	שאילה הדדית נבדלת משמירה הדדית בשכר.	3
+	cm	308	3	2	M	לפי שאין דרך השוכר לחזור בכל מלון ומלון לקנות מזונות	R	Ordinary access to provisions differs for renter and owner.	דרך קניית המזון שונה אצל השוכר ואצל הבעלים.	3
+	cm	308	4	2	M	מפני שהנפח קשה למשוי והשעורים יש להם נפח	N	Keep the change from wheat to barley and equal weights. Does the concern about bulk apply at 180 litrin instead of 200?	בשינוי מחיטים לשעורים במשקל שווה, האם טעם הנפח חל גם במאה ושמונים ליטרין במקום מאתיים?	3
+	cm	309	2	2	M	שהחלקות יותר בהר מבבקעה	R	Slope and heat explain different risks on the two routes.	שיפוע וחום מסבירים סיכונים שונים בשתי הדרכים.	3
+	cm	309	5	3	M	שהקטנית מחלקת:	R	The comparison isolates the slipperiness of legumes.	ההשוואה מבודדת את סכנת ההחלקה בקטנית.	3
+	cm	310	2	6	G	דאמרינן דנותן לו שכרו מחצי הדרך היינו שיכול למכור סחורתו שם או שיכול לשכור חמור אחר עד מקום שרוצה לילך	R	The intermediate stop matters if the goods can be sold there.	תחנת הביניים מועילה אם ניתן למכור שם את הסחורה.	3
+cm311.3	cm	311	2	2	M	שהרי זה אומר לו הבא לי הספינה עצמה ששכרתי שהקפדה גדולה יש בספינה זו ואני אביא יין מכל מקום ואוליך בה:	P	A specified ship parallels the next clause’s specified wine.	הקפדה על ספינה זו מקבילה להקפדה על יין זה.	3
+cm311.2	cm	311	3	2	M	"שהרי אומר לו הבא לי היין עצמו ואני אביא לך ספינה מ""מ ואוליכנו"	P	The owner can demand the particular wine promised.	בעל הספינה יכול לדרוש את היין המסוים שנקבע.	3
+	cm	311	6	5	M	מפני שגרם לו לסבול דעת איש אחר שעדיין לא הורגל בו וכן כל כיוצא בזה:	A	The cargo is sold halfway. Does the shipowner still have a grievance if the buyer is a familiar passenger?	הסחורה נמכרה בחצי הדרך. האם נותרה לבעל הספינה תרעומת אם הקונה נוסע מוכר?	3
+cm312.7	cm	312	5	2	M	כדי לבקש מקום ולא יהא מושלך בדרך	P	Notice allows time to find housing. The tenant owes corresponding notice.	ההודעה מאפשרת לחפש דירה וכנגדה חובת הודעה לשוכר.	3
+	cm	312	7	3	M	כדי שיבקש שכן ולא ישאר ביתו פנוי	A	Does a suitable replacement still answer the notice problem when the original tenant prepaid the rent?	האם העמדת דייר מתאים פותרת את בעיית ההודעה גם כשהשוכר כבר הקדים ושילם?	3
+	cm	312	13	2	M	שהרי השוכר אומר לו אין כחך יותר מכח זה שזכית בבית זה:	R	A successor takes only the predecessor’s power over the tenancy.	הבא מכוח בעל הבית מקבל את כוחו בלבד.	3
+	cm	317	4	2	M	שהרי אכלה ג' שנים	R	Three years of possession underpin this evidentiary dispute.	שלוש שנות ההחזקה הן יסוד המחלוקת הראייתית.	3
+	cm	321	1	4	G	דכל מקום שנפסד הענין לגמרי והוי מכת מדינה מנכה לו משכירותו	A	If the main river dries up but another canal still supplies part of the land, is the loss complete for the gloss’s rule?	אם הנהר הגדול יבש אך תעלה אחרת משקה חלק מהשדה, האם זה הפסד גמור לעניין ההגהה?	3
+	cm	324	1	2	M	מפני שהחטים מכחישות את הקרקע יותר מהשעורים חכרה לזורעה חטים יזרענה שעורים קטנית לא יזרענה תבואה תבואה יזרענה קטנית	R	Soil depletion depends on the crop and locality specified.	הכחשת הקרקע תלויה בגידול ובמקום הנזכרים.	3
+	cm	330	3	4	M	שהרי סילק עצמו ברצונו	R	The planter chose to leave the improvement unfinished by him.	הנוטע בחר להסתלק לאחר שהשביח.	3
+	cm	332	2	2	M	שהרי קיבלו על עצמם ויש להם תרעומת על השליח	R	The workers accepted the rate but retain a grievance against the agent.	הפועלים קיבלו את השכר שנקבע ונותרה תרעומת על השליח.	3
+	cm	332	4	2	M	שהרי שמעו ג' וקבלו עליהם:	R	The workers heard three and accepted that amount.	הפועלים שמעו שלושה וקיבלו את הסכום.	3
+	cm	333	4	10	M	שהרי לא עשו אלא חצי מלאכה:	N	For a contract of eight dinars, suppose finishing still costs two. Does the limit follow work done if only a quarter was completed?	בקבלנות של שמונה דינרים, כשהשלמה עדיין עולה שניים, האם התקרה נקבעת לפי העבודה שנעשתה גם אם הושלם רק רבע?	3
+	cm	334	4	5	G	"הגה דכל לומדי תורה יותר נוח להן ללמוד מלילך בטל (טור ס""ו)"	A	Keep the pupil’s recurring illness unknown to the teacher. What if this teacher demonstrably prefers time off to teaching?	מחלת התלמיד החוזרת לא הייתה ידועה למלמד. מה הדין כשידוע שהמלמד הזה מעדיף בטלה על הוראה?	3
+	cm	335	1	7	M	דכל מה ששניהם יודעים יש לפועל להתנות	R	Shared knowledge explains who needed to stipulate.	ידיעה משותפת מסבירה על מי היה להתנות.	3
+	cm	336	3	2	M	"לפי שעדיין לא זכה בו ב""ה וילך הוא ויזכה בו:"	R	The employer has yet to acquire the ownerless object.	בעל הבית טרם זכה בחפץ ההפקר.	3
+	cm	337	9	4	M	מפני שאין מלאכתן ניכרת ביין והוה ליה כעושה במין זה ואוכל במין אחר משהלכו שתי וערב אוכלים בענבים ושותים בתירוש:	R	The work is no longer apparent in the wine.	מלאכת הפועלים אינה ניכרת ביין.	3
+	cm	337	19	2	M	"שהרי מחליש כחו שלא יוכל לעשות מלאכת בע""ה בכח:"	R	The restrictions address depletion of the worker’s strength.	המגבלות נוגעות להחלשת כוח הפועל.	3
+	cm	337	20	2	M	שהרי הקפידו על ברכה רביעית של ברכת המזון שלא יברך אותה וכן חייב לעבוד בכל כחו	R	The shortened blessing illustrates the duty to preserve working time.	קיצור הברכה מדגים את הזהירות בזמן המלאכה.	3
+	cm	339	6	3	M	שקבלנות כשכירות לפורעו בזמנו:	R	The clause classifies contracting for the payment deadline.	הסעיף מסווג קבלנות לעניין מועד התשלום.	3
+	cm	340	1	4	G	דהא בלאו הכי היה נשרף מכח המשאיל (מרדכי פרק השואל)	R	The gloss locates the pledged item in the same fire even without the loan.	לפי ההגהה המשכון היה נשרף גם ללא השאילה.	3
+	cm	340	8	7	G	דהא נפל קמי יתמי	R	The obligation turns on what passed to the heirs.	החיוב תלוי במה שנפל לפני היורשים.	3
+	cm	344	1	5	G	דכל תנאי שומרים קיים ואפי' בלא קנין (מרדכי פ' השואל)	E	The gloss expressly extends the effect of custodial conditions even without acquisition.	ההגהה מחילה תנאי שומרים גם ללא קניין.	3
+	cm	345	2	3	M	שהרי אומר איני יודע ישלם השתים:	R	The uncertainty concerns which borrowed cows died.	הספק נוגע לזהות הפרות השאולות שמתו.	3
+	cm	346	9	2	M	משום דקנין פירות לאו כקנין הגוף דמי:	R	Rights to produce are distinguished from ownership of the asset.	קניין פירות מובחן מקניין הגוף.	3
+	cm	346	12	4	M	"לפי שאינו רשאי להשמט מהמלאכ' ההוא בכל עת שצריכים לו הוי לגבייהו שאלה בבעלים אפי' אם צריך לתת לו שכר מ""מ מוכרח הוא לעשות לו מלאכתו מידי דהוה אשותפים ששכרו שכיר חדש או שנה דבכל שעה הוי שאלה בבעלים לכל אחד מהם:"	A	The town worker is on duty but idle. Does an obligation to respond suffice if another resident could claim that same hour?	בעל המלאכה העירוני פנוי בשעות עבודתו. האם חובתו להיענות מספיקה כשגם תושב אחר יכול לדרוש את אותה שעה?	3
+	cm	346	16	2	M	שהיא עמו במלאכתו:	R	The wife’s work supplies the owner-service premise.	מלאכת האישה היא יסוד השאלה בבעלים כאן.	3
+	cm	346	17	3	M	מפני שהוא כלוקח:	R	The husband’s position is explained through purchase.	מעמד הבעל מוסבר בדימוי ללוקח.	3
+	cm	348	1	3	M	כדי שלא ירגיל עצמו בכך:	A	Does the warning against taking things in jest also cover secretly retrieving one’s own object from a thief, without pressing loss?	האם איסור נטילה דרך שחוק נוגע גם ללקיחת חפץ של אדם עצמו בסתר מן הגנב כשאין חשש הפסד דחוף?	3
+	cm	348	4	6	G	לפי שהוא קנס ואינו נוהג האידנא	R	The reason concerns present enforcement of a fine.	הטעם נוגע לאכיפת קנס בזמן הזה.	3
+	cm	348	7	6	G	"דהוי ליה להשיב האבידה לבעלים (מרדכי פ' הספינה וכן משמע מתשובת הרא""ש):"	R	The analogy is to returning lost property to the owner.	הדימוי הוא להשבת אבידה לבעליה.	3
+	cm	348	8	5	G	"דאין שליח לדבר עבירה (ד""ע)"	R	Agency is limited by the wrongful act.	דבר העבירה מגביל את דין השליחות.	3
+	cm	351	1	6	M	שהרי נתחייב באיסור גניבה קודם שיתחייב באיסור סקילה וכן כל כיוצא בזה:	E	The clause generalizes the ordering of the two liabilities.	הסעיף מרחיב את העיקרון של קדימת חיוב אחד לאחר.	3
+	cm	355	2	5	M	שהרי למדו דרך אחרת	R	A returned lamb may follow the new route it learned.	הטלה שהוחזר עלול ללכת בדרך החדשה שלמד.	3
+	cm	355	3	3	M	שהרי כלתה שמירתו ואינו עוד שומר עליו והרי הוא כאילו לא החזירו עד שיודיע לבעלים:	R	The prior custodial duty has already ended.	השמירה הקודמת כבר הסתיימה.	3
+	cm	356	3	3	G	"דאין יאוש ושינוי רשות קונה אלא אם נתייאש קודם שמכר (טור סי' שנ""ג בשם הרא""ש) וכן נ""ל להורות) (וע""ל סי' שס""ג)"	R	The sequence of despair and sale is decisive here.	סדר הייאוש והמכירה מכריע כאן.	3
+	cm	358	2	2	M	שהרי הדבר גלוי ויש לו קול והוא שיהיה על פתח הגינה:	R	Publicity depends on the sale at the garden entrance.	הפרסום קשור למכירה בפתח הגינה.	3
+	cm	358	4	2	M	שהרי יש לו חלק בפירות ובעצים:	R	The grower has a share in produce and trees.	לעובד יש חלק בפירות ובעצים.	3
+	cm	358	7	2	G	"(דכל מה שמקפיד עליו ב""ה הוא שלו) (טור ס""ב):"	R	The owner’s insistence identifies which remnants belong to him.	הקפדת בעל הבית מבררת אילו שיירים שלו.	3
+	cm	358	12	3	G	"(דהוי נשתנה ביד הגנב ואע""ג דשינוי החוזר אינו קונה מ""מ בספק גניבה מותר בכי האי גוונא וכל כיוצא בזה) (המגיד פ""ו דגניבה)"	R	A reversible change is discussed specifically under suspected theft.	שינוי החוזר נידון כאן דווקא בספק גניבה.	3
+	cm	359	8	2	M	מפני שהוא אלם וקשה:	R	Forceful withholding explains the definition of oppression.	עיכוב בכוח מסביר את הגדרת העושק.	3
+	cm	360	5	2	M	שהרי אפשר לפורקן וחוזרים לוחות כשהיו גזל עפר ועשאה לבינה לא קנה שאם ידוק הלבינה תחזור עפר כשהיתה גזל לשון של מתכת ועשאו מטבע לא קנה שאם יתיך המטבע יחזור לשון כשהיה וכן כל כיוצא בזה:	A	Would removable stones set into a building be treated like boards nailed into a box?	האם אבנים שקבעו בבניין וניתן לפרקן דומות ללוחות שחוברו במסמרים לתיבה?	3
+cm360.5	cm	360	7	2	M	שהרי מתיישנין וחוזרים כשהיו גזל מעות חדשים וישנן קנה שאם יחדשם פנים חדשות הם	P	Coin wear returns a surface to its former state, as in the reversible change test.	שחיקת המטבע מחזירה את פניו לקדמותם לפי מבחן השינוי החוזר.	3
+	cm	362	2	2	M	ודבר זה מדבריהם מפני תקנת השבים	R	The rabbinic measure encourages restitution after despair.	תקנת השבים מסבירה את דין השבח לאחר ייאוש.	3
+	cm	363	3	2	M	שהרי לא הפסיד' ולא הכחיש'	R	The use described left the animal unimpaired.	השימוש המתואר לא הכחיש את הבהמה.	3
+	cm	363	6	4	M	"אע""פ שדרך זה הדר לשכור מקום לעצמו שזה נהנה וזה אינו חסר:"	A	If an apartment has only been offered to relatives and shares the family kitchen, does that establish that it is off the rental market?	האם דירה שהועמדה רק לרשות קרובים ויש לה מטבח משותף עם המשפחה נחשבת למקום שאינו עומד לשכר?	3
+	cm	363	7	3	G	דהא לא נהנה	A	Suppose the occupant usually rents but had a free room available this time. Does slight wall damage still bring the whole benefit into account?	מי שדרכו לשכור ועמד לרשותו הפעם חדר חינם, האם השחרה קלה מחייבת אותו במלוא ההנאה?	3
+cm363.6	cm	363	8	2	M	דאמרינן דכשהחצר אינו עומד לשכר אינו צריך להעלות לו שכר	P	The unrented courtyard invokes the preceding benefit analysis.	החצר שאינה עומדת לשכר חוזרת לדיון בהנאה.	3
+	cm	363	10	8	G	"דהא לא קיימא לאגרא דאי לא הוי דר בו ישראל השני הוי דר בו עכו""ם (הג""מ פ""ג דגזילה ומרדכי פ' כיצד הרגל) השוכר בית מחבירו וחזר והשכירו לאחרים ביותר ממה ששכרו אם היה לו רשות להשכירו לאחרים בענין שנתבאר לעיל סי' שי""ו המותר הוא שלו"	R	The proposed alternative occupant explains the absence of rental income.	הדייר החלופי מסביר את העדר דמי השכירות.	3
+	cm	364	3	2	M	שהרי אינו מכחיש את העד וכל המחוייב שבועה ואינו יכול לישבע משלם	R	The defendant cannot contradict the single witness under oath.	הנתבע אינו יכול להכחיש את העד בשבועה.	3
+cm364.3	cm	364	5	2	M	שהרי ידע בודאי שזהובים חטף ונמצא שהוא מחוייב שבועה שאינו יכול לישבע ומשלם:	P	Knowledge of the coins again affects the ability to swear.	ידיעת טיב המטבעות משפיעה שוב על האפשרות להישבע.	3
+	cm	364	7	2	M	מפני שהוא מחוייב שבועה ואינו יכול לישבע ואינו נשבע על השאר אפי' שבועת היסת	R	The witness saw the taking but cannot establish quantity.	העד ראה את הנטילה ואינו יודע את הכמות.	3
+	cm	364	8	4	M	שהרי לא הוחזק גזלן בעדים:	R	Witnesses have yet to establish the status of robber.	מעמד הגזלן לא הוחזק בעדים.	3
+	cm	367	1	4	M	מפני שכבר נתיאשו מאחר שנשבע ואינם באים עוד לתובעו:	R	The oath explains why owners stopped pursuing recovery.	השבועה מסבירה מדוע הבעלים חדלו לתבוע.	3
+	cm	368	1	3	M	מפני שסתם הדבר שנתיאשו הבעלי'	R	The presumption depends on the recovery process available to owners.	חזקת הייאוש תלויה באפשרות הבעלים להשיב את הרכוש.	3
+	cm	369	1	3	M	שכל העושה דברים אלו וכיוצא בהם מחזיק ידי עוברי עבירה ועובר על ולפני עור לא תתן מכשול	E	Supporting wrongdoing expressly includes comparable dealings.	החזקת ידי עוברי עבירה כוללת במפורש עסקאות דומות.	3
+	cm	369	2	7	M	שהרי הסכימו עליו בני אות' הארץ וסמכה דעתם שהוא אדוניהם והם לו עבדים שאם לא כן הרי הוא כגזלן בעל זרוע:	R	Acceptance by the population explains the ruler’s standing.	הסכמת בני הארץ מסבירה את מעמד המלך.	3
+	cm	369	4	3	M	מפני שהוא כמציל מידו:	R	Recovering funds is compared to rescuing them from a robber.	השבת הממון נחשבת להצלה מיד הגזלן.	3
+	cm	369	5	2	M	מפני שזו כמכירה היא וחזקתה שנתייאשו הבעלים ממנה ואינו יודע בודאי שזו גזולה	R	Receiving a different garment is compared to a sale.	קבלת כסות אחרת נידונה כמכירה.	3
+	cm	369	6	7	M	"מפני שהוא גוזל מנת המלך בין שהיה מלך ישראל בין שהיה מלך עכו""ם"	E	The revenue argument is expressly applied to both rulers.	טעם גזלת מנת המלך הוחל במפורש על שני סוגי המלכים.	3
+	cm	369	11	4	G	"משום דינא דמלכותא (ב""י בסי' כ""ו בשם תשובת הרשב""א) דלא אמרינן דינא דמלכותא אלא בדבר שיש בו הנאה למלך או שהוא לתקנת בני המדינה"	R	The gloss draws limits around recognition of royal law.	ההגהה תוחמת את תחולת דינא דמלכותא.	3
+	cm	370	1	2	M	שהרי לוקח ממון אחרים שלא כדין	R	The pigeon case identifies how another owner loses property.	דוגמת היונים מבהירה כיצד נגרם הפסד לבעלים אחרים.	3
+	cm	375	9	2	M	שהרי אומרים לבעל השדה עדיין לא שמו לך ולא ידעת כמה אתה חייב ליתן היאך נתת	R	Before appraisal the owner lacked a definite payment figure.	לפני השומה לא ידע בעל השדה כמה עליו לשלם.	3
+	cm	378	8	2	M	מפני שרץ שלא ברשות	R	The gloss already separates a Shabbat errand from a personal run.	ההגהה מבחינה בין ריצה לצורך שבת לריצה פרטית.	3
+	cm	380	3	2	M	שהרי הוא מתחייב בנפשו שכיון שרדף התיר עצמו למיתה	R	The case depends on the pursuer’s status during pursuit.	הדין תלוי במעמד הרודף בזמן הרדיפה.	3
+	cm	381	1	3	M	שהרי אומרים לו אילו לא נסמכת (עליו) [עלינו] היינו עומדים קודם שישבר	N	If four people rather than five were seated first, would blocking their escape and hastening the break still be decisive?	אם ישבו תחילה ארבעה במקום חמישה, האם מניעת קימתם והקדמת השבירה עדיין מכריעות?	3
+	cm	382	1	2	M	שהרי הפקיעם מלעשות מצוה	R	The injury consists in depriving another of performing a mitzvah.	הפגיעה היא מניעת עשיית מצווה מאחר.	3
+	cm	386	3	3	G	דהוי גרמא בניזקין	R	The classification of indirect damage is itself contested.	סיווג המעשה כגרמא שנוי במחלוקת.	3
+cm364.7	cm	388	1	12	M	שהרי המזיק מחוייב שבועה ואינו יכול לישבע	P	The inability to swear recalls the earlier quantity dispute.	חוסר האפשרות להישבע מזכיר את מחלוקת הכמות.	3
+	cm	388	8	2	M	מפני שהוא רשע ואין לך פסול יותר מזה	R	The informer’s disqualification determines eligibility to swear.	פסול המוסר קובע את כשירותו לשבועה.	3
+	cm	388	11	2	M	שהרי זה יהרג שמא ימסור אחרים:	R	The passage distinguishes a completed act from established repetition.	הסעיף מבחין בין מעשה שהסתיים לדפוס חוזר שהוחזק.	3
+	cm	388	12	6	G	"שהרי לא הפסידו רק שהוצרך לשלם מה שחייב מ""מ ברעה עשה"	R	The sum paid was already owed.	הסכום ששולם היה חוב קיים.	3
+	cm	388	13	2	M	שהרי ממונו ראוי ליורשיו	R	The property may eventually belong to heirs.	הממון עשוי להגיע לידי היורשים.	3
+	cm	389	10	2	M	שהרי הוא אומר לו אילו לא נכנסת לרשותי לא הגיע לך היזק והרי מפורש בתורה ושלח את בעירה ובער בשדה אחר:	R	The damage depends on entry into the injurer’s domain.	הנזק קשור לכניסה לרשות המזיק.	3
+cm391.9	cm	389	11	2	M	מפני שיש לה רשות להלך בכאן ודרך הבהמה להלך ולאכול כדרכה ולשבר בדרך הלוכה	P	Normal eating in public also underlies the square example.	אכילה כדרכה ברשות הרבים עומדת גם ביסוד דוגמת הרחבה.	3
+	cm	389	16	3	G	דהוי כחצר של שותפים ונכנס שם שור של אחרים להזיק דחייב (הגהות מיי' שם):	R	Authorized entry changes how the shared courtyard is treated.	רשות הכניסה משנה את מעמד החצר המשותפת.	3
+	cm	390	12	2	M	מפני שמועדים הם לדבר זה	R	Jumping down is ordinary behavior for the named animals.	קפיצה כלפי מטה היא דרכם של בעלי החיים הנזכרים.	3
+	cm	391	4	3	M	דהוי קרן ואינו משתלם אלא מגופו:	R	Unusual damage is classified separately from breaking the food basket.	נזק חריג נבדל משבירת הסל לשם אכילה.	3
+	cm	391	7	4	M	"משום דפי פרה כחצר הניזק דמי ונ""מ אפילו במקום שאין לחייב על הנטילה כגון שהיו הפירות מונחים במקום שאי אפשר ליטלם משם ובא ראובן והושיט פירות של שמעון שבחצר שמעון לפי פרת לוי חייב לוי אם המושיט חרש שוטה וקטן או שאין לו לשלם שאם היה אפשר להשתלם ממנו היה הוא חייב ובעל הפרה פטור:"	R	The dispute treats the animal’s mouth as a possible domain.	המחלוקת נוגעת למעמד פי הבהמה כרשות.	3
+	cm	391	9	2	M	"דכיון דגופה ברשות הרבים הוי ליה שן ברה""ר"	R	The animal’s body remains in the public square.	גוף הבהמה נמצא ברחבה הציבורית.	3
+	cm	393	2	2	M	מפני שהי' לה שלא תאכל:	R	The reason concerns harm from the animal’s own eating.	הטעם נוגע לנזק שהבהמה מביאה על עצמה באכילה.	3
+	cm	393	3	2	M	"שהרי אין בעלי החצר מצויים שם להעביר הבהמ' מהם ומעשה באש' אחת שנכנס' בבית שכנתה ללוש ולאפות והניחוה ונתעלמו כדי שלא יביטו בה בעת לישת' ואפיית' ובא עז של בעה""ב ואכל הבצק ומת וחייבוה חכמים לשלם דמיו וכן כל כיוצא בזה:"	R	The owners left the authorized entrant alone to guard.	בעלי החצר השאירו את הנכנס ברשות לשמור לבדו.	3
+	cm	394	1	6	M	מפני שהי' לו להעבירם אחת אחת כדי שלא ידחפו זו את זו	R	Passing one animal at a time specifically avoids crowding.	העברה אחת אחת נועדה למנוע דחיפה בין הבהמות.	3
+cm355.2	cm	394	2	4	M	מפני שהי' לו לשומר' שלא תחזור שהדבר ידוע שכיון שידע' דרך הגינה הרי היא חוזרת מאליה:	P	A familiar route creates a renewed risk of wandering.	הדרך שנלמדה יוצרת חשש חוזר ליציאה.	3
+	cm	394	3	7	G	"דהוי גרמא בניזקין (המגיד שם ודלא כדעת הראב""ד):"	R	The gloss identifies the disputed limit of indirect causation.	ההגהה מציינת את גבול הגרמא הנתון במחלוקת.	3
+	cm	396	8	6	M	"שהרי ב""ד לוקחים אותו להשתלם מגופו"	R	Recovery from the ox itself explains the custodian’s exposure.	גבייה מגוף השור מסבירה את אחריות השומר.	3
+	cm	398	3	2	M	מפני שהיה לו לסתמו:	R	The courtyard owner had the opportunity to close the pit.	בעל החצר היה יכול לסתום את הבור.	3
+	cm	398	4	3	M	שהרי נעשה כשאר תקלה שחשוב כבור והמים חשובים ככלים ובור פטור בנזקי כלים:	R	The text classifies the obstruction as a pit and water as utensils.	המכשול נידון כבור והמים ככלים.	3
+	cm	399	1	2	M	מפני שהיא כגופה אפי' ליתא לפרה משתלם כל חצי נזק מהולד מפני שהיא מגופה	R	The text contrasts a fetus with a separate egg.	הסעיף מבחין בין עובר לביצה נפרדת.	3
+	cm	400	1	3	M	שהרי אם הוד' היה פטור הואיל והוא קנס:	R	Admission has a specific effect when liability is a fine.	להודאה יש תוצאה מיוחדת בחיוב קנס.	3
+	cm	400	2	5	M	שהרי אומר לו הבא ראי' שזה העומד הוא שהזיק ואשלם לך:	R	Proof must identify the particular ox responsible.	הראיה צריכה לזהות את השור המזיק.	3
+	cm	400	4	3	M	שהרי זה כטענו לו חטים והוד' לו בשעורים שהוא נשבע היסת ופטור אף מדמי שעורים	R	The pleading analogy concerns wheat claimed and barley admitted.	דימוי הטענות עוסק בתביעת חיטים ובהודאה בשעורים.	3
+	cm	402	1	9	G	"דכל המשנה ובא אחר ושינה (בו) פטור (טור בשם הרא""ש) וכן הוא לקמן סי' תכ""א סעיף י""ג לענין שני אנשים שחבלו זה בזה והמחבר שפסק כאן כמי שחולק וס""ל שאין לחלק ולקמן פסק כמו שכתבתי לא כוון יפה:"	R	The gloss addresses departures from ordinary conduct on both sides.	ההגהה עוסקת בשינוי מן הרגיל של שני הצדדים.	3
+	cm	409	1	2	M	מפני שדרכם לרעות בשדות של אחרים והיזקם מצוי	R	The passage itself distinguishes pasture conditions and periods.	הסעיף עצמו מבחין בין תנאי מרעה ותקופות.	3
+	cm	410	6	3	M	מפני שחפר ברשותו:	R	The exception turns on digging within one’s own property.	החריג תלוי בחפירה בתוך רשותו.	3
+	cm	410	16	6	M	"שהרי הקריב היזק בור זה אע""פ שמת מן ההבל"	R	The new side and the air are expressly considered together.	צד ההרחבה וההבל נידונים במפורש יחד.	3
+	cm	410	26	2	M	שהרי שניהם פשעו בו:	R	Joint negligence depends on when the first digger learned of exposure.	הפשיעה המשותפת תלויה במועד הידיעה על גילוי הבור.	3
+	cm	412	2	3	M	מפני שהי' לו להסתכל	E	The text includes similar obstacles after discussing darkness and blockage.	הסעיף מרחיב למכשולים דומים לאחר דיון בחשכה ובחסימה.	3
+	cm	413	1	3	M	מפני שהוא טרוד בנפשו	R	The first fallen potter is preoccupied with his own recovery.	הקדר הראשון שנפל טרוד בקימה.	3
+	cm	413	2	7	M	שהרי אומר לו השני בור זה שהוא משאו אין אני הכורה אותו	R	The second carrier denies creating the obstacle made by his load.	השני שולל אחריות ליצירת המכשול ממשאו.	3
+	cm	415	1	3	M	לפי שאין דרך בני אדם להתחכך בכותלים:	R	Ordinary passersby do not rub against walls.	אין דרך עוברי אורח להתחכך בכתלים.	3
+	cm	416	1	2	M	לפי שאינם דומים לבור שהרי אין תחילתן להזיק	R	The wall and tree lacked a harmful character at the outset.	הכותל והאילן לא עמדו להזיק בתחילה.	3
+	cm	417	4	2	M	שהרי מעכב מושכי הספינה:	R	The bank must remain clear specifically for the towing crew.	פינוי הגדה נועד למעבר מושכי הספינה.	3
+	cm	418	7	5	M	שהרי מעשיו גרמו:	R	The case traces ignition to the act of the sender.	הסעיף מייחס את ההבערה למעשה השולח.	3
+	cm	418	12	2	M	מפני שהרבה במשאוי בין שעמדה הבהמה בין שלא עמדה	E	The oversized load explains both stopping and continuing onward.	ריבוי המשא מסביר את הדין בין בעמידה ובין בהליכה.	3
+	cm	419	1	3	M	דכל מטלטלים מיטב נינהו ושמין אותה כמו שיכול למוכרה מיד ובמקומו וכשמשלם מהקרקע אפי' היתה זבורית של מזיק טובה כעידית של ניזק אינו מקבל ממנו אלא מגבין לו מעידית שבנכסי המזיק:	R	Immediate local resale determines the valuation of movables.	מכירה מיידית במקום קובעת את שומת המיטלטלין.	3
+	cm	420	12	2	M	שהרי מצטער מן הסם ושבת שהרי הוא ראוי לרקד ולנדנד [ שער] ראשו בשעת ריקוד ונמצא בטל ממלאכה זו:	R	The example separates pain from loss of earning capacity.	הדוגמה מפרידה בין צער לאובדן יכולת השתכרות.	3
+	cm	421	13	9	G	דהא לא כוון לבייש	R	Intent to humiliate is a separate fact in reciprocal injuries.	כוונת הביוש היא נתון נפרד בחבלות הדדיות.	3
+	cm	424	1	4	M	"שמא יבא להוציא ממנו דם ונתבאר זה בטור יורה דעה סימן רמ""א:"	R	The passage expressly directs the bloodletting issue to Yoreh De’ah.	הסעיף מפנה במפורש לשאלת הוצאת דם ביורה דעה.	3
+	cm	424	6	2	M	שהרי מעשה ידיה וכסף מכירתה של אביה	R	The father’s entitlement to earnings explains the allocation.	זכות האב במעשה ידיה מסבירה את חלוקת התשלומים.	3
+	cm	424	10	5	G	"שהרי אם ירצה יוכל לגרשה ולגבות בחבלתו (טור סעיף י""ג):"	R	The possibility of divorce affects collection of damages.	אפשרות הגירושין משפיעה על גביית דמי החבלה.	3
+	cm	424	11	3	G	"דהא קצת מחבלה שחבל באשה הוא לבעלה על כן ישלם החובל בה השייך לבעלה ומה ששייך לאשה מנכין לו נגד חבלתו (תשובת רשב""א סימן תתקמ""ח):"	R	The husband has a distinct share of the compensation.	לבעל חלק נפרד בתשלומי החבלה.	3
+	cm	425	2	2	M	מפני שהוא כרודף אחריה להרגה	R	The text uses the category of pursuit in this specific emergency.	הסעיף נעזר בדין רודף למצב החירום המסוים.	3
+	cm	427	3	3	M	לפי שאינם עשוים לדירה:	R	The exemption is explained by the buildings’ nonresidential purpose.	הפטור מוסבר בייעוד המבנים שאינם לדירה.	3
+	cm	427	9	3	M	שמא יבלע עלוקה והוא אינו רואה:	R	The warning identifies an unseen hazard while drinking.	האזהרה נוגעת לסכנה שאינה נראית בעת השתייה.	3
+	eh	1	1	2	M	וכל מי שאינו עוסק בפריה ורביה כאלו שופך דמים וממעט את הדמות וגורם לשכינה שתסתלק מישראל:	R	Neglect of procreation is described through moral imagery.	הזנחת פרייה ורבייה מתוארת בדימויים מוסריים.	3
+	eh	1	3	4	M	דהוי כזנות	R	The age limit rests on the status of the union.	הסף נוגע למעמד הקשר לפני גיל שלוש עשרה.	3
+	eh	1	9	3	M	כדי שיגיע לכל אחת עונה בחודש	N	In the historical case with no contrary custom, would a twice-weekly duty change the advice against a fifth marriage?	במקרה הקדום שאין בו מנהג מנוגד, האם עונה פעמיים בשבוע משנה את העצה שלא לשאת אשה חמישית?	3
+	eh	1	10	17	G	"מאחר שכבר נשלם אלף החמישי (שם בשם מהרי""ק)"	R	The stated millennium concerns the ban’s duration.	סוף האלף נוגע למשך החרם.	3
+	eh	1	13	4	G	"משום חשדא (הגהות אלפסי פרק הבא על יבמתו בשם א""ז):"	R	The concern about suspicion accompanies a particular opinion.	חשש החשד מובא בטעם שיטה מסוימת.	3
+	eh	2	5	3	M	מפני שהם שתי ספקות שמא זו אלמנת אותו חלל שמא אינה אלמנתו	R	The two uncertainties concern widowhood and lineage separately.	שני הספקות נוגעים לאלמנות ולייחוס בנפרד.	3
+	eh	2	11	2	M	שמא יזדווגו הבנים זה לזה ונמצא אח נושא אחותו ואדם גדול ששמו ידוע וזרעו מפורסם אחריו מותר:	A	If two places share a ruler but crossing their border is difficult, do they count as different regions for the risk that siblings will marry?	אם שתי קהילות תחת שליט אחד אך קשה לעבור את הגבול ביניהן, האם הן כשתי מדינות לחשש נישואי אח ואחות?	3
+	eh	3	1	3	G	"שמא יעלו אותו לתרומה (ב""י בשם הרמ""ך)"	R	The concern about terumah depends on its legal status.	החשש להעלאה לתרומה תלוי במעמדה ההלכתי.	3
+	eh	4	10	2	M	"דכל דפריש מרובא פריש ואנו תולין שהוא מרוב אומות שהן מותרים מיד להרמב""ם הוא הדין למצרי ולהרא""ש מצרי באיסורו עומד:"	E	The text explicitly disputes extending the majority argument to Egypt.	הרחבת טענת הרוב למצרים שנויה במחלוקת מפורשת.	3
+	eh	4	17	2	M	מפני שצד ממזרת וצד כשרות מעורבים בו	R	Mixed status explains the child’s difficulty.	עירוב המעמדות מסביר את הקושי במעמד הוולד.	3
+	eh	4	22	2	M	משום דקהל גרים לא אקרי קהל והולד ממזר ואפי' היתה הורתו ולדתו בקדושה כגון שהיה אביו גר ונשא גיורת אפי' הכי מותר בממזרת	E	The ruling already includes conception and birth after conversion.	הסעיף כולל במפורש הורתו ולידתו בקדושה.	3
+eh6.13	eh	4	27	6	M	דהא שויה אנפשיה חתיכא דאיסורא:	P	A personal admission binds the fiancé, as elsewhere for the woman.	הודאת הארוס מחייבת אותו בדומה להודאת האשה במקום אחר.	3
+	eh	4	32	2	M	ולפיכך שתקו עד שנאסף:	R	Famine explains why the parents delayed speaking.	הרעב מסביר את שתיקת ההורים עד האיסוף.	3
+	eh	4	35	2	M	מפני שלא הוחזק ואין אנו יודעים יחוסם	R	The lack of established lineage limits this testimony.	העדר חזקת ייחוס מגביל עדות זו.	3
+	eh	5	1	2	M	לפי שאינו בקדושתו ואפילו נתינה או אחד מהספקות מותרת לו הואיל ופצוע דכא אסור לבא בקהל לא גזרו על הנתינים ולא על הספיקות	E	The rabbinic exception stops at a definite Torah prohibition.	ההקלה בגזרה נעצרת באיסור תורה ודאי.	3
+	eh	6	8	4	M	שהרי אינה אסורה לינשא לו וכן הבא על הפנויה אפי' היתה קדשה שהפקירה עצמה שהיא במלקות לא נעשית זונה ולא נפסלה מהכהונה	E	The seif repeats the marriage eligibility test for an unmarried woman.	הסעיף חוזר על מבחן הכשירות לנישואין גם בפנויה.	3
+eh4.27	eh	6	13	2	M	שהרי הודית שהיא זונה שאסרה עצמה ונעשית כחתיכה דאיסורא:	P	Her admission restricts her after her husband’s death.	הודאתה מגבילה אותה לאחר מות בעלה.	3
+	eh	6	16	2	M	משום שעברה על דת יהודית או בעידי דבר מכוער ומת קודם שנתן לה גט הרי זו מותרת לכהן:	R	The cited misconduct describes grounds for separation.	המעשה הנזכר מתאר את עילת הפירוד.	3
+	eh	7	1	2	M	מפני שהיא ספק זונה שמא נבעלה לכותי	R	The captivity rule rests on uncertainty about what occurred.	דין השבויה מבוסס על הספק במה שאירע.	3
+	eh	7	10	6	M	מפני שאין להם פנאי לבעול שהם עוסקים בשלל ובורחים להם	R	The raiders’ haste and looting explain the specific exception.	בהלת השודדים ועיסוקם בשלל מסבירים את החריג.	3
+	eh	7	18	2	M	שהרי לא בא מטיפת עבירה:	R	The child’s status follows the circumstances of conception.	מעמד הוולד תלוי בנסיבות ההיריון.	3
+	eh	11	2	2	M	מפני שיצאתה מתחת בעלה בגללו	R	The suspected man caused the earlier separation.	הנטען גרם לפירוד הראשון.	3
+	eh	12	2	2	M	שמא יאמרו אסרה כדי שישאנה	N	If two experts agreed that they found no opening to release the vow, does the suspicion attaching to one expert still apply to either of them?	אם שני מומחים הסכימו שלא מצאו פתח לנדר, האם החשד שביחיד עדיין חל על כל אחד מהם?	3
+	eh	13	1	5	M	שהרי אינו מתייחד עמה משכתבו לה:	R	The count follows writing because seclusion is no longer expected.	מונים מהכתיבה משום שאין צופים עוד ייחוד.	3
+	eh	13	6	2	M	מפני שמהפכת עצמה בשעת תשמיש כדי שלא תתעבר וכן אנוסה ומפותה אינן צריכות להמתין	E	The text itself extends the waiting rule to further cases.	דין ההמתנה מוחל במפורש גם באנוסה ובמפותה.	3
+	eh	13	10	6	G	"דכיון שעברו עברו (מרדכי פרק החולץ בשם מוהר""ם)"	R	Expiry of the waiting period explains cessation of coercion.	תום תקופת ההמתנה מסביר את הפסקת הכפייה.	3
+eh149.1	eh	15	27	11	M	"דאין אדם עושה בעילתו בעילת זנות הילכך כ""ע ידעי דנשואי שנייה אינם כלום:"	P	The presumption about intent rebuts a supposed marriage condition.	חזקת הכוונה דוחה את השערת התנאי בנישואין.	3
+	eh	17	2	6	M	דכל שהוא בעיר שנתקדשה לאחר מיקרי בפניו	E	The Rosh already includes presence in the same town.	הרא״ש כבר כולל נוכחות באותה עיר.	3
+	eh	17	4	3	M	שמא יתכוונו לאסרה עליו ועדיין הוא קיים ואלו הן חמותה אפי' אינה עתה חמותה רק אם יבמה (טור) ובת חמותה וצרתה ויבמתה ובת בעלה	R	The fear of sabotage attaches to named relatives.	החשש לכוונת קלקול מצורף לקרובות המנויות.	3
+	eh	17	5	7	G	"דחיישינן לקלקולא מב""ד שאינן מומחים (שם בתשובת הריב""ש):"	R	The risk of error concerns the court’s qualifications.	חשש הקלקול נוגע למומחיות בית הדין.	3
+	eh	17	7	2	M	דאין אדם משים עצמו רשע ופלגינן דבוריה	R	The account separates death testimony from self-incrimination.	מפרידים בין עדות המוות להפללה עצמית.	3
+	eh	17	10	3	M	דחיישינן שמא שד הוא כיון שיצא הקול ממקום שהשדים מצויים שם:	R	The concern is tied to a voice from a ruin.	החשש מיוחד לקול היוצא מן החורבה.	3
+	eh	17	11	3	G	"משום שיצא קול שמת כגון שטבע במים שאין להם סוף וכדומה אין מתירין על הכתב שחוששין שכתב כן מפני הקול שיצא (תה""ד סי' ר""מ):"	E	The letter may only repeat a rumor, including similar cases.	המכתב עשוי לשקף שמועה בלבד וגם מקרים דומים נכללו.	3
+	eh	17	18	2	M	שמא יצחק בן מיכאל אחר הוא שמת והוא שלא הוחזקו שם ב' יצחק בן מיכאל או כשהוחזקו ב' וידוע שאחד קיים:	E	The namesake concern already covers a known surviving namesake.	חשש זהות השם נבחן גם כשאחד משני האנשים ידוע כחי.	3
+	eh	17	26	3	M	מפני שפרצוף פניו משתנה	N	On land in freezing cold, if the face remained frozen, would identification on day four raise the same concern as in ordinary weather?	ביבשה בקור עז, אם הפנים נשארו קפואות, האם בזיהוי ביום הרביעי קיים אותו חשש כמו במזג אוויר רגיל?	3
+	eh	17	32	2	M	שמא יצא ממקום אחר.	R	A possible escape elsewhere explains the uncertainty about drowning.	אפשרות היציאה ממקום אחר מסבירה את ספק הטביעה.	3
+	eh	17	48	9	M	שהרי היא אומרת מאחר שנהרגו אלו ואלו נהרג הוא בכללן	R	The location in battle explains a mistaken inference of death.	המיקום במערכה מסביר את האפשרות להסיק בטעות שנהרג.	3
+	eh	17	50	6	G	"דהוי כאלו אמר קברתיו (ב""י בשם המרדכי פ' האשה) וכותי המסיח לפי תומו ואמר שמת במלחמה צריך ג""כ שיאמר קברתיו (ב""י בשם הר""ן פרק האשה וכן משמע באש""רי ובתו') ויש מקילין בזה (מרדכי בשם רבי שמחה ור' נתן וראבי""ה):"	R	Careful recognition is expressly compared with testimony to burial.	הכרה מדוקדקת מושווית במפורש לעדות על קבורה.	3
+	eh	20	1	4	G	דכל פחותה משלש שנים אין ביאתה ביאה ובתוליה חוזרין (בהגהות דיבמות) אפילו נתעברו השנים בתוליה חוזרין (דברי הרב מהירושלמי):	E	The age discussion already accounts for intercalated years.	הדיון בגיל כבר מתייחס לשנים מעוברות.	3
+	eh	21	5	2	M	שמא יבא לידי הרהור עבירה באיזה שמוש אמרו ברחיצת פניו ידיו ורגליו אפי' ליצוק לו מים לרחוץ פניו ידיו ורגליו אפילו אינה נוגעת בו והצעת המטה בפניו ומזיגת הכוס:	E	The text includes even pouring water for washing.	הסעיף כולל במפורש אפילו יציקת מים לרחיצה.	3
+eh22.8	eh	22	3	2	M	מפני שאשתו משמרתו	P	A wife’s presence supplies supervision in this setting.	נוכחות האשה מספקת שמירה במקרה זה.	3
+	eh	22	8	2	M	מפני שאימת בעלה עליה	A	If her husband is in town but she is visiting a house he does not know she is in, does the same deterrent apply?	כשבעלה בעיר אך היא מבקרת בבית שאינו יודע שהיא שם, האם אותה הרתעה קיימת?	3
+	eh	22	10	2	M	מפני ששונאות זו את זו ואין מחפות זו על זו וכן עם אשה שיש עמה תינוקת קטנה שיודעת טעם ביאה ואינה מוסרת עצמה לביאה שאינה מזנה לפניה לפי שהיא מגלה את סודה:	E	The text adds another safeguard to the rivalry example.	הסעיף מוסיף אמצעי שמירה נוסף לדוגמת היריבות.	3
+	eh	22	12	3	M	מפני שהוא ספק	R	Uncertainty explains the withholding of punishment.	הספק מסביר מדוע נמנעים מענישה.	3
+	eh	22	14	2	M	שמא יתפס בנה ותלך אחריו להחזירו ויתעוללו בה הרשעים שתפסוהו:	R	The precaution describes a particular abduction sequence.	אמצעי הזהירות נוגע לתרחיש תפיסה מוגדר.	3
+	eh	22	20	2	M	מפני שאמות הבנים באות לבית הספר לבניהם ונמצא מתגרה בנשים וכן אשה לא תלמד קטנים מפני אבותיהם שהם באים בגלל בניהם ונמצאו מתייחדין עמה ואין המלמד צריך שתהיה אשתו שרויה עמו בבית הספר אלא היא בביתה והוא מלמד במקומו:	E	The school example already reverses the roles of parents and teacher.	דוגמת הלימוד כבר מחליפה בין תפקידי ההורים והמלמד.	3
+eh21.5	eh	23	4	2	M	שמא יבא לידי הרהור	P	The stated risk of improper thoughts recurs in personal service.	חשש ההרהור חוזר גם בדיני שימוש אישי.	3
+	eh	23	6	3	G	"משום דמביא לידי השחתת זרע ואע""פ שאפשר לדחות דבגמרא לא קאמר אלא בימיהם שהיה להם תרומה ואיכא למיחש לטומאת הגוף מ""מ מדהביא הרא""ש בפסקיו משמע דאף בזמן הזה אסור (הכל ד""ע) ומה שנהגו היתר במרחץ אפשר לומר דבשעה מועטת לא אסרו כנ""ל עוד אסרו בגמ' לרחוץ עם אביו ואחיו ובעל אמו ובעל אחותו"	R	The concern about clothing depends on a disputed historical setting.	החשש בלבוש תלוי בהקשר היסטורי שנוי במחלוקת.	3
+	eh	23	7	2	M	מפני שלבו פונה מדברי הבאי	R	The language praises a particular focus of attention.	הלשון משבחת הפניית הלב מן ההבל.	3
+	eh	26	1	5	G	הגה דבודאי בושה היא מלטבול ובא עליה בנדתה (טור)	R	Reluctance to immerse explains the gloss’s concern.	הבושה לטבול מסבירה את חשש ההגהה.	3
+	eh	26	4	3	M	משום פריצות	R	The rabbinic restriction concerns the manner of betrothal.	האיסור מדרבנן נוגע לאופן הקידושין.	3
+	eh	27	1	5	G	ויש להם טעם בתיקוני הזוהר (דעת הרב)	R	The ring custom cites a source without spelling out its reasoning.	מנהג הטבעת מפנה למקור בלי לפרט את הטעם.	3
+	eh	27	3	7	G	כי שמא אמר שנותן לה שיהיה אהבה וחבה ביניהם והוי כאלו אמר לה מיועדת לי או מיוחדת לי (תשו' מיי' סוף אישות)	R	Two possible meanings explain the ambiguity of affectionate language.	שתי משמעויות מסבירות את ספק לשון החיבה.	3
+	eh	27	6	2	M	משום דכתיב כי יקח ולא שיקח את עצמו	R	The verse fixes the direction of the act of acquisition.	הפסוק מגדיר מי לוקח את מי בקידושין.	3
+	eh	27	9	2	M	שהנא' יש לה בהיותו נהנה ממנה ובהנאה זו הקנתה עצמה לו	R	The benefit comes from a distinguished person accepting the gift.	ההנאה נובעת מקבלת המתנה בידי אדם חשוב.	3
+	eh	28	1	5	G	"דהא אינה צריכה להחזיר רק מכח קידוש השם (מהרי""ו סי' קל""ח)"	R	The gloss distinguishes the ground for returning stolen property.	ההגהה מבררת את יסוד חובת השבת הגזל.	3
+	eh	28	5	3	G	"דהוי שתיקה דלאחר מתן מעות ולאו כלום הוא (תשו' מהר""ם פדואה סי' כ""ד):"	R	Silence came only after the money changed hands.	השתיקה באה רק לאחר מסירת המעות.	3
+	eh	28	12	2	M	"לפי שבע""ח יש לו קנין בגופו של משכון:"	R	The creditor’s right in the pledge supplies the interest transferred.	קניין בעל החוב במשכון מסביר מה מועבר.	3
+	eh	28	21	6	G	דהוי כאלו קדשה באיסורי הנאה	R	The comparison invokes property forbidden for benefit.	ההשוואה מדמה את הנכס לאיסורי הנאה.	3
+	eh	31	3	3	M	שהרי דבר זה אינו מגיע למקום אחר עד שיפסיד ויאבד ולא יהיה שוה פרוט':	A	If the vegetable can reach a market where it may be worth a perutah before it spoils, does the stated exception for perishables still apply?	אם הירק יכול להגיע לפני שיתקלקל לשוק שבו אולי הוא שווה פרוטה, האם עדיין חל החריג למאכל שאינו מתקיים?	3
+eh149.1	eh	33	1	6	G	דחזקה אין אדם עושה בעילתו בעילת זנות	P	The presumption about intent also appears after divorce.	חזקת הכוונה חוזרת גם לאחר גירושין.	3
+eh40.5	eh	35	11	3	M	מפני שלא היתה ראויה בשעה שעשה השליח ואין אדם עושה שליח לקדש לו אלא אשה שיכול הוא לקדשה בשעת השליחות:	P	Eligibility is tested at appointment, paralleling present capacity to betroth.	הכשירות נבחנת במינוי בדומה ליכולת לקדש כעת.	3
+	eh	37	7	6	G	"דהוי כאלו קבלן בעצמו (כל בו ובת""ה סי' מ""ג) והכי עדיף טפי משקבלה בעצמו דהרי"	E	The text already offers standing beside the daughter as an alternative.	הסעיף כבר מציע עמידה ליד הבת כחלופה.	3
+	eh	37	14	3	M	משום דתחשב כפנויה ועומדת אצלו בזנות כיון שדרך קידושין ונשואין היא אצלו:	R	The form of betrothal explains why the feared characterization fails.	דרך הקידושין מסבירה מדוע אין חוששים לתיאור הקשר כזנות.	3
+	eh	38	5	4	G	הגה דכל המתנה על מה שכתוב בתורה ואינו ממון תנאו בטל (דעת עצמו)	E	The gloss expressly generalizes to nonmonetary Torah obligations.	ההגהה מכלילה במפורש חיובי תורה שאינם ממון.	3
+	eh	38	10	4	G	"משום שלא היה בביתו (כך משמע לריב""ש סי' י""ד וקנ""ג)"	A	The father hears of the betrothal away from home but the groom is beside him. Can his silence still be explained by his absence from home?	האב שמע על הקידושין מחוץ לביתו אך החתן לצדו. האם עדיין אפשר לתלות את שתיקתו בהיעדרו מהבית?	3
+eh38.19 eh38.20	eh	38	17	3	M	שמא יש לו באותו מקום והוא מתכוין לקלקלה:	P	A denial may conceal ownership in the specified place.	הכחשה עלולה להסתיר בעלות במקום שנקבע.	3
+eh38.17 eh38.20	eh	38	19	3	M	שמא יש לו והוא אומר אין לי כדי לקלקלה:	P	The concern about deliberate denial recurs for specified property.	חשש ההכחשה המכוונת חוזר גם בנכס מסוים.	3
+eh38.17 eh38.19	eh	38	20	3	M	שמא יש לו שם והוא מתכוין לקלקלה:	P	The location condition retains the risk of a misleading denial.	תנאי המקום אינו מסיר את חשש ההכחשה המטעה.	3
+	eh	38	21	4	G	"דהא הקרקע שלו ובלבד שיהא לו בכדי בית כור עפר שאינו מעלה מס דע""מ שיהא לו בית כור עפר שלו גמור משמע (הר""ן פ' האומר):"	R	Ownership and the tax burden are distinguished expressly.	הסעיף מבחין בין בעלות לנטל המס.	3
+	eh	38	22	2	M	מפני שאינם ראויים לזריעה	R	Suitability for planting explains the exclusion from measured area.	אי התאמה לזריעה מסבירה את ההוצאה מן המדידה.	3
+	eh	38	37	2	M	דכל מעשה שנעשה על תנאי יכול לבטל התנאי	E	Cancellation is expressly generalized to conditional acts.	ביטול התנאי מוכלל במפורש לכל מעשה מותנה.	3
+	eh	38	39	4	M	מפני שהתנה בדבר שאי אפשר לקיימו:	R	The impossibility of performance controls this particular condition.	אי אפשרות הקיום קובעת בתנאי המסוים.	3
+	eh	40	2	2	M	לפי שבשעה שקידשה השני לא היתה מקודשת ותפסו בה קידושי שני ונעשית אשת איש ולאחר הל' יום כשיבואו קידושי ראשון ימצאו אותה אשת איש ונמצא הא' כמו שקידש אשת איש שאין קידושין תופסין בה	R	The second betrothal takes effect during the delay.	הקידושין השניים חלים בתקופת ההמתנה.	3
+	eh	40	4	2	M	מפני שהיא ספק מקודשת מכולן:	R	Doubt concerning each suitor explains multiple divorce documents.	הספק לגבי כל מקדש מסביר את ריבוי הגיטין.	3
+eh35.11	eh	40	5	2	M	לפי שאינו יכול עתה לקדשה:	P	Present inability to betroth also limits appointment of an agent.	אי היכולת לקדש כעת מגבילה גם מינוי שליח.	3
+eh33.1	eh	43	1	6	M	משום דמסתמא בעל לשם קידושין	P	Intent is inferred from cohabitation after attaining majority.	הכוונה נלמדת מן הביאה אחרי הגדלות.	3
+eh155.21	eh	46	5	4	M	שמא יאמר החזיר גרושתו מן האירוסין אחר שנתארסה לאחר	P	Appearances of remarriage after intervening betrothal also matter in refusal.	חשש מראית החזרת גרושה אחרי אירוסין חוזר במיאון.	3
+	eh	47	4	8	G	דלאו כל הימנה לחוב לו ולהפקיע עצמה ממנו:	R	The declaration would prejudice the named man’s rights.	ההצהרה עלולה לפגוע בזכות האיש שנקבה בשמו.	3
+	eh	50	3	9	M	שהרי גרמה לו לאבד ממון והוא שיהיה לו עדים כמה הוציא	N	The bride withdrew and the customary feast cost is proved. If the groom spent twice the usual sum, does reimbursement include the extra half?	הכלה חזרה בה וההוצאה הוכחה. אם החתן הוציא על הסעודה פי שניים מהמקובל, האם ההחזר כולל גם את התוספת?	3
+	eh	51	1	5	G	דאין זה תלוי באב רק בבן (מרדכי פ' הנושא ובפ' מי שמת)	R	The father cannot decide where his son will go.	ההחלטה לאן ילך הבן אינה בידי האב.	3
+	eh	52	1	8	G	משום שאין נותנין לו מה שפסקו לו אלא חייב בכל דבר שאיש חייב לאשתו (הגהות מרדכי פרק שני דייני גזירות) מי שפסק לתת לבתו	R	The missing payment leaves marital obligations in place.	אי התשלום אינו מבטל את חיובי הנישואין.	3
+eh53.3	eh	53	1	3	M	"שכל הפוסק אינו פוסק אלא ע""מ לכנוס"	P	Entry into marriage is presumed in the undertaking.	ההתחייבות מתפרשת על דעת הכניסה לנישואין.	3
+	eh	53	2	2	M	שהרי לבתו פסק ולא פקעו הקדושין שמכחם יבמה אחיו:	R	The undertaking to the daughter survives through the levirate bond.	ההתחייבות לבת נמשכת מכוח הקידושין שהובילו לייבום.	3
+eh53.1	eh	53	3	2	M	"שכל הפוסק דעתו ע""מ לכנוס"	P	The same condition of marriage governs repayment to the father.	אותה הנחה של כניסה לנישואין מסבירה את ההשבה לאב.	3
+eh61.1	eh	55	2	2	M	שאין ברכת חתנים עושה הנשואין אלא כניסה לחופה:	P	Blessings alone do not effect marriage, and their omission has a converse case.	הברכות לבדן אינן יוצרות נישואין ובמקום אחר נידון חסרונן.	3
+	eh	55	4	3	M	שהרי אין לה מזונות מאחיה אלא עד שתתארס או עד שתבגר וזו אינה בוגרת כדי שתזון עצמה	R	The exception addresses support ending before financial independence.	החריג עוסק בהפסקת המזונות לפני יכולת הפרנסה העצמית.	3
+eh55.2	eh	55	6	2	M	שאין הכתובה עושה נשואין	P	The marriage document alone does not effect marriage, like the blessings.	הכתובה לבדה אינה יוצרת נישואין בדומה לברכות.	3
+	eh	60	1	3	M	שלא שלח לו זה אלא שאם ישא הוא אשה יחזור וישלח לו כמו ששלח לו	R	An expected reciprocal wedding gift explains the transfer.	ציפיית השושבין לגמול בחתונתו מסבירה את הנתינה.	3
+eh55.2	eh	61	1	13	G	דאין הברכות מעכבות	P	Omission of the blessings complements the rule about blessings alone.	העדר ברכות משלים את הדין בברכות לבדן.	3
+	eh	62	2	7	G	"שמא יכבדו אחת יותר מחברתה (מרדכי פ""ק דמ""ק) ואין נזהרין מזה ואדרבא יש מכוונים לעשות חופות עניות עם חופות עשירות משום מצוה (הגהות מיי' בשם ר""י מפריז):"	A	If two unrelated brides have separate ceremonies but share one banquet, does the concern about unequal honors follow them to the meal?	כששתי כלות שאינן אחיות עורכות חופות נפרדות וסעודה משותפת, האם חשש ההבדל בכבוד עובר לסעודה?	3
+	eh	64	3	2	M	גזירה שמא יבא לידי חלול שבת בתיקון הסעודה	A	Does preparing the entire feast before Shabbat remove the objection to a Sunday wedding in a place where only Friday weddings are customary?	האם הכנת כל הסעודה לפני שבת מסירה את החשש מנישואין ביום ראשון במקום שנהגו לשאת רק ביום שישי?	3
+	eh	64	5	2	M	"לפי שע""י החופה זוכה במציאתה ובמעשה ידיה והוה ליה כקונה קנין בשבת ואלמנה אין חופה קונה בה אלא ע""י יחוד של ביאה זוכה במציאתה ובמעשה ידיה"	E	The text already distinguishes when a widow’s marriage takes effect.	הסעיף כבר מבחין במועד חלות נישואי אלמנה.	3
+	eh	70	12	5	G	"דאין האיש חייב במזונות אשתו אלא כשהיא עמו (מרדכי פ""ב דייני גזירות וכ""כ הב""י בשם הריטב""א)"	R	The obligation of support turns on the cause of living apart.	חובת המזונות תלויה בסיבת המגורים בנפרד.	3
+	eh	71	2	5	G	"דודאי ניחא ליה בהכי (מרדכי פ' נערה בשם ר""י)"	A	The father had not been feeding his children over six before leaving. Can his assets nevertheless pay their teacher?	האב לא זן את ילדיו שמעל גיל שש לפני נסיעתו. האם בכל זאת אפשר לשכור להם מלמד מנכסיו?	3
+	eh	74	3	4	M	מפני שמשיאתו שם רע בשכיניו:	R	The vow’s effect on neighborhood reputation explains the result.	פגיעת הנדר בשם הבעל אצל שכניו מסבירה את הדין.	3
+	eh	74	10	2	M	מפני שמריעין לי ומצירין לי שומעין לה:	R	Concrete mistreatment matters when relatives share the courtyard.	מגורים עם הקרובים נבחנים לפי הפגיעה הממשית.	3
+	eh	77	2	25	G	דאין כח ביד האשה לעגנו לעולם	R	The gloss addresses indefinite obstruction of remarriage.	ההגהה עוסקת בעיכוב נישואין ללא סוף.	3
+	eh	77	3	14	G	"דאין ירושתה נפקעת אלא בגירושין (טור בשם גאון) אם אביה תפס מנדוניא שהכניסה לבעלה מהני כאלו תפסה היא בעצמה (מרדכי בשם תשובת מוהר""ם פ' אע""פ ובהגהות בשם תשובת מוהר""ם הבגדים שהכניסה הכלה אין להם דין צ""ב ואין צ""ב אלא השומא שמכנסת האשה לבעלה (טור בשם הרא""ש):"	R	Rebellion alone leaves inheritance rights until divorce.	המרד לבדו אינו מפקיע ירושה קודם הגירושין.	3
+	eh	80	18	7	G	"דהוי כמורדת דכל מורדת טענה אית לה וכל אשה יש לה מזונות אע""פ שאין כתובתה בידה ואינו נאמן לומר שמחלה לו רק בראיה ברורה ואפי' על מזונות שעברו אם לא טען לא טענינן ליה"	R	The text compares refusal to return with rebellion.	הסעיף מדמה סירוב לשוב לדין מורדת.	3
+eh81.2	eh	81	1	4	G	"דהרי היא יכולה לומר איני ניזונית ואיני עושה (הר""ן פרק אע""פ וכן משמע לשון הטור):"	P	The ability to forgo support affects dedication of earnings.	יכולת הוויתור על מזונות משפיעה על הקדש מעשה הידיים.	3
+	eh	81	2	4	M	שמא יגרשנה ותהיה אסורה לחזור לו:	E	The vow is considered both during marriage and after divorce.	הנדר נבחן גם בחיי הנישואין וגם לאחר הגירושין.	3
+	eh	82	3	2	M	מפני שעולה עמו ואינה יורדת:	R	The nursing arrangement follows the higher household standard.	הסדר ההנקה נקבע לפי רמת החיים הגבוהה.	3
+	eh	82	5	8	M	מפני סכנת הולד	E	The gloss expressly considers a different nurse the infant recognizes.	ההגהה כבר דנה במינקת אחרת שהתינוק מכיר.	3
+	eh	85	2	6	M	מפני שהיא עמו במלאכתו והוי פשיעה בבעלים:	R	The exemption depends on the owner’s concurrent services.	הפטור תלוי בעבודת בעלת הנכסים עמו.	3
+	eh	85	4	4	G	"דהוי כאלו היו פירות בקרקע (ת""ה סימן שי""ב וע' בח""ה סי' קכ""ב):"	E	Cash is expressly compared with productive land.	מעות מזומנות מושוות במפורש לקרקע הנושאת פירות.	3
+	eh	85	6	2	M	מפני שהוא כלוקח והאשה חייבת לשלם כשיהיה לה ממון	R	Purchaser status explains the allocation of borrowing liability.	מעמד הלוקח מסביר את חלוקת האחריות בשאלה.	3
+eh88.3	eh	85	14	2	M	מפני שהם שבח בית אביה נפלו לה זתים וגפנים ולא היו לה בגוף הקרקע שהאילנות בה כלום אם עושין כדי טיפולן לא ימכרו	P	Family honor recurs in retaining productive ancestral property.	שבח בית אביה חוזר בשמירת נכסים המניבים פירות.	3
+	eh	88	3	3	M	משום שבח בית אביה שומעין לה:	N	If three family vessels together triple in value, can she take one against the original valuation and pay for both remaining vessels?	אם שלושה כלים מבית אביה התייקרו יחד פי שלושה, האם תוכל ליטול אחד בשווי השומה הראשונה ולשלם על שני הנותרים?	3
+	eh	88	8	2	M	שהרי מהקרן לקח אלא ישבע כמה הוציא ויטול עד כדי השבח דהיינו ששמין אלו המעות כמה שוין כאן יותר ממה שהיו שוין במקום שהיו תחלה:	R	Taking principal differs from enjoying proceeds.	נטילה מן הקרן שונה מאכילת פירות.	3
+	eh	90	1	6	M	שהרי ברשותו השביח ואינו יורש מלות אשתו כגון שמתו מורישיה והיתה להם מלוה ביד אחרים כשנשאה ומתה קודם שגבתה אותם:	R	Appreciation is traced to the period of possession.	השבח מיוחס לזמן שהנכס היה ברשותו.	3
+	eh	90	3	5	M	שהרי היא בת דעת ולדעתה נשאת לו וזיכתה לו ממונה:	R	Her informed consent explains the inheritance in this marriage.	הסכמתה מדעת מסבירה את הירושה בנישואין אלו.	3
+	eh	90	7	3	M	שהרי נתנה אותם קודם שתנשא וכשתמות בחיי בעלה יקנה מקבל המתנה מתנתו קנין גמור ולא עוד אלא אפי' נתנה מקצת נכסיה או כולם קודם וכתבה למקבל מתנה קנה מהיום ולכשארצה	E	The seif also addresses a gift tied to later consent.	הסעיף דן גם במתנה התלויה ברצון עתידי.	3
+	eh	90	18	3	M	מפני שיש לה לומר נחת רוח עשיתי לבעלי:	R	Consent to the gift might reflect accommodation of her husband.	הסכמה למתנה עשויה לנבוע מרצון לרצות את הבעל.	3
+	eh	91	1	2	M	מפני שידו כידה:	R	Shared legal standing explains why forgiveness fails.	מעמד ידו כידה מסביר את חוסר תוקף המחילה.	3
+	eh	91	5	4	G	"דכל אלו קלא אית להו ואין דרך לעשות בהן שטר לכן הוי כמלוה בשטר (מהר""ם פדוואה סי' נ""ה)"	E	Publicity already links the tax debt with customary obligations.	הפרסום כבר מקשר את חוב המס לחיובים הנהוגים.	3
+eh160.8	eh	93	2	2	M	שאין מוציאין מיד היורש מספק	P	A doubtful claim cannot displace heirs in possession.	תביעה מסופקת אינה מוציאה מיד היורשים.	3
+	eh	93	21	2	M	שמא יאבדו ולא יהיו לי מזונות ואפי' התנה עליו בפירוש שתזון מהמטלטלין אינה מעכבת	R	The feared loss concerns security for future support.	חשש האובדן נוגע לביטחון המזונות העתידיים.	3
+	eh	96	19	6	M	מפני שהבעל יפר לה:	R	The husband’s power to annul affects reliance on a vow.	כוח ההפרה של הבעל משפיע על ההסתמכות על נדר.	3
+eh96.19	eh	96	21	2	M	מפני שבאותו ענין שרגילים להשביעה שגוזרים בחרם ובשבועת התורה שתודה מה שקבלה בכתובתה אין העונש מרובה כל כך כמו שבועה שבשעה שנשבעת יוצאה שבועה מפיה לשקר:	P	A changed oath procedure explains the reconsidered court practice.	שינוי באופן ההשבעה מסביר את בחינת מנהג בית הדין מחדש.	3
+	eh	100	16	2	M	שהרי זכתה בה במיתתו	R	Her entitlement vested at her husband’s death.	הזכייה התגבשה במות הבעל.	3
+	eh	101	2	2	M	שמפני הבושה שתקה ולא מפני שמחלה:	A	If the heirs personally bring the widow money for food instead of prepared meals, does embarrassment still explain her silence about the ketubah?	אם היורשים מביאים לאלמנה בעצמם כסף למזונות במקום אוכל מוכן, האם עדיין הבושה מסבירה את שתיקתה לגבי הכתובה?	3
+	eh	104	3	10	M	לפי שהדבר נחוץ	E	The urgent sale exception already includes repaying the loan.	חריג המכירה הדחופה כולל במפורש את פירעון ההלוואה.	3
+	eh	104	4	4	M	העבדים שמא ישמעו ויברחו והשטרות והמטלטלים שמא יגנבו	E	Risks of flight and theft are already distinguished by asset.	חשש בריחה וחשש גנבה מובחנים לפי סוג הנכס.	3
+	eh	106	2	7	G	"משום שהנכסים היו בידה וברשותה הדין עמה וגובאת כתובתה (ריב""ש סי' רמ""ד):"	R	Physical control explains participation in the formal transaction.	החזקת הנכסים מסבירה את ההשתתפות בקניין.	3
+	eh	107	6	3	M	שהרי שייר והשנייה לא קנתה:	R	The two gifts differ in what was left over.	ההבדל בין המתנות נובע ממה שנותר אחריהן.	3
+	eh	107	7	4	G	"שהרי הכל שלו (ב""י בשם תשובת רב האי):"	R	Giving only part helps distinguish a gift from an appointment.	מתנה חלקית מסייעת להבחין בין מתנה למינוי אפוטרופוס.	3
+eh108.3	eh	108	1	8	M	שאין אדם מקנה דבר שלא בא ברשותו:	P	A later acquisition raises the issue of present ownership.	רכישה עתידית מעוררת שאלת בעלות בהווה.	3
+eh108.1	eh	108	3	4	G	משום דכותב להם דרך הודאה שחייב להם סך מה ולא יפטר אלא כשנותן להם כמו הזכרים	P	A debt acknowledgment changes the treatment of later assets.	הודאת חוב משנה את דין הנכסים העתידיים.	3
+	eh	109	4	5	M	דבכל דבר שאדם לובש ומתעטף נקרא מלבוש:	E	The general definition of clothing expressly includes wraps.	הגדרת מלבוש כוללת במפורש בגדים שמתעטפים בהם.	3
+	eh	111	8	6	M	שהרי באים בתורת חוב	R	The distinction turns on debt collection versus inheritance.	ההבחנה תלויה בגביית חוב לעומת ירושה.	3
+	eh	111	11	5	M	לפי שאין לאלמנה כתובה עד שתשבע:	R	The widow’s outstanding oath explains the sons’ position.	השבועה שטרם נשבעה האלמנה מסבירה את מעמד הבנים.	3
+	eh	112	12	2	M	דכיון שאינן ניזונות אלא בתקנת הגאונים די שתהיינה כבנים ולא שיפה כחן יותר מהבנים	R	The scope follows the Geonic enactment for movable property.	ההיקף נגזר מתקנת הגאונים לגבי מיטלטלין.	3
+	eh	113	3	4	M	שהרי היא נפרעת מנכסי יתומים ובזמן הזה שכל בני אדם רגילין להשיא בנותיהם מהמטלטלים חשוב כמו אומדניה:	R	Collection from orphans explains the security requirements.	הגבייה מן היתומים מסבירה את דרישות ההגנה.	3
+	eh	113	6	2	M	שהרי כולן בחזקת האלמנה שתהא ניזונית מהן	R	The widow’s support claim explains the effect on the dowry.	זכות האלמנה למזונות מסבירה את ההשפעה על הפרנסה.	3
+eh101.2	eh	113	7	13	M	"מפני שהם זנין אותה אע""פ שאינם חייבים והיא עדיין לא נשאת מפני זה לא תבעה פרנסתה"	P	Continuing support may explain why a claim went unvoiced.	המשך המזונות עשוי להסביר מדוע לא הושמעה תביעה.	3
+	eh	115	7	8	G	"משום דבלא""ה נחשדה לו קצת לא נאסרה עליו משום זה (מהרי""ק שורש פ""ב):"	R	Prior suspicion explains selective trust in a witness.	חשד קודם מסביר אמון נקודתי בעד.	3
+	eh	117	1	4	M	שהרי אינה ראוי' לתשמיש ויוציא ולא יחזיר לעולם	R	The ketubah ruling depends on the specified impediment.	דין הכתובה תלוי במניעה המסוימת.	3
+	eh	117	5	2	M	"מפני שהוא בודקה ע""י קרובותיו וחזקתו ששמע ונתרצה"	R	A presumption of inquiry through relatives explains consent.	חזקת בדיקה באמצעות קרובות מסבירה את ההסכמה.	3
+	eh	118	9	7	G	"דכל לגבי בעלה ודאי מחלה (טור) ואטרוחי בי דינא בכדי לא מטרחינן (ב""י בשם גמרא החובל):"	R	Anticipated forgiveness explains avoiding an ineffective court sale.	המחילה הצפויה מסבירה את מניעת טרחת בית הדין.	3
+	eh	118	19	10	G	"דכל הנושא על דעת המנהג הוא נושא (ד""ע וכ""כ הרשב""א סי' אלף ש""ז ובתשובת מיי' סוף אישות ל""ה) ואפי' הלך למקום שאין נוהגים"	E	Marriage is expressly presumed to incorporate local custom.	הנישואין נידונים במפורש על דעת מנהג המקום.	3
+	eh	119	7	2	M	שמא יבואו לידי זנות	A	Would former spouses sharing one building but using separate entrances face the same concern as those sharing a courtyard?	אם בני זוג שהתגרשו גרים בבניין אחד בכניסות נפרדות, האם חל אותו חשש שבחצר משותפת?	3
+	eh	120	3	7	G	"שמא יכתוב גט ויוליכנו לאשת חבירו ויגרשנה עליו ובשעת הסכנה כותבין ונותנין אע""פ שאין מכירים:"	A	If both couples’ names look identical in writing but the husbands pronounce theirs differently, does the risk of substituting one get for another remain?	כששמות שני הזוגות זהים בכתב אך הבעלים הוגים את שמותיהם אחרת, האם עדיין חוששים להחלפת הגט?	3
+	eh	123	5	2	M	"שהרי העדים פסולים מן התורה כתבו בי""ט בזדון ונמסר לה בפני עדים כשרים ה""ז גט פסול:"	R	Witness disqualification depends on how the document was written.	פסלות העדים נבחנת לפי אופן כתיבת הגט.	3
+eh124.3	eh	124	2	5	M	משום דבעינן שלא תהא קציצה בין כתיבה לנתינה:	P	Cutting the document is measured against the writing and delivery sequence.	הקציצה נבחנת לפי סדר הכתיבה והנתינה.	3
+eh124.2	eh	124	3	7	G	דהשרטוט צורך כתיבה הוא (סדר גיטין)	P	Ruling the lines is treated as preparing the writing.	השרטוט נחשב צורך הכתיבה.	3
+eh124.6	eh	124	4	9	M	שחרס דבר המזדייף הוא:	P	The earthenware example turns on susceptibility to alteration.	דוגמת החרס תלויה באפשרות הזיוף.	3
+eh124.4	eh	124	6	2	M	שהרי אינו יכול להזדייף	P	Resistance to alteration explains the role of delivery witnesses.	מניעת זיוף מסבירה את תפקיד עדי המסירה.	3
+	eh	125	3	2	M	מפני שאין מי עפצים ניכר בו	R	The writing liquid is indistinct on treated parchment.	מי העפצים אינם ניכרים בקלף מעופץ.	3
+	eh	125	10	2	M	מפני שהוא צובע והוי ככתב על כתב:	R	The colored guideline raises concern about overwriting.	צבע השרטוט מעורר חשש כתב על כתב.	3
+	eh	126	18	2	M	משום דאיכא למיחש שיחתמו בחצי שיטה הנשארת ואין ראוי לעשות כן	R	The layout anticipates improper placement of signatures.	סידור השורות מונע חתימה במקום שאינו ראוי.	3
+	eh	127	4	2	M	משום דאית ליה קלא.	R	Publicity explains acceptance despite delayed delivery.	פרסום הדבר מסביר את הכשרות למרות העיכוב במסירה.	3
+	eh	128	2	2	M	מפני שאנו גולים ומטולטלים ומקום דירתינו מרופה בידינו	R	Unstable residence explains omitting the address.	חוסר הקביעות מסביר השמטת מקום המגורים.	3
+	eh	129	16	14	G	דאין לכתוב לכינוי כלל כמו שנוהגין בכינוי משפחה:	R	Family nicknames supply the comparison for omitting a byname.	כינוי המשפחה משמש דוגמה להשמטת כינוי.	3
+	eh	130	8	5	G	"דהא לא גרע מאלו לא היו עליו עדים כלל (ב""י בשם הרמב""ם)"	R	The comparison is to a document without signatures.	ההשוואה היא לגט ללא חתימות.	3
+	eh	130	17	2	M	שהרי הוא מזוייף מתוכו:	R	The defect originates in the document itself.	הפגם מצוי בגוף הגט.	3
+	eh	130	18	2	M	מפני שיש פוסלין:	R	A recorded dissent explains caution about the scribe signing.	דעה פוסלת מסבירה את הזהירות בחתימת הסופר.	3
+	eh	131	3	2	M	"שאע""פ שנכתב לשם האיש המגרש לא נכתב לשם זו שנתגרשה בו."	R	The writing must identify the intended wife individually.	כתיבה לשמה צריכה להתייחס לאשה המסוימת.	3
+eh120.3	eh	132	4	14	G	"דאין חוששין לשני עיירות ששמם שוה (תשו' הרא""ש כלל מ""ה):"	P	Place names raise a distinct form of mistaken identity.	שמות המקומות מעוררים שאלה נוספת של טעות בזיהוי.	3
+	eh	135	2	3	M	הואיל וקראוהו תחילה אין חוששין לו שהחליפו	R	The initial reading addresses the risk of substitution.	הקריאה הראשונה נוגעת לחשש ההחלפה.	3
+	eh	135	5	2	M	שזה שנמצא הוא שזרק	R	The item found is presumed to be the item thrown.	מניחים שהשטר שנמצא הוא שנזרק.	3
+	eh	139	2	2	M	דבעינן שתהא סמוכה לחצר בשעת נתינת הגט לתוכו	R	The proximity requirement attaches to the moment of delivery.	דרישת הסמיכות מתייחסת לשעת הנתינה.	3
+	eh	139	4	2	M	שהרי היה ראוי לנוח אלמלא האש שבא אחר שזרקו	R	The sequence of fire and throwing determines potential landing.	סדר הדליקה והזריקה קובע אם הגט היה ראוי לנוח.	3
+	eh	139	10	3	M	שהרי חלקה רשות לעצמה ואין הבעל מקפיד על מקום כרעי המטה	A	If her bed stands ten handbreadths high but rests on a broad solid base instead of narrow legs, can one still presume he grants its floor space?	אם מיטתה גבוהה עשרה טפחים אך עומדת על בסיס מלא ורחב במקום על כרעיים צרות, האם עדיין מניחים שאינו מקפיד על מקומה?	3
+	eh	139	15	6	G	דהא לא נתגלגל רק לרשותה	R	The rolling document remained within her domain.	הגט שהתגלגל נשאר ברשותה.	3
+	eh	141	24	7	G	"שהרי הם מעידים על עיקר השליחות ושבפניהם עשה הבעל לשליח ולא דמי לשאר פסולי הרשאה כנ""ל"	R	The witnesses establish the very appointment of the agent.	העדים מוכיחים את עצם מינוי השליח.	3
+	eh	141	35	2	M	מפני שהכותי אינו עושה אלא מעשה קוף בעלמא.	R	The courier’s mechanical role is distinguished from legal agency.	העברה טכנית מובחנת משליחות הלכתית.	3
+	eh	141	43	2	M	"משום דה""ל מילי ומילי לא ממסרן לשליח"	R	The inability to delegate follows from the verbal mandate.	המניעה להעביר את השליחות נובעת מאופייה המילולי.	3
+	eh	141	53	5	M	שהרי אינה מגורשת אבד הגט הרי זו ספק מגורשת:	R	The absence of a verified divorce leaves the original status.	בהעדר גירושין מוכחים נותר המעמד המקורי.	3
+	eh	141	55	9	M	משום דמצי מיפק מינה חורבה שאם יטעון שלא נתנו לו לגירושין שהוא נאמן:	R	The husband’s potential challenge explains the local precaution.	אפשרות הערעור של הבעל מסבירה את הזהירות בעיר אחת.	3
+	eh	141	56	3	M	שהרי הוחזקה אשת איש ואין כאן אלא עד אחד ובעל ואפי' אמרה האשה בפני נתנו לו לגירושין ונתנו השליח לי הואיל והבעל והשליח מסייעים אותה אפשר שתעיז פניה ושמא לא נתגרשה:	R	The witness count is weighed against established marital status.	מספר העדים נבחן מול חזקת אשת איש.	3
+	eh	141	57	3	M	"שהרי עדים מעידים שהגט שנתנו לה יצא מתחת יד שלוחה שידו כידה ואע""פ שהיא אינה יודעת הרי העדים ידעו"	R	The receiving agent’s possession is attributed to the wife.	החזקת שליח הקבלה נחשבת להחזקת האשה.	3
+	eh	141	59	4	G	"דחיישינן שמא יבטלנו (מהרי""ו סי' קכ""ו) ואף אם מקבל עליו בחרם ובשבועה שלא לבטלו לא מהני דחיישי'"	E	The fear of revocation explicitly persists despite an oath.	חשש הביטול נשאר במפורש גם לאחר שבועה.	3
+	eh	141	62	6	G	"דהא לא באתה האשה אל הבעל כי יצא מן העיר קודם בואה ואפילו היה הבעל בעיר אם לא יוכל להתפייס עמה יוכל השליח ליתן הגט דמה שאמר תחלה אם תבא אלי אקיימנה אינו אלא דברים בעלמא ולא הוי אלא גילוי דעת שאינו כלום (טור בשם תשו' הרא""ש) :"	E	The seif already addresses presence without possible reconciliation.	הסעיף כבר דן בנוכחות כשאין אפשרות לפיוס.	3
+	eh	142	1	8	M	"מפני שאין עדים מצויים לקיימו ממקום למקום בח""ל ונ""ל דהאידנא אפי' בא""י צ""ל בפ""נ ובפ""נ:"	E	The passage expressly reconsiders application in the Land of Israel.	הסעיף בוחן במפורש את התחולה בארץ ישראל.	3
+eh142.12	eh	142	11	4	M	מפני שאינו יכול לומר בפני נכתב ובפני נחתם	P	Inability to make the declaration is addressed with witnesses nearby.	חוסר היכולת להצהיר נבחן גם במקרה שיש עדים.	3
+eh142.11	eh	142	12	2	M	"שהרי כיון שיש עדים אינו צ""ל בפני נכתב וב""נ ויהיב לה באפי הנהו סהדי גופייהו אם נתקיים בחותמיו כשר בכל גוונא:"	P	Witnesses explain when the agent’s declaration becomes unnecessary.	נוכחות עדים מסבירה מתי אין צורך בהצהרת השליח.	3
+	eh	142	18	3	M	שהרי שלוחיו הם עדיו	R	Two agents also supply the testimony themselves.	שני השליחים עצמם משמשים גם עדים.	3
+	eh	142	19	3	M	שהרי נתקיים בחותמיו:	R	Authentication rests on verification of the signatures.	הקיום מבוסס על אימות החתימות.	3
+	eh	143	2	15	M	משום דזמנו של גט מוכיח עליו הילכך אזלינן בה לחומרא	R	The date is evidence for when the divorce was intended.	הזמן הכתוב משמש ראיה למועד הגירושין המכוון.	3
+eh143.8	eh	143	5	2	M	שהרי לא נעשה התנאי	P	Forgiving the payment leaves the stipulated act undone.	מחילת התשלום משאירה את המעשה המותנה ללא קיום.	3
+	eh	143	8	5	M	שהרי לא נתקיים התנאי וכן כל כיוצא בזה	E	The seif expressly extends the refusal example to similar cases.	הסעיף מרחיב במפורש את דוגמת הסירוב למקרים דומים.	3
+	eh	143	15	6	M	שהרי נתקיים התנאי נשאת לאחר קודם שתנשא לאותו פלוני תצא ממנו ולא יחזיר עולמית וצריכה ממנו גט והולד ממנו ממזר:	R	The required marriage has already satisfied the condition.	הנישואין הנדרשים כבר קיימו את התנאי.	3
+	eh	143	18	2	M	דהא אינה מגורשת עד שתבעל לו נמצאת תחילת ביאה באיסור:	R	The prohibition turns on the order of legal effect and conduct.	האיסור נובע מסדר החלות והמעשה.	3
+	eh	143	19	2	M	דחיישינן שמא תבעל לו באונס:	R	Risk of coercion helps explain the waiting requirement.	חשש אונס מסביר את דרישת ההמתנה.	3
+	eh	145	9	2	M	שמא יבא אדם שאינו הגון וישתדל עם הרופא שיאמר שלא מת מאותו חולי אלא מחולי אחר שנעתק אליו ויוציא לעז על הגט:	N	If two physicians independently identify the cause of death, is there still reason to prefer a date over an illness in the condition of the get?	אם שני רופאים קובעים בנפרד את סיבת המוות, האם עדיין יש טעם להעדיף מועד על פני מחלה בתנאי הגט?	3
+	eh	146	2	3	M	שהרי לא גירש על תנאי אלא עדיין לא גירש זה אלא תלה הגירושין בעשייה כך וכך	R	Deferral of effect differs from imposing a condition.	דחיית החלות שונה מהטלת תנאי.	3
+	eh	146	3	4	M	מפני שלא כפל תנאו:	R	The outcome turns on failure to double the condition.	הדין תלוי בכך שהתנאי לא נכפל.	3
+	eh	147	2	3	M	שהרי נשאר לו זכות בגופו של גט	R	Retained rights in the document explain the doubt.	שיור זכות בגט מסביר את הספק.	3
+	eh	148	1	4	M	גזירה שמא יאמרו גיטה קודם לבנה	R	The old document may mislead observers about the child’s birth.	הגט הישן עלול להטעות לגבי זמן לידת הילד.	3
+eh149.5	eh	149	1	4	M	שחזקה הוא שאין אדם עושה בעילתו בעילת זנות והרי בידו לעשותה בעילת מצוה	P	Former spouses’ conduct raises a recurring presumption about intent.	בני זוג לשעבר מעוררים את חזקת הכוונה החוזרת.	3
+	eh	149	2	4	M	שהרי אין לבו גס בה	E	Observed familiarity is already contrasted with mere prior betrothal.	קירבה ניכרת כבר מובחנת מאירוסין קודמים בלבד.	3
+	eh	149	5	2	M	דאין אדם עושה בעילתו בעילת זנות אלא באשתו שגירשה או במקדש על תנאי ובעל סתם	E	The presumption is expressly limited to specified relationships.	החזקה מוגבלת במפורש לקשרים המנויים.	3
+eh148.1	eh	150	1	15	M	מפני שמוציא לעז על הבנים	P	The concern about casting doubt on children also informs old documents.	חשש לעז על הילדים נוגע גם לגט ישן.	3
+eh17.2	eh	152	3	2	M	מפני שהעדים סומכים אותה ואפשר שתעיז פניה	P	Witness support may change a woman’s willingness to contradict her husband.	תמיכת העדים עשויה לשנות את נכונותה לסתור את בעלה.	3
+	eh	152	10	2	M	שהרי הודה שכתבו לה והרי הוא יוצא מתחת ידה	R	Possession and acknowledged writing undermine the loss claim.	החזקה בגט והודאה בכתיבתו מערערות את טענת האובדן.	3
+	eh	154	1	7	M	מפני שהיא ממיקתו	R	The compelled separation depends on the described harm.	ההפרדה הכפויה תלויה בנזק המתואר.	3
+	eh	154	7	11	G	"משום שרחמה צר והיא בתולה שלא יוכל לבא עליה מכח רכות שניו וחולשתו תולין בזה ואין כופין להוציא (תשובת הריצב""א סוף אישות)"	R	Alternative explanations for the impediment affect coercion.	הסברים חלופיים למניעה משפיעים על הכפייה.	3
+	eh	154	21	10	G	"דאין כופין לגרש מ""מ כופין אותו ליתן כתובה מיד וכן הנדוניא דאנעלת ליה (מרדכי ריש המדיר):"	R	Compelling payment is distinguished from compelling divorce.	כפיית תשלום מובחנת מכפיית גירושין.	3
+	eh	155	1	2	M	שהרי אין לו עוד רשות בה והשיאוה לדעתה כיון שאין קידושין אלא מדרבנן אם אינה חפצה בבעלה אינה צריכה ממנו גט אלא יוצאת ממנו במיאון	R	The earlier divorce ended paternal authority.	הגירושין הקודמים הפקיעו את רשות האב.	3
+	eh	155	7	3	M	"לפי שאינו אלא כמעשה ב""ד:"	R	Court documentation explains why the ordinary divorce form is omitted.	אופי התיעוד כמעשה בית דין מסביר את השמטת טופס הגט.	3
+	eh	155	10	8	M	"מפני שיצאה ממנו בגט אע""פ שיצאה מן האחרון במיאון"	R	The first separation by get remains significant after refusal.	הפירוד הראשון בגט נשאר משמעותי לאחר המיאון.	3
+	eh	155	11	2	M	מפני שנראית ככלתו בעת שמת בנו ונפלה ליבום	R	The concern arises from her appearance as a daughter-in-law.	החשש נובע ממראיתה ככלה בעת הנפילה לייבום.	3
+eh46.5	eh	155	21	5	M	שמא יאמרו החזיר גרושתו אחר שנתארסה	P	Concern about apparent remarriage also arises after another betrothal.	חשש מראית החזרת גרושה חוזר באירוסין נוספים.	3
+	eh	156	4	5	G	"דאמרינן בגמרא יולדת לט' אינה יולדת למקוטעין כבר תמהו על זה רבים שהחוש מכחיש זה אלא שאנו צריכין לומר שעכשיו נשתנה הענין וכן הוא בכמה דברים (ב""י בשם הרשב""ץ)"	R	The gestation discussion records difficulty reconciling observation and text.	הדיון במשך ההיריון מציג קושי בין החוש ללשון הגמרא.	3
+	eh	157	9	2	M	שמא ילדה חמותה זכר והיא זקוקה לו	E	Known pregnancy changes the concern about a later-born brother.	היריון ידוע משנה במפורש את החשש ללידת אח.	3
+	eh	158	5	2	M	שהרי העיד העד שמת יבמה והיא נאמנת לומר שמת בעלה היו לזו בנים ולזו אין בנים ולשתים אין עדים זו שאין לה בנים אסורה וזו שיש לה בנים מותרת:	R	Separate evidence establishes the deaths of husband and levir.	מקורות ראיה שונים מבססים את מות הבעל והיבם.	3
+	eh	159	5	4	M	מפני שהיא כאחות ארוסתו עד שייבם אחיו או יחלוץ לזקוקה ותפקע הזיקה	E	The comparison to a fiancée’s sister includes its endpoint.	הדימוי לאחות ארוסה כולל את מועד פקיעת הזיקה.	3
+	eh	160	5	2	M	שאין ליבם בהם כלום עד שיכנוס ואפילו עשה בה מאמר	E	A preliminary declaration is expressly included in the property rule.	גם עשיית מאמר נכללת במפורש בדין הנכסים.	3
+	eh	160	7	16	G	"אבל סוגית הגמרא והירושלמי פרק האשה שנפלו משמע שהיבם יורש השומרת יבם וא""כ אין לאב חלק בירושתה וכסבר' הראשונה"	R	The cited sugyot inform a disputed inheritance claim.	הסוגיות המצוטטות נוגעות למחלוקת בירושה.	3
+eh93.2	eh	160	8	4	G	"דהם ספק ויורשיה ודאי (ב""י בשם הרשב""ץ) ואין ספק מוציא מידי ודאי (כדלקמן סי' קס""ג):"	P	Certain heirs prevail against a doubtful inheritance claim.	יורשים ודאיים עדיפים מול תביעת ירושה מסופקת.	3
+eh164.3	eh	164	2	3	M	שחליצת מעוברת לא שמה חליצה	P	Pregnancy limits the effect of the initial halitzah.	ההיריון מגביל את תוקף החליצה הראשונה.	3
+eh164.2	eh	164	3	3	M	או שמא תפיל ולא היתה הביאה או החליצה כלום והולד אינו פוטר עד שיצא לאויר העולם:	P	A possible miscarriage also affects the other wife’s waiting period.	אפשרות הפלה משפיעה גם על המתנת הצרה.	3
+	eh	164	6	7	M	מפני שהיא ערוה עליו:	R	The prohibited relationship explains the separate question of a get.	איסור הערווה מסביר את שאלת הצורך בגט בנפרד.	3
+	eh	165	4	5	G	"שהרי דינה כחלוצה (תשובת ר""ד כהן)"	R	The comparison with halitzah concerns timing of ketubah payment.	ההשוואה לחלוצה נוגעת למועד תשלום הכתובה.	3
+	eh	166	2	3	G	"דהוי כמלוה ופרוטה (ריב""ש סי' קס""ב) וצריכה ג""כ חופה אחר קדושין כמו שאר אשה ויכול לעשות מאמר על ידי שליח כמו בשאר קידושין (שם סי' א')"	R	The loan and perutah analogy is already made explicitly.	הדימוי למלווה ופרוטה מפורש בסעיף.	3
+	eh	167	6	4	G	"דכל כנוסה בחזקת בעולה) (המ""מ פ""ב)"	R	The presumption about consummation bears on their joint account.	חזקת הבעילה נוגעת לגרסת שני הצדדים.	3
+	eh	168	9	2	M	מפני שהיא אסורה עליו והיא מותרת ליבם אם רצה כונס ואין לה כתובה כדרך שלא היה לה על בעלה	R	The differing marital prohibitions explain the ketubah history.	הבדל האיסור בין הבעל ליבם מסביר את רקע הכתובה.	3
+	eh	169	12	5	G	"דכל דבר שאין לו תקנה חשוב דיעבד (פסקי מהרא""י סי' ק""צ)"	A	If the levir cannot stand unaided but could stand with a staff, does the allowance to sit still apply?	אם היבם אינו יכול לעמוד לבדו אך יכול להישען על מקל, האם עדיין חל ההיתר לשבת?	3
+	eh	169	43	3	M	שהרי הם ראוים לקרות	R	The distinction turns on capacity to recite the formula.	ההבחנה תלויה ביכולת לקרוא את הנוסח.	3
+	eh	169	50	5	M	"מפני שאינו הגון לה והוא חייב לחלוץ אלא שאינו רוצה והטעוהו שיחלוץ לה ע""מ שתתן לו ק""ק זוז אינה חייבת ליתן לו כלום"	R	The payment promise arises amid a disputed refusal to release her.	הבטחת התשלום קשורה בסירוב לחלוץ כשיש לה טענה.	3
+	eh	172	6	3	G	דחיישינן שמא היה לו שערות ונשרו או שהיו לו גומות ואין אנו בקיאין	R	Missing physical evidence limits certainty about status.	העדר סימנים מגביל את הוודאות בקביעת המעמד.	3
+	eh	172	9	2	M	מפני שהוא ספק	R	Uncertainty accounts for requiring halitzah alone.	הספק מסביר את הדרישה לחליצה בלבד.	3
+	eh	173	3	3	M	מפני שהיא ספק ערוה וארוסתו מפני שהיא ספק קרובת חלוצתו.	R	The two prohibitions stem from distinct uncertainties.	שני האיסורים נובעים מספקות שונים.	3
+	eh	173	12	5	M	"משום דכיון דקי""ל יש זיקה אפי' לא עשה מאמר הוה ליה כצרת אשת אחיו שלא היה בעולמו:"	E	The text expressly accounts for a bond without a declaration.	הסעיף מביא בחשבון במפורש זיקה ללא מאמר.	3
+	eh	175	1	6	M	שהרי האחרונה שאסרה אותה חלצה או נתייבמה למותר לה	R	Either specified release of the later bond removes the impediment.	שתי הדרכים המנויות להפקעת הזיקה המאוחרת מסירות את המניעה.	3
+eh175.4	eh	175	2	4	M	שהרי לא נפלה זיקתו על שתיהן שאין זיקה על הערוה:	P	The prohibited relationship prevents a second bond from arising.	הערווה מונעת היווצרות זיקה נוספת.	3
+eh175.2	eh	175	4	2	M	שהרי אין הערוה זקוקה לו ונמצא שאין זקוקה לו אלא אחת והשני אסור בשתיהם:	P	The same absence of a bond is applied separately to each brother.	העדר הזיקה נבחן בנפרד לגבי כל אח.	3
+	eh	175	8	3	M	מפני שהיתה צרת ערוה בזיקה אפילו אם גירש הערוה קודם שמת	E	Later divorce is expressly considered after the competing bond arose.	גירושין מאוחרים נבחנים במפורש אחרי שנוצרה זיקת הצרה.	3
+	eh	175	9	2	M	שהרי נשואי שתיהן שוות:	R	Equal marital standing underlies the sister prohibition.	מעמד הנישואין השווה עומד ביסוד איסור אחות אשה.	3
+	eh	178	9	5	G	"דחיישינן שמא עיניו נתן באחרת ואומר שמאמינה אע""פ שאינו מאמין ומנדין אותו על שאומר שמאמינה וגרם לבטל חרם ר""ג"	R	A possible ulterior motive qualifies the husband’s claim of belief.	חשש למניע נסתר מסייג את טענת האמון של הבעל.	3
+	eh	178	19	3	G	"דבלאו הכי היתה אסורה לו כשזינתה עמו (פסקי מהרא""י סי' כ""ט):"	R	The text distinguishes an obstacle that already existed.	הסעיף מבחין באיסור שכבר היה קודם לכן.	3
+	get	1	4	4	G	גם טעמו אינו כלום כי הוא מדמה דבר זה למה שאמרו הנוטל שכר לדון דיניו בטילין ואינו ראיה כי סדור הגט אינו דין אלא למוד בעלמא	R	The fee dispute turns on an analogy to compensation for judging.	המחלוקת על השכר תלויה בהשוואה לשכר דיינים.	3
+	get	1	27	2	M	לפי שאין שליחות לקטן ואין קטן עושה שליח:	R	Both appointing an agent and acting as one require capacity.	נדרשת כשירות הן למינוי שליח והן לשליחות.	3
+	get	1	46	2	M	שמא תדמה אות לאות נמצא הענין משתנה:	R	Confusing two letters could alter the meaning.	החלפת אות באות עלולה לשנות את המשמעות.	3
+get1.51	get	1	50	2	M	דהוה ליה חק תוכות	P	Removing ink to form a letter recurs in the closed mem example.	יצירת אות במחיקת דיו חוזרת בדוגמת המ״ם שנסתמה.	3
+get1.50	get	1	51	2	M	דהוה ליה חק תוכות	P	Reopening a mem by scraping parallels the ink drop.	פתיחת המ״ם בגרירה מקבילה לדין טיפת הדיו.	3
+	get	1	78	3	M	כי אחר הנתינה יושם חרם שלא להוציא לעז על הגט	R	The order of the steps is tied to the later ban on casting doubt.	סדר הפעולות קשור לחרם על הוצאת לעז לאחר הנתינה.	3
+	get	1	86	4	G	"שלא יטעו בו שניתן (מ""כ):"	R	The precaution prevents confusion about delivery of the get.	הזהירות מונעת טעות בשאלת מסירת הגט.	3
+	get	1	101	2	M	כי רבו בהם הדקדוקים ובנקל יכול אדם לטעות בהם והוא פיסול ממזרות וצור ישראל יצילנו משגיאות אמן:	R	The passage warns of error without specialized knowledge.	הסעיף מזהיר מטעות בהיעדר בקיאות בהלכות גיטין.	3
+	halitzah	1	29	5	G	"ואע""ג דמצות חליצה קודמת מ""מ שואלים אותו כדי שיאמר שרצונו לחלוץ ויראו שכבר היה מרוצה לחלוץ ויאמר שחפץ בחליצה"	R	The question elicits an express choice despite the stated preference.	השאלה מביאה להבעת רצון מפורשת למרות הקדימות הנזכרת.	3
+	halitzah	1	45	3	G	דזה אינו מקרי עמידה):	R	Removing the support is already the text’s test for standing.	נטילת המשענת היא כבר מבחן העמידה שבסעיף.	3
+	halitzah	1	57	2	M	והטעם מדאמרינן בפרק כיסוי דם בשכר שאמר אברהם ועד שרוך נעל זכו בניו למנעל של חליצה	R	The reference to Abraham explains the wording of the blessing.	ההפניה לאברהם מסבירה את נוסח הברכה.	3

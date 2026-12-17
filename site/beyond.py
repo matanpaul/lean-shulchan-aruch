@@ -2,6 +2,7 @@
 import ast
 import csv
 from pathlib import Path
+import re
 import subprocess
 
 import beyond_commentary
@@ -23,7 +24,7 @@ def export(books):
         if not before or after or a == b or key in probes:
             raise ValueError(f"Review the paired tests for {ref}")
         probes[key] = dict(values=[a, b], results=[before, after], source=inputs[ref])
-    if len(probes) != 10:
+    if len(probes) != 16:
         raise ValueError("Missing Beyond the Example tests")
 
     summaries = {}
@@ -51,11 +52,16 @@ def export(books):
             if note['cat'] in ('N', 'A'):
                 note['paraphrase'] = summaries.pop(f"{part}{s}.{k}:{i+1}")
                 questions.append(key)
+            if note['stage'] == 3:
+                page["beyondReview"] = key
             if x['category'] == 'P':
                 note['links'] = []
                 for ref in x['parallels'].split():
-                    other = ref[:2]
-                    siman, seif = map(int, ref[2:].split('.'))
+                    match = re.fullmatch(r"([a-z]+)([0-9]+)\.([0-9]+)", ref)
+                    if not match or match[1] not in books:
+                        raise ValueError(f"Invalid parallel {ref}")
+                    other = match[1]
+                    siman, seif = int(match[2]), int(match[3])
                     if min(siman, seif) < 1 or not books[other][siman-1][seif-1]['text']:
                         raise ValueError(ref)
                     note['links'].append(dict(part=other, s=siman, k=seif))
@@ -64,7 +70,17 @@ def export(books):
             if key in probes:
                 note['test'] = probes[key]
             notes[key] = note
-    if summaries or len(notes) != 1341 or sum(x['stage'] == 2 for x in notes.values()) != 1227:
+    # The first two reviews used a filtered sample. The third covers every
+    # address with at least one annotated reason, including both appendices.
+    expected = {f"{part}-{s}-{k}" for part in ("eh", "cm", "get", "halitzah")
+                for s, chapter in enumerate(books[part], 1)
+                for k, page in enumerate(chapter, 1)
+                if any(row["role"] == "reason" for row in page["rows"])}
+    reviewed = {key for key, note in notes.items() if note["stage"] == 3}
+    if expected != reviewed:
+        raise ValueError(f"Missing or unexpected reviews: {sorted(expected ^ reviewed)}")
+    if summaries or len(notes) != 2212 or [sum(x["stage"] == i for x in notes.values())
+                                          for i in (1, 2, 3)] != [114, 1227, 871]:
         raise ValueError("Incomplete or stale review")
     if not set(probes).issubset(questions):
         raise ValueError("Missing question for a Lean test")

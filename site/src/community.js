@@ -36,7 +36,7 @@ const community=(()=>{
  }
  function parse(row){
   if(!row||row.pull_request||!number(row.number))return null
-  const match=typeof row.title==='string'&&row.title.match(/^\[BTE-((?:OC|YD)-[1-9]\d*-[1-9]\d*)\](?=\s|$)/i)
+  const match=typeof row.title==='string'&&row.title.match(/^\[BTE-((?:OC|YD|EH|CM)-[1-9]\d*-[1-9]\d*)\](?=\s|$)/i)
   const id=row.number===1?'oc-55-16':match?.[1]?.toLowerCase()
   if(!ids.has(id))return null
   const states=new Set()

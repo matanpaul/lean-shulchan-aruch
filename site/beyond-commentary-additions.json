@@ -1,0 +1,1642 @@
+{
+  "eh-1-9": {
+    "cat": "G",
+    "en": "Beit Shmuel and Chelkat Mechokek assume one turn per week for a scholar. Two weekly turns would change the arithmetic. Benei Banim discusses a different occupational interval, without authorizing any extra marriage.",
+    "he": "בית שמואל וחלקת מחוקק מניחים עונה שבועית לתלמיד חכם. פעמיים בשבוע משנות את החשבון. בני בנים דן בתדירות אחרת לפי העיסוק בלי להתיר נישואין נוספים.",
+    "sources": [
+      {
+        "ref": "Beit Shmuel 1:19",
+        "he": "בית שמואל א׳:י״ט",
+        "quote": "היינו אם הוא ת\"ח דעונה שלו בכל שבת",
+        "url": "https://www.sefaria.org/Beit_Shmuel.1.19"
+      },
+      {
+        "ref": "Chelkat Mechokek 1:14",
+        "he": "חלקת מחוקק א׳:י״ד",
+        "quote": "ולפחות תהיה לה עונה אחת טרם יבא וסת השני",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.1.14"
+      },
+      {
+        "ref": "Responsa Benei Banim, Volume IV 15:12",
+        "he": "שו\"ת בני בנים, חלק רביעי ט״ו:י״ב",
+        "quote": "מלח שעונתו פעם בששה חדשים",
+        "url": "https://www.sefaria.org/Responsa_Benei_Banim%2C_Volume_IV.15.12"
+      }
+    ],
+    "evidenceSha256": "2eec58f67cad83abc51c5b5d5875fe0a01ff6adf42ba85377fe0acf25ae1e2da"
+  },
+  "eh-2-11": {
+    "cat": "D",
+    "en": "Ezer MiKodesh specifically considers impediments at a border, but also considers language and customs. He leaves the definition tentative. Tashbetz focuses on children failing to recognize each other, even after divorce.",
+    "he": "עזר מקודש מעלה עיכובים בגבול לצד שינויי לשון ומנהג ואינו מכריע בהגדרה. התשב״ץ מתמקד בחשש שהילדים לא יכירו זה את זה אפילו לאחר גירושין.",
+    "sources": [
+      {
+        "ref": "Ezer MiKodesh on Shulchan Arukh, Even HaEzer 2:1",
+        "he": "עזר מקודש על שלחן ערוך אבן העזר ב׳:א׳",
+        "quote": "ובפרט בגבולים ביניהם עם קפידות ועיכובים",
+        "url": "https://www.sefaria.org/Ezer_MiKodesh_on_Shulchan_Arukh%2C_Even_HaEzer.2.1"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part III 142:4",
+        "he": "ספר התשב\"ץ, חלק שלישי קמ״ב:ד׳",
+        "quote": "אם כן הכל תלוי בבנים ולא באשה",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_III.142.4"
+      },
+      {
+        "ref": "Beit Meir on Shulchan Arukh, Even HaEzer 2:9",
+        "he": "בית מאיר על שולחן ערוך אבן העזר ב׳:ט׳",
+        "quote": "על הרוב מוליך בניו הקטנים עמו",
+        "url": "https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh%2C_Even_HaEzer.2.9"
+      }
+    ],
+    "evidenceSha256": "193a9435b11fb358f52a4c6a4f876093a9e608a8325a2d1ad955ce60df405908"
+  },
+  "eh-12-2": {
+    "cat": "G",
+    "en": "Taz distinguishes the two people needed to dispel suspicion from the three required for halitzah. Noda BiYehudah asks whether a decision hinged on one individual. Applying that distinction to these two experts tests suspicion alone.",
+    "he": "הט״ז מבחין בין שניים להסרת חשד לשלושה הדרושים לחליצה. הנודע ביהודה בוחן אם ההכרעה הייתה תלויה באדם יחיד. החלת ההבחנה על שני המומחים בוחנת רק את החשד.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Even HaEzer 12:3",
+        "he": "טורי זהב על שולחן ערוך אבן העזר י״ב:ג׳",
+        "quote": "דתרי סגי לענין חשד",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Even_HaEzer.12.3"
+      },
+      {
+        "ref": "Noda BiYehudah I, Even HaEzer 30:3",
+        "he": "נודע ביהודה מהדורא קמא, אבן העזר ל׳:ג׳",
+        "quote": "אבל היכי שאין ההיתר על פיו דוקא",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Even_HaEzer.30.3"
+      },
+      {
+        "ref": "Beit Shmuel 12:6",
+        "he": "בית שמואל י״ב:ו׳",
+        "quote": "האידנ' ליכ' מומחה",
+        "url": "https://www.sefaria.org/Beit_Shmuel.12.6"
+      }
+    ],
+    "evidenceSha256": "9999430a68af7ac4b2daa5b87fdfcf26bd8f6812da5e0ffe7208506b287b56c1"
+  },
+  "eh-17-26": {
+    "cat": "D",
+    "en": "Beit Shmuel addresses recognition even after several days of freezing. Maharsham cites the cold as supporting evidence. In a water case, Pitchei Teshuva reports a concern that freezing might have begun too late.",
+    "he": "בית שמואל דן בהכרה גם לאחר כמה ימי קיפאון. המהרש״ם מצרף את הקור כסיוע. במעשה של הוצאה מהמים פתחי תשובה מביא חשש שהקיפאון התחיל מאוחר מדי.",
+    "sources": [
+      {
+        "ref": "Beit Shmuel 17:78",
+        "he": "בית שמואל י״ז:ע״ח",
+        "quote": "בימי הקור מעידין עליו אפילו אחר כמה ימים",
+        "url": "https://www.sefaria.org/Beit_Shmuel.17.78"
+      },
+      {
+        "ref": "Teshuvot Maharsham Volume III 174:2",
+        "he": "שו\"ת מהרש\"ם חלק ג קע״ד:ב׳",
+        "quote": "יש לצרף דברי הב\"ש ס\"ק ע\"ח דבימי הקור מעידין",
+        "url": "https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.174.2"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Even HaEzer 17:113",
+        "he": "פתחי תשובה על שולחן ערוך אבן העזר י״ז:קי״ג",
+        "quote": "אולי בעת שהוציאוהו לא היה נקרש",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Even_HaEzer.17.113"
+      }
+    ],
+    "evidenceSha256": "15509d46a8b3cd52f9581388a97bacff955c7dcfd3f7f9f374fe9580f6bbe92c"
+  },
+  "eh-22-8": {
+    "cat": "D",
+    "en": "Pitchei Teshuva reports Binat Adam’s objection precisely where her husband does not know her location. B’Mareh HaBazak treats familiarity as another reason the deterrent can fail. Even the ordinary case has competing readings.",
+    "he": "פתחי תשובה מביא את הסתייגות בינת אדם בדיוק כשאין הבעל יודע את מקומה. במראה הבזק עוסק בקירבה כגורם נוסף לביטול ההרתעה. גם במקרה הרגיל יש קריאות שונות.",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Even HaEzer 22:7",
+        "he": "פתחי תשובה על שולחן ערוך אבן העזר כ״ב:ז׳",
+        "quote": "כיון דאינו יודע היכן היא",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Even_HaEzer.22.7"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume V 111:11",
+        "he": "שו\"ת במראה הבזק חלק חמישי קי״א:י״א",
+        "quote": "שבגס בה, לא מהני בעלה בעיר",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_V.111.11"
+      },
+      {
+        "ref": "Beit Shmuel 22:12",
+        "he": "בית שמואל כ״ב:י״ב",
+        "quote": "כשטו' תוס' דליכ' איסור",
+        "url": "https://www.sefaria.org/Beit_Shmuel.22.12"
+      },
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Even HaEzer 22:8",
+        "he": "באר היטב אבן העזר כ״ב:ח׳",
+        "quote": "ולרש\"י אסור ואין לוקין",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Even_HaEzer.22.8"
+      }
+    ],
+    "evidenceSha256": "a19a73e386a19200469b246268355f0890107311aa6aad7af5dca5304e229c1f"
+  },
+  "eh-31-3": {
+    "cat": "G",
+    "en": "On Beit Shmuel’s reading of Rambam, reaching the other market intact removes the reason for the exception. Tosafot’s concern about observers can arise even without transport. Rav Pealim uses low local value as an example of doubt.",
+    "he": "לפי ביאור בית שמואל ברמב״ם, הגעה לשוק האחר בלי קלקול מסירה את טעם החריג. חשש התוספות מפני הרואים קיים גם ללא הובלה. רב פעלים מדגים ספק בשווי מקומי נמוך.",
+    "sources": [
+      {
+        "ref": "Beit Shmuel 31:6",
+        "he": "בית שמואל ל״א:ו׳",
+        "quote": "דוקא בדבר המתקיים להוליך אותו למקום אחר",
+        "url": "https://www.sefaria.org/Beit_Shmuel.31.6"
+      },
+      {
+        "ref": "Beit Shmuel 31:6",
+        "he": "בית שמואל ל״א:ו׳",
+        "quote": "יש חשש קידושין כי חיישינן שמא יש",
+        "url": "https://www.sefaria.org/Beit_Shmuel.31.6"
+      },
+      {
+        "ref": "Responsa Rav Pealim, Volume II, Even HaEzer 5:17",
+        "he": "שו\"ת רב פעלים, חלק ב, אבן העזר ה׳:י״ז",
+        "quote": "ששוה פחות משוה פרוטה, דהרי זו מקודשת מספק",
+        "url": "https://www.sefaria.org/Responsa_Rav_Pealim%2C_Volume_II%2C_Even_HaEzer.5.17"
+      }
+    ],
+    "evidenceSha256": "b180dda50fbf75df7e671cf6ed5b1abeccf7c235be16c217e0d81d37aec13200"
+  },
+  "eh-38-10": {
+    "cat": "G",
+    "en": "Rivash explains that a distant father might think protest futile. The groom’s presence weakens that explanation. Beit Shmuel questions transferring the precedent to an express condition of silence at all.",
+    "he": "הריב״ש מסביר שאב מרוחק עלול לחשוב שאין תועלת במחאה. נוכחות החתן מחלישה טעם זה. בית שמואל מערער על עצם העברת התקדים לתנאי מפורש של שתיקה.",
+    "sources": [
+      {
+        "ref": "Teshuvot HaRivash 193:3",
+        "he": "תשובות הריב\"ש קצ״ג:ג׳",
+        "quote": "כיון שאינו במקום החתן סבר מאי אהני לי דאצוח",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.193.3"
+      },
+      {
+        "ref": "Beit Shmuel 38:21",
+        "he": "בית שמואל ל״ח:כ״א",
+        "quote": "אבל אם מתנה על מנת שישתוק כל שנתקיים התנאי מקודשת",
+        "url": "https://www.sefaria.org/Beit_Shmuel.38.21"
+      },
+      {
+        "ref": "Beit Shmuel 38:21",
+        "he": "בית שמואל ל״ח:כ״א",
+        "quote": "דין זה הוציא הרב מתשו' ריב\"ש",
+        "url": "https://www.sefaria.org/Beit_Shmuel.38.21"
+      }
+    ],
+    "evidenceSha256": "c8da8f832e7089e2746241239f6f0aaa4c8c10e746dbf6c11be3c5510ca1fe96"
+  },
+  "eh-50-3": {
+    "cat": "D",
+    "en": "Ba’er Hetev reports that Radbaz excludes the excess above customary costs even with witnesses. Maharsham considers foreseeable losses in a different engagement dispute. Taz records a deeper challenge to liability for another’s expenses.",
+    "he": "באר היטב מביא בשם הרדב״ז פטור מן התוספת על ההוצאה המקובלת גם כשיש עדים. המהרש״ם דן בהפסד צפוי בשידוך אחר. הט״ז מביא קושי עקרוני בחיוב על הוצאות הזולת.",
+    "sources": [
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Even HaEzer 50:9",
+        "he": "באר היטב אבן העזר נ׳:ט׳",
+        "quote": "פטור מלשלם אותו היתרון אפי' יש עדים",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Even_HaEzer.50.9"
+      },
+      {
+        "ref": "Teshuvot Maharsham Volume III 127:2",
+        "he": "שו\"ת מהרש\"ם חלק ג קכ״ז:ב׳",
+        "quote": "בשידוכין עפ\"י רוב איכא היזק הוצאות ושדכנות",
+        "url": "https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.127.2"
+      },
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Even HaEzer 50:5",
+        "he": "טורי זהב על שולחן ערוך אבן העזר נ׳:ה׳",
+        "quote": "איבוד ממון שבעל הממון עושה אעפ\"י שזה גורם לו פטור",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Even_HaEzer.50.5"
+      },
+      {
+        "ref": "Beit Shmuel 50:7",
+        "he": "בית שמואל נ׳:ז׳",
+        "quote": "אבל כאן לא היה כוונתו להרויח אלא להתנהג כמנהג",
+        "url": "https://www.sefaria.org/Beit_Shmuel.50.7"
+      }
+    ],
+    "evidenceSha256": "72399981718c70ff06ee3b86ded9dcf010848183935bd93b5247117d73ec3a33"
+  },
+  "eh-62-2": {
+    "cat": "R",
+    "en": "Beit Meir considers separate feasts when one man marries two wives. Shoel uMeshiv discusses festivities during a festival. Neither settles whether a joint banquet for two couples creates rivalry over honors.",
+    "he": "בית מאיר דן בסעודות נפרדות כשאיש אחד נושא שתי נשים. שואל ומשיב עוסק בשמחה במועד. אין מהם תשובה לחשש קנאה בכיבודים בסעודה משותפת לשני זוגות.",
+    "sources": [
+      {
+        "ref": "Beit Meir on Shulchan Arukh, Even HaEzer 62:1",
+        "he": "בית מאיר על שולחן ערוך אבן העזר ס״ב:א׳",
+        "quote": "ועושה לכל אחת בפ\"ע סעודה הראוי'",
+        "url": "https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh%2C_Even_HaEzer.62.1"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura I 2:96:1",
+        "he": "שואל ומשיב מהדורא קמא ב׳:צ״ו:א׳",
+        "quote": "שלא יערב שמחה אחרת בשמחת החג",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.2.96.1"
+      }
+    ],
+    "evidenceSha256": "25d9643ce6ec9c8468db411d5a76b2dd982a71519ec7378b71cfae8337e535f8"
+  },
+  "eh-64-3": {
+    "cat": "R",
+    "en": "Beit Shmuel discusses the risk of last-minute slaughter. Pitchei Teshuva distinguishes Sunday practice, citing the Rema (numbered 125 in this edition). Maharsham cites a permissive approach in a discussion of redemption of the firstborn. None tests this exact preparation schedule.",
+    "he": "בית שמואל דן בחשש לשחיטה ברגע האחרון. פתחי תשובה מבחין במנהג יום ראשון ומפנה לרמ״א (קכה במהדורה זו). המהרש״ם מביא את גישת המתירים בדיון בפדיון הבן. לוח ההכנה המדויק לא נבחן כאן.",
+    "sources": [
+      {
+        "ref": "Beit Shmuel 64:4",
+        "he": "בית שמואל ס״ד:ד׳",
+        "quote": "שמא ישחוט בן עוף",
+        "url": "https://www.sefaria.org/Beit_Shmuel.64.4"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Even HaEzer 64:4",
+        "he": "פתחי תשובה על שולחן ערוך אבן העזר ס״ד:ד׳",
+        "quote": "אבל בא' בשבת אין מנהג",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Even_HaEzer.64.4"
+      },
+      {
+        "ref": "Responsa of Rema 125",
+        "he": "שאלות ותשובות רמ\"א קכ״ה",
+        "quote": "ולעשות הנישואין ביום ראשון כדרך האזרחים",
+        "url": "https://www.sefaria.org/Responsa_of_Rema.125"
+      },
+      {
+        "ref": "Teshuvot Maharsham Volume II 43:5",
+        "he": "שו\"ת מהרש\"ם חלק ב מ״ג:ה׳",
+        "quote": "סי' ס\"ד דלא חיישי' להך טעמא",
+        "url": "https://www.sefaria.org/Teshuvot_Maharsham_Volume_II.43.5"
+      }
+    ],
+    "evidenceSha256": "b394e2bd3a7ee1405bd326926a9a3bb636af7fe2021266be09427c2d4311e63a"
+  },
+  "eh-71-2": {
+    "cat": "D",
+    "en": "Beit Meir distinguishes the obligation to teach Torah from means-dependent charity. He allows hiring a teacher from the absent father’s property even where the children receive no food allowance. B’Mareh HaBazak discusses the separate means test for charitable support.",
+    "he": "בית מאיר מבחין בין חובת לימוד תורה לצדקה התלויה ביכולת. הוא מתיר לשכור מלמד מנכסי האב הנעדר גם כשאין זנים את הילדים. במראה הבזק דן בנפרד ביכולת הכלכלית לעניין צדקה.",
+    "sources": [
+      {
+        "ref": "Beit Meir on Shulchan Arukh, Even HaEzer 71:2",
+        "he": "בית מאיר על שולחן ערוך אבן העזר ע״א:ב׳",
+        "quote": "שוכרין מלמד לבניו מנכסיו ואפי' אינו אמוד",
+        "url": "https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh%2C_Even_HaEzer.71.2"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume II 114:10",
+        "he": "שו\"ת במראה הבזק חלק שני קי״ד:י׳",
+        "quote": "כאשר אינו בעל אמצעים לזון את בנו, הוא פטור",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_II.114.10"
+      }
+    ],
+    "evidenceSha256": "3ab6fa2cd682fdbac1997d1f5edf8a72d2eec8411e9181f9fc0931af0434fe3e"
+  },
+  "eh-88-3": {
+    "cat": "G",
+    "en": "Chelkat Mechokek requires continued usefulness and current valuation. Beit Shmuel applies family honor to surviving objects, while Tashbetz invokes it against sale during marriage. Extending the paid option to two extra vessels is an inference.",
+    "he": "חלקת מחוקק דורש שימושיות ושומה נוכחית. בית שמואל מחיל שבח בית אביה על כלים שנותרו והתשב״ץ נעזר בו למניעת מכירה בזמן הנישואין. החלת זכות התשלום על שני כלים נוספים היא הסקה.",
+    "sources": [
+      {
+        "ref": "Chelkat Mechokek 88:5",
+        "he": "חלקת מחוקק פ״ח:ה׳",
+        "quote": "דעדיין שבח בית אביה קיים ונוטלת אותן כפי שומא של עכשיו",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.88.5"
+      },
+      {
+        "ref": "Beit Shmuel 88:4",
+        "he": "בית שמואל פ״ח:ד׳",
+        "quote": "יכולה לומר את כליי אני לוקח בעת גביות כתובת'",
+        "url": "https://www.sefaria.org/Beit_Shmuel.88.4"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part II 295:3",
+        "he": "ספר התשב\"ץ, חלק שני רצ״ה:ג׳",
+        "quote": "דהיא חפצ' יותר בשבח בית אביה",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_II.295.3"
+      }
+    ],
+    "evidenceSha256": "c6c46b8374ed5b3f2bd84499a69599de88bb2b4c32f731bf91e8f7c463d0dc0e"
+  },
+  "eh-101-2": {
+    "cat": "D",
+    "en": "Chelkat Mechokek requires both personal delivery and prepared food. Giving money in person supplies only one element. Tashbetz discusses the underlying presumption of waiver after twenty-five years in her father’s home.",
+    "he": "חלקת מחוקק מצריך גם מסירה אישית וגם מזון מוכן. בהבאת כסף בעצמם מתקיים רק תנאי אחד. התשב״ץ דן בחזקת המחילה לאחר עשרים וחמש שנה בבית אביה.",
+    "sources": [
+      {
+        "ref": "Chelkat Mechokek 101:8",
+        "he": "חלקת מחוקק ק״א:ח׳",
+        "quote": "שאין נותנין לה דמים רק מזונות מוכנים",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.101.8"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part III 185:3",
+        "he": "ספר התשב\"ץ, חלק שלישי קפ״ה:ג׳",
+        "quote": "ולא תבעה אבדה כתובת' דאמרי' אחולי אחלא לכתובת'",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_III.185.3"
+      }
+    ],
+    "evidenceSha256": "aa5534cb2d34c88df20f2492c74e5ceae8542f0b1ec98e8f1cbc9e956f81719a"
+  },
+  "eh-119-7": {
+    "cat": "G",
+    "en": "Chelkat Mechokek asks whether access requires a public route. Separate doors alone do not tell us that. Terumat HaDeshen considers distant houses in a small town, while B’Mareh HaBazak addresses contact over a shared child.",
+    "he": "חלקת מחוקק בוחן אם המעבר מחייב דרך ציבורית. שתי כניסות כשלעצמן אינן מבררות זאת. תרומת הדשן דן בבתים מרוחקים בעיר קטנה ובמראה הבזק בקשר סביב ילד משותף.",
+    "sources": [
+      {
+        "ref": "Chelkat Mechokek 119:20",
+        "he": "חלקת מחוקק קי״ט:כ׳",
+        "quote": "ומאחר שמבוי רבים בוקעין בה הוי רה\"ר מפסיק ביניהם",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.119.20"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part I 243",
+        "he": "תרומת הדשן, חלק א' רמ״ג",
+        "quote": "יראה דאין איסור בדבר במה שהם דרים בעניין זה",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_I.243"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume IX 45:5",
+        "he": "שו\"ת במראה הבזק חלק תשיעי מ״ה:ה׳",
+        "quote": "לאחר הגירושין יש חובה להשתדל שבני הזוג יימנעו מכל קשר",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_IX.45.5"
+      },
+      {
+        "ref": "Chelkat Mechokek 119:21",
+        "he": "חלקת מחוקק קי״ט:כ״א",
+        "quote": "נראה דאין להקל בפשיטות בזה",
+        "url": "https://www.sefaria.org/Chelkat_Mechokek.119.21"
+      }
+    ],
+    "evidenceSha256": "2b0746355c3b986de2e7fc2d17e106f045e3159f83370d4c1e6c9a185b8727d7"
+  },
+  "eh-120-3": {
+    "cat": "D",
+    "en": "Rabbi Akiva Eiger cites Devar Shmuel on the very case of the same spelling with different pronunciation. Be’er Yitzchak considers asking about another identifying mark. Noda BiYehudah’s discussion of Yissachar illustrates a separate issue of local pronunciation and spelling.",
+    "he": "רבי עקיבא איגר מפנה לדבר שמואל דווקא בשוויון הכתיב ושינוי ההגייה. באר יצחק דן בבירור סימן מזהה נוסף. הנודע ביהודה מדגים בשם יששכר סוגיה נפרדת של מבטא וכתיב מקומיים.",
+    "sources": [
+      {
+        "ref": "Rabbi Akiva Eiger on Shulchan Arukh, Even HaEzer 120:3",
+        "he": "הגהות רבי עקיבא איגר על שלחן ערוך אבן העזר ק״כ:ג׳",
+        "quote": "בכתבה אף אם במבטא אין שוים",
+        "url": "https://www.sefaria.org/Rabbi_Akiva_Eiger_on_Shulchan_Arukh%2C_Even_HaEzer.120.3"
+      },
+      {
+        "ref": "Noda BiYehudah II, Even HaEzer 107:4",
+        "he": "נודע ביהודה מהדורא תנינא, אבן העזר ק״ז:ד׳",
+        "quote": "עולים לתורה בשם יששכר בשני שיני\"ן",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_II%2C_Even_HaEzer.107.4"
+      },
+      {
+        "ref": "Be'er Yitzchak, Even HaEzer 9:30",
+        "he": "באר יצחק, אבן העזר ט׳:ל׳",
+        "quote": "הי' אפשר להם לברר בקל ולשאול",
+        "url": "https://www.sefaria.org/Be%27er_Yitzchak%2C_Even_HaEzer.9.30"
+      }
+    ],
+    "evidenceSha256": "cc58cb681e333b0ffc1c2d5d1a63e7c98afe247e271f44d6a75f9861fd59f7e8"
+  },
+  "eh-139-10": {
+    "cat": "R",
+    "en": "Beit Shmuel distinguishes a wife’s bed from a buyer’s bed in a seller’s domain. Maharashdam considers permission to use space for a basket. Neither determines whether the width of a bed’s base changes presumed permission.",
+    "he": "בית שמואל מבחין בין מיטת האשה למיטת לוקח ברשות המוכר. המהרשד״ם בוחן רשות למקום הקלתה. לא התברר אם רוחב בסיס המיטה משנה את הנחת הרשות.",
+    "sources": [
+      {
+        "ref": "Beit Shmuel 139:15",
+        "he": "בית שמואל קל״ט:ט״ו",
+        "quote": "אכרעי מטה אין אדם מקפיד לכל הפחות באשתו",
+        "url": "https://www.sefaria.org/Beit_Shmuel.139.15"
+      },
+      {
+        "ref": "Responsa Maharashdam, Choshen Mishpat 342:3",
+        "he": "שו\"ת מהרשד\"ם, חושן משפט שמ״ב:ג׳",
+        "quote": "שהבעל מוכר קלתות ומכר לה אחד ולפיכך אינו מקפיד על מקומה",
+        "url": "https://www.sefaria.org/Responsa_Maharashdam%2C_Choshen_Mishpat.342.3"
+      }
+    ],
+    "evidenceSha256": "f3b0a82d04cd29939e32289ab0d4497c50e440e0b0b778f19be340c058a73275"
+  },
+  "eh-145-9": {
+    "cat": "G",
+    "en": "The Gra notes that a later death may have another cause. Chatam Sofer distinguishes a physician’s estimate from direct observation. Even if two doctors reduce the risk of influence, agreement alone does not turn an estimate into observation.",
+    "he": "הגר״א מציין אפשרות למיתה מסיבה אחרת. החתם סופר מבחין בין אומדן רפואי לראייה ישירה. גם אם שני רופאים מצמצמים חשש להשפעה, הסכמה לבדה אינה הופכת אומדן לראייה.",
+    "sources": [
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Even HaEzer 145:11",
+        "he": "ביאור הגר\"א על שולחן ערוך אבן העזר קמ״ה:י״א",
+        "quote": "ולא מחמת חולי הראשון מת",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Even_HaEzer.145.11"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Even HaEzer 1:16:4",
+        "he": "שו\"ת חתם סופר, אבן העזר א׳:ט״ז:ד׳",
+        "quote": "אבל מילתא הגלוי לעיני הרופא ועינינו רואו'",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Even_HaEzer.1.16.4"
+      }
+    ],
+    "evidenceSha256": "210ebae7b43e0237fa9f0ac3346a04f80a4ac72886fcecdcd438e5730182e8da"
+  },
+  "eh-169-12": {
+    "cat": "D",
+    "en": "Beit Shmuel specifically suggests a staff for a weak or elderly levir. Terumat HaDeshen addresses a woman too ill to stand. Beit Shmuel also records a broader allowance for removing the shoe while seated.",
+    "he": "בית שמואל מציע במפורש מקל ליבם חלש או זקן. תרומת הדשן דן באשה חולה שלא יכלה לעמוד. בית שמואל מביא גם היתר רחב יותר לחליצת המנעל בישיבה.",
+    "sources": [
+      {
+        "ref": "Beit Shmuel 169:12",
+        "he": "בית שמואל קס״ט:י״ב",
+        "quote": "ואם יבם חלש או זקן נותנין לו מקל בידו לסמוך עליו",
+        "url": "https://www.sefaria.org/Beit_Shmuel.169.12"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part II 190",
+        "he": "תרומת הדשן, חלק ב' ק״צ",
+        "quote": "שלא היה לה כח לעמוד וחלצה מיושבת",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_II.190"
+      },
+      {
+        "ref": "Beit Shmuel 169:12",
+        "he": "בית שמואל קס״ט:י״ב",
+        "quote": "אפילו לכתחלה חליצת המנעל מות' בישיבה",
+        "url": "https://www.sefaria.org/Beit_Shmuel.169.12"
+      }
+    ],
+    "evidenceSha256": "8d3c9510ffb59f7c23de34ab92671d2dcac7b27e748a4f9ec5689fdda37319c3"
+  },
+  "cm-3-1": {
+    "cat": "G",
+    "en": "The Rosh requires someone with legal training. Sema distinguishes that from expertise to sit alone. Maharashdam cites the power of three lay judges to compel attendance. Adding two novices supplies no missing knowledge on this reading.",
+    "he": "הרא״ש מצריך אחד שלמד. הסמ״ע מבחין בין ידיעה זו למומחיות לדון ביחיד. המהרשד״ם מביא את כוחם של שלושה הדיוטות לכוף. לפי קריאה זו הוספת שניים חסרי ידע אינה משלימה את החסר.",
+    "sources": [
+      {
+        "ref": "Rosh on Sanhedrin 1:1:2",
+        "he": "פסקי הרא\"ש על סנהדרין א׳:א׳:ב׳",
+        "quote": "אבל אי לית בהו חד דגמיר פסולי לדינא",
+        "url": "https://www.sefaria.org/Rosh_on_Sanhedrin.1.1.2"
+      },
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 3:2",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט ג׳:ב׳",
+        "quote": "ששמע או שקרא בספרים ויודע סברות בדינים",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.3.2"
+      },
+      {
+        "ref": "Responsa Maharashdam, Choshen Mishpat 2:4",
+        "he": "שו\"ת מהרשד\"ם, חושן משפט ב׳:ד׳",
+        "quote": "דנין את האדם בעל כרחו כשאין רוצה לבא",
+        "url": "https://www.sefaria.org/Responsa_Maharashdam%2C_Choshen_Mishpat.2.4"
+      },
+      {
+        "ref": "Urim VeTumim, Tumim 3:2",
+        "he": "אורים ותומים, תומים ג׳:ב׳",
+        "quote": "כאן סתם הש\"ע כהרא\"ש ודלא כרמ\"ה",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Tumim.3.2"
+      }
+    ],
+    "evidenceSha256": "a347a2f88b4165e8809e1acd0e98b1ca594d9f29c3074ab7bd0abed18a915154"
+  },
+  "cm-7-8": {
+    "cat": "D",
+    "en": "Pitchei Teshuva reports two replies on silent attendance. Even the narrower reading gives a separate reason to clear the room before deliberations. Yaavetz discusses the underlying hostility of the judges.",
+    "he": "פתחי תשובה מביא שתי תשובות על ישיבה בשתיקה. גם הפירוש המצמצם נותן טעם נפרד לפינוי החדר לפני המשא ומתן. היעב״ץ דן בשנאה בין הדיינים.",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 7:19",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט ז׳:י״ט",
+        "quote": "אם מותרים לישב אצל הדיינים ולשתוק",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.7.19"
+      },
+      {
+        "ref": "Sheilat Yaavetz, Volume II 1:6",
+        "he": "שאילת יעבץ, חלק ב א׳:ו׳",
+        "quote": "שונאים לא ישבו יחד בדין",
+        "url": "https://www.sefaria.org/Sheilat_Yaavetz%2C_Volume_II.1.6"
+      }
+    ],
+    "evidenceSha256": "65d52ba7e657aecc9292b1dfe81f668f22b4f05f3bcb659dab0840a8702fa391"
+  },
+  "cm-11-3": {
+    "cat": "R",
+    "en": "Urim explains a presumption of actual notice and distinguishes confirmation by the neighbors. B’Mareh HaBazak discusses sanctions for established refusal. Neither addresses a known road closure.",
+    "he": "האורים מבאר את חזקת ההודעה ומבחין בין זה לאישור מפורש של השכנים. במראה הבזק דן בנידוי לאחר שהתברר הסירוב. המקורות אינם דנים בדרך שנסגרה בידיעתם.",
+    "sources": [
+      {
+        "ref": "Urim VeTumim, Urim 11:9",
+        "he": "אורים ותומים, אורים י״א:ט׳",
+        "quote": "דחזקה שאמרו לו שהוזמן ולא בא",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Urim.11.9"
+      },
+      {
+        "ref": "Urim VeTumim, Urim 11:11",
+        "he": "אורים ותומים, אורים י״א:י״א",
+        "quote": "הא אילו אמרו השכנים דאמרו לו",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Urim.11.11"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume I 99:7",
+        "he": "שו\"ת במראה הבזק חלק ראשון צ״ט:ז׳",
+        "quote": "כאמצעי לכפות על אותו אדם לבוא לדין",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_I.99.7"
+      }
+    ],
+    "evidenceSha256": "04eb5241da18275c52cef1c7309a0158a6fea9fe14e45748de867dc65d967957"
+  },
+  "cm-18-1": {
+    "cat": "G",
+    "en": "Sema and Rabbi Akiva Eiger both question majority power for community appointees. Changing five to three alone does not turn delegates into a court on this reading. Noda BiYehudah distinguishes consulting others from adding a deciding vote.",
+    "he": "הסמ״ע ורבי עקיבא איגר מגבילים את כוח הרוב בנציגי הקהל. לפי קריאה זו הפחתה מחמישה לשלושה לבדה לא תהפוך אותם לבית דין. הנודע ביהודה מבחין בין התייעצות להוספת קול מכריע.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 18:9",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט י״ח:ט׳",
+        "quote": "בין קהל שבררו דבזה כ\"ע מודים",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.18.9"
+      },
+      {
+        "ref": "Rabbi Akiva Eiger on Shulchan Arukh, Choshen Mishpat 18:4",
+        "he": "הגהות רבי עקיבא איגר על שלחן ערוך חושן משפט י״ח:ד׳",
+        "quote": "בקהל שביררו בעי שיסכימו כולם לדעת א'",
+        "url": "https://www.sefaria.org/Rabbi_Akiva_Eiger_on_Shulchan_Arukh%2C_Choshen_Mishpat.18.4"
+      },
+      {
+        "ref": "Noda BiYehudah I, Choshen Mishpat 2:2",
+        "he": "נודע ביהודה מהדורא קמא, חושן משפט ב׳:ב׳",
+        "quote": "השאלה חפשי להם לשאול למי שירצו",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Choshen_Mishpat.2.2"
+      }
+    ],
+    "evidenceSha256": "7ad15a2251e94c6cfa7b07a1300759bf4b72683e9c7a7e06684a541cb9c37257"
+  },
+  "cm-28-25": {
+    "cat": "R",
+    "en": "Urim discusses whether there is time to summon the litigant before the witnesses leave. Maharit reports a view on testimony already taken in a party’s absence. Neither alone decides whether to hear witnesses before an answer.",
+    "he": "האורים בוחן אם יש זמן לזמן את בעל הדין לפני נסיעת העדים. המהרי״ט מביא דעה על עדות שכבר התקבלה שלא בפניו. אין מכאן הכרעה אם לשמוע עדות לפני התשובה.",
+    "sources": [
+      {
+        "ref": "Urim VeTumim, Urim 28:37",
+        "he": "אורים ותומים, אורים כ״ח:ל״ז",
+        "quote": "אין הדבר כ\"כ נחוץ להמתין שילך השליח",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Urim.28.37"
+      },
+      {
+        "ref": "Teshuvot Maharit, II, Choshen Mishpat 79:5",
+        "he": "שו\"ת מהרי\"ט, חלק ב, חושן משפט ע״ט:ה׳",
+        "quote": "שדנין על פי עדותן שקבלו שלא בפני הבעל דין",
+        "url": "https://www.sefaria.org/Teshuvot_Maharit%2C_II%2C_Choshen_Mishpat.79.5"
+      }
+    ],
+    "evidenceSha256": "613403a745ba6874db41fc5eff6cef4491b91c95948ab957c0d11c502352fce6"
+  },
+  "cm-29-3": {
+    "cat": "G",
+    "en": "The Rosh separates a companion’s identity from the substance of testimony. The Gra indicates that careful attention could change the result. A formal summons might make identity memorable, but does not prove attention.",
+    "he": "הרא״ש מבחין בין זהות המלווה לגוף העדות. הגר״א כותב שדקדוק בפרט עשוי לשנות את התוצאה. ייחוד העד עשוי לעורר תשומת לב אך אינו מוכיח שהעד דקדק.",
+    "sources": [
+      {
+        "ref": "Teshuvot HaRosh 59:1:2",
+        "he": "תשובות הרא\"ש נ״ט:א׳:ב׳",
+        "quote": "כי בגוף העדות לא איתכחש כלל",
+        "url": "https://www.sefaria.org/Teshuvot_HaRosh.59.1.2"
+      },
+      {
+        "ref": "Beur HaGra on Shulchan Arukh, Choshen Mishpat 29:21",
+        "he": "ביאור הגר\"א על שולחן ערוך חושן משפט כ״ט:כ״א",
+        "quote": "דאם היה מדקדק היה הכחשה",
+        "url": "https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh%2C_Choshen_Mishpat.29.21"
+      }
+    ],
+    "evidenceSha256": "853e962771ece50eecdebd5c6453029c44608a8aad8834aae193ad61b83018eb"
+  },
+  "cm-35-14": {
+    "cat": "R",
+    "en": "Noda BiYehudah distinguishes a sudden event from one where eligible observers merely happened not to see. Pitchei Teshuva also reports a requirement that the incident itself be established. Shoel uMeshiv examines witness scarcity in war. A guarded courtyard still needs study.",
+    "he": "הנודע ביהודה מבחין בין אירוע פתאומי לבין מצב שבו במקרה לא ראו אנשים כשרים. פתחי תשובה מביא גם דרישה שעצם האירוע יתברר. שואל ומשיב דן במחסור בעדים במלחמה. חצר שמורה עדיין טעונה בירור.",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 35:9",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט ל״ה:ט׳",
+        "quote": "אלא בדבר הנעשה פתאום ונגמר הדבר לגמרי",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.35.9"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 35:11",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט ל״ה:י״א",
+        "quote": "היכא שגוף המעשה ידוע",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.35.11"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura I 1:184:2",
+        "he": "שואל ומשיב מהדורא קמא א׳:קפ״ד:ב׳",
+        "quote": "דהא אין שכיח במקום המלחמה",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.184.2"
+      },
+      {
+        "ref": "Noda BiYehudah II, Choshen Mishpat 58",
+        "he": "נודע ביהודה מהדורא תנינא, חושן משפט נ״ח",
+        "quote": "אלא שלא אירע שראו אנשים בזה לא תיקנו",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_II%2C_Choshen_Mishpat.58"
+      }
+    ],
+    "evidenceSha256": "9bbeeb2d5eacf71c57a3d7905e81f89a9dd4b6d401552b5a1906b60197644847"
+  },
+  "cm-41-1": {
+    "cat": "R",
+    "en": "Sema identifies the risk of obtaining two writs and worries that a court might forget to tear the first. Maharit discusses replacing a lost judgment. The sources here do not equate retention with tearing.",
+    "he": "הסמ״ע חושש לכפל שטרות ולשכחת הקריעה. המהרי״ט דן בהחלפת פסק דין שאבד. במקורות אלו אין השוואה בין שמירת המקור לקריעתו.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 41:11",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט מ״א:י״א",
+        "quote": "לא יכתבו לו קיום אחר כשלא יראו בידו השטר הראשון",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.41.11"
+      },
+      {
+        "ref": "Teshuvot Maharit, II, Choshen Mishpat 14:2",
+        "he": "שו\"ת מהרי\"ט, חלק ב, חושן משפט י״ד:ב׳",
+        "quote": "כותבין אחרים ונותנים במקום הראשון שנאבד",
+        "url": "https://www.sefaria.org/Teshuvot_Maharit%2C_II%2C_Choshen_Mishpat.14.2"
+      }
+    ],
+    "evidenceSha256": "b10db1a221298cb883b6b9f165c4cecf78077de43bb3c0992913de1849bf3fc6"
+  },
+  "cm-46-11": {
+    "cat": "D",
+    "en": "Sema assigns each witness half the amount. Shakh explicitly requires two outside witnesses in this configuration. Tashbetz invokes the same three-quarter objection to relying on one witness, even with strong knowledge.",
+    "he": "הסמ״ע מייחס לכל עד מחצית הממון. הש״ך מצריך כאן במפורש שני עדים מן השוק. התשב״ץ נעזר בחשבון שלושת הרבעים כדי להראות את מגבלת העד היחיד גם כשיודעים היטב.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 46:34",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט מ״ו:ל״ד",
+        "quote": "חצי ממון ע\"פ כל אחד מהן",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.46.34"
+      },
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 46:46:1",
+        "he": "שפתי כהן על שולחן ערוך חושן משפט מ״ו:מ״ו:א׳",
+        "quote": "צריכים שנים מן השוק",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Choshen_Mishpat.46.46.1"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part I 84:16",
+        "he": "ספר התשב\"ץ, חלק ראשון פ״ד:ט״ז",
+        "quote": "נפיק כולי ממונא נכי ריבעא אפומא דחד סהדא",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_I.84.16"
+      }
+    ],
+    "evidenceSha256": "d18e694c4a8d7d04f803a9f0cdb2a337eecf0bd4168dce5286a8ed817ba7b182"
+  },
+  "cm-67-20": {
+    "cat": "D",
+    "en": "Chatam Sofer received such a letter. He questions whether writing at home effects the transfer and instead has the court draw up a prozbul dated to the letter. Pitchei Teshuva reproduces the solution.",
+    "he": "החתם סופר קיבל מכתב כזה. הוא מפקפק בכוח הכתיבה בבית ומורה לבית הדין לכתוב פרוזבול מתאריך המכתב. פתחי תשובה מביא את הפתרון.",
+    "sources": [
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 113",
+        "he": "שו\"ת חתם סופר, חושן משפט קי״ג",
+        "quote": "א\"א מבלי שנכתוב אנחנו פרוזבל",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.113"
+      },
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 67:3",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט ס״ז:ג׳",
+        "quote": "ואתא קדמנא מכתב הנודע לנו",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.67.3"
+      },
+      {
+        "ref": "Urim VeTumim, Tumim 67:21",
+        "he": "אורים ותומים, תומים ס״ז:כ״א",
+        "quote": "דאין מועיל כ\"א בפני ב\"ד",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Tumim.67.21"
+      }
+    ],
+    "evidenceSha256": "7802392afb0bd939e159057f9d39e80f5842e9118ef06b6c5a560f67e4280d7f"
+  },
+  "cm-72-15": {
+    "cat": "R",
+    "en": "Sema asks whether the lender has a motive to keep this object. Urim considers the borrower’s loss if a substitute can be bought. Shoel uMeshiv discusses a pledge’s personal value elsewhere. None fixes a delivery interval.",
+    "he": "הסמ״ע בוחן את רצון המלוה בחפץ. האורים דן בקפידת הלווה כשיש תחליף. שואל ומשיב דן בהקשר אחר בשווי המשכון לאדם מסוים. אין כאן שיעור לזמן האספקה.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 72:44",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט ע״ב:מ״ד",
+        "quote": "כיון דהוא מצוי לקנות כמותו בשוק",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.72.44"
+      },
+      {
+        "ref": "Urim VeTumim, Urim 72:54",
+        "he": "אורים ותומים, אורים ע״ב:נ״ד",
+        "quote": "תו ליכא לגבי לוה קפידא",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Urim.72.54"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura V 54:4",
+        "he": "שואל ומשיב מהדורא חמישאה נ״ד:ד׳",
+        "quote": "דיכול לומר לדידי שוה אף שאינו שוה כ\"כ",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_V.54.4"
+      }
+    ],
+    "evidenceSha256": "c38514cc90e6e2d928047074c0a0feb28b140977edad893d588100fb8d14d394"
+  },
+  "cm-81-1": {
+    "cat": "R",
+    "en": "Urim treats the group here as a community. Shakh questions even that exclusion. Noda BiYehudah invokes the individual plea as a possible explanation for an admission. The count alone cannot classify private partners.",
+    "he": "האורים מזהה את הציבור עם הקהל. הש״ך מפקפק אפילו בהחרגה זו. הנודע ביהודה מביא את טענת היחיד כאמתלה אפשרית להודאה. המספר לבדו אינו מסווג שותפים פרטיים.",
+    "sources": [
+      {
+        "ref": "Urim VeTumim, Urim 81:6",
+        "he": "אורים ותומים, אורים פ״א:ו׳",
+        "quote": "אבל לא בציבור המודים היינו קהל",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Urim.81.6"
+      },
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 81:4:1",
+        "he": "שפתי כהן על שולחן ערוך חושן משפט פ״א:ד׳:א׳",
+        "quote": "לא כתב טעם זה אלא סניף לטעמים אחרים",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Choshen_Mishpat.81.4.1"
+      },
+      {
+        "ref": "Noda BiYehudah I, Even HaEzer 60:7",
+        "he": "נודע ביהודה מהדורא קמא, אבן העזר ס׳:ז׳",
+        "quote": "יכול אח\"כ לומר משטה הייתי בך",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Even_HaEzer.60.7"
+      }
+    ],
+    "evidenceSha256": "8d196a94e8ba5b46d1c8a748c1f6224f27457f58f23db7b48e162f87a0fc7d8e"
+  },
+  "cm-91-2": {
+    "cat": "G",
+    "en": "Shakh extends the workers’ case to a distant shopkeeper. Tumim considers heirs waiving claims. A complete waiver by the shopkeeper could likewise remove double payment. Binyan Olam discusses the reverse case where the shopkeeper alone claims.",
+    "he": "הש״ך דן בפועלים כשהחנוני רחוק. התומים מזכיר מחילת יורשים. גם מחילה מלאה של החנוני עשויה להסיר חשש כפל תשלום. בנין עולם דן במקרה ההפוך כשהחנוני לבדו תובע.",
+    "sources": [
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 91:13:1",
+        "he": "שפתי כהן על שולחן ערוך חושן משפט צ״א:י״ג:א׳",
+        "quote": "היינו שהלך למד\"ה",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Choshen_Mishpat.91.13.1"
+      },
+      {
+        "ref": "Urim VeTumim, Tumim 91:3",
+        "he": "אורים ותומים, תומים צ״א:ג׳",
+        "quote": "דמחלו לו היורשים כל טענות אביהם",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Tumim.91.3"
+      },
+      {
+        "ref": "Binyan Olam, Yoreh De'ah 66:30",
+        "he": "בנין עולם, יורה דעה ס״ו:ל׳",
+        "quote": "באם החנוני לבדו תובע",
+        "url": "https://www.sefaria.org/Binyan_Olam%2C_Yoreh_De%27ah.66.30"
+      }
+    ],
+    "evidenceSha256": "da68e66139aaf51acad61358b4c4ffe99f0abcca4b357ec461b48f7f67bcc932"
+  },
+  "cm-97-2": {
+    "cat": "R",
+    "en": "Rivash includes even passing before a debtor known to have no means. Kessef HaKodashim weighs the distress the lender anticipates. Neither passage isolates a road with no alternative.",
+    "he": "הריב״ש כולל אפילו מעבר לפני מי שידוע שאין לו. כסף הקדשים שוקל את הצער הצפוי לדעת המלוה. המקורות אינם מבודדים את המקרה של דרך יחידה.",
+    "sources": [
+      {
+        "ref": "Teshuvot HaRivash 484:3",
+        "he": "תשובות הריב\"ש תפ״ד:ג׳",
+        "quote": "שאסור לעבור לפניו תלמוד לומר לא תהיה לו כנושה",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.484.3"
+      },
+      {
+        "ref": "Kessef HaKodashim on Shulchan Arukh, Choshen Mishpat 97:1",
+        "he": "כסף הקדשים על שולחן ערוך חושן משפט צ״ז:א׳",
+        "quote": "שיצטער חברו בזה לפי אומדנא שלו",
+        "url": "https://www.sefaria.org/Kessef_HaKodashim_on_Shulchan_Arukh%2C_Choshen_Mishpat.97.1"
+      }
+    ],
+    "evidenceSha256": "6b443e813f7bd357a2327ffd5d8a81a9091a41e9ebefb1d1dbcc028c2c4b9528"
+  },
+  "cm-103-2": {
+    "cat": "D",
+    "en": "Pitchei Teshuva reports Sha’ar Mishpat’s exact five-appraiser case. Three opinions prevail over two. The midpoint calculation concerns divergent values without a majority. The Rosh’s case of a house valued for collection supplies context only.",
+    "he": "פתחי תשובה מביא משער משפט ממש את מקרה חמשת השמאים. שלושה גוברים על שניים. חישוב האמצע עוסק בשומות שונות ללא רוב. מעשה הבית שנישום לגבייה בתשובת הרא״ש נותן הקשר בלבד.",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 103:3",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט ק״ג:ג׳",
+        "quote": "אם יש חמשה שמאים ושנים אומרים בק\"ק",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.103.3"
+      },
+      {
+        "ref": "Teshuvot HaRosh 80:9",
+        "he": "תשובות הרא\"ש פ׳:ט׳",
+        "quote": "לאחר שעשו לו שומא והכרזה",
+        "url": "https://www.sefaria.org/Teshuvot_HaRosh.80.9"
+      },
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 103:5",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט ק״ג:ה׳",
+        "quote": "אלא נידון בק' כיון דגם זה שאומר ק\"ל מודה",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.103.5"
+      },
+      {
+        "ref": "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 103:7",
+        "he": "באר הגולה על שולחן ערוך חושן משפט ק״ג:ז׳",
+        "quote": "וכך פסקו הפוסקים",
+        "url": "https://www.sefaria.org/Be%27er_HaGolah_on_Shulchan_Arukh%2C_Choshen_Mishpat.103.7"
+      }
+    ],
+    "evidenceSha256": "855bcb95b9ebaf6aa07848a4b80fb32893858e564a5c9f4e462709ab3eaf75f6"
+  },
+  "cm-104-5": {
+    "cat": "R",
+    "en": "Shakh repeats the difficulty of identifying coins. Divrei Rivot discusses priority for movables pledged together with land in a dispute over merchandise. Whether a private register identifies the coins sufficiently remains open.",
+    "he": "הש״ך מזכיר את קושי הזיהוי של מטבע. דברי ריבות דן בקדימה במטלטלין ששועבדו אגב קרקע במסגרת תביעה על סחורה. עדיין צריך לברר את משקל הרישום הפרטי לזיהוי המטבעות.",
+    "sources": [
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 86:10:1",
+        "he": "שפתי כהן על שולחן ערוך חושן משפט פ״ו:י׳:א׳",
+        "quote": "שהרי מטבע אין בו סי'",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Choshen_Mishpat.86.10.1"
+      },
+      {
+        "ref": "Divrei Rivot 341:2",
+        "he": "דברי ריבות שמ״א:ב׳",
+        "quote": "מטלטלי אגב מקרקעי דין המטלטלין כמקרקעי",
+        "url": "https://www.sefaria.org/Divrei_Rivot.341.2"
+      }
+    ],
+    "evidenceSha256": "66379f44b7c31febc5e466c31aecb4539e8aca6a00d0fc4fb4a6a390a0a67289"
+  },
+  "cm-121-1": {
+    "cat": "R",
+    "en": "Urim distinguishes danger arising after authorization from danger already known. Divrei Rivot asks whether the messenger’s selection departed from instructions. A hazard arising only after dispatch requires another timing distinction.",
+    "he": "האורים מבחין בין סכנה לאחר ההרשאה לסכנה שכבר היתה. דברי ריבות בוחן אם בחירת השליח חרגה מההוראות. סכנה שנוצרה רק אחרי המשלוח מצריכה הבחנה נוספת בזמן.",
+    "sources": [
+      {
+        "ref": "Urim VeTumim, Urim 121:4",
+        "he": "אורים ותומים, אורים קכ״א:ד׳",
+        "quote": "שלח קודם שהיה שעת חירום ואח\"כ נולד הרעש וסכנה",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Urim.121.4"
+      },
+      {
+        "ref": "Divrei Rivot 214:2",
+        "he": "דברי ריבות רי״ד:ב׳",
+        "quote": "לפי שלא פשע ולא שינה דבר מדעת משלחו",
+        "url": "https://www.sefaria.org/Divrei_Rivot.214.2"
+      },
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 121:4",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט קכ״א:ד׳",
+        "quote": "לא על המשלח התלונה כ\"א אשליח",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.121.4"
+      },
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 121:5:1",
+        "he": "שפתי כהן על שולחן ערוך חושן משפט קכ״א:ה׳:א׳",
+        "quote": "לא הרשהו אלא בדרך שבני אדם רגילים",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Choshen_Mishpat.121.5.1"
+      }
+    ],
+    "evidenceSha256": "bad5578ed56e08a77181948f464e54fabce74437349a18e04de62aae57f6b5b8"
+  },
+  "cm-129-2": {
+    "cat": "G",
+    "en": "Urim emphasizes lending on the adviser’s word. Shoel uMeshiv discusses an intervention after the loan where the lender had not relied on it. An earlier binding commitment similarly calls reliance into question, but differs from an actual loan.",
+    "he": "האורים מדגיש שההלוואה נעשתה על סמך דברי היועץ. שואל ומשיב דן בהתערבות לאחר הלוואה שלא נסמכה עליה. גם התחייבות קודמת מחייבת בירור הסתמכות, אך היא שונה ממתן מעות בפועל.",
+    "sources": [
+      {
+        "ref": "Urim VeTumim, Urim 129:5",
+        "he": "אורים ותומים, אורים קכ״ט:ה׳",
+        "quote": "כיון דהלוה רק על דבורו",
+        "url": "https://www.sefaria.org/Urim_VeTumim%2C_Urim.129.5"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura IV 1:45:12",
+        "he": "שואל ומשיב מהדורא רביעאה א׳:מ״ה:י״ב",
+        "quote": "פטור שלא על אמונתו הלוהו",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.1.45.12"
+      }
+    ],
+    "evidenceSha256": "aeacae4b4a55cf70acbcc2897b31929c2b2166276d440ae7b1fdd86a471cee9e"
+  },
+  "cm-143-1": {
+    "cat": "R",
+    "en": "Sema contrasts the weekly market in towns with more absorbing fairs. Maharashdam requires a claim even after three years in a dispute involving a powerful tenant. Neither passage fixes a sixty-day limit.",
+    "he": "הסמ״ע מבחין בין שוק שבועי בעיירה ליריד המטריד יותר. מהרשד״ם דורש טענה אף לאחר שלוש שנים בדיון בשוכר אלים. אין כאן קציבה לשישים יום.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 143:3",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט קמ״ג:ג׳",
+        "quote": "בעיירות רגיל להיות יומא דשוקא בכל שבוע",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.143.3"
+      },
+      {
+        "ref": "Responsa Maharashdam, Choshen Mishpat 275:1",
+        "he": "שו\"ת מהרשד\"ם, חושן משפט ער״ה:א׳",
+        "quote": "אפי' אחר ג' שנים ויותר צרי' שיאמר",
+        "url": "https://www.sefaria.org/Responsa_Maharashdam%2C_Choshen_Mishpat.275.1"
+      }
+    ],
+    "evidenceSha256": "62a16767e1100a3008c1a7a34e7b5f501ddf9a98ebc451ee7b7891f9db69435a"
+  },
+  "cm-155-7": {
+    "cat": "G",
+    "en": "Be’er HaGolah cites sound alone as a concern. Rosh describes vibration and noise together. Rivash distinguishes an ill neighbor in the weaving case. Padding removes only one concern, without establishing a new distance.",
+    "he": "באר הגולה מביא חשש גם לקול לבדו. הרא״ש מזכיר רעד וקול יחד. הריב״ש מבחין בשכנה חולה במעשה האריגה. הריפוד מסיר רק חשש אחד ואין מכאן שיעור הרחקה חדש.",
+    "sources": [
+      {
+        "ref": "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 155:23",
+        "he": "באר הגולה על שולחן ערוך חושן משפט קנ״ה:כ״ג",
+        "quote": "יש בהם משום נדנוד ויש בהם משום קול לבד",
+        "url": "https://www.sefaria.org/Be%27er_HaGolah_on_Shulchan_Arukh%2C_Choshen_Mishpat.155.23"
+      },
+      {
+        "ref": "Teshuvot HaRosh 100:4:2",
+        "he": "תשובות הרא\"ש ק׳:ד׳:ב׳",
+        "quote": "איכא טריא וקלא ומקלקל בכותלים",
+        "url": "https://www.sefaria.org/Teshuvot_HaRosh.100.4.2"
+      },
+      {
+        "ref": "Teshuvot HaRivash 196:2",
+        "he": "תשובות הריב\"ש קצ״ו:ב׳",
+        "quote": "אבל כיון שהאשה זו מוחזקת בחולה",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.196.2"
+      }
+    ],
+    "evidenceSha256": "5705288b883d2974ae4bd8ce4fa63dae6d7f47cdfbdaf1949407fb43d6db8520"
+  },
+  "cm-155-36": {
+    "cat": "G",
+    "en": "Beit Yosef reads duration over most of the day as decisive. Measure how long the smoke lingers before treating an evening recurrence as constant. Terumat HaDeshen and Shakh disagree over an initial objection to occasional smoke, a different stage from years of silence.",
+    "he": "הבית יוסף מדגיש שהיית עשן רוב היום. צריך לברר את משך השהייה לפני שנחשיב חזרה בערב לתדירות. תרומת הדשן והש״ך נחלקו במניעה לכתחילה בעשן שאינו תדיר, שאלה נפרדת משתיקה ממושכת.",
+    "sources": [
+      {
+        "ref": "Beit Yosef, Choshen Mishpat 155:55:1",
+        "he": "בית יוסף, חושן משפט קנ״ה:נ״ה:א׳",
+        "quote": "אי שהי קוטרייהו רובא דיומא",
+        "url": "https://www.sefaria.org/Beit_Yosef%2C_Choshen_Mishpat.155.55.1"
+      },
+      {
+        "ref": "Terumat HaDeshen, Part II 137",
+        "he": "תרומת הדשן, חלק ב' קל״ז",
+        "quote": "לא מצי מעכב בעשן שאינו תדיר ומצוי",
+        "url": "https://www.sefaria.org/Terumat_HaDeshen%2C_Part_II.137"
+      },
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 155:19:1",
+        "he": "שפתי כהן על שולחן ערוך חושן משפט קנ״ה:י״ט:א׳",
+        "quote": "ולי נרא' כמ\"ש המחבר",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Choshen_Mishpat.155.19.1"
+      }
+    ],
+    "evidenceSha256": "450993847922986e7eb46a8d336a56104f409ff7d2c08775c6b6cdd12ca98e49"
+  },
+  "cm-156-5": {
+    "cat": "D",
+    "en": "Pitchei Teshuvah records the very case of a shop blocking customer access in a blind alley. Beit Yosef questions the precedent while Darkei Moshe distinguishes this location. Maharsham’s question concerns competition in a slaughterer’s district.",
+    "he": "פתחי תשובה מביא את מעשה החנות שבפתח מבוי סתום. הבית יוסף מסתייג מן הראיה ודרכי משה מבחין במקום זה. השאלה למהרש״ם עוסקת בתחרות בתחום פרנסתו של שוחט.",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 156:3",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט קנ״ו:ג׳",
+        "quote": "שמעון יושב בפתח",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.156.3"
+      },
+      {
+        "ref": "Teshuvot Maharsham Volume I 151:1",
+        "he": "שו\"ת מהרש\"ם חלק א קנ״א:א׳",
+        "quote": "ומקפח על ידי זה פרנסתו",
+        "url": "https://www.sefaria.org/Teshuvot_Maharsham_Volume_I.151.1"
+      }
+    ],
+    "evidenceSha256": "f4e8861dcaf1ca268d500f2eddb5ff54dba1f3b4d57f6edeaa5c86ba1f40120e"
+  },
+  "cm-163-3": {
+    "cat": "R",
+    "en": "Pitchei Teshuvah reports a wealth levy to avert billeting where property alone was at risk. Rivash gives established local tax custom priority. Access to another bread market still needs a factual assessment of danger.",
+    "he": "פתחי תשובה מביא גבייה לפי ממון למניעת אכסניית חיילים כשנשקף הפסד ממון בלבד. הריב״ש מקדים מנהג ידוע בדיני מס. בשוק החלופי עדיין נדרשת בחינת הסכנה בפועל.",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 163:7",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט קס״ג:ז׳",
+        "quote": "הצלת ממון ולא חשש סכנת נפשות",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.163.7"
+      },
+      {
+        "ref": "Teshuvot HaRivash 477:3",
+        "he": "תשובות הריב\"ש תע״ז:ג׳",
+        "quote": "כל שיש מנהג ידוע הולכין אחר המנהג",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.477.3"
+      }
+    ],
+    "evidenceSha256": "5fe474b2d67fbaa53fac4d1ad3a6bb02c67ee81f22d4bf1b42c15e687c91626c"
+  },
+  "cm-171-3": {
+    "cat": "G",
+    "en": "Sema ties division outside the Land of Israel to a day’s labor. That invites testing the actual workload, without proving that thirty-five trees suffice. Rav Pealim uses divisibility to assess possession between partners.",
+    "he": "הסמ״ע קושר חלוקה בחו״ל לעבודת פועל ליום. מכאן מקום לבדוק את העבודה בפועל, אך אין ראיה שדי בל״ה אילנות. רב פעלים דן בחלוקה לעניין חזקה בין שותפים.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 171:7",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט קע״א:ז׳",
+        "quote": "דתלו חלוקתן בגמ' בשיעור עבודת פועל ליום",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.171.7"
+      },
+      {
+        "ref": "Responsa Rav Pealim, Volume II, Choshen Mishpat 13:4",
+        "he": "שו\"ת רב פעלים, חלק ב, חושן משפט י״ג:ד׳",
+        "quote": "ודין חלוקה מבואר בסי' קע\"א",
+        "url": "https://www.sefaria.org/Responsa_Rav_Pealim%2C_Volume_II%2C_Choshen_Mishpat.13.4"
+      },
+      {
+        "ref": "Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 171:6",
+        "he": "באר היטב חשן משפט קע״א:ו׳",
+        "quote": "דאין פועל נשכר לפחות מיום א'",
+        "url": "https://www.sefaria.org/Ba%27er_Hetev_on_Shulchan_Arukh%2C_Choshen_Mishpat.171.6"
+      }
+    ],
+    "evidenceSha256": "d266a91fdcae3292ebb1486d69fe56e906b58a55568b10040b99b80a03af7eab"
+  },
+  "cm-171-8": {
+    "cat": "G",
+    "en": "Netivot distinguishes a bathhouse suited to concurrent use from a house that cannot accommodate both. Rivash likewise examines practical joint occupancy. Treating a scheduling conflict like physical impossibility is an inference.",
+    "he": "הנתיבות מבחין בין מרחץ המתאים לשימוש משותף לבית שאי אפשר לדור בו יחד. גם הריב״ש בוחן אפשרות מגורים יחד. השוואת התנגשות בזמנים למניעה פיזית היא הצעה.",
+    "sources": [
+      {
+        "ref": "Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 171:11",
+        "he": "נתיבות המשפט, ביאורים על שולחן ערוך חושן משפט קע״א:י״א",
+        "quote": "שראוי להשתמש בו יחד",
+        "url": "https://www.sefaria.org/Netivot_HaMishpat%2C_Beurim_on_Shulchan_Arukh%2C_Choshen_Mishpat.171.11"
+      },
+      {
+        "ref": "Teshuvot HaRivash 227:3",
+        "he": "תשובות הריב\"ש רכ״ז:ג׳",
+        "quote": "כיון שאין שניהם יכולין לדור שם ביחד",
+        "url": "https://www.sefaria.org/Teshuvot_HaRivash.227.3"
+      }
+    ],
+    "evidenceSha256": "c6871ff3c4cb34d808f5a5140270e1000925a26b64147ac47622c40388548b88"
+  },
+  "cm-179-1": {
+    "cat": "G",
+    "en": "Sema explains that partners tolerate one another’s possession. Divrei Rivot quotes the qualification about a possible denial or return. A three-way split would extend that reasoning to an extra partner with equally uncertain contributions.",
+    "he": "הסמ״ע מסביר ששותפים אינם מקפידים זה על זה. דברי ריבות מביא את הסייג בדבר אפשרות הכחשה או טענת החזרה. חלוקה לשלישים תרחיב את ההיגיון לשותף נוסף שגם השקעתו מסופקת.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 179:1",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט קע״ט:א׳",
+        "quote": "משום דשותפים לא קפדי אהדדי",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.179.1"
+      },
+      {
+        "ref": "Divrei Rivot 268:6",
+        "he": "דברי ריבות רס״ח:ו׳",
+        "quote": "לא היו דברים מעולם או החזרתיו לך",
+        "url": "https://www.sefaria.org/Divrei_Rivot.268.6"
+      }
+    ],
+    "evidenceSha256": "20af7a1ff4b9ef56bdab3bbcb2ed53ff47ebec783533924fa8b1d1340a50b474"
+  },
+  "cm-182-3": {
+    "cat": "D",
+    "en": "Sema separates an express instruction from a general allowance for mistakes. Divrei Rivot upholds payment in hides because the principal’s purpose was to satisfy Levi, who chose them. The recipient’s consent alone would omit that premise.",
+    "he": "הסמ״ע מבחין בין הוראה מפורשת לרשות כללית לטעות. דברי ריבות מקיים תשלום בעורות מפני שרצון המשלח היה לרצות את לוי שבחר בהם. הסכמת המקבל לבדה חסרה הנחה זו.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 182:7",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט קפ״ב:ז׳",
+        "quote": "כיון ששם בפיו לעשות כך וכך",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.182.7"
+      },
+      {
+        "ref": "Divrei Rivot 267:3",
+        "he": "דברי ריבות רס״ז:ג׳",
+        "quote": "לא היה אלא לעשות רצון לוי",
+        "url": "https://www.sefaria.org/Divrei_Rivot.267.3"
+      }
+    ],
+    "evidenceSha256": "e5989a3ddadba2350a9ffb33f48d59e4aa60c879bea3a84ce321eac393e1d451"
+  },
+  "cm-198-5": {
+    "cat": "G",
+    "en": "Sema assumes other losses are less common than fire. Frequent theft would weaken that premise. Shoel uMeshiv discusses the buyer’s incentive to save property in his own courtyard, a separate ground for relaxing the rule.",
+    "he": "הסמ״ע מניח ששאר האונסים שכיחים פחות מדליקה. גנבות תכופות יחלישו הנחה זו. שואל ומשיב דן בתמריץ הקונה להציל בחצרו שלו, טעם נפרד להקלה.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 198:10",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט קצ״ח:י׳",
+        "quote": "ושאר אונסין לא שכיחי כולי האי",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.198.10"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura I 1:149:5",
+        "he": "שואל ומשיב מהדורא קמא א׳:קמ״ט:ה׳",
+        "quote": "והלוקח טרח ומציל כיון שהוא בחצרו",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.149.5"
+      }
+    ],
+    "evidenceSha256": "f7c3da3427ffe4273f7be73dbb595495a96d6212e15011fa1c271e37e7821fc1"
+  },
+  "cm-207-4": {
+    "cat": "R",
+    "en": "Be’er HaGolah stresses the time of sale. Be’er Yitzchak discusses a previously disclosed plan to move to Israel omitted from the sale itself. Whether a letter makes the purpose compelling remains open.",
+    "he": "באר הגולה מדגיש את שעת המכר. באר יצחק דן במי שהודיע תחילה על רצונו לעלות לארץ ולא התנה בשעת המכר. עדיין יש לברר אם מכתב יוצר אומדנה מוכחת.",
+    "sources": [
+      {
+        "ref": "Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 207:8",
+        "he": "באר הגולה על שולחן ערוך חושן משפט ר״ז:ח׳",
+        "quote": "שכתב למעלה בשעת המכר",
+        "url": "https://www.sefaria.org/Be%27er_HaGolah_on_Shulchan_Arukh%2C_Choshen_Mishpat.207.8"
+      },
+      {
+        "ref": "Be'er Yitzchak, Even HaEzer 10:26",
+        "he": "באר יצחק, אבן העזר י׳:כ״ו",
+        "quote": "אך בסוף בעת המכירה לא",
+        "url": "https://www.sefaria.org/Be%27er_Yitzchak%2C_Even_HaEzer.10.26"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume IV, Choshen Mishpat 27:10",
+        "he": "משפטי עוזיאל, חלק ד, חושן משפט כ״ז:י׳",
+        "quote": "דאי איכא אומדנא דמוכח ואפילו אם מכר סתם נתבטל המקח",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_IV%2C_Choshen_Mishpat.27.10"
+      }
+    ],
+    "evidenceSha256": "66e46922abf9db35d3d85864c835d3963b74e0384349e71c16d8333c479b5aec"
+  },
+  "cm-209-2": {
+    "cat": "G",
+    "en": "Imrei Barukh questions how to classify a sale of all contents. Be’er Yitzchak addresses a list naming chametz collectively and permits leniency after the fact. Applying a Passover sale to the sealed chest requires another step.",
+    "he": "אמרי ברוך מסתפק בסיווג מכירת כל התכולה. באר יצחק דן ברשימה המזכירה חמץ בשם כולל ומקל בדיעבד. החלת ההיתר ממכירת חמץ על התיבה הסגורה היא היקש.",
+    "sources": [
+      {
+        "ref": "Haggahot Imrei Barukh on Shulchan Arukh, Choshen Mishpat 241:3",
+        "he": "הגהות אמרי ברוך על שלחן ערוך חושן משפט רמ״א:ג׳",
+        "quote": "דגם מינו אינו ידוע",
+        "url": "https://www.sefaria.org/Haggahot_Imrei_Barukh_on_Shulchan_Arukh%2C_Choshen_Mishpat.241.3"
+      },
+      {
+        "ref": "Be'er Yitzchak, Orach Chayim 6:1",
+        "he": "באר יצחק, אורח חיים ו׳:א׳",
+        "quote": "כל מיני חמוצים ולא נתפרשו המינים בפירוש",
+        "url": "https://www.sefaria.org/Be%27er_Yitzchak%2C_Orach_Chayim.6.1"
+      }
+    ],
+    "evidenceSha256": "9b546cb65e9d43dc68e855523bfe2e260bec5d8772659a05f920b3bf780fac00"
+  },
+  "cm-227-10": {
+    "cat": "G",
+    "en": "Sema presumes the buyer wants to keep the goods after a price rise but preserves the buyer’s time to reconsider. Havot Yair distinguishes gaining through the wrong itself. A rise to six still favors keeping the purchase.",
+    "he": "הסמ״ע מניח שהקונה מעוניין במקח אחרי ההתייקרות אך משאיר לו את זמן החזרה. חוות יאיר מבחין ברווח הבא מחמת החטא עצמו. גם במחיר שש יש לקונה יתרון בקיום המקח.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 227:21",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט רכ״ז:כ״א",
+        "quote": "דמיד שהוקר מסתמא לא יחזור בו עוד הנתאנה",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.227.21"
+      },
+      {
+        "ref": "Havot Yair 40:4",
+        "he": "חוות יאיר מ׳:ד׳",
+        "quote": "שאני התם שבא לישכר מצד החטא",
+        "url": "https://www.sefaria.org/Havot_Yair.40.4"
+      }
+    ],
+    "evidenceSha256": "4b45e77097e3fc59099afa34ea046bc47272bf338d5f389189c091460090d584"
+  },
+  "cm-227-12": {
+    "cat": "D",
+    "en": "Sema explicitly discusses seven and rules out cancellation on that basis. His next gloss retains the original refund after the rise. Havot Yair’s comparison concerns the wrongdoer’s withdrawal, a different remedy.",
+    "he": "הסמ״ע מזכיר שבע בפירוש ושולל ביטול מקח מטעם זה. בדיבור הבא הוא משאיר את חיוב השבת האונאה לאחר ההתייקרות. חוות יאיר עוסק בחזרת המאנה, סעד אחר.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 227:22",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט רכ״ז:כ״ב",
+        "quote": "אבל עמד בשבע אין לו דין ביטול מקח",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.227.22"
+      },
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 227:23",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט רכ״ז:כ״ג",
+        "quote": "גם עתה שהוקר יתנהו לו",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.227.23"
+      },
+      {
+        "ref": "Havot Yair 40:4",
+        "he": "חוות יאיר מ׳:ד׳",
+        "quote": "דאין המאנה יכול לחזור בו אם המתאנה רוצה לקיים המקח",
+        "url": "https://www.sefaria.org/Havot_Yair.40.4"
+      }
+    ],
+    "evidenceSha256": "d3d66629ffee816fd813da831bca4f3ce91a60ce50480da0631a155ffd6355b0"
+  },
+  "cm-232-1": {
+    "cat": "G",
+    "en": "Sema and Noda BiYehudah focus on the ability to complete the quantity. Two replaceable nuts fit that reasoning if the parties agreed on a count. A sale of one specified sack raises a separate dispute.",
+    "he": "הסמ״ע והנודע ביהודה דנים באפשרות ההשלמה. גם שני אגוזים חסרים ניתנים להשלמה אם סיכמו על מניין. במכירת שק מסוים מתעוררת מחלוקת נפרדת.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 232:2",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט רל״ב:ב׳",
+        "quote": "בדברים שאפשר לו להשלים",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.232.2"
+      },
+      {
+        "ref": "Noda BiYehudah I, Choshen Mishpat 30:50",
+        "he": "נודע ביהודה מהדורא קמא, חושן משפט ל׳:נ׳",
+        "quote": "שבדבר שאפשר להשלים לא שייך מקח טעות",
+        "url": "https://www.sefaria.org/Noda_BiYehudah_I%2C_Choshen_Mishpat.30.50"
+      }
+    ],
+    "evidenceSha256": "5f1c716438225e5f7c0f80699aca29949925dd72c7e60904cfe5469f0e4ab5be"
+  },
+  "cm-232-5": {
+    "cat": "G",
+    "en": "Netivot distinguishes restoration from building something new. Shoel uMeshiv applies the same distinction by analogy elsewhere. The extent of the demolition matters to whether the original doorway is restored.",
+    "he": "הנתיבות מבחין בין השבה לקדמות ליצירת פנים חדשות. שואל ומשיב משתמש באותה הבחנה בהיקש למקרה אחר. יש לבחון את היקף ההריסה כדי לדעת אם הפתח חוזר לקדמותו.",
+    "sources": [
+      {
+        "ref": "Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 232:7",
+        "he": "נתיבות המשפט, חידושים על שולחן ערוך חושן משפט רל״ב:ז׳",
+        "quote": "לתקן המום שיחזור לקדמותו",
+        "url": "https://www.sefaria.org/Netivot_HaMishpat%2C_Hidushim_on_Shulchan_Arukh%2C_Choshen_Mishpat.232.7"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura IV 1:58:6",
+        "he": "שואל ומשיב מהדורא רביעאה א׳:נ״ח:ו׳",
+        "quote": "ויהי' בית חדש זה הוה בודאי מקח טעות",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.1.58.6"
+      }
+    ],
+    "evidenceSha256": "0e224e0c44e17a14f49a2a452f6c511bca1c04533466b4b97b3531148a6ba728"
+  },
+  "cm-237-1": {
+    "cat": "R",
+    "en": "Bach compares exceptional profit unavailable elsewhere to a find, while noting local enactments. Netivot records Ramban’s objection concerning bargains. Neither fixes how far the second buyer must travel.",
+    "he": "הב״ח מדמה רווח מיוחד שאינו מצוי במקום אחר למציאה ומזכיר תקנות מקומיות. הנתיבות מביא את התנגדות הרמב״ן בעניין מחיר זול. אין כאן שיעור למרחק הנסיעה.",
+    "sources": [
+      {
+        "ref": "Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 237:2",
+        "he": "נתיבות המשפט, חידושים על שולחן ערוך חושן משפט רל״ז:ב׳",
+        "quote": "ולקנותו בזול. והרמב\"ן חולק",
+        "url": "https://www.sefaria.org/Netivot_HaMishpat%2C_Hidushim_on_Shulchan_Arukh%2C_Choshen_Mishpat.237.2"
+      },
+      {
+        "ref": "Teshuvot Bayit Chadash, HaYeshanot 61:3",
+        "he": "תשובות בית חדש, הישנות ס״א:ג׳",
+        "quote": "ריוח גדול דלא נמצא במקום אחר חשיב כהפקר ומציא'",
+        "url": "https://www.sefaria.org/Teshuvot_Bayit_Chadash%2C_HaYeshanot.61.3"
+      }
+    ],
+    "evidenceSha256": "8c62ebf39d579a375f8959d99bbbf6e9a64a2806b281da7403ad9a2a5d60f361"
+  },
+  "cm-264-4": {
+    "cat": "R",
+    "en": "Sema discusses an animal escaping on its own. Chatam Sofer calls for expert valuation of efforts to obtain a loan extension. Neither apportions the benefit where one rescuer keeps the animal afloat for another.",
+    "he": "הסמ״ע דן בחמור שעלה מאליו. החתם סופר מצריך שומת בקיאים להשתדלות בדחיית פירעון הלוואה. אין כאן חלוקת התועלת כשאחד החזיק בחמור עד שהשני העלהו.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 264:12",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט רס״ד:י״ב",
+        "quote": "וחמור חבירו עלה מאליו",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.264.12"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 60:9",
+        "he": "שו\"ת חתם סופר, חושן משפט ס׳:ט׳",
+        "quote": "שישומו ג' בקיאים כמה ראוי ליתן שכר טרחה",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.60.9"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume VII 102:11",
+        "he": "שו\"ת במראה הבזק חלק שביעי ק״ב:י״א",
+        "quote": "שבמקום שעשה עמו טובה צריך לשלם לו שכרו",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_VII.102.11"
+      }
+    ],
+    "evidenceSha256": "2c9ff5982dc1121c5aa5d979b4eb1089c038b1184eadfe37847c1b1f374be0bc"
+  },
+  "cm-290-15": {
+    "cat": "D",
+    "en": "Sema quotes Maggid Mishneh on court permission. Taz questions extending that permission to charity with no gain in standing. Chatam Sofer considers the family’s standing in a burial expense dispute.",
+    "he": "הסמ״ע מצטט את המגיד משנה על רשות בית דין. הט״ז מסתייג מהחלת הרשות על צדקה בלי חשיבות ליתומים. החתם סופר שוקל את כבוד המשפחה בהוצאות קבורה.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 290:43",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט ר״צ:מ״ג",
+        "quote": "אבל אם לטלו רשות מב\"ד רשאין",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.290.43"
+      },
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Choshen Mishpat 290:3",
+        "he": "טורי זהב על שולחן ערוך חושן משפט ר״צ:ג׳",
+        "quote": "אין חילוק בין ב\"ד לאפטרופס",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Choshen_Mishpat.290.3"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Yoreh De'ah 330:7",
+        "he": "שו\"ת חתם סופר, יורה דעה ש״ל:ז׳",
+        "quote": "יש להוציא גם מיתומים קטנים לאחשובינהו",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Yoreh_De%27ah.330.7"
+      }
+    ],
+    "evidenceSha256": "4fc8ec3a43f3934002d7f34a51ebf7f6156d2f8b3fff181b058a69610fcf2261"
+  },
+  "cm-291-8": {
+    "cat": "G",
+    "en": "Sema describes neighbors catching the thieves. Divrei Rivot distinguishes summoning free help from paying for it. The same timely response would make the bell a plausible parallel.",
+    "he": "הסמ״ע מתאר שכנים המשיגים את הגנבים. דברי ריבות מבחין בין קריאה לעזרה חינם לתשלום. אם הפעמון מביא אותה עזרה בזמן, נראה שיש מקום לדמותו לצעקה.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 291:13",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט רצ״א:י״ג",
+        "quote": "היו רודפים אחרי הגנבי' והיו משיגין אותן",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.291.13"
+      },
+      {
+        "ref": "Divrei Rivot 292:2",
+        "he": "דברי ריבות רצ״ב:ב׳",
+        "quote": "שומר חנם קורא רעים ומביא מקלות בחנם",
+        "url": "https://www.sefaria.org/Divrei_Rivot.292.2"
+      }
+    ],
+    "evidenceSha256": "68a7d0a418d8cfc5ce69721d5b9aed4bca71dfac05ca9ec9a6942f115b059bec"
+  },
+  "cm-292-18": {
+    "cat": "D",
+    "en": "Sema distinguishes selling early from salvaging the deposit when the threat actually arrives. Shoel uMeshiv explains that the owner could move it to a market unaffected by the loss.",
+    "he": "הסמ״ע מבחין בין מכירה מוקדמת להצלה בהגיע זמן ההפסד. השואל ומשיב מסביר שבעל הפיקדון עשוי להעבירו לשוק אחר שאינו נפגע.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 292:40",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט רצ״ב:מ׳",
+        "quote": "אבל בהגיע זמן הזול או האונס בודאי",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.292.40"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura V 22:5",
+        "he": "שואל ומשיב מהדורא חמישאה כ״ב:ה׳",
+        "quote": "שיבא בעל הפקדון ויקחם למקום אחר",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_V.22.5"
+      }
+    ],
+    "evidenceSha256": "afef0d97fc8421c44353a5b32a2503cd67a85b7d0af861044c7e8af9d3431052"
+  },
+  "cm-300-1": {
+    "cat": "D",
+    "en": "Sema says a third person could claim the unmarked purse. Admat Kodesh contrasts a single bundle delivered together, where the custodian had less reason to distinguish depositors.",
+    "he": "הסמ״ע מסביר ששלישי עלול לתבוע את הכיס שלא סומן. אדמת קודש דן לעומת זאת במסירה משותפת בכרך אחד כשלא היה לשומר לדקדק.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 300:2",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט ש׳:ב׳",
+        "quote": "ולא סגי שיכתוב בעל המאתים לחוד",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.300.2"
+      },
+      {
+        "ref": "Admat Kodesh, Choshen Mishpat 60:6",
+        "he": "אדמת קודש, חושן משפט ס׳:ו׳",
+        "quote": "בשנים שהפקידו זה בפני זה בכרך א'",
+        "url": "https://www.sefaria.org/Admat_Kodesh%2C_Choshen_Mishpat.60.6"
+      }
+    ],
+    "evidenceSha256": "82b16202c96399bb921d0b1a131cc29d9fbdbd1d1425f3dfba7b3ea4c03fe8f6"
+  },
+  "cm-308-4": {
+    "cat": "G",
+    "en": "Sema compares equal weights with unequal volumes. Tashbetz III 106 distinguishes lighter barley from equal weight with extra bulk. Applying this weighing test at 180 is an inference.",
+    "he": "הסמ״ע משווה משקלים שווים בנפחים שונים. התשב״ץ מבחין בין שעורים קלות יותר לבין משקל שווה בתוספת נפח. החלת המבחן על מאה ושמונים היא הסקה.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 308:10",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט ש״ח:י׳",
+        "quote": "וכשמניח עליה שעורים כמשקל החיטין יתוסף המדה",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.308.10"
+      },
+      {
+        "ref": "Sefer HaTashbetz, Part III 106:2",
+        "he": "ספר התשב\"ץ, חלק שלישי ק״ו:ב׳",
+        "quote": "תקלא בתקלא ונפחא הוי תוספת",
+        "url": "https://www.sefaria.org/Sefer_HaTashbetz%2C_Part_III.106.2"
+      }
+    ],
+    "evidenceSha256": "28e0ce7b6e0b60082532048958ef2df6268fe9e7015d0290fbbfbc544bc2a473"
+  },
+  "cm-311-6": {
+    "cat": "G",
+    "en": "Sema links the grievance to unfamiliarity. With a regular buyer this ground weakens. Maharsham invokes unloading midway in a payment dispute, which leaves the personal grievance separate.",
+    "he": "הסמ״ע תולה את התרעומת בחוסר היכרות. אצל קונה מוכר נימוק זה נחלש. המהרש״ם מזכיר פריקה בחצי הדרך בדיון על התשלום, שאלה נפרדת מן התרעומת.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 311:12",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט שי״א:י״ב",
+        "quote": "איש אחר שלא הורגל עמו",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.311.12"
+      },
+      {
+        "ref": "Teshuvot Maharsham Volume II 207:2",
+        "he": "שו\"ת מהרש\"ם חלק ב ר״ז:ב׳",
+        "quote": "בשוכר ספינה ופרקה בחצי הדרך",
+        "url": "https://www.sefaria.org/Teshuvot_Maharsham_Volume_II.207.2"
+      }
+    ],
+    "evidenceSha256": "0d830fdf0e23ae4c3e2f17b91941dafe2bdc8387846a4ede5f9d34bdefce3808"
+  },
+  "cm-312-7": {
+    "cat": "D",
+    "en": "Pitchei Teshuva reports Mahara Sasson’s restriction after prepayment and expressly notes disagreement. Maharam permits substitution on the lease terms he discusses without isolating prepayment.",
+    "he": "פתחי תשובה מביא את הגבלת מהר״א ששון כשהשכר שולם מראש ומציין שהדין אינו מוסכם. המהר״ם מתיר החלפה בתנאי השכירות שלפניו בלי לבודד את שאלת הקדמת השכר.",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 312:5",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט שי״ב:ה׳",
+        "quote": "שאם השוכר כבר הקדים השכר שא\"י להעמיד אחר במקומו",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.312.5"
+      },
+      {
+        "ref": "Teshuvot Maharam, Cremona Edition 259:1",
+        "he": "תשובות מהר\"ם, דפוס קרימונה רנ״ט:א׳",
+        "quote": "יכול להשכירו לאדם אחר במקומו אם ירצה",
+        "url": "https://www.sefaria.org/Teshuvot_Maharam%2C_Cremona_Edition.259.1"
+      },
+      {
+        "ref": "Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 312:6",
+        "he": "נתיבות המשפט, ביאורים על שולחן ערוך חושן משפט שי״ב:ו׳",
+        "quote": "השוכר כבר הקדים השכר",
+        "url": "https://www.sefaria.org/Netivot_HaMishpat%2C_Beurim_on_Shulchan_Arukh%2C_Choshen_Mishpat.312.6"
+      }
+    ],
+    "evidenceSha256": "238b56f32d2223657add1828ced618d1c4b56e9c9f26047a53a57409d3820928"
+  },
+  "cm-321-1": {
+    "cat": "R",
+    "en": "Sema contrasts a dry local spring with failure of the main river. Maharsham tests regional loss where several leases are involved. Neither fixes how much irrigation must survive.",
+    "he": "הסמ״ע מבחין בין מעיין מקומי שיבש להפסקת הנהר הגדול. המהרש״ם בוחן מכת מדינה בכמה שכירויות. אין כאן שיעור להשקיה שנותרה.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 321:3",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט שכ״א:ג׳",
+        "quote": "דאלו פסק הוה מכת מדינה",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.321.3"
+      },
+      {
+        "ref": "Teshuvot Maharsham Volume III 180:2",
+        "he": "שו\"ת מהרש\"ם חלק ג ק״פ:ב׳",
+        "quote": "שכר אורדנא גדולה עם ג' קטנות",
+        "url": "https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.180.2"
+      }
+    ],
+    "evidenceSha256": "9caebd4fbd988b6684e7db3fe1e38347aa27667740b9cb691edf0b5781f2a151"
+  },
+  "cm-333-4": {
+    "cat": "R",
+    "en": "Shakh discusses the cost of completion and the contract ceiling. Uziel quotes the Rosh on difficulty finding another craftsman. Neither sets a quarter-work payment for this price change.",
+    "he": "הש״ך דן בעלות ההשלמה ובגבול השכר המוסכם. הרב עוזיאל מביא את הרא״ש על קושי במציאת אומן חלופי. לא נקבע כאן התשלום על רבע עבודה בשינוי מחיר זה.",
+    "sources": [
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Choshen Mishpat 333:21:1",
+        "he": "שפתי כהן על שולחן ערוך חושן משפט של״ג:כ״א:א׳",
+        "quote": "יותר ממה שפסק עמו א\"צ לשלם לו מכיסו",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Choshen_Mishpat.333.21.1"
+      },
+      {
+        "ref": "Mishpetei Uziel, Volume IV, Choshen Mishpat 42:28",
+        "he": "משפטי עוזיאל, חלק ד, חושן משפט מ״ב:כ״ח",
+        "quote": "לא היה מוצא אומן שהיה נכנס למלאכת חברו",
+        "url": "https://www.sefaria.org/Mishpetei_Uziel%2C_Volume_IV%2C_Choshen_Mishpat.42.28"
+      }
+    ],
+    "evidenceSha256": "343f02bfd0c36b28332a42c0f2b7457684c224a8c1bde3eff94449dea1aaadd9"
+  },
+  "cm-334-4": {
+    "cat": "D",
+    "en": "Taz quotes Rashba assessing the particular teacher’s preference. Chatam Sofer invokes the preference for study to explain full pay in a comparison with another mitzvah.",
+    "he": "הט״ז מביא את הרשב״א הבוחן את העדפת המלמד המסוים. החתם סופר נעזר בהעדפת הלימוד כדי להסביר שכר מלא בהשוואה למצווה אחרת.",
+    "sources": [
+      {
+        "ref": "Turei Zahav on Shulchan Arukh, Choshen Mishpat 334:4",
+        "he": "טורי זהב על שולחן ערוך חושן משפט של״ד:ד׳",
+        "quote": "ואם לאו נותן לו שכרו כפועל בטל",
+        "url": "https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh%2C_Choshen_Mishpat.334.4"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 176:4",
+        "he": "שו\"ת חתם סופר, חושן משפט קע״ו:ד׳",
+        "quote": "דנותן לו שכרו משלם דיותר נח",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.176.4"
+      }
+    ],
+    "evidenceSha256": "db48bcff1fa6a4422a4df3c03e57e312a1c323a1b8be1559b994a3c46cb13f4c"
+  },
+  "cm-346-12": {
+    "cat": "D",
+    "en": "Netivot distinguishes service owed to this borrower from an hour another resident could claim. Shoel uMeshiv examines inability to decline service in a dispute about rotating slaughterers.",
+    "he": "נתיבות המשפט מבחין בין חיוב כלפי השואל המסוים לשעה שתושב אחר יכול לתבוע. השואל ומשיב בוחן חוסר אפשרות להישמט בשאלה על שוחטים המתחלפים במשמרות.",
+    "sources": [
+      {
+        "ref": "Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 346:3",
+        "he": "נתיבות המשפט, ביאורים על שולחן ערוך חושן משפט שמ״ו:ג׳",
+        "quote": "כשהאחר צריך להשתלם הוי כשכיר לו כולו לזמן ההוא",
+        "url": "https://www.sefaria.org/Netivot_HaMishpat%2C_Beurim_on_Shulchan_Arukh%2C_Choshen_Mishpat.346.3"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura III 2:18:1",
+        "he": "שואל ומשיב מהדורא תליתאה ב׳:י״ח:א׳",
+        "quote": "שא\"י להשמט זה מזה הוה שמירה בבעלים",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_III.2.18.1"
+      }
+    ],
+    "evidenceSha256": "c2e6c98815b3bda27f34e65a2e25d08155e897fe6634d96226b6d02387dce82d"
+  },
+  "cm-348-1": {
+    "cat": "D",
+    "en": "Pitchei Teshuva cites Rabbenu Yonah on secretly taking one’s property back, emphasizing appearances. Benei Banim distinguishes the habit argument in Bach from Rambam’s general prohibition.",
+    "he": "פתחי תשובה מביא את רבנו יונה על לקיחת חפץ שלו בסתר ומדגיש את החשש שייראה כגנב. בני בנים מבחין בין נימוק ההרגל בב״ח לאיסור הכללי ברמב״ם.",
+    "sources": [
+      {
+        "ref": "Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 348:1",
+        "he": "פתחי תשובה על שולחן ערוך חושן משפט שמ״ח:א׳",
+        "quote": "אסור לגנוב את שלו מאחר הגנב שלא יראה כגנב",
+        "url": "https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh%2C_Choshen_Mishpat.348.1"
+      },
+      {
+        "ref": "Responsa Benei Banim, Volume II 47:13",
+        "he": "שו\"ת בני בנים, חלק שני מ״ז:י״ג",
+        "quote": "ולכן חילק הב\"ח בין גנבה לגזלה",
+        "url": "https://www.sefaria.org/Responsa_Benei_Banim%2C_Volume_II.47.13"
+      }
+    ],
+    "evidenceSha256": "3260477aba61960a89201a91eb145563fc46c8a84b3958cd34b3f60d80618538"
+  },
+  "cm-360-5": {
+    "cat": "D",
+    "en": "Ketzot records a dispute over stones incorporated into a building. Chavot Yair contrasts melting with a reversible change in a separate discussion about sacred objects.",
+    "he": "קצות החושן מביא מחלוקת באבנים שנקבעו בבניין. חוות יאיר מבחין בין התכה לשינוי החוזר בדיון נפרד בתשמישי קדושה.",
+    "sources": [
+      {
+        "ref": "Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 360:3:1",
+        "he": "קצות החושן על שולחן ערוך חושן משפט ש״ס:ג׳:א׳",
+        "quote": "דעת רש\"י דהוי שינוי וקנאו",
+        "url": "https://www.sefaria.org/Ketzot_HaChoshen_on_Shulchan_Arukh%2C_Choshen_Mishpat.360.3.1"
+      },
+      {
+        "ref": "Havot Yair 162:2",
+        "he": "חוות יאיר קס״ב:ב׳",
+        "quote": "אחר שהותכו פנים חדשים באו לכאן",
+        "url": "https://www.sefaria.org/Havot_Yair.162.2"
+      }
+    ],
+    "evidenceSha256": "82077d4fef272473f5684bd404d61e8b9e841152fe9e97b7d63c4de829cb63cb"
+  },
+  "cm-363-6": {
+    "cat": "D",
+    "en": "Chatam Sofer treats the family pattern and shared kitchen as evidence that the rooms were likely unavailable to renters. Sema explains a separate benefit to an owner from a house being occupied.",
+    "he": "החתם סופר רואה בשימוש המשפחתי ובמטבח המשותף ראיה לכך שהדירה כנראה לא עמדה להשכרה. הסמ״ע מסביר בנפרד את התועלת לבעלים מעצם יישוב הבית.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 363:15",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט שס״ג:ט״ו",
+        "quote": "ביתא מיתבא יתיב ושאייה יוכת שער",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.363.15"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 119:7",
+        "he": "שו\"ת חתם סופר, חושן משפט קי״ט:ז׳",
+        "quote": "מיוחדת לבני ביתו דוקא ולא לשתף עם אחרים במבשלת",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.119.7"
+      }
+    ],
+    "evidenceSha256": "19f4bdc292feda5e2310275098647f51474ed45169353cb5cb320eb75b1dfd44"
+  },
+  "cm-363-7": {
+    "cat": "R",
+    "en": "Sema explains why the cited exemption depends on absence of benefit. Shoel uMeshiv uses blackened walls to discuss a loss that triggers a larger claim. A single free alternative may differ from never renting.",
+    "he": "הסמ״ע מסביר מדוע הפטור הנזכר תלוי בהעדר הנאה. השואל ומשיב דן בהשחרת כתלים כהפסד המביא לחיוב רחב יותר. חלופה חינם חד פעמית עשויה להיות שונה ממי שאינו שוכר כלל.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 363:19",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט שס״ג:י״ט",
+        "quote": "כגון שהוא גברא דלא עביד לאגורי",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.363.19"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura IV 3:20:2",
+        "he": "שואל ומשיב מהדורא רביעאה ג׳:כ׳:ב׳",
+        "quote": "באיכא שחרורא דאשייתא מגלגלין את הכל",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.3.20.2"
+      }
+    ],
+    "evidenceSha256": "864b25c14d46f003ca1c32669b6e85b068dba40a507cd259307144a2951c1627"
+  },
+  "cm-381-1": {
+    "cat": "G",
+    "en": "In his explanation of the gloss, Sema treats leaning that prevents escape as more than indirect damage. Be’er Yitzchak cites the bench when comparing joint action in different fields of law. Applying the same causal test to four is our inference.",
+    "he": "הסמ״ע בהגהה מבאר שהישענות המונעת קימה אינה גרמא בלבד. באר יצחק מביא את הספסל בהשוואת מעשה משותף בתחומים שונים. החלת מבחן הסיבתיות על ארבעה היא הסקה שלנו.",
+    "sources": [
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 381:4",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט שפ״א:ד׳",
+        "quote": "לא אמרי' כחו לאו כגופו דמי",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.381.4"
+      },
+      {
+        "ref": "Be'er Yitzchak, Orach Chayim 14:42",
+        "he": "באר יצחק, אורח חיים י״ד:מ״ב",
+        "quote": "חמשה שישבו על הספסל ושברוהו",
+        "url": "https://www.sefaria.org/Be%27er_Yitzchak%2C_Orach_Chayim.14.42"
+      }
+    ],
+    "evidenceSha256": "210201e65dc87dae57ecec6dbc968ec5b9d51cc1d820a772d3b0e1bb41bb59cc"
+  }
+}
