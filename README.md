@@ -27,7 +27,7 @@ Each seif has source quotations, editable readings and Lean checks. The new read
 | [Seder HaGet](results/get/README.md) | 101 | 100 | 309 / 309 | 4 | [Scan](results/consistency/get/README.md) · [Cases](ShulchanAruch/SederHaGet/Cases.lean) |
 | [Seder Halitzah](results/halitzah/README.md) | 57 | 57 | 143 / 143 | 1 | [Scan](results/consistency/halitzah/README.md) · [Cases](ShulchanAruch/SederHalitzah/Cases.lean) |
 
-Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Even HaEzer studies cover 3 alerts and 160 context comparisons. Questions remain open at 50:1, 118:19 and 164:6.
+Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Even HaEzer studies cover 3 alerts and 160 context comparisons. [Follow-up studies of 50:1, 118:19 and 164:6](results/consistency/eh/refinements.md) compare the responsa and identify the limits of each reading.
 
 Each operational row has a reading, question and result. In the Even HaEzer tables, these appear beside the quoted words as `reading / issue = result`. Within one seif, different results for the same issue can trigger a comparison. Different readings remain separate. The [registry](rules/consistency/books.json) requires complete mappings. Seifim that only point elsewhere remain in the index with zero operational rows.
 

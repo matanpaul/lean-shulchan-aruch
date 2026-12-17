@@ -61,13 +61,36 @@ def source_index(rows):
     return index
 
 
+def text_passages(payload):
+    """Map a Sefaria v3 Hebrew response to its own reference and numbered children."""
+    base = payload["ref"]
+    require(payload["sections"] == payload["toSections"], f"Range lookup {base}")
+    level = len(payload["sections"])
+    names = payload["sectionNames"]
+    category = ("Commentary" if "Commentary" in payload["categories"]
+                else payload["categories"][0])
+
+    def walk(text, ref, depth):
+        yield dict(ref=ref, he=text, category=category,
+                   heVersionTitle=version["versionTitle"], heLicense=version["license"])
+        if isinstance(text, list):
+            # Only the already addressed portion may include folio numbers.
+            require(depth < len(names) and names[depth] != "Daf", f"Non-numeric index at {ref}")
+            for number, child in enumerate(text, 1):
+                yield from walk(child, ref + (":" if depth else " ") + str(number), depth + 1)
+
+    for version in payload["versions"]:
+        if version["language"] == "he":
+            yield from walk(version["text"], base, level)
+
+
 def fetch(lookup):
-    if lookup == "v3/Beit_Yosef,_Choshen_Mishpat.253":
-        path = "v3/texts/Beit_Yosef,_Choshen_Mishpat.253?version=hebrew"
+    if lookup.startswith("v3/"):
+        slug = lookup[3:]
+        require(re.fullmatch(r"[A-Za-z_,.0-9'()-]+", slug), f"Invalid text lookup {lookup}")
+        path = "v3/texts/" + quote(slug) + "?version=hebrew"
         with urlopen("https://www.sefaria.org/api/" + path, timeout=45) as stream:
-            v = json.load(stream)["versions"][0]
-        return [dict(ref="Beit Yosef, Choshen Mishpat 253:50", he=v["text"][49],
-                     heVersionTitle=v["versionTitle"], heLicense=v["license"])]
+            return list(text_passages(json.load(stream)))
     require(re.fullmatch(r"[A-Za-z_,.0-9]+", lookup), f"Invalid lookup {lookup}")
     url = "https://www.sefaria.org/api/links/" + quote(lookup) + "?with_text=1"
     with urlopen(url, timeout=45) as stream:
@@ -212,6 +235,8 @@ def render(code, kind, cases, sources):
                 f"[בדיקות הקלט](../../../ShulchanAruch/{SUPPORTED[code]}/PairWitnesses.lean) · "
                 f"[ניסויי תחולה](../../../ShulchanAruch/{SUPPORTED[code]}/ReviewCases.lean)", ""])
     opened = [f"{s}:{k} ({a}, {b})" for (s, k, a, b), r in rows if r["reason"] == "open"]
+    if code == "eh":
+        out += ["[עיון נוסף בשלוש השאלות הפתוחות](refinements.md)", ""]
     if opened:
         out += ["**נשארו פתוחים** · " + " · ".join(opened), ""]
     for (s, k, a, b), r in rows:
@@ -229,6 +254,40 @@ def render(code, kind, cases, sources):
     return "\n".join(out)
 
 
+def followup(reviews, sources, topics):
+    """Read the three questions in the specified order, using the same evidence ledger."""
+    out = ["# Even HaEzer · Three open questions", "",
+           "[Context comparisons](context-review.md) · [Alerts](competition.md) · "
+           "[Lean experiments](../../../ShulchanAruch/EvenHaEzer/ReviewCases.lean) · "
+           "[Evidence](../../../rules/commentary/eh/sources.tsv)", "",
+           "Each question starts with the original pair. The examples test specific readings. "
+           "They leave the baseline unchanged and provide no practical ruling. "
+           "Differences in wording refer to the digital texts cited here. "
+           "They have not been checked against images of the printed editions.", ""]
+    seen = set()
+    for topic in topics:
+        key = tuple(int(topic[name]) for name in KEY.split())
+        require(key in reviews and key not in seen, f"Invalid follow-up {key}")
+        seen.add(key)
+        r = reviews[key]
+        s, k, a, b = key
+        sequence = topic["sequence"].split()
+        group = r["studies"]
+        require(sequence and len(sequence) == len(set(sequence)) and set(sequence) <= group.keys(),
+                f"Unknown or repeated reading {key}")
+        out += [f"## {s}:{k} · {topic['title']}", "",
+                f"- **{a}** · `{r['result_a']}` · {r['excerpts'][0]}",
+                f"- **{b}** · `{r['result_b']}` · {r['excerpts'][1]}", "",
+                topic["analysis"], "", topic["remaining"], "", r["note"], ""]
+        for name in sequence:
+            study = group[name]
+            out += [f"### {study['title']} · {VIA[study['via']]}", "", study["note"], "",
+                    *citations(study, sources), ""]
+    require(seen == {k for k, r in reviews.items() if r["reason"] == "open"},
+            "Review each open Even HaEzer pair individually")
+    return "\n".join(out)
+
+
 def build(code, online=False):
     src = ROOT / "rules/commentary" / code
     sources = source_index(table(src / "sources.tsv", SOURCE))
@@ -238,6 +297,9 @@ def build(code, online=False):
         verify_sources(sources)
     results = ROOT / "results/consistency" / code
     files = {results / path: render(code, kind, reviews, sources) for kind, path in KINDS.items()}
+    if code == "eh":
+        topics = table(src / "followup.tsv", KEY + " title analysis remaining sequence")
+        files[results / "refinements.md"] = followup(reviews, sources, topics)
     files[results / "review.jsonl"] = "".join(
         json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for _, r in sorted(reviews.items()))
     files[ROOT / "ShulchanAruch" / SUPPORTED[code] / "PairWitnesses.lean"] = witnesses(code, reviews)

@@ -2,13 +2,15 @@
 
 [סריקה](README.md) · [המחקר המשלים](competition.md) · [מראי מקום](../../../rules/commentary/eh/sources.tsv) · [מפתח השורות](../../../rules/review/eh/pairs.tsv) · [נתוני הבדיקה](review.jsonl)
 
-160 זוגות · פירוש מפורש 56 · מובא בשם מקור אחר 36 · יישום מוצע 67 · גבול הראיה 1
+160 זוגות · פירוש מפורש 56 · מובא בשם מקור אחר 35 · יישום מוצע 67 · גבול הראיה 2
 
 מחקר פרשני בלבד. המספרים מציינים שורות באותו סעיף. הסיווג מתאר את בסיס ההסבר. התאמתו למודל היא עבודת העורכים. מראה מקום לתשובה מכלי שני מיוחס למקור המביא אותה. הסריקה המקורית נשמרת ואין כאן הכרעה למעשה.
 
-בכל זוג נבדק פירוש. ב־58 זוגות נבדק גם קטע מתשובה במקור, לרבות השוואות למקרים אחרים. יתר ההפניות לתשובות הן דרך מקורות ביניים.
+בכל זוג נבדק פירוש. ב־59 זוגות נבדק גם קטע מתשובה במקור, לרבות השוואות למקרים אחרים. יתר ההפניות לתשובות הן דרך מקורות ביניים.
 
 [מדריך לקריאת המחקר](../../../rules/review/PAIR_REVIEW.md) · [בדיקות הקלט](../../../ShulchanAruch/EvenHaEzer/PairWitnesses.lean) · [ניסויי תחולה](../../../ShulchanAruch/EvenHaEzer/ReviewCases.lean)
+
+[עיון נוסף בשלוש השאלות הפתוחות](refinements.md)
 
 **נשארו פתוחים** · 50:1 (1, 4) · 118:19 (14, 15)
 
@@ -305,13 +307,15 @@
 
 `main / return` · גבול הראיה
 
-- **1 · קידושין ודאיים שבטלו בהמשך** · `no` · המקדש את האשה בין שחזרה היא בה ובין שחזר הוא בין שמת הוא בין שמתה היא או שגירשה אין הקדושין חוזרין לעולם אפילו קדשה באלף דינר הרי הם מתנה גמורה שאין לה חזרה
-- **4 · קידושי ספק הטעונים גט** · `yes` · וכן אם היו קדושי ספק
+- **1 · קידושין שחלו בוודאות והקשר הסתיים** · `no` · המקדש את האשה בין שחזרה היא בה ובין שחזר הוא בין שמת הוא בין שמתה היא או שגירשה אין הקדושין חוזרין לעולם אפילו קדשה באלף דינר הרי הם מתנה גמורה שאין לה חזרה
+- **4 · ספק בחלות הקידושין מתחילה** · `yes` · וכן אם היו קדושי ספק
 
-הבית שמואל מקשה על ההשבה הגורפת בספק משום חשש טעות בקידושי אחותה ומציע קריאה מצומצמת במרדכי. אין מכאן הכרעה בכל ספק.
+החלקת מחוקק והבית שמואל מקשים על השבה גורפת כשצריך גט מספק. החתם סופר מפריד בין חשש הטעות בדין האחות לנטל הראיה הממונית. אפשר להשיב גם כשנדרש גט אם המחזיק לא הרים את הנטל המוטל עליו. כשהנטל על התובע אין הספק לבדו מוציא ממון. היקף ההשבה נותר תלוי במקרה ובשיטה.
 
 - [Beit Shmuel 50:5](https://www.sefaria.org/Beit_Shmuel.50.5) · ״דהא בקדושי ספק צריכה גט״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 50:5](https://www.sefaria.org/Beit_Shmuel.50.5) · ״היכא דלא שייך החשש שמא יאמרו״ · Vilna, 1876 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:105:8](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.8) · ״אבל מעיקור הדין צריך להחזיר״ · Pressburg, 1855-1864 · Public Domain
+- [Arukh HaShulchan, Even HaEzer 50:5](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.50.5) · ״מוטב יותר לאוקמיה אדינא״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
 
 ### יישוב חלופי בבית שמואל · יישום מוצע
 
@@ -319,6 +323,144 @@
 
 - [Beit Shmuel 50:5](https://www.sefaria.org/Beit_Shmuel.50.5) · ״כגון קדושי ספק לא מפקיעין ממונו״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 50:5](https://www.sefaria.org/Beit_Shmuel.50.5) · ״אבל נ"ל עיקר כמ"ש״ · Vilna, 1876 · Public Domain
+
+### שואל ומשיב שם, פסקאות ד וז, שווי היתר על פרוטה · פירוש מפורש
+
+במהלך נוסף הוא מבחין בין פרוטת הקניין לבין יתרת השווי, ומבסס בספק השבה לפחות של היתרה. בהמשך הוא מציע שכאשר נאמר במפורש שכל הכיכר לשם קניין אין לחלקה. אין להפוך את הסברו לחיוב קבוע לנכות פרוטה מכל סכום.
+
+- [Shoel uMeshiv Mahadura VI 32:4](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.32.4) · ״יכול לחזור על כל פנים ממה שנתן יותר״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura VI 32:7](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.32.7) · ״דפרוטה היא מתורת קנין והמותר הוא מתורת שווי״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura VI 32:7](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.32.7) · ״שאמר בפירוש דכל הככר הוא לשם קנין״ · Lemberg, 1865-1890 · Public Domain
+
+### ערוך השולחן אה״ע נ, ד–ו · פירוש מפורש
+
+ערוך השולחן מקיים במפורש את דברי הבית יוסף. הוא מבחין בין ודאי קידושין מדרבנן בקטנה לבין ספק חלות, ומוסיף בעקבות המקנה שהחשש לטעות פועל בשני הכיוונים. הוא דן גם בטעם המבוסס על חזקת פנויה ומסתייג מהחלתו להלכה על מי שכבר נישאה. אין כאן היתר להינשא בלי גט.
+
+- [Arukh HaShulchan, Even HaEzer 50:5](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.50.5) · ״דיו שנגזור בוודאי קדושין ולא בספק״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
+- [Arukh HaShulchan, Even HaEzer 50:5](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.50.5) · ״וכיון שיש גזירה בשני הצדדים״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
+- [Arukh HaShulchan, Even HaEzer 50:6](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.50.6) · ״ואע"ג דלא קיי"ל כן לדינא״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
+
+### בני אהובה, הלכות אישות כה, ד · פירוש מפורש
+
+לאחר שהוא מפקפק בכוחה של חזקת ״כאן נמצאו״ לבטל את הקידושין בוודאות, הוא מקיים במפורש את דין ההשבה בספק. שני הספקות נוגעים לגזרה עצמה. שמא לא חלו הקידושין, וגם אם חלו, שמא איש לא יטעה. לפיכך הוא מפרש את הטור בעניין החזרת הכסף גם כשנצרך גט.
+
+- [Benei Ahuvah on Mishneh Torah, Marriage 25:4:1](https://www.sefaria.org/Benei_Ahuvah_on_Mishneh_Torah,_Marriage.25.4.1) · ״דבקדושי ספק קידושין הדרי״ · Friedberg Edition · Public Domain
+- [Benei Ahuvah on Mishneh Torah, Marriage 25:4:1](https://www.sefaria.org/Benei_Ahuvah_on_Mishneh_Torah,_Marriage.25.4.1) · ״מי יימר דיטעו ויאמרו״ · Friedberg Edition · Public Domain
+- [Benei Ahuvah on Mishneh Torah, Marriage 25:4:1](https://www.sefaria.org/Benei_Ahuvah_on_Mishneh_Torah,_Marriage.25.4.1) · ״נפק"מ להחזרת כסף הקידושין״ · Friedberg Edition · Public Domain
+
+### שו״ת חתם סופר אה״ע א, קה, פסקה ח · פירוש מפורש
+
+החתם סופר מפריד בין שאלת הבעלות לגזרת אחותה. במום שנמצא ברשות האב מוטל עליו להביא ראיה כדי להחזיק בכסף. לעומת זאת, בספק מתי בגרה הבת, לשיטת שמואל עצם רשות האב מסופקת. אין להניח שהספק נולד ברשותו כדי להוציא ממנו. המוציא נושא בראיה גם כשהגזרה אינה חוסמת השבה.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:105:8](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.8) · ״וכל שנולד הספק ברשותו עליו להביא ראי'״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:105:8](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.8) · ״לא נולד הספק ברשות האב״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:105:8](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.8) · ״המוציא מחברו עליו הראי'״ · Pressburg, 1855-1864 · Public Domain
+
+### שו״ת חתם סופר אה״ע א, קה, גוף השאלה וסיום התשובה · גבול הראיה
+
+השאלה המעשית עוסקת במום של האיש שנודע אחרי הנישואין ולפני בעילה, בגט ובתביעת הטבעת. החתם סופר נוטה לחיוב ומציע פשרה. הדיון בספק קידושין שבפסקאות ו וח מפורש, אך תוצאת המעשה אינה פסק המחייב השבה מלאה בכל ספק מן האירוסין.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:105:2](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.2) · ״נתגלה לה מום בהאיש״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:105:12](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.12) · ״בנידון שלפנינו יראה לבצוע הריב״ · Pressburg, 1855-1864 · Public Domain
+
+### רבי עקיבא איגר, חידושים לכתובות עה ע״א, אותיות לא–לב · פירוש מפורש
+
+באחד ממהלכיו, אם צריכה גט מדין חזקה וטענת ברי, החשש באחותה מונע השבה והמשנה מתפרשת לעניין כתובה בלבד. ליישוב הרי״ף הוא מציע שלפי ״כאן נמצא״ כלל אינה טעונה גט. במהלך נוסף הוא מבחין בין ידיעה עצמית של האב לבין הסתמכות על דברי בתו. אלו חלופות בביאור הסוגיה.
+
+- [Chiddushei Rabbi Akiva Eiger on Ketubot 75a:1](https://www.sefaria.org/Chiddushei_Rabbi_Akiva_Eiger_on_Ketubot.75a.1) · ״אין מחזירין הקידושין דשמא יאמרו״ · Chiddushei Rabbi Akiva Eiger, Warsaw 1892 · Public Domain
+- [Chiddushei Rabbi Akiva Eiger on Ketubot 75a:1](https://www.sefaria.org/Chiddushei_Rabbi_Akiva_Eiger_on_Ketubot.75a.1) · ״אם האב טוען ברי א"צ להחזיר״ · Chiddushei Rabbi Akiva Eiger, Warsaw 1892 · Public Domain
+- [Chiddushei Rabbi Akiva Eiger on Ketubot 75a:1](https://www.sefaria.org/Chiddushei_Rabbi_Akiva_Eiger_on_Ketubot.75a.1) · ״ברי דעפ"י בתו לא מהני״ · Chiddushei Rabbi Akiva Eiger, Warsaw 1892 · Public Domain
+
+### חידושי הרמב״ן בבא בתרא קמה ע״א בשם תשובת גאון · מובא בשם מקור אחר
+
+הגאון המובא ברמב״ן מבחין בין מיאון, שבו קרובותיה מותרות, לבין קטנה היוצאת בגט, שבה נוהגת גזרת אמימר. זו נקודת המוצא להשוואת החלקת מחוקק. אין כאן תשובה ישירה על קידושי ספק של גדולה.
+
+- [Chiddushei Ramban on Bava Batra 145a:1](https://www.sefaria.org/Chiddushei_Ramban_on_Bava_Batra.145a.1) · ״מצאתי תשובה לגאון ז"ל״ · Chiddushei HaRamban, Jerusalem 1928-29 · Public Domain
+- [Chiddushei Ramban on Bava Batra 145a:1](https://www.sefaria.org/Chiddushei_Ramban_on_Bava_Batra.145a.1) · ״אבל קטנה יוצאה בגט כיון דאסור בקרובותיה״ · Chiddushei HaRamban, Jerusalem 1928-29 · Public Domain
+
+### שו״ת מהרי״ל סא ושו״ת רדב״ז ו, ב׳קמד · גבול הראיה
+
+הנישואין כדוגמה למצב בלי גזרה שנויים במחלוקת. המהרי״ל מביא מסורת של החזרה בנשואה בתשובה על מות בני הזוג בשנה השנייה ותקנת הקהילות. הרדב״ז מחיל את החשש גם בנשואה ומוסיף נימוק של קניין גמור. שתי התשובות תוחמות את הדוגמה של הבית שמואל ואינן פסק בספק חלות. במספור מהדורת קרקוב כאן מהרי״ל סא, ואילו החלקת מחוקק מציין סד.
+
+- [Teshuvot Maharil 61:1](https://www.sefaria.org/Teshuvot_Maharil.61.1) · ״שמתה הבת תוך שנה שניה תחלה״ · She'elot uTeshuvot Maharil. Krakow, 1881 · Public Domain
+- [Teshuvot Maharil 61:2](https://www.sefaria.org/Teshuvot_Maharil.61.2) · ״אבל בנשואה קידושין נמי הדרי״ · She'elot uTeshuvot Maharil. Krakow, 1881 · Public Domain
+- [Teshuvot HaRadbaz Volume 6 2144:5](https://www.sefaria.org/Teshuvot_HaRadbaz_Volume_6.2144.5) · ״גם בנשואה איכא טעמא דשמא יאמרו״ · Teshuvot HaRadbaz, Warsaw 1882 · Public Domain
+- [Chelkat Mechokek 50:5](https://www.sefaria.org/Chelkat_Mechokek.50.5) · ״הרב מהרי"ל בתשובה סי' ס"ד״ · Vilna, 1876 · Public Domain
+
+### בית מאיר אה״ע נ, ב · פירוש מפורש
+
+הבית מאיר בוחן הבדל בין חזרה מחמת אומדן דעת לבין השבה מחמת ספק בזכייתה. במקרה השני השומע עשוי להבין שהכסף חזר מחמת הספק ועדיין נותר ספק בקידושין. הוא מסיים בצריך עיון, ולכן אין למנותו כפוסק להשבה.
+
+- [Beit Meir on Shulchan Arukh, Even HaEzer 50:2](https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh,_Even_HaEzer.50.2) · ״אבל במחויבת ליהדר מכח ספק ליכא למיגזר״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Beit Meir on Shulchan Arukh, Even HaEzer 50:2](https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh,_Even_HaEzer.50.2) · ״אין לבי מתיישב בכל אלה״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### חלקת מחוקק נ, ד ובית שמואל נ, ה · פירוש מפורש
+
+החלקת מחוקק דוחה את הכרח הראיה מכתובות משום חילופי ההסבר שם ומשווה לקטנה היוצאת בגט. הבית שמואל מעדיף לקרוא את המרדכי כמחייב השבה רק בהעדר חשש טעות באחותה. הוא גם מציע יישוב אחר למחבר, שלפיו אין מפקיעים ממון בשל החשש בלבד, ומעדיף את פירושו הראשון.
+
+- [Chelkat Mechokek 50:4](https://www.sefaria.org/Chelkat_Mechokek.50.4) · ״דהתם לא קאי במסקנ' תירוץ זה״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 50:5](https://www.sefaria.org/Beit_Shmuel.50.5) · ״לא מפקיעין ממונו מחמת החשש״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 50:5](https://www.sefaria.org/Beit_Shmuel.50.5) · ״אבל נ"ל עיקר כמ"ש״ · Vilna, 1876 · Public Domain
+
+### בית יוסף אה״ע נ, א בשם הגהות מרדכי ורש״י · מובא בשם מקור אחר
+
+הבית יוסף מביא את הגהות מרדכי על תנאי שלא התקיים ועל קידושי ספק. לפי הלשון המובאת, הכסף במקרים אלו לא ניתן כמתנה שאין להשיבה. רש״י מוסיף את הצורך בראיה. מכאן עדיין יש לברר על מי הראיה ואם גזרת אחותה מעכבת את ההשבה.
+
+- [Beit Yosef, Even HaEzer 50:1:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.50.1.1) · ״או בקידושי ספק מוכח״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+- [Beit Yosef, Even HaEzer 50:1:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.50.1.1) · ״דלכ"ע לאו לטיבועין ניתנו״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+
+### רש״י כתובות עו ע״ב, כלה בבית אביה ותנא תונא כלה · פירוש מפורש
+
+באוקימתת רב נחמן בר יצחק האב זקוק לראיה אף כדי להחזיק בכסף שכבר קיבל. בפירושו לדברי רמי בר יחזקאל רש״י תולה את נטל הראיה ברשות שבה נמצא המום. שם אין הוא חוזר בפירוש על חיוב ההשבה, ומכאן חשיבות המחלוקת אם האוקימתא עומדת למסקנה.
+
+- [Rashi on Ketubot 76b:3:1](https://www.sefaria.org/Rashi_on_Ketubot.76b.3.1) · ״שאם לא יביא ראיה יחזירם״ · Vilna Edition · Public Domain
+- [Rashi on Ketubot 76b:9:3](https://www.sefaria.org/Rashi_on_Ketubot.76b.9.3) · ״שמי שנמצא הסימפון ברשותו עליו להביא ראיה״ · Vilna Edition · Public Domain
+
+### ריטב״א קידושין עט ע״א וישועות יעקב המובא בחתם סופר קה, ח · מובא בשם מקור אחר
+
+הריטב״א מזכיר במפורש נפקות ממונית לפסק כרב, שאין האב זוכה בכסף. לפי דיווח החתם סופר, הישועות יעקב דייק מכך שלשמואל, החושש לקידושי האב ולקידושי הבת, אין האב מחזיר. שלילת השבה בכל קידושי ספק אינה כתובה בריטב״א והחתם סופר חולק על הדיוק.
+
+- [Ritva on Kiddushin 79a:8](https://www.sefaria.org/Ritva_on_Kiddushin.79a.8) · ״שאין האב זוכה בכסף קידושיה״ · Chiddushei haRitva, Munkatch, 1908. · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:105:8](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.8) · ״דלשמואל דהוה ספק קידושין אין מחזירי' הקידושי'״ · Pressburg, 1855-1864 · Public Domain
+
+### שו״ע אה״ע לט, ה ומב, ה וכן קיז, ח והגהת הרמ״א שם · גבול הראיה
+
+קידושין סתם כשנמצא מום פוסל עשויים להיות קידושי ספק. בפרידה נדרש גט מספק. בסימן קיז נידון נטל הראיה בטענת מומים לעניין הכתובה, והרמ״א מביא גם דעה המשנה אותו בטענת ודאי של האב. אין להעתיק מסימן קיז לבדו חיוב השבת כסף או להסיק מהשבה שהאשה פטורה מגט.
+
+- [Shulchan Arukh, Even HaEzer 39:5](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.39.5) · ״ונמצאו עליה אחד מן המומין הפוסלים בנשים״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Shulchan Arukh, Even HaEzer 42:5](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.42.5) · ״ואם לא רצה ליכנוס צריכה גט ממנו מספק״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Shulchan Arukh, Even HaEzer 117:8](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.117.8) · ״דאם האב טוען ודאי״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### שו״ת שואל ומשיב, מהדורה שתיתאה לב, פסקה ד · פירוש מפורש
+
+המחבר דן במפורש בקושיית החלקת מחוקק והבית שמואל. בנתינה רגילה הוא מסביר שהנותן מקבל עליו את גזרת חכמים, ולכן נחלש אומדן דעתו לקבל חזרה. כשהקידושין עצמם בספק, חוזרת לדעתו האומדנה שרצה בהשבה. הדיון מובא אגב תשובה. בתעתיק שלפנינו נכתב ג״ן אך מובאת הלשון של סימן נ.
+
+- [Shoel uMeshiv Mahadura VI 32:4](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.32.4) · ״דבקידושי ספק הקידושין חוזרין״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura VI 32:4](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.32.4) · ״ודלמא לא נתקדשה כלל״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura VI 32:4](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.32.4) · ״אומדנא דרצה שיחזרו לו״ · Lemberg, 1865-1890 · Public Domain
+
+### שו״ת חתם סופר אה״ע א, קה, פסקה ו · פירוש מפורש
+
+בתשובה מפורשת לחלקת מחוקק הוא מזהה גם סכנה הפוכה. אם הכסף יישאר בידה, השומע על הגט עלול לראות את הראשונים כקידושי ודאי ולהתיר את האחות בלי גט אם קידשה. בהשבה עם גט, מי ששמע על שני המעשים יכיר בספק. לשיטתו יש ראשונים שמקיימים את הראיה מבית האב גם למסקנה.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:105:6](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.6) · ״ה"נ איכא מכשול בהיפוך״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:105:6](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.6) · ״ובאמת הוה קידושי אחותה קידושי ספק״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:105:6](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.6) · ״טוב יותר שיחזיר דאז עכ"פ״ · Pressburg, 1855-1864 · Public Domain
+
+### מסקנת הבדיקה של סעיף נ, א · יישום מוצע
+
+יש בסיס מפורש להשבה גם בספק הטעון גט. אפשר ליישם בנפרד את קריאת החתם סופר במקרה של נערה שנמצאו בה מומים ברשות האב והוא לא הביא את הראיה המוטלת עליו. יש לשמר לצדה את התנגדות החלקת מחוקק וקריאת הבית שמואל. בספק אחר נותר לברר על מי הראיה, מי מחזיק בכסף ומה ניתן לשם קניין. אין להסיק חיוב גבייה גורף או היתר באחותה.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:105:8](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.105.8) · ״אבל מעיקור הדין צריך להחזיר״ · Pressburg, 1855-1864 · Public Domain
+- [Beit Shmuel 50:5](https://www.sefaria.org/Beit_Shmuel.50.5) · ״היכא דלא שייך החשש שמא יאמרו״ · Vilna, 1876 · Public Domain
+- [Arukh HaShulchan, Even HaEzer 50:5](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.50.5) · ״מוטב יותר לאוקמיה אדינא״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
+
+### טור אה״ע לט, מומים שנמצאו בבית האב · פירוש מפורש
+
+הטור מפרש מה מחזירים. בנערה שנמצאו בה מומים בבית אביה אחרי האירוסין, טענת האב שנולדו אחר האירוסין טעונה ראיה, ובהעדרה חוזר גם כסף הקידושין. בבוגרת עובר הנטל לבעל אפילו בבית אביה. זה מקור מפורש להשבה במחלוקת על מועד המום.
+
+- [Tur, Even HaEzer 39:1](https://www.sefaria.org/Tur,_Even_HaEzer.39.1) · ״ואפילו הקידושין צריכה להחזיר״ · Even HaEzer, Vilna, 1923 · Public Domain
+- [Tur, Even HaEzer 39:1](https://www.sefaria.org/Tur,_Even_HaEzer.39.1) · ״אבל בוגרת אפי' היא בבית אביה על הבעל״ · Even HaEzer, Vilna, 1923 · Public Domain
 
 ## 62:2 · 2 ↔ 3 · נושא
 
@@ -1411,15 +1553,34 @@
 
 ## 118:19 · 14 ↔ 15 · פתוח
 
-`gloss / payment` · מובא בשם מקור אחר
+`gloss / payment` · גבול הראיה
 
-- **14 · מתו או נהרגו בלי זרע קיים** · `required` · אבל אם אין כאן זרע קיימא שצריכין להחזיר מכח תקנה אין חילוק בין נהרגו למתו
-- **15 · המירו דתם** · `uncertain` · אבל אם נשתמדו א"צ להחזיר ויש להתיישב בדבר:
+- **14 · מיתה או הריגה ללא זרע בתנאי התקנה** · `required` · אבל אם אין כאן זרע קיימא שצריכין להחזיר מכח תקנה אין חילוק בין נהרגו למתו
+- **15 · המרה ותחולת תקנת ההשבה** · `uncertain` · אבל אם נשתמדו א"צ להחזיר ויש להתיישב בדבר:
 
-באר היטב מביא מפסקי מהרא״י רסז שהתקנה כוללת אונס נדיר מאותו טעם אך תחולתה בהמרה מסופקת. אין לקבוע פטור מוחלט.
+יש להבחין בין גביית חוב מהאב לבין הוצאת נדוניה שכבר נמסרה. ההשוואה בין הריגה למיתה שייכת למסלול ההשבה מכוח התקנה. בהמרה הרמ״א נוטה לאי־השבה ומסייג את דבריו. מהרא״י מבהיר שהדיון אינו פסק לסמוך עליו, ונוסח הטעם בתעתיק התשובה שונה מזה שמוסר החלקת מחוקק.
 
 - [Ba'er Hetev on Shulchan Arukh, Even HaEzer 118:20](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Even_HaEzer.118.20) · ״בתקנה אמרינן לא פלוג״ · Torat Emet 357 · CC-BY-NC
 - [Ba'er Hetev on Shulchan Arukh, Even HaEzer 118:20](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Even_HaEzer.118.20) · ״מיהו בנשתמדה מסופק שם״ · Torat Emet 357 · CC-BY-NC
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״שנשתמדה הבת חיישינן לעגמת נפש דאב״ · Warsaw 1882 · Public Domain
+- [Chelkat Mechokek 118:28](https://www.sefaria.org/Chelkat_Mechokek.118.28) · ״לא חיישינן לעגמת נפש״ · Vilna, 1876 · Public Domain
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״דלא הזכירו כלל ר"ת בתקנתא״ · Warsaw 1882 · Public Domain
+
+### שו״ת חתם סופר אה״ע ב, קנט וחכמת שלמה קיח, ב · ראיות לאומדנה · מובא בשם מקור אחר
+
+החתם סופר דן בשטר חצי זכר לאחר מות בת ובנה, ומביא בשם כנסת יחזקאל את ההמרה כדוגמה למאורע שאינו צפוי בשעת ההתחייבות. חכמת שלמה מדמה זאת לגבולות התנאי המשתמע של בית דין בקרבנות. שתי ההשוואות מסייעות בבירור האומדנה בלבד.
+
+- [Responsa Chatam Sofer, Even HaEzer 2:159:2](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.159.2) · ״ונמצא בתוכו שטר חצי זכר״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 2:159:5](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.159.5) · ״אבל כשהמירה לא אמרי' אומדנא״ · Pressburg, 1855-1864 · Public Domain
+- [Chokhmat Shlomo on Shulchan Arukh, Even HaEzer 118:2](https://www.sefaria.org/Chokhmat_Shlomo_on_Shulchan_Arukh,_Even_HaEzer.118.2) · ״דלא שייך אומדנא על דבר דלא שכיח״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### תרומת הדשן, פסקים וכתבים רסז · המעשה והסתייגות המשיב · פירוש מפורש
+
+לפי אחת הפניות, בעלי החנות נדרשו להחזיק בכסף שנה. הבת המירה בתוך חצי שנה, והם שילמו מיד לאחר מכן לחתן כנגד שטר למחזיק, חרף מחאת קרובי אביה. מהרא״י מציין פערים בין התיאורים ומזהיר בסיום מפני הסתמכות למעשה. הבת עודנה בחיים, והשאלה נוגעת גם לכסף שכבר נמסר.
+
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״שכל שמחזיק השטר יפרעו לו המעות״ · Warsaw 1882 · Public Domain
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״וזאת המירה תוך חצי שנה״ · Warsaw 1882 · Public Domain
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״ולא בתורת פסק הלכה למיסמך עלה כלל״ · Warsaw 1882 · Public Domain
 
 ### חלקת מחוקק והחתם סופר על המרה · מובא בשם מקור אחר
 
@@ -1427,6 +1588,89 @@
 
 - [Chelkat Mechokek 118:28](https://www.sefaria.org/Chelkat_Mechokek.118.28) · ״ולא בתורת פסק הלכה למיסמך עליה כלל״ · Vilna, 1876 · Public Domain
 - [Responsa Chatam Sofer, Even HaEzer 2:159:5](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.159.5) · ״אבל כשהמירה לא אמרי' אומדנא״ · Pressburg, 1855-1864 · Public Domain
+
+### שו״ת מהרי״ל עו והגהת הרמ״א בנג, ג · בירור המנהג · פירוש מפורש
+
+במחלוקת על גביית כתובה לאחר מות הבעל, מהרי״ל תולה את המחצית השנויה במחלוקת בבירור התפשטות התקנה במקום החופה. גם מהרא״י מתנה את דיונו ברסז בהתפשטות התקנה. בהגהת הרמ״א בנג, ג מפורטים השבה מלאה בשנה הראשונה, מחצית בשנייה והגבלה לנכסים שבעין. אלה גבולות לדיון בהשבה, בלי הכרעה בשאלת ההמרה.
+
+- [Teshuvot Maharil 76:1](https://www.sefaria.org/Teshuvot_Maharil.76.1) · ״ואם נתפשטה במקום שנעשית החופה״ · She'elot uTeshuvot Maharil. Krakow, 1881 · Public Domain
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״דאם נתפשט בארץ תקנת ר"ת״ · Warsaw 1882 · Public Domain
+- [Shulchan Arukh, Even HaEzer 53:3](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.53.3) · ״דאף בשנה שנייה יחזרו חצי הנדוניא״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Shulchan Arukh, Even HaEzer 53:3](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.53.3) · ״ודוקא מה שהוא בעין חוזר״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### פסקי הרא״ש קידושין א, כב ופסקים וכתבים רסז · הפקדה בבית דין · פירוש מפורש
+
+הרא״ש מציע להפקיד ירושה בבית דין כדי שתינתן ליורש אם ישוב. מהרא״י נשאל במפורש על הפקדת הנדוניה לטובת הבת אם תשוב. הוא מבחין בין רכושה שלה לבין נכסי צאן ברזל שבאחריות הבעל, שתביעתם לאחר מותו או גירושין. דחיית הצעת ההפקדה אינה מכריעה את תביעת נותני הנדוניה מכוח התקנה.
+
+- [Rosh on Kiddushin 1:22:1](https://www.sefaria.org/Rosh_on_Kiddushin.1.22.1) · ״ואם ישוב יתנו לו ירושתו״ · Vilna Edition · Public Domain
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״שינתן הנדוניא ביד ב"ד שאם תשוב שינתן לה״ · Warsaw 1882 · Public Domain
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״נכסי צאן ברזל שהן באחריות הבעל״ · Warsaw 1882 · Public Domain
+
+### תרומת הדשן שמט והגהת הרמ״א בחו״מ רפג, ב · ירושה לאחר המרה · גבול הראיה
+
+בתשובה על ירושת ילדים שהועברו על דתם דן מהרא״י אגב אורחא בשיטת ראבי״ה על זכויות בעל בנכסים שירשה אשתו לאחר המרתה. הוא מבחין בינו לבין קרוב אחר בזכות שיש לו כבר בחייה. הרמ״א שם מתאר מיתת אביה ואחר כך מיתתה. דיני ירושה אלה אינם מכריעים מה מחזירים כשבת חיה המירה.
+
+- [Terumat HaDeshen, Part I 349:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_I.349.1) · ״ולקחום הנכרים והעבירום על דתם״ · Warsaw 1882 · Public Domain
+- [Terumat HaDeshen, Part I 349:2](https://www.sefaria.org/Terumat_HaDeshen,_Part_I.349.2) · ״דבעל בנכסי אשתו אפילו בחייה זכייה טובה״ · Warsaw 1882 · Public Domain
+- [Shulchan Arukh, Choshen Mishpat 283:2](https://www.sefaria.org/Shulchan_Arukh,_Choshen_Mishpat.283.2) · ״ובעל יורש במקום אשתו המומרת״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
+
+### בית שמואל קיח, כז–כח וביאור הגר״א קיח, ל · אומדנה ותנאי מפורש · פירוש מפורש
+
+הבית שמואל מפרש שהריגה והמרה חורגות מאומדן דעת האב ואף מלשון תנאי המחזיר את הנדוניה אם תמות בתוך השנה. בנפרד הוא מפרש שספק מהרא״י בהמרה נוגע לתקנה. הגר״א מבחין אף הוא בין האומדנה לתקנה ומפנה לחלקת מחוקק. תנאי המזכיר המרה במפורש לא נדון כאן.
+
+- [Beit Shmuel 118:27](https://www.sefaria.org/Beit_Shmuel.118.27) · ״אם נהרג' או המירה שזה אונס דלא שכיח״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 118:27](https://www.sefaria.org/Beit_Shmuel.118.27) · ״אין זה בכלל התנאי״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 118:28](https://www.sefaria.org/Beit_Shmuel.118.28) · ״ומיהו בהמירה מסופק שם״ · Vilna, 1876 · Public Domain
+- [Beur HaGra on Shulchan Arukh, Even HaEzer 118:30](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Even_HaEzer.118.30) · ״אבל התקנה של שו"ם היתה״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### תרומת הדשן, שאלות ותשובות שכא · שטר הנדוניה והספרים השאולים · פירוש מפורש
+
+בתשובה על בת שמתה קודם הפירעון מבחין מהרא״י בין גבייה מן האב להשבה מן הבעל. במקום שלא פשטה התקנה, החתן אינו רשאי לעכב ספרים ששאל אחרי מותה כנגד חוב הנדוניה שלא הגיע לידו. אומדן דעת האב עשוי להועיל גם כשיש לבת ילדים. מכאן חשיבות ההפרדה מתנאי היעדר זרע בתקנת ההשבה.
+
+- [Terumat HaDeshen, Part I 321:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_I.321.1) · ״ולאחר מיתת הבת שאל ראובן מחמיו שמעון ספרים״ · Warsaw 1882 · Public Domain
+- [Terumat HaDeshen, Part I 321:2](https://www.sefaria.org/Terumat_HaDeshen,_Part_I.321.2) · ״ואפי' יש לו בנים ממנה״ · Warsaw 1882 · Public Domain
+- [Terumat HaDeshen, Part I 321:2](https://www.sefaria.org/Terumat_HaDeshen,_Part_I.321.2) · ״דלא זכה ראובן לעכב הספרים״ · Warsaw 1882 · Public Domain
+
+### פסקים וכתבים רסז וחלקת מחוקק קיח, כח · הבדל בנוסח · גבול הראיה
+
+בתעתיק ספריא למהדורת ורשה נכתב ״חיישינן״, ואילו החלקת מחוקק מצטט ״לא חיישינן״. הוא מסביר את הספק בשאלה אם מתקני התקנה התחשבו בעגמת נפש האב במקרה זה. בהמשך התעתיק מהרא״י עצמו מעלה אפשרות שמקרה זה הושמט מן התקנה. בלי בירור עדי הנוסח יש לשמר את ההבדל ואת הספק.
+
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״שנשתמדה הבת חיישינן לעגמת נפש דאב״ · Warsaw 1882 · Public Domain
+- [Chelkat Mechokek 118:28](https://www.sefaria.org/Chelkat_Mechokek.118.28) · ״לא חיישינן לעגמת נפש״ · Vilna, 1876 · Public Domain
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״דלא הזכירו כלל ר"ת בתקנתא״ · Warsaw 1882 · Public Domain
+
+### שו״ת הרא״ש נד, א · סדר ההריגה וירושה שנפלה לאשה · פירוש מפורש
+
+ראובן ביקש לגבות מכוח אשתו בטענה שחייתה אחרי מורישיה. הרא״ש מצריך עדות על סדר הפטירות. לעניין אומדן דעת האב הזכיר שהגזרות לא עלו על דעתו, ולעניין התקנה הוציא את נכסי המלוג מגדרה. ההמרה הנזכרת בהמשך התשובה נוגעת לכשרות העדים. אין כאן פסק על השבת נדוניית בת שהמירה.
+
+- [Teshuvot HaRosh 54:1:2](https://www.sefaria.org/Teshuvot_HaRosh.54.1.2) · ״שאשתו חיתה אחרי מורישה״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+- [Teshuvot HaRosh 54:1:2](https://www.sefaria.org/Teshuvot_HaRosh.54.1.2) · ״לא עלה על דעת חמיו גזרות הללו״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+- [Teshuvot HaRosh 54:1:2](https://www.sefaria.org/Teshuvot_HaRosh.54.1.2) · ״אבל ירושה שנפלה לה דהיינו נכסי מלוג״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+- [Teshuvot HaRosh 54:1:3](https://www.sefaria.org/Teshuvot_HaRosh.54.1.3) · ״אם מחמת אונס נפשות חטאו והמירו״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+
+### הצעת קריאה בהגהת הרמ״א קיח, יט · תחולת ההשבה והספק שנותר · יישום מוצע
+
+יש לייחד את השוואת ההריגה למיתה למקרה שיתר תנאי ההשבה מתקיימים. היעדר זרע לבדו אינו מפעיל את ההשבה בהמרה. את דברי היש אומרים על חיוב האב לשלם יש לשמור בנפרד. בהמרה הרמ״א נוטה לאי־השבה ומותיר מקום לעיון. מוצע להשאיר פתוחה את עצם תחולת התקנה בהמרה, בלי להסיק פטור מוחלט או להחיל על בן שהמיר את פרטי מעשה הבת.
+
+- [Shulchan Arukh, Even HaEzer 118:19](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.118.19) · ״אפי' לא נתן האב צריך ליתן״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Shulchan Arukh, Even HaEzer 118:19](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.118.19) · ״בין נהרגו למתו״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Shulchan Arukh, Even HaEzer 118:19](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.118.19) · ״אבל אם נשתמדו א"צ להחזיר ויש להתיישב בדבר״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### תוספות כתובות מז ע״א ד״ה כתב לה · שתי מסורות על רבנו תם · מובא בשם מקור אחר
+
+התוספות מוסרים על הוראה כשאבי הכלה החזיק בנדוניה, ולצדה תקנה להשיב בשנה הראשונה גם כשהבעל מוחזק. הם מוסרים גם שרבנו תם חזר בו מן התקנה. הרמ״א בנג, ג מעיד בנפרד על המנהג בקהילות שו״ם. שאלת התפשטות המנהג נותרת חשובה גם אחרי בירור המסורת על רבנו תם.
+
+- [Tosafot on Ketubot 47a:10:1](https://www.sefaria.org/Tosafot_on_Ketubot.47a.10.1) · ״והיה אבי הכלה מוחזק בנדוניא״ · Vilna Edition · Public Domain
+- [Tosafot on Ketubot 47a:10:1](https://www.sefaria.org/Tosafot_on_Ketubot.47a.10.1) · ״וחזר בו בסוף ימיו מאותה תקנה״ · Vilna Edition · Public Domain
+- [Shulchan Arukh, Even HaEzer 53:3](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.53.3) · ״וכן המנהג פשוט״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### תרומת הדשן, פסקים וכתבים רסז · כיצד נלמד דין הריגה · פירוש מפורש
+
+מהרא״י מדייק משני נימוקי הרא״ש. לו היה די בנדירות הגזרה כדי להוציא הריגה מגדר התקנה, מדוע נזקק הרא״ש להבחנה בין ירושה לנדוניה? לדעת מהרא״י, במקום שפשטה התקנה היא עשויה לכלול גם אונס נדיר כאשר טעמה מתקיים. הוא מסתייע מתוספות על תקנת הגיטין, שם נבחנת במפורש שייכות הטעם.
+
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״ותקנת ר"ת נזקק לסברא אחרת״ · Warsaw 1882 · Public Domain
+- [Terumat HaDeshen, Part II 267:1](https://www.sefaria.org/Terumat_HaDeshen,_Part_II.267.1) · ״אי שייך בהו חד טעמא״ · Warsaw 1882 · Public Domain
+- [Tosafot on Ketubot 3a:5:1](https://www.sefaria.org/Tosafot_on_Ketubot.3a.5.1) · ״דלא שייך התם לתקן משום צנועות ומשום פרוצות״ · Vilna Edition · Public Domain
 
 ## 119:3 · 2 ↔ 3 · תחולה
 

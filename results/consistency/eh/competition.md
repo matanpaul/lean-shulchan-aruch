@@ -10,6 +10,8 @@
 
 [מדריך לקריאת המחקר](../../../rules/review/PAIR_REVIEW.md) · [בדיקות הקלט](../../../ShulchanAruch/EvenHaEzer/PairWitnesses.lean) · [ניסויי תחולה](../../../ShulchanAruch/EvenHaEzer/ReviewCases.lean)
 
+[עיון נוסף בשלוש השאלות הפתוחות](refinements.md)
+
 **נשארו פתוחים** · 164:6 (1, 6)
 
 ## 143:7 · 1 ↔ 2 · ניסוח
@@ -56,11 +58,42 @@
 
 **קלט הסריקה** · כלו לו חדשיו = False · לא נגמרו סימניו ולא כלו חדשיו = True · נתקיים שלשים יום = True
 
-הגר״א מפנה לקנו. בית שמואל מרחיב את כוח השהייה אף בחסרון סימנים אך משפטי עוזיאל מבחין בין שיטות בדבר הצורך בצירוף. נותר לברר אם הסיפא כוללת את מקרה הפתיחה או ממשיכה את הספק שבאמצע.
+המגיד משנה מחיל את השהייה גם על בן שמונה ודאי שסימניו לא נגמרו. הבית מאיר מצריך גם גמר סימנים כדי לפטור מחליצה. לפיכך אפשר להפריד בין התיאור בלידה לבין הבירור המאוחר בקריאה הראשונה. בקריאה השנייה נשאר ספק, ואין להכריע את דין הגט מעצם דרישת החליצה.
 
 - [Beur HaGra on Shulchan Arukh, Even HaEzer 164:19](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Even_HaEzer.164.19) · ״כמש"ל סימן קנ"ו״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״אם שהה שלשים יום אפי' לא גמרו שערות״ · Vilna, 1876 · Public Domain
 - [Mishpetei Uziel, Volume V, Even HaEzer 76:13](https://www.sefaria.org/Mishpetei_Uziel,_Volume_V,_Even_HaEzer.76.13) · ״היינו גמרו שערו וצפרניו, ושהה ל' יום״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:5:2](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.2) · ״אפילו שידוע שהוא בן ח' ולא גמרו סימניו״ · ToratEmet · unknown
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:22:1](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.22.1) · ״שכל אחד מאלו פוטר את אמו״ · ToratEmet · unknown
+- [Beit Yosef, Even HaEzer 164:14:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.164.14.1) · ״אינה צריכה לא גט ולא חליצה״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+- [Beit Meir on Shulchan Arukh, Even HaEzer 156:5](https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh,_Even_HaEzer.156.5) · ״חסר אחד מהן תצא וצריכה חליצ'״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### ערוך השולחן קסד, יז וקנו, ט, טו–טז · פירוש מפורש
+
+בביאור דין הכונס הוא מתנה את הקביעה ״נפל גמור״ בחסרון סימנים ואי־השלמת שלושים יום. הוא מפנה לקנו, ושם מפריד בין פירוש המגיד משנה, שלפיו השהייה מספיקה אף בבן שמונה, ובין ביאורו לדרישת הטור והרמ״א. גם בדרישה זו אין דינו של מי שלא בדקוהו כדין מי שנמצאו בו סימנים חסרים.
+
+- [Arukh HaShulchan, Even HaEzer 164:17](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.164.17) · ״אם לא נגמרו סימני שערו וצפרניו ולא חי ל' יום״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
+- [Arukh HaShulchan, Even HaEzer 156:9](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.156.9) · ״אפילו בן ח' ולא גמרו סימניו״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
+- [Arukh HaShulchan, Even HaEzer 156:15](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.156.15) · ״וזהו דעת רבינו הרמ"א וכן יש להורות״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
+- [Arukh HaShulchan, Even HaEzer 156:16](https://www.sefaria.org/Arukh_HaShulchan,_Even_HaEzer.156.16) · ״ולא בדקוהו אם גמרו שערו וצפרניו״ · Aruch HaShulchan, Vilna 1923-29 · Public Domain
+
+### בית יוסף קנו, יב, לעומת הטור והגהת הרמ״א קנו, ד · פירוש מפורש
+
+הטור דן במי שאין ידוע לכמה נולד. אם חי שלושים יום וחסרים סימנים, התוצאה בטור היא ספק. הרמ״א מביא את דרישת הסימנים בתוך הדיון באותו ספק. הבית יוסף מקשה על הדרישה ומעלה שאפילו בבן שמונה ייתכן שלרשב״ג די בשהייה. לשון האפשרות שלו מחזקת את פירוש המגיד משנה בלי להכריע במפורש את תחום הסיפא בקסד.
+
+- [Tur, Even HaEzer 156:1](https://www.sefaria.org/Tur,_Even_HaEzer.156.1) · ״ולא גמרו צפרניו ושערו הרי זה ספק נפל ספק קיימא״ · Even HaEzer, Vilna, 1923 · Public Domain
+- [Shulchan Arukh, Even HaEzer 156:4](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.156.4) · ״אבל אם לא נודע לכמה נולד״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Shulchan Arukh, Even HaEzer 156:4](https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.156.4) · ״וי"א דוקא שגמרו שעריו״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Beit Yosef, Even HaEzer 156:12:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.156.12.1) · ״ואפי' בבן ח' נמי איכא למימר״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+- [Beit Yosef, Even HaEzer 156:12:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.156.12.1) · ״ואפילו לא גמרו שערו וצפרניו״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+
+### שו״ת רבי עקיבא איגר, מהדורה קמא צח, מענה לחתנו · פירוש מפורש
+
+רבי עקיבא איגר מבחין בין שתי טענות שונות. הבית יוסף מערער על הצורך בסימנים כשיש שהייה, וגם הוא אינו מסתפק בסימנים כשאין שהייה. כנגד ראיית חתנו מדין בן שמונה ודאי לסתם ולדות הוא משיב שאין הכרח להשוותם. המקרה שנשאל עליו הוא דווקא כשלא שהה, ולכן הדיון מגדיר את גבול הראיה.
+
+- [Teshuvot Rabbi Akiva Eiger 98:2](https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.98.2) · ״דשיהוי לא בעי גמרו״ · Warsaw, 1901 · Public Domain
+- [Teshuvot Rabbi Akiva Eiger 98:2](https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.98.2) · ״בנ"ד דלא שהה ל"צ לזה״ · Warsaw, 1901 · Public Domain
+- [Teshuvot Rabbi Akiva Eiger 98:2](https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.98.2) · ״לענ"ד אינו הכרח דדיניהם שוים״ · Warsaw, 1901 · Public Domain
 
 ### דרישת צירוף בספק חודשים · מובא בשם מקור אחר
 
@@ -68,12 +101,109 @@
 
 - [Mishpetei Uziel, Volume V, Even HaEzer 76:13](https://www.sefaria.org/Mishpetei_Uziel,_Volume_V,_Even_HaEzer.76.13) · ״אבל אחד מהם לחוד אינו מוציא מדי ספק נפל״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
 
-### הצטברות ראיות בבן שמונה ודאי · מובא בשם מקור אחר
+### תיקון הייחוס לריב״ש תמו · גבול הראיה
 
-בית שמואל מדווח על תשובת הריב״ש תמו בעניין צירוף הסימנים והשהייה לרבנן. המקרה החיובי המובא אינו מכריע כשחסרים הסימנים.
+בתעתיק בית שמואל קנו ס״ק ג לשון חיובית ביחס לצירוף שהייה וגמר סימנים לשיטת רבנן. בתשובת הריב״ש עצמה ובבית שמואל קסד ס״ק יא הכיוון הפוך. אין לייחס לרבנן על פי הריב״ש הסתפקות בצירוף שהייה וגמר סימנים בבן שמונה ודאי. יש להפריד מכך את בירור שיטת רשב״ג.
 
 - [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״בתשו' ריב"ש סי' תמ"ו״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״גמרו השערו' וציפורן ושהה ל' יום״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״לרבנן בן ח' בודאי מהני״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 164:11](https://www.sefaria.org/Beit_Shmuel.164.11) · ״לרבנן לא מהני אף שהה ואף גמרו״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 164:11](https://www.sefaria.org/Beit_Shmuel.164.11) · ״לרשב"ג מהני שהה אפילו לא גמרו״ · Vilna, 1876 · Public Domain
+- [Teshuvot HaRivash 446:2](https://www.sefaria.org/Teshuvot_HaRivash.446.2) · ״לרבנן נפל גמור הוא ואפילו גמרו סימניו״ · Rivash Responsa, Vilna, 1879 · Public Domain
+
+### מגיד משנה, יבום וחליצה א, ה, ד״ה ואם ילדה · פירוש מפורש
+
+גם כשידוע שהוא בן שמונה ולא גמרו סימניו, שהייה של שלושים יום מוציאה אותו מתורת נפל לדעת המגיד משנה ברמב״ם. בדיון בחליצה הוא מתנה נפל גמור גם בהעדר שהייה. לדבריו חכמים החמירו בסימנים לבדם, אך לא לאחר שהייה או כשכלו החודשים.
+
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:5:2](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.2) · ״אפילו שידוע שהוא בן ח' ולא גמרו סימניו״ · ToratEmet · unknown
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:5:2](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.2) · ״ולא שהה לכ״ע נפל גמור הוא״ · ToratEmet · unknown
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:5:2](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.2) · ״אבל בכלו לו חדשיו או ששהה לא מצאנו שהחמירו כלל״ · ToratEmet · unknown
+
+### בית מאיר קנו, ד–ה, בן שמונה ודאי · פירוש מפורש
+
+זו התנגדות מפורשת להסתפקות בשהייה במקרה הנבדק. בבן שמונה ודאי בית מאיר מצריך את שני התנאים. כשחסר אחד מהם, גם אם שהה אך לא גמרו סימניו, הוא מצריך חליצה אפילו בנתארסה לכהן. נימוקו הוא ספק בדין תורה. אין להסיק מכאן נפל ודאי, היתר ייבום או דין גט לאחר שכנסה. הוא גם מדגיש את הקושי להוכיח לידה לשמונה ודאי.
+
+- [Beit Meir on Shulchan Arukh, Even HaEzer 156:4](https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh,_Even_HaEzer.156.4) · ״אם דוקא תרתי בעי או שהי' לחוד״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Beit Meir on Shulchan Arukh, Even HaEzer 156:5](https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh,_Even_HaEzer.156.5) · ״בן ח' ודאי גמרו סימני' ושהה ל'״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Beit Meir on Shulchan Arukh, Even HaEzer 156:5](https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh,_Even_HaEzer.156.5) · ״חסר אחד מהן תצא וצריכה חליצ'״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+- [Beit Meir on Shulchan Arukh, Even HaEzer 156:5](https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh,_Even_HaEzer.156.5) · ״והידיעה של בן ח' ודאי רחוקה להמצא״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### רמב״ם, מילה א, יג · פירוש מפורש
+
+הדוגמה המפורשת אצל הרמב״ם היא יליד החודש השמיני ששערו לקוי וציפורניו חסרות. אף שתחילה דינו לעניין טלטול כאבן, אם שהה שלושים יום דינו כשאר הנולדים לכל דבר. ההלכה כאן עוסקת במילה ובשבת. החלתה על שאלת החליצה נשענת על פירוש המגיד משנה בהלכות יבום.
+
+- [Mishneh Torah, Circumcision 1:13](https://www.sefaria.org/Mishneh_Torah,_Circumcision.1.13) · ״וּשְׂעָרוֹ לָקוּי וְאֵין צִפָּרְנָיו שְׁלֵמִין״ · Torat Emet 370 · CC-BY-NC
+- [Mishneh Torah, Circumcision 1:13](https://www.sefaria.org/Mishneh_Torah,_Circumcision.1.13) · ״אִם שָׁהָה שְׁלֹשִׁים יוֹם הֲרֵי הוּא וָלָד שֶׁל קַיָּמָא״ · Torat Emet 370 · CC-BY-NC
+
+### מגיד משנה, יבום וחליצה א, כב ובית יוסף קסד, יב–יד · פירוש מפורש
+
+המגיד משנה מפרש את ״אם הפילה״ של הרמב״ם על ולד שחסרים בו גם החודשים וגם הסימנים. את ״ואם ילדה״ הוא מפרש על גמר סימנים וספק חודשים. בסיום הוא מונה את השהייה ואת ודאות החודשים כשתי דרכים לפטור ומפנה לדבריו הקודמים. בבית יוסף ההסבר הראשון שייך לדין ״יחזור ויקיים״, הוא הדין שבסעיף ה. מכאן חשיבות קריאת סעיפים ה–ו ברצף.
+
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:22:1](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.22.1) · ״הוא כשילדה ולד שלא נגמרו סימניו ולא כלו לו חדשיו״ · ToratEmet · unknown
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:22:1](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.22.1) · ״שכל אחד מאלו פוטר את אמו״ · ToratEmet · unknown
+- [Beit Yosef, Even HaEzer 164:12:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.164.12.1) · ״אם הפילה הוא כשילדה ולד שלא נגמרו סימניו״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+- [Beit Yosef, Even HaEzer 164:14:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.164.14.1) · ״אינה צריכה לא גט ולא חליצה״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+
+### רשב״א, יבמות פ ע״ב, ד״ה ואקשינן · פירוש מפורש
+
+מיד אחרי תיאור בן שמונה ודאי שחסרים לו סימנים כנפל גמור, הרשב״א מסייג שאפשר שלרשב״ג שהיית שלושים יום משנה את התוצאה. בפירושו לרמב״ם הוא מציג ביתר ביטחון את השהייה גם בלא סימנים. ההבחנה בין הצעתו בסוגיה לפירושו ברמב״ם מסבירה את לשון ההסתייגות של הריב״ש.
+
+- [Rashba on Yevamot 80b:1](https://www.sefaria.org/Rashba_on_Yevamot.80b.1) · ״בבן שמונה ודאי שלא נגמרו שערו וצפרניו״ · Gerlitz edition, published by Oraita · Public Domain
+- [Rashba on Yevamot 80b:1](https://www.sefaria.org/Rashba_on_Yevamot.80b.1) · ״ומיהו אפשר דלרשב"ג אם נשתהה שלשים יום״ · Gerlitz edition, published by Oraita · Public Domain
+- [Rashba on Yevamot 80b:1](https://www.sefaria.org/Rashba_on_Yevamot.80b.1) · ״וכרשב"ג בשלא נגמרו סימניו כל ששהה שלשים יום״ · Gerlitz edition, published by Oraita · Public Domain
+
+### בית שמואל קנו ס״ק ג מול קסד ס״ק יא, תעתיק מהדורת וילנה · מובא בשם מקור אחר
+
+בתעתיק קנו נמסר בשם הריב״ש ״לרבנן ... מהני״ ואילו בקסד ס״ק יא, בדיבור המתחיל ״שלא נודע אם כלו חדשיו״, נמסר ״לרבנן לא מהני״. הנוסח השני מתאים לתשובה עצמה באשר לרבנן. באשר לרשב״ג הוא מסכם בהחלטיות מה שבתשובה נאמר גם בלשון אפשרות. יש לשמר את הפער בין הדיווחים ולוותר על ראיית הדיווח בקנו כעדות חיובית לשיטת רבנן. מכאן אין הוכחה מה גרם להבדל בנוסח.
+
+- [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״לרבנן בן ח' בודאי מהני״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 164:11](https://www.sefaria.org/Beit_Shmuel.164.11) · ״לרבנן לא מהני אף שהה ואף גמרו״ · Vilna, 1876 · Public Domain
+- [Beit Shmuel 164:11](https://www.sefaria.org/Beit_Shmuel.164.11) · ״לרשב"ג מהני שהה אפילו לא גמרו״ · Vilna, 1876 · Public Domain
+- [Teshuvot HaRivash 446:2](https://www.sefaria.org/Teshuvot_HaRivash.446.2) · ״לרבנן נפל גמור הוא ואפילו גמרו סימניו״ · Rivash Responsa, Vilna, 1879 · Public Domain
+
+### ריטב״א, יבמות פ ע״ב, ד״ה ומ״מ לא נתפרש · פירוש מפורש
+
+הריטב״א מציג במפורש את שתי הדרכים. לפי מה שנראה לו יותר מלשון רשב״ג, די בשהייה, והגדרת בן שמונה בנויה על חסרון סימנים בצירוף חסרון שהייה. בהמשך הוא מביא יש מפרשים המצריכים את שניהם בבן שמונה ודאי. אין לייחס לו את הדעה האחרונה בלי הציון שהיא מובאת בשם אחרים.
+
+- [Ritva on Yevamot 80b:4](https://www.sefaria.org/Ritva_on_Yevamot.80b.4) · ״הנראה יותר לפי לשונו של רשב"ג דבשהייה גרידתא מכשר״ · Chidushei HaRitva Yevamot; Lvov, 1861. · Public Domain
+- [Ritva on Yevamot 80b:4](https://www.sefaria.org/Ritva_on_Yevamot.80b.4) · ״כשלא גמרו סימניו ולא שהה ל' יום״ · Chidushei HaRitva Yevamot; Lvov, 1861. · Public Domain
+- [Ritva on Yevamot 80b:4](https://www.sefaria.org/Ritva_on_Yevamot.80b.4) · ״אבל י"מ דרשב"ג כשנגמרו סימניו מיירי ותרתי בעי״ · Chidushei HaRitva Yevamot; Lvov, 1861. · Public Domain
+
+### שו״ת הריב״ש תמו, גוף התשובה ותמז, תשובת המשך · פירוש מפורש
+
+בתמו הריב״ש מבחין בין רבנן, שלדעתם בבן שמונה ודאי אפילו שהייה וסימנים יחד אינם מועילים, לבין רשב״ג, שלדעתו השהייה מועילה אף בבן שמונה ודאי. על חסרון הסימנים הוא כותב ״ואפשר״ ותולה זאת בנטיית הרשב״א. בתמז הוא חוזר על כוח השהייה בבן שמונה ודאי בדיון בייחוס הוולד, בלי להזכיר שם חסרון סימנים.
+
+- [Teshuvot HaRivash 446:2](https://www.sefaria.org/Teshuvot_HaRivash.446.2) · ״דבבן שמנה ודאי ושהה שלשים לרבנן נפל גמור הוא״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 446:2](https://www.sefaria.org/Teshuvot_HaRivash.446.2) · ״ואפשר אפילו בלא גמרו סימניו ולזה נוטה הרשב"א״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 447:2](https://www.sefaria.org/Teshuvot_HaRivash.447.2) · ״כל ששהה הולד שלשים יום שיצא מכלל נפל״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 447:2](https://www.sefaria.org/Teshuvot_HaRivash.447.2) · ״ואפי' היה בן שמנה ודאי״ · Rivash Responsa, Vilna, 1879 · Public Domain
+
+### שו״ת הריב״ש תמו, השאלה וחתימת התשובה · גבול הראיה
+
+הבת נולדה שמונה חודשים ועשרים ושניים יום אחרי מות האב, סימניה נגמרו והיא מתה ביום הכ״ט. הדיון המסכם הוא אם כניסה לחודש התשיעי נחשבת השלמת חודשים. הריב״ש מציע יסוד להקל על פי הרמב״ן בייחוד בשעת הדחק ומשבח את המחמיר. המעשה אינו תקדים לוולד חסר סימנים שחי שלושים יום.
+
+- [Teshuvot HaRivash 446:1](https://www.sefaria.org/Teshuvot_HaRivash.446.1) · ״והבת גמרו סימניה שערותיה וצפרניה ומתה הבת לכ"ט יום״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 446:5](https://www.sefaria.org/Teshuvot_HaRivash.446.5) · ״לפי סברת הרמב"ן ז"ל הרי כלו חדשיו״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 446:5](https://www.sefaria.org/Teshuvot_HaRivash.446.5) · ״והמחמיר להצריכה חליצה לכתחלה לחוש לדברי כלם תבא עליו ברכה״ · Rivash Responsa, Vilna, 1879 · Public Domain
+
+### תחום הסיפא בקסד, ו לאור המגיד משנה ובית מאיר · יישום מוצע
+
+לפי המגיד משנה הקריאה החזקה היא שהשהייה חלה גם על מקרה הפתיחה. אם טרם נודעה תוצאת השהייה אין לקבוע מראש שלא שהה. לאחר שלושים יום מלאים גם בן שמונה שחסרו לו סימנים נכלל לשיטה זו בדין ולד של קיימא ואין צורך בגט מן היבם. לבית מאיר נשאר ספק המצריך חליצה, ודין הגט במקרה המדויק טעון מקור נפרד. מוצע להשאיר פתוחה את שאלת התחולה בלשון הסעיף עצמו ולתעד את שני הפירושים בנפרד. יש להפריד בין חסרון ודאי, ספק והעדר בדיקה בכל אחד מן הנתונים.
+
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:5:2](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.5.2) · ״אפילו שידוע שהוא בן ח' ולא גמרו סימניו״ · ToratEmet · unknown
+- [Maggid Mishneh on Mishneh Torah, Levirate Marriage and Release 1:22:1](https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah,_Levirate_Marriage_and_Release.1.22.1) · ״שכל אחד מאלו פוטר את אמו״ · ToratEmet · unknown
+- [Beit Yosef, Even HaEzer 164:14:1](https://www.sefaria.org/Beit_Yosef,_Even_HaEzer.164.14.1) · ״אינה צריכה לא גט ולא חליצה״ · Tur Even HaEzer, Vilna, 1923 · Public Domain
+- [Beit Meir on Shulchan Arukh, Even HaEzer 156:5](https://www.sefaria.org/Beit_Meir_on_Shulchan_Arukh,_Even_HaEzer.156.5) · ״חסר אחד מהן תצא וצריכה חליצ'״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### שו״ת חתם סופר, אבן העזר ב, סט · פירוש מפורש
+
+בשאלה נמסר על סימנים שנגמרו ועל מיתה אחרי ארבעה ימים. החתם סופר מגן על דרישת הטור לשני התנאים אפילו בסתם ולד. הוא מבחין בין חסרון שנראה בלידה ובין ולד שלא נבדק ונמצא אחר כך שלם. לדעתו גמר מאוחר כשלעצמו אינו מתקן חסרון שנצפה בלידה. זו ראיה לשיטת הצירוף ולמועד בדיקת הסימנים, בלי הכרעה מתוך המעשה על ולד ששהה.
+
+- [Responsa Chatam Sofer, Even HaEzer 2:69:2](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.69.2) · ״כי מת אחר ד' ימים ללידתו״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 2:69:21](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.69.21) · ״דבעי' גמרו וגם שיהי' שלשים יום ואפי' בסתם ולד״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 2:69:27](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.69.27) · ״ואין מועלת במה שיגמרו אח"כ״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 2:69:27](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.69.27) · ״שלא השגיחו עליו ביום לידתו״ · Pressburg, 1855-1864 · Public Domain
 
 ### השהייה משנה מעמד · פירוש מפורש
 
@@ -81,6 +211,14 @@
 
 - [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״ה"ה בוודאי בן ח' נמי סמכינן״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 156:3](https://www.sefaria.org/Beit_Shmuel.156.3) · ״אם שהה שלשים יום אפי' לא גמרו שערות״ · Vilna, 1876 · Public Domain
+
+### משפטי עוזיאל ה, אבן העזר עו, מסגרת התשובה · גבול הראיה
+
+בדברי הרב עוזיאל על שיטות הפוסקים יש להבחין בין הדיון בהעדר ידיעה אם כלו החודשים ובין השאלה שנשאל. הבת חייתה שעתיים. בסוף הבירור הוא מצרף ראיות להשלמת החודשים ומתנה את יישום דבריו בהסכמת חכמי ירושלים. אי אפשר ללמוד מהמעשה עצמו מה תהיה תוצאת שהייה כשידועים שני החסרונות.
+
+- [Mishpetei Uziel, Volume V, Even HaEzer 76:4](https://www.sefaria.org/Mishpetei_Uziel,_Volume_V,_Even_HaEzer.76.4) · ״ילדה זאת חיתה רק שתי שעות״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+- [Mishpetei Uziel, Volume V, Even HaEzer 76:38](https://www.sefaria.org/Mishpetei_Uziel,_Volume_V,_Even_HaEzer.76.38) · ״בצרוף כל זה יוצא להלכה שילד זה כלו חדשיו״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+- [Mishpetei Uziel, Volume V, Even HaEzer 76:52](https://www.sefaria.org/Mishpetei_Uziel,_Volume_V,_Even_HaEzer.76.52) · ״להלכה ולא למעשה עד אשר יסכימו עמי״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
 
 ## 172:16 · 1 ↔ 2 · תחולה
 
