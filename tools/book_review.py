@@ -81,7 +81,7 @@ def verify_sources(index, retrieve=fetch):
     for lookup, rows in by_lookup.items():
         versions = retrieve(lookup)
         for row in rows:
-            require(any(v.get("ref") == row["ref"] and v.get("heVersionTitle") == row["edition"]
+            require(any(v.get("ref") == row["ref"] and (v.get("heVersionTitle") or "").strip() == row["edition"]
                         and v.get("heLicense") == row["license"]
                         and sha(clean(v["he"])) == row["sha256"] and row["quote"] in clean(v["he"])
                         for v in versions if v.get("he")), f"Recheck {row['ref']} at {lookup}")
