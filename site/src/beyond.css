@@ -197,7 +197,9 @@ body[data-view=beyond] main{max-width:1250px}
 }
 .bx-guidelines{grid-column:1/-1;margin-top:-.6rem;color:var(--muted)}
 .bx-guidelines summary{cursor:pointer;color:var(--brass);padding:.6rem 0}
-.bx-guidelines p{font-size:.98rem}
+.bx-guidelines:not(.bx-prior) p{font-size:.98rem}
+.bx-prior{border-block:1px solid var(--hair);margin-bottom:1.2rem}
+.bx-prior summary{padding:1rem 0}
 .bx-tools #bx-type{padding-inline-end:1.6rem}
 
 /* Community discussion is tracked separately from the textual evidence. */

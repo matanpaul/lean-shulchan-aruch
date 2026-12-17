@@ -2,12 +2,14 @@
 import argparse
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+import hashlib
 import json
 from pathlib import Path
 import re
 import sys
 import time
 from urllib.error import URLError
+from urllib.request import urlopen
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "tools"))
@@ -20,9 +22,12 @@ def normalize(text):
     return " ".join(re.sub("[\u0591-\u05c7]", "", clean(text)).split())
 
 
-def verify(reviews, voices, online=False):
+SCAN = "https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-final-PART3.pdf"
+
+
+def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
     ledger = {}
-    for row in table(HERE / "beyond-sources.tsv", FIELDS):
+    for row in table(HERE / ledger_name, FIELDS):
         key = row["id"], int(row["position"])
         require(key not in ledger and re.fullmatch("[0-9a-f]{64}", row["sha256"]),
                 f"Duplicate or invalid evidence at {key}")
@@ -34,6 +39,8 @@ def verify(reviews, voices, online=False):
             row = ledger.pop((key, i))
             require(row["ref"] == source["ref"], f"Reference changed at {key} source {i}")
             quotes = [source["quote"]] + [v["quote"] for v in voices.get(key, []) if v["source"] == i]
+            if row["lookup"] == "scan/mishpetei-hatorah":
+                require(source["url"] == SCAN + "#page=11", "Check the printed Mishpetei HaTorah citation")
             types.add(row["category"])
             source.update(category=row["category"], edition=row["edition"], license=row["license"])
             assigned[row["lookup"]].append((row, quotes))
@@ -44,6 +51,13 @@ def verify(reviews, voices, online=False):
     def check_one(lookup):
         for attempt in range(3):
             try:
+                if lookup == "scan/mishpetei-hatorah":
+                    # Image-only pages. The quote was transcribed manually from pp. 178–179.
+                    with urlopen(SCAN, timeout=60) as response:
+                        digest = hashlib.sha256(response.read()).hexdigest()
+                    require(all(row["sha256"] == digest for row, _ in assigned[lookup]),
+                            "Mishpetei HaTorah scan changed, recheck the printed pages")
+                    return
                 texts = fetch(lookup)
                 break
             except (URLError, TimeoutError) as error:
@@ -72,7 +86,11 @@ if __name__ == "__main__":
     def load(name):
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
-    entries = load("commentary-additions")
-    count = verify(entries, {**load("views-eh"), **load("views-cm")}, args.online)
-    print(len(entries), "questions,", sum(len(r["sources"]) for r in entries.values()),
-          "citations,", count, "lookups,", "texts checked" if args.online else "ledger checked")
+    followup = load("followup")
+    for entries, voices, ledger in (
+        (load("commentary-additions"), {**load("views-eh"), **load("views-cm")}, "beyond-sources.tsv"),
+        (followup, {k: v.get("views", []) for k, v in followup.items()}, "beyond-followup-sources.tsv"),
+    ):
+        count = verify(entries, voices, args.online, ledger)
+        print(len(entries), "questions,", sum(len(r["sources"]) for r in entries.values()),
+              "citations,", count, "lookups,", "sources checked" if args.online else "ledger checked")

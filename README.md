@@ -4,7 +4,7 @@
 
 [Build the four-book playground](site/README.md) to explore the Hebrew text, 10,515 interactive Rule Lab passages and the linked [Even HaEzer](results/consistency/eh/refinements.md) and [Choshen Mishpat](results/consistency/cm/competition.md) reviews locally.
 
-[Beyond the Example](site/README.md#beyond-the-example--מעבר-לדוגמה) includes 70 additional questions from Even HaEzer and Choshen Mishpat. Each invites a prediction before revealing the sources, including a commentary and a responsum.
+[Beyond the Example](site/README.md#beyond-the-example--מעבר-לדוגמה) includes 70 additional questions from Even HaEzer and Choshen Mishpat. Each invites a prediction before revealing the sources, including a commentary and a responsum. [Further study](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/followup) revisits the 20 questions that initially had only related evidence. One now has an explicit discussion, 17 support conditional inferences and two remain open.
 
 ## What can a formal model tell us about a text?
 

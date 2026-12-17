@@ -51,7 +51,11 @@ def attach(notes, questions):
                 raise ValueError(f"Check competing readings for {key}")
             views[key] = positions
 
-    for key, item in reviews.items():
+    followups = load('beyond-followup.json')
+    if set(followups) != {key for key, item in additions.items() if item['cat'] == 'R'}:
+        raise ValueError("Follow up each related-only EH and CM question exactly once")
+
+    def validate(key, item, positions):
         note = notes[key]
         sources = item['sources']
         digest = fingerprint(key, note['en'], note['he'], note['reason'], note['paraphrase'], sources)
@@ -63,14 +67,38 @@ def attach(notes, questions):
         for source in sources:
             url = urlsplit(source['url'])
             if (set(source) != {'ref', 'he', 'quote', 'url'} or not bilingual(source, 'ref')
-                    or url.scheme != 'https' or url.netloc not in {'www.sefaria.org', 'www.idf.il'}
+                    or url.scheme != 'https' or url.netloc not in {'www.sefaria.org', 'www.idf.il', 'baishavaad.org'}
                     or not url.path.strip('/') or not re.search('[א-ת]', source['quote'])):
                 raise ValueError(f"Check commentary citation for {key}")
-        item['views'] = views.get(key, [])
+        item['views'] = positions
         for view in item['views']:
             if (set(view) != {'source', 'en', 'he', 'kind', 'quote'} or not bilingual(view)
                     or type(view['source']) is not int or not 0 <= view['source'] < len(sources)
                     or view['kind'] not in ('direct', 'reported') or not re.search('[א-ת]', view['quote'])):
                 raise ValueError(f"Check viewpoint attribution for {key}")
-        note['review'] = item
+
+    for key, item in reviews.items():
+        validate(key, item, views.get(key, []))
+        notes[key]['review'] = item
     check_beyond_sources.verify(additions, views)
+
+    for key, update in followups.items():
+        positions = update.pop('views', [])
+        if not isinstance(positions, list) or len(positions) == 1:
+            raise ValueError(f"Check competing readings in the follow-up for {key}")
+        validate(key, update, positions)
+        refs = [s['ref'] for s in additions[key]['sources'] + update['sources']]
+        if len(refs) != len(set(refs)):
+            raise ValueError(f"Duplicate citation in follow-up for {key}")
+    check_beyond_sources.verify(followups, {k: v['views'] for k, v in followups.items()},
+                                ledger_name='beyond-followup-sources.tsv')
+
+    # Both rounds use local, zero-based indices. Preserve the old sources and
+    # shift only the new positions when assembling the combined reading.
+    for key, update in followups.items():
+        prior = additions[key]
+        offset = len(prior['sources'])
+        notes[key]['review'] = dict(
+            update, previous=dict(en=prior['en'], he=prior['he'], sourceCount=offset),
+            sources=prior['sources'] + update['sources'],
+            views=prior['views'] + [dict(v, source=v['source'] + offset) for v in update['views']])
