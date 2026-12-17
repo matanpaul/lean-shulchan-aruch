@@ -129,3 +129,100 @@ body[data-view=beyond] main{max-width:1250px}
 .bx-status [data-mode]{padding-inline-start:.8rem;position:relative}
 .bx-status [data-mode]:before{content:"";position:absolute;inset-inline-start:0;width:1px;height:1em;background:var(--rule)}
 @media(max-width:480px){.bx-jump{margin-bottom:.85rem}.bx-jump button{min-width:38px}.bx-status [data-mode]{padding-inline-start:.48rem}}
+/* Predict, then compare the evidence with the proposed variation. */
+.bx-detail .bx-spread{padding-block:clamp(1.4rem,3vw,2.4rem)}
+.bx-reason{grid-column:2;align-self:start}
+.bx-reason #bx-result{margin-top:1rem;padding-top:1rem}
+.bx-reason #bx-result h2{margin:.35rem 0}
+.bx-reason #bx-result p{margin:.4rem 0}
+#bx-vote{margin-top:1.1rem;border-top:1px solid var(--hair);padding-top:1rem}
+.bx-reason h2#bx-predict{font-size:1.4rem;margin:0;line-height:1.25}
+.bx-reflect .bx-choices{gap:.45rem;margin:.8rem 0 .55rem}
+.bx-reflect .bx-choices button{flex:1;color:var(--brass);align-items:center}
+.bx-vote,.bx-actions,.bx-queue>span,.bx-cite{display:flex;align-items:center;gap:.5rem 1rem;flex-wrap:wrap}
+.bx-vote button,.bx-review a,.bx-cite,.bx-queue a,.bx-queue>span{color:var(--brass)}
+.bx-vote button{min-height:44px}
+.bx-vote [data-reset]{color:var(--muted)}
+.bx-vote button:hover,.bx-review a:hover,.bx-queue a:hover{text-decoration:underline}
+.bx-next-reading{display:grid;justify-items:start;gap:.35rem}
+#bx-reading{scroll-margin-top:1.4rem}
+.bx-review,.bx-queue{border-top:1px solid var(--brass);overflow-wrap:anywhere}
+.bx-compare,.bx-positions>div,.bx-contribute,.bx-queue{display:grid;gap:clamp(1.4rem,4vw,4rem)}
+.bx-compare,.bx-contribute{grid-template-columns:1fr 1fr;padding:clamp(1.5rem,3.5vw,3rem) 0}
+.bx-compare h2,.bx-review h3,.bx-queue h2{font:normal clamp(1.7rem,2.6vw,2.5rem)/1.14 var(--serif);margin:0 0 .65rem;text-wrap:balance}
+.bx-compare h2{font-size:clamp(2rem,3.4vw,3.3rem);margin-top:.85rem;outline:none}
+.bx-review p,.bx-queue p{color:#c1d1cd;line-height:1.6;max-width:76ch}
+.bx-compare p{font:normal 1.36rem/1.48 var(--serif);color:inherit}
+.bx-review small,.bx-queue small,#bx-hint{display:block;font-size:.9rem;line-height:1.5;color:var(--muted)}
+.bx-review small,.bx-queue small{margin-top:.7rem}
+.bx-review .bx-link{margin-top:1rem}
+.bx-excerpts{border-inline-start:1px solid var(--hair);padding-inline-start:clamp(1.4rem,4vw,4rem)}
+.bx-excerpts>div+div{margin-top:1rem}
+.bx-review blockquote{margin:.45rem 0 0;font:normal 1.34rem/1.5 var(--he);text-align:start}
+.bx-cite{gap:.4rem;flex-wrap:nowrap;font-size:.94rem}
+.bx-cite svg{flex:none}
+.bx-positions,.bx-contribute{border-top:1px solid var(--rule);padding-top:2rem}
+.bx-positions>div{margin:1.5rem 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr))}
+.bx-positions article{border-top:1px solid var(--hair);padding-top:1.35rem}
+.bx-positions article p,.bx-positions .bx-cite{margin-top:.7rem}
+.bx-positions article blockquote{font-size:1.14rem;color:var(--muted)}
+.bx-limit{padding-bottom:1.5rem}
+.bx-contribute,.bx-queue{align-items:center}
+.bx-actions a{display:flex;align-items:center;min-height:44px}
+.bx-actions a:last-child{border:1px solid var(--rule);padding:.45rem .8rem;background:var(--tint)}
+.bx-actions a:last-child:hover{border-color:currentColor;text-decoration:none}
+.bx-queue{grid-template-columns:1fr auto;margin:.4rem 0 1.4rem;border-bottom:1px solid var(--hair);padding:1.6rem 0}
+.bx-queue>span{gap:.55rem}
+.bx-status [data-mode]{margin-inline-end:0}
+.bx-status #bx-clear{margin-inline-start:auto}
+@media(min-width:801px){.bx-intro h1{font-size:clamp(2.55rem,4vw,3.5rem)}}
+@media(max-width:800px){
+ .bx-reason{align-self:stretch}
+ .bx-reason #bx-result{margin:0}
+ .bx-compare,.bx-contribute,.bx-queue,.bx-positions>div{grid-template-columns:1fr}
+ .bx-excerpts{padding:1.25rem 0 0;border-inline-start:none;border-top:1px solid var(--hair)}
+ .bx-positions>div{gap:1rem}
+ .bx-contribute,.bx-positions{padding-top:1.4rem}
+ .bx-actions{gap:.5rem .8rem}
+ .bx-compare p{font-size:1.25rem}
+}
+@media(max-width:540px){
+ .bx-status{justify-content:start}
+ .bx-status>span{flex-basis:100%}
+ .bx-status [data-mode=new]{padding-inline-start:0}
+ .bx-status [data-mode=new]:before{display:none}
+ .bx-vote{gap:.45rem .85rem}
+ .bx-vote span{flex-basis:100%}
+ .bx-reason h2#bx-predict{font-size:1.25rem}
+}
+.bx-guidelines{grid-column:1/-1;margin-top:-.6rem;color:var(--muted)}
+.bx-guidelines summary{cursor:pointer;color:var(--brass);padding:.6rem 0}
+.bx-guidelines p{font-size:.98rem}
+.bx-tools #bx-type{padding-inline-end:1.6rem}
+
+/* Community discussion is tracked separately from the textual evidence. */
+#bx-community,#bx-research{border-top:1px solid var(--rule);padding:.65rem 0 1.2rem}
+.bx-overview,.bx-overview a{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.bx-overview{justify-content:space-between}
+.bx-overview a{min-height:44px;color:var(--brass);font-size:.9rem}
+.bx-overview a:hover{text-decoration:underline}
+[dir=rtl] .bx-overview .icon{transform:scaleX(-1)}
+#bx-research .bx-legend button{color:var(--muted)}
+#bx-research .bx-legend button:is(:hover,[aria-pressed=true]){color:var(--brass)}
+#bx-research .bx-legend button span{flex:1;text-wrap:balance}
+.bx-legend,.bx-legend button,.bx-thread-label{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem}
+.bx-legend{margin:.55rem 0 1rem;gap:.5rem clamp(1rem,3vw,3rem)}
+.bx-legend button{min-height:44px;border-block-end:1px solid var(--rule)}
+.bx-legend button:hover,.bx-legend button[aria-pressed=true]{border-color:var(--brass);box-shadow:0 1px var(--brass)}
+.bx-legend bdi{font:normal .94rem var(--mono)}
+#bx-community small,#bx-research small{display:block;margin-top:.3rem;font-size:.92rem}
+.bx-thread-label{gap:.5rem 1rem}
+.bx-thread-label>span:last-child{color:var(--muted);font-size:.92rem}
+#bx-thread p{font-size:.96rem;margin:.5rem 0 .9rem}
+#bx-thread .bx-freshness:empty,#bx-community .bx-freshness:empty{display:none}
+@media(max-width:640px){
+ .bx-legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem .85rem}
+ .bx-legend button{justify-content:space-between;gap:.2rem;text-align:start}
+ #bx-research .bx-legend button{font-size:.91rem;line-height:1.35;padding-block:.32rem}
+ #bx-research .bx-legend bdi{font-size:.86rem}
+}

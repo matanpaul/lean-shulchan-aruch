@@ -41,6 +41,8 @@ function homePage(start,compare=false){
    <div id="home-readings" hidden></div>
   </figure>
  </section>
+ ${homeResearch()}
+ ${homeCommunity()}
  <section class="home-method">
   <div><h2>${t('Why Lean?','למה Lean?')}</h2>
    <p>${t('Lean is a programming language and proof assistant. To test a reading, we have to specify the facts it needs and the conclusion it gives. Lean can then check a proof or show us a case where a claim fails.','Lean היא שפת תכנות ומערכת לבדיקת הוכחות. כדי לבחון קריאה עלינו לפרט אילו עובדות נדרשות ומה נובע מהן. כך אפשר לבדוק הוכחה או להציג מקרה שבו הטענה אינה מתקיימת.')}</p>
@@ -100,4 +102,121 @@ function homePage(start,compare=false){
   $('#home-case').innerHTML=(compare?t('Explore the sources','למקורות ההשוואה'):t('Explore this split','בדקו את החלוקה'))+icon('arrow',16)
  }
  show(start,false)
+ updateHomeCommunity()
+}
+
+function homeResearch(){
+ const total=library.meta.beyond.length
+ const differing=research.counts.disagreements
+ const groups=research.keys.filter(key=>key!=='disagreements')
+ return `<section class="home-research" aria-labelledby="home-research-title">
+  <div class="micro">${t('Beyond the Example','מעבר לדוגמה')}</div>
+  <div class="home-community-head">
+   <h2 id="home-research-title">${t('Research findings','ממצאי המחקר')}</h2>
+   <a href="${href('beyond')}">${t(`All ${total} questions`,`לכל ${total} השאלות`)}${icon('arrow',18)}</a>
+  </div>
+  <p>${t('We checked each question against selected commentaries. How closely do the sources address the change we proposed?', 'בדקנו כל שאלה מול מבחר פירושים. עד כמה המקורות מתייחסים לשינוי שהצענו בדוגמה?')}</p>
+  <div class="home-findings">
+   ${groups.map(key=>{
+    const count=research.counts[key],overlap=research.overlap[key]
+    const marks=Array.from({length:count},(_,i)=>i<overlap?'<i class="home-diamond"></i>':'<i></i>').join('')
+    return `<a href="${href('beyond/research-'+key)}">
+     <span class="home-figures">
+      <bdi>${count}</bdi><span class="home-marks" aria-hidden="true">${marks}</span>${icon('arrow',19)}
+     </span>
+     <h3>${esc(research.label(key))}</h3>
+     <p>${esc(research.description(key))}</p>
+     <small><i class="home-diamond" aria-hidden="true"></i>${t(`Differing views in ${overlap} of these`,`ב־${overlap} מהן מצאנו דעות שונות`)}</small>
+    </a>`
+   }).join('')}
+  </div>
+  <a class="home-disagreements" href="${href('beyond/research-disagreements')}">
+   <bdi>${differing}</bdi>
+   <div><h3>${esc(research.label('disagreements'))}</h3>
+    <p>${t('These questions are included in the three groups above.','שאלות אלו כבר נכללות בשלוש הקבוצות שלמעלה.')} ${esc(research.description('disagreements'))}</p>
+   </div>
+   ${icon('arrow',19)}
+  </a>
+ </section>`
+}
+
+function homeCommunity(){
+ return `<section class="home-community" aria-labelledby="home-community-title">
+  <div class="micro">GitHub</div>
+  <div class="home-community-head">
+   <h2 id="home-community-title">${t('Community activity','פעילות הקהילה')}</h2>
+   <a href="${href('beyond/open')}">${t('Help find sources','עזרו למצוא מקורות')}${icon('arrow',18)}</a>
+  </div>
+  <p>${t('Only questions with a linked GitHub discussion count here. Each status tracks the review of a community contribution.','כאן נספרות רק שאלות שיש להן דיון מקושר ב־GitHub. כל תווית מציינת באיזה שלב נמצאת בדיקת ההצעה של חברי הקהילה.')}</p>
+  <div class="home-tally">
+   ${community.keys.map(key=>`<a href="${href('beyond/community-'+key)}" title="${esc(community.description(key))}">
+    ${community.badge(key)}<bdi id="home-count-${key}">—</bdi>${icon('arrow',15)}
+   </a>`).join('')}
+  </div>
+  <div class="home-community-head">
+   <h3 id="home-activity-title">${t('Recent discussions','דיונים אחרונים')}</h3>
+   <div class="home-sync"><span id="home-sync-status" role="status"></span>
+    <button id="home-refresh" type="button" aria-controls="home-activity">${icon('reset',16)}${t('Refresh','רענון')}</button>
+   </div>
+  </div>
+  <ol id="home-activity" aria-labelledby="home-activity-title"></ol>
+  <div class="home-issue-all">${icon('github',17)}${external(projectRepo+'/issues?q=is%3Aissue+sort%3Aupdated-desc',t('All issues on GitHub','כל הדיונים ב־GitHub'))}</div>
+ </section>`
+}
+
+function homeReply(item,reply){
+ const date=new Date(reply.updated).toLocaleString(lang,{dateStyle:'medium',timeStyle:'short'})
+ const action=reply.edited?t('Edited reply by','תגובה שעודכנה על ידי'):t('Reply by','תגובה מאת')
+ return `<a href="${item.url}#issuecomment-${reply.id}" id="home-reply-${reply.id}" target="_blank" rel="noopener noreferrer">
+  <span>${action} <bdi dir="ltr">@${esc(reply.author)}</bdi></span>
+  <time datetime="${esc(reply.updated)}">${esc(date)}</time>${icon('open',13)}
+ </a>`
+}
+
+function homeActivityRow(item){
+ const [part,s,k]=item.id.split('-')
+ const ref=cite({part,s:+s,k:+k},true)
+ const title=beyond.plates()[item.id]?.[0]||ref
+ const comments=item.comments===1?t('1 comment','תגובה אחת'):t(item.comments+' comments',item.comments+' תגובות')
+ const date=new Date(item.updated).toLocaleString(lang,{dateStyle:'medium',timeStyle:'short'})
+ return `<li>
+  <div>
+   <a class="home-topic" id="home-case-${item.number}" href="${href('beyond/'+item.id+'/1')}">${esc(title)} <small>${esc(ref)}</small></a>
+   <div class="home-issue-meta">
+    ${item.author?`<span>${t('Opened by','הדיון נפתח על ידי')} <bdi dir="ltr">@${esc(item.author)}</bdi></span>`:''}
+    <span>${comments}</span>
+    <span>${t('Updated','עודכן')} <time datetime="${esc(item.updated)}">${esc(date)}</time></span>
+   </div>
+  </div>
+  ${community.badge(item.status)}
+  <a class="home-issue" id="home-thread-${item.number}" href="${projectRepo}/issues/${item.number}" target="_blank" rel="noopener noreferrer">
+   ${item.closed?t('Closed issue','דיון סגור'):t('Issue','דיון')} <bdi dir="ltr">#${item.number}</bdi>${icon('open',15)}
+  </a>
+  ${item.replies.length?`<div class="home-replies">${item.replies.map(reply=>homeReply(item,reply)).join('')}</div>`:''}
+ </li>`
+}
+
+function updateHomeCommunity(){
+ const feed=$('#home-activity')
+ if(!feed)return
+ const {state,asOf,busy,items,counts}=community.snapshot()
+ const refresh=$('#home-refresh')
+ refresh.setAttribute('aria-disabled',String(busy))
+ refresh.onclick=()=>{if(!busy)community.refresh(true)}
+ for(const key of community.keys)$('#home-count-'+key).textContent=counts[key]
+ const stamp=asOf?new Date(asOf).toLocaleString(lang,{dateStyle:'medium',timeStyle:'short'}):''
+ const note=busy||state==='loading'?t('Checking GitHub…','בודקים ב־GitHub…'):
+  state==='offline'||state==='stale'?t('GitHub unavailable. Saved copy','אין חיבור ל־GitHub. עותק שמור'):
+  t('Checked','נבדק לאחרונה')
+ $('#home-sync-status').textContent=note+(!busy&&stamp?' · '+stamp:'')
+ const empty=state==='loading'?t('Loading discussions…','הדיונים בטעינה…'):
+  state==='offline'?t('Open GitHub directly or try refreshing later.','אפשר לעבור ישירות ל־GitHub או לנסות לרענן מאוחר יותר.'):
+  t('No discussions yet. Choose a question and make a prediction to suggest a source or correction.','עדיין אין דיונים. בחרו שאלה והעלו השערה כדי להציע מקור או תיקון.')
+ const rows=items.slice(0,5).map(homeActivityRow).join('')||`<li class="home-quiet">${empty}</li>`
+ // Keep keyboard focus on the same case or thread as new discussions arrive.
+ if(feed.rowsHtml===rows)return
+ feed.rowsHtml=rows
+ const focused=feed.contains(document.activeElement)&&document.activeElement.id
+ feed.innerHTML=rows
+ if(focused)(document.getElementById(focused)||refresh).focus({preventScroll:true})
 }

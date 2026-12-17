@@ -35,8 +35,22 @@ const beyond=(()=>{
  const choices=d=>d.test?.values||plates()[d.id]?.[2]
  const stateLabel=(d,n)=>bxScenes.has(d.id)?t(...bxScenes.get(d.id).labels[n]):!['oc-197-2','oc-55-16','oc-439-3','yd-201-19'].includes(d.id)?String(n):n+' / '+(d.s===439?n-1:(d.s===201?3:10)-n)
  const kind=d=>bxScenes.has(d.id)?categories()[d.cat]:d.test?t('Lean test','בדיקת Lean'):choices(d)?t('Arithmetic','חישוב'):categories()[d.cat]
+ const communityMode=key=>'community-'+key
+ const communityKey=mode=>community.keys.find(key=>communityMode(key)===mode)
+ const researchMode=key=>'research-'+key
+ const researchKey=mode=>research.keys.find(key=>researchMode(key)===mode)
+ function overlapNote(key){
+  const n=research.overlap[key]
+  if(key!=='disagreements')return t(
+   'Across both volumes, '+n+' of the '+research.counts[key]+' questions in this group also appear under “'+research.label('disagreements')+'”.',
+   'בשני החלקים יחד, '+n+' מתוך '+research.counts[key]+' השאלות בקבוצה זו מופיעות גם ברשימת ״'+research.label('disagreements')+'״.')
+  const {explicit,inferred,related}=research.overlap
+  return t(
+   'These questions also appear in the three research groups. '+explicit+' have explicit discussions, '+inferred+' involve inferences and '+related+' have only related sources.',
+   'השאלות האלה מופיעות גם בשלוש קבוצות המחקר. ב־'+explicit+' מהן מצאנו דיון מפורש, ב־'+inferred+' הסקנו מכלל רחב וב־'+related+' מצאנו רק דיון קרוב.')
+ }
  const categories=()=>({
-  illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),new:t('New questions','שאלות חדשות'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
+  illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),open:t('Help find sources','חיפוש מקורות'),new:t('New questions','שאלות חדשות'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
   E:t('Extended in the text','הרחבה מפורשת'),P:t('Parallel wording','לשון מקבילה'),R:t('Set aside','נותרו בצד'),all:t('Full review','כל הסקירה')
  })
  const isQuestion=d=>d.cat==='A'||d.cat==='N'
@@ -44,11 +58,13 @@ const beyond=(()=>{
  const label=d=>t(d.en,d.he)
  const defaults={mode:'illustrated',volume:'',q:'',stage:'',page:0}
  let filters={...defaults}
+ let updateCommunity=null
  const galleryPath=()=>filters.mode==='illustrated'?'beyond':'beyond/'+filters.mode
  function noteLink(d){
+  const open=filters.mode==='open'
   return `<a class="bx-row" href="${href(path(d))}">
-   <span><strong>${cite(d,true)}</strong><small>${kind(d)}</small></span>
-   <span>${esc(label(d))}${!isQuestion(d)?`<small dir="rtl" lang="he">${esc(d.reason)}</small>`:''}</span>${icon('arrow',19)}</a>`
+   <span><strong>${cite(d,true)}</strong><small>${open?esc(plates()[d.id][0]):kind(d)}</small></span>
+   <span>${esc(open?beyondReview.request(d):label(d))}${!isQuestion(d)?`<small dir="rtl" lang="he">${esc(d.reason)}</small>`:''}</span>${icon('arrow',19)}</a>`
  }
  function plate(d){
   const [name,what]=plates()[d.id], [a,b]=choices(d)
@@ -60,18 +76,21 @@ const beyond=(()=>{
    <span class="sr-only">${what}</span></a>`
  }
  function find(data,f){
-  const namesById=plates(both),q=normal(f.q)
+  const namesById=plates(both),q=normal(f.q),status=communityKey(f.mode),finding=researchKey(f.mode)
   const byId=new Map(data.map(d=>[d.id,d]))
   const pool=f.mode==='illustrated'?Object.keys(namesById).map(key=>byId.get(key)):data
   return pool.filter(d=>{
    if(f.mode==='new'&&(!isQuestion(d)||d.stage!==2))return false
    if(f.mode==='questions'&&!isQuestion(d))return false
+   if(f.mode==='open'&&d.review?.cat!=='R')return false
+   if(finding&&(!isQuestion(d)||!research.matches(d,finding)))return false
+   if(status&&(!isQuestion(d)||community.status(d.id)!==status))return false
    if(f.mode.length===1&&f.mode!==d.cat)return false
    if(f.volume&&f.volume!==d.part||f.stage&&+f.stage!==d.stage)return false
    if(!q)return true
    const hebRef=heb(d.s)+' '+heb(d.k)
    const abbreviation=d.part==='oc'?'או״ח':'יו״ד'
-   return normal([...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||''].join(' ')).includes(q)
+   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||''].join(' ')).includes(q)
   })
  }
  function credit(){
@@ -80,34 +99,70 @@ const beyond=(()=>{
  function gallery(data){
   document.title=title()+' · '+t('Playground','ניסויים')
   const f=filters, cats=categories()
+  const evidenceCount=category=>data.filter(d=>d.review?.cat===category).length
   const counts=Object.fromEntries(Object.keys(cats).map(key=>[key,find(data,{...defaults,mode:key}).length]))
   const option=(key,text,value)=>`<option value="${key}" ${value===key?'selected':''}>${text}</option>`
+  const findings=t('Research findings','ממצאי המחקר'),group=t('Community activity','פעילות הקהילה')
+  const heading=(area,text)=>`<div class="bx-overview"><h2 class="micro">${text}</h2>
+   <a href="${href('home/'+area)}">${t('Overview','סקירה כללית')}${icon('arrow',16)}</a></div>`
+  const statusOption=key=>community.label(key)+' · '+community.snapshot().counts[key]
   app.innerHTML=`<section class="gallery bx">
    <div class="gallery-head"><div><h1>${title()}</h1>
-    <p>${t('If you change the example, does the reason still hold?','אם משנים את הדוגמה, האם הטעם עדיין תקף?')}</p></div>
+    <p>${t('Change the example and make a prediction to reveal the commentaries.','שנו את הדוגמה ובחרו השערה כדי לגלות מה כתבו המפרשים.')}</p></div>
     <div class="volumes">${['illustrated','questions','all'].map(m=>`<button data-mode="${m}">${cats[m]} <bdi>${counts[m]}</bdi></button>`).join('')}</div>
    </div>
    <div class="bx-tools">
     <input type="search" id="bx-query" dir="auto" value="${esc(f.q)}" aria-label="${t('Search the review','חיפוש בסקירה')}" placeholder="${t('Topic, phrase or OC 399:2','נושא, ביטוי או או״ח שצ״ט ב׳')}">
-    <select id="bx-type" aria-label="${t('Collection','אוסף')}">${Object.entries(cats).map(([k,v])=>option(k,v+' · '+counts[k],f.mode)).join('')}</select>
+    <select id="bx-type" aria-label="${t('Collection','אוסף')}">
+     ${Object.entries(cats).map(([k,v])=>option(k,v+' · '+counts[k],f.mode)).join('')}
+     <optgroup label="${findings}">${research.keys.map(key=>option(researchMode(key),research.label(key)+' · '+research.counts[key],f.mode)).join('')}</optgroup>
+     <optgroup label="${group}">${community.keys.map(key=>option(communityMode(key),statusOption(key),f.mode)).join('')}</optgroup>
+    </select>
     <select id="bx-volume" aria-label="${t('Volume','חלק')}">${['','oc','yd'].map(p=>option(p,p?book(p):t('Both volumes','שני החלקים'),f.volume)).join('')}</select>
     <select id="bx-stage" aria-label="${t('Review round','סבב סקירה')}">${['',1,2].map(n=>option(n,[t('Both rounds','שני הסבבים'),t('First review','סקירה ראשונה'),t('New findings','ממצאים חדשים')][+n],f.stage)).join('')}</select>
    </div>
-   <div class="bx-status"><span role="status"></span><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
+   <div class="bx-status"><span role="status"></span><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button data-mode="open">${cats.open} <bdi>${counts.open}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
+   <div id="bx-queue" hidden>${beyondReview.queue()}</div>
+   <section id="bx-research" hidden>
+    ${heading('research',findings)}
+    <div class="bx-legend">${research.keys.map(key=>`<button data-mode="${researchMode(key)}"><span>${research.label(key)}</span><bdi>${research.counts[key]}</bdi></button>`).join('')}</div>
+    <p></p><small></small>
+   </section>
+   <section id="bx-community" hidden>
+    ${heading('community',group)}
+    <div class="bx-legend">${community.keys.map(key=>`<button data-mode="${communityMode(key)}">${community.badge(key)}<bdi>${community.snapshot().counts[key]}</bdi></button>`).join('')}</div>
+    <p></p><small>${beyondReview.communityNote()}</small>
+    <small class="bx-freshness"></small>
+   </section>
    <div id="bx-jump" class="bx-jump"></div>
    <div id="bx-list"></div><div class="bx-paging"></div>
    <details class="bx-method"><summary>${t('How we reviewed the passages','איך סקרנו את הסעיפים')}</summary>
     <p>${t('We screened 4,884 reason clauses in Orach Chayim and Yoreh De’ah for numbers, general wording, risks and repeated language. The initial review covered 114 passages. The second pass checked the remaining 1,227 flagged passages using paired excerpts and revisited the full Hebrew for proposed questions. Each passage has one editorial classification.','סרקנו 4,884 טעמים באורח חיים וביורה דעה וחיפשנו מספרים, לשון כללית, חששות ולשון חוזרת. בסבב הראשון סקרנו 114 סעיפים. בסבב השני בדקנו את הדוגמאות והטעמים ב־1,227 הסעיפים הנותרים שעלו בחיפוש וחזרנו לנוסח העברי המלא של הסעיפים שנבחרו לשאלות. לכל סעיף נקבע סיווג אחד.')}</p>
-    <p>${t('These questions and paraphrases were prepared with AI and await human review. Ten pairs of inputs were tested in Lean. A repeated phrase alone cannot establish that two cases have the same rule. A systematic commentary review is still open.','השאלות ותמציות הטעמים הוכנו בסיוע בינה מלאכותית וממתינות לביקורת אנושית. עשרה זוגות של מצבי קלט נבדקו ב־Lean. לשון חוזרת כשלעצמה אינה מוכיחה שדין המקרים זהה. טרם נערכה בדיקה שיטתית של המפרשים.')}</p>
+    <p>${t('These questions and paraphrases were prepared with AI and await human review. Ten pairs of inputs were tested in Lean. A repeated phrase alone cannot establish that two cases have the same rule. We checked all 143 questions against selected commentaries and related sources. We found '+evidenceCount('D')+' explicit discussions, '+evidenceCount('G')+' applications we infer from general rules and '+evidenceCount('R')+' cases with only related discussion. The last group forms the source requests list.','השאלות ותמציות הטעמים הוכנו בסיוע בינה מלאכותית וממתינות לביקורת אנושית. עשרה זוגות של מצבי קלט נבדקו ב־Lean. לשון חוזרת כשלעצמה אינה מוכיחה שדין המקרים זהה. בדקנו את כל 143 השאלות מול מבחר פירושים ומקורות נוספים. מצאנו '+evidenceCount('D')+' דיונים מפורשים, '+evidenceCount('G')+' יישומים שאנו מסיקים מכללים רחבים ו־'+evidenceCount('R')+' מקרים שבהם מצאנו רק דיון קרוב. הקבוצה האחרונה מופיעה ברשימת חיפוש המקורות.')}</p>
     <p>${credit()}</p>
    </details>
   </section>`
-  function draw(){
+  let displayed=[]
+  function draw(fromUpdate=false){
    const matches=find(data,f), illustrated=['illustrated','N','A','new'].includes(f.mode), size=24
    const total=matches.length, pages=Math.ceil(total/size)
+   const status=communityKey(f.mode),finding=researchKey(f.mode)
+   $('#bx-research').hidden=!finding
+   if(finding){
+    $('#bx-research p').textContent=research.description(finding)
+    $('#bx-research small').textContent=overlapNote(finding)
+   }
+   if(status){
+    $('#bx-community .bx-freshness').textContent=beyondReview.freshness()
+    if(fromUpdate&&matches.length===displayed.length&&matches.every((d,i)=>displayed[i]===d))return
+    $('#bx-community p').textContent=community.description(status)
+   }
+   displayed=matches
+   $('#bx-community').hidden=!status
    f.page=Math.max(0,Math.min(f.page,pages-1))
    const start=f.page*size,rows=matches.slice(start,start+size)
    for(const b of app.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',b.dataset.mode===f.mode)
+   $('#bx-queue').hidden=f.mode!=='open'
    $('#bx-type').value=f.mode
    $('#bx-stage').disabled=f.mode==='new'
    if(f.mode==='new')$('#bx-stage').value=2
@@ -121,7 +176,7 @@ const beyond=(()=>{
    if(all)all.onclick=()=>set('mode','all')
    for(const a of list.querySelectorAll('a')){
     a.onclick=()=>history.replaceState({fromBeyond:a.hash.split('/')[2]},'')
-    if(history.state?.fromBeyond===a.hash.split('/')[2]&&document.activeElement===document.body){
+    if(!fromUpdate&&history.state?.fromBeyond===a.hash.split('/')[2]&&document.activeElement===document.body){
      a.focus({preventScroll:true});a.scrollIntoView({block:'nearest'})
     }
     if(!a.dataset.drawing)continue
@@ -148,7 +203,7 @@ const beyond=(()=>{
   function set(key,value){
    f[key]=value;f.page=0
    if(key==='mode'){
-    if(value==='new')f.stage=''
+    if(value==='new'||value==='open'||communityKey(value)||researchKey(value))f.stage=''
     route=galleryPath()
     history.replaceState(null,'',href(route));chrome()
    }
@@ -160,6 +215,20 @@ const beyond=(()=>{
   $('#bx-volume').onchange=e=>set('volume',e.target.value)
   $('#bx-stage').onchange=e=>set('stage',+e.target.value||'')
   $('#bx-clear').onclick=()=>{Object.assign(f,{...defaults,mode:f.mode});gallery(data);$('#bx-query').focus()}
+  updateCommunity=()=>{
+   for(const key of community.keys){
+    const mode=communityMode(key)
+    $('#bx-type option[value="'+mode+'"]').textContent=statusOption(key)
+    $('#bx-community [data-mode="'+mode+'"] bdi').textContent=community.snapshot().counts[key]
+   }
+   if(!communityKey(f.mode))return
+   const active=document.activeElement
+   draw(true)
+   if(active&&!active.isConnected){
+    const replacement=Array.from(app.querySelectorAll('.bx-row')).find(a=>a.hash===active.hash)||$('#bx-type')
+    replacement.focus({preventScroll:true})
+   }
+  }
   draw()
  }
  function evidence(d,page){
@@ -184,8 +253,8 @@ const beyond=(()=>{
  function outcome(d,i){
   const n=choices(d)[i]
   if(bxScenes.has(d.id)){
-   const prompt=i?t('Does the same reason apply?','האם אותו טעם חל גם כאן?'):t('Reason to consider','הטעם לבחינה')
-   return `<span class="micro">${t('Open question','שאלה פתוחה')} · ${i?t('Variation','שינוי'):t('Starting case','מקרה מוצא')}</span>
+   const prompt=t('Reason to consider','הטעם לבחינה')
+   return `<span class="micro">${t('Thought experiment','ניסוי מחשבתי')} · ${i?t('Variation','שינוי'):t('Starting case','מקרה מוצא')}</span>
     <h2>${prompt}</h2><p>${esc(t(d.paraphrase,d.reason))}</p>
     ${lang==='en'?'<small>AI-assisted paraphrase</small>':''}`
   }
@@ -235,23 +304,19 @@ const beyond=(()=>{
   },item=>button.classList.toggle('lit',!!item))
   change(i)
  }
- function reflect(){
-  return `<div class="bx-reflect"><h2>${t('Would you extend the reasoning?','האם לדעתכם הטעם חל גם כאן?')}</h2>
-    <div class="bx-choices">${[t('Yes','כן'),t('No','לא'),t('Unsure','לא בטוח')].map((x,i)=>`<button data-opinion="${i}" aria-pressed="false">${x}</button>`).join('')}</div>
-    <p role="status">${t('An open study question. Your choice stays on this page.','שאלה פתוחה לעיון. הבחירה שלכם נשארת בעמוד הזה.')}</p></div>`
- }
  function show(d,page,i,data){
-  const art=choices(d), name=plates()[d.id]?.[0]||cite(d),question=isQuestion(d)
+  const art=choices(d), name=plates()[d.id]?.[0]||cite(d)
   let list=find(data,filters)
   if(!list.includes(d)){
-   filters={...defaults,mode:art?'illustrated':question?'questions':'all'}
+   filters={...defaults,mode:art?'illustrated':'all'}
    list=find(data,filters)
   }
   const position=list.indexOf(d),next=list[(position+1)%list.length]
+  const finding=researchKey(filters.mode)
   filters.page=Math.floor(position/24)
   document.title=name+' · '+title()
   app.innerHTML=`<article class="bx bx-detail">
-   <div class="bx-bar"><a id="bx-back" href="${href(galleryPath())}">${icon('gallery',18)}${title()}</a>
+   <div class="bx-bar"><a id="bx-back" href="${href(galleryPath())}">${icon('gallery',18)}${finding?research.label(finding):title()}</a>
    ${next!==d?`<a href="${href(path(next))}">${t('Next','הבא')} · ${cite(next,true)}${icon('arrow',17)}</a>`:''}</div>
    <div class="bx-spread">
     <div class="bx-intro">
@@ -259,11 +324,11 @@ const beyond=(()=>{
      <h1>${name}</h1><p>${esc(label(d))}</p>
     </div>
     ${art?'<figure class="bx-art"></figure>':evidence(d,page)}
-    ${art?'<div id="bx-result" aria-live="polite" aria-atomic="true"></div>':question?reflect():''}
+    ${art?'<div class="bx-reason"><div id="bx-result" aria-live="polite" aria-atomic="true"></div><div id="bx-vote"></div></div>':''}
    </div>
-   ${art?`<div class="bx-follow">${evidence(d,page)}<div>
-   ${d.id==='oc-55-16'?`<a class="bx-link" href="${href('play/courts/5/readings')}">${t('Compare the two courtyard readings','השוואת שתי הקריאות בחצרות')}${icon('arrow',18)}</a><p>${credit()}</p>`:''}
-   ${reflect()}</div></div>`:''}
+   ${art?`<div id="bx-reading" hidden></div><div class="bx-follow bx-original">${evidence(d,page)}
+    <div class="bx-next-reading">${next!==d?`<a class="bx-link" href="${href(path(next))}">${t('Next question','השאלה הבאה')} · ${cite(next,true)}${icon('arrow',18)}</a>`:''}
+    <a href="${href('beyond/open')}">${t('Help find sources','עזרה בחיפוש מקורות')}</a></div></div>`:''}
    ${d.test?`<details class="bx-method"><summary>${t('What did Lean check?','מה נבדק ב־Lean?')}</summary>
     <p>${t('The two shown inputs were tested at build time. Lean checked that a conditional rule matched the first input and that a condition of each earlier match failed on the second input. No conditional outcome matched the second input after classifications were excluded. Other facts may be unknown.','שני המצבים נבדקו בעת בניית האתר. במצב הראשון נמצא כלל מותנה מתאים. במצב השני נכשל תנאי בכל כלל שהתאים קודם ולא נמצאה תוצאה מותנית מתאימה לאחר שהוצאו כללי הסיווג. ייתכן שחסרות עובדות אחרות.')}</p>
     ${d.s===372?`<p>${t('Only the wall height is tested. Ledge placement is illustrative.','רק גובה הכותל נבדק. מיקום הזיזים נועד להמחשה.')}</p>`:''}
@@ -273,18 +338,15 @@ const beyond=(()=>{
     <div class="micro">${t('Reason clause','שורת הטעם')}</div>
     ${definition(page,d.i)}</details>`:''}
   </article>`
-  if(art)interactive(d,i)
-  for(const b of app.querySelectorAll('[data-opinion]'))b.onclick=()=>{
-   for(const opt of app.querySelectorAll('[data-opinion]'))opt.setAttribute('aria-pressed',opt===b)
-   $('.bx-reflect p').textContent=[
-    t('Which words carry over? Look for a condition that might limit them.','אילו מילים מתאימות גם למקרה החדש? חפשו תנאי שעשוי להגביל אותן.'),
-    t('Which detail makes the difference? Can you point to it in the passage?','איזה פרט משנה את התמונה? האם אפשר למצוא אותו בסעיף?'),
-    t('What additional fact would help? Compare the example with the highlighted reason.','איזו עובדה נוספת הייתה עוזרת? השוו את הדוגמה לטעם המסומן.')
-   ][+b.dataset.opinion]
-   $('.bx-evidence details').open=true
+  if(art){
+   interactive(d,i)
+   beyondReview.mount(d)
+   updateCommunity=()=>beyondReview.updateDiscussion(d)
   }
  }
  async function open(parts,turn){
+  updateCommunity=null
+  const fromHome=!!$('.home')
   route='beyond'
   chrome()
   app.innerHTML=`<p class="bx-status">${t('Opening the review…','הסקירה נטענת…')}</p>`
@@ -292,8 +354,8 @@ const beyond=(()=>{
   if(turn!==token)return
   const d=data.find(x=>x.id===parts[1])
   if(!d){
-   const mode=Object.hasOwn(categories(),parts[1])?parts[1]:'illustrated'
-   if(filters.mode!==mode)filters={...defaults,mode}
+   const mode=Object.hasOwn(categories(),parts[1])||communityKey(parts[1])||researchKey(parts[1])?parts[1]:'illustrated'
+   if(fromHome||filters.mode!==mode)filters={...defaults,mode}
    route=galleryPath()
    chrome()
    gallery(data)
@@ -306,5 +368,5 @@ const beyond=(()=>{
   const bookData=await loadBook(d.part)
   if(turn===token)show(d,bookData[d.s-1][d.k-1],i,data)
  }
- return {open,plates,choices,find,outcome}
+ return {open,plates,choices,find,outcome,updateCommunity:()=>updateCommunity?.()}
 })()

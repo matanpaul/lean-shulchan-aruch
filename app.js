@@ -76,6 +76,24 @@ function sourcePanel(id,c,st){
  return `${side==='lean'?leanCode(c,st):side==='source'?source:en}
  <a class="open" href="${href(readPath(c.part,c.s,c.k,st.matches[0]))}">${icon('book',18)}${t('Open in Explorer','פתיחה בעיון')}</a>`
 }
+// Only pages showing the community state need GitHub. Keep the reader offline.
+let watchingCommunity=false
+function checkCommunity(force=false){
+ if(!document.hidden&&(view==='home'||view==='beyond'))community.refresh(force)
+}
+function watchCommunity(){
+ if(!watchingCommunity){
+  watchingCommunity=true
+  community.onChange(()=>{
+   if(view==='home')updateHomeCommunity()
+   if(view==='beyond')beyond.updateCommunity()
+  })
+  setInterval(()=>checkCommunity(),15000)
+  document.addEventListener('visibilitychange',()=>checkCommunity())
+  addEventListener('online',()=>checkCommunity(true))
+ }
+ checkCommunity()
+}
 function render(scroll=true){
  const parts=location.hash.slice(1).split('/')
  lang=parts.shift()==='he'?'he':'en'
@@ -89,14 +107,20 @@ function render(scroll=true){
  if(view==='home'){
   const n=/^[1-9]$/.test(parts[1])?Number(parts[1]):9
   const compare=parts[2]==='readings'
-  route=homeRoute(n,compare)
+  const section=['research','community'].includes(parts[1])?parts[1]:''
+  route=section?'home/'+section:homeRoute(n,compare)
   chrome()
   homePage(n,compare)
+  watchCommunity()
+  if(section)document.fonts.ready.then(()=>{
+   if(turn===token&&route==='home/'+section)$('.home-'+section).scrollIntoView({block:'start'})
+  })
  }else if(view==='beyond'){
   beyond.open(parts,turn).catch(e=>{
    if(turn===token)app.textContent=t('Unable to load the survey. Rebuild the site and reload.','לא ניתן לטעון את הסקירה. יש לבנות את האתר מחדש ולרענן.')
    console.error(e)
   })
+  watchCommunity()
  }else if(view==='studies'){
   route='study'
   chrome()
