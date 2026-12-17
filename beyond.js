@@ -25,16 +25,25 @@ const beyond=(()=>{
    if(catalog[id])throw new Error('Duplicate question '+id)
    catalog[id]=[tLocal(...scene.title),t('Compare','השוואה'),[0,1]]
   }
-  // Mix new comparisons from both volumes with the original tested cases.
-  const featured=['oc-399-2','yd-87-3','oc-55-16','yd-279-3','oc-588-3','yd-251-12',
-   'oc-197-2','yd-201-19','oc-8-4','yd-331-89','oc-275-2','yd-129-6']
+  // Mix comparisons from all four books with the original tested cases.
+  const featured=['eh-12-2','cm-308-4','oc-399-2','yd-87-3','oc-55-16','yd-279-3','oc-588-3','yd-251-12',
+   'eh-17-26','cm-155-7','eh-62-2','cm-232-1','oc-197-2','yd-201-19','oc-8-4','yd-331-89','oc-275-2','yd-129-6']
   const ordered=Object.fromEntries([...new Set([...featured,...Object.keys(catalog)])].map(id=>[id,catalog[id]]))
   cache.set(key,ordered)
   return ordered
  }
  const choices=d=>d.test?.values||plates()[d.id]?.[2]
- const stateLabel=(d,n)=>bxScenes.has(d.id)?t(...bxScenes.get(d.id).labels[n]):!['oc-197-2','oc-55-16','oc-439-3','yd-201-19'].includes(d.id)?String(n):n+' / '+(d.s===439?n-1:(d.s===201?3:10)-n)
- const kind=d=>bxScenes.has(d.id)?categories()[d.cat]:d.test?t('Lean test','בדיקת Lean'):choices(d)?t('Arithmetic','חישוב'):categories()[d.cat]
+ // Drawings use a binary scene state. Lean uses the actual case inputs.
+ const testedText={
+  'eh-12-2':'The lone expert may not marry her.',
+  'cm-143-1':'The cited view restricts this rule to villages where market business occupies people.',
+  'cm-227-10':'Only the buyer can withdraw.',
+  'cm-227-12':'The seller returns one unit of overcharge.',
+  'cm-232-1':'The sale stands. The error is corrected even years later.',
+  'cm-308-4':'The renter is liable.'
+ }
+ const stateLabel=(d,n)=>bxScenes.has(d.id)?t(...bxScenes.get(d.id).labels[d.test?d.test.values.indexOf(n):n]):!['oc-197-2','oc-55-16','oc-439-3','yd-201-19'].includes(d.id)?String(n):n+' / '+(d.s===439?n-1:(d.s===201?3:10)-n)
+ const kind=d=>d.test?t('Lean test','בדיקת Lean'):bxScenes.has(d.id)?categories()[d.cat]:choices(d)?t('Arithmetic','חישוב'):categories()[d.cat]
  const communityMode=key=>'community-'+key
  const communityKey=mode=>community.keys.find(key=>communityMode(key)===mode)
  const researchMode=key=>'research-'+key
@@ -42,15 +51,15 @@ const beyond=(()=>{
  function overlapNote(key){
   const n=research.overlap[key]
   if(key!=='disagreements')return t(
-   'Across both volumes, '+n+' of the '+research.counts[key]+' questions in this group also appear under “'+research.label('disagreements')+'”.',
-   'בשני החלקים יחד, '+n+' מתוך '+research.counts[key]+' השאלות בקבוצה זו מופיעות גם ברשימת ״'+research.label('disagreements')+'״.')
+   'Across all four books, '+n+' of the '+research.counts[key]+' questions in this group also appear under “'+research.label('disagreements')+'”.',
+   'בכל ארבעת החלקים, '+n+' מתוך '+research.counts[key]+' השאלות בקבוצה זו מופיעות גם ברשימת ״'+research.label('disagreements')+'״.')
   const {explicit,inferred,related}=research.overlap
   return t(
    'These questions also appear in the three research groups. '+explicit+' have explicit discussions, '+inferred+' involve inferences and '+related+' have only related sources.',
    'השאלות האלה מופיעות גם בשלוש קבוצות המחקר. ב־'+explicit+' מהן מצאנו דיון מפורש, ב־'+inferred+' הסקנו מכלל רחב וב־'+related+' מצאנו רק דיון קרוב.')
  }
  const categories=()=>({
-  illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),open:t('Help find sources','חיפוש מקורות'),new:t('New questions','שאלות חדשות'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
+  illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),open:t('Help find sources','חיפוש מקורות'),new:t('New questions','שאלות חדשות'),followup:t('Further study','עיון נוסף'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
   E:t('Extended in the text','הרחבה מפורשת'),P:t('Parallel wording','לשון מקבילה'),R:t('Set aside','נותרו בצד'),all:t('Full review','כל הסקירה')
  })
  const isQuestion=d=>d.cat==='A'||d.cat==='N'
@@ -59,7 +68,8 @@ const beyond=(()=>{
  const defaults={mode:'illustrated',volume:'',q:'',stage:'',page:0}
  let filters={...defaults}
  let updateCommunity=null
- const galleryPath=()=>filters.mode==='illustrated'?'beyond':'beyond/'+filters.mode
+ const galleryPath=()=>filters.volume?'beyond/'+filters.mode+'/'+filters.volume:
+  filters.mode==='illustrated'?'beyond':'beyond/'+filters.mode
  function noteLink(d){
   const open=filters.mode==='open'
   return `<a class="bx-row" href="${href(path(d))}">
@@ -80,7 +90,8 @@ const beyond=(()=>{
   const byId=new Map(data.map(d=>[d.id,d]))
   const pool=f.mode==='illustrated'?Object.keys(namesById).map(key=>byId.get(key)):data
   return pool.filter(d=>{
-   if(f.mode==='new'&&(!isQuestion(d)||d.stage!==2))return false
+   if(f.mode==='new'&&(!isQuestion(d)||d.stage!==3))return false
+   if(f.mode==='followup'&&!d.review?.previous)return false
    if(f.mode==='questions'&&!isQuestion(d))return false
    if(f.mode==='open'&&d.review?.cat!=='R')return false
    if(finding&&(!isQuestion(d)||!research.matches(d,finding)))return false
@@ -89,8 +100,8 @@ const beyond=(()=>{
    if(f.volume&&f.volume!==d.part||f.stage&&+f.stage!==d.stage)return false
    if(!q)return true
    const hebRef=heb(d.s)+' '+heb(d.k)
-   const abbreviation=d.part==='oc'?'או״ח':'יו״ד'
-   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||''].join(' ')).includes(q)
+   const abbreviation=({oc:'או״ח',yd:'יו״ד',eh:'אה״ע',cm:'חו״מ'})[d.part]||books[d.part].he
+   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||'',...(d.review?.sources||[]).flatMap(s=>[s.ref,s.he])].join(' ')).includes(q)
   })
  }
  function credit(){
@@ -112,20 +123,20 @@ const beyond=(()=>{
     <div class="volumes">${['illustrated','questions','all'].map(m=>`<button data-mode="${m}">${cats[m]} <bdi>${counts[m]}</bdi></button>`).join('')}</div>
    </div>
    <div class="review-nav">
-    <span>${t('This collection covers Orach Chayim and Yoreh De’ah. Explore pair studies in','האוסף עוסק באורח חיים וביורה דעה. לעיונים בהשוואת סעיפים בחלקים נוספים')}</span>
-    ${['eh','cm'].map(p=>`<a href="${href('compare/'+p)}">${book(p)} ${icon('arrow',15)}</a>`).join('')}
+    <span>${t('Explore by book','עיון לפי חלק')}</span>
+    ${['oc','yd','eh','cm'].map(p=>`<a href="${href('beyond/illustrated/'+p)}" ${p===f.volume?'aria-current="page"':''}>${book(p)} <bdi>${data.filter(d=>d.part===p&&isQuestion(d)).length}</bdi></a>`).join('')}
    </div>
    <div class="bx-tools">
-    <input type="search" id="bx-query" dir="auto" value="${esc(f.q)}" aria-label="${t('Search the review','חיפוש בסקירה')}" placeholder="${t('Topic, phrase or OC 399:2','נושא, ביטוי או או״ח שצ״ט ב׳')}">
+    <input type="search" id="bx-query" dir="auto" value="${esc(f.q)}" aria-label="${t('Search the review','חיפוש בסקירה')}" placeholder="${t('Topic, author or citation','נושא, מחבר או מראה מקום')}">
     <select id="bx-type" aria-label="${t('Collection','אוסף')}">
      ${Object.entries(cats).map(([k,v])=>option(k,v+' · '+counts[k],f.mode)).join('')}
      <optgroup label="${findings}">${research.keys.map(key=>option(researchMode(key),research.label(key)+' · '+research.counts[key],f.mode)).join('')}</optgroup>
      <optgroup label="${group}">${community.keys.map(key=>option(communityMode(key),statusOption(key),f.mode)).join('')}</optgroup>
     </select>
-    <select id="bx-volume" aria-label="${t('Volume','חלק')}">${['','oc','yd'].map(p=>option(p,p?book(p):t('Both volumes','שני החלקים'),f.volume)).join('')}</select>
-    <select id="bx-stage" aria-label="${t('Review round','סבב סקירה')}">${['',1,2].map(n=>option(n,[t('Both rounds','שני הסבבים'),t('First review','סקירה ראשונה'),t('New findings','ממצאים חדשים')][+n],f.stage)).join('')}</select>
+    <select id="bx-volume" aria-label="${t('Volume','חלק')}">${['',...Object.keys(books)].map(p=>option(p,p?book(p):t('All books','כל החלקים'),f.volume)).join('')}</select>
+    <select id="bx-stage" aria-label="${t('Review round','סבב סקירה')}">${['',1,2,3].map(n=>option(n,[t('All rounds','כל הסבבים'),t('First review','סקירה ראשונה'),t('Second review','סקירה שנייה'),t('Third review','סקירה שלישית')][+n],f.stage)).join('')}</select>
    </div>
-   <div class="bx-status"><span role="status"></span><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button data-mode="open">${cats.open} <bdi>${counts.open}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
+   <div class="bx-status"><span role="status"></span><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button data-mode="followup">${cats.followup} <bdi>${counts.followup}</bdi></button><button data-mode="open">${cats.open} <bdi>${counts.open}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
    <div id="bx-queue" hidden>${beyondReview.queue()}</div>
    <section id="bx-research" hidden>
     ${heading('research',findings)}
@@ -141,14 +152,14 @@ const beyond=(()=>{
    <div id="bx-jump" class="bx-jump"></div>
    <div id="bx-list"></div><div class="bx-paging"></div>
    <details class="bx-method"><summary>${t('How we reviewed the passages','איך סקרנו את הסעיפים')}</summary>
-    <p>${t('We screened 4,884 reason clauses in Orach Chayim and Yoreh De’ah for numbers, general wording, risks and repeated language. The initial review covered 114 passages. The second pass checked the remaining 1,227 flagged passages using paired excerpts and revisited the full Hebrew for proposed questions. Each passage has one editorial classification.','סרקנו 4,884 טעמים באורח חיים וביורה דעה וחיפשנו מספרים, לשון כללית, חששות ולשון חוזרת. בסבב הראשון סקרנו 114 סעיפים. בסבב השני בדקנו את הדוגמאות והטעמים ב־1,227 הסעיפים הנותרים שעלו בחיפוש וחזרנו לנוסח העברי המלא של הסעיפים שנבחרו לשאלות. לכל סעיף נקבע סיווג אחד.')}</p>
-    <p>${t('These questions and paraphrases were prepared with AI and await human review. Ten pairs of inputs were tested in Lean. A repeated phrase alone cannot establish that two cases have the same rule. We checked all 143 questions against selected commentaries and related sources. We found '+evidenceCount('D')+' explicit discussions, '+evidenceCount('G')+' applications we infer from general rules and '+evidenceCount('R')+' cases with only related discussion. The last group forms the source requests list.','השאלות ותמציות הטעמים הוכנו בסיוע בינה מלאכותית וממתינות לביקורת אנושית. עשרה זוגות של מצבי קלט נבדקו ב־Lean. לשון חוזרת כשלעצמה אינה מוכיחה שדין המקרים זהה. בדקנו את כל 143 השאלות מול מבחר פירושים ומקורות נוספים. מצאנו '+evidenceCount('D')+' דיונים מפורשים, '+evidenceCount('G')+' יישומים שאנו מסיקים מכללים רחבים ו־'+evidenceCount('R')+' מקרים שבהם מצאנו רק דיון קרוב. הקבוצה האחרונה מופיעה ברשימת חיפוש המקורות.')}</p>
+    <p>${t('In Orach Chayim and Yoreh De’ah we screened 4,884 reasons and reviewed 1,341 selected passages. In Even HaEzer, its two appendices and Choshen Mishpat we reviewed every passage with a reason, covering 1,081 reasons in 871 passages. Each entry highlights one reason.','באורח חיים וביורה דעה סיננו 4,884 טעמים וסקרנו 1,341 סעיפים שנבחרו. באבן העזר, בשני הנספחים ובחושן משפט בדקנו כל סעיף עם טעם מסומן, בסך הכול 1,081 טעמים ב־871 סעיפים. בכל סעיף מודגש טעם אחד.')}</p>
+    <p>${t('All 70 new questions pair a commentary with a responsum. Some sources discuss a related case only. We tested 16 pairs across the collection with Lean. The questions and AI-assisted summaries await human review.','בכל אחת מ־70 השאלות החדשות נבדקו פירוש ותשובה. מקצת המקורות עוסקים רק במקרה קרוב. באוסף כולו נבדקו 16 זוגות ב־Lean. השאלות והתמציות שנערכו בסיוע בינה מלאכותית ממתינות לביקורת אנושית.')}</p>
     <p>${credit()}</p>
    </details>
   </section>`
   let displayed=[]
   function draw(fromUpdate=false){
-   const matches=find(data,f), illustrated=['illustrated','N','A','new'].includes(f.mode), size=24
+   const matches=find(data,f), illustrated=['illustrated','N','A','new','followup'].includes(f.mode), size=24
    const total=matches.length, pages=Math.ceil(total/size)
    const status=communityKey(f.mode),finding=researchKey(f.mode)
    $('#bx-research').hidden=!finding
@@ -167,9 +178,13 @@ const beyond=(()=>{
    const start=f.page*size,rows=matches.slice(start,start+size)
    for(const b of app.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',b.dataset.mode===f.mode)
    $('#bx-queue').hidden=f.mode!=='open'
+   for(const a of app.querySelectorAll('.review-nav a')){
+    if(a.hash===href('beyond/illustrated/'+f.volume))a.setAttribute('aria-current','page')
+    else a.removeAttribute('aria-current')
+   }
    $('#bx-type').value=f.mode
-   $('#bx-stage').disabled=f.mode==='new'
-   if(f.mode==='new')$('#bx-stage').value=2
+   $('#bx-stage').disabled=['new','followup'].includes(f.mode)
+   if($('#bx-stage').disabled)$('#bx-stage').value=3
    else $('#bx-stage').value=f.stage
    $('.bx-status span').innerHTML=total?(t('Showing ','מציגים ')+'<bdi dir="ltr">'+(start+1)+'–'+(start+rows.length)+'</bdi>'+t(' of ',' מתוך ')+total):t('No results in this collection','אין תוצאות באוסף הזה')
    const list=$('#bx-list')
@@ -206,8 +221,8 @@ const beyond=(()=>{
   }
   function set(key,value){
    f[key]=value;f.page=0
-   if(key==='mode'){
-    if(value==='new'||value==='open'||communityKey(value)||researchKey(value))f.stage=''
+   if(key==='mode'||key==='volume'){
+    if(['new','followup','open'].includes(value)||communityKey(value)||researchKey(value))f.stage=''
     route=galleryPath()
     history.replaceState(null,'',href(route));chrome()
    }
@@ -218,7 +233,7 @@ const beyond=(()=>{
   $('#bx-query').oninput=e=>set('q',e.target.value)
   $('#bx-volume').onchange=e=>set('volume',e.target.value)
   $('#bx-stage').onchange=e=>set('stage',+e.target.value||'')
-  $('#bx-clear').onclick=()=>{Object.assign(f,{...defaults,mode:f.mode});gallery(data);$('#bx-query').focus()}
+  $('#bx-clear').onclick=()=>{Object.assign(f,{...defaults,mode:f.mode});route=galleryPath();history.replaceState(null,'',href(route));chrome();gallery(data);$('#bx-query').focus()}
   updateCommunity=()=>{
    for(const key of community.keys){
     const mode=communityMode(key)
@@ -240,8 +255,8 @@ const beyond=(()=>{
   const en=page.translation
   return `<div class="bx-evidence">
    <div class="micro">${t('Reason','הטעם')} · ${layer(page.rows[d.i].layer)}</div>
-   ${lang==='he'&&bxScenes.has(d.id)?'':`<blockquote lang="he" dir="rtl">${esc(d.reason)}</blockquote>`}
-   ${d.paraphrase&&lang==='en'&&!bxScenes.has(d.id)?`<p>${esc(d.paraphrase)} <small> · AI-assisted paraphrase</small></p>`:''}
+   ${lang==='he'&&bxScenes.has(d.id)&&!d.test?'':`<blockquote lang="he" dir="rtl">${esc(d.reason)}</blockquote>`}
+   ${d.paraphrase&&lang==='en'&&(!bxScenes.has(d.id)||d.test)?`<p>${esc(d.paraphrase)} <small> · AI-assisted paraphrase</small></p>`:''}
    <details><summary>${t('Read the passage in context','קריאת הסעיף בהקשרו')}</summary>
     <div class="passage" dir="rtl" lang="he">${sourceText(page,[d.i])}</div>
     <div class="byline">${external(sefaria(p,s,k,'he'),t('Sefaria','ספריא'))} · ${t('Lemberg','למברג')} ${books[p].year}</div>
@@ -250,13 +265,14 @@ const beyond=(()=>{
    </details>
    ${d.links?`<div class="bx-links"><small>${t('Compare passages','השוואה לסעיפים נוספים')}</small>${d.links.map(x=>`<a href="${href(readPath(x.part,x.s,x.k))}">${cite(x,true)}</a>`).join('')}</div>`:''}
    <div class="bx-links">
+    ${reviewLinks(p,page)}
     <a href="${href(readPath(p,s,k,d.i))}">${icon('book',17)}${t('Open in Explorer','עיון בסעיף')}</a>
     ${library.meta.rules[p]?.some(([a,b])=>a===s&&b===k)?`<a href="${href('lab/'+p+'/'+s+'/'+k)}">${icon('play',17)}${t('Inspect rules','בדיקת הכללים')}</a>`:''}
    </div></div>`
  }
  function outcome(d,i){
   const n=choices(d)[i]
-  if(bxScenes.has(d.id)){
+  if(bxScenes.has(d.id)&&!d.test){
    const prompt=t('Reason to consider','הטעם לבחינה')
    return `<span class="micro">${t('Thought experiment','ניסוי מחשבתי')} · ${i?t('Variation','שינוי'):t('Starting case','מקרה מוצא')}</span>
     <h2>${prompt}</h2><p>${esc(t(d.paraphrase,d.reason))}</p>
@@ -269,7 +285,7 @@ const beyond=(()=>{
    return `<span class="micro">${t('Arithmetic only','חישוב בלבד')}</span><h2 dir="ltr">${sum}</h2><p>${text}</p>`
   }
   const matches=d.test.results[i]
-  const result=matches.length?t(plates()[d.id][3],matches.join(' · ')):t('No matching example','אין דוגמה מתאימה')
+  const result=matches.length?t(testedText[d.id]||plates()[d.id][3],matches.join(' · ')):t('No matching example','אין דוגמה מתאימה')
   return `<span class="micro">${t('Lean model','מודל Lean')} · ${i?t('Changed case','המקרה ששינינו'):t('Printed example','דוגמה מהסעיף')}</span>
    <h2>${esc(result)}</h2>
    <p>${matches.length?t('Change the count to see where this rule stops matching.','שנו את המספר ובדקו היכן הכלל מפסיק להתאים.'):
@@ -337,6 +353,8 @@ const beyond=(()=>{
     <p>${t('The two shown inputs were tested at build time. Lean checked that a conditional rule matched the first input and that a condition of each earlier match failed on the second input. No conditional outcome matched the second input after classifications were excluded. Other facts may be unknown.','שני המצבים נבדקו בעת בניית האתר. במצב הראשון נמצא כלל מותנה מתאים. במצב השני נכשל תנאי בכל כלל שהתאים קודם ולא נמצאה תוצאה מותנית מתאימה לאחר שהוצאו כללי הסיווג. ייתכן שחסרות עובדות אחרות.')}</p>
     ${d.s===372?`<p>${t('Only the wall height is tested. Ledge placement is illustrative.','רק גובה הכותל נבדק. מיקום הזיזים נועד להמחשה.')}</p>`:''}
     <pre dir="ltr">${esc(d.test.values.map((n,j)=>stateLabel(d,n)+' → '+JSON.stringify(d.test.results[j])).join('\n'))}</pre>
+    ${d.id==='eh-12-2'?`<p>${t('Two experts no longer meet the lone-expert condition. Membership in a court is left unknown.','שני מומחים אינם יחיד מומחה. השאלה אם היו חברי בית דין נשארת פתוחה.')}</p>`:''}
+    ${d.id==='cm-143-1'?`<p>${t('This test isolates the opinion about time at the fair. The state of the roads is unspecified.','בדיקה זו מבודדת את הדעה העוסקת בשהות בשוק. מצב הדרכים אינו נקבע.')}</p>`:''}
     <div class="micro">${t('Test inputs','קלט לבדיקה')} · site/beyond.lean</div>
     <pre dir="ltr">${esc(d.test.source)}</pre>
     <div class="micro">${t('Reason clause','שורת הטעם')}</div>
@@ -359,7 +377,8 @@ const beyond=(()=>{
   const d=data.find(x=>x.id===parts[1])
   if(!d){
    const mode=Object.hasOwn(categories(),parts[1])||communityKey(parts[1])||researchKey(parts[1])?parts[1]:'illustrated'
-   if(fromHome||filters.mode!==mode)filters={...defaults,mode}
+   const volume=Object.hasOwn(books,parts[2])?parts[2]:''
+   if(fromHome||filters.mode!==mode||filters.volume!==volume)filters={...defaults,mode,volume}
    route=galleryPath()
    chrome()
    gallery(data)

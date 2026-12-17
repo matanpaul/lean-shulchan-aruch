@@ -47,7 +47,7 @@ function beyondArt(d,n){
  let svg
  if(d.id==='oc-55-16')svg=courtyardEngraving(n).replace(/ data-n="\d+"/g,'')
  else{
-  const draw=bxScenes.has(d.id)?bxScenes.get(d.id).draw(n===1):d.id==='oc-399-2'?surveyRiver(n):d.id==='yd-201-19'?surveyPools(n):
+  const draw=bxScenes.has(d.id)?bxScenes.get(d.id).draw(d.test?n===d.test.values[1]:n===1):d.id==='oc-399-2'?surveyRiver(n):d.id==='yd-201-19'?surveyPools(n):
    [193,197,275,333].includes(d.s)?beyondTables(d.s,n):beyondLand(d.s,n)
   svg=`<svg class="engraving" viewBox="0 0 800 420" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs>${Object.values(engravings).join('')}</defs>${drafting()}${draw}</svg>`
  }

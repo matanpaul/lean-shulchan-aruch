@@ -93,7 +93,9 @@ const beyondReview=(()=>{
  }
  function citation(s){
   const via=s.url.startsWith('https://www.sefaria.org/')?t(' · Sefaria',' · ספריא'):''
-  return `<span class="bx-cite">${external(s.url,t(s.ref,s.he)+via)}${icon('open',15)}</span>`
+  const type=s.category==='Halakhah'?t('Halakhah','הלכה'):s.category==='Responsa'?t('Responsum','תשובה'):t('Commentary','פירוש')
+  const edition=s.edition?`<small>${type} · <bdi dir="auto">${esc(s.edition)}</bdi>${['unknown','-'].includes(s.license)?'':' · '+esc(s.license)}</small>`:''
+  return `${edition}<span class="bx-cite">${external(s.url,t(s.ref,s.he)+via)}${icon('open',15)}</span>`
  }
  function differences({views,sources}){
   if(!views.length)return ''
@@ -107,9 +109,16 @@ const beyondReview=(()=>{
     ${citation(sources[v.source])}</article>`).join('')}</div>
    </section>`
  }
+ function excerpts(sources,label){
+  return `<div class="bx-excerpts">
+   <div class="micro">${label}</div>
+   ${sources.map(s=>`<div>${citation(s)}<blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
+  </div>`
+ }
  function reading(d,answer){
   if(answer===undefined)return ''
   const r=d.review,[title,note]=classification(r.cat)
+  const prior=r.previous
   const courtyard=d.id==='oc-55-16'
   return `<section class="bx-review" data-kind="${r.cat}" aria-labelledby="bx-verdict">
     <div class="bx-compare">
@@ -120,11 +129,15 @@ const beyondReview=(()=>{
       <small>${note}</small>
       ${courtyard?`<a class="bx-link" href="${href('play/courts/5/readings')}">${t('Compare the two courtyard readings','השוואת שתי הקריאות בחצרות')}${icon('arrow',18)}</a><small>${t('The one-person limit is a hypothesis about the wording.','ההגבלה ליחיד היא השערה על משמעות הנוסח.')}</small><small>${t('Question raised by ','השאלה הועלתה בידי ')}${external(projectRepo+'/issues/1',t('Ohav Ben Yanai','אוהב בן ינאי')+' (@ohavben)')}</small>`:''}
      </div>
-     <div class="bx-excerpts">
-      <div class="micro">${t('Commentary excerpts','מובאות מהמקורות')}</div>
-      ${r.sources.map(s=>`<div>${citation(s)}<blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
-     </div>
+     ${excerpts(r.sources.slice(prior?.sourceCount),prior?t('Additional sources','מקורות נוספים'):t('Commentary excerpts','מובאות מהמקורות'))}
     </div>
+    ${prior?`<details class="bx-guidelines bx-prior">
+     <summary>${t('Compare the earlier reading and sources','השוואה לעיון הקודם ולמקורותיו')}</summary>
+     <div class="bx-compare"><div><div class="micro">${classification('R')[0]}</div>
+      <p>${esc(t(prior.en,prior.he))}</p></div>
+      ${excerpts(r.sources.slice(0,prior.sourceCount),t('Earlier sources','מקורות קודמים'))}
+     </div>
+    </details>`:''}
     ${differences(r)}
     <small class="bx-limit">${t('AI-assisted editorial notes for study. The quoted sources and proposed applications do not change the Lean model.','הערות לימודיות שנערכו בסיוע בינה מלאכותית. המקורות והיישומים המוצעים אינם משנים את מודל Lean.')}</small>
     ${help(d)}

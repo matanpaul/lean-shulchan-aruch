@@ -74,3 +74,14 @@ const beyondRequests={
  'yd-380-21':['Who discusses two partners keeping a shared shop open while their third partner is in mourning?','מי דן בשני שותפים שממשיכים לפתוח את החנות המשותפת בזמן שהשותף השלישי באבל?'],
  'yd-400-1':['Look for a mourner whose absence from opening the ark every Shabbat would attract attention.','חפשו דיון באבל הרגיל לפתוח את ארון הקודש בכל שבת והיעדרו יורגש בציבור.']
 }
+
+Object.assign(beyondRequests, {
+ "cm-97-2": [
+  "If the only road makes a demand implausible but the borrower still feels ashamed, must the lender change the time of the walk home?",
+  "אם ברור שהמלוה עובר בדרך היחידה לביתו ואינו בא לתבוע, אך הלוה עודנו נכלם, האם על המלוה לשנות את שעת חזרתו?"
+ ],
+ "cm-321-1": [
+  "When a second canal irrigates only part of one leased field, does a source apply the gloss’s complete-loss test separately to the dry tract?",
+  "כשתעלה שנייה משקה רק חלק משדה חכור אחד, האם יש מקור שבוחן את ההפסד הגמור שברמ״א בנפרד בחלקה היבשה?"
+ ]
+})

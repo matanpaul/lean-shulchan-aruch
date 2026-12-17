@@ -45,6 +45,7 @@ function homePage(start,compare=false){
   ${['oc','yd','eh','cm'].map(p=>`<article>
    <a href="${href(readPath(p,1,1))}"><h2>${book(p)}</h2><small>${books[p].count.toLocaleString('en')} ${t('passages','סעיפים')}</small></a>
    <a href="${href(galleryPath(p))}">${t('Guided cases','ניסויים מודרכים')}</a>
+   <a href="${href('beyond/illustrated/'+p)}">${t('Beyond the Example','מעבר לדוגמה')}</a>
    <a href="${href('study/'+p)}">${t('Commentators','מפרשים')} ${icon('arrow',15)}</a>
    ${books[p].pairs?`<a href="${href('compare/'+p)}">${t('Compare readings','השוואת קריאות')} · ${books[p].pairs}</a>`:''}
   </article>`).join('')}
