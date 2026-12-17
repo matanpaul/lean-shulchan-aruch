@@ -1,0 +1,163 @@
+{
+  "cm-97-2": {
+    "en": "The only road explains why the lender is there. What does the borrower see? Maharam Schiff says even a lender with no intention of collecting can appear to be pressing for payment. Maharsha describes the borrower’s shame on seeing the lender. Maharit invokes passing as an example of pressure without an actual demand. Shoel uMeshiv invokes the same concern to spare a borrower the distress of selling goods to raise cash. We infer that an unavoidable route alone does not remove the concern if the borrower still experiences the meeting as pressure. These sources do not say that a lender must change hours when the trip is understood and shame alone remains.",
+    "he": "הדרך היחידה מסבירה מדוע המלווה עובר שם. כיצד רואה זאת הלווה? מהר״ם שיף מסביר שאף מי שאינו מתכוון לנגוש עלול להיראות בעיני הלווה כנושה. המהרש״א מתאר את בושת הלווה למראה המלווה. המהרי״ט מביא את המעבר לפני הלווה כדוגמה ללחץ גם בלי נגישה ממש. השואל ומשיב נעזר באותו טעם כדי לחסוך מהלווה את הצער שבמכירת חפצים להשגת מזומן. להערכתנו, אם הלווה עדיין חש שהמפגש הוא לחץ לפירעון, עצם היעדרה של דרך אחרת אינו מסלק את החשש. אין כאן הכרעה אם המלווה חייב לשנות את שעת הליכתו כשהלווה מבין את מטרת המעבר אך עדיין מתבייש.",
+    "cat": "G",
+    "sources": [
+      {
+        "ref": "Maharam Schiff on Bava Metzia 75b:2",
+        "he": "מהר\"ם שיף על בבא מציעא ע״ה ב:ב׳",
+        "quote": "רק כיון שהוא בעיניו כנושה בעברך לפניו שיבוש",
+        "url": "https://www.sefaria.org/Maharam_Schiff_on_Bava_Metzia.75b.2"
+      },
+      {
+        "ref": "Chidushei Agadot on Bava Metzia 75b:2",
+        "he": "חידושי אגדות על בבא מציעא ע״ה ב:ב׳",
+        "quote": "בעברו לפניו נכלם ומתבייש ממנו הלוה",
+        "url": "https://www.sefaria.org/Chidushei_Agadot_on_Bava_Metzia.75b.2"
+      },
+      {
+        "ref": "Teshuvot Maharit, I 1:6",
+        "he": "שו\"ת מהרי\"ט, חלק א א׳:ו׳",
+        "quote": "לעבור לפניו אסור ואע\"פ שאין זו נגישה ממש",
+        "url": "https://www.sefaria.org/Teshuvot_Maharit%2C_I.1.6"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura III 3:30:5",
+        "he": "שואל ומשיב מהדורא תליתאה ג׳:ל׳:ה׳",
+        "quote": "שחסה התורה כ\"כ על הלוה שאין לו לשלם שלא לצערו",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_III.3.30.5"
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL84113391/full/max/0/default.jpg",
+        "en": "Wilhermsdorf, 1670–71 · CM 97:2, 97b · NLI image 196",
+        "he": "ווילהרמסדורף, תל״א · חו״מ צז ב, דף צז ע״ב · הספרייה הלאומית, תצלום 196",
+        "quote": "מפני שהוא נכלם בראותו למלוה ואין ידו משגת לפרוע",
+        "sha256": "43db54c2234e325af9d0148b5b6cb67440bdcd85f909468b02bd1a308803192a"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%A0%D7%99.pdf#page=180",
+        "en": "Jerusalem, 5720 · CM 97:2 and Kessef HaKodashim, II, 290b · PDF 180",
+        "he": "ירושלים, תש״ך · חו״מ צז ב וכסף הקדשים, חלק ב, דף רצ ע״ב · עמוד 180 בקובץ",
+        "quote": "אך מה שאין לעבור לפניו בדרך שמצטער הוא באולי מדרבנן … ואולי הרי זה ג״כ מהתוה״ק",
+        "sha256": "ebd858db50f5bc23facfcbb949a3ddd3060467fa449341ac9d687366d606f9c6"
+      },
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL92457637/full/max/0/default.jpg",
+        "en": "Maharit I, §1, Lemberg 1861 · 1b, right column · NLI image 12",
+        "he": "שו״ת מהרי״ט א, סימן א, לבוב תרכ״א · דף א ע״ב, טור ימני · הספרייה הלאומית, תצלום 12",
+        "quote": "לעבור לפניו אסור ואע״פ שאין זו נגישה ממש",
+        "sha256": "2cb850f3139988fe6ccf6ad378771cc240faffd3974506affb2118697f8d034b"
+      },
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL96672127/full/max/0/default.jpg",
+        "en": "Maharam Schiff on Bava Metzia 75b, Lemberg 5625 · 16a, right column · NLI image 119",
+        "he": "מהר״ם שיף על בבא מציעא עה ע״ב, לבוב תרכ״ה · דף טז ע״א, טור ימני · הספרייה הלאומית, תצלום 119",
+        "quote": "אף שאין בדעתך לנוגשו ולהיות בעצמך כנושה",
+        "sha256": "fa7caad17b2f9f050d8a69aec22818d6c9fd45fb110f3135791ee5b2ee6abe0d"
+      }
+    ],
+    "printNote": {
+      "en": "Both printings give the borrower’s embarrassment as the reason. The Jerusalem reprint labels the Kessef HaKodashim passage as se’if 2. Sefaria indexes it as 97:1. He considers both rabbinic and biblical grounds for avoiding a distressing encounter. His phrase about the manner of passing does not specify a route.",
+      "he": "בשני הדפוסים הטעם הוא בושת הלווה. בדפוס ירושלים דברי כסף הקדשים מסומנים בסעיף ב, ובספריא הם ממוספרים צז:א. הוא מסתפק אם האיסור לעבור באופן שמצער את הלווה הוא מדרבנן או מן התורה. הלשון ״בדרך שמצטער״ אינה מציינת מסלול הליכה מסוים."
+    },
+    "evidenceSha256": "0e0df3e29a27b29a52fefcdb71500b6bbb3f529de50b9f8506c002be6fb3f9ed"
+  },
+  "cm-321-1": {
+    "cat": "G",
+    "en": "Kessef HaKodashim asks whether losing most of the undertaking could count as complete loss. He suggests no deduction for half or less. Chatam Sofer connects a season’s labor with its harvest. Suppose the rent is fixed, the calamity regional and extra work cannot restore irrigation. If the canal preserves at least half the season’s farming, the loss would fall short on that tentative reading. If most is lost, it might qualify. Dry acreage alone tells us too little. Sema on crop damage measures any deduction by this field’s actual loss. None specifies how to value this canal.",
+    "he": "כסף הקדשים מסתפק אם קלקול רוב העסק נחשב הפסד גמור. במחציתו או פחות משמע לו שאין מנכים. החתם סופר קושר את עמל השנה לשכר פירותיה. נניח שמדובר בחכירה בדמים קצובים, שהמכה היא מכת מדינה ושאי אפשר להחזיר את ההשקיה בטרחה. אם התעלה מקיימת לפחות מחצית מן העסק החקלאי של השנה, לפי קריאה זו אין כאן הפסד גמור. אם אבד רוב העסק, ייתכן שההפסד ייחשב גמור. שיעור השטח היבש לבדו אינו מספיק. בנזקי יבול הסמ״ע משער את הניכוי לפי הפסד השדה עצמו. אין כאן דרך מפורשת לשום את תועלת התעלה.",
+    "sources": [
+      {
+        "ref": "Kessef HaKodashim on Shulchan Arukh, Choshen Mishpat 321:1",
+        "he": "כסף הקדשים על שולחן ערוך חושן משפט שכ״א:א׳",
+        "quote": "אולי גם כשרוב העסק נתקלקל הו\"ל כנפסד לגמרי",
+        "url": "https://www.sefaria.org/Kessef_HaKodashim_on_Shulchan_Arukh%2C_Choshen_Mishpat.321.1"
+      },
+      {
+        "ref": "Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 321:1",
+        "he": "נתיבות המשפט, ביאורים על שולחן ערוך חושן משפט שכ״א:א׳",
+        "quote": "כיון שלא אמר לו בית השלחין רק שדה סתם",
+        "url": "https://www.sefaria.org/Netivot_HaMishpat%2C_Beurim_on_Shulchan_Arukh%2C_Choshen_Mishpat.321.1"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 161:4",
+        "he": "שו\"ת חתם סופר, חושן משפט קס״א:ד׳",
+        "quote": "וכשחוכר השדה הו\"ל כחוכר שדה ומעיין",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.161.4"
+      },
+      {
+        "ref": "Responsa Chatam Sofer, Choshen Mishpat 161:3",
+        "he": "שו\"ת חתם סופר, חושן משפט קס״א:ג׳",
+        "quote": "דכל משך זמן שנה א' שייכי אהדדי טורח העבודה ושכר הפירות",
+        "url": "https://www.sefaria.org/Responsa_Chatam_Sofer%2C_Choshen_Mishpat.161.3"
+      },
+      {
+        "ref": "Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 322:3",
+        "he": "מאירת עיניים על שולחן ערוך חושן משפט שכ״ב:ג׳",
+        "quote": "מנכין לו לפי ערך מה שאירע לו",
+        "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.322.3"
+      }
+    ],
+    "views": [
+      {
+        "source": 1,
+        "kind": "direct",
+        "quote": "דלא החכיר לו מעיין כלל",
+        "en": "Netivot suggests that leasing an unspecified field does not itself lease the spring. He still allows a deduction for regional loss, even before the next sowing.",
+        "he": "הנתיבות מציע שבחכירת שדה סתם המעיין אינו בכלל החכירה. במכת מדינה הוא בכל זאת מאפשר ניכוי אף לפני הזריעה הבאה."
+      },
+      {
+        "source": 2,
+        "kind": "reported",
+        "quote": "משום שנהר ההוא צורך השדה וממנו הוא משקה",
+        "en": "Ra’anach, quoted approvingly by Chatam Sofer, treats the water source needed to irrigate the field as part of the lease.",
+        "he": "הראנ״ח, שהחתם סופר מביא את דבריו בהסכמה, רואה את מקור המים הנחוץ להשקיית השדה כחלק מהחכירה."
+      }
+    ],
+    "scans": [
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL84113749/full/max/0/default.jpg",
+        "en": "Wilhermsdorf, 1670–71 · Rema, CM 321:1, 276b · NLI image 554",
+        "he": "ווילהרמסדורף, תל״א · רמ״א, חו״מ שכא א, דף רעו ע״ב · הספרייה הלאומית, תצלום 554",
+        "quote": "דכל מקום שנפסד הענין לגמרי והוי מכת מדינה",
+        "sha256": "b61e67f0d3f7a3175556d022185137d66b9b3a53efb5f937eba4351b804b5003"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=414",
+        "en": "Jerusalem, 5720 · Rema, CM 321:1, III, 17b · PDF 414",
+        "he": "ירושלים, תש״ך · רמ״א, חו״מ שכא א, חלק ג, דף יז ע״ב · עמוד 414 בקובץ",
+        "quote": "דכל מקום שנפסד הענין לגמרי והוי מכת מדינה",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd"
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/%D7%A9%D7%95%D7%9C%D7%97%D7%9F_%D7%A2%D7%A8%D7%95%D7%9A_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%97%D7%9C%D7%A7_%D7%A9%D7%9C%D7%99%D7%A9%D7%99.pdf#page=420",
+        "en": "Jerusalem, 5720 · Kessef HaKodashim on CM 321, III, 20b · PDF 420",
+        "he": "ירושלים, תש״ך · כסף הקדשים על חו״מ שכא, חלק ג, דף כ ע״ב · עמוד 420 בקובץ",
+        "quote": "אולי גם כשרוב העסק נתקלקל הו״ל כנפסד לגמרי. אך במחציתו או פחות משמע שאינו מנכה",
+        "sha256": "d1bfbd9e7bd761ce80ca3e423ac6003b28e7ffcb3d503b1a553942ab80da62bd"
+      },
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595892/full/max/0/default.jpg",
+        "en": "Chatam Sofer, CM §161, Vienna 5622 · 61a, left column · NLI image 611",
+        "he": "חתם סופר, חו״מ קסא, וינה תרכ״ב · דף סא ע״א, טור שמאלי · הספרייה הלאומית, תצלום 611",
+        "quote": "טורח העבודה ושכר הפירות … וכשחוכר השדה הו״ל כחוכר שדה ומעיין",
+        "sha256": "66acb1dd31fae645c741252774ee0eae354b9b1f0f90aa9dd50ca61e479651cb"
+      },
+      {
+        "url": "https://iiif.nli.org.il/IIIFv21/FL83595770/full/max/0/default.jpg",
+        "en": "Chatam Sofer, CM · Vienna title page · NLI image 489",
+        "he": "חתם סופר, חו״מ · שער הכרך, וינה · הספרייה הלאומית, תצלום 489",
+        "quote": "וויען … שנת תברך לפ״ק",
+        "sha256": "886cafebd4686b2ddd7a6695ce0912b1428aba0f5fc4cb80ba8ae52f5ac95e96"
+      }
+    ],
+    "printNote": {
+      "en": "Both printings retain “complete loss” in the gloss. Kessef HaKodashim uses “perhaps” about most of the undertaking. His words appear several leaves later in the Jerusalem reprint. The Chatam Sofer volume bears a Vienna imprint dated 5622 (1861–62). Sefaria labels the set Pressburg, 1855–64.",
+      "he": "בשני הדפוסים נאמר בהגהה ״שנפסד הענין לגמרי״. כסף הקדשים נוקט לשון ״אולי״ לגבי רוב העסק. בדפוס ירושלים דבריו מופיעים כמה דפים אחר כך. בשער כרך החתם סופר נדפס וינה, שנת תברך (תרכ״ב). בספריא הסדרה רשומה כפרשבורג, 1855–1864."
+    },
+    "evidenceSha256": "f4255266e61e01f29b3834503da5bfd37ff12d55aa654df136b92c8091ffafeb"
+  }
+}

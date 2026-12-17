@@ -9,7 +9,7 @@ import re
 import sys
 import time
 from urllib.error import URLError
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent / "tools"))
@@ -23,6 +23,30 @@ def normalize(text):
 
 
 SCAN = "https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-final-PART3.pdf"
+
+
+def check_scans(scans, online=False):
+    """A file digest checks identity only. Read the indicated page to check the quote."""
+    files = {}
+    for scan in scans:
+        url = scan['url']
+        require(set(scan) == {'en', 'he', 'quote', 'url', 'sha256'}
+                and re.search('[A-Za-z]', scan['en']) and re.search('[א-ת]', scan['he'])
+                and re.search('[א-ת]', scan['quote']) and re.fullmatch('[0-9a-f]{64}', scan['sha256'])
+                and (re.fullmatch(r'https://iiif\.nli\.org\.il/IIIFv21/FL[0-9]+/full/max/0/default\.jpg', url)
+                     or re.fullmatch(r'https://upload\.wikimedia\.org/wikipedia/commons/[a-f0-9]/[a-f0-9]{2}/[A-Za-z0-9_%]+\.pdf#page=[1-9][0-9]*', url)),
+                f"Invalid printed witness {url}")
+        path = url.split('#')[0]
+        require(files.setdefault(path, scan['sha256']) == scan['sha256'], f"Digest mismatch at {url}")
+    if online:
+        for path, expected in files.items():
+            digest = hashlib.sha256()
+            request = Request(path, headers={
+                'User-Agent': 'LeanShulchanAruchResearch/1.0 (https://github.com/matanpaul/lean-shulchan-aruch)'})
+            with urlopen(request, timeout=90) as response:
+                for block in iter(lambda: response.read(1024 * 1024), b''):
+                    digest.update(block)
+            require(digest.hexdigest() == expected, f"Recheck the printed reference at {path}")
 
 
 def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
@@ -81,15 +105,22 @@ def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--online", action="store_true")
+    parser.add_argument("--scans", action="store_true",
+                        help="download and hash the additional print files (over 500 MB)")
     args = parser.parse_args()
 
     def load(name):
         return json.loads((HERE / f"beyond-{name}.json").read_text(encoding="utf8"))
 
     followup = load("followup")
+    printed = load("print-review")
+    scans = [s for entry in printed.values() for s in entry["scans"]]
+    check_scans(scans, args.scans)
+    print(len(scans), "print references,", "files checked" if args.scans else "metadata checked")
     for entries, voices, ledger in (
         (load("commentary-additions"), {**load("views-eh"), **load("views-cm")}, "beyond-sources.tsv"),
         (followup, {k: v.get("views", []) for k, v in followup.items()}, "beyond-followup-sources.tsv"),
+        (printed, {k: v.get("views", []) for k, v in printed.items()}, "beyond-print-sources.tsv"),
     ):
         count = verify(entries, voices, args.online, ledger)
         print(len(entries), "questions,", sum(len(r["sources"]) for r in entries.values()),

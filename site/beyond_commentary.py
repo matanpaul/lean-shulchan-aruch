@@ -55,10 +55,10 @@ def attach(notes, questions):
     if set(followups) != {key for key, item in additions.items() if item['cat'] == 'R'}:
         raise ValueError("Follow up each related-only EH and CM question exactly once")
 
-    def validate(key, item, positions):
+    def validate(key, item, positions, scans=None):
         note = notes[key]
         sources = item['sources']
-        digest = fingerprint(key, note['en'], note['he'], note['reason'], note['paraphrase'], sources)
+        digest = fingerprint(key, note['en'], note['he'], note['reason'], note['paraphrase'], sources + (scans or []))
         if digest != item.pop('evidenceSha256'):
             raise ValueError(f"Question, reason or citation changed at {key}. Review the evidence.")
         if (set(item) != {'cat', 'en', 'he', 'sources'} or not bilingual(item)
@@ -82,23 +82,40 @@ def attach(notes, questions):
         notes[key]['review'] = item
     check_beyond_sources.verify(additions, views)
 
-    for key, update in followups.items():
-        positions = update.pop('views', [])
-        if not isinstance(positions, list) or len(positions) == 1:
-            raise ValueError(f"Check competing readings in the follow-up for {key}")
-        validate(key, update, positions)
-        refs = [s['ref'] for s in additions[key]['sources'] + update['sources']]
-        if len(refs) != len(set(refs)):
-            raise ValueError(f"Duplicate citation in follow-up for {key}")
-    check_beyond_sources.verify(followups, {k: v['views'] for k, v in followups.items()},
-                                ledger_name='beyond-followup-sources.tsv')
+    def extend(updates, ledger, printed=False):
+        for key, update in updates.items():
+            positions = update.pop('views', [])
+            if not isinstance(positions, list) or len(positions) == 1:
+                raise ValueError(f"Check competing readings in the follow-up for {key}")
+            scans = update.pop('scans', [])
+            print_note = update.pop('printNote', {})
+            validate(key, update, positions, scans)
+            if printed:
+                if not bilingual(print_note) or len(scans) < 2:
+                    raise ValueError(f"Missing print comparison at {key}")
+                check_beyond_sources.check_scans(scans)
+                update.update(scans=scans, printNote=print_note)
+            elif scans or print_note:
+                raise ValueError(f"Unexpected print evidence at {key}")
+            prior = notes[key]['review']
+            refs = [s['ref'] for s in prior['sources'] + update['sources']]
+            if len(refs) != len(set(refs)):
+                raise ValueError(f"Duplicate citation in follow-up for {key}")
+        check_beyond_sources.verify(updates, {k: v['views'] for k, v in updates.items()},
+                                    ledger_name=ledger)
 
-    # Both rounds use local, zero-based indices. Preserve the old sources and
-    # shift only the new positions when assembling the combined reading.
-    for key, update in followups.items():
-        prior = additions[key]
-        offset = len(prior['sources'])
-        notes[key]['review'] = dict(
-            update, previous=dict(en=prior['en'], he=prior['he'], sourceCount=offset),
-            sources=prior['sources'] + update['sources'],
-            views=prior['views'] + [dict(v, source=v['source'] + offset) for v in update['views']])
+        # Keep each earlier reading with its own range of source indices.
+        for key, update in updates.items():
+            prior = notes[key]['review']
+            offset = len(prior['sources'])
+            history = dict(en=prior['en'], he=prior['he'], cat=prior['cat'], sourceCount=offset,
+                           previous=prior.get('previous'))
+            notes[key]['review'] = dict(
+                update, previous=history, sources=prior['sources'] + update['sources'],
+                views=prior['views'] + [dict(v, source=v['source'] + offset) for v in update['views']])
+
+    extend(followups, 'beyond-followup-sources.tsv')
+    printed = load('beyond-print-review.json')
+    if set(printed) != {key for key, item in followups.items() if item['cat'] == 'R'}:
+        raise ValueError("Check print evidence for each remaining question")
+    extend(printed, 'beyond-print-sources.tsv', printed=True)

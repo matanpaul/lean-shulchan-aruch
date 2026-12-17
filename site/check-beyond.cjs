@@ -26,7 +26,7 @@ for(const d of all){
 }
 for(lang of ['en','he']){
  const find=(mode,q='',volume='',stage='')=>beyond.find(all,{mode,q,volume,stage})
- for(const [cat,total] of Object.entries({N:80,A:133,P:277,R:1457,E:265,illustrated:213,questions:213,new:70,followup:20,all:2212})){
+ for(const [cat,total] of Object.entries({N:80,A:133,P:277,R:1457,E:265,illustrated:213,questions:213,new:70,followup:20,prints:2,all:2212})){
   assert.equal(find(cat).length,total)
  }
  assert.equal(find('questions','','oc',2).length,39)
@@ -36,18 +36,36 @@ for(lang of ['en','he']){
  assert.ok(find('questions','חצר').some(d=>d.id==='oc-55-16'))
  const questions=find('questions')
  assert.equal(all.filter(d=>d.review).length,213)
- assert.equal(questions.filter(d=>d.review.views.length).length,82)
- assert.equal(questions.flatMap(d=>d.review.views).length,166)
+ assert.equal(questions.filter(d=>d.review.views.length).length,83)
+ assert.equal(questions.flatMap(d=>d.review.views).length,168)
  const citations=questions.flatMap(d=>d.review.sources)
- assert.equal(citations.length,435)
- assert.equal(new Set(citations.map(s=>s.url)).size,431)
- for(const [cat,n] of Object.entries({D:42,G:97,R:74}))
+ assert.equal(citations.length,444)
+ assert.equal(new Set(citations.map(s=>s.url)).size,440)
+ for(const [cat,n] of Object.entries({D:42,G:99,R:72}))
   assert.equal(questions.filter(d=>d.review.cat===cat).length,n)
  assert.deepEqual(Object.keys(beyondRequests).sort(),find('open').map(d=>d.id).sort())
- assert.equal(find('open').length,74)
+ assert.equal(find('open').length,72)
  assert.equal(find('followup','','eh').length,3)
  assert.equal(find('followup','','cm').length,17)
- assert.deepEqual(find('open','','cm').map(d=>d.id).sort(),['cm-321-1','cm-97-2'])
+ assert.equal(find('open','','cm').length,0)
+ assert.deepEqual(find('prints').map(d=>d.id).sort(),['cm-321-1','cm-97-2'])
+ assert.deepEqual(Object.keys(printQuestions).sort(),find('prints').map(d=>d.id).sort())
+ assert.equal(find('prints').flatMap(d=>d.review.scans).length,9)
+ for(const d of find('prints')){
+  const r=d.review,html=beyondReview.reading(d,2),earliest=r.previous.previous
+  assert.equal(r.cat,'G')
+  assert.equal(earliest.cat,'R')
+  assert.equal(r.previous.cat,'R')
+  assert.ok(earliest.sourceCount<r.previous.sourceCount)
+  assert.ok(html.includes(esc(t(earliest.en,earliest.he))))
+  assert.ok(html.includes(esc(t(r.printNote.en,r.printNote.he))))
+  assert.ok(html.includes(esc(t(...printQuestions[d.id]))))
+  for(const s of r.scans){
+   assert.ok(html.includes(esc(s.url))&&html.includes(esc(s.quote)))
+   assert.ok(!beyondReview.prompt(d).includes(s.url))
+   assert.ok(find('prints',t(s.en,s.he)).includes(d))
+  }
+ }
  assert.equal(find('open','','eh').length,0)
  for(const d of find('followup')){
   const r=d.review, prior=r.previous
@@ -81,7 +99,7 @@ for(lang of ['en','he']){
  assert.ok(!/undefined|NaN/.test(findings+activity))
  assert.deepEqual(research.keys,['explicit','inferred','related','disagreements'])
  const categories={explicit:'D',inferred:'G',related:'R'}
- const overlap={explicit:18,inferred:37,related:27}
+ const overlap={explicit:18,inferred:38,related:27}
  const idsOf=rows=>rows.map(d=>d.id).sort()
  for(const key of research.keys){
   const mode='research-'+key

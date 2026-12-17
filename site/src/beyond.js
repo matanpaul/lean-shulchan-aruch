@@ -59,7 +59,7 @@ const beyond=(()=>{
    'השאלות האלה מופיעות גם בשלוש קבוצות המחקר. ב־'+explicit+' מהן מצאנו דיון מפורש, ב־'+inferred+' הסקנו מכלל רחב וב־'+related+' מצאנו רק דיון קרוב.')
  }
  const categories=()=>({
-  illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),open:t('Help find sources','חיפוש מקורות'),new:t('New questions','שאלות חדשות'),followup:t('Further study','עיון נוסף'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
+  illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),open:t('Help find sources','חיפוש מקורות'),new:t('New questions','שאלות חדשות'),followup:t('Further study','עיון נוסף'),prints:t('Printed sources','מקורות בדפוס'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
   E:t('Extended in the text','הרחבה מפורשת'),P:t('Parallel wording','לשון מקבילה'),R:t('Set aside','נותרו בצד'),all:t('Full review','כל הסקירה')
  })
  const isQuestion=d=>d.cat==='A'||d.cat==='N'
@@ -91,6 +91,7 @@ const beyond=(()=>{
   const pool=f.mode==='illustrated'?Object.keys(namesById).map(key=>byId.get(key)):data
   return pool.filter(d=>{
    if(f.mode==='new'&&(!isQuestion(d)||d.stage!==3))return false
+   if(f.mode==='prints'&&!d.review?.scans)return false
    if(f.mode==='followup'&&!d.review?.previous)return false
    if(f.mode==='questions'&&!isQuestion(d))return false
    if(f.mode==='open'&&d.review?.cat!=='R')return false
@@ -101,7 +102,7 @@ const beyond=(()=>{
    if(!q)return true
    const hebRef=heb(d.s)+' '+heb(d.k)
    const abbreviation=({oc:'או״ח',yd:'יו״ד',eh:'אה״ע',cm:'חו״מ'})[d.part]||books[d.part].he
-   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||'',...(d.review?.sources||[]).flatMap(s=>[s.ref,s.he])].join(' ')).includes(q)
+   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||'',...(d.review?.sources||[]).flatMap(s=>[s.ref,s.he]),...(d.review?.scans||[]).flatMap(s=>[s.en,s.he])].join(' ')).includes(q)
   })
  }
  function credit(){
@@ -159,7 +160,7 @@ const beyond=(()=>{
   </section>`
   let displayed=[]
   function draw(fromUpdate=false){
-   const matches=find(data,f), illustrated=['illustrated','N','A','new','followup'].includes(f.mode), size=24
+   const matches=find(data,f), illustrated=['illustrated','N','A','new','followup','prints'].includes(f.mode), size=24
    const total=matches.length, pages=Math.ceil(total/size)
    const status=communityKey(f.mode),finding=researchKey(f.mode)
    $('#bx-research').hidden=!finding
@@ -183,7 +184,7 @@ const beyond=(()=>{
     else a.removeAttribute('aria-current')
    }
    $('#bx-type').value=f.mode
-   $('#bx-stage').disabled=['new','followup'].includes(f.mode)
+   $('#bx-stage').disabled=['new','followup','prints'].includes(f.mode)
    if($('#bx-stage').disabled)$('#bx-stage').value=3
    else $('#bx-stage').value=f.stage
    $('.bx-status span').innerHTML=total?(t('Showing ','מציגים ')+'<bdi dir="ltr">'+(start+1)+'–'+(start+rows.length)+'</bdi>'+t(' of ',' מתוך ')+total):t('No results in this collection','אין תוצאות באוסף הזה')
@@ -222,7 +223,7 @@ const beyond=(()=>{
   function set(key,value){
    f[key]=value;f.page=0
    if(key==='mode'||key==='volume'){
-    if(['new','followup','open'].includes(value)||communityKey(value)||researchKey(value))f.stage=''
+    if(['new','followup','prints','open'].includes(value)||communityKey(value)||researchKey(value))f.stage=''
     route=galleryPath()
     history.replaceState(null,'',href(route));chrome()
    }
