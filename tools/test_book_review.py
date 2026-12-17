@@ -2,8 +2,9 @@
 import unittest
 from collections import Counter
 
-from book_review import (PAIR, ROOT, SOURCE, STUDY, SUPPORTED, baseline, bind,
-                         books, clean, sha, source_index, table, verify_sources, witnesses)
+from book_review import (KEY, PAIR, ROOT, SOURCE, STUDY, SUPPORTED, baseline, bind,
+                         books, clean, followup, sha, source_index, table, text_passages,
+                         verify_sources, witnesses)
 
 
 class PairReviewTests(unittest.TestCase):
@@ -60,3 +61,40 @@ class PairReviewTests(unittest.TestCase):
                 verify_sources({"sample": row}, lambda _: [{**data, **change}])
         with self.assertRaises(ValueError):
             verify_sources({"sample": dict(row, quote="משפט אחר")}, lambda _: [data])
+
+    def test_v3_segment_replay(self):
+        data = dict(ref="Collection 2:7", sections=["2", "7"], toSections=["2", "7"],
+                    sectionNames=["Volume", "Responsum", "Paragraph"], categories=["Responsa"],
+                    versions=[dict(language="he", versionTitle="Edition", license="Public Domain",
+                                   text=["one", "two"])])
+        whole, first, second = text_passages(data)
+        self.assertEqual((whole["ref"], first["ref"], second["ref"]),
+                         ("Collection 2:7", "Collection 2:7:1", "Collection 2:7:2"))
+        self.assertEqual(second["he"], "two")
+        with self.assertRaises(ValueError):
+            list(text_passages(dict(data, toSections=["2", "8"])))
+
+    @unittest.skipUnless("eh" in books(), "Even HaEzer is absent on this branch")
+    def test_even_haezer_followup(self):
+        args = self.data["eh"]
+        rows, sources = bind(*args), args[3]
+        topics = list(table(ROOT / "rules/commentary/eh/followup.tsv",
+                            KEY + " title analysis remaining sequence"))
+        expected = {(50, 1, 1, 4): {"burden", "amount", "objection"},
+                    (118, 19, 14, 15): {"case", "reading", "scope"},
+                    (164, 6, 1, 6): {"maggid", "rivash", "meir", "report"}}
+        self.assertEqual({key for key, row in rows.items() if row["reason"] == "open"},
+                         expected.keys())
+        for topic in topics:
+            key = tuple(int(topic[k]) for k in KEY.split())
+            names = topic["sequence"].split()
+            self.assertLessEqual(expected[key], set(names))
+            refs = [sources[sid] for name in names
+                    for sid in rows[key]["studies"][name]["sources"].split()]
+            for category in ("Responsa", "Commentary"):
+                self.assertGreaterEqual(len({v["ref"] for v in refs if v["category"] == category}), 2)
+        followup(rows, sources, topics)
+        with self.assertRaises(ValueError):
+            followup(rows, sources, topics[1:])
+        with self.assertRaises(ValueError):
+            followup(rows, sources, [dict(topics[0], sequence="unlinked"), *topics[1:]])
