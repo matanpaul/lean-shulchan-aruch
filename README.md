@@ -25,7 +25,7 @@ Each seif has source quotations, editable readings and Lean checks. The new read
 | --- | ---: | ---: | ---: | ---: | --- |
 | [Choshen Mishpat](results/cm/README.md) | 3,692 | 3,644 | 11,158 / 11,158 | 291 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) · [Alerts](results/consistency/cm/competition.md) · [Context](results/consistency/cm/context-review.md) |
 
-Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Choshen Mishpat studies cover 1 alert and 363 context comparisons. At 94:2 the original yes and no labels run opposite to the wording. The review preserves those labels and explains the discrepancy.
+Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Choshen Mishpat studies cover 1 alert and 363 context comparisons.
 
 Each operational row has a reading, question and result. In the Choshen Mishpat tables, these appear beside the quoted words as `reading / issue = result`. Within one seif, different results for the same issue can trigger a comparison. Different readings remain separate. The [registry](rules/consistency/books.json) requires complete mappings. Seifim that only point elsewhere remain in the index with zero operational rows.
 

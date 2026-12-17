@@ -57,6 +57,14 @@ class AdditionalChecks(VolumeChecks):
             self.assertEqual(self.ps[27, 10].tags[1][1], "betrothal_silver")
             self.assertFalse(self.report[38, 12]["findings"])
         if self.code == "cm":
+            # CM 94.2 distinguishes the defendant's two pleas from the plaintiff's.
+            self.assertEqual(self.ps[94, 2].tags, {
+                1: ("main", "rollover", "yes"),
+                2: ("main", "rollover", "no"),
+                3: ("main", "partner_exception", "required"),
+            })
+            self.assertIn("כשהנתבע טוען ודאי", self.rows[94, 2][0].excerpt)
+            self.assertIn("טענת ספק ונתחייב שבועה אין מגלגלין", self.rows[94, 2][1].excerpt)
             for seif, outcomes in [(2, ("liable", "exempt")), (3, ("exempt", "liable"))]:
                 p = self.ps[379, seif]
                 self.assertEqual(tuple(p.tags[j][2] for j in (2, 3)), outcomes)

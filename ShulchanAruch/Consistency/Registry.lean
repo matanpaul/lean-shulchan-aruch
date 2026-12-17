@@ -14738,7 +14738,7 @@ private def cmChapter93 : Array Profile := #[
 private def cmChapter94 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "rollover", "permitted"⟩, ⟨2, "opinion", "reversal", "excluded"⟩, ⟨3, "main", "rollover", "forbidden"⟩, ⟨4, "main", "worker", "excluded"⟩], [], [⟨"rollover", "main", [.anyOf [.fact "חיוב שבועה"]]⟩]⟩,
-  ⟨[⟨1, "main", "rollover", "no"⟩, ⟨2, "main", "rollover", "yes"⟩, ⟨3, "main", "partner_exception", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rollover", "yes"⟩, ⟨2, "main", "rollover", "no"⟩, ⟨3, "main", "partner_exception", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "oath", "all"⟩, ⟨2, "gloss", "payment", "all"⟩, ⟨3, "main", "rollover", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "rollover", "no"⟩], [], []⟩,
   ⟨[⟨1, "main", "retract", "permitted"⟩, ⟨2, "main", "original_oath", "required"⟩], [], []⟩,
