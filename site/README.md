@@ -38,13 +38,27 @@ Use one GitHub issue per question. Search by the shared title key (for example `
 
 The reviewed snapshot lives in [beyond-commentary.json](beyond-commentary.json), with separate [OC](beyond-views-oc.json) and [YD](beyond-views-yd.json) positions. Each position refers to a zero-based index in that case’s sources. Use [beyond_commentary.py](beyond_commentary.py) to check the fingerprint against the question and ordered evidence. Keep [source requests](src/beyond-requests.js) aligned with the related-only cases and review the totals in the tests after reclassification.
 
-#### Community review · בדיקת הקהילה
+#### Research findings · ממצאי המחקר
+
+[Explore the findings](http://127.0.0.1:8741/#en/home/research) · [עיון בממצאים](http://127.0.0.1:8741/#he/home/research)
+
+Each question belongs to one of three groups. A gold diamond marks a question with differing views. The [50 questions with differing views](http://127.0.0.1:8741/#en/beyond/research-disagreements) are included in those groups. The disagreement may concern the original example, its reasoning or the proposed variation. The [site builder](build.py) derives the totals and overlap from the same reviewed evidence used in the question lists.
+
+כל שאלה שייכת לאחת משלוש הקבוצות. מעוין זהוב מסמן שאלה שבה נמצאו דעות חלוקות. [50 השאלות שבהן מצאנו דעות חלוקות](http://127.0.0.1:8741/#he/beyond/research-disagreements) כבר כלולות בשלוש הקבוצות. המחלוקת עשויה לעסוק בדוגמה המקורית, בטעם שלה או בשינוי המוצע. המספרים והחפיפה מחושבים מתוך הממצאים המשמשים גם ברשימות השאלות.
+
+| Findings | ממצאים | Questions · שאלות | Differing views · דעות חלוקות |
+| --- | --- | ---: | ---: |
+| [Explicit discussion](http://127.0.0.1:8741/#en/beyond/research-explicit) | [דיון מפורש](http://127.0.0.1:8741/#he/beyond/research-explicit) | 17 | 5 |
+| [Our inference](http://127.0.0.1:8741/#en/beyond/research-inferred) | [הסקה שלנו](http://127.0.0.1:8741/#he/beyond/research-inferred) | 54 | 18 |
+| [Seeking a closer source](http://127.0.0.1:8741/#en/beyond/research-related) | [מחפשים מקור ישיר](http://127.0.0.1:8741/#he/beyond/research-related) | 72 | 27 |
+
+#### Community activity · פעילות הקהילה
 
 [Latest activity](http://127.0.0.1:8741/#en/home/community) · [פעילות אחרונה](http://127.0.0.1:8741/#he/home/community) · [GitHub labels](https://github.com/matanpaul/lean-shulchan-aruch/labels)
 
-Keep the bracketed key at the beginning of the issue title, such as `[BTE-YD-87-3]`. The original [courtyard discussion](https://github.com/matanpaul/lean-shulchan-aruch/issues/1) maps to OC 55:16. Each question starts open for community review, including those with an explicit source. Maintainers choose one label per issue and remove the previous label when moving a case. Status changes appear on the next refresh. To change an editorial conclusion, check the underlying source and update the bilingual evidence separately.
+Keep the bracketed key at the beginning of the issue title, such as `[BTE-YD-87-3]`. The original [courtyard discussion](https://github.com/matanpaul/lean-shulchan-aruch/issues/1) maps to OC 55:16. Only questions with a linked GitHub discussion have a community status. Maintainers choose one label per issue and remove the previous label when moving a case. Status changes appear on the next refresh. To change an editorial conclusion, check the underlying source and update the bilingual evidence separately.
 
-השאירו בתחילת כותרת הפנייה את המזהה בסוגריים מרובעים, לדוגמה `[BTE-YD-87-3]`. הדיון המקורי על החצרות מקושר לאורח חיים נ״ה ט״ז. כל שאלה מתחילה כפתוחה לבדיקת הקהילה, גם כשנמצא מקור מפורש. מנהלי המאגר בוחרים תווית אחת ומסירים את הקודמת בעת שינוי המצב. השינוי יופיע ברענון הבא. שינוי במסקנה מחייב עיון במקור ועדכון נפרד של ההסבר בשתי השפות.
+השאירו בתחילת כותרת הפנייה את המזהה בסוגריים מרובעים, לדוגמה `[BTE-YD-87-3]`. הדיון המקורי על החצרות מקושר לאורח חיים נ״ה ט״ז. רק שאלות שיש להן דיון מקושר ב־GitHub מקבלות תווית מצב בקהילה. מנהלי המאגר בוחרים תווית אחת ומסירים את הקודמת בעת שינוי המצב. השינוי יופיע ברענון הבא. שינוי במסקנה מחייב עיון במקור ועדכון נפרד של ההסבר בשתי השפות.
 
 | GitHub label · תווית | English | עברית |
 | --- | --- | --- |
@@ -53,9 +67,9 @@ Keep the bracketed key at the beginning of the issue title, such as `[BTE-YD-87-
 | `bte: disputed` | [Disputed](http://127.0.0.1:8741/#en/beyond/community-disputed) readings need review | [במחלוקת](http://127.0.0.1:8741/#he/beyond/community-disputed) ויש לברר את הדעות |
 | `bte: reviewed` | [Reviewed](http://127.0.0.1:8741/#en/beyond/community-reviewed) with the finding incorporated and credited | [נבדק](http://127.0.0.1:8741/#he/beyond/community-reviewed), הממצא שולב וניתן קרדיט |
 
-The homepage lists five recently updated threads and up to three links per thread from the latest 100 repository comments. Counts cover distinct questions. If several threads match, the original courtyard issue takes priority, then the latest labeled thread, then the latest remaining thread. Conflicting labels on one issue count as disputed. Unlabeled and unlinked questions stay open. Closing a thread does not mark it reviewed.
+The homepage lists five recently updated threads and up to three links per thread from the latest 100 repository comments. Counts cover distinct questions. If several threads match, the original courtyard issue takes priority, then the latest labeled thread, then the latest remaining thread. Conflicting labels on one issue count as disputed. A linked discussion without a status label defaults to Open. Closing a thread does not mark it reviewed.
 
-דף הבית מציג את חמשת הדיונים שעודכנו לאחרונה ועד שלושה קישורים לתגובות בכל דיון מתוך מאה התגובות האחרונות במאגר. כל שאלה נספרת פעם אחת. כשיש כמה פניות לאותה שאלה, ניתנת קדימות לדיון המקורי בחצרות, אחריו לדיון האחרון עם תווית מצב ולבסוף לדיון האחרון ללא תווית. תוויות סותרות באותה פנייה מסומנות כמחלוקת. שאלות ללא תווית או ללא דיון נשארות פתוחות. סגירת פנייה אינה מעידה על השלמת הבדיקה.
+דף הבית מציג את חמשת הדיונים שעודכנו לאחרונה ועד שלושה קישורים לתגובות בכל דיון מתוך מאה התגובות האחרונות במאגר. כל שאלה נספרת פעם אחת. כשיש כמה פניות לאותה שאלה, ניתנת קדימות לדיון המקורי בחצרות, אחריו לדיון האחרון עם תווית מצב ולבסוף לדיון האחרון ללא תווית. תוויות סותרות באותה פנייה מסומנות כמחלוקת. דיון מקושר ללא תווית מצב מסווג כפתוח. סגירת פנייה אינה מעידה על השלמת הבדיקה.
 
 [The browser](src/community.js) checks public GitHub issues while Home or Beyond the Example is visible, about every four minutes or on manual refresh. It reads up to ten pages of 100 issues and pull requests, ignoring pull requests. On error or incomplete pagination it shows the last complete issue snapshot or the dated [bundled copy](src/community-snapshot.js). Reply links are optional if the comments service is unavailable. Requests omit credentials and referrers. Cached metadata excludes issue bodies, titles, comment text and reader predictions.
 

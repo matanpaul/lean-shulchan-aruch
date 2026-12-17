@@ -107,13 +107,13 @@ function render(scroll=true){
  if(view==='home'){
   const n=/^[1-9]$/.test(parts[1])?Number(parts[1]):9
   const compare=parts[2]==='readings'
-  const showFeed=parts[1]==='community'
-  route=showFeed?'home/community':homeRoute(n,compare)
+  const section=['research','community'].includes(parts[1])?parts[1]:''
+  route=section?'home/'+section:homeRoute(n,compare)
   chrome()
   homePage(n,compare)
   watchCommunity()
-  if(showFeed)document.fonts.ready.then(()=>{
-   if(turn===token)$('.home-community').scrollIntoView({block:'start'})
+  if(section)document.fonts.ready.then(()=>{
+   if(turn===token&&route==='home/'+section)$('.home-'+section).scrollIntoView({block:'start'})
   })
  }else if(view==='beyond'){
   beyond.open(parts,turn).catch(e=>{

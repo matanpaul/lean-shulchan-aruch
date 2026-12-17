@@ -49,7 +49,8 @@ const community=(()=>{
   return clean({id,number:row.number,author:row.user?.login,comments:row.comments,
    updated:row.updated_at,closed:row.state==='closed',status,tagged:states.size>0})
  }
- let state='offline',asOf=null,items=[],byId=new Map(),counts={},inFlight=null
+ const emptyCounts=()=>Object.fromEntries(keys.map(key=>[key,0]))
+ let state='offline',asOf=null,items=[],byId=new Map(),counts=emptyCounts(),inFlight=null
  let nextCheck=0,hasResponse=false,notify=()=>{}
  function install(snapshot){
   if(!snapshot||!validDate(snapshot.asOf)||!Array.isArray(snapshot.items))return false
@@ -63,14 +64,12 @@ const community=(()=>{
    const prior=byId.get(item.id)
    if(!prior||item.number===1||(prior.number!==1&&!prior.tagged&&item.tagged))byId.set(item.id,item)
   }
-  counts={open:ids.size,proposed:0,disputed:0,reviewed:0}
-  for(const item of byId.values()){
-   counts.open--
-   counts[item.status]++
-  }
+  // Only questions with a linked discussion have a community status.
+  counts=emptyCounts()
+  for(const item of byId.values())counts[item.status]++
   return true
  }
- if(!install(library.community))counts={open:ids.size,proposed:0,disputed:0,reviewed:0}
+ install(library.community)
  try{
   const cache=JSON.parse(localStorage.getItem(storageKey))
   if(cache&&(!asOf||Date.parse(cache.asOf)>=Date.parse(asOf))&&Date.parse(cache.asOf)<=Date.now()&&install(cache)){
@@ -80,7 +79,7 @@ const community=(()=>{
  }catch{} // Storage is optional on file previews and in privacy modes.
  const snapshot=()=>({state,asOf,items,counts,busy:!!inFlight})
  const issue=id=>byId.get(id)||null
- const status=id=>issue(id)?.status||'open'
+ const status=id=>issue(id)?.status??null
  async function getPage(path){
   const control=new AbortController()
   const timer=setTimeout(()=>control.abort(),10000)

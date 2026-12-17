@@ -49,6 +49,7 @@ function homePage(start,compare=false){
    ${books[p].pairs?`<a href="${href('compare/'+p)}">${t('Compare readings','השוואת קריאות')} · ${books[p].pairs}</a>`:''}
   </article>`).join('')}
  </section>
+ ${homeResearch()}
  ${homeCommunity()}
  <section class="home-method">
   <div><h2>${t('Why Lean?','למה Lean?')}</h2>
@@ -112,23 +113,56 @@ function homePage(start,compare=false){
  updateHomeCommunity()
 }
 
-function homeCommunity(){
+function homeResearch(){
  const total=library.meta.beyond.length
- return `<section class="home-community" aria-labelledby="home-community-title">
+ const differing=research.counts.disagreements
+ const groups=research.keys.filter(key=>key!=='disagreements')
+ return `<section class="home-research" aria-labelledby="home-research-title">
   <div class="micro">${t('Beyond the Example','מעבר לדוגמה')}</div>
   <div class="home-community-head">
-   <h2 id="home-community-title">${t('Community review','הקהילה בודקת')}</h2>
+   <h2 id="home-research-title">${t('Research findings','ממצאי המחקר')}</h2>
+   <a href="${href('beyond')}">${t(`All ${total} questions`,`לכל ${total} השאלות`)}${icon('arrow',18)}</a>
+  </div>
+  <p>${t('We checked each question against selected commentaries. How closely do the sources address the change we proposed?', 'בדקנו כל שאלה מול מבחר פירושים. עד כמה המקורות מתייחסים לשינוי שהצענו בדוגמה?')}</p>
+  <div class="home-findings">
+   ${groups.map(key=>{
+    const count=research.counts[key],overlap=research.overlap[key]
+    const marks=Array.from({length:count},(_,i)=>i<overlap?'<i class="home-diamond"></i>':'<i></i>').join('')
+    return `<a href="${href('beyond/research-'+key)}">
+     <span class="home-figures">
+      <bdi>${count}</bdi><span class="home-marks" aria-hidden="true">${marks}</span>${icon('arrow',19)}
+     </span>
+     <h3>${esc(research.label(key))}</h3>
+     <p>${esc(research.description(key))}</p>
+     <small><i class="home-diamond" aria-hidden="true"></i>${t(`Differing views in ${overlap} of these`,`ב־${overlap} מהן מצאנו דעות שונות`)}</small>
+    </a>`
+   }).join('')}
+  </div>
+  <a class="home-disagreements" href="${href('beyond/research-disagreements')}">
+   <bdi>${differing}</bdi>
+   <div><h3>${esc(research.label('disagreements'))}</h3>
+    <p>${t('These questions are included in the three groups above.','שאלות אלו כבר נכללות בשלוש הקבוצות שלמעלה.')} ${esc(research.description('disagreements'))}</p>
+   </div>
+   ${icon('arrow',19)}
+  </a>
+ </section>`
+}
+
+function homeCommunity(){
+ return `<section class="home-community" aria-labelledby="home-community-title">
+  <div class="micro">GitHub</div>
+  <div class="home-community-head">
+   <h2 id="home-community-title">${t('Community activity','פעילות הקהילה')}</h2>
    <a href="${href('beyond/open')}">${t('Help find sources','עזרו למצוא מקורות')}${icon('arrow',18)}</a>
   </div>
-  <p>${t(`Each of the ${total} questions starts open for review. A GitHub label marks its progress. Choose a status to explore the cases.`,`כל אחת מ־${total} השאלות פתוחה תחילה לבדיקה. תווית ב־GitHub מסמנת את התקדמות הבדיקה. בחרו מצב כדי לעיין במקרים.`)}</p>
+  <p>${t('Only questions with a linked GitHub discussion count here. Each status tracks the review of a community contribution.','כאן נספרות רק שאלות שיש להן דיון מקושר ב־GitHub. כל תווית מציינת באיזה שלב נמצאת בדיקת ההצעה של חברי הקהילה.')}</p>
   <div class="home-tally">
-   ${community.keys.map(key=>`<a href="${href('beyond/community-'+key)}">
-    <span><bdi id="home-count-${key}">—</bdi>${community.badge(key)}${icon('arrow',16)}</span>
-    <small>${esc(community.description(key))}</small>
+   ${community.keys.map(key=>`<a href="${href('beyond/community-'+key)}" title="${esc(community.description(key))}">
+    ${community.badge(key)}<bdi id="home-count-${key}">—</bdi>${icon('arrow',15)}
    </a>`).join('')}
   </div>
   <div class="home-community-head">
-   <h3 id="home-activity-title">${t('Latest activity','פעילות אחרונה')}</h3>
+   <h3 id="home-activity-title">${t('Recent discussions','דיונים אחרונים')}</h3>
    <div class="home-sync"><span id="home-sync-status" role="status"></span>
     <button id="home-refresh" type="button" aria-controls="home-activity">${icon('reset',16)}${t('Refresh','רענון')}</button>
    </div>
@@ -185,7 +219,7 @@ function updateHomeCommunity(){
  $('#home-sync-status').textContent=note+(!busy&&stamp?' · '+stamp:'')
  const empty=state==='loading'?t('Loading discussions…','הדיונים בטעינה…'):
   state==='offline'?t('Open GitHub directly or try refreshing later.','אפשר לעבור ישירות ל־GitHub או לנסות לרענן מאוחר יותר.'):
-  t('No discussions are linked to these questions yet. Choose a question to start one.','עדיין אין דיונים המקושרים לשאלות האלה. בחרו שאלה כדי לפתוח דיון.')
+  t('No discussions yet. Choose a question and make a prediction to suggest a source or correction.','עדיין אין דיונים. בחרו שאלה והעלו השערה כדי להציע מקור או תיקון.')
  const rows=items.slice(0,5).map(homeActivityRow).join('')||`<li class="home-quiet">${empty}</li>`
  // Keep keyboard focus on the same case or thread as new discussions arrive.
  if(feed.rowsHtml===rows)return

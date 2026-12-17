@@ -35,12 +35,12 @@ const beyondReview=(()=>{
    t('GitHub unavailable. Statuses may be out of date.','אין חיבור ל־GitHub. ייתכן שהמידע על מצב הדיונים אינו עדכני.')
  }
  function communityNote(){
-  return t('This status tracks the discussion on GitHub. The editors assess the sources separately.','המצב מתאר את הדיון ב־GitHub. העורכים בוחנים את המקורות בנפרד.')
+  return t('Only questions with a linked GitHub discussion appear here. The editors assess the sources separately.','כאן מוצגות רק שאלות שמקושרות לדיון ב־GitHub. העורכים בוחנים את המקורות בנפרד.')
  }
  function discussion(d){
   const issue=community.issue(d.id),key=community.status(d.id)
-  return `<div class="bx-thread-label">${community.badge(key)}<span>${t('Community review','הקהילה בודקת')}</span></div>
-   <p>${community.description(key)}</p>
+  return `<div class="bx-thread-label">${key?community.badge(key):''}<span>${t('Community review','הקהילה בודקת')}</span></div>
+   <p>${key?community.description(key):t('Have a source or correction? Start a discussion on GitHub.','מצאתם מקור או תיקון? פתחו דיון ב־GitHub.')}</p>
    <div class="bx-actions">
     ${external(thread(d),issue?t('View issue #'+issue.number,'לדיון מס׳ '+issue.number):t('Find discussions','חיפוש דיונים'))}
     ${issue?'':external(draft(d),t('Draft a GitHub issue','הכנת פנייה ב־GitHub'))}
@@ -69,7 +69,6 @@ const beyondReview=(()=>{
    <div><h3>${t('Help check this reading','עזרו לבדוק את הקריאה')}</h3><p>${esc(request(d))}</p></div>
    <div id="bx-thread" data-state="${esc(threadState(d))}">${discussion(d)}</div>
    <details class="bx-guidelines"><summary>${t('How can a source change this reading?','איך מקור יכול לשנות את הקריאה?')}</summary>
-    <p>${communityNote()}</p>
     <p>${t('Give the exact reference, a short quotation and the fact that makes the passage relevant. A reviewer checks the context and who is speaking. A source that addresses this variation directly can move the case to explicit discussion. If applying a general rule still takes an extra step, we mark that step as an inference. Conflicting views stay side by side.','צרפו מראה מקום מדויק, מובאה קצרה והסבר איזה פרט קושר אותה לשאלה. בבדיקה נברר את ההקשר ואת זהות בעל הדעה. מקור שמתייחס במישרין לשינוי המוצע יכול להעביר את השאלה לדיון מפורש. אם החלת כלל רחב מצריכה צעד נוסף, נסמן אותו כהסקה שלנו. דעות חולקות יופיעו זו לצד זו.')}</p>
    </details>
   </section>`

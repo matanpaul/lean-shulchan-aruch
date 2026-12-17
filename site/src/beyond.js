@@ -37,6 +37,18 @@ const beyond=(()=>{
  const kind=d=>bxScenes.has(d.id)?categories()[d.cat]:d.test?t('Lean test','בדיקת Lean'):choices(d)?t('Arithmetic','חישוב'):categories()[d.cat]
  const communityMode=key=>'community-'+key
  const communityKey=mode=>community.keys.find(key=>communityMode(key)===mode)
+ const researchMode=key=>'research-'+key
+ const researchKey=mode=>research.keys.find(key=>researchMode(key)===mode)
+ function overlapNote(key){
+  const n=research.overlap[key]
+  if(key!=='disagreements')return t(
+   'Across both volumes, '+n+' of the '+research.counts[key]+' questions in this group also appear under “'+research.label('disagreements')+'”.',
+   'בשני החלקים יחד, '+n+' מתוך '+research.counts[key]+' השאלות בקבוצה זו מופיעות גם ברשימת ״'+research.label('disagreements')+'״.')
+  const {explicit,inferred,related}=research.overlap
+  return t(
+   'These questions also appear in the three research groups. '+explicit+' have explicit discussions, '+inferred+' involve inferences and '+related+' have only related sources.',
+   'השאלות האלה מופיעות גם בשלוש קבוצות המחקר. ב־'+explicit+' מהן מצאנו דיון מפורש, ב־'+inferred+' הסקנו מכלל רחב וב־'+related+' מצאנו רק דיון קרוב.')
+ }
  const categories=()=>({
   illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),open:t('Help find sources','חיפוש מקורות'),new:t('New questions','שאלות חדשות'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
   E:t('Extended in the text','הרחבה מפורשת'),P:t('Parallel wording','לשון מקבילה'),R:t('Set aside','נותרו בצד'),all:t('Full review','כל הסקירה')
@@ -64,13 +76,14 @@ const beyond=(()=>{
    <span class="sr-only">${what}</span></a>`
  }
  function find(data,f){
-  const namesById=plates(both),q=normal(f.q),status=communityKey(f.mode)
+  const namesById=plates(both),q=normal(f.q),status=communityKey(f.mode),finding=researchKey(f.mode)
   const byId=new Map(data.map(d=>[d.id,d]))
   const pool=f.mode==='illustrated'?Object.keys(namesById).map(key=>byId.get(key)):data
   return pool.filter(d=>{
    if(f.mode==='new'&&(!isQuestion(d)||d.stage!==2))return false
    if(f.mode==='questions'&&!isQuestion(d))return false
    if(f.mode==='open'&&d.review?.cat!=='R')return false
+   if(finding&&(!isQuestion(d)||!research.matches(d,finding)))return false
    if(status&&(!isQuestion(d)||community.status(d.id)!==status))return false
    if(f.mode.length===1&&f.mode!==d.cat)return false
    if(f.volume&&f.volume!==d.part||f.stage&&+f.stage!==d.stage)return false
@@ -89,7 +102,9 @@ const beyond=(()=>{
   const evidenceCount=category=>data.filter(d=>d.review?.cat===category).length
   const counts=Object.fromEntries(Object.keys(cats).map(key=>[key,find(data,{...defaults,mode:key}).length]))
   const option=(key,text,value)=>`<option value="${key}" ${value===key?'selected':''}>${text}</option>`
-  const group=t('Community review','הקהילה בודקת')
+  const findings=t('Research findings','ממצאי המחקר'),group=t('Community activity','פעילות הקהילה')
+  const heading=(area,text)=>`<div class="bx-overview"><h2 class="micro">${text}</h2>
+   <a href="${href('home/'+area)}">${t('Overview','סקירה כללית')}${icon('arrow',16)}</a></div>`
   const statusOption=key=>community.label(key)+' · '+community.snapshot().counts[key]
   app.innerHTML=`<section class="gallery bx">
    <div class="gallery-head"><div><h1>${title()}</h1>
@@ -104,6 +119,7 @@ const beyond=(()=>{
     <input type="search" id="bx-query" dir="auto" value="${esc(f.q)}" aria-label="${t('Search the review','חיפוש בסקירה')}" placeholder="${t('Topic, phrase or OC 399:2','נושא, ביטוי או או״ח שצ״ט ב׳')}">
     <select id="bx-type" aria-label="${t('Collection','אוסף')}">
      ${Object.entries(cats).map(([k,v])=>option(k,v+' · '+counts[k],f.mode)).join('')}
+     <optgroup label="${findings}">${research.keys.map(key=>option(researchMode(key),research.label(key)+' · '+research.counts[key],f.mode)).join('')}</optgroup>
      <optgroup label="${group}">${community.keys.map(key=>option(communityMode(key),statusOption(key),f.mode)).join('')}</optgroup>
     </select>
     <select id="bx-volume" aria-label="${t('Volume','חלק')}">${['','oc','yd'].map(p=>option(p,p?book(p):t('Both volumes','שני החלקים'),f.volume)).join('')}</select>
@@ -111,8 +127,13 @@ const beyond=(()=>{
    </div>
    <div class="bx-status"><span role="status"></span><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button data-mode="open">${cats.open} <bdi>${counts.open}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
    <div id="bx-queue" hidden>${beyondReview.queue()}</div>
+   <section id="bx-research" hidden>
+    ${heading('research',findings)}
+    <div class="bx-legend">${research.keys.map(key=>`<button data-mode="${researchMode(key)}"><span>${research.label(key)}</span><bdi>${research.counts[key]}</bdi></button>`).join('')}</div>
+    <p></p><small></small>
+   </section>
    <section id="bx-community" hidden>
-    <div class="micro">${group}</div>
+    ${heading('community',group)}
     <div class="bx-legend">${community.keys.map(key=>`<button data-mode="${communityMode(key)}">${community.badge(key)}<bdi>${community.snapshot().counts[key]}</bdi></button>`).join('')}</div>
     <p></p><small>${beyondReview.communityNote()}</small>
     <small class="bx-freshness"></small>
@@ -129,7 +150,12 @@ const beyond=(()=>{
   function draw(fromUpdate=false){
    const matches=find(data,f), illustrated=['illustrated','N','A','new'].includes(f.mode), size=24
    const total=matches.length, pages=Math.ceil(total/size)
-   const status=communityKey(f.mode)
+   const status=communityKey(f.mode),finding=researchKey(f.mode)
+   $('#bx-research').hidden=!finding
+   if(finding){
+    $('#bx-research p').textContent=research.description(finding)
+    $('#bx-research small').textContent=overlapNote(finding)
+   }
    if(status){
     $('#bx-community .bx-freshness').textContent=beyondReview.freshness()
     if(fromUpdate&&matches.length===displayed.length&&matches.every((d,i)=>displayed[i]===d))return
@@ -181,7 +207,7 @@ const beyond=(()=>{
   function set(key,value){
    f[key]=value;f.page=0
    if(key==='mode'){
-    if(value==='new'||value==='open'||communityKey(value))f.stage=''
+    if(value==='new'||value==='open'||communityKey(value)||researchKey(value))f.stage=''
     route=galleryPath()
     history.replaceState(null,'',href(route));chrome()
    }
@@ -290,10 +316,11 @@ const beyond=(()=>{
    list=find(data,filters)
   }
   const position=list.indexOf(d),next=list[(position+1)%list.length]
+  const finding=researchKey(filters.mode)
   filters.page=Math.floor(position/24)
   document.title=name+' · '+title()
   app.innerHTML=`<article class="bx bx-detail">
-   <div class="bx-bar"><a id="bx-back" href="${href(galleryPath())}">${icon('gallery',18)}${title()}</a>
+   <div class="bx-bar"><a id="bx-back" href="${href(galleryPath())}">${icon('gallery',18)}${finding?research.label(finding):title()}</a>
    ${next!==d?`<a href="${href(path(next))}">${t('Next','הבא')} · ${cite(next,true)}${icon('arrow',17)}</a>`:''}</div>
    <div class="bx-spread">
     <div class="bx-intro">
@@ -331,7 +358,7 @@ const beyond=(()=>{
   if(turn!==token)return
   const d=data.find(x=>x.id===parts[1])
   if(!d){
-   const mode=Object.hasOwn(categories(),parts[1])||communityKey(parts[1])?parts[1]:'illustrated'
+   const mode=Object.hasOwn(categories(),parts[1])||communityKey(parts[1])||researchKey(parts[1])?parts[1]:'illustrated'
    if(fromHome||filters.mode!==mode)filters={...defaults,mode}
    route=galleryPath()
    chrome()

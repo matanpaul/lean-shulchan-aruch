@@ -77,6 +77,9 @@ async function run(){
  assert.deepEqual([...c.keys],['open','proposed','disputed','reviewed'])
  assert.equal(c.snapshot().state,'offline')
  assert.equal(c.issue('oc-55-16').number,1)
+ assert.equal(c.status('oc-55-16'),'open')
+ assert.equal(c.status('yd-87-3'),null)
+ assert.deepEqual({...c.snapshot().counts},{open:1,proposed:0,disputed:0,reviewed:0})
  for(const language of ['en','he']){
   ctx.lang=language
   assert.deepEqual(Array.from(c.keys,c.label),language==='en'?
@@ -99,7 +102,7 @@ async function run(){
  assert.equal(first.state,'live')
  assert.equal(first.busy,false)
  assert.ok(Number.isFinite(Date.parse(first.asOf)))
- assert.deepEqual({...first.counts},{open:140,proposed:1,disputed:1,reviewed:1})
+ assert.deepEqual({...first.counts},{open:3,proposed:1,disputed:1,reviewed:1})
  assert.deepEqual(Array.from(first.items,item=>item.number),[6,5,4,3,2,1])
  assert.equal(c.issue('oc-55-16').number,1)
  assert.equal(c.issue('yd-87-3').url,projectRepo+'/issues/2')
@@ -119,7 +122,8 @@ async function run(){
  assert.equal(c.issue('oc-12-1').closed,true)
  assert.equal(c.status('oc-12-1'),'open','Closing an issue cannot approve a reading')
  assert.equal(c.issue('oc-25-1'),null)
- assert.equal(c.status('oc-25-1'),'open')
+ assert.equal(c.status('oc-25-1'),null)
+ for(const id of library.meta.beyond)assert.equal(c.status(id),c.issue(id)?.status??null)
  assert.ok(!JSON.stringify(first).includes(poison))
  assert.ok(![...cache.values()].join('').includes(poison))
 
@@ -129,6 +133,11 @@ async function run(){
  assert.equal(restored.community.status('oc-114-9'),'reviewed')
  assert.equal(restored.community.snapshot().asOf,first.asOf)
  assert.equal(restored.requests.length,0)
+ // A successful empty refresh removes outdated links, including the offline seed.
+ await restored.community.refresh(true)
+ assert.equal(restored.community.snapshot().state,'live')
+ assert.deepEqual({...restored.community.snapshot().counts},{open:0,proposed:0,disputed:0,reviewed:0})
+ assert.ok(library.meta.beyond.every(id=>restored.community.status(id)===null))
  const broken=new Map(Array.from(cache.keys(),key=>[key,'bad JSON']))
  const fresh=setup(()=>response([]),broken).community
  assert.equal(fresh.snapshot().state,'offline')
@@ -145,7 +154,7 @@ async function run(){
  await offline.refresh(true)
  assert.equal(offline.snapshot().state,'offline')
  assert.equal(offline.issue('oc-55-16').number,1)
- assert.equal(offline.snapshot().counts.open,143)
+ assert.equal(offline.snapshot().counts.open,1)
 
  // Thread activity is per issue. Status totals are per question.
  const extra=[
@@ -162,7 +171,8 @@ async function run(){
  assert.equal(paged.requests.length,3)
  assert.equal(feed.snapshot().state,'live')
  assert.deepEqual(Array.from(feed.snapshot().items,item=>item.number),[13,12,11,10,6,5,4,3,2,1])
- assert.deepEqual({...feed.snapshot().counts},{open:139,proposed:1,disputed:1,reviewed:2})
+ assert.deepEqual({...feed.snapshot().counts},{open:3,proposed:1,disputed:1,reviewed:2})
+ assert.equal(Object.values(feed.snapshot().counts).reduce((a,b)=>a+b,0),new Set(feed.snapshot().items.map(i=>i.id)).size)
  assert.equal(feed.issue('oc-55-16').number,1)
  assert.equal(feed.issue('yd-87-3').number,2)
  assert.equal(feed.issue('oc-8-4').number,12)
@@ -174,7 +184,7 @@ async function run(){
  await partial.community.refresh(true)
  assert.equal(partial.requests.length,2)
  assert.notEqual(partial.community.snapshot().state,'live')
- assert.equal(partial.community.snapshot().counts.open,143)
- console.log('Verified bilingual community statuses for 143 questions, GitHub activity, pagination and offline fallback.')
+ assert.equal(partial.community.snapshot().counts.open,1)
+ console.log('Verified bilingual community statuses for linked questions, GitHub activity, pagination and offline fallback.')
 }
 run().catch(error=>{console.error(error);process.exitCode=1})

@@ -44,9 +44,43 @@ for(lang of ['en','he']){
   assert.equal(questions.filter(d=>d.review.cat===cat).length,n)
  assert.deepEqual(Object.keys(beyondRequests).sort(),find('open').map(d=>d.id).sort())
  assert.equal(find('open').length,72)
+ const findings=homeResearch(),activity=homeCommunity()
+ assert.ok(!/undefined|NaN/.test(findings+activity))
+ assert.deepEqual(research.keys,['explicit','inferred','related','disagreements'])
+ const categories={explicit:'D',inferred:'G',related:'R'}
+ const overlap={explicit:5,inferred:18,related:27}
+ const idsOf=rows=>rows.map(d=>d.id).sort()
+ for(const key of research.keys){
+  const mode='research-'+key
+  const expected=questions.filter(d=>key==='disagreements'?d.review.views.length>0:d.review.cat===categories[key])
+  const words=lang==='he'?/[א-ת]/:/[A-Za-z]/
+  assert.match(research.label(key),words)
+  assert.match(research.description(key),words)
+  const card=findings.split('href="'+href('beyond/'+mode)+'"')[1]?.split('</a>')[0]
+  assert.ok(card,mode)
+  assert.ok(card.includes(esc(research.label(key)))&&card.includes(esc(research.description(key))),mode)
+  assert.ok(card.includes('<bdi>'+expected.length+'</bdi>'),mode)
+  assert.equal(research.counts[key],expected.length,mode)
+  assert.deepEqual(idsOf(find(mode)),idsOf(expected),mode)
+  assert.deepEqual(idsOf(questions.filter(d=>research.matches(d,key))),idsOf(expected),mode)
+  for(const part of ['oc','yd']){
+   assert.deepEqual(idsOf(find(mode,'',part)),idsOf(expected.filter(d=>d.part===part)))
+  }
+  if(key!=='disagreements'){
+   assert.equal(research.overlap[key],overlap[key])
+   assert.equal(expected.filter(d=>d.review.views.length).length,overlap[key])
+   const marks=card.split('class="home-marks"')[1].split('</span>')[0]
+   assert.equal(marks.split('</i>').length-1,expected.length)
+   assert.equal(marks.split('home-diamond').length-1,overlap[key])
+  }
+ }
+ assert.equal(Object.keys(categories).reduce((n,key)=>n+research.counts[key],0),questions.length)
+ assert.equal(Object.keys(categories).reduce((n,key)=>n+research.overlap[key],0),research.counts.disagreements)
  const state=community.snapshot()
  assert.deepEqual(community.keys,['open','proposed','disputed','reviewed'])
  const grouped=community.keys.flatMap(key=>{
+  assert.ok(activity.includes('href="'+href('beyond/community-'+key)+'"'))
+  assert.ok(!findings.includes('href="'+href('beyond/community-'+key)+'"'))
   const matches=find('community-'+key)
   assert.equal(matches.length,state.counts[key])
   assert.ok(matches.every(d=>community.status(d.id)===key))
@@ -55,7 +89,7 @@ for(lang of ['en','he']){
   }
   return matches
  })
- assert.deepEqual(grouped.map(d=>d.id).sort(),questions.map(d=>d.id).sort())
+ assert.deepEqual(idsOf(grouped),[...new Set(state.items.map(item=>item.id))].sort())
  for(const d of questions){
   const prompt=beyondReview.prompt(d), review=d.review
   assert.equal(prompt.split('data-opinion').length-1,3)
@@ -64,8 +98,13 @@ for(lang of ['en','he']){
   assert.ok(html.includes(esc(t(review.en,review.he))))
   assert.ok(!prompt.includes(esc(t(review.en,review.he))))
   const status=community.status(d.id)
-  assert.ok(html.includes(community.badge(status))&&html.includes(community.description(status)))
-  assert.ok(!prompt.includes(community.badge(status))&&!prompt.includes('/issues/'))
+  if(community.issue(d.id)){
+   assert.ok(html.includes(community.badge(status))&&html.includes(community.description(status)))
+  }else{
+   assert.equal(status,null)
+   assert.ok(!html.includes('community-badge'))
+  }
+  assert.ok(!prompt.includes('community-badge')&&!prompt.includes('/issues/'))
   for(const s of review.sources){
    assert.ok(html.includes(esc(s.url))&&html.includes(esc(s.quote)))
    assert.ok(!prompt.includes(s.url))

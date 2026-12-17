@@ -205,9 +205,17 @@ def export():
         (OUT/"data"/(name+".js")).write_text(f"window.library.{name}={payload};\n", encoding="utf8")
     survey, questions = beyond.export(books)
     emit("beyond", survey)
+    # Only aggregates travel with the homepage. Load citations on demand.
+    research = {cat: dict(total=0, differing=0) for cat in ("D", "G", "R")}
+    for entry in survey:
+        if review := entry.get("review"):
+            group = research[review["cat"]]
+            group["total"] += 1
+            if review["views"]:
+                group["differing"] += 1
     rules = generate_rules.catalog(books)
     emit("reviews", pair_reviews.export(books, info))
-    emit("meta", dict(beyond=questions, books=info, roles=details.ROLES, cases=cases, editions=editions,
+    emit("meta", dict(beyond=questions, research=research, books=info, roles=details.ROLES, cases=cases, editions=editions,
                       rules=rules, comparisons=compare_data.export(books),
                       ocStudies=oc_studies.export(), externalStudies=external_studies.export(),
                       ydStudies=yd_studies.export()))
