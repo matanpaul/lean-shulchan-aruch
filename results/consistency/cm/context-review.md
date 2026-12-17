@@ -6,7 +6,7 @@
 
 מחקר פרשני בלבד. המספרים מציינים שורות באותו סעיף. הסיווג מתאר את בסיס ההסבר. התאמתו למודל היא עבודת העורכים. מראה מקום לתשובה מכלי שני מיוחס למקור המביא אותה. הסריקה המקורית נשמרת ואין כאן הכרעה למעשה.
 
-בכל זוג נבדק פירוש. ב־44 זוגות נבדק גם קטע מתשובה במקור, לרבות השוואות למקרים אחרים. יתר ההפניות לתשובות הן דרך מקורות ביניים.
+בכל זוג נבדק פירוש. ב־135 זוגות נבדק גם קטע מתשובה במקור, לרבות השוואות למקרים אחרים. יתר ההפניות לתשובות הן דרך מקורות ביניים.
 
 [מדריך לקריאת המחקר](../../../rules/review/PAIR_REVIEW.md) · [בדיקות הקלט](../../../ShulchanAruch/ChoshenMishpat/PairWitnesses.lean) · [ניסויי תחולה](../../../ShulchanAruch/ChoshenMishpat/ReviewCases.lean)
 
@@ -84,6 +84,13 @@
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 62:3:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.62.3.1) · ״ואז אפי' הבעל חי וטוען ברי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 62:8](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.62.8) · ״דבחייו אמרינן אי איתא דהוה שלו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### רישום מכוון באדמת קודש אבן העזר לא ובריב״ש קסט · יישום מוצע
+
+הריב״ש משווה את דיני המנהלים. אדמת קודש מבחין בין שטרות שנמצאו על שם האשה לבין כתיבה מכוונת של הבעל על שמה. הדמיון לאח הטוען לבעלות מכוח הרישום לבדו מוגבל למקרה הראשון.
+
+- [Teshuvot HaRivash 169:2](https://www.sefaria.org/Teshuvot_HaRivash.169.2) · ״ודין האלמנה הנושאת ונותנת ודין אחד מן האחין הכל אחד״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Admat Kodesh, Even HaEzer 31:12](https://www.sefaria.org/Admat_Kodesh,_Even_HaEzer.31.12) · ״אבל אם הבעל בעצמו כתבן על שמה ודאי דנאמנת״ · Saloniki, 1756 · Public Domain
+
 ## 62:1 · 3 ↔ 10 · נושא
 
 `main / proof` · יישום מוצע
@@ -115,6 +122,13 @@
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 62:4](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.62.4) · ״ממון מיוחד אחר הנשואין״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 62:12](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Choshen_Mishpat.62.12) · ״שמא עסק בההוא פורתא עד שנעשה טובא״ · Torat Emet 357 · CC-BY-NC
 
+### ניהול עסק במשפטי עוזיאל ח אורח חיים מב וחיסכון בחוות יאיר נז · יישום מוצע
+
+משפטי עוזיאל דוחה הנחת שותפות אוטומטית של אשה בעסקי בעלה מכוח ניהול בלבד. אצל האח חוות יאיר בוחן עובדה נוספת המאפשרת מקור עצמי, הוצאות מחיה נפרדות. אין להסיק הפרדת ממון מתפקיד המנהל בלבד.
+
+- [Mishpetei Uziel, Volume VIII, Orach Chayim 42:14](https://www.sefaria.org/Mishpetei_Uziel,_Volume_VIII,_Orach_Chayim.42.14) · ״והיו שטרות יוצאים על שמה, הנכסים הם בחזקת בעלה״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+- [Havot Yair 57:2](https://www.sefaria.org/Havot_Yair.57.2) · ״שאם חלוקין בעיסתן אימר מעיסתו קומץ״ · Chavot Yair, Lemberg, 1896 · Public Domain
+
 ## 62:1 · 4 ↔ 9 · נושא
 
 `main / proof` · יישום מוצע
@@ -126,6 +140,13 @@
 
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 62:4:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.62.4.1) · ״אפי' אינו עולה כשיעור השטרות ההם״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 62:14:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.62.14.1) · ״כיון דאין חלוקים בשום דבר״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### מקור הממון בחוות יאיר פה ובריב״ש קסט · יישום מוצע
+
+חוות יאיר מוציא מהדיון גביית כתובה ומתמקד במקור הפרטי של כספי השטרות. הריב״ש מקביל את מנהלת הנכסים לאח המנהל. לפיכך יש להבדיל בין זיהוי המקור לבין עצם הדרישה מהאח להוכיח שנפרד מממון הבית.
+
+- [Havot Yair 85:1](https://www.sefaria.org/Havot_Yair.85.1) · ״ממעות שהי' לה מיוחד חוץ מדמי כתובתה״ · Chavot Yair, Lemberg, 1896 · Public Domain
+- [Teshuvot HaRivash 169:2](https://www.sefaria.org/Teshuvot_HaRivash.169.2) · ״ודין אחד מן האחין הכל אחד״ · Rivash Responsa, Vilna, 1879 · Public Domain
 
 ## 62:1 · 4 ↔ 10 · תחולה
 
@@ -139,6 +160,13 @@
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 62:4:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.62.4.1) · ״ממון מיוחד. משמע אפי' אינו עולה כשיעור השטרות״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Urim VeTumim, Tumim 62:11](https://www.sefaria.org/Urim_VeTumim,_Tumim.62.11) · ״דבשלמא שטרות הראי' דכתוב על שם האח״ · Urim veTumim, Warsaw 1881, Vol 1 · Public Domain
 
+### ראיית הרישום בתשובת הריב״ש קסט · יישום מוצע
+
+הריב״ש תולה את הסיוע ליתומים בצירוף רישום השטר על שם אביהם לקושי באיתור ראיותיו. באשה הוא מבחין בין שטרות על שמה לנכסים שנותרו אצל בני הבית. אין מכאן סיוע ליתומים בכל מטלטלין.
+
+- [Teshuvot HaRivash 169:2](https://www.sefaria.org/Teshuvot_HaRivash.169.2) · ״וגם השטר יוצא בשמו״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 169:2](https://www.sefaria.org/Teshuvot_HaRivash.169.2) · ״אמנם זהו באונות ושטרות היוצאות על שמה״ · Rivash Responsa, Vilna, 1879 · Public Domain
+
 ## 62:1 · 4 ↔ 12 · תחולה
 
 `main / proof` · יישום מוצע
@@ -151,6 +179,13 @@
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 62:4:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.62.4.1) · ״כדאמרינן לקמן אימור מעיסתו קמץ״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 62:3](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.62.3) · ״בת' חו"י סימן נ"ז שפקפק על זה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### גבולות האפשרות לחסוך בחוות יאיר נז · יישום מוצע
+
+חוות יאיר מסתייג בזהירות מתליית הון גדול בסכום זעיר שהגיע לאח לאחרונה. מכאן סייג אפשרי להיקש מחלוקת העיסה לראיה כללית על ממון האשה. בתשובה אין שיעור כספי נדרש להוכחת שטריה.
+
+- [Havot Yair 57:2](https://www.sefaria.org/Havot_Yair.57.2) · ״וידוע שעיסת זה האח מעט הי' ומזמן קרוב״ · Chavot Yair, Lemberg, 1896 · Public Domain
+- [Havot Yair 57:2](https://www.sefaria.org/Havot_Yair.57.2) · ״כ"ש בזמן קצר חוץ למנהג עולם״ · Chavot Yair, Lemberg, 1896 · Public Domain
+
 ## 62:1 · 9 ↔ 10 · שלב
 
 `main / proof` · פירוש מפורש
@@ -161,6 +196,13 @@
 הסמ״ע מסביר שבחייו מצפים ממנו להוכיח את מקור הכסף. בנו אינו בקי בעסקיו והרישום מסייע ליתומים כנגד שאר האחים.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 62:8](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.62.8) · ״משא"כ לאחר מותו דבן לא ידע כולי האי במילי דאבוה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### קושיית הגמרא בנודע ביהודה תניינא יורה דעה קסג · פירוש מפורש
+
+הנודע ביהודה מסביר כיצד הרשב״ם יכול לראות בקושיה מדברי אמורא דחייה של היפוך הנטל לאחר המיתה. זהו בירור שיטת הרשב״ם לצד פסיקת הרמב״ם כשמואל, ואין לייחס למחבר את הדחייה.
+
+- [Noda BiYehudah II, Yoreh Deah 163:3](https://www.sefaria.org/Noda_BiYehudah_II,_Yoreh_Deah.163.3) · ״ומודה לי אבא שאם מת על האחין להביא ראיה״ · Noda Bi-Yehudah Part II; Warsaw, 1880 · Public Domain
+- [Noda BiYehudah II, Yoreh Deah 163:3](https://www.sefaria.org/Noda_BiYehudah_II,_Yoreh_Deah.163.3) · ״אף דמסיק קשיא ג"כ נדחה דברי מי שהקושיא עליו״ · Noda Bi-Yehudah Part II; Warsaw, 1880 · Public Domain
 
 ## 62:1 · 9 ↔ 12 · חריג
 
@@ -174,6 +216,13 @@
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 62:14:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.62.14.1) · ״כיון דאין חלוקים בשום דבר״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 62:19:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.62.19.1) · ״ודוקא שזמן השטרות אחר שנחלקו בעיסתן״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### מועד ההלוואה בחוות יאיר נז בשם הטור · מובא בשם מקור אחר
+
+חוות יאיר קורא בטור תנאי שההלוואה המתועדת מאוחרת לחלוקה. הוא מדגיש שאין בטור שיעור לזמן שחלף ומסתפק בהרחבת סברת החיסכון כשזה זמן קצר ביותר.
+
+- [Havot Yair 57:2](https://www.sefaria.org/Havot_Yair.57.2) · ״בזמן הלואת השטר אחר שנחלקו בעיסתן״ · Chavot Yair, Lemberg, 1896 · Public Domain
+- [Havot Yair 57:2](https://www.sefaria.org/Havot_Yair.57.2) · ״ולא חילק באחר גופי' בין רב למעט״ · Chavot Yair, Lemberg, 1896 · Public Domain
+
 ## 62:1 · 10 ↔ 12 · דינים משלימים
 
 `main / proof` · יישום מוצע
@@ -185,6 +234,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 62:8](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.62.8) · ״דבן לא ידע כולי האי במילי דאבוה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Urim VeTumim, Urim 62:20](https://www.sefaria.org/Urim_VeTumim,_Urim.62.20) · ״שאוכלים כל אחד לבדו על הוצאות שלו״ · Urim veTumim, Warsaw 1881 · Public Domain
+
+### שני יסודות לחזקה בחוות יאיר נז · פירוש מפורש
+
+חוות יאיר מדגיש כי גם בלי חלוקת העיסה ייתכן שלאח שמת היתה ראיה. בחייו כשנחלקו בעיסה ניתן לתלות את כספי השטר בחיסכון שלו. ההסבר הראשון אינו מותנה בקיום השני.
+
+- [Havot Yair 57:2](https://www.sefaria.org/Havot_Yair.57.2) · ״ואפילו אם אינם חלוקין בעיסתן כלל״ · Chavot Yair, Lemberg, 1896 · Public Domain
+- [Havot Yair 57:2](https://www.sefaria.org/Havot_Yair.57.2) · ״דאמרינן אולי הי' ראי' לאח שמת״ · Chavot Yair, Lemberg, 1896 · Public Domain
 
 ## 65:6 · 1 ↔ 3 · ניסוח
 
@@ -222,6 +278,13 @@
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 65:17](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.65.17) · ״שאם נמצא ביום שנכתב יחזיר״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Urim VeTumim, Tumim 65:10](https://www.sefaria.org/Urim_VeTumim,_Tumim.65.10) · ״ואינו צוח בב"ד כי פרוע הוא״ · Urim veTumim, Warsaw 1881, Vol 1 · Public Domain
 
+### ריעותת הנפילה בנודע ביהודה קמא אבן העזר פה · יישום מוצע
+
+הנודע ביהודה מסתמך על הדעה המחזירה שטר מקוים בן יומו אף כשהלוה נעדר ומסיק שהנפילה אינה יוצרת מעצמה חשש זיוף. היעדר הלוה בדוגמה זו אינו טענת פירעון מפורשת מפיו.
+
+- [Noda BiYehudah I, Even HaEzer 85:21](https://www.sefaria.org/Noda_BiYehudah_I,_Even_HaEzer.85.21) · ״שנמצא ביום שנכתב וכתוב בו הנפק וליתיה ללוה קמן״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Even HaEzer 85:21](https://www.sefaria.org/Noda_BiYehudah_I,_Even_HaEzer.85.21) · ״דאף דנפל מ"מ לא חיישינן לזיוף״ · Noda BeYehuda Warsaw 1880 · Public Domain
+
 ## 65:8 · 1 ↔ 2 · חריג
 
 `main / return` · פירוש מפורש
@@ -257,6 +320,13 @@
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 66:24](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.66.24) · ״דברישא כשמת הלוה והמוכר נקט שבועת הלוקח״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 66:52:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.66.52.1) · ״כשאינו רוצה לישבע אף שאינו אומר שפרוע״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שבועת הלוקח בשואל ומשיב מהדורה קמא א ריט · פירוש מפורש
+
+השואל ומשיב מסביר שכאשר מכירת השטר קדמה למות הלוה, חיוב השבועה כלפי בני הלוה אינו מוטל בעיקרו על המוכר. ההסבר אינו מקנה ללוקח דרך להתגבר על סירוב המוכר להישבע כנגד לוה חי הטוען לפירעון.
+
+- [Shoel uMeshiv Mahadura I 1:219:3](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.219.3) · ״אם אחר שלקחו מת נשבע הלוקח״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura I 1:219:3](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.219.3) · ״שכיון שמכרו אין עליו עיקר החיוב והלוקח הוא העיקר״ · Lemberg, 1865-1890 · Public Domain
+
 ## 66:15 · 2 ↔ 6 · שלב
 
 `main / oath` · יישום מוצע
@@ -269,6 +339,13 @@
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 66:43](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.66.43) · ״המוכר נשבע שלא נפרע הוא״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 66:24](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.66.24) · ״ובסיפא כשהלוה חי נקיט רק שבועת היורש״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 
+### קדימת המכר לחיוב השבועה בשואל ומשיב מהדורה קמא א ריט · יישום מוצע
+
+השואל ומשיב מבחין בין מכירה לפני מיתת הלוה למכירה אחרי שכבר נתחייב המלוה שבועה לבני הלוה. העברת עיקר החיוב ללוקח במקרה הראשון אינה פוטרת בהכרח את המוכר החי משבועה אישית על מה שקיבל.
+
+- [Shoel uMeshiv Mahadura I 1:219:3](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.219.3) · ״אם המוכר מת אין אומרים בזה כבר נתחייב המוכר שבועה״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura I 1:219:3](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.219.3) · ״שמת לוה בחיי מלוה ואח"כ מת מלוה או מכר חובו״ · Lemberg, 1865-1890 · Public Domain
+
 ## 66:15 · 3 ↔ 6 · נושא
 
 `main / oath` · פירוש מפורש
@@ -279,6 +356,13 @@
 הגר״א מעמיד את השבועה אצל המוכר או יורשיו. היורש נשבע על הידוע לו מאביו ואינו מעיד מידיעתו על כל פירעונות האב.
 
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 66:61](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.66.61) · ״דבלקוחות צריך המוכר או יורשיו לישבע״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### מות המלוה תחילה בשואל ומשיב מהדורה קמא א ריט · יישום מוצע
+
+השואל ומשיב דוחה את החלת הכלל שאין אדם מוריש שבועה כשמת המלוה בחיי הלוה. בכך מתבאר כיצד ייתכן מסלול שבועה ליורש המוכר. את תוכנה של שבועת שלא פקדני יש ללמוד מן הסעיף.
+
+- [Shoel uMeshiv Mahadura I 1:219:3](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.219.3) · ״כל שהלוה היה קיים כשמת המלוה״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura I 1:219:3](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.219.3) · ״ל"ש בזה אין אדם מוריש שבועה״ · Lemberg, 1865-1890 · Public Domain
 
 ## 66:20 · 1 ↔ 2 · דינים משלימים
 
@@ -363,6 +447,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 67:56](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.67.56) · ״דכיון דשתק בשעת פס"ד הרי הוא כמודה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שיטת ים של שלמה בתשובה מאהבה א עב · מובא בשם מקור אחר
+
+תשובה מאהבה מציב מול גבול פסק הדין שבהגהה את שיטת ים של שלמה. כשלא פתחו לו הדיינים וטענת הפרוזבול אינה סותרת את דבריו, אף כתיבת הפסק אינה חוסמת אותה לפי אותה שיטה.
+
+- [Teshuva MeAhava Part I 72:3](https://www.sefaria.org/Teshuva_MeAhava_Part_I.72.3) · ״אפילו אם הב"ד כתבו פס"ד יכול לחזור ולטעון״ · Teshuva Me-Ahava, Part I, Prague, 1809 · Public Domain
+- [Teshuva MeAhava Part I 72:3](https://www.sefaria.org/Teshuva_MeAhava_Part_I.72.3) · ״אחרי שאינו מכחיש טענתו הראשונה״ · Teshuva Me-Ahava, Part I, Prague, 1809 · Public Domain
+
 ## 68:1 · 13 ↔ 17 · ניסוח
 
 `main / gift` · יישום מוצע
@@ -412,6 +503,13 @@
 
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 69:17](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.69.17) · ״וה"ה במגו דפרעתי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 69:8](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.69.8) · ״דכיון דאינו מניח שטר בזה ביד המלוה״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
+
+### תפקיד הנאמנות בנודע ביהודה קמא חושן משפט ל · פירוש מפורש
+
+הנודע ביהודה מסביר שבשטר העסק הנדון היה אפשר לטעון אמנה מכוח האפשרות לטעון פירעון. לנאמנות תפקיד בסילוק טענות אלה ואין להסיק מעצם כתיבתה התחייבות נוספת לגבי אופן תשלום הרווחים.
+
+- [Noda BiYehudah I, Choshen Mishpat 30:62](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.30.62) · ״או אמנה הכל במיגו דפרעתי״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Choshen Mishpat 30:62](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.30.62) · ״ולזה מהני הנאמנות״ · Noda BeYehuda Warsaw 1880 · Public Domain
 
 ## 70:4 · 3 ↔ 6 · שלב
 
@@ -497,6 +595,13 @@
 
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 72:71:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.72.71.1) · ״דדוקא חפץ שעומד להחזיר בעינו לבעליו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 72:46](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Choshen_Mishpat.72.46) · ״דוקא בהלוא' יכול לטעון על המעות״ · Torat Emet 357 · CC-BY-NC
+
+### בירור קיזוז בתשובת הריב״ש שצו בשם רבנו חננאל · מובא בשם מקור אחר
+
+הריב״ש מדגיש בדברי רבנו חננאל שעל המעכב נכס לפרט בבית דין כמה יש בידו וכמה חייב לו האחר. זכות העיכוב אינה פוטרת מבירור זה. הדברים אינם קובעים איזו שבועה נדרשת בתפיסת מעות.
+
+- [Teshuvot HaRivash 396:1](https://www.sefaria.org/Teshuvot_HaRivash.396.1) · ״מיבעי ליה למיזל לבי דינא ולמימר קמייהו מלתא כצורתה״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 396:1](https://www.sefaria.org/Teshuvot_HaRivash.396.1) · ״ונאמן לטעון עד כדי דמיו״ · Rivash Responsa, Vilna, 1879 · Public Domain
 
 ## 72:23 · 2 ↔ 3 · שלב
 
@@ -705,6 +810,13 @@
 - [Urim VeTumim, Urim 82:10](https://www.sefaria.org/Urim_VeTumim,_Urim.82.10) · ״אפילו נאמנות סתם ולא כתב ביה בלי שבועה״ · Urim veTumim, Warsaw 1881 · Public Domain
 - [Urim VeTumim, Urim 82:14](https://www.sefaria.org/Urim_VeTumim,_Urim.82.14) · ״היינו בטוען השבע לי דוקא״ · Urim veTumim, Warsaw 1881 · Public Domain
 
+### טענת שמא בנודע ביהודה קמא חושן משפט ה · פירוש מפורש
+
+הנודע ביהודה מסביר במפורש שבסעיף זה ספק פירעון של הלוה אינו מחייב שבועה אף אם גם המלוה מסופק. במקרה הכלה הוא רואה מקום להבחין בטענת ברי של אבי החתן ומשאיר בצריך עיון את הוצאת המסמך מידה. זהו סייג נפרד מנאמנות בשטר.
+
+- [Noda BiYehudah I, Choshen Mishpat 5:7](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.5.7) · ״שאם הלוה טוען טענת שמא פרעתיך״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Choshen Mishpat 5:7](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.5.7) · ״אף שגם המלוה טוען שמא וא"י גובה בשטרו בלי שבועה״ · Noda BeYehuda Warsaw 1880 · Public Domain
+
 ## 82:9 · 2 ↔ 5 · דינים משלימים
 
 `main / ban` · פירוש מפורש
@@ -808,6 +920,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 85:8](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.85.8) · ״ול"ש באתרא דכתבי שטרא והדר יהבי זוזי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 85:11:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.85.11.1) · ״אמת שכן הוא דעת הרמב"ן״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### אפשרות גבייה ממשית בתשובת הרא״ש עב ב · יישום מוצע
+
+הרא״ש מסביר כיצד בעל שטר שנזקק למעות עשוי ללוות מהחייב כשגביית השטר אינה ברורה או מיידית. זהו טעם נוסף להחלשת הטענה שהיה עליו לגבות תחילה, בלי הכרעה בין מנהגי מסירת הכסף וכתיבת השטר.
+
+- [Teshuvot HaRosh 72:2:2](https://www.sefaria.org/Teshuvot_HaRosh.72.2.2) · ״דשטר זה אין עיקרו ממון ואינו כל כך ברור לגבות״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+- [Teshuvot HaRosh 72:2:2](https://www.sefaria.org/Teshuvot_HaRosh.72.2.2) · ״כי לא היה לו שהות לנגוש שטר זה״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+
 ## 85:3 · 12 ↔ 13 · תחולה
 
 `gloss / priority` · יישום מוצע
@@ -849,6 +968,13 @@
 - [Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 87:2](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Choshen_Mishpat.87.2) · ״דמשתמיט ודעתו לפרוע לאח"ז״ · Torat Emet 357 · CC-BY-NC
 - [Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 87:2](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Choshen_Mishpat.87.2) · ״ובכופר הכל אינו חייב ש"ד״ · Torat Emet 357 · CC-BY-NC
 
+### הודאה בערך הנייר בשואל ומשיב מהדורה תניינא ד קעז · יישום מוצע
+
+השואל ומשיב דוחה ניסיון לראות בהחזקת נייר השטר בידי המלוה הודאה במקצת מצד הלוה הטוען שפרע. כאשר אין קיום לשטר אין להסיק מן הנייר לבדו הודאה כספית המוציאה מכלל כפירה מלאה.
+
+- [Shoel uMeshiv Mahadura II 4:177:1](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.177.1) · ״וא"כ לא הודה לו במידי״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura II 4:177:1](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.177.1) · ״כל שלא יוכל לקיימו שוב אין עליו תורת שטר״ · Lemberg, 1865-1890 · Public Domain
+
 ## 87:1 · 1 ↔ 6 · תחולה
 
 `main / oath` · יישום מוצע
@@ -861,6 +987,13 @@
 - [Tur, Choshen Mishpat 87:1-47](https://www.sefaria.org/Tur,_Choshen_Mishpat.87.1-47) · ״אם הוא מודה במקצת״ · Choshen Mishpat, Vilna, 1923 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 87:6](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.87.6) · ״אלא אפי' טען להד"ם נמי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שיעור ההודאה בשואל ומשיב מהדורה תניינא ד קעז · מובא בשם מקור אחר
+
+השואל ומשיב מביא מכתבי זקנו רבי דוב בעריש את הספק למי צריכה ההודאה להיות שווה פרוטה. המחבר דוחה את הראיה מנייר השטר. דיונו מחדד את סף ההודאה במקצת ואינו קובע שכל הודאה חסרת ערך היא כפירת לא היו דברים מעולם.
+
+- [Shoel uMeshiv Mahadura II 4:177:1](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.177.1) · ״דבעי במודה במקצת שיודה בפרוטה עכ"פ״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura II 4:177:1](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.177.1) · ״אם בעי שיהיה שוה פרוטה ללוה״ · Lemberg, 1865-1890 · Public Domain
+
 ## 87:1 · 2 ↔ 3 · תחולה
 
 `main / oath` · פירוש מפורש
@@ -872,6 +1005,12 @@
 
 - [Tur, Choshen Mishpat 87:1-47](https://www.sefaria.org/Tur,_Choshen_Mishpat.87.1-47) · ״כופר בכל וע"א מכחישו חייב לישבע מן התורה״ · Choshen Mishpat, Vilna, 1923 · Public Domain
 - [Tur, Choshen Mishpat 87:1-47](https://www.sefaria.org/Tur,_Choshen_Mishpat.87.1-47) · ״הכופר בכל ואין עד מכחישו״ · Choshen Mishpat, Vilna, 1923 · Public Domain
+
+### ידיעת התובע במשפטי עוזיאל ד חושן משפט כב · פירוש מפורש
+
+משפטי עוזיאל מעמיד את שבועת הנתבע כנגד עדות היחיד גם כשהתובע נזהר מלטעון ידיעה אישית. העדר ידיעה זו אינו דומה להעדר עד המכחיש את הכפירה.
+
+- [Mishpetei Uziel, Volume IV, Choshen Mishpat 22:47](https://www.sefaria.org/Mishpetei_Uziel,_Volume_IV,_Choshen_Mishpat.22.47) · ״שנשבעים להכחיש את העד גם בטענות שמא״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
 
 ### הסמ״ע על דרגת השבועה · יישום מוצע
 
@@ -891,6 +1030,12 @@
 
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 87:4](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.87.4) · ״לא יקום עד א' באיש״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 87:6](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.87.6) · ״דצריך לישבע היסת אכפירתו בכולו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שבועת עד יחיד במשפטי עוזיאל ד חושן משפט כו · פירוש מפורש
+
+משפטי עוזיאל דוחה את ההצעה לפטור משבועת עד אחד משום שהתביעה מסופקת. לענייננו אין להוריד את השבועה להיסת על סמך לשון הכפירה כאשר העד מעיד על החוב.
+
+- [Mishpetei Uziel, Volume IV, Choshen Mishpat 26:8](https://www.sefaria.org/Mishpetei_Uziel,_Volume_IV,_Choshen_Mishpat.26.8) · ״לפטור משבועת עד אחד בטענת שמא אין לה שום סמך״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
 
 ## 87:1 · 3 ↔ 6 · דינים משלימים
 
@@ -916,6 +1061,13 @@
 - [Urim VeTumim, Urim 87:6](https://www.sefaria.org/Urim_VeTumim,_Urim.87.6) · ״הואיל ומוכן בידו בב"ד״ · Urim veTumim, Warsaw 1881 · Public Domain
 - [Urim VeTumim, Urim 87:7](https://www.sefaria.org/Urim_VeTumim,_Urim.87.7) · ״אבל בפקדון קיי"ל כמחברים״ · Urim veTumim, Warsaw 1881 · Public Domain
 - [Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 87:3:1](https://www.sefaria.org/Ketzot_HaChoshen_on_Shulchan_Arukh,_Choshen_Mishpat.87.3.1) · ״אי יהיב ליה משכון על מקצת לאו הילך הוא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### זמן מסירת המשכון בשואל ומשיב מהדורה תניינא א עז · פירוש מפורש
+
+השואל ומשיב מציע לבאר את הסמ״ע לפי מידת הסתמכות המלוה מתחילה. בטוחה הניתנת עכשיו אינה כגבייה בעיניו. יש להבחין בינה לבין משכון שכבר נמסר בתחילה ובין שניהם לתשלום מזומן בבית דין.
+
+- [Shoel uMeshiv Mahadura II 1:77:10](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.1.77.10) · ״בין נתן לו השתא משכון לבין נתן לו מעיקרא״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura II 1:77:10](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.1.77.10) · ״עתה כיון דלא סמך עלי' מעיקרא ל"ח הילך״ · Lemberg, 1865-1890 · Public Domain
 
 ## 87:21 · 1 ↔ 2 · תחולה
 
@@ -989,6 +1141,12 @@
 - [Urim VeTumim, Urim 90:24](https://www.sefaria.org/Urim_VeTumim,_Urim.90.24) · ״שמא סיגים או חול״ · Urim veTumim, Warsaw 1881 · Public Domain
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 90:29](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.90.29) · ״שהשומר אומר אינו יודע״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### ידיעת תוכן השק בתשובת הב״ח הישנות סד בשם הרא״ש · מובא בשם מקור אחר
+
+הב״ח מביא בשם הרא״ש את השיקול שהשומר לא היה אמור לדעת את תכולת השק, בדיון אם אי יכולת להישבע מחייבת תשלום. שיקול זה נוגע למסלול הספק ואינו מתאר שומר הטוען בוודאות שהשק הכיל חול.
+
+- [Teshuvot Bayit Chadash, HaYeshanot 64:3](https://www.sefaria.org/Teshuvot_Bayit_Chadash,_HaYeshanot.64.3) · ״שלא היה לו לידע מה היה בתוכו״ · Ostroh, 1843 · Public Domain
+
 ## 90:11 · 1 ↔ 6 · תחולה
 
 `main / credibility` · פירוש מפורש
@@ -1023,6 +1181,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 90:47](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.90.47) · ״דכשהי' בין כתפיו ודאי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 90:2](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.90.2) · ״שזה האחר תש כחו שאין לו כח לחבול כל כך״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### ידיעה בלי ראיית המעשה בתשובה מאהבה א קעא · פירוש מפורש
+
+תשובה מאהבה מביא את הנחבל במקום המיוחד כשאין אחר עמו כדוגמה לבירור ממוני בלי ראיית המעשה עצמו. הדוגמה דורשת ודאות נסיבתית ואינה כוללת כל מקרה שבו ראו אדם שלם בכניסתו וחבול בצאתו.
+
+- [Teshuva MeAhava Part I 171:8](https://www.sefaria.org/Teshuva_MeAhava_Part_I.171.8) · ״אם ברור הדבר כמו נחבל בין אצילי ידיו״ · Teshuva Me-Ahava, Part I, Prague, 1809 · Public Domain
+- [Teshuva MeAhava Part I 171:8](https://www.sefaria.org/Teshuva_MeAhava_Part_I.171.8) · ״ולא הי' אחר עמו״ · Teshuva Me-Ahava, Part I, Prague, 1809 · Public Domain
 
 ## 91:6 · 1 ↔ 2 · תחולה
 
@@ -1165,6 +1330,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 104:4](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.104.4) · ״דתלה במנהגא ובדין דמלכותא דינא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 104:6](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.104.6) · ״שלא היה לו שעת הכושר לבא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### מועד למימוש זכות בשו״ת במראה הבזק י צז · יישום מוצע
+
+במראה הבזק מסתמכים על ההכרזה המפורשת בסעיף כדי לדון בהגבלת תביעות במסגרת הליך ייצוגי. ההשוואה מניחה פרסום הזדמנות לפעול ומקור לתוקף ההפקעה. אין בה ראיה שהזמנה סתמית לבוא תפקיע את הזכות.
+
+- [B'Mareh HaBazak Volume X 97:10](https://www.sefaria.org/B'Mareh_HaBazak_Volume_X.97.10) · ״וכל מי שלא יערער יבטלו זכיותיו'״ · Machon Eretz Hemdah -- Vol. 10 · unknown
+- [B'Mareh HaBazak Volume X 97:10](https://www.sefaria.org/B'Mareh_HaBazak_Volume_X.97.10) · ״בתנאי שלא באו לתבוע את שלהם בתוך הזמן שנקצב להם״ · Machon Eretz Hemdah -- Vol. 10 · unknown
+
 ## 104:6 · 1 ↔ 2 · שלב
 
 `main / priority` · פירוש מפורש
@@ -1207,6 +1379,12 @@
 
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 105:2](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.105.2) · ״דרשאי לדון לזכות״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 105:2](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Choshen_Mishpat.105.2) · ״דמי ששכר לאחד שיתפוס בעדו״ · Torat Emet 357 · CC-BY-NC
+
+### מעמד האפוטרופוס בתשובת באר יצחק יורה דעה כח · פירוש מפורש
+
+באר יצחק מציין במפורש את התפיסה לבעל חוב במקום שחב לאחרים כמקור להבדל בין אפוטרופוס לשליח. ההצעה ללמוד מכאן על כוח האפוטרופוס גם בשאלת נדר של יתומים נותרת בגדר אפשרות בתשובה.
+
+- [Be'er Yitzchak, Yoreh De'ah 28:26](https://www.sefaria.org/Be'er_Yitzchak,_Yoreh_De'ah.28.26) · ״דאפטרופוס עדיף משליח דידו כיד היתומים״ · Königsberg, 1858 · Public Domain
 
 ## 107:2 · 3 ↔ 4 · חריג
 
@@ -1285,6 +1463,13 @@
 
 - [Urim VeTumim, Urim 108:49](https://www.sefaria.org/Urim_VeTumim,_Urim.108.49) · ״בגדר אין אדם מוריש שבועה לבניו לא הוי״ · Urim veTumim, Warsaw 1881 · Public Domain
 
+### נודע ביהודה מהדורא קמא חו״מ יח על נאמנות בנוסח מקובל · יישום מוצע
+
+הנודע ביהודה מסתמך על חתימת הבעל על התוספת כדי לדחות חשש שנאמנות נכתבה בנוסח קבוע בלי הסכמתו. לפני שמסווגים שטר כחסר נאמנות יש לבדוק מי חתם ומה נכתב. החתימה כשלעצמה אינה מוסיפה את בני המלווה לרשימת הנאמנים.
+
+- [Noda BiYehudah I, Choshen Mishpat 18:5](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.18.5) · ״שהבעל בעצמו חותם בח"י ג"כ״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Choshen Mishpat 18:5](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.18.5) · ״הרי נשתעבד בכל מה שכתוב בשטר״ · Noda BeYehuda Warsaw 1880 · Public Domain
+
 ## 108:13 · 2 ↔ 4 · תחולה
 
 `main / oath` · יישום מוצע
@@ -1295,6 +1480,13 @@
 הסמ״ע מסביר מדוע הנאמנות הראשונה מאפשרת הורשה. כדי לפטור גם משבועת היורשים הסעיף מרחיב את זהות הנאמנים עצמם.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 108:42](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.108.42) · ״ועל באי כחו נשבעים יורשים״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### נודע ביהודה מהדורא קמא חו״מ יח על גביית היורשים בשבועה · מובא בשם מקור אחר
+
+הנודע ביהודה מביא מהרשב״א שנאמנות עשויה למנוע את הפסד החוב במות הזוכה גם כשאינה פוטרת משבועה. לכן עצם האפשרות להוריש את התביעה אינה ראיה לפטור בני המלווה משבועתם.
+
+- [Noda BiYehudah I, Choshen Mishpat 18:5](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.18.5) · ״שאפי' במקום דלא מהני הנאמנות עפ"י דין לפטור משבועה״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Choshen Mishpat 18:5](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.18.5) · ״מועיל דלא יפסידו היורשים״ · Noda BeYehuda Warsaw 1880 · Public Domain
 
 ## 109:3 · 1 ↔ 7 · חריג
 
@@ -1375,6 +1567,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 117:11](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.117.11) · ״ולדין אפותיקי מפורש נתכוון״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 117:1](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.117.1) · ״לא קאי רק לענין סליקי בזוזי״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 
+### שואל ומשיב מהדורא רביעאה חלק ג קיט על משכון בית להשכרה · פירוש מפורש
+
+השואל ומשיב מסביר מדוע קלקול הבית בידי שוכרים מאיים על עצם הפירעון כשהבית לבדו יוחד לו. אין להניח בלעדיות כזו רק מפני שהבית ניתן במשכונה.
+
+- [Shoel uMeshiv Mahadura IV 3:119:4](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.3.119.4) · ״ואם פירש הוה כאפותקי מפורש״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura IV 3:119:4](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.3.119.4) · ״שלא יהא פרעונו אלא מזה״ · Lemberg, 1865-1890 · Public Domain
+
 ## 120:2 · 2 ↔ 3 · שלב
 
 `main / liability` · יישום מוצע
@@ -1385,6 +1584,13 @@
 הסמ״ע מתאר סירוב קודם להשלכה. רק לאחר הזדמנות לקבל את הכסף לשמירה יש כאן פירעון בעל כורחו.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 120:10](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.120.10) · ״ולא רצה לקבלם והשליכם לפניו דפטור״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### אדמת קודש חו״מ סא על זריקה בהוראת המלווה · מובא בשם מקור אחר
+
+אדמת קודש מביא מנימוקי יוסף את ההבדל בין הוראה מפורשת לזרוק ולהיפטר ובין זריקה עצמאית. הוראת המלווה היא דרך נפרדת להיפטר ואין לזהותה עם סירוב לקבל אחרי הצעה במקום הפירעון.
+
+- [Admat Kodesh, Choshen Mishpat 61:6](https://www.sefaria.org/Admat_Kodesh,_Choshen_Mishpat.61.6) · ״טעמא דא"ל זרוק הא לאו הכי אינו נפטר״ · Saloniki, 1756 · Public Domain
+- [Admat Kodesh, Choshen Mishpat 61:6](https://www.sefaria.org/Admat_Kodesh,_Choshen_Mishpat.61.6) · ״עד שיגיע לרשותו ולידו״ · Saloniki, 1756 · Public Domain
 
 ## 120:2 · 2 ↔ 6 · תחולה
 
@@ -1397,6 +1603,12 @@
 
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 120:6](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.120.6) · ״דמ"מ ש"ח היה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 120:6](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.120.6) · ״ר"ל אפי' פשע״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### אדמת קודש חו״מ סא על כסף צרור בבית הלווה · פירוש מפורש
+
+אדמת קודש חולק על זיהוי פסק המחבר עם שיטת הראבי״ה. כשכסף שהוצע נשאר בבית הלווה לאחר סירוב המלווה הפטור מגניבה ואבדה עדיין משאיר אחריות לפשיעה לפי המחבר.
+
+- [Admat Kodesh, Choshen Mishpat 61:6](https://www.sefaria.org/Admat_Kodesh,_Choshen_Mishpat.61.6) · ״לס' ראבי"ה פטור אפילו מפשיעה ואילו מרן חייבו בפשיע'״ · Saloniki, 1756 · Public Domain
 
 ## 121:11 · 3 ↔ 5 · נושא
 
@@ -1431,6 +1643,13 @@
 הש״ך מסביר שהצירוף של הלוואה בעל פה וכפירה לא נכלל בתקנה. הסייג מתאר מה נשאר מהאיסור המקורי.
 
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 123:9:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.123.9.1) · ״דמצי למטען פרעתי וגם כפריה לא תקנו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שואל ומשיב מהדורא קמא חלק ב קמד על הכחשת שטר קיים · יישום מוצע
+
+השואל ומשיב מבדיל בין חייב הכופר בשטר שהתובע עומד על תוקפו לבין ספק של התובע בעצם החיוב. מכאן שאין להרחיב את סייג הכפירה במלווה על פה לכל תביעה מוכחשת שיש עליה שטר.
+
+- [Shoel uMeshiv Mahadura I 2:144:7](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.2.144.7) · ״דזה דוקא כשכבר יש לו שטר״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura I 2:144:7](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.2.144.7) · ״וכשם שיוכל למכרו כמו כן יוכל להרשות עליו״ · Lemberg, 1865-1890 · Public Domain
 
 ## 125:2 · 1 ↔ 3 · תחולה
 
@@ -1495,6 +1714,13 @@
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 126:99:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.126.99.1) · ״שהרי כבר נתחייב לו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 126:100:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.126.100.1) · ״עד שהביא הפקדון לביתו פטור״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### נודע ביהודה מהדורא קמא חו״מ ל על זהות הזוכה במעמד שלשתן · פירוש מפורש
+
+הנודע ביהודה מבחין בין נכרי הנותן לבין נכרי שאמור לזכות בעבור ישראל. כשהנותן נכרי והנפקד והמקבל ישראלים הקניין חל. הפטור באונס הפיקדון אינו מעיד שההמחאה נכשלה.
+
+- [Noda BiYehudah I, Choshen Mishpat 30:24](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.30.24) · ״אם הנותן א"י והמקבל והנפקד ישראלים״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Choshen Mishpat 30:24](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.30.24) · ״כ"ע מודו דקנה הישראל״ · Noda BeYehuda Warsaw 1880 · Public Domain
+
 ## 127:2 · 2 ↔ 4 · תחולה
 
 `main / approval` · פירוש מפורש
@@ -1536,6 +1762,12 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 128:8](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.128.8) · ״אבל משנה שעבר מאחר שכבר נתפייס המלך״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שו״ת דברי ריבות שכד על כפיית תשלום מס של אחר · פירוש מפורש
+
+דברי ריבות מוציא חוב מס מכלל הפטור של מי שחברו נאנס לשלם בעדו. ההבחנה מניחה חוב מס שהכפייה פרעה ואינה מוכיחה שהערבות נמשכת לאחר שהמלך כבר התפייס.
+
+- [Divrei Rivot 324:3](https://www.sefaria.org/Divrei_Rivot.324.3) · ״היה החוב שהיה לאנס על ראובן מן המס״ · Sudilkov, 1833 · Public Domain
+
 ## 129:7 · 2 ↔ 4 · ניסוח
 
 `main / lien` · פירוש מפורש
@@ -1546,6 +1778,12 @@
 הסמ״ע מסביר שווי״ו החיבור כוללת את הערב בשעבוד המתועד של הלווה. מיקום המילים לבדו אינו מקנה טריפה.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 129:21](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.129.21) · ״דהוי"ו מוסיפו לערבו ולחברו עם שיעבוד הלוה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שו״ת מהרש״ם חלק ג קיג על וי״ו המחברת התחייבויות · מובא בשם מקור אחר
+
+המהרש״ם מביא מנימוקי יוסף בדין ערב שווי״ו מחברת את התוספת לאמור לפניה גם בלשון בני אדם. הוא מיישם זאת בלשון התחייבות אחרת ואין מכאן שעצם סמיכות החתימה מחליפה את החיבור.
+
+- [Teshuvot Maharsham Volume III 113:5](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.113.5) · ״גבי ערב דוא"ו מוסיף על ענין ראשון גם בלשון ב"א״ · Satmar, 1910 · unknown
 
 ## 130:7 · 3 ↔ 4 · שלב
 
@@ -1577,6 +1815,13 @@
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 140:20](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.140.20) · ״דוקא בטוען בריא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 140:22](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.140.22) · ״ואף שכאן דהיא ברשותו מ"מ ידו על התחתונה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### משפטי עוזיאל כרך ד עניינים כלליים יח על ראיה במקום שטר · יישום מוצע
+
+הרב עוזיאל מסביר לפי הרא״ש מדוע עדי שימוש של שלוש שנים בלא ערעור מייתרים את שמירת השטר. בהשוואה כאן הראיה צריכה להתייחס לבית הנדון גם אם אין צורך בעדות על כל חדר. ידיעה שנמכר נכס כלשהו אינה ממלאת תנאי זה.
+
+- [Mishpetei Uziel, Volume IV, General Topics 18:38](https://www.sefaria.org/Mishpetei_Uziel,_Volume_IV,_General_Topics.18.38) · ״שאם יביא עדים שאכלה שלש שנים בשופי״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+- [Mishpetei Uziel, Volume IV, General Topics 18:38](https://www.sefaria.org/Mishpetei_Uziel,_Volume_IV,_General_Topics.18.38) · ״שאין צריך להראות שטרו יותר״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+
 ## 140:9 · 1 ↔ 3 · תחולה
 
 `main / testimony` · מובא בשם מקור אחר
@@ -1588,6 +1833,13 @@
 
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 140:10](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.140.10) · ״דוקא ששכירות הבית עדיין בידם״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 140:26](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.140.26) · ״מ"מ פעמי' שאין לו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### משפטי עוזיאל כרך ד חו״מ טו על החזרת דמי השכירות לעדים · מובא בשם מקור אחר
+
+הרב עוזיאל מביא מגט פשוט את החשש שגם השבת השכר לשוכרים מטה אותם לטובת המשכיר. זו דעת החולק במקרה הביניים של כסף ששולם והוחזר ואינה פוסלת שוכרים שמעולם לא הוציאוהו מידם.
+
+- [Mishpetei Uziel, Volume IV, Choshen Mishpat 15:37](https://www.sefaria.org/Mishpetei_Uziel,_Volume_IV,_Choshen_Mishpat.15.37) · ״שלדעה בתריתא, נקרא העד נוגע בדבר״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+- [Mishpetei Uziel, Volume IV, Choshen Mishpat 15:37](https://www.sefaria.org/Mishpetei_Uziel,_Volume_IV,_Choshen_Mishpat.15.37) · ״משום שהחזיר לו המשכיר שכירותו״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
 
 ## 144:1 · 1 ↔ 2 · תחולה
 
@@ -1680,6 +1932,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 146:62](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.146.62) · ״דזה סותר דבריו הראשונים דאמר שהיה של אבותיו מעולם״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שואל ומשיב מהדורא רביעאה חלק ב רט על שלילת זכות אבות המערער · יישום מוצע
+
+השואל ומשיב מביא מקרה שבו הטוען שלל בפירוש את בעלות אבות חברו. זו תוספת דומה למילה מעולם בהיקף הסתירה לטענת קנייה. המחלוקת שהוא מביא נוגעת לאמירה מחוץ לבית דין.
+
+- [Shoel uMeshiv Mahadura IV 2:209:8](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.2.209.8) · ״של אבותי ולא של אבותיך״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura IV 2:209:8](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.2.209.8) · ״של אבותי שקנו מאבותיך״ · Lemberg, 1865-1890 · Public Domain
+
 ## 146:24 · 3 ↔ 8 · שלב
 
 `gloss / amendment` · פירוש מפורש
@@ -1690,6 +1949,13 @@
 הסמ״ע מסביר שהיציאה מעוררת חשש שקיבל הדרכה לטענה כוזבת גם אם מבחינת הלשון ייתכן הפירוש שהציע.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 146:64](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.146.64) · ״אמרי' שלמדוהו לטעון שקר״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שואל ומשיב מהדורא רביעאה חלק ב רט על מקום האמירה הראשונה · יישום מוצע
+
+השואל ומשיב מעמיד את אפשרות הפירוש המיוחסת לרמב״ם בטענה שנאמרה תחילה מחוץ לדין. אין להסיק ממנה על בעל דין שיצא לאחר טענתו הראשונה בבית הדין וחזר עם פירוש חדש.
+
+- [Shoel uMeshiv Mahadura IV 2:209:8](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.2.209.8) · ״דאם אמר חוץ לב"ד של אבותי ולא של אבותיך״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura IV 2:209:8](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.2.209.8) · ״דיכול לומר בפני ב"ד של אבותי שקנו מאבותיך״ · Lemberg, 1865-1890 · Public Domain
 
 ## 146:24 · 4 ↔ 12 · תחולה
 
@@ -1703,6 +1969,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 146:62](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.146.62) · ״דזה סותר דבריו הראשונים״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 146:64](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.146.64) · ״י"ל דחוזר וטוען בכה"ג אפי' לסתור דבריו הראשונים״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שואל ומשיב מהדורא רביעאה חלק א כה על סתירת דברים מחוץ לדין · פירוש מפורש
+
+השואל ומשיב מציע ראיה לשיטת הרמב״ם נגד ראיית כל חיוב המשתמע מטענת זכות חיצונית כהודאת בעל דין. גם לפי הצעה זו אין היתר לסתור טענת מעולם שכבר נטענה בבית הדין.
+
+- [Shoel uMeshiv Mahadura IV 1:25:7](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.1.25.7) · ״ראיה ברור' לשיטת הרמב"ם״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura IV 1:25:7](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.1.25.7) · ״דלא כרבינו יונ' שכתב דאף שהוד' חוץ לב"ד״ · Lemberg, 1865-1890 · Public Domain
+
 ## 146:24 · 8 ↔ 12 · שלב
 
 `gloss / amendment` · פירוש מפורש
@@ -1713,6 +1986,12 @@
 הסמ״ע מבחין בין חשש הדרכה אחרי טיעון משפטי לבין הימנעות רגילה מגילוי מלוא הטענה לפני הדיון.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 146:64](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.146.64) · ״אין אדם מגלה טענותיו חוץ לב"ד״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שואל ומשיב מהדורא רביעאה חלק ב רט על הודאה הנלמדת מטענה · מובא בשם מקור אחר
+
+השואל ומשיב מביא מרבינו יונה שגם מחוץ לבית דין תיתכן הודאה מחייבת כשהטוען התכוון לזכות ומתוך טענתו נתחייב. לפיכך ההקלה בדברים מוקדמים שמחוץ לדין אינה מוסכמת בכל נוסח.
+
+- [Shoel uMeshiv Mahadura IV 2:209:8](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.2.209.8) · ״והרר"י חולק מטעם דזה נתכוין לזכות א"ע ונתחייב מתוך טענתו״ · Lemberg, 1865-1890 · Public Domain
 
 ## 148:2 · 1 ↔ 3 · תחולה
 
@@ -1851,6 +2130,13 @@
 - [Urim VeTumim, Tumim 150:5](https://www.sefaria.org/Urim_VeTumim,_Tumim.150.5) · ״דאף דנאמן לומר לקוח נגד הקול״ · Urim veTumim, Warsaw 1881, Vol 2 · Public Domain
 - [Urim VeTumim, Tumim 150:5](https://www.sefaria.org/Urim_VeTumim,_Tumim.150.5) · ״דה"ל מגו להכחיש קול״ · Urim veTumim, Warsaw 1881, Vol 2 · Public Domain
 
+### שואל ומשיב מהדורא רביעאה חלק ג קמה על כוח הקול כנגד מיגו · פירוש מפורש
+
+השואל ומשיב מביא תחילה את ראיית המשכונה נגד מיגו וממשיך לבחון אם קול שמקורו האפשרי באויבים שונה מפרסום המתבקש מטבע המעשה. אין להפוך את הקושי בטענה החלופית לפסילה גורפת של כל טענת קנייה.
+
+- [Shoel uMeshiv Mahadura IV 3:145:5](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.3.145.5) · ״מיגו נגד הקול ודאי לא אמרינן״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura IV 3:145:5](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.3.145.5) · ״אבל כאן קול דמצד הדין מהראוי שיהי' קול״ · Lemberg, 1865-1890 · Public Domain
+
 ## 151:1 · 1 ↔ 2 · חריג
 
 `main / proof` · יישום מוצע
@@ -1965,6 +2251,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 155:45](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.155.45) · ״אבל בשאר באר ובור א"צ להרחיק כולי האי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 155:45](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.155.45) · ״לרווחא דמילתא חמשים אמה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שו״ת מהר״ח אור זרוע רמג על מי באר שנפגעו מבית הכיסא · מובא בשם מקור אחר
+
+מהר״ח מביא מרבי אביגדור מקרה שבו הוטלה ההרחקה על הניזק ומבחין בין זרימה שנפסקה והתחדשה לבין פגיעה ישירה. זו שאלה קודמת לשיעור ההרחקה ואין בדבריו שיעור חלופי לחמישים אמה.
+
+- [Maharach Or Zarua Responsa 243:1](https://www.sefaria.org/Maharach_Or_Zarua_Responsa.243.1) · ״על הבאר שסמוך לבית הכסא״ · Maharach Or Zarua Responsa, Leipzig, 1860 · Public Domain
+- [Maharach Or Zarua Responsa 243:1](https://www.sefaria.org/Maharach_Or_Zarua_Responsa.243.1) · ״אבל אי לא פסקי הוו גירי דידיה ועל המזיק להרחיק״ · Maharach Or Zarua Responsa, Leipzig, 1860 · Public Domain
+
 ## 155:37 · 1 ↔ 9 · דינים משלימים
 
 `main / scope` · יישום מוצע
@@ -2051,6 +2344,13 @@
 הגר״א מדגיש את הפרדת הקהילות בידי המלך. הסעיף מזהה הפרדה לעניין המס לפי מי שגובה בפועל גם אחרי מתן חלק מהמדינה לבן.
 
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 163:99](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.163.99) · ״ומכ"ש שהמלך הפרידן״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שו״ת הריב״ש קלב על זיכוי הקהל במס שגבה המלך · יישום מוצע
+
+הריב״ש בוחן אם גבייה פרטית נזקפת לזכות הקהל בחשבון המס הכללי. כך מתברר מדוע חשוב לברר למי משולם המס לאחר שינוי שלטוני. שאלתו עוסקת ביחיד בתוך קהל ולא בהפרדת שתי קהילות.
+
+- [Teshuvot HaRivash 132:2](https://www.sefaria.org/Teshuvot_HaRivash.132.2) · ״מסלק המלך חלק זה ממה שהטיל על הקהל״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 132:2](https://www.sefaria.org/Teshuvot_HaRivash.132.2) · ״ומקבלו להם בחשבון״ · Rivash Responsa, Vilna, 1879 · Public Domain
 
 ## 168:1 · 4 ↔ 7 · תחולה
 
@@ -2159,6 +2459,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 173:2](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.173.2) · ״כיון דאין הא' צריך להשני״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 173:1](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.173.1) · ״לשני דברים שאין תשמישן שוה״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
+
+### שאילת יעב״ץ חלק א קמ על יציאת שותף בספר תורה · יישום מוצע
+
+היעב״ץ מבחין בין עצם האפשרות של גוד או אגוד בספר תורה לבין חלקו של שותף בשבח כשנקבע תנאי הסתלקות. גם כשמתייחסים לכריכות כיחידה אחת אין מכאן תשובה לשאלת המחיר בתנאי מיוחד.
+
+- [Sheilat Yaavetz, Volume I 140:3](https://www.sefaria.org/Sheilat_Yaavetz,_Volume_I.140.3) · ״דהא בס"ת נמי שייך דינא דגוד או אגוד״ · Sheilat Yaavetz, Altona, 1738-1759 · unknown
+- [Sheilat Yaavetz, Volume I 140:3](https://www.sefaria.org/Sheilat_Yaavetz,_Volume_I.140.3) · ״אלא משום דאתני בסתם ואסתלק ליה״ · Sheilat Yaavetz, Altona, 1738-1759 · unknown
 
 ## 174:4 · 1 ↔ 2 · שלב
 
@@ -2354,6 +2661,13 @@
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 176:10](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.176.10) · ״דהעיקר כהרמ"א ז"ל דהוי שומר חנם״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Turei Zahav on Shulchan Arukh, Choshen Mishpat 176:8](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Choshen_Mishpat.176.8) · ״בשע' א' אף שכל א' מתעסק בביתו״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 
+### חתם סופר חו״מ קסח על שמירת כספי השותפים בידי בניהם · מובא בשם מקור אחר
+
+החתם סופר מביא את ספק השואל אם עבודת בני השותפים נחשבת עבודת האבות עצמם לעניין שמירה בבעלים. השאלה נוגעת לזהות העובדים בתחילת השמירה ואין בקטע המצוטט הכרעה בפטור.
+
+- [Responsa Chatam Sofer, Choshen Mishpat 168:2](https://www.sefaria.org/Responsa_Chatam_Sofer,_Choshen_Mishpat.168.2) · ״כיון דהבנים שלוחי' דאביהם הם״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Choshen Mishpat 168:2](https://www.sefaria.org/Responsa_Chatam_Sofer,_Choshen_Mishpat.168.2) · ״או אפשר בנים אפי' גדולי' הסמוכי' על שולחן אביהם״ · Pressburg, 1855-1864 · Public Domain
+
 ## 176:8 · 7 ↔ 8 · תחולה
 
 `gloss / loss` · יישום מוצע
@@ -2500,6 +2814,13 @@
 - [Rif Bava Kamma 42b:7](https://www.sefaria.org/Rif_Bava_Kamma.42b.7) · ״אמר מיפלג פליג לא אמר לא פליג״ · Vilna Edition · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 181:3](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.181.3) · ״דהיינו דוקא כפי חלקו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### הצלת רכוש וקנייה במכירה פומבית בשואל ומשיב מהדורה קמא א כא · פירוש מפורש
+
+שואל ומשיב מבחין בין שותף המציל את הקיים בסתם לבין בן הקונה נכסים משועבדים הנמכרים לכל המרבה במחיר. ברכישה חדשה הוא מערער על עצם ההנחה שפעל בשם שותפיו.
+
+- [Shoel uMeshiv Mahadura I 1:21:2](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.21.2) · ״דכל שלא גלה דעתו בפירוש שרוצה לקנות לעצמו״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura I 1:21:2](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.21.2) · ״כל שהשותף הציל הציל להשותפות״ · Lemberg, 1865-1890 · Public Domain
+
 ## 181:3 · 1 ↔ 2 · שלב
 
 `main / rescue` · פירוש מפורש
@@ -2546,6 +2867,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 183:10](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.183.10) · ״כיון דמעות אינן קונות נמצא דעדיין לא קנה ראובן״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### זמן החזרה בשו״ת מהרשד״ם חושן משפט קמח · פירוש מפורש
+
+מהרשד״ם נשען על קדימת המשיכה לחזרה ומוסיף שבמקרה השותפים קדמה גם הרשאה מפורשת. טענת כוונה פרטית בדיעבד אינה שקולה לחזרה שהובעה לפני הקניין.
+
+- [Responsa Maharashdam, Choshen Mishpat 148:2](https://www.sefaria.org/Responsa_Maharashdam,_Choshen_Mishpat.148.2) · ״הרי שאם לא חזר קודם משיכ' קנייה ראובן״ · She'elot uTeshuvot Maharashdam, Lemberg, 1862 · Public Domain
+- [Responsa Maharashdam, Choshen Mishpat 148:2](https://www.sefaria.org/Responsa_Maharashdam,_Choshen_Mishpat.148.2) · ״שקודם נטל רשות והרשוהו וצווהו שיעשה כן״ · She'elot uTeshuvot Maharashdam, Lemberg, 1862 · Public Domain
+
 ## 183:4 · 1 ↔ 4 · ניסוח
 
 `main / owner` · יישום מוצע
@@ -2576,6 +2904,13 @@
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 183:5](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.183.5) · ״דבשנתן מעות שלו בסתמא יכול לחזור בו קודם משיכה״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 183:5](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.183.5) · ״וכשנותן בשם המשלח א"י לחזור״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 
+### זהות המשלם בשו״ת מהרשד״ם חושן משפט קמח · יישום מוצע
+
+מהרשד״ם מבחין בין כוח מעות המשלח לבין כוח המינוי כשהשליח משלם משלו ואינו משנה. מכאן שאין בתשלום מכיסו לבדו ראיה לחזרה. התשובה אינה מחליפה את דרישת ההודעה למוכר כששילם בשם המשלח.
+
+- [Responsa Maharashdam, Choshen Mishpat 148:2](https://www.sefaria.org/Responsa_Maharashdam,_Choshen_Mishpat.148.2) · ״אבל היכא שהמעות הם של המשלח זכה״ · She'elot uTeshuvot Maharashdam, Lemberg, 1862 · Public Domain
+- [Responsa Maharashdam, Choshen Mishpat 148:2](https://www.sefaria.org/Responsa_Maharashdam,_Choshen_Mishpat.148.2) · ״והמעות של השליח ולא שינה השליח״ · She'elot uTeshuvot Maharashdam, Lemberg, 1862 · Public Domain
+
 ## 183:4 · 3 ↔ 4 · ניסוח
 
 `main / owner` · יישום מוצע
@@ -2586,6 +2921,13 @@
 קצות החושן מביא מהרמ"ה שזבין לי הוא ציווי לזכות עבורו. אייתי לי משאיר את הקנייה לראובן ואינו ממנה את המביא לקנות.
 
 - [Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 183:4:1-2](https://www.sefaria.org/Ketzot_HaChoshen_on_Shulchan_Arukh,_Choshen_Mishpat.183.4.1-2) · ״דכיון דא"ל זבין לי לזבוני מעליא קא מתכוין״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### הוראת קנייה בשו״ת מהרש״ם ג קעז · יישום מוצע
+
+מהרש״ם מבסס את זקיפת כספי השליח כהלוואה על הוראת קנייה ועל פעולה מכוחה. באייתי לי המשלח שומר לעצמו את מעשה הקנייה ולכן אין להסיק מעצם ההבאה שהמביא קנה עבורו.
+
+- [Teshuvot Maharsham Volume III 177:3](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.177.3) · ״דכיון דא"ל זבין לי ובשליחותיו זבין״ · Satmar, 1910 · unknown
+- [Teshuvot Maharsham Volume III 177:3](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.177.3) · ״כמאן דאוזפינהו הנך דמים למשלח דמי״ · Satmar, 1910 · unknown
 
 ## 183:6 · 1 ↔ 2 · תחולה
 
@@ -2610,6 +2952,13 @@
 
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 184:3](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.184.3) · ״אפ"ה לא מהני כל שלא התנה מתחלה״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 
+### בעלות ותיעוד בשו״ת במראה הבזק ט מז · פירוש מפורש
+
+במראה הבזק מבהירים שהסירוב לחייב בכתיבת שטר שני מתיישב עם הכרה גמורה בבעלות הקונה. תנאי מראש מוסיף חיוב תיעוד עצמאי שאינו נובע מעצם הזכייה בקרקע.
+
+- [B'Mareh HaBazak Volume IX 47:8](https://www.sefaria.org/B'Mareh_HaBazak_Volume_IX.47.8) · ״שאף על פי שכולם מודים שהשדה שייכת לקונה״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
+- [B'Mareh HaBazak Volume IX 47:8](https://www.sefaria.org/B'Mareh_HaBazak_Volume_IX.47.8) · ״אין מחייבים את המוכר לכתוב שטר נוסף״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
+
 ## 188:2 · 1 ↔ 2 · נושא
 
 `main / agency` · יישום מוצע
@@ -2622,6 +2971,12 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 188:3](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.188.3) · ״אפי' כנענית שהם בני מצות קצת״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 188:3:1](https://www.sefaria.org/Ketzot_HaChoshen_on_Shulchan_Arukh,_Choshen_Mishpat.188.3.1) · ״קטן לית לי' שליחות״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### מינוי נציגים במשפטי עוזיאל ד חושן משפט ד · פירוש מפורש
+
+משפטי עוזיאל נעזר בדין הקטן בדיון בבחירת נציגים ומציין במפורש את שני כיווני השליחות. ההצעה שם לעניין הבחירות אינה מוסיפה מגבלה על בגיר הכשר לשליחות מסחרית.
+
+- [Mishpetei Uziel, Volume IV, Choshen Mishpat 4:9](https://www.sefaria.org/Mishpetei_Uziel,_Volume_IV,_Choshen_Mishpat.4.9) · ״שאין שליחות לקטן ואין הקטן ממנה שליח״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+
 ## 190:10 · 1 ↔ 3 · נושא
 
 `main / land` · פירוש מפורש
@@ -2632,6 +2987,13 @@
 הסמ"ע מביא את כלל הברייתא שהבחירה לצד העומד במקח. לכן בחזרת הלוקח יקבל זיבורית ובחזרת המוכר יוכל לתבוע מן היפה.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 190:11](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.190.11) · ״כל החוזר בו ידו על התחתונה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### ערבון ויתרת מחיר בשו״ת מהרש״ם ג שכו · יישום מוצע
+
+מהרש״ם אינו רואה בקביעת מועד ליתרה בהכרח זקיפה במלווה כשהנכס עוד בידי המוכר. זהו בירור מוקדם להיקף הקנייה החלקית. השאלה מי חזר נשארת לקביעת זכות הבחירה בקרקע.
+
+- [Teshuvot Maharsham Volume III 326:3](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.326.3) · ״הוי רק ערבון ואינו קונה אלא נגד מעותיו״ · Satmar, 1910 · unknown
+- [Teshuvot Maharsham Volume III 326:3](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.326.3) · ״ולא כשהסחורה ביד מוכר״ · Satmar, 1910 · unknown
 
 ## 190:10 · 2 ↔ 4 · נושא
 
@@ -2698,6 +3060,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 193:2](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.193.2) · ״היש חולקין המה דעת הטור וסייעתיו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 193:2](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.193.2) · ״כל המחובר לקרקע שם ודין קרקע עליו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### קניין חצר באילנות בשו״ת באר יצחק יורה דעה ל · פירוש מפורש
+
+באר יצחק מסביר מדוע דין קרקע מונע קנייה בחצר ומעיר שלשיטה המחשיבה את שאינו זקוק לקרקע למטלטלין חוזרת השאלה. ההשלכה נוגעת לצורת הקניין ולא לשומת האונאה.
+
+- [Be'er Yitzchak, Yoreh De'ah 30:7](https://www.sefaria.org/Be'er_Yitzchak,_Yoreh_De'ah.30.7) · ״הא אילנות הוי מחובר לקרקע״ · Königsberg, 1858 · Public Domain
+- [Be'er Yitzchak, Yoreh De'ah 30:7](https://www.sefaria.org/Be'er_Yitzchak,_Yoreh_De'ah.30.7) · ״אך להסוברים דא"צ לקרקע אין דינם כקרקע שפיר הקשו״ · Königsberg, 1858 · Public Domain
 
 ## 195:4 · 1 ↔ 2 · תחולה
 
@@ -2803,6 +3172,13 @@
 
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 198:11](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.198.11) · ״מצוי אצל ביתו ויציל ביתו ואגב יהיו הפירות ניצולים״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 
+### רכישת מקום המיטלטלין בשו״ת באר יצחק אבן העזר טו · פירוש מפורש
+
+באר יצחק מצריך מעשה קניין בשכירת המקום ודן בחולקים בהשאלה. יש לברר תחילה אם החצר נעשתה של הלוקח כדי להסביר זכייה בלא משיכה, בנפרד מן הטעם לתקנת המעות.
+
+- [Be'er Yitzchak, Even HaEzer 15:1](https://www.sefaria.org/Be'er_Yitzchak,_Even_HaEzer.15.1) · ״דבעי שישכור מקומו בא' מדרכי הקניות״ · Königsberg, 1858 · Public Domain
+- [Be'er Yitzchak, Even HaEzer 15:1](https://www.sefaria.org/Be'er_Yitzchak,_Even_HaEzer.15.1) · ״וכן בשאלה כמש"כ הש"ך״ · Königsberg, 1858 · Public Domain
+
 ## 200:7 · 2 ↔ 5 · תחולה
 
 `main / purchase` · יישום מוצע
@@ -2843,6 +3219,12 @@
 קצות החושן מביא מנימוקי יוסף שהקובע הוא התנאי על טיב הדינר. המשך השורה עוסק בנפרד בהיפוך סדר מסירת המטבעות.
 
 - [Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 203:4:1](https://www.sefaria.org/Ketzot_HaChoshen_on_Shulchan_Arukh,_Choshen_Mishpat.203.4.1) · ״כמות שהוא כמות שהתנ' עמו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### סדר החלפת מטבעות בשו״ת מהרש״ם ב רכו · פירוש מפורש
+
+מהרש״ם משתמש במסירת הכסף תחילה כדי לשלול הנחה שחלק מהמטבע כבר נקנה תמורת הנחושת. זו הבבא השנייה בשורה, הנבדלת מתנאי חדש או ישן כשכבר נמסרה הנחושת.
+
+- [Teshuvot Maharsham Volume II 226:12](https://www.sefaria.org/Teshuvot_Maharsham_Volume_II.226.12) · ״דנתן דינר של כסף בעד איסרות של נחשת לא קנה״ · Piotrkow, 1904 · unknown
 
 ## 203:9 · 2 ↔ 3 · תחולה
 
@@ -2974,6 +3356,13 @@
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 207:25](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.207.25) · ״במה שיש בידו לגמרי וגזים״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 207:14](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.207.14) · ״אבל בדבר דשייך ביה קנין צריך קנין״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 
+### שליטה בתוצאה בשו״ת במראה הבזק ו צה · מובא בשם מקור אחר
+
+במראה הבזק משווים את ר״י ורבנו תם כשהתוצאה תלויה בחלקה במתערבים ובחלקה באחרים. קנס מוגזם על הימנעות מעבודה שבידי המתחייב אינו נעשה הימור הדדי בעצם עריכת קניין.
+
+- [B'Mareh HaBazak Volume VI 95:6](https://www.sefaria.org/B'Mareh_HaBazak_Volume_VI.95.6) · ״לדעת ר"י הטעם הוא משום שזה דבר שאינו בידו כלל״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
+- [B'Mareh HaBazak Volume VI 95:6](https://www.sefaria.org/B'Mareh_HaBazak_Volume_VI.95.6) · ״ולדעת רבינו תם זהו משום ששניהם רוצים להרוויח״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
+
 ## 207:13 · 14 ↔ 19 · דינים משלימים
 
 `gloss_opinion / gaming` · יישום מוצע
@@ -2985,6 +3374,13 @@
 
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 207:37](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.207.37) · ״דלא עדיף משאר מו"מ״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 207:28](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Choshen_Mishpat.207.28) · ״וכשמונח המעות על הדף זהו קנינו״ · Torat Emet 357 · CC-BY-NC
+
+### הדף כדרך קניין בשו״ת במראה הבזק ו צה · מובא בשם מקור אחר
+
+במראה הבזק מביאים מתוספות בסנהדרין שהזוכה קונה את הכסף באמצעות המקום שהוקנה לו. גם למקבלים את טעם הרצון ההדדי להרוויח נשאלת בנפרד שאלת דרך הקניין.
+
+- [B'Mareh HaBazak Volume VI 95:6](https://www.sefaria.org/B'Mareh_HaBazak_Volume_VI.95.6) · ״לפי שהדף והמקום קנוי לאותו שירויח״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
+- [B'Mareh HaBazak Volume VI 95:6](https://www.sefaria.org/B'Mareh_HaBazak_Volume_VI.95.6) · ״נחלקו בטעם הדבר״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
 
 ## 207:15 · 4 ↔ 5 · ניסוח
 
@@ -3029,6 +3425,12 @@
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 209:27](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.209.27) · ״לא חל המקח כלל על הפירות״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 209:27](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.209.27) · ״כשאמר בלשון ע"מ שתתן לי״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 
+### תנאי עתידי בתשובת הריב״ש תפא · יישום מוצע
+
+הריב״ש מבחין בין הקנאת דבר עתידי לבין תליית הקנאה קיימת במאורע עתידי. כך ניתן לקרוא התחייבות לתת פירות בכל שנה כתנאי במכר הנוכחי בלי לראותה בהכרח כשיור בעלות בפירות.
+
+- [Teshuvot HaRivash 481:5](https://www.sefaria.org/Teshuvot_HaRivash.481.5) · ״אדם יכול להקנות ולהתנות בהקנאה ההיא בדבר שלא בא לעולם״ · Rivash Responsa, Vilna, 1879 · Public Domain
+
 ## 210:1 · 1 ↔ 5 · חריג
 
 `main / acquisition` · מובא בשם מקור אחר
@@ -3039,6 +3441,13 @@
 בתשובת מהר"ם המובאת בקצות החושן הזכייה מוסברת כמתנה מיוחדת מכוח קרבת האב. אין להרחיבה למקבל עתידי שטרם נתעברה בו.
 
 - [Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 210:3:1](https://www.sefaria.org/Ketzot_HaChoshen_on_Shulchan_Arukh,_Choshen_Mishpat.210.3.1) · ״אבל הכא בתורת מתנה זכה לא בתורת ירושה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### מות המזכה לפני הלידה בתשובת הרא״ש פב ד · פירוש מפורש
+
+הרא״ש מבחין בין זכיית הבן מכוח קרבת הדעת לבין ניסיון לדחות את זכיית מקבל אחר ללידה. במקרה השני מות הנותן קודם הלידה מפקיע את כוחו גם לפי ההנחה שאפשר להקנות לכשיבוא לעולם.
+
+- [Teshuvot HaRosh 82:4:2](https://www.sefaria.org/Teshuvot_HaRosh.82.4.2) · ״הואיל ודעתו של אדם קרובה אצל בנו״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+- [Teshuvot HaRosh 82:4:2](https://www.sefaria.org/Teshuvot_HaRosh.82.4.2) · ״אינו קונה עד שיבא לעולם״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
 
 ## 210:1 · 2 ↔ 5 · נושא
 
@@ -3070,6 +3479,13 @@
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 212:15](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.212.15) · ״בדקל לפירותיו שיש לו בגוף הדקל להשתמש״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 212:14](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.212.14) · ״אחר שבאו לעולם דאז הקנין חל עליו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שליטה בחצר בשו״ת באר יצחק יורה דעה ל · יישום מוצע
+
+באר יצחק משתמש בעדיפות זכות הלוקח שדה לפירותיה על זכות שוכר כדי לדון אם המקום עדיין קונה לבעלים כחצרו. אין לייחס שליטה מקבילה לקונה פירות בלבד.
+
+- [Be'er Yitzchak, Yoreh De'ah 30:10](https://www.sefaria.org/Be'er_Yitzchak,_Yoreh_De'ah.30.10) · ״כמו בלוקח שדה לפירות״ · Königsberg, 1858 · Public Domain
+- [Be'er Yitzchak, Yoreh De'ah 30:10](https://www.sefaria.org/Be'er_Yitzchak,_Yoreh_De'ah.30.10) · ״דעדיפא זכותו משוכר״ · Königsberg, 1858 · Public Domain
+
 ## 214:1 · 1 ↔ 4 · תחולה
 
 `main / outbuilding` · פירוש מפורש
@@ -3094,6 +3510,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 214:12](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.214.12) · ״דכיון דלא היה צריך להתנות שיורו דבור ודות״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 214:13](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.214.13) · ״ומכר לו עם הדרך״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### דרך חלופית בתשובת הריב״ש רמח · פירוש מפורש
+
+הריב״ש מצמצם את זכות המעבר המשתמעת לטובת לוקח הזקוק לה. כשיש לו גישה אחרת אין להסיק מעין יפה שעבוד נוסף. הנידון הוא זכות הלוקח ולא שיור מפורש לטובת המוכר.
+
+- [Teshuvot HaRivash 248:2](https://www.sefaria.org/Teshuvot_HaRivash.248.2) · ״אבל אם יש ללוקח דרך מצד אחר״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 248:2](https://www.sefaria.org/Teshuvot_HaRivash.248.2) · ״בזה לא אמר ר"ע מוכר בעין יפה מוכר״ · Rivash Responsa, Vilna, 1879 · Public Domain
+
 ## 214:3 · 3 ↔ 4 · תחולה
 
 `gloss / roof` · פירוש מפורש
@@ -3105,6 +3528,12 @@
 
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 214:11](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.214.11) · ״הלא"ה לא קני אע"פ שכ' לו עומקא ורומא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 214:15](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.214.15) · ״דוקא גג דתליא בחשיבות״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### מכירת הרום במשפטי עוזיאל ו מילואים ב · פירוש מפורש
+
+משפטי עוזיאל מביא את ההבחנה בין הקנאת האוויר לבין מבנים המצויים בו. היא מסבירה מדוע כתיבת רום לבדה אינה מספיקה למבנה עצמאי, ואילו שיעור חשיבות הגג מתברר בסעיף עצמו.
+
+- [Mishpetei Uziel, Volume VI, Addenda 2:31](https://www.sefaria.org/Mishpetei_Uziel,_Volume_VI,_Addenda.2.31) · ״אבל לא קנה הבנינים שבעמקים ושבאויר״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
 
 ## 214:12 · 3 ↔ 4 · ניסוח
 
@@ -3182,6 +3611,12 @@
 
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 216:3](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.216.3) · ״אינו יכול הלוקח לכוף את המוכר״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### תלות רכיבי המכר בשו״ת האלף לך שלמה אורח חיים רנז · יישום מוצע
+
+האלף לך שלמה מסתייע בדעות שבסימן רטז לבחון ביטול רכישה משותפת כשלא נקנתה הקרקע. בדומה לכך יש לברר אם הדקלים עצמם הובטחו כחלק מהעסקה או שרק תוארה התאמת השדה.
+
+- [HaElef Lekha Shlomo, Orach Chayim 257:1](https://www.sefaria.org/HaElef_Lekha_Shlomo,_Orach_Chayim.257.1) · ״כיון דקנה ביחד אינו קונה זה בלא זה״ · HaElef Lekha Shlomo, Biłgoraj, 1933 · Public Domain
+
 ## 216:6 · 1 ↔ 3 · שלב
 
 `main / land` · פירוש מפורש
@@ -3217,6 +3652,12 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 218:64](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.218.64) · ״כ"כ הרמב"ם וע"ש בטור״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 218:64](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.218.64) · ״דאפי' לא א"ל כל אלא נכסי סתם״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### פירוט הנכסים בשו״ת מהרש״ם ב קצב · מובא בשם מקור אחר
+
+מהרש״ם מביא מרבי עקיבא איגר תניינא ז ראיה מלשון נכסי לתוקף תיאור קבוצת נכסים בלי רשימה פרטנית. מכאן עדיין אין הכרעה אם בתים ועבדים בכלל התיאור כשלא אמר כל.
+
+- [Teshuvot Maharsham Volume II 192:13](https://www.sefaria.org/Teshuvot_Maharsham_Volume_II.192.13) · ״דנכסי לפלוני דמבואר בח"מ סי' רי"ח סכ"ד דמהני״ · Piotrkow, 1904 · unknown
 
 ## 219:2 · 2 ↔ 4 · חריג
 
@@ -3270,6 +3711,12 @@
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 223:2](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.223.2) · ״דאזלינן בתר חזקת מרא קמא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 223:5](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.223.5) · ״דחזקתו עדיפא מחזקת מרא קמא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### טענת ברי מול בעלות קודמת בנודע ביהודה קמא אבן העזר מג · פירוש מפורש
+
+הנודע ביהודה מייחס לרוב הפוסקים שמירת חזקת המוכר כשהבהמה באגם אפילו מול טענת ברי של הלוקח. אין לדמות ודאות בטענה להחזקה ממשית של הלוקח בנכס.
+
+- [Noda BiYehudah I, Even HaEzer 43:27](https://www.sefaria.org/Noda_BiYehudah_I,_Even_HaEzer.43.27) · ״ואפילו לוקח טוען ברי ומוכר שמא מוקמינן בחזקת מרא קמא״ · Noda BeYehuda Warsaw 1880 · Public Domain
+
 ## 223:5 · 1 ↔ 2 · ניסוח
 
 `main / share` · יישום מוצע
@@ -3319,6 +3766,13 @@
 - [Ba'er Hetev on Shulchan Arukh, Choshen Mishpat 227:31](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Choshen_Mishpat.227.31) · ״דלא סגי בא"ל סתם יודע אני שיש בו אונאה״ · Torat Emet 357 · CC-BY-NC
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 227:16](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.227.16) · ״דאין כאן אונאה ביתרון״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### ידיעת המוחל בשאגת אריה החדשות דיני חדש טו · מובא בשם מקור אחר
+
+השאגת אריה מביא את הסבר הסמ״ע והש״ך לספק הידיעה בוויתור סתמי על אונאה. הוא מקשה על ההשוואה לשביעית, ואין בדיון קביעה איזה פירוט מספרי מספיק למחילה.
+
+- [Sha'agat Aryeh HaChadashot, Dinei Chadash 15:12](https://www.sefaria.org/Sha'agat_Aryeh_HaChadashot,_Dinei_Chadash.15.12) · ״דלא ידע דאית ביה אונאה דליחיל״ · Vilna, 1873 · Public Domain
+- [Sha'agat Aryeh HaChadashot, Dinei Chadash 15:12](https://www.sefaria.org/Sha'agat_Aryeh_HaChadashot,_Dinei_Chadash.15.12) · ״משום דמי ידע ומחיל״ · Vilna, 1873 · Public Domain
+
 ## 227:23 · 1 ↔ 3 · תחולה
 
 `main / onaah` · מובא בשם מקור אחר
@@ -3329,6 +3783,12 @@
 נתיבות המשפט מאמץ את הט"ז המדגיש את ידיעת הלוקח ומשיג על חילוק הסמ"ע בסרסור. לכן אין להסיק שכל תיווך לבדו מחזיר דין אונאה.
 
 - [Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 227:16](https://www.sefaria.org/Netivot_HaMishpat,_Beurim_on_Shulchan_Arukh,_Choshen_Mishpat.227.16) · ״והעיקר כהט"ז דבידע שהוא של בעה"ב אין לי עליו אונאה״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
+
+### חפץ אישי בשו״ת הב״ח הישנות קלד · יישום מוצע
+
+הב״ח מציע שדקדוק הלשון בחפץ ששאל מחברו מכוון לחריג של כלי בעל הבית גם במחיר העולה על שוויו. זוהי הצעה לפרש מקרה בחפץ מסוים ואינה מכריעה בשאלת ידיעת הקונה כשנכנס סרסור.
+
+- [Teshuvot Bayit Chadash, HaYeshanot 134:4](https://www.sefaria.org/Teshuvot_Bayit_Chadash,_HaYeshanot.134.4) · ״דכליו של בעל הבית אין בהם משום אונאה״ · Ostroh, 1843 · Public Domain
 
 ## 228:14 · 1 ↔ 2 · תחולה
 
@@ -3471,6 +3931,12 @@
 - [Beur HaGra on Shulchan Arukh, Choshen Mishpat 232:17](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Choshen_Mishpat.232.17) · ״או שהיה מוכתב למלכות ה"ז מקח טעות״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 232:22](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.232.22) · ״וי"מ דגונב נפשות חשוב כמו מוכתב למלכות״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### מוכתב למלכות בשואל ומשיב מהדורה קמא ג ק · יישום מוצע
+
+שואל ומשיב נעזר בדין המכר כדי להמחיש את חומרת המניעה הנוצרת מתפיסת המלכות. התשובה מיישמת את ההשוואה בהקשר של קידושין ואין ללמוד ממנה שכל הרגל של בריחה שווה לתפיסה מלכותית.
+
+- [Shoel uMeshiv Mahadura I 3:100:2](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.3.100.2) · ״דאם נמצא מוכתב למלכות הרי זה מום ומחזירו״ · Lemberg, 1865-1890 · Public Domain
+
 ## 232:17 · 1 ↔ 3 · שלב
 
 `main / oath` · מובא בשם מקור אחר
@@ -3514,6 +3980,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 233:1](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.233.1) · ״אפי' אם המין השני הוא עדיף״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 233:2](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.233.2) · ״דכמה בני אדם מדקדקים לקנות דוקא יפות״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### אפשרות הבדיקה בשואל ומשיב מהדורה תניינא ד קי · יישום מוצע
+
+שואל ומשיב מקשה כיצד הלוקח חוזר כשהמדידה אפשרה בדיקת איכות ומציע לשיטה הנדונה שטרם שילם. זו הצעה במהלך הדיון בחיטים מאותו מין ואין להחילה אוטומטית על החלפת המין עצמו.
+
+- [Shoel uMeshiv Mahadura II 4:110:1](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.110.1) · ״בחיטין יפות ונמצאו רעות אמאי יכול לחזור״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura II 4:110:1](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.110.1) · ״דמיירי בלא נתן מעות״ · Lemberg, 1865-1890 · Public Domain
+
 ## 233:1 · 1 ↔ 3 · נושא
 
 `main / withdraw` · יישום מוצע
@@ -3526,6 +3999,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 233:1](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.233.1) · ״אפ"ה גם הלוקח יכול לחזור בו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 233:5](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.233.5) · ״מוכר שנתאנה יכול לחזור בו ולא לוקח״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### כיוון הטעות באיכות בשואל ומשיב מהדורה תניינא ד קי · יישום מוצע
+
+שואל ומשיב בוחן חזרה חד צדדית באיכות ירודה גם בלי הפסד במחיר. בהיפוך המקרה לחיטים טובות מן המובטח יש לזהות מחדש את הצד שנפגע. זכות המוכר בהיפוך נלמדת מן הסעיף, לא מפסק מפורש בתשובה.
+
+- [Shoel uMeshiv Mahadura II 4:110:1](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.110.1) · ״שהלוקח יוכל לחזור בו ולא המוכר״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura II 4:110:1](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.110.1) · ״אף שלא נתאנה בדמים רק דהוה מום במקח״ · Lemberg, 1865-1890 · Public Domain
+
 ## 235:12 · 1 ↔ 2 · שלב
 
 `main / sale` · פירוש מפורש
@@ -3537,6 +4017,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 235:39](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.235.39) · ״הי' לו להביא שערות קודם לכן״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 235:39](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.235.39) · ״שכיון שהו' סריס אינו בר שערו'״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### גדלות למפרע בשואל ומשיב מהדורה תליתאה א שצח · פירוש מפורש
+
+שואל ומשיב מציע לבסס את תוקף המכירה בסימני סריס על צירוף ספקות ומיישב את ההבדל מדברי הסמ״ע בעדות. אין להשליך מכך על מי שרק עכשיו הביא שתי שערות בלי סימני סריס.
+
+- [Shoel uMeshiv Mahadura III 1:398:11](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_III.1.398.11) · ״דמכירתו מכירה למפרע״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura III 1:398:11](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_III.1.398.11) · ״אבל לענין עדות שפיר הכריע הסמ"ע כשיטת הרמב"ם״ · Lemberg, 1865-1890 · Public Domain
 
 ## 236:9 · 4 ↔ 6 · תחולה
 
@@ -3561,6 +4048,13 @@
 
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 237:3](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.237.3) · ״דוקא כשהמהפך הוא עני״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 237:3](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.237.3) · ״ומתעסקים בפיסוקו זה להוסיף וזהו לגרוע״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### חכירה נדירה בשו״ת הב״ח הישנות סא · פירוש מפורש
+
+הב״ח דן בחכירה כרווח שאין להשיגו במקום אחר ומפריד בין דין המחזר אחריה לבין הגנת התקנה המקומית. על כן גם לאחר בירור המחיר יש לבדוק את זמינות העסקה ואת תחולת התקנה.
+
+- [Teshuvot Bayit Chadash, HaYeshanot 61:3](https://www.sefaria.org/Teshuvot_Bayit_Chadash,_HaYeshanot.61.3) · ״כיון דאיכא ריוח גדול דלא נמצא במקום אחר״ · Ostroh, 1843 · Public Domain
+- [Teshuvot Bayit Chadash, HaYeshanot 61:3](https://www.sefaria.org/Teshuvot_Bayit_Chadash,_HaYeshanot.61.3) · ״שמצד תקנת המדינה נדון דין חזקה באורנדא״ · Ostroh, 1843 · Public Domain
 
 ## 240:3 · 4 ↔ 5 · שיטות
 
@@ -3650,6 +4144,12 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 241:16](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.241.16) · ״אפי' אחר החג״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 241:16](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.241.16) · ״כיון דלא אמר ע"מ שתחזיריהו לי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### אומדן דעת הנותן בשואל ומשיב מהדורה רביעאה ג קלא · יישום מוצע
+
+שואל ומשיב מסביר את חובת החזרת האתרוג באומדן דעת אף בלי כפל התנאי. תלות המצווה בהחזרה מסבירה את משקל צורכי הנותן, אך אין מכאן קביעת מועד לכל מתנה שלא נקצב לה זמן.
+
+- [Shoel uMeshiv Mahadura IV 3:131:3](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_IV.3.131.3) · ״באתרוג קי"ל דאף בלא כפל לתנאי מחויב להחזיר דאומדנא הוא״ · Lemberg, 1865-1890 · Public Domain
+
 ## 241:9 · 1 ↔ 2 · תחולה
 
 `main / gift` · מובא בשם מקור אחר
@@ -3714,6 +4214,13 @@
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 243:10:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.243.10.1) · ״דחצר דאש' משום ידה אתרבאי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Siftei Kohen on Shulchan Arukh, Choshen Mishpat 243:10:1](https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh,_Choshen_Mishpat.243.10.1) · ״כי היכי דאין שליחות לקטן אין חצר לקטן״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### שמירת חצר הקטנה בשו״ת האלף לך שלמה אבן העזר קלו · פירוש מפורש
+
+האלף לך שלמה מציע שלדעות הדורשות עמידה בצד החצר צריך גם שתהיה משתמרת כדי לדמותה ליד הקטנה. הוא בוחן בנפרד את ארבע האמות, ואין כאן הרחבת הזכייה בחצר לקטן.
+
+- [HaElef Lekha Shlomo, Even HaEzer 136:1](https://www.sefaria.org/HaElef_Lekha_Shlomo,_Even_HaEzer.136.1) · ״דאית לה חצר מטעם יד״ · HaElef Lekha Shlomo, Biłgoraj, 1933 · Public Domain
+- [HaElef Lekha Shlomo, Even HaEzer 136:1](https://www.sefaria.org/HaElef_Lekha_Shlomo,_Even_HaEzer.136.1) · ״דעומדת לא מהני רק אם משתמר ג"כ״ · HaElef Lekha Shlomo, Biłgoraj, 1933 · Public Domain
+
 ## 245:10 · 1 ↔ 4 · שלב
 
 `main / rejection` · יישום מוצע
@@ -3724,6 +4231,13 @@
 הסמ״ע דן מתי השתיקה נחשבת שתיקה בקבלה. מכאן שמחאה מאוחרת באה אחרי זכייה ואילו מחאה מיידית מונעת אותה.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 245:15](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.245.15) · ״שתק בשעה שבא לידו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### באר יצחק אורח חיים ב ענף א · יישום מוצע
+
+בדיון בזכייה הנעשית עבור אדם מבחין באר יצחק בין השלב שלפני הידיעה לבין הסכמה ושתיקה כששמע. יש להבחין בין שתיקה מדעת לבין עצם העדר תגובה כשטרם שמע.
+
+- [Be'er Yitzchak, Orach Chayim 2:2](https://www.sefaria.org/Be'er_Yitzchak,_Orach_Chayim.2.2) · ״דאחר שהסכים ושתק בעת ששמע את הזכיי'״ · Königsberg, 1858 · Public Domain
+- [Be'er Yitzchak, Orach Chayim 2:2](https://www.sefaria.org/Be'er_Yitzchak,_Orach_Chayim.2.2) · ״אין בידו שוב לבטלו״ · Königsberg, 1858 · Public Domain
 
 ## 246:17 · 3 ↔ 6 · חריג
 
@@ -3914,6 +4428,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 250:37](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.250.37) · ״שהרי שייר לנפשו המקצת״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### נודע ביהודה קמא חושן משפט כט · מובא בשם מקור אחר
+
+בדיון בדברי הרשב״א מובחנת הקנאה של הגוף מהיום מחזרה מאוחרת בחלק מסוים. אין להסיק מחזרה במקצת שהקנין המקורי נעדר מלכתחילה.
+
+- [Noda BiYehudah I, Choshen Mishpat 29:5](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.29.5) · ״ובכך קנו הגוף מהיום״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Choshen Mishpat 29:5](https://www.sefaria.org/Noda_BiYehudah_I,_Choshen_Mishpat.29.5) · ״שודאי בשעת הקנין קנו״ · Noda BeYehuda Warsaw 1880 · Public Domain
+
 ## 250:13 · 1 ↔ 6 · דינים משלימים
 
 `main / revoke` · פירוש מפורש
@@ -3979,6 +4500,13 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 251:6](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.251.6) · ״והיורש אמר שנתרפא קודם שמת״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 251:9](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.251.9) · ״הנכסים בחזקת היורשי' בלי שבועה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### באר יצחק אבן העזר י · יישום מוצע
+
+באר יצחק דן בספק על מצב הנותן בשעת המתנה ומסביר מדוע האפשרות שהיתה מותנית בחולי משמעותית. כאן הספק על המשך החולי מאוחר יותר וטעון ראיה נפרדת.
+
+- [Be'er Yitzchak, Even HaEzer 10:32](https://www.sefaria.org/Be'er_Yitzchak,_Even_HaEzer.10.32) · ״בספק אם הי' שכ"מ או בריא״ · Königsberg, 1858 · Public Domain
+- [Be'er Yitzchak, Even HaEzer 10:32](https://www.sefaria.org/Be'er_Yitzchak,_Even_HaEzer.10.32) · ״ע"כ זה מקרי ספיקא מעליא״ · Königsberg, 1858 · Public Domain
+
 ## 253:2 · 1 ↔ 5 · ניסוח
 
 `main / wording` · יישום מוצע
@@ -3989,6 +4517,12 @@
 הסמ״ע מוצא ללשון נפילה מקור בנחלה. נבדיל בין הוראת הקנאה פעילה לזיהוי מקבל בתורת יורש.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 253:6](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.253.6) · ״ל' ירושה הוא דמצינו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### דברי ריבות קצד על הוראת חלוקה · פירוש מפורש
+
+דברי ריבות מבסס את זכיית האחיות גם על הפועל יחלוקו עצמו. הדוגמה מוסיפה לשון פעולה לקבוצת יטול ויזכה ואינה משנה את לשון הנפילה.
+
+- [Divrei Rivot 194:7](https://www.sefaria.org/Divrei_Rivot.194.7) · ״דיחלוקו לשון מתנה הוא״ · Sudilkov, 1833 · Public Domain
 
 ## 253:2 · 4 ↔ 5 · ניסוח
 
@@ -4001,6 +4535,13 @@
 
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 253:3](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.253.3) · ״שאין ל' מניח משמעות של כלום״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 253:6](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.253.6) · ״דמצינו ל' נפילה בנחלה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### דברי ריבות קצד · פירוש מפורש
+
+בתשובה נדונה השפעתה של לשון מתנה על לשון ירושה הסמוכה לה. אין להחיל את סיווג המלים המבודדות לפני בדיקת רצף דברי המצווה.
+
+- [Divrei Rivot 194:7](https://www.sefaria.org/Divrei_Rivot.194.7) · ״לאחד לשון מתנה ולשני לשון ירושה״ · Sudilkov, 1833 · Public Domain
+- [Divrei Rivot 194:7](https://www.sefaria.org/Divrei_Rivot.194.7) · ״דמהני תוך כדי דבור״ · Sudilkov, 1833 · Public Domain
 
 ## 253:8 · 2 ↔ 5 · תחולה
 
@@ -4031,6 +4572,12 @@
 
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 253:26](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.253.26) · ״כיון שלא אמר אחריו כולן שוין״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### מהרש״ם ג קס על חסרון הנכסים · יישום מוצע
+
+בתשובה על חלק בעסק מובאת החלוקה לפי הסכומים הרשומים. מכאן דוגמה לכך שסדר הרשימה כשלעצמו אינו נותן למקבל הראשון זכות למלוא חלקו לפני כל האחרים.
+
+- [Teshuvot Maharsham Volume III 160:3](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.160.3) · ״חולקים הנמצא לפ"מ שכתב להם״ · Satmar, 1910 · unknown
+
 ## 253:9 · 2 ↔ 11 · דינים משלימים
 
 `gloss / scope` · מובא בשם מקור אחר
@@ -4054,6 +4601,12 @@
 
 - [Rif Gittin 25a:1](https://www.sefaria.org/Rif_Gittin.25a.1) · ״גובה מן האחרון אין לו גובה משלפניו״ · Vilna Edition · Public Domain
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 253:26](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.253.26) · ״כיון שלא אמר אחריו כולן שוין״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### מהרש״ם ג קס על גבייה מכולם · פירוש מפורש
+
+מהרש״ם מצטט את דין החוב בצוואה המונה זוכים בלא קדימה ומשווה לגריעה מחלקי עסק. הציטוט אינו עוסק בחלופת ואחריו.
+
+- [Teshuvot Maharsham Volume III 160:3](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.160.3) · ״ואם יצא עליו שט"ח גובה מכולם״ · Satmar, 1910 · unknown
 
 ## 253:10 · 1 ↔ 3 · נושא
 
@@ -4102,6 +4655,12 @@
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 253:35](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.253.35) · ״תנו משמע שיתנו לה מיד״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 253:35](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.253.35) · ״ואם מתה המעות חוזרין״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### חתם סופר יורה דעה רלז · יישום מוצע
+
+החתם סופר משווה בין ייעוד סכומים למטרה מסוימת לבין דיני הנדוניה ומביא את הסתייגות המרדכי. אי מימוש המטרה אינו ראיה אחידה לכוונת כל נותן.
+
+- [Responsa Chatam Sofer, Yoreh De'ah 237:4](https://www.sefaria.org/Responsa_Chatam_Sofer,_Yoreh_De'ah.237.4) · ״אין כל האומדנות שוות״ · Pressburg, 1855-1864 · Public Domain
+
 ## 253:17 · 1 ↔ 2 · חריג
 
 `main / support` · פירוש מפורש
@@ -4124,6 +4683,12 @@
 
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 253:49](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.253.49) · ״דיד בעל השטר על התחתונה״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 253:51](https://www.sefaria.org/Be'er_HaGolah_on_Shulchan_Arukh,_Choshen_Mishpat.253.51) · ״נאבד מהם חולקים לפי חשבון״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שואל ומשיב מהדורא קמא א מה · פירוש מפורש
+
+השואל ומשיב מביא את דין המנה שאבד בבירור כוונת הנותן לכסף בעין. תיחום המנה חשוב לפני ייחוס כל ההפסד למקבל אחד.
+
+- [Shoel uMeshiv Mahadura I 1:45:2](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.1.45.2) · ״מנה ממש דוקא קאמר ומראהו אבוד״ · Lemberg, 1865-1890 · Public Domain
 
 ## 253:28 · 1 ↔ 2 · תחולה
 
@@ -4243,6 +4808,12 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 259:5](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.259.5) · ״אולי ימצאנה ישראל ויחזירנה לי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 259:7](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.259.7) · ״יאוש שלא מדעת לא הוה יאוש״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שואל ומשיב מהדורא קמא ב קב · פירוש מפורש
+
+בתשובה נבחן חריג הספרים. הציפייה שהספר יגיע למי שיחזירו יכולה לשנות את אומדן הייאוש הנלמד מרוב העוברים במקום.
+
+- [Shoel uMeshiv Mahadura I 2:102:7](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.2.102.7) · ״דבספרים ל"ש יאוש כיון דודאי יבא ליד ישראל״ · Lemberg, 1865-1890 · Public Domain
 
 ## 259:5 · 1 ↔ 2 · דינים משלימים
 
@@ -4370,6 +4941,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 262:30](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.262.30) · ״על כולן יחד דחייב להכריז״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### מהרש״ם ג קעח · פירוש מפורש
+
+המהרש״ם מציין במפורש את הסעיף על דג נשוך בדיון בזיהוי אווז שאבד. הוא מצרף את הסימן לשיקולים נוספים ואין מכך השוואה מלאה של דיני איסור להשבת אבדה.
+
+- [Teshuvot Maharsham Volume III 178:2](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.178.2) · ״דג נשוך הוי סימן״ · Satmar, 1910 · unknown
+- [Teshuvot Maharsham Volume III 178:2](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.178.2) · ״שהרי הובא בשו"ע בחו"מ סי' רס"ב סט"ו״ · Satmar, 1910 · unknown
+
 ## 262:15 · 1 ↔ 4 · תחולה
 
 `main / mark` · יישום מוצע
@@ -4392,6 +4970,12 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 262:31](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.262.31) · ״כגון רב הונא דחתכו בתלתא קרנא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 
+### מהרש״ם ג קעח על צורת הקרע · יישום מוצע
+
+בתשובה מתואר קרע במקום מסוים שנוצר מחוזק הקשירה. זהו פרט שניתן לזהות מעבר לציון האבר ואינו מלמד שכל חיתוך רגיל מועיל.
+
+- [Teshuvot Maharsham Volume III 178:2](https://www.sefaria.org/Teshuvot_Maharsham_Volume_III.178.2) · ״ונקרע הבשר מחצי העצם ונקלף מחוזק הקשירה״ · Satmar, 1910 · unknown
+
 ## 263:1 · 1 ↔ 2 · תחולה
 
 `main / return` · פירוש מפורש
@@ -4402,6 +4986,12 @@
 הסמ״ע משער התנהגות מול חשש גניבה או אבדן של רכושו. התשובה לאותו מבחן קובעת את היקף חובת הטיפול.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 263:2](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.263.2) · ״לא היה בוש מחמת הזיקו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שו״ת בני בנים ב מה · פירוש מפורש
+
+בני בנים דן בזהות הזקן ובכלילת החכם בלשון הסעיף. גם לאחר בירור המעמד נותר מבחן ההתנהגות של המוצא בשל עצמו.
+
+- [Responsa Benei Banim, Volume II 45:7](https://www.sefaria.org/Responsa_Benei_Banim,_Volume_II.45.7) · ״אם היה חכם או זקן מכובד״ · Responsa Benei Banim, Jerusalem 1981-2005 · CC-BY-NC
 
 ## 264:2 · 1 ↔ 2 · תחולה
 
@@ -4426,6 +5016,12 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 264:11](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.264.11) · ״תנאי הנ"ל שיתן לו דמי חמורו״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 264:4](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Choshen_Mishpat.264.4) · ״אם חבירו מוחה שלא להוציא״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### במראה הבזק ז קב · יישום מוצע
+
+בתשובה בעניין תיווך מובא חיוב על תועלת לצד דין זה נהנה וזה אינו חסר. הדוגמה מסייעת לבחון פעולה מועילה גם בלי ציווי מפורש ואינה מחייבת על ניסיון שלא הועיל.
+
+- [B'Mareh HaBazak Volume VII 102:11](https://www.sefaria.org/B'Mareh_HaBazak_Volume_VII.102.11) · ״שבמקום שעשה עמו טובה צריך לשלם לו שכרו״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
 
 ## 266:1 · 1 ↔ 3 · חריג
 
@@ -4471,6 +5067,13 @@
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 267:22](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.267.22) · ״משתמש בהן בחמין וכ"ש בצונן״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 267:24](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.267.24) · ״משתמש בהן לפרקים״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### חתם סופר חושן משפט קכב על נזמים · יישום מוצע
+
+בנזמים שנשארו בידי אחר נשקלים שכיחות החפץ, מיעוט הפחת, שומה ותשלום אחרי ניסיון הודעה. הדוגמה מחדדת את חשיבות הנזק הצפוי ואינה מעתיקה את היתר השימוש לנחושת או לכסף.
+
+- [Responsa Chatam Sofer, Choshen Mishpat 122:4](https://www.sefaria.org/Responsa_Chatam_Sofer,_Choshen_Mishpat.122.4) · ״וגם פחתא דדהו ע"י תשמיש מועט הוא״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Choshen Mishpat 122:4](https://www.sefaria.org/Responsa_Chatam_Sofer,_Choshen_Mishpat.122.4) · ״וישלם הפחת שנפחת וגם שכר תשמיש״ · Pressburg, 1855-1864 · Public Domain
 
 ## 267:19 · 1 ↔ 7 · נושא
 
@@ -4536,6 +5139,13 @@
 הסמ״ע מגדיר את תקנת דרכי השלום לשני חרשים ומסביר מדוע ההגבהה החלקית בצירוף פיקח אינה מזכה אותו.
 
 - [Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 269:4](https://www.sefaria.org/Me'irat_Einayim_on_Shulchan_Arukh,_Choshen_Mishpat.269.4) · ״או שני חרשין שהגביהו בהדדי״ · Shulhan Arukh, Hoshen ha-Mishpat; Lemberg, 1898 · Public Domain
+
+### שואל ומשיב מהדורא שתיתאה לט · מובא בשם מקור אחר
+
+השואל ומשיב מביא את מחלוקת הראב״ד והרא״ש כפי שהובאה בטור על כוח ההגבהה העצמאי של הפיקח. הדיון בצמד המעורב נבדל מן התקנה לשני חרשים.
+
+- [Shoel uMeshiv Mahadura VI 39:2](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.39.2) · ״ופירש הראב"ד דוקא שלא הגביה פקח״ · Lemberg, 1865-1890 · Public Domain
+- [Shoel uMeshiv Mahadura VI 39:2](https://www.sefaria.org/Shoel_uMeshiv_Mahadura_VI.39.2) · ״תפיסת החרש מבטלת קניית הפקח״ · Lemberg, 1865-1890 · Public Domain
 
 ## 269:6 · 1 ↔ 3 · ניסוח
 
