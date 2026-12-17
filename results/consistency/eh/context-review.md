@@ -6,7 +6,7 @@
 
 מחקר פרשני בלבד. המספרים מציינים שורות באותו סעיף. הסיווג מתאר את בסיס ההסבר. התאמתו למודל היא עבודת העורכים. מראה מקום לתשובה מכלי שני מיוחס למקור המביא אותה. הסריקה המקורית נשמרת ואין כאן הכרעה למעשה.
 
-בכל זוג נבדק פירוש. ב־31 זוגות נבדק גם קטע מתשובה במקור, לרבות השוואות למקרים אחרים. יתר ההפניות לתשובות הן דרך מקורות ביניים.
+בכל זוג נבדק פירוש. ב־58 זוגות נבדק גם קטע מתשובה במקור, לרבות השוואות למקרים אחרים. יתר ההפניות לתשובות הן דרך מקורות ביניים.
 
 [מדריך לקריאת המחקר](../../../rules/review/PAIR_REVIEW.md) · [בדיקות הקלט](../../../ShulchanAruch/EvenHaEzer/PairWitnesses.lean) · [ניסויי תחולה](../../../ShulchanAruch/EvenHaEzer/ReviewCases.lean)
 
@@ -86,6 +86,13 @@
 החלקת מחוקק מעמיד את הסיפא בקידושין סתם. כאן אין תנאי שעליו עברו המקדש או השליח.
 
 - [Chelkat Mechokek 38:38](https://www.sefaria.org/Chelkat_Mechokek.38.38) · ״אם קדשה סתם בלא שום תנאי״ · Vilna, 1876 · Public Domain
+
+### תנאי על ייחוס המקדש במשפטי עוזיאל ה אבן העזר נג · יישום מוצע
+
+בדיון ברישא של המשנה הייחוס הוזכר בשעת הקידושין ואילו הרצון לקבלו למרות הטעות נשאר בלבה. בהשוואה לסיפא של הסעיף דווקא הציפייה לייחוס נשארה בלב. התשובה אינה דנה בשינוי שביצע שליח.
+
+- [Mishpetei Uziel, Volume V, Even HaEzer 53:35](https://www.sefaria.org/Mishpetei_Uziel,_Volume_V,_Even_HaEzer.53.35) · ״הרי את מקודשת לי על מנת שאני כהן ונמצא לוי״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+- [Mishpetei Uziel, Volume V, Even HaEzer 53:35](https://www.sefaria.org/Mishpetei_Uziel,_Volume_V,_Even_HaEzer.53.35) · ״והיא אמרה שבלבה היתה להתקדש״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
 
 ## 38:24 · 2 ↔ 5 · תחולה
 
@@ -209,6 +216,13 @@
 החלקת מחוקק מונה לשון עבר כתנאי בקול. סימני חגיגה עם הודעה לעתיד עדיין מתיישבים עם הכנות בלבד.
 
 - [Chelkat Mechokek 46:1](https://www.sefaria.org/Chelkat_Mechokek.46.1) · ״נתקדשה לעבר ולא תתקדש״ · Vilna, 1876 · Public Domain
+
+### תוכן השמועה בתשובת חתם סופר אבן העזר א כב · יישום מוצע
+
+החתם סופר מבחין בדיון על רינון בין תוכן המלים לבין הבסיס העובדתי לקול ומפנה במפורש לדין הקידושין כאן. לענייננו יש לברר אם הנשים סיפרו על מעשה או על כוונה לעתיד. חילוק הזמנים עצמו אינו נידון בתשובה.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:22:5](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.22.5) · ״אפי' הי' קול מוחזק בב"ד ממש כמבואר סי' מ"ו״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:22:5](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.22.5) · ״שלא הי' רגלים לדבר ולא הוחזק עי"ז בב"ד״ · Pressburg, 1855-1864 · Public Domain
 
 ## 46:4 · 1 ↔ 2 · תחולה
 
@@ -395,6 +409,13 @@
 החלקת מחוקק מביא מכתבי מהרא״י שבתנאים לא היה קניין. גבייה כמנהג משמעה שהראיה ליתרון לא הספיקה, ואין כאן פטור מהוכחה.
 
 - [Chelkat Mechokek 66:42](https://www.sefaria.org/Chelkat_Mechokek.66.42) · ״שבכתב התנאים לא היה קנין״ · Vilna, 1876 · Public Domain
+
+### כוח המנהג בתשובת מהרש״ם ב ריח · יישום מוצע
+
+המהרש״ם מסתמך על סעיף זה בבירור טענה החורגת מן המנהג ומעיר שיש לבדוק אם המנהג אכן קבוע. מכאן חשיבות בירור הסכום המקובל בכתובה לפני דרישת ראיה לתוספת. שאלתו בשכירות ואינה מכשירה עד פסול.
+
+- [Teshuvot Maharsham Volume II 218:2](https://www.sefaria.org/Teshuvot_Maharsham_Volume_II.218.2) · ״דהטוען נגד המנהג אינו נאמן״ · Piotrkow, 1904 · unknown
+- [Teshuvot Maharsham Volume II 218:2](https://www.sefaria.org/Teshuvot_Maharsham_Volume_II.218.2) · ״דליכא מנהג תמידי לעשות תק"כ״ · Piotrkow, 1904 · unknown
 
 ## 67:4 · 1 ↔ 3 · חריג
 
@@ -877,6 +898,13 @@
 - [Turei Zahav on Shulchan Arukh, Even HaEzer 99:1](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Even_HaEzer.99.1) · ״אבל אדעתא למשקל ומיפק לא אקני״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Turei Zahav on Shulchan Arukh, Even HaEzer 99:2](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Even_HaEzer.99.2) · ״והוא רוצה לגרשה ולא היא״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 
+### שו״ת הריב״ש שב על כוונת הבעל בקניית הבגדים · פירוש מפורש
+
+הריב״ש מפרש לפי הרי״ף שהבעל התכוון להקנות לאשתו את הבגדים אם הוא יבחר להוציאה. במותו היא מקבלת אותם בחשבון הכתובה. ההבחנה מתייחסת ליוזמת הבעל ואין בה הכרעה בכל טענת גירושין.
+
+- [Teshuvot HaRivash 302:2](https://www.sefaria.org/Teshuvot_HaRivash.302.2) · ״שאם המות יפריד ביניהם שלא יהיו שלה״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 302:2](https://www.sefaria.org/Teshuvot_HaRivash.302.2) · ״אלא שאם הוא יוציאנה מרצונו אז יהיו שלה״ · Rivash Responsa, Vilna, 1879 · Public Domain
+
 ## 99:1 · 2 ↔ 5 · דינים משלימים
 
 `gloss / clothes` · יישום מוצע
@@ -906,6 +934,13 @@
 חלקת מחוקק מביא את הב״ח המחיל גביית כתובה אף על מה שנמכר ומבחין ממזונות. שאלת המכר מוסיפה בירור על עצם תקנת הגאונים.
 
 - [Chelkat Mechokek 100:10](https://www.sefaria.org/Chelkat_Mechokek.100.10) · ״אבל לענין כתובה גובה ממה שמכרו היתומי'״ · Vilna, 1876 · Public Domain
+
+### נודע ביהודה מהדורא תניינא חו״מ כ על התנאת גבייה ממיטלטלין · יישום מוצע
+
+בדיון בשבועת הפוגמת מציע הנודע ביהודה חיוב מפורש במיטלטלין גם במסגרת דין הגמרא. מקור הזכות לגבות מן המיטלטלין טעון אפוא בדיקה נפרדת מן השאלה אם היא עומדת אחרי מכירת היורשים.
+
+- [Noda BiYehudah II, Choshen Mishpat 20:11](https://www.sefaria.org/Noda_BiYehudah_II,_Choshen_Mishpat.20.11) · ״דכתובה אינה נגבית מדינא דגמרא כי אם מקרקעות״ · Noda Bi-Yehudah Part II; Warsaw, 1880 · Public Domain
+- [Noda BiYehudah II, Choshen Mishpat 20:11](https://www.sefaria.org/Noda_BiYehudah_II,_Choshen_Mishpat.20.11) · ״שכתב לה בפירוש שתגבה גם מטלטלי״ · Noda Bi-Yehudah Part II; Warsaw, 1880 · Public Domain
 
 ## 100:2 · 8 ↔ 9 · ניסוח
 
@@ -1149,6 +1184,13 @@
 - [Chelkat Mechokek 112:23](https://www.sefaria.org/Chelkat_Mechokek.112.23) · ״אם ישאר לבנו' כדי שעבודן״ · Vilna, 1876 · Public Domain
 - [Chelkat Mechokek 112:23](https://www.sefaria.org/Chelkat_Mechokek.112.23) · ״דאין מחוייבים הבנים לצמצם במזונו'״ · Vilna, 1876 · Public Domain
 
+### במראה הבזק חלק ט מז על קדימות מזונות הבנות · יישום מוצע
+
+במראה הבזק מבחינים בין מזונות הבנות במחסור ובין עישור לצורכי נישואין. את התערבות בית הדין כשהבנים מכלים את הנכסים יש לבחון כאן כהגנה על מזונות. התשובה אינה קובעת מתי הוצאה נעשית מופרזת.
+
+- [B'Mareh HaBazak Volume IX 47:6](https://www.sefaria.org/B'Mareh_HaBazak_Volume_IX.47.6) · ״אם האב נפטר ואין די בנכסים לפרנסת הבנים והבנות״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
+- [B'Mareh HaBazak Volume IX 47:6](https://www.sefaria.org/B'Mareh_HaBazak_Volume_IX.47.6) · ״הבנות מקבלות את מזונותיהן״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
+
 ## 112:11 · 8 ↔ 9 · שלב
 
 `gloss / sale` · מובא בשם מקור אחר
@@ -1160,6 +1202,12 @@
 
 - [Beit Shmuel 112:22](https://www.sefaria.org/Beit_Shmuel.112.22) · ״ובנכסים מועטים אין מוכרים לכתחלה״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 112:22](https://www.sefaria.org/Beit_Shmuel.112.22) · ״אחר שעמדו בדין מכרן קיים״ · Vilna, 1876 · Public Domain
+
+### במראה הבזק חלק ט מז על נכסים שאינם מספיקים לכל הילדים · יישום מוצע
+
+במראה הבזק מביאים את קדימות הבנות על פני הבנים כשאין די למזונות כולם. זו הזכות שנפגעת ממכירת הנכסים המועטים. מן הקדימות בחלוקת המזונות לבדה אין להסיק שמכר שכבר נעשה בטל.
+
+- [B'Mareh HaBazak Volume IX 47:6](https://www.sefaria.org/B'Mareh_HaBazak_Volume_IX.47.6) · ״הבנות מקבלות את מזונותיהן והבנים נשלחים "לחזר על הפתחים״ · B'Mareh HaBazak Machon Eretz Hemdah · CC-BY
 
 ## 113:2 · 9 ↔ 11 · דינים משלימים
 
@@ -1197,6 +1245,13 @@
 - [Chelkat Mechokek 113:19](https://www.sefaria.org/Chelkat_Mechokek.113.19) · ״שלא מחלה בהדיא אלא נתרצית ולקחה״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 113:18](https://www.sefaria.org/Beit_Shmuel.113.18) · ״בוגרת ולא נשאת״ · Vilna, 1876 · Public Domain
 
+### חתם סופר אה״ע חלק א קכז על תביעת פרנסה לאחר המרת נכסי האב · פירוש מפורש
+
+החתם סופר שולל בנסיבותיו נטילת דמי הבית מן האפוטרופוס ודן בטריפה לפרנסה מן הנכס המשועבד קודם לוויתור בבגרות. גם כשזכות הקטנה נשמרת צריך לברר מאילו נכסים תוכל להיפרע.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:127:4](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.127.4) · ״והני זוזי חליפי הבית נינהו״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:127:4](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.127.4) · ״ורק לפרנסה טורפי'״ · Pressburg, 1855-1864 · Public Domain
+
 ## 113:7 · 3 ↔ 7 · תחולה
 
 `main / protest` · יישום מוצע
@@ -1209,6 +1264,13 @@
 - [Chelkat Mechokek 113:19](https://www.sefaria.org/Chelkat_Mechokek.113.19) · ״מפני שהקטנה אינה בת מחילה״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 113:18](https://www.sefaria.org/Beit_Shmuel.113.18) · ״צריכה מחאה בעת הנישואין״ · Vilna, 1876 · Public Domain
 
+### חתם סופר אה״ע חלק א קכז על גיל הבת בשעת שתיקה · יישום מוצע
+
+החתם סופר מציב את הבגרות כגבול לדיונו בוויתור על הפרנסה. אין להסיק משם שקטנה שלא מחתה בנישואיה הפסידה או שמי שמחתה בנישואיה תצטרך לשוב ולמחות.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:127:4](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.127.4) · ״וכל זה אם לא בגרה הבת״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 1:127:4](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.127.4) · ״אבל אם בגרה ושתקה ע"ע וויתרה״ · Pressburg, 1855-1864 · Public Domain
+
 ## 113:7 · 10 ↔ 11 · תחולה
 
 `main / dowry` · פירוש מפורש
@@ -1219,6 +1281,12 @@
 בית שמואל מבהיר שהמשך מזונות עשוי לייתר מחאה לבוגרת שטרם נישאה ושמחאה משמרת את הפרנסה גם בלעדיו.
 
 - [Beit Shmuel 113:18](https://www.sefaria.org/Beit_Shmuel.113.18) · ״מכ"ש מחאה מהני בלא מזונות״ · Vilna, 1876 · Public Domain
+
+### חתם סופר אה״ע חלק א קכז על שתיקה מחוסר ידיעה · פירוש מפורש
+
+החתם סופר אינו מקבל אי ידיעת הדין כהסבר המציל את תביעת הבוגרת ששתקה במקרה שלפניו. אין בדבריו שלילת כוחה של מחאה מפורשת או הכרעה במי שממשיכים לזונה.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:127:4](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.127.4) · ״וויתרה אפי' שתקה מחמת שלא ידעה הדין״ · Pressburg, 1855-1864 · Public Domain
 
 ## 115:4 · 1 ↔ 3 · תחולה
 
@@ -1231,6 +1299,13 @@
 
 - [Turei Zahav on Shulchan Arukh, Even HaEzer 115:6](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Even_HaEzer.115.6) · ״במראה זרועותיה לבני אדם״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Turei Zahav on Shulchan Arukh, Even HaEzer 115:7](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Even_HaEzer.115.7) · ״במשחקת עם הבחורים״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### נודע ביהודה מהדורא קמא אה״ע נג על קול רם מחמת כבדות שמיעה · פירוש מפורש
+
+הנודע ביהודה מבחין בין תביעת תשמיש בקול הנשמע לשכנים מבחירה לבין צורך להגביה קול בגלל קשיי שמיעה. עצם השמיעה מבחוץ אינה מספיקה במקרה השני. זהו סייג לדוגמת הקולנית בלבד.
+
+- [Noda BiYehudah I, Even HaEzer 53:5](https://www.sefaria.org/Noda_BiYehudah_I,_Even_HaEzer.53.5) · ״אלא שהיא עושה כן מרצונה״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Even HaEzer 53:5](https://www.sefaria.org/Noda_BiYehudah_I,_Even_HaEzer.53.5) · ״אלא דכאן היא אנוסה בדבר״ · Noda BeYehuda Warsaw 1880 · Public Domain
 
 ## 115:6 · 10 ↔ 11 · שלב
 
@@ -1365,6 +1440,13 @@
 - [Chokhmat Shlomo on Shulchan Arukh, Even HaEzer 119:2](https://www.sefaria.org/Chokhmat_Shlomo_on_Shulchan_Arukh,_Even_HaEzer.119.2) · ״מדעתה ודאי דמותר לגרשה״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Turei Zahav on Shulchan Arukh, Even HaEzer 119:6](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Even_HaEzer.119.6) · ״זה דעת האגודה וק"ל״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 
+### שו״ת מהרי״ט חלק ב חו״מ צח על קנס שידוכין וגירושי הראשונה · פירוש מפורש
+
+המהרי״ט דוחה את הטענה שהמשודך יכול היה לגרש את אשתו הראשונה כדי לקיים את השידוך החדש ומביא את גינוי המשלח בזיווג ראשון. הדיון בקנס אינו קובע את דין הגירושין בהסכמת האשה הראשונה.
+
+- [Teshuvot Maharit, II, Choshen Mishpat 98:3](https://www.sefaria.org/Teshuvot_Maharit,_II,_Choshen_Mishpat.98.3) · ״וכי תימא יכול היה לגרש את הראשונה״ · Teshuvot Maharit, Lemberg 1861 · Public Domain
+- [Teshuvot Maharit, II, Choshen Mishpat 98:3](https://www.sefaria.org/Teshuvot_Maharit,_II,_Choshen_Mishpat.98.3) · ״שלא תהא כזאת בישראל לבגוד באשת נעוריו״ · Teshuvot Maharit, Lemberg 1861 · Public Domain
+
 ## 119:6 · 6 ↔ 7 · תחולה
 
 `main / divorce` · יישום מוצע
@@ -1484,6 +1566,12 @@
 - [Beit Shmuel 125:25](https://www.sefaria.org/Beit_Shmuel.125.25) · ״ול"ד לפירוד אותיות״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 125:29](https://www.sefaria.org/Beit_Shmuel.125.29) · ״דנעשה אחר הכתיבה מחמת הלחות״ · Vilna, 1876 · Public Domain
 
+### תיקון קודם לסיום הגט בתשובת הרא״ש מה יט · יישום מוצע
+
+הרא״ש מכשיר אות תלויה בין השורות שקוימה לפני נוסח הסיום. הדבר ממחיש את חשיבות מועד התיקון כשנעשתה השלמה בפועל. אין מכאן חיוב לתקן אותיות הנראות נוגעות אף שהן נפרדות.
+
+- [Teshuvot HaRosh 45:19:2](https://www.sefaria.org/Teshuvot_HaRosh.45.19.2) · ״ונתקיימה קודם שכתב כדת משה וישראל כשר הוא״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+
 ## 125:16 · 10 ↔ 11 · שיטות
 
 `gloss_opinion / divorce` · מובא בשם מקור אחר
@@ -1494,6 +1582,13 @@
 פתחי תשובה מציין שלא הוכרעה המחלוקת כאן ומביא את פרי תבואה המקל בעיגון אף קודם נתינה בניגוד לבית שמואל.
 
 - [Pitchei Teshuva on Shulchan Arukh, Even HaEzer 125:28](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Even_HaEzer.125.28) · ״הביא הרמ"א ז"ל ב' הדיעות בלי הכרעה״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### קריאת התינוק בתשובת הרא״ש מה יט · יישום מוצע
+
+הרא״ש מצרף את קריאת התינוק למנהג כתיבת האל״ף והלמ״ד יחד במילה ישראל. אין ראיה שקריאה לבדה מכשירה גם אות המנותקת במקום חיבורה כשאין חשש עיגון.
+
+- [Teshuvot HaRosh 45:19:2](https://www.sefaria.org/Teshuvot_HaRosh.45.19.2) · ״וינוקא דלא חכים ולא טפש יקרא ישראל״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
+- [Teshuvot HaRosh 45:19:2](https://www.sefaria.org/Teshuvot_HaRosh.45.19.2) · ״לא בעינן בגט כתיבה תמה כמו בס"ת״ · She'elot u'Teshuvot haRosh, Vilna, 1881 · Public Domain
 
 ## 125:16 · 10 ↔ 13 · תחולה
 
@@ -1549,6 +1644,13 @@
 - [Ba'er Hetev on Shulchan Arukh, Even HaEzer 126:3](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Even_HaEzer.126.3) · ״כי מי יוכל לסדר הגט בלשון אחר״ · Torat Emet 357 · CC-BY-NC
 - [Ba'er Hetev on Shulchan Arukh, Even HaEzer 126:3](https://www.sefaria.org/Ba'er_Hetev_on_Shulchan_Arukh,_Even_HaEzer.126.3) · ״בדיעבד שכבר ניתן הגט ג"כ כשר״ · Torat Emet 357 · CC-BY-NC
 
+### דרישת הכתיבה במשפטי עוזיאל ו יורה דעה עח · פירוש מפורש
+
+משפטי עוזיאל מפרש את המילה ספר בגט כספירת דברים ומסביר בכך את האפשרות להשתמש בכתבים ובלשונות שונים. הדיון באמצעי הכתיבה אינו קובע שינוי במנהג הארמית.
+
+- [Mishpetei Uziel, Volume VI, Yoreh De'ah 78:12](https://www.sefaria.org/Mishpetei_Uziel,_Volume_VI,_Yoreh_De'ah.78.12) · ״גבי גט לא בעינן כתיבה כהלכתה כדין ספר תורה״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+- [Mishpetei Uziel, Volume VI, Yoreh De'ah 78:12](https://www.sefaria.org/Mishpetei_Uziel,_Volume_VI,_Yoreh_De'ah.78.12) · ״כותבים הגט בכל כתב ובכל לשון״ · Mishpetei Uziel, Jerusalem, 1995-2005 · CC-BY-NC
+
 ## 126:49 · 2 ↔ 4 · תחולה
 
 `gloss / divorce` · יישום מוצע
@@ -1596,6 +1698,12 @@
 בית שמואל מיישם את חובת ציון מקום העדים גם כשכתבו במקום אחר כדי למנוע טענת עמנו הייתם.
 
 - [Beit Shmuel 128:2](https://www.sefaria.org/Beit_Shmuel.128.2) · ״דכתיבה היתה במקום אחר צריך להזכיר מקום החתימה״ · Vilna, 1876 · Public Domain
+
+### שם מקום העדים בנודע ביהודה קמא אבן העזר פז · פירוש מפורש
+
+הנודע ביהודה רואה שינוי בכתיב השם היהודי של העיר פילטץ כשינוי מקום עמידת העדים אף שנוסף שמה האחר. המקרה מברר מה צריך לזהות בשם המקום, ואינו דן בשינוי מקום הכתיבה לבדו.
+
+- [Noda BiYehudah I, Even HaEzer 87:6](https://www.sefaria.org/Noda_BiYehudah_I,_Even_HaEzer.87.6) · ״שינה שם ישראל והוי שינוי מקום עמידת העדים״ · Noda BeYehuda Warsaw 1880 · Public Domain
 
 ## 128:3 · 5 ↔ 7 · תחולה
 
@@ -1648,6 +1756,13 @@
 
 - [Turei Zahav on Shulchan Arukh, Even HaEzer 129:9](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Even_HaEzer.129.9) · ״דאע"פ שהיו נוהגין לכתוב בשטרות״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 
+### פירוש תשובת מהר״י מינץ בשו״ת חתם סופר אבן העזר ב מא · מובא בשם מקור אחר
+
+החתם סופר מסביר שהצעת שני גיטין מתייחסת לספק שיש לו בסיס. בלא סימן לכהונה הוא מאפשר נוסח סתמי כבר בתחילה, עניין נפרד מהכשר גט שנשמט ממנו תואר ידוע.
+
+- [Responsa Chatam Sofer, Even HaEzer 2:41:9](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.41.9) · ״אם יש ספק אם הוא כהן יש ליתן ב' גטין״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 2:41:9](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.41.9) · ״שיש מקום לפנינו לספק בו״ · Pressburg, 1855-1864 · Public Domain
+
 ## 129:9 · 2 ↔ 3 · שלב
 
 `gloss / nickname` · יישום מוצע
@@ -1678,6 +1793,12 @@
 - [Beit Shmuel 129:17](https://www.sefaria.org/Beit_Shmuel.129.17) · ״מיהו שינוי פוסל בו״ · Vilna, 1876 · Public Domain
 - [Beit Shmuel 129:18](https://www.sefaria.org/Beit_Shmuel.129.18) · ״יאמרו דאין זה המגרש״ · Vilna, 1876 · Public Domain
 
+### תשובת הרמ״א פד בשו״ת אדמת קודש אבן העזר נ · מובא בשם מקור אחר
+
+אדמת קודש מביא מהרמ״א שספק בנוסח המחבר בין שמות האב אינו מצדיק להסתפק מראש בשם אחד מכוח הכשר בדיעבד. מכאן טעם להקפיד על הפירוט גם כשהכינוי משותף, בלי לקבוע פסול בהשמטתו.
+
+- [Admat Kodesh, Even HaEzer 50:3](https://www.sefaria.org/Admat_Kodesh,_Even_HaEzer.50.3) · ״אבל לכתחיל' צריך לכתו' כל השמות אף באבי המגרש״ · Saloniki, 1756 · Public Domain
+
 ## 129:9 · 3 ↔ 4 · תחולה
 
 `gloss / nickname` · יישום מוצע
@@ -1689,6 +1810,12 @@
 
 - [Beit Shmuel 129:18](https://www.sefaria.org/Beit_Shmuel.129.18) · ״אז בוודאי קאי על אביו״ · Vilna, 1876 · Public Domain
 
+### טופס הסמ״ג בשו״ת אדמת קודש אבן העזר נ · מובא בשם מקור אחר
+
+אדמת קודש מביא טופס המצמיד כינוי לכל אחד משני השמות. הטופס מסביר כיצד לקיים את ההוראה לפרט כינויי אב ובן, אף שאינו מציין ששני הכינויים זהים.
+
+- [Admat Kodesh, Even HaEzer 50:3](https://www.sefaria.org/Admat_Kodesh,_Even_HaEzer.50.3) · ״אנא פ' המכונה פ' בן פ' המכונה פ'״ · Saloniki, 1756 · Public Domain
+
 ## 129:9 · 5 ↔ 6 · תחולה
 
 `gloss / divorce` · יישום מוצע
@@ -1699,6 +1826,13 @@
 לפי בית שמואל הקורא מייחס את הכינוי האחרון לאב. בכינוי משותף הייחוס נכון ואילו בכינוי הבן לבדו הוא מטעה.
 
 - [Beit Shmuel 129:18](https://www.sefaria.org/Beit_Shmuel.129.18) · ״אז בוודאי קאי על אביו״ · Vilna, 1876 · Public Domain
+
+### ייחוס הכינוי וייפ״ש בשו״ת אדמת קודש אבן העזר נ · מובא בשם מקור אחר
+
+אדמת קודש מביא ממהר״ם בן חביב שהקפדת מהרי״ל נוגעת לכינוי המתאים לשני השמות אך שייך בפועל לבן בלבד. כשהשם של האב אינו סובל כינוי זה כלל הוא מציע קריאה מקילה אף כשהכינוי בסוף.
+
+- [Admat Kodesh, Even HaEzer 50:3](https://www.sefaria.org/Admat_Kodesh,_Even_HaEzer.50.3) · ״דמצי קאי לאב ולבן״ · Saloniki, 1756 · Public Domain
+- [Admat Kodesh, Even HaEzer 50:3](https://www.sefaria.org/Admat_Kodesh,_Even_HaEzer.50.3) · ״אלא למגרש דוקא בזה הוא דהקפיד מהרי"ל ופסל הגט״ · Saloniki, 1756 · Public Domain
 
 ## 129:15 · 2 ↔ 3 · ניסוח
 
@@ -1746,6 +1880,13 @@
 - [Pitchei Teshuva on Shulchan Arukh, Even HaEzer 129:52](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Even_HaEzer.129.52) · ״באופן דאין ראיה מעליית ס"ת והחתימה איזה שם עיקר״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Pitchei Teshuva on Shulchan Arukh, Even HaEzer 129:52](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Even_HaEzer.129.52) · ״כותבין ישראל דמתקרי יוסף שם החולי עיקר״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 
+### חתימת סלאווע בשו״ת חתם סופר אבן העזר ב כז · יישום מוצע
+
+החתם סופר שוקל את החתימה בשם אחד ודוחה החמרה נוספת במקום עיגון. אין בתשובה כלל המכריע על סמך חתימה בודדת בכל התנגשות בין שם מובהק לשם שנוסף בחולי.
+
+- [Responsa Chatam Sofer, Even HaEzer 2:27:5](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.27.5) · ״שהיא חותמות עצמה באיגרת בשם סלאווע לחוד״ · Pressburg, 1855-1864 · Public Domain
+- [Responsa Chatam Sofer, Even HaEzer 2:27:5](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.2.27.5) · ״והכא בחשש עיגון כי האי אין לך דיעבד יותר מזה״ · Pressburg, 1855-1864 · Public Domain
+
 ## 129:34 · 3 ↔ 4 · תחולה
 
 `main / ending` · יישום מוצע
@@ -1775,6 +1916,13 @@
 
 - [Beit Shmuel 129:51](https://www.sefaria.org/Beit_Shmuel.129.51) · ״כותבים כמו שמדברים במקום נתינה״ · Vilna, 1876 · Public Domain
 - [Pitchei Teshuva on Shulchan Arukh, Even HaEzer 129:59](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Even_HaEzer.129.59) · ״אולי לא דברו כי אם בידעינן בודאי״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### הגייה מקומית בשו״ת חידושי הרי״ם אבן העזר לב · פירוש מפורש
+
+חידושי הרי״ם מציע שהכתיב פיגו שבבית שמואל שיקף הגייה בזמן או במקום אחר. הוא מסביר מדוע הגייה מוכרת משפיעה על הכתיב ומותיר את דין העדר הידיעה להוראה שבהגהה.
+
+- [Chiddushei HaRim Responsa, Even HaEzer 32:2](https://www.sefaria.org/Chiddushei_HaRim_Responsa,_Even_HaEzer.32.2) · ״כי כל אחד כתב לפי מדינתו״ · Warsaw, 1882 · Public Domain
+- [Chiddushei HaRim Responsa, Even HaEzer 32:2](https://www.sefaria.org/Chiddushei_HaRim_Responsa,_Even_HaEzer.32.2) · ״דאפשר אז היו מדגישין וקורין בחולם או שורק״ · Warsaw, 1882 · Public Domain
 
 ## 130:8 · 2 ↔ 3 · תחולה
 
@@ -1881,6 +2029,13 @@
 - [Beur HaGra on Shulchan Arukh, Even HaEzer 132:3](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Even_HaEzer.132.3) · ״שלא עבר כו' לחומרא״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Beit Shmuel 132:4](https://www.sefaria.org/Beit_Shmuel.132.4) · ״שמא אדם אחר עבר במקום זה ונפל ממנו״ · Vilna, 1876 · Public Domain
 
+### חשש השאלת כלי בנודע ביהודה תניינא אבן העזר סו · יישום מוצע
+
+הנודע ביהודה מציע לדון בנאמנות תלמיד חכם ובחשש ששכח השאלה, תוך הפניה לדין הגט האבוד. זוהי שאלה במסלול הזיהוי באמצעות כלי, שאינה נדרשת כשידוע ישירות שאיש לא עבר.
+
+- [Noda BiYehudah II, Even HaEzer 66:5](https://www.sefaria.org/Noda_BiYehudah_II,_Even_HaEzer.66.5) · ״לא חיישינן שהשאילו ושכח״ · Noda Bi-Yehudah Part II; Warsaw, 1880 · Public Domain
+- [Noda BiYehudah II, Even HaEzer 66:5](https://www.sefaria.org/Noda_BiYehudah_II,_Even_HaEzer.66.5) · ״ובט"ע מהדרינן לת"ח״ · Noda Bi-Yehudah Part II; Warsaw, 1880 · Public Domain
+
 ## 132:4 · 10 ↔ 11 · תחולה
 
 `main / identity` · פירוש מפורש
@@ -1921,6 +2076,13 @@
 
 - [Rif Gittin 49a:6](https://www.sefaria.org/Rif_Gittin.49a.6) · ״כדין פסול ופוסל שלא כדין אפילו ריח הגט אין בו״ · Vilna Edition · Public Domain
 
+### תשובת הרשב״א תקעג בשו״ת באר יצחק אבן העזר י · מובא בשם מקור אחר
+
+באר יצחק מביא מהרשב״א לשון בטלות גם בכפיית נכרים כדין ודן במעמד הגט בשיטות שונות. אין להסיק מלשון זו לבדה מה פסק הרשב״א בנפרד לגבי פסול האשה לכהונה.
+
+- [Be'er Yitzchak, Even HaEzer 10:53](https://www.sefaria.org/Be'er_Yitzchak,_Even_HaEzer.10.53) · ״ולשיטת הרשב"א בתשובה״ · Königsberg, 1858 · Public Domain
+- [Be'er Yitzchak, Even HaEzer 10:53](https://www.sefaria.org/Be'er_Yitzchak,_Even_HaEzer.10.53) · ״דגט מעושה כדין בעכו"ם בטל״ · Königsberg, 1858 · Public Domain
+
 ## 136:7 · 1 ↔ 2 · חריג
 
 `main / delivery` · יישום מוצע
@@ -1956,6 +2118,12 @@
 
 - [Beit Shmuel 138:2](https://www.sefaria.org/Beit_Shmuel.138.2) · ״דבעינן תרתי שיסייע בנטילתה גם יקרב אליה״ · Vilna, 1876 · Public Domain
 
+### פיקדון או שליחות בשו״ת חתם סופר אבן העזר א פב · יישום מוצע
+
+החתם סופר מציע שהגט המופקד בידי האשה אינו נעשה נתינה חדשה מעצם האמירה שתתגרש בו. הדבר מחדד מדוע נדרשת פעולה המיוחסת לבעל אף כשהגט נגיש לה, בלי לפסוק בפרטי ההטיה והסיוע.
+
+- [Responsa Chatam Sofer, Even HaEzer 1:82:19](https://www.sefaria.org/Responsa_Chatam_Sofer,_Even_HaEzer.1.82.19) · ״ולא נעשי' ידה כידו אבל שליח נעשה ידה כיד המשלח״ · Pressburg, 1855-1864 · Public Domain
+
 ## 138:3 · 4 ↔ 5 · נושא
 
 `gloss / divorce` · פירוש מפורש
@@ -1967,6 +2135,13 @@
 
 - [Turei Zahav on Shulchan Arukh, Even HaEzer 138:6](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Even_HaEzer.138.6) · ״וזו אין לה יד כיון שהיא ישינה״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Beur HaGra on Shulchan Arukh, Even HaEzer 138:7](https://www.sefaria.org/Beur_HaGra_on_Shulchan_Arukh,_Even_HaEzer.138.7) · ״דהא מינטר דאל"כ היאך מכשרינן שליח קבלה״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### דעת הישנה בנודע ביהודה קמא אורח חיים יט · יישום מוצע
+
+הנודע ביהודה לומד מדין הישנה על הצורך בדעת כשחצר פועלת משום יד. הנימוק נוגע לחצרה שלה ואינו מוכיח חסרון ביד שליח קבלה ער שמונה קודם לכן.
+
+- [Noda BiYehudah I, Orach Chaim 19:11](https://www.sefaria.org/Noda_BiYehudah_I,_Orach_Chaim.19.11) · ״אם נתן הגט לידה כשהיא ישינה אין כאן נתינה״ · Noda BeYehuda Warsaw 1880 · Public Domain
+- [Noda BiYehudah I, Orach Chaim 19:11](https://www.sefaria.org/Noda_BiYehudah_I,_Orach_Chaim.19.11) · ״וכן בחצר עיין בב"ש״ · Noda BeYehuda Warsaw 1880 · Public Domain
 
 ## 139:4 · 1 ↔ 3 · שלב
 
@@ -2107,3 +2282,10 @@
 
 - [Turei Zahav on Shulchan Arukh, Even HaEzer 140:13](https://www.sefaria.org/Turei_Zahav_on_Shulchan_Arukh,_Even_HaEzer.140.13) · ״דהא מסיר' הראשונה היתה כדרך הולכה״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
 - [Pitchei Teshuva on Shulchan Arukh, Even HaEzer 140:10](https://www.sefaria.org/Pitchei_Teshuva_on_Shulchan_Arukh,_Even_HaEzer.140.10) · ״מסופק אם לא הרמ"א חילק עליו״ · Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886 · Public Domain
+
+### שני שטרי שליחות בתשובת הריב״ש שכט · פירוש מפורש
+
+הריב״ש מבקש לברר מתי נמסר הגט עצמו. במסירה להולכה הוא מצריך מינוי קבלה מחודש של האשה ואילו מסירת שטר הולכה לבדו משאירה את מינויה הראשון. כך מתברר הקושי שמעלה הט״ז בלשון ההגהה.
+
+- [Teshuvot HaRivash 329:2](https://www.sefaria.org/Teshuvot_HaRivash.329.2) · ״אני נוטה שהכל תלוי בשעת נתינת הגט ליד השליח״ · Rivash Responsa, Vilna, 1879 · Public Domain
+- [Teshuvot HaRivash 329:2](https://www.sefaria.org/Teshuvot_HaRivash.329.2) · ״והיה צריך שתעשה האשה שליחות קבלה מחדש״ · Rivash Responsa, Vilna, 1879 · Public Domain
