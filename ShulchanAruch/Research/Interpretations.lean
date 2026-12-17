@@ -12,3 +12,4 @@ import ShulchanAruch.SederHaGet.Cases
 import ShulchanAruch.SederHalitzah.Cases
 import ShulchanAruch.ChoshenMishpat.Cases
 import ShulchanAruch.EvenHaEzer.ReviewCases
+import ShulchanAruch.ChoshenMishpat.ReviewCases

@@ -12,7 +12,7 @@ from urllib.request import urlopen
 from consistency import verify
 from profiles import ROOT, anchor, books, load, q
 
-SUPPORTED = {"eh": "EvenHaEzer"}
+SUPPORTED = {"eh": "EvenHaEzer", "cm": "ChoshenMishpat"}
 KEY = "siman seif a b"
 PAIR = KEY + " kind reading issue result_a result_b anchor_a anchor_b reason via sources left right note"
 STUDY = KEY + " key via sources title note"

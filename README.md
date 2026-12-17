@@ -26,9 +26,9 @@ Each seif has source quotations, editable readings and Lean checks. The new read
 | [Even HaEzer](results/eh/README.md) | 1,830 | 1,826 | 5,608 / 5,608 | 206 | [Scan](results/consistency/eh/README.md) · [Cases](ShulchanAruch/EvenHaEzer/Cases.lean) · [Alerts](results/consistency/eh/competition.md) · [Context](results/consistency/eh/context-review.md) |
 | [Seder HaGet](results/get/README.md) | 101 | 100 | 309 / 309 | 4 | [Scan](results/consistency/get/README.md) · [Cases](ShulchanAruch/SederHaGet/Cases.lean) |
 | [Seder Halitzah](results/halitzah/README.md) | 57 | 57 | 143 / 143 | 1 | [Scan](results/consistency/halitzah/README.md) · [Cases](ShulchanAruch/SederHalitzah/Cases.lean) |
-| [Choshen Mishpat](results/cm/README.md) | 3,692 | 3,644 | 11,158 / 11,158 | 291 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) |
+| [Choshen Mishpat](results/cm/README.md) | 3,692 | 3,644 | 11,158 / 11,158 | 291 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) · [Alerts](results/consistency/cm/competition.md) · [Context](results/consistency/cm/context-review.md) |
 
-Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Even HaEzer studies cover 3 alerts and 160 context comparisons. Questions remain open at 50:1, 118:19 and 164:6.
+Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Even HaEzer studies cover 3 alerts and 160 context comparisons. Questions remain open at 50:1, 118:19 and 164:6. The Choshen Mishpat studies cover 1 alert and 363 context comparisons. At 94:2 the original yes and no labels run opposite to the wording. The review preserves those labels and explains the discrepancy.
 
 Each operational row has a reading, question and result. In the Even HaEzer and Choshen Mishpat tables, these appear beside the quoted words as `reading / issue = result`. Within one seif, different results for the same issue can trigger a comparison. Different readings remain separate. The [registry](rules/consistency/books.json) requires complete mappings. Seifim that only point elsewhere remain in the index with zero operational rows.
 
@@ -116,7 +116,7 @@ Nine additional English passages are AI-assisted project drafts translated from 
 לשני הנספחים מספור עצמאי. לבדיקת סעיף בסדר הגט או בסדר חליצה משתמשים בסימן 1 לפני מספר הסעיף.
 
 * [אבן העזר](results/consistency/eh/README.md) · 5,608 שורות מעשיות ב־1,826 סעיפים ועוד 4 סעיפי הפניה. נבדקו 12,006 זוגות. מתוכם 1,254 עונים תשובות שונות לאותה שאלה. [התראות באותה שיטה](results/consistency/eh/conflict.md) · 3 בתנאים מפורשים ועוד [מקרים לבירור ההקשר](results/consistency/eh/context_conflict.md) · 160. [פערי כיסוי](results/consistency/eh/gap.md) · 0 מתוך 206 תחומים. [פירושים להתראות](results/consistency/eh/competition.md) · [בירור כל זוג תלוי הקשר](results/consistency/eh/context-review.md).
-* [חושן משפט](results/consistency/cm/README.md) · 11,158 שורות מעשיות ב־3,644 סעיפים ועוד 48 סעיפי הפניה. נבדקו 22,490 זוגות. מתוכם 2,018 עונים תשובות שונות לאותה שאלה. [התראות באותה שיטה](results/consistency/cm/conflict.md) · 1 בתנאים מפורשים ועוד [מקרים לבירור ההקשר](results/consistency/cm/context_conflict.md) · 363. [פערי כיסוי](results/consistency/cm/gap.md) · 0 מתוך 291 תחומים.
+* [חושן משפט](results/consistency/cm/README.md) · 11,158 שורות מעשיות ב־3,644 סעיפים ועוד 48 סעיפי הפניה. נבדקו 22,490 זוגות. מתוכם 2,018 עונים תשובות שונות לאותה שאלה. [התראות באותה שיטה](results/consistency/cm/conflict.md) · 1 בתנאים מפורשים ועוד [מקרים לבירור ההקשר](results/consistency/cm/context_conflict.md) · 363. [פערי כיסוי](results/consistency/cm/gap.md) · 0 מתוך 291 תחומים. [פירושים להתראות](results/consistency/cm/competition.md) · [בירור כל זוג תלוי הקשר](results/consistency/cm/context-review.md).
 
 ## בדיקת עקביות
 
