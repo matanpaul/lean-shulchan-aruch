@@ -3,7 +3,7 @@ import unittest
 from collections import Counter
 
 from book_review import (KEY, PAIR, ROOT, SOURCE, STUDY, SUPPORTED, baseline, bind,
-                         books, clean, followup, sha, source_index, table, text_passages,
+                         SCAN, books, clean, followup, print_audit, sha, source_index, table, text_passages,
                          verify_sources, witnesses)
 
 
@@ -94,6 +94,15 @@ class PairReviewTests(unittest.TestCase):
             for category in ("Responsa", "Commentary"):
                 self.assertGreaterEqual(len({v["ref"] for v in refs if v["category"] == category}), 2)
         followup(rows, sources, topics)
+        scans = list(table(ROOT / "rules/commentary/eh/facsimiles.tsv", SCAN))
+        report = print_audit(rows, topics, scans)
+        for phrase in ("לא חיישינן לעגמת נפש", "חיישינן לעגמת נפש דאב", "בודאי לא מהני",
+                       "בנשואה קידושין נמי הדרי"):
+            self.assertIn(phrase, report)
+        for invalid in (scans + scans[:1], [s for s in scans if s["siman"] != "50"],
+                        [dict(scans[0], a="99"), *scans[1:]]):
+            with self.assertRaises(ValueError):
+                print_audit(rows, topics, invalid)
         with self.assertRaises(ValueError):
             followup(rows, sources, topics[1:])
         with self.assertRaises(ValueError):
