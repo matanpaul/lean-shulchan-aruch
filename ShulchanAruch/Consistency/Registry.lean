@@ -13392,7 +13392,17 @@ def ydProfile (s k : Nat) : Profile :=
 
 private def cmChapter1 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "jurisdiction", "ordinary"⟩, ⟨2, "main", "jurisdiction", "ordained"⟩, ⟨3, "main", "jurisdiction", "ordained"⟩, ⟨4, "main", "jurisdiction", "ordained"⟩, ⟨5, "main", "jurisdiction", "ordained"⟩, ⟨6, "main", "jurisdiction", "ordinary"⟩], [], [⟨"jurisdiction", "main", [.anyOf [.fact "בזמן הזה"]]⟩]⟩
+  ⟨[⟨1, "main", "jurisdiction", "ordinary"⟩, ⟨2, "main", "jurisdiction", "ordained"⟩, ⟨3, "main", "jurisdiction", "ordained"⟩, ⟨4, "main", "jurisdiction", "ordained"⟩, ⟨5, "main", "jurisdiction", "ordained"⟩, ⟨6, "main", "jurisdiction", "ordinary"⟩], [], [⟨"jurisdiction", "main", [.anyOf [.fact "בזמן הזה"]]⟩]⟩,
+  ⟨[⟨1, "main", "injury_award", "no"⟩, ⟨2, "opinion", "medical_award", "no"⟩, ⟨3, "custom", "settlement", "compel"⟩], [], []⟩,
+  ⟨[⟨1, "main", "animal_injury", "no"⟩, ⟨3, "main", "theft", "principal"⟩, ⟨4, "gloss_opinion", "theft", "common_only"⟩, ⟨5, "gloss", "robbery", "restitution"⟩], [], []⟩,
+  ⟨[⟨1, "main", "indirect_damage", "hear"⟩, ⟨2, "gloss", "false_witnesses", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ban", "until_payment"⟩, ⟨2, "gloss", "consent", "exempt"⟩, ⟨3, "main", "seizure", "retain"⟩, ⟨4, "gloss", "valuation", "after_seizure"⟩, ⟨5, "gloss", "rabbinic_fines", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "insult", "ban"⟩], [], []⟩
+]
+
+private def cmChapter2 : Array Profile := #[
+  {},
+  ⟨[⟨3, "main", "punishment", "permitted"⟩, ⟨4, "main", "enforcement", "external"⟩, ⟨5, "gloss", "confiscation", "permitted"⟩, ⟨6, "main", "authority", "leaders"⟩, ⟨7, "gloss_custom", "town_leaders", "empowered"⟩, ⟨10, "opinion", "authority", "consensus"⟩, ⟨11, "gloss", "redistribution", "forbidden"⟩, ⟨12, "gloss_custom", "town_practice", "follow"⟩, ⟨13, "gloss", "penalty", "discretionary"⟩], [], []⟩
 ]
 
 private def cmChapter3 : Array Profile := #[
@@ -13401,6 +13411,20 @@ private def cmChapter3 : Array Profile := #[
   ⟨[⟨1, "main", "judgment", "invalid"⟩, ⟨2, "main", "judgment", "valid"⟩, ⟨3, "gloss", "single_expert", "no_compulsion"⟩, ⟨4, "main", "admission", "extrajudicial"⟩, ⟨5, "main", "amend_claims", "allowed"⟩, ⟨6, "main", "denial", "not_established"⟩, ⟨7, "main", "admission", "judicial"⟩, ⟨8, "main", "denial", "established"⟩, ⟨9, "main", "amend_claims", "denied"⟩], [], [⟨"judgment", "main", [.anyOf [.number "מספר הדיינים" .eq 1, .number "מספר הדיינים" .eq 2]]⟩]⟩,
   ⟨[⟨1, "main", "sit_alone", "allowed"⟩, ⟨2, "main", "companions", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "bench", "complete"⟩, ⟨2, "main", "bench_size", "more"⟩, ⟨3, "main", "qualifications", "scholars"⟩, ⟨4, "main", "participation", "forbidden"⟩, ⟨6, "main", "judgment", "invalid"⟩, ⟨7, "main", "rehearing", "allowed"⟩, ⟨8, "gloss", "royal_appointment", "ineffective"⟩, ⟨9, "gloss", "royal_appointment", "effective"⟩, ⟨10, "gloss_reported", "royal_appointment", "effective"⟩, ⟨12, "gloss", "accountability", "liable"⟩], [], [⟨"royal_appointment", "gloss", [.anyOf [.fact "רשות מלך נכרי בזמן הזה"]]⟩]⟩
+]
+
+private def cmChapter4 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "recovery", "permitted"⟩, ⟨2, "main", "force", "permitted"⟩, ⟨3, "gloss", "force_condition", "last_resort"⟩, ⟨4, "main", "debt_pledge", "forbidden"⟩, ⟨5, "gloss_opinion", "restriction", "loan"⟩, ⟨6, "gloss", "seizure", "permitted"⟩, ⟨7, "gloss_opinion", "seizure", "own_object"⟩, ⟨8, "gloss", "self_help", "personal"⟩, ⟨9, "gloss", "foreign_enforcement", "forbidden"⟩, ⟨10, "gloss", "emergency_recovery", "valid"⟩, ⟨11, "gloss_opinion", "self_help_scope", "harm"⟩, ⟨12, "gloss", "proof", "required"⟩, ⟨13, "gloss", "pledge_seizure", "permitted"⟩, ⟨14, "gloss", "community_actions", "permitted"⟩, ⟨15, "gloss", "possession", "community"⟩, ⟨16, "gloss", "pledge", "required"⟩, ⟨17, "gloss", "possession_scope", "taxes"⟩, ⟨18, "gloss", "preliminary_security", "required"⟩, ⟨19, "gloss", "scholar_pledge", "exempt"⟩, ⟨20, "gloss", "tax_enforcement", "external"⟩], [], []⟩
+]
+
+private def cmChapter5 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "holiday_hearing", "forbidden"⟩, ⟨2, "main", "judgment", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eve_hearing", "forbidden"⟩, ⟨2, "main", "default", "exempt"⟩, ⟨3, "gloss_opinion", "eve_hearing", "permitted"⟩, ⟨4, "gloss", "leniency", "monetary"⟩, ⟨5, "gloss", "ritual_leniency", "forbidden"⟩, ⟨6, "gloss", "regular_session", "forbidden"⟩, ⟨7, "gloss_custom", "occasional_session", "practiced"⟩, ⟨8, "main", "seasonal_summons", "forbidden"⟩, ⟨9, "main", "later_default", "liable"⟩, ⟨10, "gloss_opinion", "complaint", "defer"⟩, ⟨11, "gloss", "fraud", "expedite"⟩, ⟨12, "main", "night_start", "forbidden"⟩, ⟨13, "main", "night_finish", "permitted"⟩, ⟨14, "gloss_opinion", "night_judgment", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "session", "fifth_hour"⟩, ⟨2, "gloss", "sitting", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "afternoon_session", "defer"⟩, ⟨4, "main", "interruption", "defer"⟩, ⟨5, "gloss", "late_start", "interrupt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hearing_start", "robes"⟩], [], []⟩
 ]
 
 private def cmChapter6 : Array Profile := #[
@@ -13418,7 +13442,127 @@ private def cmChapter7 : Array Profile := #[
   ⟨[⟨1, "main", "compulsion", "denied"⟩, ⟨2, "main", "consultation", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "participation", "forbidden"⟩, ⟨2, "main", "participation", "forbidden"⟩, ⟨3, "main", "neutrality", "required"⟩, ⟨4, "main", "familiarity", "ideal"⟩, ⟨5, "gloss", "judgment", "valid"⟩, ⟨6, "gloss_reported", "judgment", "invalid"⟩, ⟨7, "gloss_reported", "participation", "allowed"⟩, ⟨8, "gloss", "recusal", "pious"⟩, ⟨9, "gloss", "participation", "allowed"⟩, ⟨10, "gloss", "participation", "allowed"⟩, ⟨11, "gloss", "appointment", "allowed"⟩, ⟨12, "gloss", "proof", "required"⟩, ⟨13, "gloss", "participation", "allowed"⟩], [], []⟩,
   ⟨[⟨1, "main", "joint_bench", "forbidden"⟩], [], []⟩,
-  ⟨[⟨1, "main", "eligibility", "invalid"⟩, ⟨2, "gloss", "kinship", "forbidden"⟩], [], []⟩
+  ⟨[⟨1, "main", "eligibility", "invalid"⟩, ⟨2, "gloss", "kinship", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wicked_colleague", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judges", "good_reputation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "interested_judge", "invalid"⟩, ⟨2, "main", "local_judges", "invalid"⟩, ⟨3, "gloss", "community_recovery", "permitted"⟩, ⟨4, "main", "tax_judges", "invalid"⟩, ⟨6, "gloss", "recusal_by_waiver", "permitted"⟩, ⟨7, "gloss", "tax_scope", "distinguish"⟩, ⟨8, "main", "local_judgment", "valid"⟩], [], []⟩
+]
+
+private def cmChapter8 : Array Profile := #[
+  {},
+  ⟨[⟨2, "main", "appointing_violation", "yes"⟩, ⟨3, "gloss", "communal_acceptance", "valid"⟩, ⟨4, "main", "bought_office", "dishonor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "decorum", "required"⟩, ⟨2, "main", "levity", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "office", "avoid"⟩, ⟨2, "main", "appointment", "reluctant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "arrogance", "forbidden"⟩, ⟨2, "main", "dignity", "required"⟩, ⟨3, "gloss", "drunkenness", "forbidden"⟩, ⟨5, "gloss", "unattended_office", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "messenger_insult", "forbidden"⟩, ⟨2, "gloss", "messenger_report", "permitted"⟩, ⟨3, "gloss", "property_damage", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter9 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "bribe", "forbidden"⟩, ⟨2, "main", "restitution", "required"⟩, ⟨3, "main", "judge", "valid"⟩, ⟨5, "gloss", "casual_borrowing", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift_recusal", "optional"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "court_fund", "practiced"⟩, ⟨2, "gloss", "advance_collection", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "benefit", "greed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "paid_rulings", "invalid"⟩, ⟨2, "main", "lost_wages", "equal"⟩, ⟨5, "main", "speculative_fee", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ignorant_student", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defense", "required"⟩, ⟨2, "main", "silence", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "correction", "respectful"⟩], [], []⟩
+]
+
+private def cmChapter10 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "deliberation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "senior_consultation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ruling", "when_needed"⟩, ⟨2, "main", "abstention", "praised"⟩], [], []⟩,
+  ⟨[⟨1, "main", "small_claim", "equal"⟩], [], []⟩
+]
+
+private def cmChapter11 : Array Profile := #[
+  {},
+  ⟨[⟨3, "main", "default_ban", "tomorrow"⟩, ⟨4, "gloss", "follow_court", "required"⟩, ⟨5, "gloss", "refusal", "ban"⟩, ⟨6, "main", "messenger", "credible"⟩, ⟨8, "main", "written_ban", "two"⟩, ⟨9, "gloss", "contempt", "ban"⟩, ⟨10, "gloss", "absence", "notify"⟩, ⟨11, "gloss", "neglect", "ban"⟩, ⟨12, "gloss_opinion", "ban", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "summons", "three"⟩, ⟨2, "gloss", "expert", "name"⟩, ⟨4, "main", "regular_session", "one"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "neighbor"⟩, ⟨2, "main", "default_ban", "evening"⟩, ⟨3, "gloss", "delivery", "presumed"⟩, ⟨5, "main", "notice", "personal"⟩, ⟨7, "main", "neighbor_notice", "invalid"⟩, ⟨8, "gloss", "neighbor_notice", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "absence_ban", "until_arrival"⟩, ⟨2, "main", "refusal_ban", "until_acceptance"⟩, ⟨3, "gloss", "ignorance_claim", "invalid"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "side_signature", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter12 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "withdrawal", "permitted"⟩, ⟨3, "main", "withdrawal", "forbidden"⟩, ⟨4, "main", "public_judge", "hear"⟩, ⟨5, "gloss", "strong_parties", "hear"⟩, ⟨7, "gloss_custom", "protest", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offer_settlement", "required"⟩, ⟨2, "main", "settlement", "preferred"⟩, ⟨3, "main", "settlement", "forbidden"⟩, ⟨4, "main", "mediation", "permitted"⟩, ⟨5, "main", "oath_settlement", "permitted"⟩, ⟨6, "gloss", "extra_concession", "voluntary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "orphan_waiver", "permitted"⟩, ⟨2, "main", "purpose", "peace"⟩], [], []⟩,
+  ⟨[⟨1, "main", "orphan_settlement", "enforce"⟩], [], []⟩,
+  ⟨[⟨1, "main", "equitable_ruling", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement_evasion", "forbidden"⟩, ⟨2, "gloss", "restitution", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "permitted"⟩, ⟨2, "main", "retraction", "forbidden"⟩, ⟨3, "opinion", "panel", "two"⟩, ⟨4, "gloss", "acquisition", "equivalent"⟩, ⟨5, "gloss_opinion", "undertaking", "specific"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver_acquisition", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "penalty_substitution", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "performance", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "coerced_retraction", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lost_proof", "reopen"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "waiver", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "arbitrators", "unanimous"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "invalid"⟩, ⟨2, "main", "debt_note", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "strict_adjudication", "avoided"⟩], [], []⟩
+]
+
+private def cmChapter13 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "third_judge", "select"⟩, ⟨2, "main", "consent", "exempt"⟩, ⟨3, "gloss", "impasse", "town_leaders"⟩, ⟨4, "gloss", "compulsion", "three"⟩, ⟨5, "gloss", "unfit_choice", "override"⟩, ⟨7, "gloss", "judges", "agree"⟩, ⟨8, "gloss_opinion", "third_judge", "exempt"⟩, ⟨9, "gloss_opinion", "five_judges", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "until_recording"⟩, ⟨2, "main", "recording", "consent"⟩, ⟨3, "gloss", "acquisition", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "written_pleas", "voluntary"⟩, ⟨2, "main", "submitted_pleas", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "family_objection", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness_judge", "replace"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consultation", "permitted"⟩, ⟨3, "gloss", "choice", "free"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partial_panel", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter14 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "venue", "local"⟩, ⟨2, "main", "ruling", "written"⟩, ⟨3, "gloss", "consultation", "nearby"⟩, ⟨4, "gloss", "superior_court", "creditor_choice"⟩, ⟨5, "gloss", "tort_claim", "transfer"⟩, ⟨7, "gloss", "empty_claim", "local_oath"⟩, ⟨8, "gloss", "high_court", "absent"⟩, ⟨9, "gloss_opinion", "high_court", "leading_court"⟩, ⟨12, "main", "expert_venue", "compel"⟩, ⟨13, "gloss", "claim", "substantiated"⟩, ⟨14, "main", "travel", "exempt"⟩, ⟨15, "opinion", "superior_court", "either_choice"⟩, ⟨16, "custom", "venue", "local"⟩, ⟨17, "main", "delay", "forbidden"⟩, ⟨18, "main", "extension", "third_day"⟩, ⟨19, "main", "visitor", "immediate"⟩, ⟨20, "main", "intercity_venue", "defendant"⟩, ⟨22, "main", "son", "follows_father"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scholar_drafting", "forbidden"⟩, ⟨2, "gloss", "cost", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "judge_choice", "permitted"⟩, ⟨2, "gloss", "refusal", "ban"⟩, ⟨3, "gloss", "attendance", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "suspected_bias", "explain"⟩, ⟨2, "gloss", "written_reasons", "required"⟩, ⟨3, "gloss_opinion", "written_reasons", "required"⟩, ⟨4, "gloss_opinion", "written_reasons", "no"⟩, ⟨5, "gloss_decision", "writing_deadline", "none"⟩, ⟨6, "gloss", "document", "claims_and_ruling"⟩, ⟨7, "gloss", "payment", "immediate"⟩, ⟨8, "gloss", "review", "higher_court"⟩, ⟨9, "gloss", "highest_court", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "expenses", "exempt"⟩, ⟨2, "main", "expenses", "liable"⟩, ⟨3, "opinion", "foreign_expenses", "exempt"⟩, ⟨4, "gloss_opinion", "foreign_expenses", "liable"⟩], [], []⟩
+]
+
+private def cmChapter15 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "priority", "arrival"⟩, ⟨2, "main", "precedence", "override"⟩, ⟨3, "gloss", "student", "priority"⟩, ⟨4, "gloss", "relative_interruption", "exempt"⟩, ⟨5, "gloss", "scholar_honor", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "widow_comparison", "orphan"⟩, ⟨2, "main", "scholar_comparison", "widow"⟩, ⟨3, "main", "gender_priority", "woman"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fraud_ruling", "forbidden"⟩, ⟨3, "main", "inquiry", "thorough"⟩, ⟨4, "gloss", "uncertain_answer", "accept"⟩, ⟨5, "main", "withdrawal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fraudulent_defendant", "investigate"⟩, ⟨2, "main", "expert_inference", "permitted"⟩, ⟨3, "gloss", "oath_inquiry", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credible_report", "investigate"⟩, ⟨2, "gloss", "trade_ban", "permitted"⟩, ⟨3, "gloss", "matchmaking_ban", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter16 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "proof", "thirty_days"⟩, ⟨2, "gloss", "payment", "required"⟩, ⟨3, "main", "later_proof", "reopen"⟩, ⟨4, "gloss", "delay", "limit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof_extension", "thirty_days"⟩, ⟨2, "main", "response", "await_proof"⟩, ⟨3, "main", "response", "required"⟩, ⟨4, "opinion", "oath", "final"⟩, ⟨5, "gloss", "delay", "forbidden"⟩, ⟨6, "gloss", "reply_extension", "as_needed"⟩, ⟨7, "gloss", "prompt_payment", "enforce"⟩], [], []⟩,
+  ⟨[⟨1, "main", "disclosure", "required"⟩, ⟨2, "gloss", "ban", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "production", "required"⟩, ⟨2, "main", "production", "exempt"⟩, ⟨3, "main", "denial_oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "copy", "provide"⟩], [], []⟩
+]
+
+private def cmChapter17 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "equality", "required"⟩, ⟨2, "main", "clothing", "equal"⟩, ⟨4, "main", "verdict", "stand"⟩, ⟨5, "gloss", "support", "standing"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scholar", "seated"⟩, ⟨2, "main", "lay_standing", "permitted"⟩, ⟨3, "gloss", "scholar_honor", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "custom", "seating", "practiced"⟩], [], []⟩,
+  ⟨[⟨3, "main", "objection", "upheld"⟩, ⟨5, "main", "partner", "choose_one"⟩], [], []⟩,
+  ⟨[⟨1, "main", "private_hearing", "forbidden"⟩, ⟨2, "gloss", "scope", "known"⟩, ⟨3, "gloss", "prior_hearing", "permitted"⟩, ⟨5, "main", "private_plea", "forbidden"⟩, ⟨6, "main", "scheduled_study", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "interpreted_pleas", "forbidden"⟩, ⟨2, "main", "interpreted_verdict", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claims", "repeat"⟩, ⟨2, "main", "decision", "after_review"⟩], [], []⟩,
+  ⟨[⟨3, "main", "verdict", "recheck"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assistance", "permitted"⟩, ⟨2, "main", "caution", "avoid_advocacy"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partiality", "forbidden"⟩, ⟨2, "main", "poor_favor", "forbidden"⟩, ⟨3, "main", "ruling", "immediate"⟩, ⟨4, "main", "litigants", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ruling", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rebuke_false_threat", "required"⟩, ⟨2, "gloss", "excessive_award", "forbidden"⟩, ⟨3, "gloss", "excessive_ruling", "reverse"⟩], [], []⟩
 ]
 
 private def cmChapter18 : Array Profile := #[
@@ -13438,6 +13582,780 @@ private def cmChapter19 : Array Profile := #[
   ⟨[⟨1, "main", "excommunication", "defer"⟩, ⟨2, "main", "excommunication", "impose"⟩, ⟨3, "main", "ban", "impose"⟩, ⟨4, "gloss", "excommunication", "immediate"⟩], [], [⟨"excommunication", "main", [.anyOf [.fact "קיבל הדין"], .anyOf [.fact "לא שילם"]]⟩]⟩
 ]
 
+private def cmChapter20 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "late_evidence", "reopen"⟩, ⟨2, "main", "denial", "prior"⟩, ⟨4, "main", "late_evidence", "invalid"⟩, ⟨5, "gloss", "silence", "distinguish"⟩, ⟨6, "gloss", "late_evidence", "reopen"⟩, ⟨9, "main", "outside_evidence", "deposited"⟩, ⟨10, "gloss_opinion", "deposited_deeds", "included"⟩, ⟨11, "main", "late_evidence", "reopen"⟩, ⟨14, "gloss", "deposit", "witnesses"⟩, ⟨15, "main", "excuse", "allow"⟩, ⟨16, "main", "comprehensive_denial", "binding"⟩, ⟨17, "main", "minor", "reopen"⟩, ⟨18, "gloss", "knowledge", "controls"⟩], [], []⟩
+]
+
+private def cmChapter21 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "deadline", "forfeit"⟩, ⟨2, "gloss", "extension", "no"⟩, ⟨3, "main", "unavoidable_delay", "exempt"⟩, ⟨4, "gloss", "forfeiture", "acquisition"⟩], [], []⟩
+]
+
+private def cmChapter22 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "disqualified_judge", "acceptable"⟩, ⟨2, "gloss", "acceptance", "explicit"⟩, ⟨3, "gloss", "escrow", "insufficient"⟩, ⟨4, "main", "single_witness", "multiple"⟩, ⟨5, "gloss", "single_witness", "single_only"⟩, ⟨6, "gloss", "retraction", "permitted"⟩, ⟨7, "gloss", "acquisition", "binding"⟩, ⟨8, "main", "retraction", "forbidden"⟩, ⟨9, "main", "retraction", "until_verdict"⟩, ⟨11, "gloss", "evidence", "final"⟩, ⟨12, "gloss", "error", "exception"⟩, ⟨13, "gloss_custom", "appointed_judges", "binding"⟩, ⟨14, "gloss", "denial", "oath"⟩, ⟨15, "gloss", "public_appointment", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foreign_judge", "invalid"⟩, ⟨2, "main", "litigation", "forbidden"⟩, ⟨3, "gloss", "retraction", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath_agreement", "binding"⟩, ⟨2, "main", "substituted_oath_retraction", "until_verdict"⟩, ⟨3, "main", "payment", "required"⟩, ⟨4, "main", "voluntary_oath", "binding"⟩, ⟨5, "main", "voluntary_oath_retraction", "until_verdict"⟩, ⟨6, "gloss", "exit", "final"⟩, ⟨7, "gloss_opinion", "exit", "not_final"⟩], [], []⟩
+]
+
+private def cmChapter23 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "judge", "credible_while_present"⟩, ⟨2, "main", "scope", "discretion"⟩, ⟨3, "main", "two_judges", "credible"⟩, ⟨4, "gloss", "arbitrator", "until_deadline"⟩, ⟨5, "gloss", "written_change", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter24 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "priority", "plaintiff"⟩, ⟨2, "main", "priority", "defendant"⟩, ⟨4, "gloss", "payment", "immediate"⟩, ⟨5, "gloss", "timing", "plaintiff"⟩], [], []⟩
+]
+
+private def cmChapter25 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "clear_error", "reverse"⟩, ⟨2, "gloss", "dissent", "proof"⟩, ⟨3, "main", "judge", "exempt"⟩, ⟨4, "gloss_opinion", "judge", "liable"⟩, ⟨5, "gloss", "ritual_expert", "qualified"⟩], [], []⟩,
+  ⟨[⟨3, "main", "ruling", "reverse"⟩, ⟨4, "main", "judge", "exempt"⟩, ⟨5, "gloss", "lay_panel", "expert"⟩, ⟨6, "gloss", "uncertain_collection", "forbidden"⟩, ⟨8, "gloss", "ritual_doubt", "by_severity"⟩, ⟨9, "gloss", "majority", "follow"⟩, ⟨10, "gloss", "precedent", "later"⟩, ⟨11, "gloss", "unknown_precedent", "exception"⟩], [], []⟩,
+  ⟨[⟨2, "main", "direct_transfer", "liable"⟩, ⟨3, "main", "ruling", "reverse"⟩, ⟨4, "main", "judge", "liable"⟩, ⟨5, "gloss_opinion", "ruling", "stands"⟩, ⟨6, "gloss", "waiver", "absent"⟩, ⟨7, "gloss", "judge", "exempt"⟩, ⟨8, "gloss", "refusal", "liable"⟩, ⟨9, "gloss", "majority", "two_thirds"⟩, ⟨10, "gloss", "majority", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unaccepted_judge", "invalid"⟩, ⟨2, "main", "judgment", "invalid"⟩, ⟨3, "main", "direct_transfer", "liable"⟩, ⟨4, "main", "causation", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mistaken_oath", "settlement"⟩, ⟨2, "main", "settlement", "invalid"⟩, ⟨3, "gloss", "mistake", "applies"⟩], [], []⟩
+]
+
+private def cmChapter26 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "foreign_court", "forbidden"⟩, ⟨3, "main", "foreign_law", "forbidden"⟩, ⟨4, "gloss", "ban", "permitted"⟩, ⟨5, "gloss", "discipline", "preferred"⟩, ⟨8, "gloss_opinion", "rehearing", "no"⟩, ⟨9, "gloss_other", "rehearing", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foreign_court", "permission"⟩, ⟨2, "gloss", "court_testimony", "permitted"⟩, ⟨3, "gloss", "refusal", "condition"⟩, ⟨4, "gloss", "authorization", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "forum_agreement", "invalid"⟩, ⟨2, "main", "foreign_litigation", "forbidden"⟩, ⟨3, "main", "charity_payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "forum_clause", "invalid"⟩, ⟨2, "main", "excess_loss", "liable"⟩, ⟨3, "gloss", "assignment", "last_resort"⟩], [], []⟩
+]
+
+private def cmChapter27 : Array Profile := #[
+  {},
+  ⟨[⟨3, "main", "divine_name", "lashes"⟩, ⟨4, "main", "judge", "extra_lashes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lashes", "exempt"⟩, ⟨2, "main", "dead_curse", "exempt"⟩, ⟨3, "main", "curse", "forbidden"⟩, ⟨4, "main", "discipline", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter28 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "testify", "required"⟩, ⟨4, "main", "civil_liability", "exempt"⟩, ⟨5, "main", "heavenly_liability", "liable"⟩, ⟨6, "gloss", "single_testimony", "prevent_violation"⟩, ⟨7, "gloss", "slander", "forbidden"⟩, ⟨8, "gloss", "hearsay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness_ban", "permitted"⟩, ⟨2, "gloss", "oath", "forbidden"⟩, ⟨3, "gloss", "emergency_oath", "permitted"⟩, ⟨5, "gloss_opinion", "relatives_testify", "required"⟩, ⟨6, "gloss_other", "relatives_testify", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "single_testimony", "forbidden"⟩, ⟨2, "main", "violation", "ban"⟩, ⟨3, "gloss", "damages", "exempt"⟩, ⟨4, "gloss", "false_testimony", "liable"⟩, ⟨5, "gloss", "ban", "exempt"⟩, ⟨6, "main", "withholding", "desecration"⟩, ⟨7, "gloss", "testify", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "single_testimony", "permitted"⟩, ⟨2, "gloss", "two_witnesses", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scholar_travel", "exempt"⟩, ⟨2, "gloss", "testimony", "at_home"⟩, ⟨3, "main", "prevention", "travel"⟩, ⟨4, "main", "witness_production", "claimant"⟩, ⟨7, "main", "witness_production", "defendant"⟩, ⟨8, "main", "scholar", "seated"⟩], [], []⟩,
+  ⟨[⟨1, "main", "understanding", "direct"⟩, ⟨2, "main", "interpreter", "permitted"⟩], [], []⟩,
+  ⟨[⟨3, "main", "warning", "public"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hearsay", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "second_witness", "compare"⟩], [], []⟩,
+  ⟨[⟨1, "main", "identical_words", "suspect"⟩, ⟨2, "main", "inquiry", "required"⟩, ⟨3, "gloss", "assent", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "written_testimony", "invalid"⟩, ⟨2, "gloss_custom", "written_testimony", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed_evidence", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "memory", "unlimited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prompting", "permitted"⟩, ⟨2, "main", "party_prompting", "forbidden"⟩, ⟨3, "main", "scholar_prompting", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "absent_testimony", "forbidden"⟩, ⟨2, "main", "absent_evidence", "invalid"⟩, ⟨3, "gloss", "repeat", "controls"⟩, ⟨4, "gloss_opinion", "absent_evidence", "valid"⟩, ⟨5, "gloss", "intimidated_witnesses", "accept"⟩, ⟨6, "gloss", "compulsion", "preferred"⟩, ⟨7, "gloss_opinion", "presence", "monetary"⟩, ⟨8, "gloss", "mediation", "anonymous"⟩, ⟨9, "gloss", "punishment", "presence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "illness", "accept"⟩, ⟨2, "main", "departure", "accept"⟩, ⟨3, "gloss", "notice", "required"⟩, ⟨4, "gloss", "sick_defendant", "presence"⟩, ⟨5, "gloss_opinion", "default", "accept"⟩, ⟨6, "gloss", "jurisdiction", "required"⟩, ⟨7, "gloss", "urgency", "accept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remote_notice", "required"⟩, ⟨2, "main", "remote_receipt", "permitted"⟩, ⟨3, "gloss", "urgent_receipt", "permitted"⟩, ⟨4, "gloss_custom", "urgent_receipt", "practiced"⟩, ⟨5, "gloss_custom", "advance_notice", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "absence", "claimant_only"⟩, ⟨2, "main", "defense", "accept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor_testimony", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "two_judges", "insufficient"⟩, ⟨2, "main", "receipt", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "panel", "three"⟩, ⟨2, "main", "unfit_judge", "invalid"⟩, ⟨3, "main", "record", "invalid"⟩, ⟨4, "gloss", "witnesses", "direct"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness_names", "preferred"⟩, ⟨2, "gloss", "omission", "harmless"⟩], [], []⟩,
+  ⟨[⟨1, "main", "community_rule", "valid"⟩, ⟨2, "gloss", "sanctions", "discretionary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "daylight", "required"⟩, ⟨2, "main", "night_receipt", "invalid"⟩, ⟨3, "gloss", "consent", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pleas", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "standing_receipt", "valid"⟩, ⟨2, "custom", "witness_seating", "practiced"⟩], [], []⟩
+]
+
+private def cmChapter29 : Array Profile := #[
+  {},
+  ⟨[⟨3, "main", "added_condition", "forbidden"⟩, ⟨4, "gloss_opinion", "added_condition", "permitted"⟩, ⟨5, "main", "clear_error", "correct"⟩, ⟨7, "main", "ambiguity", "reconcile"⟩, ⟨8, "gloss", "prior_silence", "retract"⟩], [], []⟩,
+  ⟨[⟨1, "main", "false_testimony", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nonobservation", "contradiction"⟩, ⟨2, "gloss", "contradiction", "no"⟩], [], []⟩
+]
+
+private def cmChapter30 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "inquiry", "exempt"⟩, ⟨2, "main", "fraud_inquiry", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "essential_conflict", "invalid"⟩, ⟨2, "main", "time_conflict", "invalid"⟩, ⟨3, "main", "commodity_conflict", "invalid"⟩, ⟨6, "gloss", "currency_claims", "both"⟩, ⟨7, "main", "floor_difference", "valid"⟩, ⟨8, "gloss", "visibility", "required"⟩, ⟨9, "main", "loan_payment", "hundred"⟩, ⟨11, "gloss", "barrel_claims", "both"⟩, ⟨12, "main", "barrel_payment", "lower"⟩, ⟨14, "main", "analogous_cases", "apply"⟩, ⟨15, "gloss", "testimony", "reconcile"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "seven_hundred"⟩, ⟨2, "main", "payment", "two_hundred"⟩, ⟨3, "main", "ambiguity", "lenient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contradiction", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "two_hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "observations", "combine"⟩, ⟨2, "main", "admissions", "combine"⟩, ⟨3, "gloss", "ritual_evidence", "combine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loans", "combine"⟩, ⟨2, "main", "clear_conflict", "oath"⟩, ⟨3, "gloss", "land_evidence", "combine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayments", "combine"⟩, ⟨2, "main", "payment", "one_hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separate_testimony", "combine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mixed_evidence", "combine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "courts", "combine"⟩, ⟨2, "gloss", "bystanders", "exclude"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judges", "combine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "complete_fact", "required"⟩, ⟨2, "main", "partial_fact", "invalid"⟩, ⟨4, "main", "complete_observations", "combine"⟩], [], []⟩,
+  ⟨[⟨3, "opinion", "knowledge_evidence", "valid"⟩, ⟨4, "gloss", "discoverability", "irrelevant"⟩], [], []⟩
+]
+
+private def cmChapter31 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "mixed_witnesses", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "lesser"⟩, ⟨2, "main", "first_deed", "collect"⟩, ⟨3, "main", "second_deed", "collect"⟩, ⟨4, "gloss_opinion", "separate_creditors", "swear"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debtors", "swear"⟩, ⟨2, "main", "first_deed", "collect"⟩, ⟨3, "main", "second_deed", "collect"⟩], [], []⟩,
+  ⟨[⟨2, "main", "later_witnesses", "accept"⟩, ⟨3, "main", "suspected_forgery", "signers"⟩], [], []⟩
+]
+
+private def cmChapter32 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "admission", "verbatim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "civil_liability", "exempt"⟩, ⟨2, "main", "heavenly_liability", "liable"⟩, ⟨3, "gloss", "debt", "absent"⟩, ⟨4, "gloss", "heavenly_liability", "exempt"⟩, ⟨5, "gloss", "falsehood", "forbidden"⟩, ⟨6, "gloss", "persuasion", "forbidden"⟩, ⟨7, "gloss", "scope", "third_party"⟩, ⟨8, "gloss", "restitution", "required"⟩, ⟨9, "gloss", "witnesses", "liable"⟩], [], []⟩
+]
+
+private def cmChapter33 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "unfit_judge", "invalid"⟩, ⟨2, "main", "friend_witness", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "third_first", "valid"⟩, ⟨2, "main", "second_second", "invalid"⟩, ⟨3, "main", "grandfather", "invalid"⟩, ⟨5, "main", "maternal_degree", "equal"⟩, ⟨7, "opinion", "third_first", "invalid"⟩, ⟨8, "gloss", "third_first", "invalid"⟩, ⟨9, "gloss_opinion", "disqualification_level", "rabbinic"⟩, ⟨10, "gloss_opinion", "maternal_disqualification", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spouse", "disqualified"⟩, ⟨3, "gloss", "marital_interest", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cousins_husbands", "valid"⟩, ⟨2, "gloss", "joint_signing", "avoided"⟩, ⟨3, "main", "sisters_husbands", "invalid"⟩, ⟨5, "main", "stepson", "valid"⟩, ⟨6, "opinion", "first_second_spouses", "valid"⟩, ⟨7, "gloss", "first_second_spouses", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "testify_for_his_relatives", "permitted"⟩, ⟨3, "main", "testify_for_her_relatives", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inlaws", "valid"⟩, ⟨2, "gloss_opinion", "judgment", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unrelated_stepbrothers", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spousal_degree", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fiance", "invalid"⟩, ⟨3, "gloss", "relatives", "valid"⟩, ⟨4, "gloss", "match", "interest"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relative_witness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "convert_kinship", "no"⟩], [], []⟩,
+  ⟨[⟨3, "gloss", "retrial", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "new_relative", "invalid"⟩, ⟨2, "main", "former_relative", "invalid"⟩, ⟨3, "main", "intervening_kinship", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "will", "invalid"⟩, ⟨2, "opinion", "will", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "financial_interest", "removable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantor_relatives", "invalid"⟩, ⟨2, "gloss", "victim_relatives", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "related_witnesses", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exclusive_appointment", "valid"⟩, ⟨3, "gloss", "ordinary_appointment", "insufficient"⟩, ⟨4, "gloss_custom", "relative_exclusion", "practiced"⟩], [], []⟩
+]
+
+private def cmChapter34 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "wicked_witness", "invalid"⟩, ⟨3, "main", "joint_testimony", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "serious_offender", "invalid"⟩, ⟨2, "gloss", "lesser_offense", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rabbinic_disqualification", "applies"⟩, ⟨2, "gloss_opinion", "rabbinic_disqualification", "gain_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burial_workers", "valid"⟩, ⟨3, "gloss", "mistaken_offender", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath_offender", "invalid"⟩, ⟨2, "opinion", "oath_offender", "past_only"⟩, ⟨3, "main", "future_oath", "valid"⟩, ⟨4, "gloss", "mistake_claim", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "butcher", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "thief", "invalid"⟩, ⟨3, "gloss", "accomplice", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "perjurer", "retroactive"⟩], [], []⟩,
+  ⟨[⟨1, "main", "impeachment", "date_confirmation"⟩, ⟨4, "main", "postdated_deed", "valid"⟩, ⟨5, "main", "disqualification", "from_signing"⟩, ⟨6, "main", "disqualification", "from_testimony"⟩, ⟨7, "gloss", "intentional_predating", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fixed_interest", "both"⟩, ⟨2, "main", "rabbinic_interest", "both"⟩, ⟨3, "gloss_opinion", "rabbinic_interest", "lender_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "orphan_trustee", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "funds", "foreign"⟩, ⟨2, "main", "lawful_loan", "presume"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rabbinic_theft", "invalid"⟩, ⟨3, "main", "shepherds", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "customs_collector", "invalid"⟩, ⟨3, "main", "tax_collector", "valid"⟩, ⟨4, "main", "overcharging", "invalid"⟩, ⟨5, "gloss_opinion", "customs", "discretionary"⟩, ⟨6, "gloss", "bias", "presumed"⟩, ⟨7, "gloss", "assessors", "impartial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "produce", "unfinished"⟩, ⟨2, "gloss_opinion", "produce", "finished"⟩, ⟨3, "main", "sharecropper", "valid"⟩], [], []⟩,
+  ⟨[⟨3, "main", "urban_pigeon_keeper", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness", "rabbinic_exclusion"⟩, ⟨2, "main", "conduct", "verify"⟩, ⟨4, "main", "careless_judge", "culpable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "disgraceful_conduct", "invalid"⟩, ⟨2, "gloss", "paid_testimony", "invalid"⟩, ⟨4, "gloss", "repayment", "restores"⟩, ⟨5, "gloss", "prior_knowledge", "condition"⟩, ⟨6, "gloss", "observation_fee", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foreign_witness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "informer_threat", "invalid"⟩], [], []⟩,
+  ⟨[⟨3, "main", "witness", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "informer", "invalid"⟩, ⟨2, "gloss", "repentance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "biblical_disqualification", "immediate"⟩, ⟨2, "gloss", "proof", "certain"⟩, ⟨3, "gloss", "doubt", "insufficient"⟩, ⟨5, "gloss", "prior_testimony", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "exempt"⟩, ⟨3, "main", "inadvertence", "warn"⟩, ⟨4, "main", "sabbath_violation", "notify"⟩, ⟨6, "main", "unknown_disqualification", "notify"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_disqualification", "no"⟩, ⟨3, "gloss", "selection", "avoided"⟩, ⟨5, "gloss", "marital_testimony", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "borrower_testimony", "valid"⟩, ⟨2, "main", "partial_testimony", "valid"⟩, ⟨3, "gloss", "victim_testimony", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "combined_testimony", "valid"⟩, ⟨2, "gloss", "two_claimants", "valid"⟩, ⟨3, "gloss_opinion", "combined_testimony", "invalid"⟩, ⟨4, "gloss", "prior_testimony", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repentance", "restores"⟩, ⟨2, "main", "disqualification", "uncertain"⟩, ⟨3, "main", "testimony", "forbidden"⟩, ⟨4, "gloss", "distinct_offenses", "combine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lashes", "restore"⟩, ⟨2, "main", "rehabilitation", "repentance"⟩, ⟨3, "main", "interest", "return"⟩, ⟨4, "gloss", "rehabilitation", "habitual_only"⟩, ⟨5, "gloss", "occasional_theft", "restitution"⟩, ⟨6, "gloss", "restitution", "voluntary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dice", "break"⟩, ⟨3, "main", "gambling", "abandon"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pigeons", "abandon"⟩, ⟨2, "gloss_opinion", "winnings", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sabbatical_profits", "donate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath_offender", "disclose"⟩, ⟨2, "gloss", "other_offense", "pledge"⟩, ⟨3, "gloss", "retention", "condition"⟩, ⟨4, "gloss", "dismissal", "butcher_standard"⟩], [], []⟩,
+  ⟨[⟨1, "main", "butcher", "prove_reform"⟩], [], []⟩,
+  ⟨[⟨1, "main", "perjurer", "refuse_payment"⟩], [], []⟩
+]
+
+private def cmChapter35 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "minor", "invalid"⟩, ⟨2, "main", "maturity", "presumed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "adult", "valid"⟩, ⟨2, "main", "testimony", "defer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land_testimony", "invalid"⟩, ⟨2, "main", "movables_testimony", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "childhood_memory", "limited"⟩, ⟨2, "opinion", "handwriting", "accept"⟩, ⟨3, "main", "other_handwriting", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "childhood_memory", "credible"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "single_witness", "valid"⟩, ⟨3, "main", "sabbath_limit", "credible"⟩, ⟨5, "main", "rabbinic_memory", "credible"⟩, ⟨6, "gloss", "family_sign", "credible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prior_observation", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "incapacity", "invalid"⟩, ⟨3, "main", "persistent_disorder", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "lucid_interval", "valid"⟩, ⟨4, "gloss", "scrutiny", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "capacity", "judicial_assessment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deaf_witness", "invalid"⟩, ⟨3, "main", "hearing_capacity", "required"⟩, ⟨4, "main", "written_testimony", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "blind_witness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "endpoint_disability", "invalid"⟩, ⟨2, "main", "intervening_disability", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "woman", "invalid"⟩, ⟨2, "main", "doubtful_witness", "invalid"⟩, ⟨3, "gloss", "scarce_witnesses", "exclude"⟩, ⟨4, "gloss_opinion", "scarce_witnesses", "accept"⟩, ⟨5, "gloss", "assault_evidence", "accept"⟩], [], []⟩
+]
+
+private def cmChapter36 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "witness_group", "invalid"⟩, ⟨2, "main", "disqualification", "intent"⟩, ⟨3, "gloss", "mutual_knowledge", "exempt"⟩, ⟨4, "main", "incidental_observer", "valid"⟩, ⟨5, "gloss", "deed_writing", "forbidden"⟩, ⟨6, "opinion", "disqualification", "intent_and_testimony"⟩, ⟨7, "gloss", "oral_retestimony", "permitted"⟩, ⟨8, "gloss", "designated_witnesses", "valid"⟩], [], []⟩,
+  ⟨[⟨3, "opinion", "unaware_witness", "valid"⟩, ⟨4, "main", "ignorance_claim", "invalid"⟩, ⟨5, "other_opinion", "unaware_witness", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter37 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "interested_witness", "invalid"⟩, ⟨2, "main", "partner", "divest"⟩, ⟨3, "main", "creditor_indemnity", "required"⟩, ⟨4, "main", "other_warranty", "exclude"⟩, ⟨5, "main", "separate_share", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sharecropper", "invalid"⟩, ⟨3, "main", "sharecropper", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "late_interest_claim", "invalid"⟩, ⟨2, "gloss", "prior_interest", "disqualifies"⟩], [], []⟩,
+  ⟨[⟨3, "main", "admitting_partner", "fully_liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separate_debtors", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partner", "single_witness"⟩, ⟨4, "main", "partners", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signer_purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "arbitrators", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "treasurers", "valid"⟩, ⟨2, "gloss", "relatives", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "future_benefit", "eligible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debtor_witness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tenant", "valid"⟩, ⟨2, "main", "tenant", "invalid"⟩, ⟨3, "main", "tenant", "valid"⟩, ⟨4, "gloss", "unproven_tenancy", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "creditor_witness", "invalid"⟩, ⟨2, "main", "creditor_witness", "valid"⟩, ⟨3, "gloss_opinion", "direct_guarantor", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "first_buyer", "alternate_land"⟩, ⟨2, "gloss", "second_buyer", "alternate_land"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seller", "invalid"⟩, ⟨2, "gloss", "buyer_claim", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "movable_seller", "valid"⟩, ⟨3, "main", "movable_collection", "no"⟩, ⟨4, "gloss", "alleged_thief", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "victim", "invalid"⟩, ⟨3, "main", "land_sale", "invalid"⟩, ⟨4, "main", "abandoned_cloak", "valid"⟩, ⟨5, "main", "living_thief", "invalid"⟩, ⟨6, "main", "inherited_cloak", "invalid"⟩, ⟨8, "main", "estate_claim", "disqualifies"⟩, ⟨10, "gloss", "ownership_admission", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "divestment", "acquisition"⟩, ⟨2, "gloss_opinion", "divestment", "substitute_needed"⟩, ⟨3, "gloss_decision", "divestment", "substitute_needed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "local_judges", "invalid"⟩, ⟨3, "gloss", "synagogue", "disqualified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "local_witnesses", "invalid"⟩, ⟨2, "main", "fixed_donation", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "interest", "judge_assesses"⟩], [], []⟩,
+  ⟨[⟨1, "main", "community_witnesses", "valid"⟩, ⟨2, "gloss", "custom", "majority"⟩], [], []⟩
+]
+
+private def cmChapter38 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "debtor", "exempt"⟩, ⟨2, "main", "retraction", "invalid"⟩, ⟨3, "main", "witnesses", "liable"⟩, ⟨4, "gloss", "impeachment_penalties", "suspended"⟩], [], []⟩
+]
+
+private def cmChapter39 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "lien", "written_or_acquired"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reconsult", "required"⟩, ⟨2, "opinion", "reconsult", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "authorized"⟩, ⟨2, "main", "posthumous_writing", "permitted"⟩, ⟨3, "main", "heirs_writing", "permitted"⟩, ⟨4, "opinion", "late_writing", "forbidden"⟩, ⟨6, "gloss", "unsolicited_record", "memorandum"⟩, ⟨7, "gloss_opinion", "unsolicited_record", "authenticated"⟩, ⟨8, "gloss", "release_authorization", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "writing", "forbidden"⟩, ⟨3, "main", "refund", "enforce"⟩, ⟨4, "main", "court_record", "permitted"⟩, ⟨5, "main", "witness_writing", "forbidden"⟩, ⟨6, "other_opinion", "writing", "permitted"⟩, ⟨7, "opinion", "creditor_presence", "required"⟩, ⟨8, "main", "absent_writing", "forbidden"⟩, ⟨9, "gloss_opinion", "absent_writing", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "designation", "exempt"⟩, ⟨2, "main", "incidental_writing", "forbidden"⟩, ⟨3, "main", "repayment", "credible"⟩, ⟨5, "main", "early_collection", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unsigned_deed", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission_record", "forbidden"⟩, ⟨3, "main", "admission_record", "permitted"⟩, ⟨4, "gloss", "witness_declaration", "exempt"⟩, ⟨5, "main", "identification", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "admission_record", "permitted"⟩], [], []⟩,
+  ⟨[⟨2, "main", "repayment", "oath"⟩, ⟨3, "main", "admission_record", "forbidden"⟩, ⟨4, "gloss", "written_judgment", "withhold"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment_claim", "invalid"⟩, ⟨2, "gloss", "delay", "presumed_payment"⟩, ⟨3, "gloss", "repayment_claim", "valid"⟩, ⟨4, "gloss", "notice", "presumed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authorization", "presumed"⟩, ⟨2, "opinion", "authorization", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court_admission", "uncertain"⟩, ⟨2, "main", "deed_status", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "borrower_copy", "permitted"⟩, ⟨2, "gloss", "creditor_objection", "respect"⟩, ⟨3, "main", "debtor_presence", "required"⟩, ⟨6, "main", "conditional_writing", "forbidden"⟩, ⟨8, "gloss", "immediate_lien", "sufficient"⟩, ⟨9, "main", "delivery_method", "in_person"⟩, ⟨12, "gloss", "delivery", "creditor"⟩, ⟨13, "gloss", "delivery", "debtor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "second_creditor", "acquires"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor_deed", "forbidden"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "lender_retraction", "permitted"⟩, ⟨2, "gloss", "lender_retraction", "forbidden"⟩, ⟨3, "main", "fee", "debtor"⟩, ⟨4, "gloss", "replacement_fee", "creditor"⟩], [], []⟩
+]
+
+private def cmChapter40 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "undertaking", "binding"⟩, ⟨2, "main", "payment", "required"⟩, ⟨4, "gloss", "written_undertaking", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "handwritten_deed", "valid"⟩, ⟨2, "main", "delivery_witnesses", "sufficient"⟩], [], []⟩
+]
+
+private def cmChapter41 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "worn_deed", "authenticate"⟩, ⟨2, "gloss_opinion", "erased_deed", "authenticate"⟩, ⟨3, "main", "witness_replacement", "forbidden"⟩, ⟨4, "main", "court_replacement", "record"⟩, ⟨5, "main", "collection", "permitted"⟩, ⟨6, "main", "missing_attestation", "verify"⟩, ⟨8, "gloss", "unverified_deed", "unconfirmed"⟩, ⟨9, "opinion", "destruction", "record"⟩, ⟨11, "main", "gift_replacement", "permitted"⟩, ⟨12, "gloss", "date", "original"⟩, ⟨13, "main", "warranty", "limit_recovery"⟩], [], []⟩,
+  ⟨[⟨1, "main", "erasure", "accidental"⟩, ⟨2, "main", "deliberate_erasure", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lost_deed", "no_replacement"⟩, ⟨2, "main", "copy", "original_required"⟩, ⟨3, "main", "loss", "destruction_proof"⟩, ⟨4, "gloss", "gift_replacement", "permitted"⟩, ⟨5, "gloss", "will_extract", "permitted"⟩, ⟨7, "main", "third_party_loss", "replace"⟩, ⟨10, "main", "travel_copy", "deposit_original"⟩, ⟨11, "main", "original", "return"⟩, ⟨13, "gloss", "transcription", "verbatim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment", "oath"⟩, ⟨2, "main", "early_payment", "oath"⟩, ⟨3, "main", "deposit_defense", "invalid"⟩, ⟨4, "gloss", "siege_loss", "replace"⟩], [], []⟩
+]
+
+private def cmChapter42 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "alterable_deed", "forbidden"⟩, ⟨2, "main", "collection", "invalid"⟩, ⟨3, "gloss", "acquisition_deed", "valid"⟩, ⟨4, "gloss", "folded_deed", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "language", "any"⟩], [], []⟩,
+  ⟨[⟨1, "main", "letters", "inspect"⟩, ⟨3, "main", "spacing", "uniform"⟩, ⟨4, "main", "signatures", "after_review"⟩, ⟨5, "main", "judge", "compare"⟩, ⟨6, "main", "irregularity", "investigate"⟩, ⟨7, "gloss", "erasure", "presume"⟩, ⟨8, "main", "coercion", "permitted"⟩, ⟨9, "opinion", "scrutiny", "heirs_and_buyers"⟩, ⟨10, "main", "unraised_defense", "exclude"⟩], [], []⟩,
+  ⟨[⟨1, "main", "line_end_numbers", "avoided"⟩, ⟨3, "gloss", "full_number", "permitted"⟩, ⟨4, "main", "repetition", "required"⟩, ⟨5, "gloss", "alterable_deed", "invalid"⟩, ⟨6, "gloss", "unalterable_numerals", "valid"⟩], [], []⟩,
+  ⟨[⟨3, "main", "contradiction", "lower"⟩, ⟨4, "gloss", "last_line", "against_holder"⟩, ⟨5, "gloss", "erased_total", "invalid"⟩, ⟨6, "opinion", "contradiction", "itemization"⟩, ⟨8, "main", "ambiguous_amount", "minimum"⟩], [], []⟩,
+  ⟨[⟨1, "main", "two_erased_letters", "invalid"⟩, ⟨2, "main", "one_letter", "restore"⟩, ⟨3, "main", "omission", "lower"⟩], [], []⟩,
+  ⟨[⟨5, "main", "collection", "lesser"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "retain"⟩, ⟨2, "gloss", "receipt", "favor_holder"⟩], [], []⟩,
+  ⟨[⟨1, "main", "interpretation", "preserve"⟩, ⟨2, "main", "deadline", "next_festival"⟩, ⟨3, "gloss_opinion", "interpretation", "exclude_error"⟩, ⟨4, "gloss", "mistaken_gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ambiguity", "favor_holder"⟩, ⟨2, "gloss", "ordinary_sense", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "amount", "two"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "two_and_oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "silver", "smallest"⟩, ⟨2, "main", "coin", "smallest"⟩, ⟨3, "main", "silver_dinars", "two"⟩, ⟨4, "main", "silver_value", "two_gold"⟩, ⟨5, "main", "gold_fragments", "two_gold"⟩, ⟨6, "main", "silver_fragments", "two_silver"⟩, ⟨7, "main", "gold", "smallest"⟩, ⟨8, "main", "gold_coin", "local"⟩, ⟨9, "main", "gold_value", "two_silver"⟩, ⟨10, "gloss", "current_payment", "lesser"⟩], [], []⟩,
+  ⟨[⟨3, "main", "currency", "local"⟩, ⟨4, "gloss", "currency", "lesser"⟩, ⟨5, "main", "denomination", "debtor_choice"⟩], [], []⟩,
+  ⟨[⟨1, "main", "account", "local_custom"⟩, ⟨2, "main", "perutot", "exclude"⟩, ⟨4, "gloss", "foster_kinship", "valid"⟩, ⟨5, "gloss", "terminology", "preferred"⟩], [], []⟩
+]
+
+private def cmChapter43 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "prior_buyers", "exempt"⟩, ⟨2, "main", "undated_deed", "valid"⟩, ⟨3, "main", "buyer_collection", "forbidden"⟩, ⟨4, "opinion", "buyer_collection", "permitted"⟩, ⟨5, "gloss", "undated_receipt", "valid"⟩], [], []⟩,
+  ⟨[⟨3, "main", "abbreviated_date", "valid"⟩, ⟨4, "gloss", "missing_digits", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "omitted_thousands", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "weekday_omission", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "date_wording", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "handwritten_date", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "predated_deed", "invalid"⟩, ⟨3, "main", "collection", "free_assets"⟩, ⟨5, "main", "denial", "discredited"⟩, ⟨6, "gloss_opinion", "collection", "none"⟩], [], []⟩,
+  ⟨[⟨3, "gloss_opinion", "date_correction", "credible"⟩, ⟨4, "gloss", "ordinary_error", "credible"⟩, ⟨5, "other_gloss", "ordinary_error", "rejected"⟩, ⟨6, "main", "deliberate_predating", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "predated_gift", "invalid"⟩, ⟨2, "main", "corrected_deed", "permitted"⟩, ⟨3, "main", "recipient_error_claim", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "disclosed_signing_delay", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "date", "delivery"⟩], [], []⟩,
+  ⟨[⟨1, "main", "postdated_deed", "valid"⟩, ⟨3, "main", "later_assets_clause", "required"⟩, ⟨5, "main", "disclosed_delay", "valid"⟩, ⟨6, "gloss", "intentional_delay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "postdated_loan", "valid"⟩, ⟨2, "main", "postdated_sale", "invalid"⟩, ⟨5, "main", "explicit_delay", "valid"⟩, ⟨6, "gloss", "intentional_delay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sabbath_date", "valid"⟩, ⟨2, "opinion", "creditor_oath", "required"⟩, ⟨3, "main", "unverified_deed", "proof"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "presumed_on_date"⟩], [], []⟩,
+  ⟨[⟨1, "main", "night_drafting", "valid"⟩, ⟨2, "main", "night_signing", "invalid"⟩, ⟨3, "main", "continuous_transaction", "valid"⟩, ⟨4, "main", "scope", "no_acquisition"⟩, ⟨5, "main", "acquisition", "valid"⟩, ⟨6, "main", "date", "acquisition"⟩, ⟨7, "main", "date", "writing"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "continuous_transaction", "loans_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "date", "match_event"⟩, ⟨2, "gloss", "general_wording", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "invented_date", "forbidden"⟩, ⟨2, "opinion", "month_third", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "place", "signing"⟩, ⟨2, "main", "scope", "writing_date"⟩, ⟨3, "main", "place", "acquisition"⟩], [], []⟩,
+  ⟨[⟨2, "main", "currency", "same_or_specified"⟩, ⟨3, "main", "place", "original"⟩], [], []⟩,
+  ⟨[⟨1, "main", "missing_place", "valid"⟩], [], []⟩,
+  ⟨[⟨3, "main", "priority", "specific_date"⟩, ⟨4, "main", "mutual_authorization", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt", "match_amount"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "cancels"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt", "prevails"⟩], [], []⟩,
+  ⟨[⟨1, "main", "day", "exclusive"⟩, ⟨2, "main", "collection", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "unspecified_adar"⟩, ⟨2, "main", "priority", "earlier_day"⟩, ⟨4, "main", "deadline", "vow_rules"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deadline", "majority_interval"⟩], [], []⟩
+]
+
+private def cmChapter44 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "last_line", "repeat"⟩, ⟨3, "gloss", "last_line_evidence", "ignore"⟩, ⟨5, "main", "omission", "valid"⟩, ⟨6, "gloss_opinion", "omission", "invalid"⟩, ⟨9, "gloss", "adverse_line", "accept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "last_line", "handwritten_only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "last_lines", "exclude"⟩, ⟨3, "gloss", "parallel_signatures", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "last_line", "accept"⟩, ⟨2, "gloss", "repetition", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "alterations", "authenticate"⟩, ⟨2, "gloss", "formula", "exempt"⟩, ⟨3, "main", "unauthenticated_erasure", "ignore"⟩, ⟨4, "gloss_opinion", "unauthenticated_erasure", "invalidates"⟩, ⟨5, "main", "essential_erasure", "invalid"⟩, ⟨6, "main", "erased_date", "undated"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reverse_erasure", "valid_with_warning"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "correction", "same_script"⟩], [], []⟩,
+  ⟨[⟨1, "main", "penultimate_erasure", "invalid"⟩, ⟨2, "main", "blank_line", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "last_line", "accept"⟩, ⟨2, "main", "closing_formula", "required"⟩, ⟨3, "main", "duplicate_formula", "valid"⟩, ⟨4, "gloss", "duplication", "avoided"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unlocated_correction", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "correction", "resign"⟩, ⟨2, "gloss", "repeated_signature", "valid"⟩], [], []⟩
+]
+
+private def cmChapter45 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "signature", "below"⟩], [], []⟩,
+  ⟨[⟨1, "main", "chief_judge", "rely_on_scribe"⟩, ⟨2, "gloss", "substitute_scribe", "insufficient"⟩, ⟨3, "main", "reading", "personal"⟩, ⟨4, "gloss_opinion", "reading", "two_readers"⟩, ⟨5, "gloss", "translation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unread_signature", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "traced_signature", "invalid"⟩, ⟨2, "gloss_opinion", "traced_signature", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scribe_signature", "valid"⟩, ⟨2, "main", "scribe_signature", "invalid"⟩, ⟨3, "gloss", "oral_verification", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spacing", "limit"⟩, ⟨2, "main", "two_lines", "invalid"⟩, ⟨4, "main", "ink_filling", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "blocked"⟩, ⟨2, "main", "denial", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "line_size", "witness_script"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gap", "two_lines_three_spaces"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "partial_gap", "invalid"⟩, ⟨2, "main", "horizontal_signing", "invalid"⟩, ⟨3, "gloss", "remaining_space", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "blank", "blacken"⟩, ⟨2, "main", "cut_space", "invalid"⟩, ⟨3, "main", "vertical_signatures", "valid"⟩, ⟨4, "main", "horizontal_signatures", "invalid"⟩], [], []⟩,
+  ⟨[⟨3, "main", "mixed_signatures", "valid"⟩, ⟨4, "gloss", "unfit_signer", "forbidden"⟩, ⟨5, "gloss_opinion", "mixed_signatures", "last_two_fit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oral_evidence", "replace"⟩], [], []⟩,
+  ⟨[⟨1, "main", "filled_gap", "valid"⟩, ⟨3, "main", "court_presentation", "final"⟩, ⟨4, "main", "borrower_consent", "exempt"⟩, ⟨5, "opinion", "borrower_consent", "required"⟩, ⟨6, "opinion", "unauthorized_filling", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "filling", "same_day"⟩], [], []⟩,
+  ⟨[⟨2, "main", "late_challenge", "rejected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "local_custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separate_signature_line", "invalid"⟩, ⟨2, "gloss", "short_first_line", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "single_line", "valid"⟩, ⟨2, "main", "extra_witnesses", "suspect"⟩, ⟨3, "main", "verification", "first_line"⟩], [], []⟩,
+  ⟨[⟨1, "main", "uniform_erasure", "valid"⟩, ⟨2, "main", "erasure", "witnessed"⟩, ⟨3, "gloss", "erasure_timing", "same_day"⟩, ⟨4, "main", "signature_gap", "invalid"⟩, ⟨5, "gloss", "intact_gap", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "erased_signatures", "invalid"⟩, ⟨3, "main", "interposed_note", "valid"⟩, ⟨4, "main", "external_note", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "erased_text", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "interlinear_erasure", "avoided"⟩, ⟨2, "main", "debtor_handwriting", "valid"⟩], [], []⟩
+]
+
+private def cmChapter46 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "forgery_claim", "permitted"⟩, ⟨3, "main", "debtor", "release_by_oath"⟩, ⟨4, "main", "authentication", "restores"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "debtor_defense", "no_trust_clause"⟩, ⟨3, "gloss", "debtor_defense", "even_with_clause"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authentication", "panel_endorsement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "panel", "three"⟩, ⟨3, "main", "night_authentication", "forbidden"⟩, ⟨4, "gloss", "two_judges", "invalid"⟩, ⟨5, "gloss_opinion", "expert_alone", "permitted"⟩, ⟨6, "gloss_custom", "custom", "prevails"⟩, ⟨7, "gloss_custom", "expert_alone", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "reject"⟩], [], []⟩,
+  ⟨[⟨1, "main", "signatures", "two"⟩, ⟨2, "main", "unrecognized_signatures", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judicial_recognition", "valid"⟩, ⟨3, "main", "witness_identification", "valid"⟩, ⟨4, "gloss", "written_verification", "permitted"⟩, ⟨5, "main", "comparison", "two_deeds"⟩, ⟨6, "gloss", "holder_copies", "invalid"⟩, ⟨7, "gloss_opinion", "holder_copies", "valid"⟩, ⟨8, "main", "single_comparison", "contested"⟩, ⟨9, "gloss_opinion", "single_comparison", "authenticated"⟩, ⟨11, "main", "court_exemplar", "sufficient"⟩, ⟨12, "gloss_opinion", "book_signature", "accept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authentication", "valid"⟩, ⟨2, "custom", "method_recorded", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separate_identification", "invalid"⟩, ⟨3, "main", "third_witness", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "forgotten_transaction", "forbidden"⟩, ⟨3, "main", "recollection", "required"⟩, ⟨4, "main", "authentication", "invalid"⟩, ⟨6, "main", "independent_authentication", "valid"⟩, ⟨7, "opinion", "authentication", "two_per_signature"⟩, ⟨8, "gloss", "memory", "limited"⟩, ⟨9, "gloss", "signed_testimony", "valid"⟩, ⟨10, "gloss", "authenticated_terms", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "overlapping_authentication", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relative_authentication", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deceased_signature", "two_outsiders"⟩, ⟨2, "main", "survivor", "specimen"⟩, ⟨3, "gloss", "living_signature", "independent"⟩, ⟨5, "main", "joint_identification", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mixed_authentication", "invalid"⟩, ⟨2, "gloss", "scribe_and_witness", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judges_self_identification", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "matching_evidence", "combine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "related_authenticators", "valid"⟩, ⟨2, "opinion", "childhood_memory", "familiar_only"⟩, ⟨3, "main", "stranger_handwriting", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judge_kinship", "forbidden"⟩, ⟨2, "gloss", "separate_groups", "related"⟩], [], []⟩,
+  ⟨[⟨1, "main", "party_relatives", "invalid"⟩, ⟨2, "opinion", "party_relatives", "valid"⟩, ⟨3, "gloss", "related_judges", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "unread_signing", "permitted"⟩, ⟨3, "main", "body_reading", "exempt"⟩, ⟨4, "main", "reading", "party_names"⟩, ⟨5, "opinion", "reading", "none"⟩, ⟨6, "gloss", "witnesses", "identify"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judge_signer_kinship", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judicial_kinship", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authenticator_kinship", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "before_signing"⟩, ⟨2, "main", "advance_drafting", "permitted"⟩, ⟨3, "opinion", "advance_drafting", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "separate_reception", "invalid"⟩, ⟨2, "gloss", "judges_recantation", "invalid"⟩, ⟨3, "opinion", "separate_reception", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "early_rehabilitation", "sign"⟩, ⟨3, "main", "late_rehabilitation", "exclude"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lineage_cleared", "sign"⟩], [], []⟩,
+  ⟨[⟨1, "main", "certification", "remove"⟩], [], []⟩,
+  ⟨[⟨1, "main", "absent_judge", "record"⟩, ⟨2, "main", "implied_panel", "sufficient"⟩, ⟨3, "opinion", "omission", "valid"⟩, ⟨4, "main", "two_signatures", "sufficient"⟩, ⟨5, "gloss", "panel_statement", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "absence_clause", "practiced"⟩, ⟨2, "gloss", "unfit_signer", "valid"⟩, ⟨4, "gloss_opinion", "unfit_signer", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "certification", "adjacent"⟩, ⟨2, "gloss", "short_page", "side"⟩, ⟨3, "main", "gap_invalidates", "certification"⟩], [], []⟩,
+  ⟨[⟨2, "main", "ink_gap", "valid"⟩, ⟨4, "opinion", "ink_gap", "suspect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authentication", "original_witnesses"⟩], [], []⟩,
+  ⟨[⟨1, "main", "thief_self_identification", "invalid"⟩, ⟨2, "main", "prior_recognition", "valid"⟩, ⟨3, "main", "late_recognition", "invalid"⟩, ⟨4, "gloss", "specimen", "permitted"⟩, ⟨6, "gloss", "apostasy", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inlaw_self_identification", "invalid"⟩, ⟨2, "main", "external_recognition", "valid"⟩, ⟨4, "opinion", "external_recognition", "third_party_only"⟩, ⟨5, "main", "witness_possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mute_self_identification", "invalid"⟩, ⟨2, "main", "external_identification", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "disqualified_signers", "destroy"⟩, ⟨2, "main", "independent_verification", "retain"⟩, ⟨3, "opinion", "contest", "exempt"⟩, ⟨4, "gloss", "living_signers", "invalid"⟩, ⟨5, "gloss_opinion", "living_signers", "valid"⟩, ⟨6, "main", "immediate_qualification", "credible"⟩, ⟨7, "gloss", "contrary_condition", "invalid"⟩, ⟨8, "gloss", "consistent_explanation", "valid"⟩, ⟨9, "main", "misconduct", "damages"⟩, ⟨11, "main", "later_discovery", "credible"⟩, ⟨12, "main", "verified_deed", "uphold"⟩, ⟨13, "main", "prior_protest", "accept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor_claim", "invalid"⟩, ⟨2, "gloss_opinion", "retraction", "forbidden"⟩, ⟨3, "gloss", "single_signer_retraction", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter47 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "creditor_admission", "invalid"⟩, ⟨2, "main", "later_debt_discovery", "ineffective"⟩, ⟨3, "main", "motive", "delay"⟩, ⟨4, "gloss", "collection", "permitted"⟩, ⟨5, "main", "voluntary_admission", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authorized_inflation", "valid"⟩, ⟨2, "main", "debtor", "release_by_oath"⟩], [], []⟩
+]
+
+private def cmChapter48 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "form", "leave_date_blank"⟩, ⟨2, "main", "reuse", "forbidden"⟩, ⟨3, "main", "partial_reuse", "forbidden"⟩, ⟨5, "gloss_opinion", "lien", "original_only"⟩, ⟨6, "gloss", "renewed_acquisition", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter49 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "name", "primary"⟩, ⟨2, "decision", "secondary_name", "valid"⟩, ⟨3, "main", "nickname", "exempt"⟩, ⟨5, "main", "lineage", "distinguish"⟩], [], []⟩,
+  ⟨[⟨1, "main", "identification", "required"⟩, ⟨2, "main", "creditor_name", "required"⟩, ⟨3, "main", "scholar_correction", "permitted"⟩, ⟨5, "gloss_opinion", "scholar_correction", "women_only"⟩, ⟨7, "gloss", "other_cases", "equal"⟩, ⟨9, "main", "ordinary_correction", "invalid"⟩, ⟨10, "gloss", "obvious_error", "harmless"⟩], [], []⟩,
+  ⟨[⟨1, "main", "name", "thirty_days"⟩], [], []⟩,
+  ⟨[⟨1, "main", "responsive_name", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "impersonation_claim", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "correction", "rewrite"⟩, ⟨3, "gloss", "other_errors", "rewrite"⟩, ⟨4, "main", "mandate", "continues"⟩, ⟨5, "gloss_opinion", "mandate", "until_delivery"⟩, ⟨6, "other_gloss", "mandate", "unlimited"⟩, ⟨7, "opinion", "proven_error", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "namesakes", "no_collection"⟩, ⟨2, "gloss", "restriction", "all_deeds"⟩, ⟨4, "gloss_opinion", "restriction", "acquisition_only"⟩, ⟨7, "main", "identification", "signers"⟩, ⟨8, "main", "other_proof", "oral"⟩, ⟨9, "main", "minor_namesake", "collect"⟩, ⟨10, "main", "distinguishing_mark", "required"⟩, ⟨11, "gloss_opinion", "town_name", "required"⟩, ⟨12, "other_gloss", "town_name", "exempt"⟩, ⟨13, "gloss_custom", "birthplace", "distinguishes"⟩, ⟨14, "gloss", "self_title", "insufficient"⟩, ⟨17, "main", "holder", "collect"⟩, ⟨18, "gloss", "authority", "mutual"⟩, ⟨19, "main", "receipt", "bars_both"⟩, ⟨20, "main", "authorization", "collect_one"⟩, ⟨21, "main", "double_payment", "credible"⟩], [], []⟩,
+  ⟨[⟨2, "main", "receipt_holder", "prove"⟩], [], []⟩,
+  ⟨[⟨1, "main", "both_debts", "paid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "field_collection", "forbidden"⟩, ⟨2, "main", "shared_collection", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter50 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "bearer", "collect"⟩, ⟨2, "main", "handwritten_defense", "credible"⟩, ⟨3, "gloss", "bearer_judgment", "collect"⟩, ⟨4, "gloss", "title", "derivative"⟩, ⟨5, "gloss", "receipt", "bars_all"⟩, ⟨6, "gloss", "undertaking", "binding"⟩], [], []⟩
+]
+
+private def cmChapter51 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "mixed_evidence", "combine"⟩, ⟨2, "main", "acquisition", "written_debt"⟩, ⟨3, "main", "delivery", "lien"⟩, ⟨4, "gloss", "delivery_witnesses", "two"⟩, ⟨5, "gloss", "single_delivery", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment_claim", "pay"⟩, ⟨2, "main", "denial", "oath"⟩, ⟨3, "opinion", "repayment_claim", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mixed_signers", "invalid"⟩, ⟨2, "opinion", "mixed_signers", "single_witness"⟩, ⟨3, "gloss", "scope", "surviving_evidence"⟩], [], []⟩,
+  ⟨[⟨3, "main", "remaining_signers", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "will", "invalid"⟩, ⟨3, "main", "competent_witness", "testify"⟩, ⟨4, "main", "incidental_witness", "combine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "joint_gift", "invalid"⟩, ⟨3, "gloss", "oral_testimony", "unrelated"⟩, ⟨4, "main", "separate_gift", "valid"⟩, ⟨5, "gloss", "other_terms", "stand"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "lien"⟩, ⟨3, "main", "unfit_signer", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter52 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "interest", "exclude"⟩, ⟨2, "main", "principal", "collect"⟩, ⟨3, "main", "combined_amount", "invalid"⟩, ⟨5, "gloss", "principal_payment", "required"⟩, ⟨6, "gloss_opinion", "principal_payment", "exempt"⟩, ⟨7, "gloss", "agent_error", "collect_principal"⟩, ⟨8, "main", "court_tear", "invalid"⟩, ⟨9, "main", "knife_cut", "invalid"⟩, ⟨10, "gloss", "accident", "reconstruct"⟩, ⟨11, "gloss", "concealed_tear", "invalid"⟩, ⟨12, "gloss", "ordinary_tear", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "legible_erasure", "valid"⟩, ⟨2, "main", "illegible_erasure", "invalid"⟩, ⟨3, "gloss", "damaged_heading", "valid"⟩], [], []⟩
+]
+
+private def cmChapter53 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "restructuring", "forbidden"⟩, ⟨2, "gloss", "borrower_consent", "required"⟩, ⟨3, "main", "reduction", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter54 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "replacement", "original_date"⟩, ⟨2, "main", "witness_replacement", "forbidden"⟩, ⟨3, "gloss", "current_date", "consent"⟩, ⟨4, "main", "receipt", "permitted"⟩, ⟨5, "gloss", "fee", "creditor"⟩, ⟨6, "gloss", "no_deed_fee", "debtor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lost_deed", "receipt"⟩, ⟨2, "main", "creditor", "oath"⟩, ⟨3, "main", "payment", "with_receipt"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "payment", "await_return"⟩, ⟨3, "gloss", "oath", "exempt"⟩, ⟨4, "gloss", "return", "first"⟩, ⟨5, "gloss", "admitted_amount", "immediate"⟩, ⟨6, "main", "receipt", "loan_date"⟩, ⟨7, "main", "date", "omit"⟩, ⟨8, "main", "general_receipt", "cancels_all"⟩, ⟨9, "gloss", "payment_evidence", "covers_all"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "erased_amount", "minimum"⟩], [], []⟩
+]
+
+private def cmChapter55 : Array Profile := #[
+  {},
+  ⟨[⟨2, "main", "contingent_delivery", "forbidden"⟩, ⟨5, "main", "court_deposit", "required"⟩, ⟨6, "main", "unavoidable_delay", "withhold"⟩, ⟨7, "gloss_opinion", "court_deposit", "exempt"⟩, ⟨8, "gloss", "wrongful_return", "unenforceable"⟩, ⟨10, "gloss", "custodian", "exempt"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "collection", "free_assets"⟩], [], []⟩
+]
+
+private def cmChapter56 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "custodian", "two_witnesses"⟩, ⟨2, "main", "oath", "exempt"⟩, ⟨3, "gloss", "written_terms", "credible"⟩, ⟨4, "main", "amount_dispute", "disqualifies"⟩, ⟨6, "gloss", "alternate_claim", "credible"⟩, ⟨7, "main", "payment_report", "credible"⟩, ⟨8, "main", "custodian_note", "valid"⟩, ⟨10, "main", "creditor_note", "invalid"⟩, ⟨11, "gloss", "fee", "claimant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "prevail"⟩, ⟨3, "main", "later_terms", "credible"⟩, ⟨4, "gloss", "unilateral_deposit", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "before_court"⟩, ⟨3, "main", "former_custodian", "single_witness"⟩, ⟨4, "main", "court_record", "required"⟩, ⟨7, "gloss", "grievance", "absent"⟩, ⟨8, "gloss", "interested_custodian", "invalid"⟩, ⟨9, "gloss", "relative", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unverified_deed", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed", "return_creditor"⟩, ⟨2, "main", "heirs_collection", "oath"⟩], [], []⟩,
+  ⟨[⟨2, "main", "agent_instructions", "follow"⟩, ⟨3, "gloss", "custody", "perform_terms"⟩, ⟨4, "gloss", "delivery", "presumed_regular"⟩], [], []⟩,
+  ⟨[⟨1, "main", "property", "restore"⟩, ⟨2, "main", "ownership_report", "credible"⟩], [], []⟩
+]
+
+private def cmChapter57 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "retention", "forbidden"⟩, ⟨2, "gloss", "retention", "forbidden"⟩, ⟨3, "main", "refusal", "return"⟩, ⟨4, "main", "sanction", "preferred"⟩, ⟨5, "gloss", "tear", "required"⟩, ⟨6, "main", "partial", "retention"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reuse", "forbidden"⟩, ⟨2, "main", "collection", "forbidden"⟩, ⟨3, "main", "deed", "valid"⟩], [], []⟩
+]
+
+private def cmChapter58 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "admitted"⟩, ⟨2, "main", "credibility", "trust"⟩, ⟨3, "main", "oath", "heset"⟩, ⟨4, "main", "oath", "required"⟩, ⟨5, "main", "agent", "payment"⟩, ⟨7, "main", "liability", "agent"⟩, ⟨9, "gloss_opinion", "other_debt", "permitted"⟩, ⟨10, "b", "other_debt", "forbidden"⟩, ⟨11, "gloss", "claim", "depositor"⟩, ⟨12, "gloss_opinion", "deposit", "condition"⟩, ⟨13, "gloss", "seizure", "liable"⟩, ⟨15, "main", "liability", "exempt"⟩, ⟨16, "gloss", "witnesses", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "payment"⟩, ⟨2, "main", "deed", "invalid"⟩, ⟨3, "gloss_opinion", "deed", "uncertain"⟩, ⟨4, "gloss", "retention", "permitted"⟩, ⟨5, "main", "denial", "invalid"⟩, ⟨6, "main", "collection", "oath"⟩, ⟨8, "gloss", "proof", "claimant"⟩, ⟨9, "gloss", "scope", "payment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "admission"⟩, ⟨2, "main", "deed", "invalid"⟩, ⟨3, "opinion", "oath", "borrower"⟩, ⟨4, "gloss_decision", "proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "lender"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retain", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter59 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collect", "forbidden"⟩, ⟨2, "main", "collect", "permitted"⟩], [[.anyOf [.fact "המלווה עדיין מסופק"], .anyOf [.fact "המלווה חזר ואמר שזוכר בברי שלא נפרע"]]], []⟩
+]
+
+private def cmChapter60 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "lien", "prior"⟩, ⟨2, "main", "later_land", "excluded"⟩, ⟨3, "main", "after_acquired", "included"⟩, ⟨4, "main", "movables", "excluded"⟩, ⟨5, "main", "clause", "explicit"⟩, ⟨7, "main", "movables", "included"⟩, ⟨8, "main", "market", "exception"⟩, ⟨9, "main", "gift", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "unfixed"⟩, ⟨2, "gloss", "duration", "unlimited"⟩, ⟨3, "main", "obligation", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "recipient"⟩, ⟨2, "main", "valuation", "household"⟩, ⟨3, "gloss", "payment", "full"⟩, ⟨4, "gloss", "medical", "ordinary"⟩, ⟨5, "gloss_opinion", "term", "need"⟩, ⟨6, "gloss_opinion", "share", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heirs", "liable"⟩, ⟨2, "gloss", "table", "figurative"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "joint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "obligation", "liable"⟩, ⟨3, "main", "obligation", "liable"⟩, ⟨4, "gloss", "authority", "confirmed"⟩, ⟨5, "main", "kinyan", "required"⟩, ⟨6, "gloss", "self_liability", "absent"⟩, ⟨7, "main", "coins", "invalid"⟩, ⟨8, "main", "movables", "valid"⟩, ⟨10, "main", "possession", "required"⟩, ⟨11, "main", "proof", "claimant"⟩, ⟨12, "gloss", "oath", "denial"⟩, ⟨13, "gloss", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mortgage", "acquired"⟩], [], []⟩,
+  ⟨[⟨1, "main", "standing", "forbidden"⟩, ⟨2, "gloss", "authorization", "exempt"⟩, ⟨3, "main", "payment", "reuven"⟩, ⟨4, "main", "waiver", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "reuven"⟩, ⟨2, "main", "withdrawal", "permitted"⟩, ⟨3, "main", "community", "prevails"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debt", "twenty"⟩, ⟨2, "main", "judgment", "shimon"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "wife"⟩, ⟨2, "main", "ownership", "wife"⟩], [], []⟩
+]
+
+private def cmChapter61 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "waiver", "valid"⟩, ⟨2, "gloss", "scope", "witnessed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "copy", "restricted"⟩, ⟨2, "custom", "copy", "custom"⟩, ⟨6, "gloss_opinion", "copy", "disputed"⟩, ⟨7, "b", "copy", "dissent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "equal"⟩, ⟨2, "gloss", "liability", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "bearer"⟩, ⟨2, "main", "scope", "existing"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custom", "controls"⟩, ⟨2, "main", "specification", "exempt"⟩, ⟨3, "gloss", "wording", "general"⟩, ⟨4, "gloss", "express", "needed"⟩, ⟨6, "main", "collection", "forbidden"⟩, ⟨7, "gloss", "asmachta", "invalid"⟩, ⟨8, "gloss", "practice", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "court"⟩, ⟨2, "main", "self_help", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "original_date"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "shimon"⟩], [], []⟩,
+  ⟨[⟨1, "main", "invalidity", "no"⟩, ⟨2, "main", "inquiry", "required"⟩, ⟨3, "main", "return", "debtor"⟩, ⟨5, "gloss", "old_deed", "inquiry"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sanction", "required"⟩, ⟨2, "main", "violation", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "paper", "debtor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "forbidden"⟩, ⟨2, "gloss", "objection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compel", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "interpret", "literal"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "interpret", "intent"⟩], [], []⟩
+]
+
+private def cmChapter62 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "claim", "wife"⟩, ⟨2, "gloss", "possession", "insufficient"⟩, ⟨3, "main", "proof", "wife"⟩, ⟨4, "main", "proof", "sufficient"⟩, ⟨5, "gloss", "widow", "exception"⟩, ⟨6, "gloss", "writing", "ownership"⟩, ⟨7, "gloss_opinion", "siblings", "same"⟩, ⟨9, "main", "proof", "brother"⟩, ⟨10, "main", "proof", "heirs"⟩, ⟨11, "gloss", "proof", "exception"⟩, ⟨12, "main", "proof", "exempt"⟩, ⟨14, "gloss", "deed_condition", "yes"⟩, ⟨15, "gloss", "scope", "manager"⟩, ⟨16, "gloss", "sole_source", "exception"⟩], [], []⟩
+]
+
+private def cmChapter63 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "restricted"⟩, ⟨2, "main", "signature", "permitted"⟩, ⟨3, "gloss_opinion", "signature", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "third_party"⟩, ⟨2, "gloss", "collection", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter64 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "deposit", "denial"⟩, ⟨2, "main", "seizure", "permitted"⟩, ⟨3, "gloss", "proof", "required"⟩], [], []⟩
+]
+
+private def cmChapter65 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "hold", "required"⟩, ⟨2, "main", "collection", "permitted"⟩, ⟨3, "main", "admission", "exception"⟩, ⟨5, "main", "mortgage", "restore"⟩, ⟨6, "gloss", "scope", "depositor"⟩, ⟨7, "gloss", "son", "exception"⟩, ⟨8, "gloss", "possession", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "knowledge", "required"⟩, ⟨2, "opinion", "priority", "before_inheritance"⟩, ⟨3, "gloss", "payment", "concern"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "release", "torn"⟩, ⟨3, "main", "agreement", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "valid"⟩, ⟨2, "main", "court_claim", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "sister"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "forbidden"⟩, ⟨3, "main", "return", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "permitted"⟩, ⟨2, "main", "authentication", "yes"⟩, ⟨5, "main", "return", "permitted"⟩, ⟨6, "opinion", "return", "absent"⟩, ⟨7, "main", "return", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "forbidden"⟩, ⟨2, "main", "return", "borrower"⟩], [], []⟩,
+  ⟨[⟨1, "main", "container", "mark"⟩], [], []⟩,
+  ⟨[⟨1, "main", "count", "mark"⟩, ⟨2, "main", "wrapping", "exempt"⟩, ⟨3, "gloss", "wrapping", "insufficient"⟩, ⟨4, "gloss", "knowledge", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "by_mark"⟩, ⟨2, "main", "return", "by_mark"⟩, ⟨3, "main", "return", "by_mark"⟩, ⟨4, "gloss", "pair", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judgment", "appraisal"⟩, ⟨3, "main", "documents", "court"⟩, ⟨5, "main", "return", "owner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "forbidden"⟩, ⟨2, "main", "admission", "return"⟩, ⟨3, "gloss", "proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "revocable"⟩, ⟨2, "main", "return", "recipient"⟩, ⟨3, "main", "death", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "half"⟩, ⟨2, "gloss", "valuation", "debt"⟩, ⟨3, "main", "oath", "heset"⟩, ⟨4, "opinion", "oath", "trust"⟩, ⟨5, "main", "division", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "mistake"⟩, ⟨2, "opinion", "collection", "permitted"⟩, ⟨3, "b", "collection", "forbidden"⟩, ⟨4, "custom", "collection", "judicial"⟩, ⟨5, "main", "refund", "borrower"⟩, ⟨6, "main", "retention", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court", "reissue"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "conditional"⟩, ⟨2, "main", "unsworn_receipt", "restricted"⟩, ⟨3, "main", "collection", "permitted"⟩, ⟨4, "main", "testimony", "invalid"⟩, ⟨5, "main", "receipt", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt", "valid"⟩, ⟨2, "main", "scope", "linked"⟩, ⟨3, "main", "receipt", "valid"⟩, ⟨4, "main", "authenticate", "required"⟩, ⟨5, "main", "payment", "doubt"⟩, ⟨7, "main", "collection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨2, "main", "receipt", "controls"⟩, ⟨3, "gloss", "ledger", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "larger"⟩, ⟨3, "gloss", "payment", "smaller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "all"⟩], [], []⟩
+]
+
+private def cmChapter66 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "assignment", "both"⟩, ⟨2, "gloss", "claim", "permitted"⟩, ⟨3, "gloss", "transfer", "court"⟩, ⟨5, "gloss", "commitment", "binding"⟩, ⟨6, "gloss_opinion", "payment", "exempt"⟩, ⟨7, "main", "clause", "required"⟩, ⟨8, "main", "refund", "required"⟩, ⟨9, "gloss_opinion", "delivery", "sufficient"⟩, ⟨10, "gloss", "assignment", "both"⟩, ⟨11, "gloss", "scope", "debtor"⟩, ⟨12, "gloss", "instruction", "initial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "insufficient"⟩, ⟨2, "main", "writing", "required"⟩, ⟨3, "opinion", "writing", "deliver"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assignment", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "delivery", "invalid"⟩, ⟨2, "gloss", "royal_permission", "required"⟩, ⟨3, "gloss", "exception", "prior"⟩], [], []⟩,
+  ⟨[⟨1, "main", "registration", "owner"⟩, ⟨2, "main", "transfer", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assignment", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "invalid"⟩, ⟨2, "main", "writing", "valid"⟩, ⟨3, "main", "scope", "land"⟩, ⟨4, "main", "collateral", "transfer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "hand"⟩, ⟨2, "gloss", "pulling", "required"⟩, ⟨3, "main", "physical_transfer", "required"⟩, ⟨5, "main", "unilateral", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agav", "valid"⟩, ⟨2, "gloss_opinion", "agav", "invalid"⟩, ⟨3, "gloss", "scope", "existing"⟩, ⟨4, "gloss", "future", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition_witnesses", "exempt"⟩, ⟨2, "main", "claim_witnesses", "required"⟩, ⟨4, "main", "collection", "permitted"⟩, ⟨5, "main", "oath", "levi"⟩, ⟨6, "main", "payment", "required"⟩, ⟨7, "main", "heirs", "oath"⟩, ⟨8, "main", "oath_refusal", "exempt"⟩, ⟨9, "opinion", "acquisition_witnesses", "required"⟩, ⟨10, "gloss", "acquisition_witnesses", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assignment", "spouse"⟩, ⟨2, "main", "loan", "orally"⟩], [], []⟩,
+  ⟨[⟨1, "main", "clause", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land_deed", "exception"⟩, ⟨2, "main", "title", "transfer"⟩, ⟨3, "main", "assignment", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "permitted"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "collection", "forbidden"⟩, ⟨5, "gloss", "payment", "seller"⟩, ⟨6, "main", "oath", "heir"⟩, ⟨7, "main", "remedy", "seller"⟩, ⟨8, "main", "collection", "forbidden"⟩], [[.anyOf [.fact "הלווה מת אחרי המכירה"], .anyOf [.fact "הלווה מת לפני המכירה ומת המוכר אחריו"]]], []⟩,
+  ⟨[⟨1, "main", "payment", "buyer"⟩, ⟨2, "main", "collection", "repeat"⟩, ⟨3, "main", "complaint", "only"⟩, ⟨4, "gloss_opinion", "deed", "return"⟩, ⟨5, "main", "restitution", "seller"⟩, ⟨6, "main", "borrower", "exempt"⟩, ⟨7, "opinion", "borrower", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retention", "permitted"⟩, ⟨2, "gloss", "scope", "oral"⟩, ⟨3, "gloss", "retention", "forbidden"⟩, ⟨4, "opinion", "silence", "waiver"⟩, ⟨5, "main", "assignment", "required"⟩, ⟨6, "gloss", "possession", "protected"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "collection", "constructive"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "transferred"⟩, ⟨2, "gloss", "lien", "original"⟩, ⟨3, "main", "collection", "shimon"⟩, ⟨4, "main", "evidence", "deed"⟩, ⟨5, "main", "deed", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assignment", "three_party"⟩, ⟨2, "main", "assignment", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness", "interest"⟩, ⟨3, "gloss", "scope", "oral"⟩, ⟨4, "gloss", "proof", "suspect"⟩, ⟨5, "gloss", "collection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witness", "disqualified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "valid"⟩, ⟨2, "gloss", "deed", "return_optional"⟩, ⟨3, "gloss_opinion", "deed", "return_required"⟩, ⟨4, "main", "waiver_prevention", "renew"⟩, ⟨5, "main", "heir_waiver", "forbidden"⟩, ⟨6, "opinion", "heir_waiver", "permitted"⟩, ⟨7, "gloss", "authority", "limited"⟩, ⟨8, "gloss", "waiver", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "damages", "actual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "invalid"⟩, ⟨2, "gloss", "assignment", "both"⟩, ⟨3, "main", "waiver", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "waive", "forbidden"⟩, ⟨2, "b", "waive", "permitted"⟩, ⟨3, "gloss_opinion", "scope", "solvent"⟩, ⟨4, "gloss", "waive", "forbidden"⟩, ⟨6, "custom", "waive", "permitted"⟩, ⟨7, "gloss", "waive", "forbidden"⟩, ⟨8, "decision", "waive", "permitted"⟩, ⟨9, "e", "assignment", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waive", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waive", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waive", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waive", "forbidden"⟩, ⟨2, "main", "waive", "forbidden"⟩, ⟨3, "opinion", "waive", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waive", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "best_assets"⟩, ⟨3, "main", "valuation", "collectible"⟩, ⟨4, "main", "heirs", "liable"⟩, ⟨6, "gloss", "interest", "included"⟩, ⟨7, "gloss", "knowledge", "exception"⟩, ⟨8, "gloss", "scope", "view"⟩, ⟨9, "gloss", "damages", "expense"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "valid"⟩, ⟨2, "main", "collection", "possible"⟩, ⟨3, "main", "exemption", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warranty", "required"⟩, ⟨2, "gloss", "scope", "seller"⟩, ⟨3, "main", "reimbursement", "required"⟩, ⟨4, "main", "refund", "required"⟩, ⟨5, "main", "risk", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "damage"⟩, ⟨2, "gloss", "priority", "debts"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "gift_damages", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debt", "extinguished"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "no"⟩, ⟨2, "gloss_opinion", "onaah", "excess_half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "torah_oath", "exempt"⟩, ⟨2, "main", "oath", "heset"⟩, ⟨3, "gloss", "rolling_oath", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "negligence", "exempt"⟩, ⟨2, "main", "wages", "lost"⟩, ⟨3, "gloss", "unpaid_guard", "exempt"⟩, ⟨4, "main", "negligence", "liable"⟩, ⟨5, "gloss", "negligence", "exempt"⟩, ⟨6, "gloss", "direct_damage", "liable"⟩, ⟨7, "main", "undertaking", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "shared"⟩, ⟨2, "main", "buyout", "permitted"⟩, ⟨4, "main", "loss", "individual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deeds", "included"⟩, ⟨2, "gloss", "spouse", "release"⟩, ⟨3, "gloss", "movables", "excluded"⟩, ⟨4, "gloss", "deeds", "excluded"⟩], [], []⟩
+]
+
+private def cmChapter67 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "remission", "yes"⟩, ⟨3, "gloss_opinion", "remission", "yes"⟩, ⟨4, "gloss", "remission", "no"⟩, ⟨5, "gloss_custom", "practice", "disputed"⟩, ⟨6, "gloss_custom", "custom", "local"⟩, ⟨7, "gloss_decision", "year", "specified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "conditional"⟩, ⟨2, "main", "designated_field", "no"⟩, ⟨3, "opinion", "scope", "no_removal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "loan_half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "remitted"⟩, ⟨2, "main", "debt_oath", "remitted"⟩, ⟨3, "main", "guard_oath", "retained"⟩, ⟨5, "gloss", "liability", "continues"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩, ⟨2, "main", "remission", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "yes"⟩, ⟨2, "main", "remission", "no"⟩, ⟨3, "gloss", "wording", "condition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exemption", "pledged"⟩, ⟨2, "opinion", "exemption", "entire"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "same"⟩], [], []⟩,
+  ⟨[⟨3, "main", "remission", "no"⟩, ⟨4, "main", "remission", "yes"⟩, ⟨5, "gloss", "conversion", "account"⟩], [], [⟨"remission", "main", [.anyOf [.fact "הקפת חנות"]]⟩]⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩, ⟨2, "main", "remission", "yes"⟩], [], [⟨"remission", "main", [.anyOf [.fact "שכר שכיר"]]⟩]⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩, ⟨2, "main", "remission", "yes"⟩], [], [⟨"remission", "main", [.anyOf [.fact "קנס מן המנויים בסעיף"]]⟩]⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩, ⟨2, "main", "remission", "yes"⟩, ⟨3, "gloss", "status", "foreign"⟩, ⟨4, "gloss", "remission", "no"⟩, ⟨5, "gloss", "exception", "payment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court", "distinguished"⟩, ⟨2, "gloss_opinion", "court", "any"⟩], [], []⟩,
+  ⟨[⟨1, "main", "formula", "signed"⟩, ⟨2, "gloss", "debt", "oral"⟩], [], []⟩,
+  ⟨[⟨1, "main", "document", "exempt"⟩, ⟨3, "gloss_opinion", "oral", "permitted"⟩, ⟨4, "gloss", "document", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "witnesses", "three"⟩, ⟨3, "b", "court", "preferred"⟩, ⟨4, "main", "witnesses", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "required"⟩, ⟨2, "gloss", "protest", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "document", "valid"⟩, ⟨3, "main", "rent", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "document", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "attributed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "document", "joint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "document", "individual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remission", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defense", "presumed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "timing", "end"⟩, ⟨2, "main", "debt", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deadline", "collectible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "date", "early_valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credible", "yes"⟩, ⟨2, "main", "credible", "yes"⟩, ⟨3, "gloss", "credible", "yes"⟩, ⟨4, "gloss", "credible", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credible", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credible", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "declaration", "gift"⟩, ⟨2, "main", "return", "money"⟩], [], []⟩,
+  ⟨[⟨1, "main", "note", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "buyer", "failed"⟩, ⟨2, "main", "payment", "untrusted"⟩, ⟨3, "main", "seller", "liable"⟩], [], []⟩
+]
+
+private def cmChapter68 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "unencumbered"⟩, ⟨2, "main", "deed", "invalid"⟩, ⟨3, "main", "court_deed", "valid"⟩, ⟨4, "main", "acquisition", "invalid"⟩, ⟨5, "gloss", "judgment", "invalid"⟩, ⟨6, "main", "witnesses", "required"⟩, ⟨7, "main", "defective", "invalid"⟩, ⟨8, "gloss", "register", "same"⟩, ⟨9, "gloss_opinion", "court", "presumed"⟩, ⟨10, "gloss", "writing", "judge"⟩, ⟨11, "gloss", "omission", "invalid"⟩, ⟨12, "gloss", "royal_law", "valid"⟩, ⟨13, "main", "gift", "excluded"⟩, ⟨14, "gloss", "waiver", "excluded"⟩, ⟨15, "main", "formalities", "insufficient"⟩, ⟨16, "gloss", "delivery", "insufficient"⟩, ⟨17, "main", "gift", "invalid"⟩, ⟨18, "gloss_opinion", "admission", "valid"⟩, ⟨20, "gloss", "deathbed", "example"⟩, ⟨21, "gloss", "state_law", "controls"⟩, ⟨24, "gloss_opinion", "state_law", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "translation", "required"⟩, ⟨3, "main", "integrity", "required"⟩, ⟨4, "opinion", "signing", "forbidden"⟩, ⟨5, "gloss", "intent", "binding"⟩, ⟨6, "gloss", "signature", "binding"⟩], [], []⟩
+]
+
+private def cmChapter69 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "handwriting", "valid"⟩, ⟨2, "main", "collection", "permitted"⟩, ⟨3, "main", "signature", "location"⟩, ⟨4, "main", "handwritten", "liable"⟩, ⟨5, "main", "receipts", "evidence"⟩, ⟨6, "gloss", "scope", "handwriting"⟩], [], []⟩,
+  ⟨[⟨2, "main", "collection", "admission"⟩, ⟨3, "main", "payment", "credible"⟩, ⟨4, "main", "partial_oath", "torah"⟩, ⟨5, "main", "denial", "false"⟩, ⟨6, "gloss_opinion", "payment", "disputed"⟩, ⟨7, "main", "defense", "blank"⟩, ⟨8, "gloss", "signature", "denial"⟩, ⟨9, "gloss", "uncertainty", "insufficient"⟩, ⟨10, "main", "trust", "defense"⟩, ⟨11, "main", "denial", "migo"⟩, ⟨12, "main", "trust", "binding"⟩, ⟨13, "main", "payment_oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "untrusted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "untrusted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "ban", "required"⟩, ⟨3, "gloss_decision", "heirs", "exempt"⟩, ⟨4, "gloss", "custom", "inquiry"⟩, ⟨5, "gloss_opinion", "debt", "uncertain"⟩, ⟨6, "main", "collection", "permitted"⟩, ⟨8, "main", "liability", "exempt"⟩, ⟨10, "main", "ban", "required"⟩, ⟨11, "gloss", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heirs", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter70 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "loan_unwitnessed", "forbidden"⟩, ⟨2, "gloss", "payment", "untrusted"⟩, ⟨4, "gloss_opinion", "payment", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "produce_witnesses", "required"⟩, ⟨2, "gloss", "clarification", "required"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨5, "gloss_opinion", "liability", "liable"⟩, ⟨6, "gloss", "proof", "exception"⟩], [], [⟨"liability", "main", [.anyOf [.fact "הכחישוהו העדים"]]⟩]⟩,
+  ⟨[⟨1, "main", "witnesses", "required"⟩, ⟨2, "main", "payment", "untrusted"⟩, ⟨4, "main", "collection", "permitted"⟩, ⟨5, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "valid"⟩, ⟨2, "gloss", "lender", "right"⟩, ⟨3, "main", "proof", "absent"⟩, ⟨4, "main", "oath", "credible"⟩, ⟨6, "main", "proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment", "exempt"⟩, ⟨3, "main", "payment", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "untrusted"⟩, ⟨2, "opinion", "judgment", "same"⟩, ⟨4, "main", "deed", "same"⟩], [], []⟩
+]
+
+private def cmChapter71 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "trust", "valid"⟩, ⟨2, "gloss", "scope", "writing"⟩, ⟨3, "main", "payment", "proved"⟩, ⟨4, "main", "trust", "overrides_witnesses"⟩, ⟨5, "gloss", "waiver", "applies"⟩, ⟨6, "main", "payment", "proved"⟩], [], []⟩,
+  ⟨[⟨1, "main", "timing", "loan"⟩, ⟨2, "main", "kinyan", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "payment"⟩, ⟨2, "main", "admission", "proved"⟩, ⟨3, "main", "waiver", "proved"⟩, ⟨4, "gloss", "principal", "limited"⟩, ⟨5, "gloss", "exception", "death"⟩, ⟨6, "gloss", "scope", "principal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt", "handwritten"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "refund"⟩, ⟨3, "main", "oath", "denial"⟩, ⟨4, "gloss", "oath", "heset"⟩, ⟨5, "main", "waiver", "explicit"⟩, ⟨6, "gloss", "deed", "interpretation"⟩, ⟨7, "gloss", "witnesses", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "explicit"⟩, ⟨2, "gloss", "oath_waiver", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ban", "general"⟩], [], []⟩,
+  ⟨[⟨1, "main", "petition", "forbidden"⟩, ⟨2, "main", "leave", "permitted"⟩, ⟨3, "main", "ban", "binding"⟩, ⟨5, "gloss_custom", "ban", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "borrower"⟩], [], []⟩,
+  ⟨[⟨1, "main", "trust", "transfer"⟩, ⟨2, "opinion", "trust", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inquiry", "required"⟩, ⟨2, "main", "note", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "proven"⟩, ⟨3, "main", "trust", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custom", "controls"⟩, ⟨2, "gloss", "scope", "general"⟩, ⟨3, "main", "witnesses", "untrusted"⟩, ⟨5, "main", "explicit", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "trust", "valid"⟩, ⟨2, "gloss", "scope", "loan"⟩], [], []⟩,
+  ⟨[⟨1, "main", "trust", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "oath", "exempt"⟩, ⟨3, "main", "agents", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "trust", "limited"⟩, ⟨2, "main", "oath", "heirs"⟩, ⟨3, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨3, "main", "assignment", "same"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "present"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "stipulation", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "credible"⟩, ⟨2, "main", "oath", "required"⟩, ⟨4, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "credible"⟩, ⟨2, "main", "heirs", "defense"⟩, ⟨3, "main", "ban", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "deed"⟩, ⟨2, "main", "shares", "payment"⟩, ⟨3, "main", "trust", "absent"⟩, ⟨4, "main", "recovery", "partial"⟩], [], []⟩
+]
+
+private def cmChapter72 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "use", "forbidden"⟩, ⟨3, "main", "rental", "credit"⟩, ⟨4, "opinion", "rent", "permitted"⟩, ⟨5, "main", "self_rent", "forbidden"⟩, ⟨6, "gloss", "scope", "default"⟩, ⟨7, "gloss", "condition", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "paid"⟩, ⟨2, "gloss", "custody", "paid"⟩, ⟨3, "main", "pledge_liability", "liable"⟩, ⟨4, "main", "offset", "equal"⟩, ⟨5, "main", "balance", "borrower"⟩, ⟨6, "gloss_opinion", "balance", "lost"⟩, ⟨7, "main", "surplus", "lender"⟩, ⟨8, "main", "pledge_liability", "exempt"⟩, ⟨9, "gloss_opinion", "custody", "disputed"⟩, ⟨10, "gloss", "liability", "liable"⟩], [[.anyOf [.fact "נגנב או אבד שלא באונס"], .anyOf [.fact "נאנס"]]], [⟨"pledge_liability", "main", [.anyOf [.fact "משכון בידי מלוה"], .anyOf [.fact "נגנב או אבד שלא באונס", .fact "נאנס"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "lender"⟩, ⟨2, "main", "custody", "shimon"⟩, ⟨3, "gloss", "pledge", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "borrower"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "paid"⟩, ⟨2, "gloss", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heir", "paid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "negligence", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "ordinary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "guard_then_borrower"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "guard"⟩, ⟨2, "main", "oath", "value"⟩], [], []⟩,
+  ⟨[⟨1, "main", "balance", "borrower"⟩, ⟨3, "main", "evidence", "lender"⟩, ⟨4, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "double"⟩, ⟨2, "gloss", "scope", "loss"⟩, ⟨3, "main", "oath", "heset"⟩, ⟨4, "main", "proof", "borrower"⟩, ⟨5, "main", "admission", "partial"⟩, ⟨6, "main", "oath_offset", "permitted"⟩, ⟨7, "main", "evidence", "offset"⟩, ⟨8, "main", "unable_to_swear", "pay"⟩, ⟨9, "main", "voluntary_oath", "permitted"⟩, ⟨10, "main", "value", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "offset"⟩, ⟨2, "gloss", "theft", "proof"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "permitted"⟩, ⟨3, "gloss", "payment", "admitted"⟩, ⟨4, "gloss", "doubt", "insufficient"⟩, ⟨5, "gloss", "testimony", "single"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refusal", "denied"⟩, ⟨3, "main", "payment", "no_oath"⟩, ⟨5, "main", "oath", "guard"⟩, ⟨6, "gloss", "trust", "same"⟩, ⟨7, "main", "forced_pay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appraisal", "experts"⟩, ⟨2, "main", "partial", "oath"⟩, ⟨3, "main", "unable_to_swear", "pay"⟩, ⟨4, "main", "valuation", "cap"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "object"⟩, ⟨2, "gloss", "seizure", "heset"⟩, ⟨3, "main", "heirs", "collect"⟩, ⟨5, "main", "recovery", "pledge"⟩, ⟨6, "main", "denial", "full"⟩, ⟨7, "main", "shortfall", "oath"⟩, ⟨8, "gloss", "cap", "value"⟩, ⟨9, "gloss", "tuition", "same"⟩, ⟨10, "gloss_opinion", "scope", "possession"⟩, ⟨11, "gloss", "seizure", "restricted"⟩, ⟨12, "gloss", "unrelated", "denied"⟩, ⟨13, "gloss", "valuation", "current"⟩, ⟨14, "gloss", "appreciation", "owner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "evidence", "delivery"⟩, ⟨2, "main", "loanables", "exception"⟩, ⟨3, "gloss_opinion", "witnesses", "exempt"⟩, ⟨4, "gloss", "purchase", "denied"⟩, ⟨6, "gloss", "timing", "sighting"⟩, ⟨7, "gloss", "witness", "single"⟩, ⟨8, "gloss_opinion", "credibility", "no"⟩, ⟨11, "b", "credibility", "yes"⟩, ⟨14, "gloss", "scope", "held"⟩, ⟨15, "gloss", "third_party", "claim"⟩, ⟨16, "gloss", "pledge", "other"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "loanables"⟩, ⟨2, "gloss", "discretion", "court"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "owner"⟩, ⟨3, "gloss_opinion", "priority", "holder"⟩, ⟨4, "gloss_decision", "proof", "claimant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "restricted"⟩, ⟨3, "main", "slaves", "excluded"⟩, ⟨5, "main", "duration", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "reliance"⟩, ⟨2, "main", "balance", "pay"⟩], [], []⟩,
+  ⟨[⟨1, "main", "knowledge", "debt"⟩, ⟨2, "main", "oath", "denial"⟩, ⟨3, "main", "oath", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "borrower"⟩], [], []⟩,
+  ⟨[⟨1, "main", "explanation", "required"⟩, ⟨2, "main", "fraud", "inquiry"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "care"⟩, ⟨2, "main", "damages", "liable"⟩, ⟨3, "main", "oath", "dispute"⟩, ⟨6, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "sale"⟩, ⟨2, "main", "oath", "reverse"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "borrower"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "partial"⟩, ⟨2, "main", "unable", "pay"⟩, ⟨3, "main", "unable", "pay"⟩, ⟨4, "main", "ban", "permitted"⟩, ⟨5, "main", "evidence", "exempt"⟩, ⟨6, "gloss", "deposit", "negligence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "direct"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "reuven"⟩, ⟨2, "main", "timing", "payment"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "main", "refund", "oath"⟩, ⟨5, "main", "doubt", "retention"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "improper"⟩, ⟨2, "main", "use", "payment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offset", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "escrow", "recovery"⟩, ⟨2, "main", "oath", "balance"⟩, ⟨4, "main", "loanable", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "extinguished"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "extinguished"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "opinion", "return", "required"⟩, ⟨3, "gloss", "ownership", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "finder"⟩, ⟨3, "main", "courtyard", "creditor"⟩, ⟨5, "main", "partner_claim", "unavailable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "shimon"⟩, ⟨2, "gloss", "priority", "first"⟩, ⟨3, "gloss", "compensation", "exempt"⟩, ⟨5, "gloss", "debt", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "foreign"⟩, ⟨2, "opinion", "surplus", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credible", "borrower"⟩, ⟨2, "main", "credible", "lender"⟩], [], [⟨"credible", "main", [.anyOf [.fact "שטר המשכונא אבד ונחלקו בסכום"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "refusal", "liable"⟩, ⟨4, "main", "oath", "exempt"⟩, ⟨5, "gloss", "scope", "paid"⟩, ⟨6, "gloss", "unpaid", "negligence"⟩], [[.anyOf [.fact "קודם הזמן שנקבע להחזרה"], .anyOf [.fact "אחר הזמן שנקבע להחזרה"]]], [⟨"liability", "main", [.anyOf [.fact "נגנב המשכון לאחר הפרעון"], .anyOf [.fact "קודם הזמן שנקבע להחזרה", .fact "אחר הזמן שנקבע להחזרה"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compel", "permitted"⟩], [], []⟩
+]
+
 private def cmChapter73 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "demand", "thirty_days"⟩, ⟨2, "main", "demand", "immediate"⟩, ⟨3, "main", "demand", "immediate"⟩, ⟨4, "gloss", "repayment", "immediate"⟩], [[.anyOf [.fact "הלוואה סתם"], .anyOf [.fact "שאלה סתם"]]], [⟨"demand", "main", [.anyOf [.fact "הלוואה סתם"], .noneOf [.fact "מנהג במקום"]]⟩]⟩,
@@ -13452,7 +14370,249 @@ private def cmChapter73 : Array Profile := #[
   ⟨[⟨1, "main", "attachment", "required"⟩, ⟨2, "main", "early_relief", "granted"⟩, ⟨3, "gloss", "attachment", "allowed"⟩, ⟨4, "custom", "attachment", "allowed"⟩, ⟨5, "gloss", "venue", "plaintiff"⟩, ⟨6, "gloss", "venue", "defendant"⟩, ⟨7, "gloss", "notification", "required"⟩, ⟨8, "gloss", "former_resident", "local"⟩, ⟨10, "gloss", "notification", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "purchase_security", "granted"⟩], [], []⟩,
   ⟨[⟨1, "main", "sale", "through_court"⟩, ⟨2, "main", "notice", "notify"⟩, ⟨3, "main", "notice", "no_wait"⟩], [], [⟨"notice", "main", [.anyOf [.fact "הלוה על משכון סתם"], .anyOf [.fact "עבר זמן שקבע", .fact "עברו שלושים יום בהלוואה סתם"]]⟩]⟩,
-  ⟨[⟨1, "main", "sale", "through_court"⟩], [], []⟩
+  ⟨[⟨1, "main", "sale", "through_court"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "delay", "thirty"⟩, ⟨2, "gloss", "demand", "outside"⟩, ⟨3, "gloss", "retention", "limit"⟩, ⟨4, "gloss_opinion", "timing", "custom"⟩, ⟨5, "gloss_custom", "practice", "pledge"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "return"⟩, ⟨2, "main", "sale", "invalid"⟩, ⟨4, "main", "appraisal", "historical"⟩, ⟨5, "main", "proof", "value"⟩, ⟨6, "main", "uncertainty", "oath"⟩, ⟨7, "gloss", "denial", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_purchase", "forbidden"⟩, ⟨2, "opinion", "self_purchase", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "asmachta", "yes"⟩, ⟨2, "main", "asmachta", "yes"⟩, ⟨3, "main", "conditional_purchase", "valid"⟩, ⟨4, "opinion", "oath", "lender"⟩, ⟨6, "main", "authority", "sell"⟩, ⟨7, "main", "sale", "valid"⟩, ⟨8, "gloss", "revoke", "permitted"⟩, ⟨9, "gloss", "revoke", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transport", "borrower"⟩, ⟨2, "main", "wages", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "invalid"⟩, ⟨3, "main", "gift", "language"⟩], [], []⟩,
+  ⟨[⟨1, "main", "interest", "forbidden"⟩, ⟨2, "main", "principal", "only"⟩], [], []⟩
+]
+
+private def cmChapter74 : Array Profile := #[
+  {},
+  ⟨[⟨1, "gloss", "claim", "anywhere"⟩, ⟨2, "main", "payment", "settlement"⟩, ⟨3, "main", "oath", "heset"⟩, ⟨4, "main", "desert_payment", "forbidden"⟩, ⟨5, "main", "settlement", "any"⟩, ⟨6, "gloss", "desert", "exception"⟩, ⟨7, "gloss", "accept", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "timing", "agreed"⟩, ⟨3, "main", "priority", "borrower"⟩, ⟨4, "main", "early_payment", "forbidden"⟩, ⟨5, "main", "insistence", "denied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "term"⟩, ⟨2, "main", "refuse", "permitted"⟩, ⟨3, "gloss", "loan", "liable"⟩, ⟨4, "gloss", "deposit", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "installments"⟩, ⟨2, "opinion", "refusal", "forbidden"⟩, ⟨3, "main", "mortgage", "indivisible"⟩, ⟨4, "gloss", "installments", "denied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compel", "forbidden"⟩, ⟨2, "main", "compel", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "lender"⟩], [], []⟩,
+  ⟨[⟨1, "main", "currency", "place"⟩, ⟨2, "main", "travel", "condition"⟩, ⟨3, "gloss", "hazard", "same"⟩, ⟨4, "main", "currency", "current"⟩, ⟨5, "gloss", "scope", "stipulated"⟩, ⟨6, "gloss", "currency", "current"⟩, ⟨7, "gloss", "decree", "controls"⟩, ⟨8, "gloss_opinion", "decree", "disputed"⟩], [], []⟩
+]
+
+private def cmChapter75 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "clarify", "required"⟩, ⟨2, "gloss", "fraud", "loss"⟩, ⟨3, "gloss", "clarify", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partial", "payment"⟩, ⟨2, "main", "witness", "assists"⟩, ⟨3, "opinion", "oath", "exempt"⟩, ⟨4, "b", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "torah"⟩, ⟨2, "gloss_opinion", "scope", "oral"⟩, ⟨3, "gloss", "deed", "exemption"⟩, ⟨4, "gloss_opinion", "oath", "disputed"⟩, ⟨5, "main", "plaintiff_oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "torah"⟩, ⟨4, "gloss", "admission", "arithmetic"⟩, ⟨5, "gloss", "admission", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "torah_oath", "exempt"⟩, ⟨2, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "total"⟩, ⟨2, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "gloss", "oath", "heset"⟩, ⟨2, "gloss", "oath", "torah"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "uncertainty"⟩, ⟨2, "main", "piety", "pay"⟩, ⟨3, "main", "ban", "permitted"⟩, ⟨4, "gloss", "oath", "later"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "piety", "pay"⟩, ⟨3, "main", "piety", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "evidence", "due"⟩, ⟨2, "main", "unable", "pay"⟩, ⟨3, "gloss", "exemption", "exception"⟩, ⟨4, "main", "seizure", "admitted"⟩, ⟨5, "main", "unable", "pay"⟩, ⟨6, "gloss_opinion", "scope", "pledge"⟩, ⟨7, "gloss", "proof", "exception"⟩, ⟨8, "gloss_opinion", "dissent", "pledge"⟩, ⟨9, "main", "ban", "permitted"⟩, ⟨10, "main", "payment", "partial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "torah"⟩, ⟨2, "main", "oath", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "rolling", "exception"⟩, ⟨2, "main", "payment", "liable"⟩, ⟨3, "gloss", "oath", "scope"⟩, ⟨4, "gloss_opinion", "rolling", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heir", "denial"⟩, ⟨2, "main", "oath", "torah"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "jest", "permitted"⟩, ⟨3, "main", "witnesses", "required"⟩, ⟨4, "main", "reversal", "permitted"⟩, ⟨5, "gloss_opinion", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "piety", "certain_sum"⟩, ⟨2, "opinion", "piety", "compromise"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minimum", "pruta"⟩, ⟨2, "main", "unable", "pay"⟩, ⟨3, "main", "scope", "specific"⟩, ⟨4, "main", "liability", "exempt"⟩, ⟨5, "b", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ban", "general"⟩, ⟨2, "main", "oath", "torah"⟩, ⟨3, "main", "oath", "heset"⟩, ⟨4, "gloss", "scope", "heirs"⟩], [[.anyOf [.fact "הודה מקצת"], .anyOf [.fact "כפר בכל"]]], []⟩,
+  ⟨[⟨1, "main", "admission", "half"⟩, ⟨2, "opinion", "oath", "exempt"⟩, ⟨3, "b", "oath", "torah"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "handwriting"⟩, ⟨2, "opinion", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "gloss", "oath", "exempt"⟩, ⟨4, "gloss_opinion", "oath", "required"⟩, ⟨5, "gloss", "scope", "independent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "order", "request"⟩, ⟨2, "main", "document", "first"⟩, ⟨3, "main", "time_limit", "required"⟩, ⟨4, "main", "oath", "then_search"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "denied"⟩], [], []⟩
+]
+
+private def cmChapter76 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "each"⟩, ⟨3, "main", "oaths", "required"⟩, ⟨4, "main", "deposit", "held"⟩, ⟨6, "opinion", "piety", "payment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "each"⟩], [], []⟩,
+  ⟨[⟨1, "main", "piety", "exempt"⟩, ⟨2, "opinion", "piety", "pay_all"⟩, ⟨3, "gloss_decision", "piety", "pay_all"⟩], [], []⟩
+]
+
+private def cmChapter77 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "scope", "joint"⟩, ⟨2, "gloss", "deposit", "included"⟩, ⟨3, "main", "guaranty", "mutual"⟩, ⟨4, "main", "creditor", "all"⟩, ⟨5, "main", "priority", "debtor"⟩, ⟨6, "gloss", "liability", "guarantor"⟩, ⟨7, "main", "share", "half"⟩, ⟨9, "gloss", "stipulation", "controls"⟩, ⟨10, "gloss", "contribution", "required"⟩, ⟨11, "gloss", "payment", "presumed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "partner"⟩, ⟨2, "main", "scope", "known"⟩, ⟨3, "gloss_opinion", "collection", "forbidden"⟩, ⟨4, "gloss_decision", "collection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "choice", "creditor"⟩, ⟨2, "main", "recourse", "remaining"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "denied"⟩, ⟨2, "main", "payment", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "effect"⟩, ⟨2, "main", "testimony", "invalid"⟩, ⟨3, "main", "testimony", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "balance", "half"⟩, ⟨2, "gloss_opinion", "balance", "none"⟩, ⟨3, "gloss_decision", "balance", "none"⟩, ⟨4, "gloss_decision", "balance", "half"⟩], [], [⟨"balance", "gloss_decision", [.anyOf [.fact "שניים לוו בשטר אחד ומחל לאחד"]]⟩]⟩,
+  ⟨[⟨1, "main", "waiver", "partial"⟩, ⟨2, "gloss", "settlement", "independent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "one"⟩, ⟨2, "opinion", "balance", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "deferred"⟩, ⟨2, "main", "collection", "full"⟩, ⟨3, "main", "deposit", "permitted"⟩, ⟨4, "gloss", "share", "individual"⟩], [], [⟨"collection", "main", [.anyOf [.fact "תביעת אחד משני המלווים או המפקידים"]]⟩]⟩,
+  ⟨[⟨1, "main", "standing", "denied"⟩, ⟨2, "gloss", "authorization", "required"⟩, ⟨3, "gloss", "collection", "full"⟩, ⟨4, "main", "ketubah", "half"⟩, ⟨5, "main", "repayment", "half"⟩, ⟨6, "main", "defense", "migo"⟩, ⟨7, "gloss", "allocation", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prior_debt", "shimon"⟩, ⟨2, "main", "recourse", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter78 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "untrusted"⟩, ⟨2, "gloss", "waiver", "untrusted"⟩, ⟨3, "main", "collection", "heirs"⟩, ⟨5, "gloss_opinion", "scope", "loan"⟩, ⟨6, "gloss", "payment", "credible"⟩, ⟨7, "gloss", "rent", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "opinion", "oath", "required"⟩, ⟨3, "gloss", "living_oath", "disputed"⟩, ⟨4, "gloss_decision", "living_oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨2, "main", "due_day", "credible"⟩, ⟨3, "main", "term", "unspecified"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "end_day"⟩, ⟨2, "main", "payment", "untrusted"⟩, ⟨3, "gloss_opinion", "plea", "personal"⟩, ⟨4, "gloss", "heirs", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "lost", "presumption_excluded"⟩, ⟨2, "main", "third_party", "presumption_excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "early"⟩, ⟨2, "main", "scope", "fixed_term"⟩], [], []⟩
+]
+
+private def cmChapter79 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "required"⟩, ⟨4, "gloss", "oath", "heset"⟩, ⟨5, "gloss", "denial", "established"⟩], [], []⟩,
+  ⟨[⟨1, "main", "counterclaim", "uncertain"⟩, ⟨2, "opinion", "denial", "effective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "binding"⟩, ⟨3, "gloss", "credibility", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "established"⟩, ⟨2, "main", "retraction", "untrusted"⟩, ⟨3, "main", "oath", "heset"⟩, ⟨4, "main", "evidence", "denial"⟩, ⟨5, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "established"⟩, ⟨2, "main", "collection", "no_oath"⟩, ⟨3, "main", "scope", "same_debt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "required"⟩, ⟨2, "gloss", "correction", "witnesses"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "ban", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "witnesses"⟩, ⟨2, "main", "uncertainty", "exempt"⟩, ⟨3, "gloss", "denial", "not_established"⟩, ⟨4, "gloss", "denial", "not_established"⟩, ⟨6, "main", "scope", "court"⟩, ⟨7, "main", "payment", "untrusted"⟩, ⟨8, "main", "payment", "credible"⟩], [[.anyOf [.fact "טען שפרע קודם הכפירה"], .anyOf [.fact "טען שפרע אחרי הכפירה"]]], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩, ⟨2, "main", "correction", "permitted"⟩, ⟨3, "main", "correction", "permitted"⟩, ⟨4, "gloss", "correction", "permitted"⟩, ⟨5, "main", "correction", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "passage"⟩, ⟨2, "main", "proof", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rate", "forgotten"⟩, ⟨2, "main", "collection", "deed"⟩, ⟨3, "main", "writing", "required"⟩, ⟨4, "main", "oath", "heset"⟩, ⟨5, "main", "repeat_claim", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "established"⟩, ⟨2, "gloss", "payment", "possible"⟩, ⟨3, "main", "ruling", "pending"⟩, ⟨4, "main", "oath", "heset"⟩, ⟨5, "main", "witnesses", "condition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "lien"⟩, ⟨2, "main", "writing", "permitted"⟩, ⟨3, "gloss", "migo", "rejected"⟩], [], []⟩
+]
+
+private def cmChapter80 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "retraction", "forbidden"⟩, ⟨2, "gloss", "evidence", "insufficient"⟩, ⟨4, "main", "correction", "permitted"⟩, ⟨5, "main", "scope", "in_court"⟩, ⟨6, "main", "correction", "forbidden"⟩, ⟨7, "main", "outside_claim", "flexible"⟩, ⟨10, "main", "amendment", "permitted"⟩, ⟨12, "main", "evidence", "deadline"⟩, ⟨14, "main", "contradiction", "final"⟩, ⟨16, "main", "scope", "in_court"⟩, ⟨17, "gloss", "replead", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "record", "binding"⟩, ⟨2, "gloss_opinion", "court", "discretion"⟩], [], []⟩
+]
+
+private def cmChapter81 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "jest", "permitted"⟩, ⟨2, "main", "oath", "heset"⟩, ⟨5, "gloss", "scope", "individual"⟩, ⟨6, "gloss", "public", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "jest", "forbidden"⟩, ⟨2, "gloss", "others", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "jest", "plead"⟩, ⟨2, "main", "court_plea", "forbidden"⟩, ⟨3, "main", "heirs", "plead"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "jest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "jest", "permitted"⟩, ⟨2, "main", "jest", "forbidden"⟩], [], [⟨"jest", "main", [.anyOf [.fact "הודה"]]⟩]⟩,
+  ⟨[⟨1, "main", "jest", "forbidden"⟩, ⟨2, "main", "payment", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "yes"⟩, ⟨2, "main", "silence", "acceptance"⟩, ⟨3, "main", "silence", "insufficient"⟩, ⟨4, "gloss", "father", "silence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "binds"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "invalid"⟩, ⟨2, "main", "admission", "valid"⟩, ⟨3, "main", "admission", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defense", "permitted"⟩, ⟨2, "gloss", "wealth", "irrelevant"⟩, ⟨3, "main", "present_defense", "forbidden"⟩, ⟨4, "opinion", "present_defense", "permitted"⟩, ⟨5, "main", "claim", "direct"⟩, ⟨6, "main", "oath", "required"⟩, ⟨7, "main", "oath", "exempt"⟩, ⟨8, "gloss", "court_plea", "permitted"⟩], [], [⟨"oath", "main", [.anyOf [.fact "טען שלא להשביע"]]⟩]⟩,
+  ⟨[⟨1, "opinion", "defense", "permitted"⟩, ⟨2, "gloss_opinion", "defense", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "voluntary"⟩, ⟨2, "main", "defense", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defense", "forbidden"⟩, ⟨2, "gloss", "scope", "held"⟩, ⟨3, "gloss", "defense", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "no"⟩, ⟨3, "main", "admission", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "written"⟩, ⟨2, "main", "mistake", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "voluntary", "payment"⟩, ⟨2, "main", "court_plea", "forbidden"⟩, ⟨3, "main", "oath", "heset"⟩, ⟨4, "opinion", "court_plea", "permitted"⟩, ⟨5, "gloss", "scope", "demand"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retract", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "no"⟩, ⟨2, "gloss_opinion", "admission", "yes"⟩, ⟨4, "gloss", "self_claim", "forbidden"⟩, ⟨5, "gloss", "error", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "jest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "shimon"⟩, ⟨2, "main", "liability", "levi_excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unpaid", "denied"⟩, ⟨2, "main", "paid", "final"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defense", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "forbidden"⟩, ⟨2, "main", "retraction", "forbidden"⟩, ⟨3, "gloss", "handshake", "oath"⟩, ⟨4, "gloss", "condition", "credible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "declaration", "exempt"⟩, ⟨2, "main", "waiver", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "binding"⟩, ⟨2, "gloss", "error", "permitted"⟩, ⟨3, "main", "principal", "credit"⟩, ⟨4, "opinion", "principal", "no_credit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "reuven"⟩], [], []⟩,
+  ⟨[⟨1, "main", "promise", "revocable"⟩], [], []⟩
+]
+
+private def cmChapter82 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "trust", "insufficient"⟩, ⟨2, "main", "condition", "same"⟩, ⟨3, "gloss", "minority", "credible"⟩, ⟨4, "main", "authentication", "restores"⟩, ⟨5, "gloss", "change", "plea"⟩, ⟨6, "gloss_opinion", "payment", "untrusted"⟩, ⟨7, "b", "payment", "disputed"⟩, ⟨8, "gloss", "hearing", "then"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨3, "main", "demand", "oath"⟩, ⟨4, "main", "ban", "required"⟩, ⟨5, "main", "payment", "required"⟩, ⟨6, "main", "oath", "required"⟩, ⟨7, "gloss", "receipt", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "funds", "first"⟩, ⟨2, "main", "oath", "collect"⟩, ⟨3, "main", "insolvency", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "binding"⟩, ⟨2, "main", "ban", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "oath", "exempt"⟩], [], [⟨"oath", "main", [.anyOf [.fact "טען פרעתי"]]⟩]⟩,
+  ⟨[⟨1, "main", "collection", "suspended"⟩, ⟨2, "main", "retention", "permitted"⟩, ⟨3, "main", "waiver", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "none"⟩, ⟨2, "opinion", "collection", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reverse", "forbidden"⟩, ⟨2, "main", "ban", "permitted"⟩, ⟨4, "main", "exclusion", "forbidden"⟩, ⟨5, "main", "ban", "absent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pay_first", "required"⟩, ⟨2, "main", "refund", "admission"⟩, ⟨3, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "payment"⟩, ⟨2, "gloss", "scope", "payment"⟩, ⟨3, "main", "wording", "broad"⟩, ⟨4, "opinion", "view", "alternative"⟩, ⟨6, "main", "waiver", "trust"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "trust", "limited"⟩, ⟨3, "main", "proof", "lender"⟩, ⟨4, "main", "oath", "heset"⟩, ⟨5, "gloss", "migo", "no"⟩, ⟨7, "gloss_opinion", "migo", "yes"⟩, ⟨8, "main", "collection", "no_oath"⟩, ⟨9, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "half"⟩, ⟨2, "main", "collection", "full"⟩], [], [⟨"collection", "main", [.anyOf [.fact "לוה מודה בחצי ועדים מעידים על פירעון מלא"]]⟩]⟩
+]
+
+private def cmChapter83 : Array Profile := #[
+  {},
+  {},
+  ⟨[⟨1, "main", "allocation", "lender"⟩, ⟨3, "main", "allocation", "lender"⟩, ⟨4, "gloss", "silence", "same"⟩, ⟨5, "gloss", "agent", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantor", "excluded"⟩, ⟨2, "main", "oath", "collect"⟩, ⟨3, "main", "recovery", "choice"⟩, ⟨4, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "invalid"⟩, ⟨2, "main", "oath", "heset"⟩], [], []⟩
+]
+
+private def cmChapter84 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt", "presumption"⟩, ⟨3, "gloss", "priority", "lender"⟩], [], []⟩,
+  ⟨[⟨1, "gloss", "oath", "nonpayment"⟩, ⟨2, "gloss", "oath", "nonpayment"⟩, ⟨3, "gloss", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "scope", "overdue"⟩, ⟨3, "main", "partial", "same"⟩], [], []⟩
+]
+
+private def cmChapter85 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "timing", "payment"⟩, ⟨2, "main", "priority", "borrower"⟩, ⟨3, "main", "forgery", "rejected"⟩, ⟨4, "opinion", "forgery", "credible"⟩, ⟨5, "main", "defense", "rejected"⟩, ⟨6, "main", "collection", "explanation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defense", "permitted"⟩, ⟨2, "gloss", "defense", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offset", "claim"⟩, ⟨2, "gloss", "scope", "mature"⟩, ⟨3, "opinion", "order", "money_first"⟩, ⟨4, "opinion", "order", "land_type"⟩, ⟨5, "main", "collection", "mutual"⟩, ⟨6, "main", "retention", "permitted"⟩, ⟨7, "main", "retention", "permitted"⟩, ⟨8, "main", "collection", "mutual"⟩, ⟨9, "main", "claim", "offset"⟩, ⟨11, "gloss", "rental", "claim"⟩, ⟨12, "gloss", "priority", "wife"⟩, ⟨13, "gloss", "priority", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retention", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offset", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "free_assets"⟩, ⟨2, "main", "recovery", "buyer"⟩, ⟨4, "main", "movables", "recover"⟩, ⟨5, "main", "lien", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offset", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter86 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "direct"⟩, ⟨2, "gloss", "debt", "foreign"⟩, ⟨3, "gloss_opinion", "recovery", "permitted"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "foreign_assets", "ignored"⟩, ⟨3, "main", "local_assets", "bar"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burden", "creditor"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "seizure", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waive", "forbidden"⟩, ⟨3, "main", "lien", "transferred"⟩, ⟨4, "main", "admission", "untrusted"⟩, ⟨5, "main", "payment", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "heirs"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "recourse", "heirs"⟩, ⟨4, "gloss", "assets", "case"⟩, ⟨5, "gloss", "payment", "estate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foreclosure", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "reuven"⟩, ⟨2, "gloss", "priority", "claimant"⟩], [], []⟩
+]
+
+private def cmChapter87 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "torah"⟩, ⟨2, "main", "oath", "torah"⟩, ⟨3, "main", "oath", "torah_exempt"⟩, ⟨5, "main", "scope", "deposit"⟩, ⟨6, "main", "oath", "heset"⟩, ⟨8, "gloss", "certainty", "required"⟩, ⟨10, "main", "immediate_payment", "yes"⟩, ⟨11, "main", "immediate_payment", "no"⟩, ⟨12, "gloss_opinion", "pledge", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "partial"⟩, ⟨2, "gloss", "knowledge", "same"⟩, ⟨3, "main", "immediate_payment", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "torah"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩, ⟨2, "main", "oath", "torah"⟩, ⟨3, "gloss", "collateral", "exception"⟩], [], [⟨"oath", "main", [.anyOf [.fact "תבע מנה וכלי וכפר במנה והציע כלי"]]⟩]⟩,
+  ⟨[⟨1, "main", "torah_oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨3, "opinion", "oath", "required"⟩, ⟨4, "gloss_decision", "oath", "exempt"⟩, ⟨5, "gloss", "handwriting", "same"⟩, ⟨6, "gloss_opinion", "claimant", "collect"⟩, ⟨7, "gloss", "migo", "exemption"⟩, ⟨8, "gloss", "scope", "reliable"⟩, ⟨9, "gloss", "alternate_plea", "denied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath_types", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "source", "rabbinic"⟩, ⟨2, "main", "title", "judicial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "restricted"⟩, ⟨2, "gloss", "censure", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "retention", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reverse", "restricted"⟩, ⟨3, "main", "stipulation", "permitted"⟩, ⟨4, "gloss", "plaintiff_choice", "permitted"⟩, ⟨5, "main", "reversal", "effect"⟩, ⟨7, "main", "rolling", "reverse_forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩, ⟨2, "main", "reversal", "permitted"⟩, ⟨3, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "distinction"⟩, ⟨2, "main", "object", "required"⟩, ⟨3, "main", "object", "required"⟩, ⟨5, "main", "heset_object", "exempt"⟩, ⟨6, "gloss", "error", "repeat"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repeat_oath", "required"⟩, ⟨2, "gloss", "repeat_oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "object", "torah"⟩, ⟨2, "main", "tefillin", "exception"⟩, ⟨3, "opinion", "scope", "first"⟩, ⟨4, "main", "repeat", "torah"⟩, ⟨5, "gloss_opinion", "scroll", "flexible"⟩, ⟨6, "gloss", "books", "allowed"⟩, ⟨7, "gloss_opinion", "hand_on_scroll", "practiced"⟩, ⟨8, "gloss", "hold", "exempt"⟩, ⟨9, "gloss", "other_book", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "posture", "standing"⟩, ⟨2, "main", "seated", "valid"⟩, ⟨3, "main", "new_oath", "required"⟩, ⟨4, "gloss_opinion", "initial_oath", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "formula", "personal"⟩, ⟨2, "main", "assent", "amen"⟩, ⟨3, "gloss_opinion", "heset", "custom"⟩, ⟨4, "gloss_custom", "practice", "confirm"⟩], [], []⟩,
+  ⟨[⟨1, "main", "form", "name"⟩, ⟨2, "gloss", "form", "plain"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "form", "avoid_name"⟩, ⟨2, "custom", "form", "curse"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "required"⟩, ⟨3, "main", "intent", "court"⟩, ⟨4, "gloss", "discretion", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "required"⟩, ⟨2, "main", "warning", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ban", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "venue", "public"⟩, ⟨2, "main", "oath", "valid"⟩, ⟨3, "gloss", "audience", "exempt"⟩, ⟨4, "gloss", "venue", "choice"⟩, ⟨5, "gloss", "wait", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "joinder", "required"⟩, ⟨3, "gloss", "joinder", "required"⟩, ⟨4, "gloss", "deadline", "day"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "gloss", "oath", "exempt"⟩, ⟨3, "main", "ban", "exempt"⟩, ⟨4, "gloss_opinion", "ban", "required"⟩, ⟨5, "gloss", "monetary_scope", "required"⟩, ⟨6, "gloss", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "gloss", "acceptance", "required"⟩, ⟨3, "gloss", "credibility", "no"⟩, ⟨4, "gloss", "later_oath", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "remainder", "exempt"⟩, ⟨3, "main", "disqualification", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "denial"⟩, ⟨2, "main", "proof", "two"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "discharge"⟩, ⟨2, "main", "enforce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "payment", "liable"⟩, ⟨4, "main", "collect", "no_oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ban", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "gloss", "independent_debt", "required"⟩, ⟨3, "gloss", "oath", "exempt"⟩, ⟨4, "gloss", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "gloss", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repeat", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "forbidden"⟩, ⟨2, "gloss", "oath", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "oath", "opponent"⟩, ⟨2, "gloss", "brokerage", "oath"⟩], [], []⟩
 ]
 
 private def cmChapter88 : Array Profile := #[
@@ -13471,7 +14631,201 @@ private def cmChapter88 : Array Profile := #[
   ⟨[⟨1, "main", "payment", "admission"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "payment", "exempt"⟩, ⟨5, "reported", "payment", "exempt"⟩, ⟨7, "gloss", "payment", "exempt"⟩, ⟨9, "specific_time", "payment", "exempt"⟩, ⟨11, "specific_time_gloss", "payment", "due"⟩, ⟨13, "main", "seizure", "retain"⟩, ⟨14, "gloss_reported", "seizure", "retain"⟩, ⟨15, "gloss_reported", "seizure", "return"⟩, ⟨16, "decision", "seizure", "return"⟩], [[.anyOf [.fact "לפני התביעה בדין"], .anyOf [.fact "אחרי שעמדו בדין"]], [.anyOf [.fact "תבע שני דברים"], .anyOf [.fact "תבע רק חטים"]]], []⟩,
   ⟨[⟨1, "reported", "payment", "exempt"⟩, ⟨2, "reported", "payment", "exempt"⟩, ⟨3, "reported", "oath", "hesset"⟩], [], []⟩,
   ⟨[⟨1, "main", "oath", "required"⟩, ⟨3, "main", "oath", "exempt"⟩, ⟨4, "main", "barley_payment", "required"⟩], [], [⟨"oath", "main", [.anyOf [.fact "קטע תביעת חטים בהודאת שעורים"], .anyOf [.fact "התובע ביקש לתבוע גם שעורים"]]⟩]⟩,
-  ⟨[⟨1, "main", "partial_admission", "no"⟩, ⟨2, "main", "barley_payment", "required"⟩, ⟨3, "main", "oath", "hesset"⟩], [], []⟩
+  ⟨[⟨1, "main", "partial_admission", "no"⟩, ⟨2, "main", "barley_payment", "required"⟩, ⟨3, "main", "oath", "hesset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩, ⟨2, "gloss_opinion", "oath", "biblical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "barley", "liable"⟩, ⟨2, "gloss_opinion", "barley", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨4, "main", "admission", "shards"⟩, ⟨8, "main", "oath", "biblical"⟩, ⟨10, "gloss", "claim", "jars"⟩, ⟨11, "gloss", "same_kind", "no"⟩], [], []⟩,
+  ⟨[⟨2, "main", "oath", "biblical"⟩, ⟨3, "main", "oath", "biblical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "pay"⟩], [], []⟩,
+  ⟨[⟨1, "main", "measurement", "required"⟩, ⟨2, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "oath", "required"⟩], [[.anyOf [.fact "תבעו מנורה גדולה והודה בקטנה"], .anyOf [.fact "טען משקל והודה במקצת המשקל"]]], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "enforceable", "claim"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "partial", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "biblical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instrument", "deed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "same_kind", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨4, "main", "lost_item", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "deed"⟩, ⟨2, "main", "oath", "heset"⟩], [], []⟩
+]
+
+private def cmChapter89 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "defendant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "worker"⟩, ⟨2, "gloss", "oath", "employer"⟩, ⟨3, "gloss", "heirs_oath", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩, ⟨3, "main", "admission", "biblical"⟩, ⟨4, "gloss_opinion", "oath", "biblical"⟩, ⟨5, "main", "late", "proof"⟩, ⟨6, "main", "extension", "day"⟩, ⟨7, "main", "proof", "required"⟩, ⟨9, "main", "extension", "day"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "oath", "object"⟩, ⟨4, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "value"⟩, ⟨2, "main", "proof", "required"⟩, ⟨3, "main", "oath", "object"⟩], [], []⟩,
+  ⟨[⟨1, "main", "general_assistance", "limited"⟩, ⟨2, "main", "assistance", "worker"⟩], [], []⟩
+]
+
+private def cmChapter90 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "entry", "witnessed"⟩, ⟨2, "main", "oath", "owner"⟩, ⟨3, "gloss_opinion", "usual_location", "required"⟩, ⟨4, "main", "defendant", "heset"⟩, ⟨5, "opinion", "defendant", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨3, "gloss_opinion", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "denial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "agent"⟩, ⟨4, "main", "employees", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "recovery", "no_oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "oath"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "recovery", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "owner"⟩, ⟨2, "main", "oath", "guardian"⟩, ⟨3, "main", "payment", "full"⟩, ⟨4, "opinion", "payment", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨3, "main", "return", "required"⟩, ⟨5, "main", "oath", "buyer"⟩, ⟨6, "main", "credibility", "yes"⟩, ⟨7, "main", "title", "owner"⟩, ⟨8, "a", "theft", "same"⟩, ⟨9, "b", "theft", "distinct"⟩, ⟨10, "main", "theft_credibility", "no"⟩, ⟨11, "decision", "known_thief", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner_credibility", "yes"⟩, ⟨2, "main", "witnesses", "required"⟩, ⟨3, "main", "holder_credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "holder_credibility", "yes"⟩, ⟨2, "main", "scope", "no_loan"⟩, ⟨3, "main", "holder_credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "unseen"⟩, ⟨2, "main", "credibility", "no"⟩, ⟨3, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "return", "required"⟩, ⟨4, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "oath"⟩, ⟨2, "main", "recovery", "no_oath"⟩], [], []⟩
+]
+
+private def cmChapter91 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "both"⟩, ⟨2, "gloss", "presence", "required"⟩, ⟨3, "main", "pay", "both"⟩, ⟨4, "gloss", "order", "successive"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨4, "gloss_opinion", "scope", "known_debt"⟩, ⟨5, "gloss", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨3, "main", "credit", "reimburse"⟩, ⟨6, "main", "worker_claim", "no"⟩, ⟨7, "main", "worker_oath", "biblical"⟩, ⟨8, "opinion", "worker_oath", "heset"⟩, ⟨9, "gloss", "expense_oath", "required"⟩, ⟨10, "gloss", "informed_oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "ledger", "certain"⟩, ⟨3, "gloss", "ledger_oath", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ledger", "evidence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩, ⟨2, "main", "oath", "biblical"⟩, ⟨3, "main", "payment", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "workers", "direct"⟩, ⟨2, "gloss_opinion", "recovery", "oath"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "workers", "recover"⟩, ⟨3, "main", "merchant", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "object"⟩, ⟨2, "main", "payment", "oath"⟩, ⟨3, "main", "oath", "object"⟩, ⟨4, "gloss", "location", "public"⟩, ⟨5, "gloss", "oath", "heset"⟩, ⟨6, "gloss", "oath", "heset"⟩], [], []⟩
+]
+
+private def cmChapter92 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "forbidden"⟩, ⟨2, "main", "waiver", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "suspect", "yes"⟩, ⟨3, "main", "suspect", "yes"⟩, ⟨5, "opinion", "trigger", "false_oath"⟩, ⟨6, "main", "violation", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "suspect", "yes"⟩, ⟨2, "main", "suspect", "yes"⟩, ⟨3, "main", "witnesses", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "suspect", "no"⟩, ⟨2, "main", "deposit", "suspect"⟩, ⟨3, "gloss", "witness_exception", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "suspect", "witnesses"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "claimant", "oath"⟩, ⟨4, "opinion", "claimant", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "request", "forbidden"⟩, ⟨2, "main", "rebuke", "preferred"⟩, ⟨3, "main", "ban", "permitted"⟩, ⟨4, "gloss", "testimony", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "oath"⟩, ⟨2, "main", "both_suspect", "pay"⟩, ⟨3, "gloss_opinion", "both_suspect", "divide"⟩, ⟨4, "gloss_opinion", "recovery", "oath"⟩, ⟨5, "gloss", "scope", "unaware"⟩, ⟨6, "gloss", "prior_notice", "excluded"⟩, ⟨7, "dissent", "prior_notice", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩, ⟨3, "main", "recovery", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "no"⟩, ⟨2, "opinion", "collection", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "neither"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "ban", "required"⟩, ⟨3, "gloss", "ban_request", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "suspect", "disqualified"⟩, ⟨3, "main", "rabbinic", "same"⟩, ⟨4, "main", "oath", "invalid"⟩, ⟨5, "main", "restitution", "required"⟩, ⟨6, "main", "recovery", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "until_lashes"⟩, ⟨2, "main", "rehabilitation", "testimony"⟩], [], []⟩
+]
+
+private def cmChapter93 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "partners"⟩, ⟨2, "gloss", "oath", "timing"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "denied"⟩, ⟨3, "main", "relationship", "disputed"⟩, ⟨4, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heir_oath", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "obligation", "exempt"⟩, ⟨2, "opinion", "oath", "permitted"⟩, ⟨3, "gloss", "scope", "claimant"⟩, ⟨4, "dissent", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "permitted"⟩, ⟨2, "main", "scope", "business"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "prior_rollover", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "rollover", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨3, "main", "oath", "exempt"⟩, ⟨4, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "oath"⟩, ⟨2, "main", "condition", "excluded"⟩, ⟨4, "main", "rollover", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "partners"⟩, ⟨2, "main", "rollover", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partner", "exempt"⟩, ⟨2, "main", "debt", "proof"⟩, ⟨3, "main", "adjustment", "required"⟩, ⟨4, "main", "payment", "individual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "restricted"⟩, ⟨2, "main", "payment", "personal"⟩, ⟨3, "gloss", "collection", "partner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "indemnity_deed", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "indemnity_deed", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "profits", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credit", "accept"⟩, ⟨2, "main", "oath", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter94 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rollover", "permitted"⟩, ⟨2, "opinion", "reversal", "excluded"⟩, ⟨3, "main", "rollover", "forbidden"⟩, ⟨4, "main", "worker", "excluded"⟩], [], [⟨"rollover", "main", [.anyOf [.fact "חיוב שבועה"]]⟩]⟩,
+  ⟨[⟨1, "main", "rollover", "no"⟩, ⟨2, "main", "rollover", "yes"⟩, ⟨3, "main", "partner_exception", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "all"⟩, ⟨2, "gloss", "payment", "all"⟩, ⟨3, "main", "rollover", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rollover", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retract", "permitted"⟩, ⟨2, "main", "original_oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "discretion", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "no"⟩, ⟨2, "a", "rollover", "optional"⟩, ⟨3, "b", "rollover", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reversal", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "all"⟩, ⟨2, "main", "ban", "required"⟩], [], []⟩
+]
+
+private def cmChapter95 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "biblical", "exempt"⟩, ⟨2, "main", "heset", "required"⟩, ⟨3, "main", "charity", "oath"⟩, ⟨4, "gloss_opinion", "attached", "movable"⟩, ⟨5, "opinion", "attached", "land"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "attached", "land"⟩, ⟨3, "gloss_opinion", "scope", "grapes"⟩, ⟨4, "gloss", "tender", "yes"⟩, ⟨5, "gloss_opinion", "tender", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "partial"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "gloss", "damages", "money"⟩, ⟨4, "gloss", "claim", "money"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "deeds", "same"⟩], [], []⟩,
+  ⟨[⟨4, "main", "biblical", "exempt"⟩, ⟨5, "gloss_opinion", "scope", "fill"⟩, ⟨6, "gloss", "money", "normal"⟩], [], []⟩
+]
+
+private def cmChapter96 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨3, "main", "witness_oath", "exempt"⟩, ⟨4, "gloss_opinion", "witness_oath", "required"⟩, ⟨5, "main", "biblical", "exempt"⟩, ⟨6, "main", "guardian_oath", "required"⟩, ⟨8, "gloss_opinion", "guardian_oath", "exempt"⟩, ⟨9, "gloss", "guardian", "appoint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "biblical", "exempt"⟩, ⟨2, "main", "heset", "required"⟩, ⟨4, "gloss_opinion", "heset", "age"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "collection", "assets"⟩, ⟨2, "main", "delay", "required"⟩, ⟨3, "main", "denial", "deferred"⟩, ⟨5, "gloss", "worker", "collect"⟩, ⟨6, "gloss", "merchant", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "invalid"⟩, ⟨2, "main", "deed", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "orphans", "exempt"⟩, ⟨3, "main", "blind", "equal"⟩, ⟨4, "opinion", "deaf", "minor"⟩, ⟨5, "main", "liability", "exempt"⟩, ⟨6, "gloss", "deaf", "minor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "gloss", "summons", "required"⟩, ⟨3, "gloss", "delay", "required"⟩, ⟨4, "gloss", "husband", "exempt"⟩, ⟨5, "gloss", "husband_oath", "required"⟩, ⟨6, "gloss_opinion", "pregnancy", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter97 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "lending", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pressure", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waste", "forbidden"⟩, ⟨2, "main", "pressure", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wealth_plea", "forbidden"⟩, ⟨2, "main", "mercy", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_help", "forbidden"⟩, ⟨3, "main", "entry", "forbidden"⟩, ⟨4, "gloss", "entry", "forbidden"⟩, ⟨5, "main", "seizure", "movables"⟩, ⟨6, "main", "mill", "land"⟩, ⟨7, "main", "exception", "work"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "food_tools", "forbidden"⟩, ⟨2, "main", "return", "required"⟩, ⟨3, "gloss", "other_tools", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "forbidden"⟩, ⟨2, "main", "surplus", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "each"⟩, ⟨2, "gloss", "violations", "two"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "gloss", "scope", "food_tools"⟩, ⟨3, "gloss", "return", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "widow", "forbidden"⟩, ⟨2, "main", "return", "required"⟩, ⟨4, "main", "guarantor", "permitted"⟩, ⟨5, "gloss_opinion", "guarantor", "forbidden"⟩, ⟨6, "main", "wages", "permitted"⟩, ⟨7, "main", "converted", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "entry", "forbidden"⟩, ⟨2, "main", "entry", "permitted"⟩, ⟨3, "main", "forced_work", "forbidden"⟩, ⟨4, "gloss", "scope", "poor"⟩, ⟨5, "gloss", "enforcement", "required"⟩, ⟨6, "gloss_opinion", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨3, "main", "return", "exempt"⟩, ⟨4, "gloss", "command", "positive"⟩, ⟨5, "gloss", "coercion", "exempt"⟩, ⟨6, "gloss", "coercion", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "bedding", "night"⟩, ⟨2, "main", "tools", "day"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "rotating"⟩, ⟨2, "main", "sale", "court"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "return", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "required"⟩, ⟨2, "gloss", "proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "gloss", "collection", "permitted"⟩, ⟨2, "main", "inventory", "required"⟩, ⟨3, "gloss", "food_tools", "included"⟩, ⟨4, "main", "food", "month"⟩, ⟨5, "gloss", "level", "average"⟩, ⟨6, "main", "clothing", "year"⟩, ⟨7, "gloss", "bedding", "required"⟩, ⟨8, "main", "tools", "two"⟩, ⟨10, "main", "animals", "excluded"⟩, ⟨11, "main", "allowance", "yes"⟩, ⟨13, "main", "surplus", "collect"⟩, ⟨14, "main", "scroll", "collect"⟩, ⟨16, "main", "collection", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "creditor"⟩, ⟨2, "main", "priority", "first"⟩, ⟨3, "gloss", "seizure", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "yes"⟩, ⟨2, "gloss_opinion", "collection", "no"⟩, ⟨3, "main", "gifts", "collect"⟩, ⟨4, "main", "dowry", "excluded"⟩, ⟨5, "main", "collection", "yes"⟩, ⟨6, "gloss_opinion", "collection", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "property", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "valid"⟩, ⟨2, "main", "scope", "clothing"⟩, ⟨4, "main", "clothing", "ordinary"⟩, ⟨5, "main", "sabbatical", "release"⟩], [], []⟩,
+  ⟨[⟨1, "a", "provision", "no"⟩, ⟨2, "b", "provision", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "no_oath"⟩, ⟨2, "main", "oath", "binding"⟩], [], []⟩
+]
+
+private def cmChapter98 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "claim", "valid"⟩, ⟨3, "gloss", "abandonment", "no"⟩, ⟨4, "main", "despair", "no"⟩, ⟨5, "gloss", "admitted_debt", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inquiry", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "required"⟩, ⟨2, "main", "dismissal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "time", "granted"⟩, ⟨2, "main", "recovery", "reversible"⟩, ⟨5, "main", "escrow", "required"⟩, ⟨6, "gloss", "time", "month"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writ", "required"⟩, ⟨3, "gloss_opinion", "delay", "two"⟩, ⟨4, "gloss", "notice", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "land", "immediate"⟩, ⟨4, "gloss", "movables", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "collect"⟩, ⟨2, "main", "movables", "defer"⟩, ⟨8, "main", "security", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delay", "notice"⟩], [], []⟩,
+  ⟨[⟨2, "main", "appraisal", "required"⟩, ⟨4, "main", "bidding", "required"⟩, ⟨5, "main", "heirs", "required"⟩, ⟨6, "main", "oath", "required"⟩, ⟨7, "main", "award", "required"⟩, ⟨9, "main", "challenge", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appraisal", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter99 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "gloss", "debt_oath", "required"⟩, ⟨3, "main", "ban", "required"⟩, ⟨4, "main", "oath_count", "single"⟩, ⟨8, "gloss", "assets", "writ"⟩, ⟨10, "gloss", "claim", "purpose"⟩, ⟨12, "main", "proof", "required"⟩, ⟨13, "gloss", "alien_title", "no"⟩, ⟨15, "gloss_opinion", "alien_title", "yes"⟩, ⟨16, "contrary", "alien_title", "no"⟩, ⟨18, "gloss", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨2, "reported", "distribution", "later"⟩, ⟨4, "main", "distribution", "split"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "recovery", "no"⟩, ⟨3, "main", "oath", "required"⟩, ⟨5, "main", "creditor", "denied"⟩, ⟨6, "gloss", "credibility", "oath"⟩, ⟨7, "main", "pledge", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "misconduct", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "forbidden"⟩, ⟨2, "gloss", "discretion", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "yes"⟩, ⟨2, "main", "profits", "excluded"⟩, ⟨3, "gloss", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "valid"⟩], [], []⟩
 ]
 
 private def cmChapter100 : Array Profile := #[
@@ -13481,16 +14835,358 @@ private def cmChapter100 : Array Profile := #[
   ⟨[⟨1, "main", "execution", "immediate"⟩, ⟨2, "main", "excommunication", "no"⟩, ⟨3, "main", "execution", "immediate"⟩, ⟨4, "main", "excommunication", "impose"⟩, ⟨5, "main", "release", "pay_or_swear"⟩, ⟨6, "main", "renewal", "thirty_days"⟩, ⟨7, "main", "ban", "impose"⟩], [], [⟨"excommunication", "main", [.anyOf [.fact "תמו שלושים יום"], .anyOf [.fact "לא הביא"], .anyOf [.fact "לא נמצאו נכסים"]]⟩]⟩
 ]
 
+private def cmChapter101 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "cash"⟩, ⟨2, "main", "oath", "exempt"⟩, ⟨3, "main", "ban", "required"⟩, ⟨4, "gloss", "cash_enforce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "exempt"⟩, ⟨2, "main", "choice", "debtor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cash", "priority"⟩, ⟨2, "main", "movables", "priority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loans", "collect"⟩, ⟨3, "gloss", "early_recovery", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notes", "permitted"⟩, ⟨4, "gloss", "notes", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "currency", "specified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "choice"⟩, ⟨2, "opinion", "cash", "enforced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cash", "required"⟩, ⟨2, "main", "cash", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "price", "current"⟩], [], []⟩,
+  ⟨[⟨1, "main", "movables", "first"⟩, ⟨2, "decision", "ban", "required"⟩, ⟨3, "main", "senior", "recover"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledges", "collect"⟩, ⟨2, "main", "objection", "no"⟩, ⟨3, "main", "redemption", "required"⟩], [], []⟩
+]
+
+private def cmChapter102 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "valuation", "debtor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inferior_land", "compel"⟩, ⟨2, "gloss_opinion", "inferior_land", "optional"⟩], [], []⟩,
+  ⟨[⟨3, "main", "compel", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quality", "medium"⟩, ⟨2, "main", "quality", "low"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quality", "medium"⟩], [], []⟩
+]
+
+private def cmChapter103 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "appraisal", "local"⟩, ⟨2, "gloss", "availability", "required"⟩, ⟨3, "main", "auction", "required"⟩, ⟨4, "main", "heirs", "required"⟩, ⟨6, "main", "participation", "required"⟩, ⟨7, "main", "purchase", "permitted"⟩, ⟨8, "gloss_opinion", "heirs", "dispute"⟩], [], []⟩,
+  ⟨[⟨1, "main", "majority", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reappraisal", "no"⟩, ⟨2, "gloss", "relatives", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨2, "main", "exception", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partition", "creditor"⟩, ⟨2, "main", "sale", "whole"⟩, ⟨3, "gloss", "displacement", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "risk", "debtor"⟩, ⟨2, "main", "appraisal", "required"⟩, ⟨3, "opinion", "sale", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "auction", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "movables", "final"⟩, ⟨3, "main", "return", "yes"⟩, ⟨4, "gloss_opinion", "purchaser", "exception"⟩, ⟨5, "gloss", "purchaser", "no"⟩, ⟨6, "main", "expenses", "exempt"⟩, ⟨7, "main", "improvement", "oath"⟩, ⟨8, "main", "appreciation", "debt"⟩, ⟨9, "gloss_opinion", "return", "no"⟩, ⟨10, "gloss", "valuation", "current"⟩, ⟨11, "main", "loss", "exempt"⟩, ⟨12, "main", "payment", "full"⟩, ⟨13, "main", "waiver", "valid"⟩, ⟨14, "gloss", "voluntary", "final"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "yes"⟩, ⟨2, "main", "value", "maximum"⟩, ⟨4, "main", "inheritance", "final"⟩, ⟨5, "gloss_opinion", "inheritance", "single_return"⟩, ⟨6, "gloss", "divided", "final"⟩, ⟨7, "gloss_opinion", "marriage", "after_death"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mistake", "invalid"⟩, ⟨2, "main", "return", "yes"⟩, ⟨3, "main", "mistake", "invalid"⟩, ⟨4, "main", "repurchase", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter104 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "priority", "senior"⟩, ⟨2, "main", "recovery", "yes"⟩, ⟨3, "gloss", "collection", "permitted"⟩, ⟨4, "gloss", "scope", "claimant"⟩, ⟨5, "gloss", "objection", "no"⟩, ⟨6, "gloss", "movables", "final"⟩, ⟨7, "main", "exception", "lien"⟩, ⟨8, "main", "sale", "lien"⟩, ⟨9, "main", "damages", "liable"⟩, ⟨10, "main", "collection", "final"⟩, ⟨11, "gloss_opinion", "priority", "yes"⟩, ⟨12, "gloss", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨5, "main", "rights", "lost"⟩, ⟨6, "gloss", "testimony", "yes"⟩, ⟨7, "gloss", "collection", "valid"⟩, ⟨8, "main", "rights", "kept"⟩, ⟨9, "gloss", "ignorance", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "none"⟩, ⟨2, "main", "notes", "divide"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "delivery"⟩, ⟨2, "main", "closure", "no"⟩, ⟨3, "gloss", "attachment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "land"⟩, ⟨3, "main", "proof", "required"⟩, ⟨4, "main", "acquisition", "share"⟩, ⟨5, "main", "second", "keep"⟩, ⟨6, "main", "cash", "keep"⟩, ⟨8, "main", "first", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "yes"⟩, ⟨2, "main", "priority", "no"⟩], [], []⟩,
+  ⟨[⟨2, "main", "priority", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩, ⟨3, "main", "recovery", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "equal"⟩, ⟨2, "main", "timing", "simultaneous"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "oral"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "fruits"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "first"⟩], [], []⟩,
+  ⟨[⟨2, "main", "judgment", "heirs"⟩], [], []⟩
+]
+
+private def cmChapter105 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "seizure", "invalid"⟩, ⟨2, "main", "seizure", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "recipient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "valid"⟩, ⟨2, "main", "loss_condition", "required"⟩, ⟨3, "main", "proof", "required"⟩, ⟨4, "main", "restitution", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss_opinion", "liability", "exempt"⟩, ⟨3, "main", "assurance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "valid"⟩, ⟨4, "main", "gift", "invalid"⟩, ⟨5, "main", "withholding", "forbidden"⟩, ⟨6, "main", "return", "required"⟩, ⟨7, "main", "dispute", "parties"⟩, ⟨8, "main", "release", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter106 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "notice", "required"⟩, ⟨2, "main", "land", "yes"⟩, ⟨4, "main", "movables", "yes"⟩, ⟨5, "main", "oath", "exempt"⟩, ⟨6, "gloss_opinion", "scope", "creditor"⟩, ⟨7, "gloss", "proxy", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "evidence", "three"⟩, ⟨2, "main", "ownership", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "permitted"⟩, ⟨2, "main", "preference", "pledge"⟩], [], []⟩
+]
+
+private def cmChapter107 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "repayment", "required"⟩, ⟨2, "main", "collection", "no"⟩, ⟨3, "main", "duty", "moral"⟩, ⟨4, "main", "movables", "collect"⟩, ⟨6, "main", "receivables", "collect"⟩, ⟨7, "main", "no_assets", "exempt"⟩, ⟨8, "gloss", "limit", "inherited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩, ⟨2, "main", "ban", "required"⟩, ⟨3, "gloss", "delay", "permitted"⟩, ⟨4, "gloss", "delay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "land"⟩, ⟨3, "main", "substitution", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "permitted"⟩, ⟨2, "a", "collection", "yes"⟩, ⟨3, "b", "collection", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shortfall", "limit"⟩, ⟨3, "main", "seizure", "limit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "choice", "permitted"⟩, ⟨2, "main", "division", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "proportional"⟩, ⟨2, "main", "collection", "present"⟩], [], [⟨"collection", "main", [.anyOf [.fact "חילקו מעות ומטלטלין"]]⟩]⟩,
+  ⟨[⟨1, "main", "division", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "liable"⟩, ⟨3, "main", "payment", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heirs", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter108 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oral", "limited"⟩, ⟨2, "main", "repayment", "concern"⟩, ⟨3, "gloss", "scope", "exception"⟩, ⟨4, "main", "repayment", "concern"⟩, ⟨6, "main", "heirs", "doubt"⟩, ⟨7, "gloss", "evidence", "conditional"⟩, ⟨8, "gloss", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "collection", "yes"⟩, ⟨2, "main", "penalty", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨4, "main", "oath", "required"⟩, ⟨5, "main", "adult_exception", "required"⟩, ⟨6, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court_claims", "yes"⟩, ⟨2, "gloss", "guardians", "required"⟩, ⟨3, "gloss", "representation", "required"⟩, ⟨4, "gloss", "court", "represent"⟩, ⟨5, "main", "accident", "yes"⟩, ⟨6, "opinion", "accident", "no"⟩, ⟨7, "main", "oath", "exempt"⟩, ⟨8, "main", "profits", "share"⟩, ⟨9, "gloss", "scope", "father"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heirs"⟩, ⟨2, "main", "oath", "exempt"⟩, ⟨3, "main", "oath", "required"⟩, ⟨5, "main", "minor", "defer"⟩, ⟨6, "main", "discovery_oath", "required"⟩, ⟨7, "main", "instruction_oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "full"⟩, ⟨2, "main", "oath", "discovery"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor", "share"⟩, ⟨2, "main", "heirs", "share"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "yes"⟩, ⟨2, "main", "share", "own"⟩, ⟨3, "opinion", "admission", "own_share"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "inherited"⟩, ⟨2, "main", "oath", "personal"⟩], [], []⟩,
+  ⟨[⟨1, "a", "collection", "no"⟩, ⟨2, "b", "collection", "yes"⟩], [], []⟩,
+  ⟨[⟨2, "main", "timing", "lender_alive"⟩, ⟨3, "main", "recovery", "no"⟩, ⟨5, "gloss", "oath", "late"⟩, ⟨6, "main", "oath", "nontransferable"⟩, ⟨7, "main", "judgment", "keep"⟩, ⟨8, "main", "seizure", "keep"⟩, ⟨9, "main", "instrument", "held"⟩, ⟨10, "gloss", "scope", "no_collection"⟩, ⟨11, "gloss", "guarantor", "exempt"⟩, ⟨12, "opinion", "collection", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "collection", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heirs"⟩, ⟨2, "main", "oath", "heirs"⟩, ⟨4, "main", "oath", "exempt"⟩, ⟨6, "gloss", "claims", "independent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heirs"⟩, ⟨2, "main", "oath", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "defer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "restitution", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "inferior"⟩, ⟨2, "main", "collection", "contract"⟩], [], []⟩,
+  ⟨[⟨1, "main", "yield", "positive"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "valid"⟩, ⟨2, "main", "seizure", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quality", "low"⟩, ⟨2, "main", "quality", "high"⟩], [], []⟩
+]
+
+private def cmChapter109 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "auction", "thirty"⟩, ⟨2, "main", "notice", "required"⟩, ⟨4, "main", "terms", "required"⟩, ⟨5, "main", "heir_choice", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writ", "details"⟩, ⟨2, "main", "delay", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "required"⟩, ⟨2, "a", "sale", "valid"⟩, ⟨4, "b", "sale", "invalid"⟩, ⟨5, "main", "sale", "valid"⟩, ⟨6, "main", "sale", "valid"⟩, ⟨7, "main", "notice", "exempt"⟩, ⟨9, "main", "pricing_error", "invalid"⟩, ⟨10, "gloss_opinion", "sale", "valid"⟩, ⟨11, "main", "immediate_sale", "permitted"⟩, ⟨12, "main", "market", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨2, "main", "private_rules", "required"⟩, ⟨3, "main", "private_rules", "required"⟩, ⟨4, "gloss_opinion", "sale", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨2, "main", "ordinary_rules", "required"⟩, ⟨3, "gloss", "representative", "limited"⟩, ⟨4, "gloss", "judge", "equal"⟩], [], []⟩
+]
+
+private def cmChapter110 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "restricted"⟩, ⟨2, "gloss", "court_discretion", "required"⟩, ⟨3, "main", "settlement", "required"⟩, ⟨4, "main", "interest", "exception"⟩, ⟨5, "gloss", "scope", "minors"⟩, ⟨6, "gloss", "benefit", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment", "concern"⟩, ⟨2, "main", "exception", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantor", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guardian", "required"⟩, ⟨3, "gloss", "debt", "scope"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proceed", "permitted"⟩, ⟨2, "main", "guardian", "required"⟩, ⟨3, "gloss", "scope", "limited"⟩, ⟨4, "gloss", "delay", "required"⟩, ⟨5, "gloss", "delay", "required"⟩, ⟨6, "gloss_opinion", "guardian", "benefit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "evidence", "excluded"⟩, ⟨2, "main", "deed", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "yes"⟩, ⟨3, "main", "repayment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court_loan", "collect"⟩, ⟨2, "main", "private_loan", "defer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guardian", "required"⟩, ⟨2, "gloss_opinion", "rationale", "presence"⟩, ⟨3, "gloss", "scope", "general"⟩, ⟨4, "main", "exception", "apparent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guardian", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guardian", "best"⟩, ⟨2, "main", "selection", "preferred"⟩, ⟨3, "gloss", "discretion", "required"⟩], [], []⟩
+]
+
+private def cmChapter111 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oral", "debtor"⟩, ⟨2, "main", "oral_buyer", "no"⟩, ⟨3, "main", "collection", "yes"⟩, ⟨4, "main", "written", "lien"⟩, ⟨5, "main", "movables", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "endowment", "encumbered"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "conditional"⟩, ⟨2, "main", "recovery", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩, ⟨2, "main", "recovery", "yes"⟩], [], [⟨"recovery", "main", [.anyOf [.fact "מכירה לפרעון חוב קודם"], .anyOf [.fact "מכר בית דין", .fact "מכר הלווה"]]⟩]⟩,
+  ⟨[⟨1, "main", "recovery", "yes"⟩], [], []⟩,
+  ⟨[⟨3, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foreclosure", "conditional"⟩, ⟨2, "main", "foreclosure", "no"⟩, ⟨3, "main", "division", "proportional"⟩, ⟨4, "main", "distribution", "proportional"⟩, ⟨5, "main", "gift", "valid"⟩, ⟨6, "main", "priority", "last"⟩, ⟨7, "main", "prior_share", "collect"⟩, ⟨8, "main", "earlier_share", "collect"⟩, ⟨9, "gloss_opinion", "gift", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "estate"⟩, ⟨2, "main", "fallback", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "local_recovery", "yes"⟩, ⟨3, "main", "remote_payment", "forbidden"⟩, ⟨4, "gloss", "remote_recovery", "no_harm"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "yes"⟩, ⟨2, "main", "recovery", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩, ⟨3, "gloss", "recovery", "yes"⟩, ⟨4, "a", "minors", "collect"⟩, ⟨5, "b", "minors", "defer"⟩, ⟨6, "gloss", "protest", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "choice", "any"⟩, ⟨2, "gloss", "allocation", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redirect", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "retained"⟩], [], []⟩,
+  ⟨[⟨2, "main", "rights", "retained"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩, ⟨2, "main", "gift", "limited"⟩, ⟨3, "main", "recovery", "creditor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "yes"⟩, ⟨2, "opinion", "collection", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "indirect_collection", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "lien"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "equal"⟩, ⟨2, "main", "possession", "valid"⟩, ⟨3, "main", "priority", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "first"⟩], [], []⟩
+]
+
+private def cmChapter112 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "lien", "no"⟩, ⟨2, "main", "acquired_sale", "no"⟩, ⟨3, "main", "debtor_assets", "yes"⟩, ⟨4, "main", "future_lien", "yes"⟩, ⟨5, "main", "express_term", "required"⟩, ⟨6, "gloss_opinion", "implicit_term", "required"⟩, ⟨7, "gloss", "document", "exception"⟩, ⟨8, "gloss_opinion", "omission", "invalid"⟩, ⟨9, "a", "revocation", "yes"⟩, ⟨10, "b", "revocation", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "future_asset", "excluded"⟩, ⟨2, "a", "proof", "creditor"⟩, ⟨3, "b", "proof", "buyer"⟩, ⟨4, "main", "dating", "debtor"⟩, ⟨5, "main", "evidence", "ancestral"⟩, ⟨6, "gloss", "proof", "creditor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "present"⟩, ⟨2, "a", "proof", "recipient"⟩, ⟨3, "b", "proof", "donor"⟩, ⟨4, "gloss_decision", "proof", "recipient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "doubt"⟩, ⟨2, "a", "distribution", "divide"⟩, ⟨3, "b", "distribution", "senior"⟩, ⟨4, "main", "proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩, ⟨3, "gloss", "recovery", "yes"⟩], [], []⟩
+]
+
+private def cmChapter113 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "recovery", "no"⟩, ⟨2, "main", "recovery", "yes"⟩, ⟨3, "main", "lien", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "minimum"⟩, ⟨2, "main", "transfer", "permitted"⟩, ⟨3, "main", "specification", "exempt"⟩, ⟨4, "main", "admission", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "market", "protected"⟩, ⟨2, "main", "recovery", "senior"⟩], [], []⟩
+]
+
+private def cmChapter114 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "foreclosure", "permitted"⟩, ⟨2, "gloss", "court", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "summons", "required"⟩, ⟨2, "main", "notice", "required"⟩, ⟨3, "main", "delay", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redemption", "permitted"⟩, ⟨2, "main", "price", "capped"⟩, ⟨3, "gloss_opinion", "return", "purchaser"⟩, ⟨5, "gloss", "scope", "single"⟩, ⟨6, "gloss", "redemption", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "auction", "required"⟩, ⟨2, "main", "oath", "required"⟩, ⟨5, "main", "writ", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨2, "gloss_opinion", "sale", "valid"⟩, ⟨3, "main", "higher_bid", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "high_bid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appraisal", "no"⟩], [], []⟩
+]
+
+private def cmChapter115 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "gain", "full"⟩, ⟨2, "gloss_opinion", "gain", "half"⟩, ⟨3, "gloss_decision", "gain", "half"⟩, ⟨4, "gloss", "waiver", "none"⟩, ⟨5, "main", "gain", "half_net"⟩, ⟨6, "gloss_opinion", "expenses", "exempt"⟩, ⟨7, "main", "principal", "encumbered"⟩, ⟨8, "main", "gain_recovery", "free"⟩, ⟨9, "gloss", "scope", "lifetime"⟩, ⟨10, "gloss", "gain", "none"⟩, ⟨11, "main", "fruits", "attached"⟩, ⟨12, "main", "redeem", "permitted"⟩, ⟨13, "main", "redeem", "forbidden"⟩], [], [⟨"redeem", "main", [.anyOf [.fact "מבקש הלוקח לסלקו"]]⟩]⟩,
+  ⟨[⟨1, "main", "partition", "required"⟩, ⟨2, "main", "price", "pay"⟩, ⟨3, "gloss", "price", "pay"⟩, ⟨4, "gloss", "scope", "ordinary"⟩, ⟨5, "gloss", "lien", "full"⟩, ⟨6, "gloss", "expenses", "capped"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "buyer"⟩, ⟨2, "main", "gift", "excluded"⟩, ⟨3, "main", "gain", "full"⟩, ⟨4, "gloss_opinion", "gain", "excluded"⟩, ⟨5, "main", "warranty", "buyer"⟩, ⟨6, "gloss", "disclaimer", "gift"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gain", "none"⟩, ⟨2, "main", "gain", "full"⟩, ⟨4, "gloss_opinion", "gain", "full"⟩], [], []⟩,
+  ⟨[⟨2, "main", "proof", "heirs"⟩, ⟨3, "gloss_opinion", "proof", "creditor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "redemption", "permitted"⟩, ⟨3, "gloss_opinion", "scope", "principal"⟩, ⟨4, "gloss", "gain", "full"⟩, ⟨5, "main", "redemption", "permitted"⟩, ⟨6, "main", "partition", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter116 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "writ", "required"⟩, ⟨2, "gloss", "authorization", "exempt"⟩, ⟨3, "main", "valuation", "maximum"⟩, ⟨4, "gloss_opinion", "scope", "seller"⟩, ⟨5, "gloss", "gift", "document"⟩, ⟨7, "main", "oral_sale", "permitted"⟩, ⟨8, "main", "witnesses", "required"⟩, ⟨9, "main", "record", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "void"⟩, ⟨2, "main", "authority", "permitted"⟩, ⟨3, "main", "writ", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter117 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "fallback", "yes"⟩, ⟨2, "gloss", "redemption", "cash"⟩, ⟨3, "gloss_opinion", "redemption", "any"⟩, ⟨4, "main", "fallback", "no"⟩, ⟨5, "main", "redemption", "forbidden"⟩, ⟨7, "main", "scope", "exclusive"⟩, ⟨8, "gloss", "ownership_exception", "required"⟩, ⟨9, "gloss_opinion", "fallback", "yes"⟩, ⟨10, "gloss", "fallback", "no"⟩, ⟨11, "main", "sale", "valid"⟩, ⟨13, "gloss", "scope", "explicit"⟩, ⟨14, "gloss", "foreclosure", "yes"⟩], [], [⟨"fallback", "main", [.anyOf [.fact "אפותיקי"], .anyOf [.fact "שטפה נהר"]]⟩]⟩,
+  ⟨[⟨1, "main", "pledge", "ordinary"⟩, ⟨2, "main", "pledge", "exclusive"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "lien_dependent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "freedom", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "void"⟩, ⟨2, "gloss", "redemption", "nominal"⟩, ⟨3, "gloss_opinion", "lien", "retained"⟩], [], []⟩
+]
+
+private def cmChapter118 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "first_recovery", "no"⟩, ⟨3, "main", "first_recovery", "no"⟩, ⟨4, "main", "second_recovery", "yes"⟩, ⟨5, "gloss", "possession", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "chain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "compromise"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "cycle"⟩], [], []⟩
+]
+
+private def cmChapter119 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "first"⟩, ⟨3, "gloss_opinion", "collection", "second"⟩, ⟨4, "main", "retention", "medium"⟩, ⟨5, "main", "scope", "simultaneous"⟩, ⟨6, "main", "recovery", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "standard"⟩, ⟨2, "main", "doubt", "no"⟩, ⟨3, "opinion", "simultaneous", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "last"⟩, ⟨2, "main", "priority", "last"⟩, ⟨3, "main", "objection", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "succession", "yes"⟩, ⟨3, "gloss", "order", "low"⟩, ⟨4, "main", "quality", "low"⟩, ⟨5, "gloss_opinion", "scope", "best"⟩, ⟨6, "gloss", "condition", "death"⟩, ⟨7, "gloss", "quality", "low"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "remaining"⟩], [], []⟩
+]
+
+private def cmChapter120 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "risk", "debtor"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨5, "gloss", "liability", "exempt"⟩, ⟨6, "gloss", "liability", "liable"⟩, ⟨7, "gloss", "loss", "classified"⟩, ⟨8, "gloss", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "זרק ונאבד"]]⟩]⟩,
+  ⟨[⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "main", "tender", "invitation"⟩, ⟨6, "main", "liability", "exempt"⟩, ⟨7, "gloss_opinion", "liability", "liable"⟩], [], []⟩
+]
+
 private def cmChapter121 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "discretionary", "exempt"⟩, ⟨4, "main", "discretionary", "liable"⟩, ⟨6, "main", "express", "excepted"⟩], [[.anyOf [.fact "אדם נאמן"], .anyOf [.fact "הוחזק כפרן"]], [.anyOf [.fact "דרך רגילה להעברת ממון"], .anyOf [.fact "דרך מסוכנת שאינה רגילה"]]], []⟩,
-  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "agency", "no"⟩, ⟨3, "main", "liability", "liable"⟩], [[.anyOf [.fact "הורה בפני עדים שיביא אם ייתנו לו"], .anyOf [.fact "ביקש שיתראה שמא ישלחו בידו"]]], [⟨"liability", "main", [.anyOf [.fact "מסר הלווה ואבדו בדרך"], .anyOf [.fact "הורה בפני עדים שיביא אם ייתנו לו", .fact "ביקש שיתראה שמא ישלחו בידו"]]⟩]⟩
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "agency", "no"⟩, ⟨3, "main", "liability", "liable"⟩], [[.anyOf [.fact "הורה בפני עדים שיביא אם ייתנו לו"], .anyOf [.fact "ביקש שיתראה שמא ישלחו בידו"]]], [⟨"liability", "main", [.anyOf [.fact "מסר הלווה ואבדו בדרך"], .anyOf [.fact "הורה בפני עדים שיביא אם ייתנו לו", .fact "ביקש שיתראה שמא ישלחו בידו"]]⟩]⟩,
+  ⟨[⟨1, "main", "agency", "seal"⟩, ⟨2, "main", "debtor", "liable"⟩, ⟨3, "gloss", "ban", "required"⟩, ⟨4, "gloss_opinion", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authority", "signature"⟩, ⟨2, "main", "ban", "required"⟩, ⟨3, "opinion", "oath", "required"⟩, ⟨4, "main", "oath", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "receipt", "denied"⟩, ⟨2, "main", "oath", "object"⟩, ⟨3, "main", "credibility", "no"⟩, ⟨4, "main", "repayment", "liable"⟩, ⟨5, "gloss", "exception", "cash"⟩, ⟨7, "main", "custodian_oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "proof"⟩, ⟨2, "gloss", "ban", "required"⟩, ⟨3, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "reciprocal"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "agent_oath", "required"⟩, ⟨3, "main", "credibility", "no"⟩, ⟨5, "main", "exception", "valid"⟩, ⟨6, "main", "oath_type", "biblical"⟩, ⟨7, "main", "witnesses", "two"⟩, ⟨8, "gloss", "equivalence", "yes"⟩, ⟨9, "main", "admission", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "denial"⟩, ⟨2, "main", "agency", "complete"⟩, ⟨4, "main", "death", "payment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "order", "debt"⟩, ⟨2, "gloss", "negligence", "yes"⟩, ⟨3, "gloss", "repayment", "liable"⟩, ⟨5, "gloss", "repayment", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "principal_oath", "object"⟩, ⟨2, "gloss", "amount", "twenty"⟩, ⟨3, "main", "agent_oath", "heset"⟩], [], []⟩
 ]
 
 private def cmChapter122 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "discharge", "yes"⟩, ⟨3, "gloss", "litigation", "required"⟩, ⟨5, "main", "liability", "death"⟩, ⟨6, "main", "transfer", "preferred"⟩, ⟨8, "main", "land_transfer", "required"⟩, ⟨9, "gloss", "delivery", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "reported", "liability", "liable"⟩, ⟨3, "reported", "liability", "exempt"⟩], [], [⟨"liability", "reported", [.anyOf [.fact "מינה בעדים"], .anyOf [.fact "ביטל לפני מסירה"], .noneOf [.fact "ידע הנתבע בביטול"], .anyOf [.fact "נתן לשליח ואבדו"]]⟩]⟩,
+  ⟨[⟨1, "main", "replacement", "permitted"⟩, ⟨2, "gloss", "representation", "permitted"⟩, ⟨3, "main", "objection", "no"⟩, ⟨5, "main", "liability", "exempt"⟩, ⟨7, "main", "judgment", "valid"⟩, ⟨9, "gloss", "judgment", "invalid"⟩, ⟨10, "gloss", "retrial", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "required"⟩, ⟨2, "main", "wording", "required"⟩, ⟨3, "gloss", "alternative", "permitted"⟩, ⟨4, "main", "defense", "yes"⟩, ⟨6, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "all"⟩, ⟨2, "opinion", "fractional_only", "yes"⟩, ⟨3, "main", "scope", "fixed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "expenses", "principal"⟩, ⟨6, "gloss", "status", "agent"⟩, ⟨7, "gloss", "return", "required"⟩, ⟨8, "gloss", "payment", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instrument", "valid"⟩, ⟨4, "gloss", "date", "exempt"⟩, ⟨5, "gloss", "excuse", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authorization", "required"⟩, ⟨2, "main", "fruits", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authorization", "exempt"⟩, ⟨2, "main", "judgment", "binding"⟩, ⟨4, "main", "rehearing", "permitted"⟩, ⟨5, "main", "demand", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter123 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "reported", "liability", "liable"⟩, ⟨3, "reported", "liability", "exempt"⟩], [], [⟨"liability", "reported", [.anyOf [.fact "מינה בעדים"], .anyOf [.fact "ביטל לפני מסירה"], .noneOf [.fact "ידע הנתבע בביטול"], .anyOf [.fact "נתן לשליח ואבדו"]]⟩]⟩
+  ⟨[⟨1, "main", "scope", "admitted"⟩, ⟨2, "main", "transfer", "required"⟩, ⟨3, "main", "wording", "required"⟩, ⟨4, "main", "oral_debt", "forbidden"⟩, ⟨5, "main", "geonic", "extension"⟩, ⟨6, "main", "oral_debt", "scope"⟩, ⟨7, "gloss", "acceptance", "exempt"⟩, ⟨8, "opinion", "denial", "allowed"⟩, ⟨9, "gloss_custom", "authorization", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "invalid"⟩, ⟨2, "gloss", "claim", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "representation", "second"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delegate", "forbidden"⟩, ⟨2, "main", "condition", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "settlement", "invalid"⟩, ⟨2, "main", "waiver", "explicit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "value"⟩], [], []⟩,
+  ⟨[⟨2, "main", "deposit", "court"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deadline", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relatives", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "valid"⟩, ⟨2, "main", "relatives", "invalid"⟩, ⟨3, "main", "interest", "remove"⟩, ⟨4, "gloss", "guarantor", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "litigation", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agency", "permitted"⟩, ⟨2, "opinion", "slave", "invalid"⟩, ⟨4, "main", "wife", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dispatch", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agency", "disfavored"⟩, ⟨2, "main", "merit", "yes"⟩, ⟨3, "gloss_opinion", "agency", "disfavored"⟩, ⟨4, "gloss", "merit", "yes"⟩, ⟨5, "gloss_opinion", "absence", "invalid"⟩, ⟨7, "gloss", "authorization", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter124 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "representation", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter125 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "title", "yes"⟩, ⟨2, "main", "revocation", "forbidden"⟩, ⟨3, "main", "risk", "debtor"⟩, ⟨4, "gloss", "delivery", "valid"⟩, ⟨5, "gloss", "return", "invalid"⟩, ⟨6, "main", "agent", "liable"⟩, ⟨7, "main", "agent", "exempt"⟩, ⟨8, "opinion", "payment", "full"⟩, ⟨9, "gloss", "acceptance", "valid"⟩, ⟨10, "gloss", "error", "return"⟩, ⟨11, "gloss", "recourse", "required"⟩], [], [⟨"agent", "main", [.anyOf [.fact "החזיר המנה והפסיד המלוה"]]⟩]⟩,
+  ⟨[⟨1, "main", "revocation", "forbidden"⟩, ⟨2, "main", "scope", "untrustworthy"⟩, ⟨3, "main", "revocation", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "setoff", "permitted"⟩, ⟨3, "main", "transfer", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "parties", "agent_creditor"⟩, ⟨3, "main", "setoff", "permitted"⟩, ⟨4, "opinion", "setoff", "forbidden"⟩], [], []⟩,
+  ⟨[⟨2, "main", "transfer", "no"⟩, ⟨3, "main", "gift", "revocable"⟩, ⟨4, "main", "poor", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "give", "valid"⟩, ⟨2, "main", "possession", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "give", "invalid"⟩, ⟨2, "main", "intention_needed", "required"⟩, ⟨3, "main", "transfer", "invalid"⟩, ⟨4, "main", "acquire", "valid"⟩, ⟨5, "main", "title", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient", "heirs"⟩, ⟨2, "main", "sender", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient", "sender_heirs"⟩, ⟨2, "main", "recipient", "donee_heirs"⟩, ⟨3, "main", "revoke", "permitted"⟩], [], [⟨"recipient", "main", [.anyOf [.fact "נותן שכיב מרע"]]⟩]⟩,
+  ⟨[⟨1, "main", "mission", "complete"⟩, ⟨2, "main", "death", "return"⟩], [], []⟩
+]
+
+private def cmChapter126 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "transfer", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revocation", "forbidden"⟩, ⟨2, "gloss", "waiver", "revocable"⟩, ⟨3, "main", "reimbursement", "required"⟩, ⟨4, "gloss", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "valid"⟩, ⟨2, "opinion", "transfer", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "grain", "offer"⟩, ⟨2, "main", "exchange", "invalid"⟩, ⟨3, "main", "valuation", "valid"⟩, ⟨4, "main", "price", "market"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "no"⟩, ⟨2, "main", "payment", "required"⟩, ⟨3, "opinion", "payment", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "invalid"⟩, ⟨2, "main", "revocation", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "source"⟩, ⟨2, "main", "release", "explicit"⟩, ⟨3, "gloss", "notice", "required"⟩, ⟨4, "a", "recourse", "yes"⟩, ⟨5, "main", "collection", "priority"⟩, ⟨6, "gloss", "decision", "priority"⟩, ⟨7, "b", "recourse", "no"⟩, ⟨8, "gloss", "delay", "bar"⟩, ⟨10, "gloss", "custodian", "scope"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recourse", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "levi"⟩, ⟨2, "main", "written", "no_oath"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "oral", "credibility"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "required"⟩, ⟨2, "main", "revocation", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "error", "claim"⟩, ⟨2, "main", "debtor", "liable"⟩, ⟨3, "main", "credibility", "no"⟩, ⟨5, "a", "error", "yes"⟩, ⟨6, "b", "error", "no"⟩, ⟨9, "gloss", "error_proof", "required"⟩, ⟨10, "gloss", "error_plea", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recourse", "yes"⟩, ⟨2, "main", "credibility", "no"⟩, ⟨3, "gloss", "witness", "exception"⟩, ⟨4, "main", "gift", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨2, "main", "refund", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lease", "assignment"⟩, ⟨3, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rent", "full"⟩, ⟨2, "main", "rent", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantee", "valid"⟩, ⟨3, "opinion", "guarantee", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "invalid"⟩, ⟨2, "gloss", "guardian", "invalid"⟩, ⟨3, "main", "agency", "valid"⟩, ⟨4, "main", "revocation", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "nationality", "equal"⟩, ⟨2, "main", "transfer", "valid"⟩, ⟨3, "main", "payment", "required"⟩, ⟨4, "opinion", "transfer", "invalid"⟩, ⟨7, "gloss_opinion", "acquisition", "yes"⟩, ⟨8, "main", "transfer_payment", "permitted"⟩, ⟨9, "main", "acquisition", "no"⟩, ⟨10, "main", "refund", "required"⟩, ⟨12, "main", "transfer", "valid"⟩, ⟨13, "main", "repayment", "liable"⟩, ⟨14, "main", "repayment", "exempt"⟩, ⟨15, "gloss", "expenses", "recover"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presence", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter127 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "loan", "family"⟩, ⟨2, "main", "claim", "no"⟩, ⟨3, "gloss_opinion", "claim", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "forbidden"⟩, ⟨2, "main", "approval", "no"⟩, ⟨4, "main", "approval", "yes"⟩], [], []⟩
+]
+
+private def cmChapter128 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "reimbursement", "exempt"⟩, ⟨2, "gloss", "reimbursement", "exempt"⟩, ⟨3, "gloss_opinion", "scope", "jew"⟩, ⟨4, "gloss", "reimbursement", "liable"⟩, ⟨5, "gloss_opinion", "assets", "none"⟩, ⟨6, "gloss", "payment", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment", "liable"⟩, ⟨2, "gloss", "withholding", "forbidden"⟩, ⟨3, "main", "seizure", "forbidden"⟩, ⟨4, "main", "tax_exception", "required"⟩, ⟨5, "gloss", "seizure", "permitted"⟩, ⟨6, "gloss", "contribution", "exempt"⟩, ⟨7, "gloss_opinion", "scope", "unsettled"⟩, ⟨8, "gloss", "seizure", "excluded"⟩, ⟨9, "gloss", "enforcement", "permitted"⟩, ⟨11, "gloss", "custom", "local"⟩, ⟨12, "gloss_custom", "custom", "local"⟩], [], []⟩
 ]
 
 private def cmChapter129 : Array Profile := #[
@@ -13498,52 +15194,544 @@ private def cmChapter129 : Array Profile := #[
   ⟨[⟨1, "main", "guarantee", "no"⟩, ⟨2, "main", "reimbursement", "yes"⟩, ⟨3, "main", "guarantee", "yes"⟩, ⟨4, "main", "single_day", "no"⟩], [], [⟨"guarantee", "main", [.anyOf [.fact "ערבות לאחר הלוואה"]]⟩]⟩,
   ⟨[⟨1, "main", "guarantee", "yes"⟩, ⟨2, "main", "reliance", "liable"⟩, ⟨4, "main", "guarantee", "yes"⟩], [], []⟩,
   ⟨[⟨1, "main", "timing", "disbursement"⟩, ⟨2, "main", "timing", "disbursement"⟩, ⟨3, "reported", "guarantee", "yes"⟩], [], []⟩,
-  ⟨[⟨2, "first", "guarantee", "yes"⟩, ⟨3, "second", "guarantee", "no"⟩, ⟨4, "rambam", "guarantee", "no"⟩], [], []⟩
+  ⟨[⟨2, "first", "guarantee", "yes"⟩, ⟨3, "second", "guarantee", "no"⟩, ⟨4, "rambam", "guarantee", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantee", "invalid"⟩, ⟨5, "main", "recovery", "no"⟩, ⟨6, "gloss", "transfer", "exempt"⟩, ⟨7, "gloss", "oath", "required"⟩, ⟨9, "a", "guarantee", "yes"⟩, ⟨10, "b", "guarantee", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "written"⟩, ⟨2, "opinion", "lien", "acquisition"⟩, ⟨3, "decision", "court", "lien"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "free"⟩, ⟨2, "main", "lien", "no"⟩, ⟨4, "main", "lien", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "debtor"⟩, ⟨3, "main", "inquiry", "required"⟩, ⟨4, "gloss", "debtor_oath", "required"⟩, ⟨5, "gloss", "guarantee", "liable"⟩, ⟨7, "gloss", "contractor", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exhaustion", "required"⟩, ⟨2, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "required"⟩, ⟨2, "main", "guarantor", "claim"⟩, ⟨3, "main", "recovery", "required"⟩, ⟨4, "gloss_decision", "notice", "waive"⟩, ⟨5, "gloss_opinion", "notice", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantor", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "required"⟩, ⟨2, "main", "scope", "reference"⟩, ⟨4, "main", "recovery", "no"⟩, ⟨6, "main", "exception", "default"⟩, ⟨7, "gloss", "oath", "heset"⟩, ⟨9, "gloss", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "unconditional"⟩, ⟨2, "main", "contract", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantor", "first"⟩, ⟨2, "opinion", "guarantor", "deferred"⟩, ⟨4, "main", "explicit", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contractor", "first"⟩, ⟨3, "gloss", "debtor_oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "judgment", "contractor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "contractor"⟩, ⟨2, "main", "status", "contractor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "guarantor"⟩, ⟨2, "gloss_opinion", "status", "contractor"⟩, ⟨3, "gloss_decision", "formula", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "contractor"⟩, ⟨2, "main", "recourse", "borrower"⟩, ⟨3, "opinion", "scope", "guarantor"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "borrower_contact", "required"⟩, ⟨2, "main", "claim", "instructor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "free"⟩, ⟨2, "main", "payment", "recovery"⟩, ⟨3, "main", "transfer", "limit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "oral"⟩, ⟨2, "gloss", "fee", "required"⟩, ⟨3, "gloss", "fee", "exempt"⟩], [], [⟨"fee", "gloss", [.anyOf [.fact "נדר שכר לערב"]]⟩]⟩
 ]
 
 private def cmChapter130 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "reimbursement", "no"⟩, ⟨2, "main", "reimbursement", "full"⟩], [], [⟨"reimbursement", "main", [.anyOf [.fact "ערב או קבלן פרע בעדים"], .anyOf [.fact "הלווה טוען שכבר פרע"]]⟩]⟩,
-  ⟨[⟨1, "reported", "permission", "express"⟩, ⟨2, "reported", "reimbursement", "no"⟩, ⟨3, "reported", "reimbursement", "full"⟩, ⟨4, "reported", "reimbursement", "full"⟩, ⟨5, "reported", "reimbursement", "no"⟩, ⟨6, "dissent", "reimbursement", "full"⟩], [[.anyOf [.fact "ביקש שייכנס קבלן"], .anyOf [.fact "ביקש שייכנס ערב רגיל"]], [.anyOf [.fact "נכנס מעצמו לערבות או קבלנות"], .anyOf [.fact "ביקש שייכנס קבלן", .fact "ביקש שייכנס ערב רגיל"]]], [⟨"reimbursement", "reported", [.anyOf [.fact "פרע בלא רשות"], .anyOf [.fact "ביקש שייכנס קבלן", .fact "ביקש שייכנס ערב רגיל", .fact "נכנס מעצמו לערבות או קבלנות"]]⟩]⟩
+  ⟨[⟨1, "reported", "permission", "express"⟩, ⟨2, "reported", "reimbursement", "no"⟩, ⟨3, "reported", "reimbursement", "full"⟩, ⟨4, "reported", "reimbursement", "full"⟩, ⟨5, "reported", "reimbursement", "no"⟩, ⟨6, "dissent", "reimbursement", "full"⟩], [[.anyOf [.fact "ביקש שייכנס קבלן"], .anyOf [.fact "ביקש שייכנס ערב רגיל"]], [.anyOf [.fact "נכנס מעצמו לערבות או קבלנות"], .anyOf [.fact "ביקש שייכנס קבלן", .fact "ביקש שייכנס ערב רגיל"]]], [⟨"reimbursement", "reported", [.anyOf [.fact "פרע בלא רשות"], .anyOf [.fact "ביקש שייכנס קבלן", .fact "ביקש שייכנס ערב רגיל", .fact "נכנס מעצמו לערבות או קבלנות"]]⟩]⟩,
+  ⟨[⟨1, "main", "reimbursement", "required"⟩, ⟨2, "main", "proof", "required"⟩, ⟨3, "main", "instrument", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "yes"⟩, ⟨2, "opinion", "lien", "no"⟩, ⟨3, "main", "scope", "oral"⟩, ⟨4, "main", "explicit", "lien"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reimbursement", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reimbursement", "yes"⟩, ⟨3, "gloss", "scope", "minors"⟩, ⟨4, "gloss_decision", "scope", "minors"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "required"⟩, ⟨3, "main", "payment", "exempt"⟩, ⟨4, "main", "payment", "liable"⟩, ⟨5, "gloss", "coercion", "exception"⟩], [], []⟩
 ]
 
 private def cmChapter131 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "retraction", "yes"⟩, ⟨2, "main", "liability", "no"⟩, ⟨3, "main", "retraction", "no"⟩, ⟨4, "main", "scope", "same"⟩], [[.anyOf [.fact "טרם ניתנו מעות ללווה"], .anyOf [.fact "ערבות לאחר מתן מעות"]]], []⟩,
-  ⟨[⟨1, "main", "proof", "claimant"⟩, ⟨2, "main", "oath", "hesset"⟩, ⟨3, "main", "oath", "torah"⟩], [], [⟨"oath", "main", [.anyOf [.fact "אין ראיה"]]⟩]⟩
+  ⟨[⟨1, "main", "proof", "claimant"⟩, ⟨2, "main", "oath", "hesset"⟩, ⟨3, "main", "oath", "torah"⟩], [], [⟨"oath", "main", [.anyOf [.fact "אין ראיה"]]⟩]⟩,
+  ⟨[⟨1, "main", "security", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "demand", "permitted"⟩, ⟨2, "main", "delay", "required"⟩, ⟨3, "opinion", "recovery", "no"⟩, ⟨4, "main", "review", "required"⟩, ⟨5, "gloss", "dispute", "required"⟩, ⟨6, "gloss", "exception", "required"⟩, ⟨7, "gloss", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantee", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantee", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "judgment", "shimon"⟩, ⟨2, "main", "payment", "required"⟩, ⟨3, "gloss", "release", "required"⟩, ⟨4, "gloss", "scope", "unable"⟩, ⟨5, "gloss", "discharge", "no"⟩, ⟨6, "gloss", "liability", "self"⟩, ⟨7, "gloss_opinion", "scope", "duress"⟩, ⟨8, "gloss", "rarity", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partnership", "risk"⟩, ⟨2, "main", "compensation", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "guarantee", "invalid"⟩, ⟨2, "main", "guarantee", "valid"⟩, ⟨3, "gloss_opinion", "guarantee", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantee", "invalid"⟩, ⟨4, "main", "acquisition", "valid"⟩, ⟨5, "gloss_opinion", "acquisition", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appearance", "required"⟩, ⟨2, "main", "guarantee", "invalid"⟩, ⟨3, "gloss_opinion", "guarantee", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guarantee", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loan_order", "valid"⟩, ⟨3, "main", "acquisition", "exempt"⟩], [], []⟩
 ]
 
 private def cmChapter132 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "payment", "postponed"⟩, ⟨2, "main", "minor", "exempt"⟩], [], []⟩,
-  ⟨[⟨1, "main", "analogy", "loan"⟩, ⟨3, "main", "collection", "deferred"⟩, ⟨4, "main", "collection", "introduced_property"⟩], [[.anyOf [.fact "ערבות בעל פה"], .anyOf [.fact "ערבות בשטר"]]], [⟨"collection", "main", [.anyOf [.fact "פנויה שערבה ונישאה"], .anyOf [.fact "ערבות בעל פה", .fact "ערבות בשטר"]]⟩]⟩
+  ⟨[⟨1, "main", "analogy", "loan"⟩, ⟨3, "main", "collection", "deferred"⟩, ⟨4, "main", "collection", "introduced_property"⟩], [[.anyOf [.fact "ערבות בעל פה"], .anyOf [.fact "ערבות בשטר"]]], [⟨"collection", "main", [.anyOf [.fact "פנויה שערבה ונישאה"], .anyOf [.fact "ערבות בעל פה", .fact "ערבות בשטר"]]⟩]⟩,
+  ⟨[⟨1, "main", "collection", "choice"⟩, ⟨2, "main", "remainder", "required"⟩, ⟨3, "opinion", "collection", "shared"⟩, ⟨4, "main", "explicit", "choice"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contribution", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "required"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "recovery", "full"⟩], [], []⟩
+]
+
+private def cmChapter133 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "heset"⟩, ⟨2, "main", "claim", "object"⟩, ⟨3, "main", "accounting", "required"⟩, ⟨5, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "return_plea", "yes"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "credibility", "yes"⟩, ⟨5, "main", "credibility", "no"⟩, ⟨6, "main", "witnesses", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warning", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "holder"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "ordinary"⟩, ⟨2, "main", "possession", "no"⟩, ⟨3, "main", "return", "no_oath"⟩, ⟨4, "opinion", "return", "oath"⟩, ⟨5, "main", "heir_oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loan_claim", "yes"⟩, ⟨2, "main", "theft", "no"⟩], [], []⟩,
+  ⟨[⟨2, "main", "possession", "yes"⟩, ⟨3, "gloss_opinion", "possession", "no"⟩, ⟨4, "gloss", "loan_return", "required"⟩, ⟨5, "gloss", "ordinary", "heset"⟩], [], []⟩
+]
+
+private def cmChapter134 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "no"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "credibility", "yes"⟩, ⟨4, "gloss", "purchase", "permitted"⟩, ⟨5, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return_plea", "yes"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "production", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "yes"⟩, ⟨2, "main", "purchase", "no"⟩, ⟨4, "gloss", "inspection", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "ordinary"⟩, ⟨2, "opinion", "timing", "after"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "ordinary"⟩, ⟨2, "main", "status", "father"⟩, ⟨3, "main", "possession", "yes"⟩, ⟨5, "main", "duration", "after_death"⟩, ⟨6, "gloss", "scope", "inheritance"⟩, ⟨7, "gloss", "status", "artisan"⟩, ⟨8, "gloss", "credibility", "yes"⟩], [], []⟩
+]
+
+private def cmChapter135 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "presumption", "entry"⟩, ⟨4, "gloss", "oath", "owner"⟩, ⟨5, "gloss", "presumption", "holder"⟩, ⟨6, "gloss", "pledge_oath", "required"⟩, ⟨7, "gloss_opinion", "possession", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "duration"⟩, ⟨2, "gloss", "service", "required"⟩, ⟨3, "main", "infant", "immediate"⟩], [], []⟩
+]
+
+private def cmChapter136 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "use", "permitted"⟩, ⟨2, "main", "source", "artisan"⟩, ⟨3, "main", "wording", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "use", "forbidden"⟩, ⟨2, "gloss", "return", "required"⟩], [], []⟩
+]
+
+private def cmChapter137 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "intervention", "exempt"⟩, ⟨2, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "required"⟩], [], []⟩
 ]
 
 private def cmChapter138 : Array Profile := #[
   {},
   ⟨[⟨4, "main", "house", "occupant"⟩, ⟨5, "main", "procedure", "oath_and_share"⟩, ⟨6, "main", "procedure", "oath_and_all"⟩, ⟨7, "main", "procedure", "share_without_oath"⟩, ⟨8, "main", "roof", "share"⟩], [], [⟨"procedure", "main", [.anyOf [.fact "שניהם מוחזקים"], .anyOf [.fact "שניהם טוענים הכל שלי"]]⟩]⟩,
   ⟨[⟨1, "main", "whole_oath", "three_quarters"⟩, ⟨2, "main", "half_oath", "quarter"⟩, ⟨3, "main", "division", "three_to_one"⟩, ⟨4, "main", "procedure", "undisputed_first"⟩], [], []⟩,
-  ⟨[⟨1, "main", "division", "equal"⟩, ⟨2, "main", "axis", "lengthwise"⟩, ⟨3, "main", "held_parts", "retain"⟩, ⟨4, "main", "remainder", "equal"⟩, ⟨5, "main", "additional_oath", "allowed"⟩], [], []⟩
+  ⟨[⟨1, "main", "division", "equal"⟩, ⟨2, "main", "axis", "lengthwise"⟩, ⟨3, "main", "held_parts", "retain"⟩, ⟨4, "main", "remainder", "equal"⟩, ⟨5, "main", "additional_oath", "allowed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "value"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "whole"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "valid"⟩, ⟨2, "gloss_opinion", "proof", "ineffective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "equal"⟩, ⟨2, "gloss_opinion", "division", "proof"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "gloss_opinion", "credibility", "yes"⟩, ⟨4, "gloss", "seizure", "claim"⟩, ⟨5, "gloss_decision", "division", "equal"⟩], [], []⟩
+]
+
+private def cmChapter139 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "stronger"⟩, ⟨2, "main", "demand_oath", "permitted"⟩, ⟨3, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "third", "keep"⟩, ⟨2, "main", "liability", "both"⟩, ⟨5, "main", "land", "return"⟩, ⟨6, "main", "fruits", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "no"⟩, ⟨2, "main", "retain", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "stronger"⟩, ⟨3, "main", "certain", "priority"⟩, ⟨4, "main", "nearer", "priority"⟩, ⟨5, "main", "return", "required"⟩, ⟨6, "gloss", "partition", "equal"⟩, ⟨7, "gloss", "possession", "stronger"⟩], [], []⟩
+]
+
+private def cmChapter140 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "title", "owner"⟩, ⟨2, "main", "holder", "absent_witness"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "ban", "permitted"⟩, ⟨3, "gloss_opinion", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "verification", "required"⟩, ⟨3, "main", "eviction", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "verification", "required"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "possession", "insufficient"⟩, ⟨4, "main", "witnesses", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "error_claim", "no"⟩, ⟨4, "main", "alternative_plea", "no"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "proof", "partial"⟩, ⟨3, "main", "deed", "loss"⟩, ⟨4, "gloss", "proof", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence", "continuous"⟩, ⟨2, "main", "testimony", "required"⟩, ⟨4, "main", "entry", "daily"⟩, ⟨5, "main", "day_night", "required"⟩, ⟨6, "main", "full_duration", "required"⟩, ⟨7, "gloss", "possession", "valid"⟩, ⟨8, "gloss", "night_claim", "required"⟩, ⟨9, "gloss", "tenants", "required"⟩, ⟨10, "gloss", "evidence", "required"⟩, ⟨11, "gloss", "decision", "evidence"⟩, ⟨12, "gloss", "objection", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "valid"⟩, ⟨2, "main", "rent", "unpaid"⟩, ⟨3, "main", "testimony", "invalid"⟩, ⟨5, "main", "interest", "required"⟩, ⟨6, "opinion", "disinterest", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "valid"⟩, ⟨2, "gloss", "eligibility", "yes"⟩, ⟨3, "gloss", "absence", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "a", "lease", "written"⟩, ⟨2, "b", "lease", "unwritten"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨2, "gloss_opinion", "objection", "yes"⟩, ⟨3, "gloss", "proof", "required"⟩, ⟨4, "gloss_opinion", "necessity", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duration", "three"⟩, ⟨2, "gloss_opinion", "duration", "six"⟩, ⟨3, "gloss", "conversion", "six"⟩, ⟨4, "gloss_decision", "conversion", "six"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨3, "gloss", "possession", "valid"⟩], [], []⟩
+]
+
+private def cmChapter141 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "duration", "three"⟩, ⟨4, "main", "irrigated", "period"⟩, ⟨5, "main", "rainfed", "period"⟩, ⟨7, "gloss_opinion", "harvest", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "years", "consecutive"⟩, ⟨3, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨2, "opinion", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨3, "gloss", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss", "possession", "invalid"⟩, ⟨3, "gloss", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "opinion", "possession", "valid"⟩, ⟨3, "gloss", "start", "plowing"⟩], [], []⟩,
+  ⟨[⟨3, "main", "possession", "conditional"⟩, ⟨5, "gloss", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨2, "gloss_opinion", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "suitable_use", "required"⟩, ⟨2, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨3, "main", "possession", "partial"⟩, ⟨4, "main", "remainder", "absorbed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss", "harvest", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "crop", "slow"⟩, ⟨3, "opinion", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rotation", "valid"⟩, ⟨2, "main", "possession", "partial"⟩, ⟨4, "main", "scope", "harvest"⟩, ⟨5, "gloss", "density", "required"⟩, ⟨6, "a", "density", "ten"⟩, ⟨7, "b", "density", "alternative"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "trees", "holder"⟩, ⟨3, "main", "land", "remainder"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "included"⟩, ⟨2, "main", "protest", "required"⟩], [], []⟩
+]
+
+private def cmChapter142 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "immediate"⟩, ⟨2, "gloss_opinion", "possession", "immediate"⟩, ⟨3, "main", "possession", "immediate"⟩, ⟨5, "main", "credibility", "yes"⟩, ⟨6, "main", "credibility", "no"⟩, ⟨7, "main", "protest", "required"⟩], [], [⟨"credibility", "main", [.anyOf [.fact "טען שהורידו לפירות"], .anyOf [.number "שנות חזקה" .ge 0]]⟩]⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "possession", "valid"⟩], [], [⟨"possession", "main", [.anyOf [.fact "סייע בבניית הכותל"]]⟩]⟩,
+  ⟨[⟨1, "main", "objection", "disputed"⟩], [], []⟩
 ]
 
 private def cmChapter143 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "presumption", "no"⟩, ⟨2, "main", "presumption", "yes"⟩, ⟨3, "main", "presumption", "no"⟩, ⟨4, "main", "market_excuse", "allowed"⟩, ⟨5, "reported", "market_excuse", "villages_only"⟩, ⟨6, "gloss", "presumption", "yes"⟩, ⟨7, "gloss", "presumption", "no"⟩], [], [⟨"presumption", "main", [.anyOf [.fact "שיירות מצויות", .fact "מלחמה ושיבוש דרכים"]]⟩]⟩,
   ⟨[⟨2, "main", "proof", "witnesses"⟩], [], []⟩,
-  ⟨[⟨1, "main", "presumption", "no"⟩, ⟨3, "main", "presumption", "yes"⟩], [[.anyOf [.fact "ברח המערער מחמת סכנת נפשות"], .anyOf [.fact "ברח המערער מחמת ממון"]]], [⟨"presumption", "main", [.anyOf [.fact "ברח המערער מחמת סכנת נפשות", .fact "ברח המערער מחמת ממון"]]⟩]⟩
+  ⟨[⟨1, "main", "presumption", "no"⟩, ⟨3, "main", "presumption", "yes"⟩], [[.anyOf [.fact "ברח המערער מחמת סכנת נפשות"], .anyOf [.fact "ברח המערער מחמת ממון"]]], [⟨"presumption", "main", [.anyOf [.fact "ברח המערער מחמת סכנת נפשות", .fact "ברח המערער מחמת ממון"]]⟩]⟩,
+  ⟨[⟨1, "opinion", "absentee", "excluded"⟩, ⟨3, "main", "incompetent", "excluded"⟩], [], []⟩
+]
+
+private def cmChapter144 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨4, "main", "protest", "valid"⟩, ⟨5, "opinion", "protest", "valid"⟩], [], []⟩
+]
+
+private def cmChapter145 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "testimony", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "both"⟩, ⟨2, "main", "third_fruit", "exempt"⟩, ⟨3, "main", "fruit_return", "exempt"⟩, ⟨4, "main", "fruit_return", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "owner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "admitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rent", "repay"⟩], [], []⟩
+]
+
+private def cmChapter146 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "protest", "interrupt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "two"⟩, ⟨2, "main", "one", "insufficient"⟩, ⟨3, "opinion", "one", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "valid"⟩, ⟨2, "main", "protest", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "gloss_opinion", "litigation", "exempt"⟩, ⟨3, "main", "protest", "valid"⟩, ⟨4, "main", "protest", "invalid"⟩, ⟨7, "gloss", "ownership_known", "required"⟩, ⟨8, "gloss", "protest", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "record", "permitted"⟩, ⟨2, "gloss", "wording", "direct"⟩, ⟨3, "gloss", "hearsay", "forbidden"⟩, ⟨5, "main", "annual", "exempt"⟩, ⟨6, "main", "renewal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repeat", "exempt"⟩, ⟨2, "main", "preservation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "possession", "valid"⟩], [], [⟨"possession", "main", [.anyOf [.fact "ערער וחזר וערער"]]⟩]⟩,
+  ⟨[⟨1, "main", "scope", "original"⟩, ⟨2, "main", "protest", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨4, "main", "eviction", "defer"⟩, ⟨5, "gloss", "hearing", "required"⟩, ⟨6, "main", "restitution", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "exempt"⟩, ⟨2, "gloss", "credibility", "yes"⟩, ⟨3, "main", "witnesses", "required"⟩, ⟨4, "gloss", "residence", "yes"⟩, ⟨5, "main", "possession", "invalid"⟩, ⟨6, "gloss", "inheritance", "scope"⟩, ⟨7, "gloss", "possession", "valid"⟩, ⟨8, "gloss", "possession", "invalid"⟩, ⟨9, "gloss", "scope", "heir"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "eviction", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "proof", "date"⟩, ⟨2, "main", "proof", "exempt"⟩, ⟨3, "main", "restriction", "emergency"⟩, ⟨4, "gloss", "agency", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defense", "indirect"⟩, ⟨2, "main", "recourse", "seller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seller_residence", "required"⟩, ⟨2, "gloss", "short_stay", "valid"⟩, ⟨3, "gloss", "measurement", "invalid"⟩, ⟨4, "main", "possession", "valid"⟩, ⟨6, "main", "amendment", "no"⟩, ⟨7, "main", "amendment", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "kept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seller_proof", "required"⟩, ⟨2, "main", "explanation", "yes"⟩, ⟨3, "gloss", "pleading", "no"⟩], [], []⟩,
+  ⟨[⟨2, "main", "advice", "insufficient"⟩, ⟨3, "main", "denial", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "litigation_purchase", "permitted"⟩, ⟨2, "gloss", "seller", "repurchase"⟩, ⟨3, "gloss", "credibility", "yes"⟩, ⟨4, "gloss", "proof", "required"⟩, ⟨5, "gloss", "mistake", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duration", "proof"⟩, ⟨2, "main", "possession", "valid"⟩, ⟨3, "main", "possession", "invalid"⟩, ⟨5, "main", "notice", "no"⟩], [], []⟩,
+  ⟨[⟨2, "main", "amendment", "no"⟩, ⟨3, "opinion", "amendment", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "possessor"⟩, ⟨2, "main", "title", "stronger"⟩, ⟨3, "main", "third", "exclude"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "stronger"⟩, ⟨2, "gloss", "title", "initial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "ancestry"⟩, ⟨3, "gloss", "amendment", "permitted"⟩, ⟨4, "gloss", "amendment", "forbidden"⟩, ⟨5, "gloss", "explanation", "permitted"⟩, ⟨6, "gloss", "clarification", "permitted"⟩, ⟨8, "gloss", "amendment", "forbidden"⟩, ⟨10, "gloss", "denial", "no"⟩, ⟨11, "gloss", "scope", "court"⟩, ⟨12, "gloss", "amendment", "permitted"⟩, ⟨13, "a", "ancestral_plea", "yes"⟩, ⟨14, "b", "ancestral_plea", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instrument", "forged"⟩, ⟨3, "main", "title", "keep"⟩, ⟨5, "gloss", "acquisition", "full"⟩], [], []⟩
+]
+
+private def cmChapter147 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rights", "lost"⟩, ⟨2, "gloss", "rights", "kept"⟩, ⟨3, "gloss", "rights", "kept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "lost"⟩, ⟨2, "gloss", "rent", "forfeits"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "broad"⟩, ⟨2, "main", "boundary", "excluded"⟩, ⟨3, "main", "furrow", "single"⟩, ⟨4, "gloss", "credibility", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "permitted"⟩, ⟨4, "gloss", "protest", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "kept"⟩, ⟨3, "opinion", "scope", "admission"⟩, ⟨4, "main", "denial", "liable"⟩], [], []⟩
+]
+
+private def cmChapter148 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "path", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "path", "no"⟩, ⟨3, "main", "path", "yes"⟩, ⟨4, "main", "eviction", "proof"⟩], [], []⟩
+]
+
+private def cmChapter149 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "partnership_denial", "yes"⟩, ⟨3, "gloss", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "joint"⟩, ⟨2, "main", "possession", "valid"⟩, ⟨3, "gloss", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "son_in_law"⟩], [], []⟩,
+  ⟨[⟨1, "main", "family", "same"⟩, ⟨2, "gloss", "relatives", "discretion"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "evidence", "no"⟩, ⟨3, "gloss", "scope", "surface"⟩, ⟨4, "gloss", "excavation", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "ordinary"⟩, ⟨2, "gloss", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss", "transfer", "second"⟩, ⟨4, "gloss", "scope", "silence"⟩, ⟨5, "gloss", "protest", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss_opinion", "possession", "conditional"⟩, ⟨3, "gloss_decision", "possession", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "known"⟩, ⟨2, "main", "ownership_denial", "yes"⟩, ⟨3, "main", "protest", "no"⟩, ⟨4, "main", "proof", "minority"⟩, ⟨5, "main", "possession", "invalid"⟩, ⟨6, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨3, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "father"⟩, ⟨2, "main", "title", "minor"⟩, ⟨4, "main", "evidence", "no"⟩, ⟨5, "main", "eviction", "no"⟩, ⟨6, "main", "scope", "father"⟩], [], []⟩,
+  ⟨[⟨3, "opinion", "possession", "valid"⟩, ⟨4, "gloss_opinion", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "possession", "valid"⟩, ⟨3, "gloss", "owner", "possession"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨2, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "conditional"⟩, ⟨2, "gloss", "owner", "possession"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss_opinion", "possession", "limited"⟩, ⟨3, "main", "possession", "invalid"⟩, ⟨4, "gloss", "owner", "possession"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "possession", "valid"⟩, ⟨3, "gloss", "supervision", "required"⟩, ⟨5, "gloss_opinion", "possession", "invalid"⟩, ⟨6, "gloss", "change", "forbidden"⟩, ⟨7, "gloss", "office", "return"⟩, ⟨8, "gloss", "exception", "appointment"⟩], [], []⟩
+]
+
+private def cmChapter150 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "denial", "yes"⟩, ⟨3, "main", "advice", "purchase"⟩, ⟨4, "main", "payment_debt", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "opinion", "possession", "valid"⟩, ⟨3, "opinion", "possession", "invalid"⟩, ⟨4, "main", "term", "year"⟩], [], []⟩,
+  ⟨[⟨1, "main", "term", "known"⟩, ⟨2, "main", "credibility", "oath"⟩, ⟨3, "main", "scope", "consumed"⟩, ⟨4, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase_claim", "yes"⟩, ⟨2, "main", "credibility", "yes"⟩, ⟨3, "main", "mortgage_exception", "required"⟩, ⟨4, "main", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "fruits"⟩, ⟨2, "main", "uncertainty", "required"⟩, ⟨3, "a", "oath", "required"⟩, ⟨4, "main", "fruits", "oath_exempt"⟩, ⟨5, "b", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩], [], []⟩
+]
+
+private def cmChapter151 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "proof", "valid"⟩, ⟨2, "main", "proof", "invalid"⟩, ⟨3, "main", "proof", "valid"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "proof", "invalid"⟩, ⟨2, "gloss", "writing", "invalid"⟩, ⟨3, "main", "payment", "proven"⟩, ⟨5, "main", "refund", "required"⟩, ⟨6, "gloss_opinion", "refund", "conditional"⟩], [], []⟩
+]
+
+private def cmChapter152 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨2, "main", "possession", "invalid"⟩, ⟨3, "gloss", "descendants", "same"⟩, ⟨4, "gloss", "independent", "valid"⟩, ⟨5, "main", "proof", "valid"⟩, ⟨6, "gloss_opinion", "possession", "valid"⟩, ⟨7, "main", "robber", "excluded"⟩, ⟨8, "gloss", "purchase_plea", "permitted"⟩, ⟨9, "main", "grandson", "valid"⟩, ⟨10, "main", "ancestral", "invalid"⟩, ⟨11, "gloss_opinion", "protest", "scope"⟩, ⟨12, "gloss", "seller_plea", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter153 : Array Profile := #[
+  {},
+  ⟨[⟨3, "main", "protest", "permitted"⟩, ⟨4, "gloss", "use", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨2, "gloss", "use", "permitted"⟩, ⟨3, "gloss_opinion", "duration", "three"⟩, ⟨4, "gloss_opinion", "tiny_possession", "invalid"⟩, ⟨5, "gloss", "courtyard_use", "permitted"⟩, ⟨6, "gloss", "owner_use", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "airspace", "yes"⟩, ⟨2, "main", "airspace", "no"⟩], [], [⟨"airspace", "main", [.anyOf [.number "שיעור הזיז בטפחים" .ge 0]]⟩]⟩,
+  ⟨[⟨3, "main", "area", "four_square"⟩, ⟨4, "main", "expansion", "permitted"⟩, ⟨5, "gloss", "expansion", "limited"⟩, ⟨6, "main", "clearance", "ten"⟩, ⟨7, "gloss", "protest", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "private"⟩, ⟨2, "main", "protest", "no"⟩, ⟨4, "gloss_opinion", "removal", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "drain", "plan"⟩, ⟨3, "main", "protest", "permitted"⟩, ⟨4, "main", "possession", "valid"⟩, ⟨5, "gloss_opinion", "possession", "invalid"⟩, ⟨6, "main", "removal", "permitted"⟩, ⟨8, "gloss", "waiver", "yes"⟩, ⟨9, "gloss", "restoration", "no"⟩, ⟨10, "gloss", "restoration", "permitted"⟩, ⟨11, "gloss", "waiver", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "move", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "building", "permitted"⟩, ⟨2, "gloss", "shortening", "permitted"⟩, ⟨3, "gloss", "extension_loss", "forbidden"⟩, ⟨4, "gloss", "compulsion", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "permitted"⟩, ⟨2, "gloss", "protest", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "concentrate", "permitted"⟩, ⟨2, "main", "spread", "permitted"⟩, ⟨4, "main", "accelerate", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "raise", "forbidden"⟩, ⟨2, "opinion", "raise", "permitted"⟩, ⟨3, "gloss", "lower", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "drain", "choice"⟩, ⟨2, "main", "judgment", "shimon"⟩, ⟨3, "gloss", "setback", "required"⟩, ⟨4, "gloss", "laundry_scope", "required"⟩, ⟨5, "gloss", "pour", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss", "possession", "valid"⟩, ⟨3, "main", "protest", "permitted"⟩, ⟨4, "main", "protest", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "beams", "permitted"⟩, ⟨2, "gloss", "use", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "use", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "replacement", "permitted"⟩, ⟨2, "gloss", "duration", "three"⟩, ⟨3, "gloss_opinion", "duration", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨3, "main", "possession", "valid"⟩, ⟨4, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "extra_beam", "forbidden"⟩, ⟨4, "main", "ownership", "shared"⟩, ⟨6, "gloss_opinion", "scope", "shared"⟩, ⟨7, "gloss", "roofing", "permitted"⟩, ⟨8, "gloss_opinion", "rebuild", "no"⟩, ⟨9, "gloss", "new_story", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partnership", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "no"⟩, ⟨2, "gloss", "restoration", "required"⟩, ⟨3, "gloss", "oath", "required"⟩, ⟨5, "gloss", "scope", "no_custom"⟩, ⟨6, "gloss", "use", "limited"⟩], [], []⟩
+]
+
+private def cmChapter154 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "opening", "forbidden"⟩, ⟨2, "gloss", "use", "limited"⟩, ⟨3, "main", "upper_door", "forbidden"⟩, ⟨5, "main", "neighbors", "limit"⟩, ⟨6, "main", "internal", "permitted"⟩, ⟨8, "main", "division", "permitted"⟩, ⟨9, "main", "extra_door", "forbidden"⟩, ⟨10, "main", "attachment", "permitted"⟩, ⟨11, "gloss_opinion", "attachment", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "yes"⟩, ⟨3, "main", "landlord", "veto"⟩, ⟨4, "main", "dependent_exception", "required"⟩, ⟨5, "gloss_opinion", "partnership", "limit"⟩, ⟨6, "gloss", "house", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "opening", "forbidden"⟩, ⟨3, "main", "offset", "required"⟩, ⟨4, "gloss", "door_possession", "invalid"⟩, ⟨5, "gloss", "window_possession", "valid"⟩, ⟨6, "gloss", "compel", "required"⟩, ⟨7, "gloss", "compromise", "required"⟩, ⟨8, "main", "distance", "required"⟩, ⟨9, "main", "public", "permitted"⟩, ⟨10, "gloss", "protest", "permitted"⟩, ⟨12, "main", "alley", "public"⟩, ⟨13, "opinion", "privacy_limit", "required"⟩, ⟨15, "main", "concealment", "required"⟩, ⟨16, "gloss_opinion", "proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "widen", "forbidden"⟩, ⟨3, "main", "split", "forbidden"⟩, ⟨5, "gloss", "narrow", "permitted"⟩, ⟨6, "gloss", "move", "forbidden"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "objection", "no"⟩, ⟨3, "gloss", "merge", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "closure", "no"⟩, ⟨2, "gloss", "closure", "no"⟩, ⟨4, "gloss", "gaze", "forbidden"⟩, ⟨5, "gloss", "protest", "permitted"⟩, ⟨6, "gloss", "objection", "no"⟩, ⟨7, "gloss", "privacy", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "partition", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "restoration", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "conditional"⟩, ⟨5, "main", "distance", "four"⟩, ⟨7, "gloss", "lighting", "discretion"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "possession", "conditional"⟩, ⟨2, "main", "quality", "required"⟩, ⟨3, "gloss_opinion", "durable", "local"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "yes"⟩, ⟨2, "gloss", "timing", "immediate"⟩, ⟨3, "gloss_opinion", "timing", "delayed"⟩, ⟨4, "gloss", "proof", "required"⟩, ⟨5, "gloss", "waiver", "yes"⟩, ⟨6, "gloss", "waiver", "no"⟩, ⟨7, "gloss", "scope", "damage"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "yes"⟩, ⟨2, "main", "objection", "no"⟩, ⟨3, "main", "change", "forbidden"⟩, ⟨4, "gloss", "demolition", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "public"⟩, ⟨2, "main", "priority", "no"⟩], [], []⟩,
+  ⟨[⟨1, "a", "protest", "damage"⟩, ⟨4, "a", "possession", "invalid"⟩, ⟨5, "a", "possession", "invalid"⟩, ⟨6, "main", "caution", "preferred"⟩, ⟨7, "main", "gaze", "forbidden"⟩, ⟨8, "b", "possession", "valid"⟩, ⟨9, "gloss", "custom", "local"⟩, ⟨10, "main", "protest", "delay"⟩, ⟨11, "gloss", "scope", "private"⟩, ⟨12, "gloss", "possession", "invalid"⟩, ⟨13, "gloss", "obstruction", "required"⟩, ⟨14, "gloss", "separation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "original"⟩, ⟨2, "gloss_opinion", "rights", "local"⟩, ⟨3, "gloss", "proof", "required"⟩, ⟨4, "gloss", "scope", "windows"⟩, ⟨5, "gloss", "doubt", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rights", "successor"⟩, ⟨2, "gloss", "dispute", "yes"⟩, ⟨3, "gloss", "rights", "equal"⟩, ⟨4, "gloss", "permission", "conditional"⟩, ⟨5, "gloss", "waiver", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reopen", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "closure", "no"⟩, ⟨4, "main", "height", "adjust"⟩, ⟨5, "gloss", "scope", "courtyard"⟩, ⟨6, "gloss", "possession", "invalid"⟩, ⟨7, "gloss", "building", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "handbreadth"⟩, ⟨2, "gloss", "measure", "window"⟩, ⟨3, "gloss", "frame", "permitted"⟩, ⟨4, "gloss", "frame_possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "four"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "four"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "exempt"⟩, ⟨2, "gloss", "protest", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "building", "permitted"⟩, ⟨3, "main", "building", "permitted"⟩, ⟨4, "main", "objection", "no"⟩, ⟨5, "gloss_opinion", "objection", "yes"⟩, ⟨6, "gloss", "scope", "arcade"⟩], [], []⟩,
+  ⟨[⟨1, "main", "building", "permitted"⟩, ⟨2, "gloss", "building", "permitted"⟩, ⟨3, "main", "building", "permitted"⟩, ⟨4, "gloss_opinion", "building", "forbidden"⟩, ⟨5, "main", "distance", "four"⟩, ⟨6, "gloss", "sale", "generous"⟩, ⟨7, "gloss", "gift", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "immediate"⟩, ⟨2, "gloss", "removal", "seller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reopen", "conditional"⟩, ⟨3, "main", "frames", "decisive"⟩], [], []⟩,
+  ⟨[⟨1, "main", "raise", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "first"⟩], [], []⟩
 ]
 
 private def cmChapter155 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "oven", "no"⟩, ⟨3, "main", "upper_oven", "no"⟩, ⟨4, "main", "stove", "minimum"⟩, ⟨5, "main", "bakery_oven", "minimum"⟩, ⟨6, "main", "bakery_stove", "minimum"⟩, ⟨7, "main", "damages", "pay"⟩, ⟨8, "main", "distance", "required"⟩], [], []⟩,
-  {},
-  {},
+  ⟨[⟨1, "main", "storehouse", "protected"⟩, ⟨3, "main", "damage", "forbidden"⟩, ⟨4, "gloss", "damage", "forbidden"⟩, ⟨5, "main", "fire", "permitted"⟩, ⟨6, "main", "cattle", "forbidden"⟩, ⟨8, "gloss", "distance", "required"⟩, ⟨9, "main", "protest", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "yes"⟩, ⟨2, "main", "removal", "no"⟩], [], []⟩,
   ⟨[⟨1, "main", "removal", "yes"⟩, ⟨2, "main", "removal", "no"⟩, ⟨3, "gloss", "removal", "no"⟩, ⟨4, "gloss", "removal", "yes"⟩, ⟨6, "main", "rain", "recipient"⟩, ⟨7, "main", "wall", "separate"⟩, ⟨9, "main", "wall", "separate"⟩], [[.anyOf [.fact "מים מועטים וכלים מיד"], .anyOf [.fact "מים מרובים ומזיקים תדיר דרך המעזיבה"]]], []⟩,
   ⟨[⟨1, "main", "separation", "three"⟩, ⟨2, "main", "lime", "required"⟩, ⟨3, "main", "pouring", "no"⟩], [], []⟩,
   ⟨[⟨1, "main", "distance", "three"⟩, ⟨2, "main", "distance", "one"⟩, ⟨3, "main", "distance", "none"⟩], [[.anyOf [.fact "כותל לבנים"], .anyOf [.fact "כותל אבנים"]]], [⟨"distance", "main", [.anyOf [.fact "כותל לבנים", .fact "כותל אבנים"]]⟩]⟩,
   ⟨[⟨1, "main", "distance", "three_and_four"⟩, ⟨3, "gloss", "distance", "three_and_four"⟩, ⟨4, "gloss", "distance", "more"⟩, ⟨5, "main", "damages", "assessed"⟩, ⟨6, "main", "appraisal", "experts"⟩], [[.anyOf [.fact "ריחיים קטנות"], .anyOf [.fact "ריחיים גדולות המונעות בבהמות"]]], []⟩,
   ⟨[⟨1, "main", "distance", "three_and_four"⟩, ⟨3, "main", "measurement", "inside"⟩], [], []⟩,
-  ⟨[⟨1, "first", "distancing", "no"⟩, ⟨2, "second", "distancing", "yes"⟩], [], []⟩
+  ⟨[⟨1, "first", "distancing", "no"⟩, ⟨2, "second", "distancing", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dig", "forbidden"⟩, ⟨2, "main", "distance", "required"⟩, ⟨3, "gloss_opinion", "distance", "stricter"⟩, ⟨4, "dissent", "distance", "less"⟩, ⟨5, "gloss", "well", "same"⟩, ⟨6, "gloss", "repair", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "four"⟩, ⟨2, "gloss", "distance", "rebuild"⟩], [], []⟩,
+  ⟨[⟨2, "main", "distance", "exempt"⟩, ⟨3, "gloss", "scope", "fifty"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "exempt"⟩, ⟨2, "gloss", "distance", "exempt"⟩, ⟨3, "gloss_opinion", "scope", "purchase"⟩, ⟨4, "gloss", "adjacency", "permitted"⟩], [], []⟩,
+  ⟨[⟨3, "main", "threshold", "cover"⟩, ⟨4, "gloss_opinion", "threshold", "wall"⟩, ⟨5, "main", "damage", "direct"⟩, ⟨6, "main", "distance", "required"⟩, ⟨7, "main", "payment", "liable"⟩, ⟨9, "gloss", "distance", "required"⟩, ⟨10, "gloss", "distance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "required"⟩, ⟨3, "main", "predator", "prevent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "four"⟩, ⟨2, "gloss_opinion", "scope", "purchased"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "no"⟩, ⟨2, "main", "distance", "six"⟩, ⟨3, "main", "distance", "required"⟩, ⟨4, "gloss", "safeguards", "required"⟩, ⟨5, "gloss_opinion", "safeguards", "one"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "required"⟩, ⟨3, "gloss", "use", "permitted"⟩, ⟨4, "gloss", "digging", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "required"⟩, ⟨2, "gloss", "experts", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "mountains"⟩, ⟨2, "main", "distance", "increase"⟩, ⟨3, "main", "distance", "fifty"⟩, ⟨4, "gloss_opinion", "distance", "disputed"⟩, ⟨5, "gloss", "distance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "required"⟩, ⟨2, "gloss", "threshing", "scope"⟩, ⟨3, "gloss", "risk", "required"⟩, ⟨4, "main", "dust", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "fifty"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "fifty"⟩, ⟨2, "main", "clearance", "all_sides"⟩, ⟨3, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "four"⟩, ⟨2, "gloss", "spacing", "method"⟩, ⟨3, "gloss", "distance", "exempt"⟩, ⟨5, "gloss_opinion", "spacing", "alternative"⟩, ⟨6, "gloss_opinion", "scope", "trees"⟩, ⟨7, "gloss", "seeds", "exempt"⟩, ⟨9, "main", "fence", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "trimming", "required"⟩, ⟨3, "main", "trimming", "required"⟩, ⟨4, "gloss", "scope", "all_trees"⟩, ⟨6, "main", "boundary", "trim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "clearance", "required"⟩, ⟨2, "gloss", "protest", "permitted"⟩, ⟨3, "gloss", "obstruction", "forbidden"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "trimming", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "roots", "digger"⟩, ⟨2, "main", "roots", "owner"⟩], [], []⟩,
+  ⟨[⟨3, "main", "distance", "exempt"⟩, ⟨4, "main", "direct_damage", "prevent"⟩, ⟨5, "gloss", "distance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "plant", "permitted"⟩, ⟨3, "main", "protest", "no"⟩], [], []⟩,
+  ⟨[⟨2, "a", "payment", "exempt"⟩, ⟨3, "b", "payment", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "required"⟩, ⟨2, "gloss", "priority", "yes"⟩, ⟨3, "main", "privacy", "exception"⟩, ⟨5, "main", "agreement", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "constant"⟩, ⟨2, "main", "oven", "occasional"⟩, ⟨3, "gloss", "use", "conditional"⟩, ⟨4, "main", "protest", "no"⟩, ⟨5, "main", "initial_protest", "yes"⟩, ⟨6, "gloss_opinion", "intermittent", "exception"⟩, ⟨7, "main", "exposure", "wind"⟩, ⟨8, "main", "unusual_wind", "exception"⟩, ⟨9, "main", "scope", "personal"⟩, ⟨11, "main", "protest", "no"⟩, ⟨12, "main", "initial_protest", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "open"⟩, ⟨2, "main", "protest", "no"⟩, ⟨3, "main", "initial_protest", "yes"⟩, ⟨4, "gloss", "damage", "case"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss", "possession", "invalid"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "possession", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "main", "oath", "credible"⟩, ⟨3, "main", "alternative", "required"⟩, ⟨4, "opinion", "distinction", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "removal", "required"⟩, ⟨3, "gloss", "scope", "indirect"⟩, ⟨4, "gloss", "direct", "exception"⟩, ⟨5, "gloss", "damage", "claim"⟩, ⟨6, "gloss_opinion", "claim", "yes"⟩, ⟨7, "gloss", "repair", "required"⟩, ⟨8, "gloss_opinion", "responsibility", "disputed"⟩, ⟨9, "gloss", "negligence", "required"⟩], [], []⟩
+]
+
+private def cmChapter156 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "objection", "yes"⟩, ⟨2, "gloss_opinion", "scope", "courtyard"⟩, ⟨5, "main", "consent", "required"⟩, ⟨6, "main", "unanimity", "required"⟩, ⟨7, "gloss", "sale", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "customer_noise", "protest"⟩, ⟨2, "main", "tool_noise", "allowed"⟩, ⟨3, "gloss_opinion", "tool_noise", "allowed"⟩, ⟨4, "gloss", "illness", "protest"⟩], [], []⟩,
+  ⟨[⟨1, "main", "teaching", "permitted"⟩, ⟨2, "main", "commandment", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "competition", "permitted"⟩, ⟨3, "gloss", "residents", "protest"⟩, ⟨4, "main", "stranger", "exclude"⟩, ⟨5, "main", "taxpayer", "allow"⟩, ⟨6, "gloss", "same_alley", "exclude"⟩, ⟨7, "gloss", "other_alley", "allow"⟩, ⟨9, "gloss_opinion", "residence", "required"⟩, ⟨10, "gloss_opinion", "tax", "local"⟩, ⟨11, "gloss_opinion", "teaching", "allow"⟩, ⟨13, "a", "competition", "permitted"⟩, ⟨14, "b", "competition", "forbidden"⟩, ⟨15, "gloss", "recovery", "no"⟩, ⟨16, "gloss", "parallel", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "peddling", "permitted"⟩, ⟨2, "gloss", "scope", "peddlers"⟩, ⟨3, "gloss", "competition", "permitted"⟩, ⟨4, "main", "fixed_shop", "forbidden"⟩, ⟨5, "main", "scholar", "permitted"⟩, ⟨6, "gloss", "teacher", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retail", "forbidden"⟩, ⟨2, "main", "market", "permitted"⟩, ⟨3, "main", "door_sales", "forbidden"⟩, ⟨4, "main", "sustenance", "permitted"⟩, ⟨5, "gloss", "lending", "block"⟩, ⟨6, "gloss", "market_lending", "permitted"⟩, ⟨7, "gloss", "sustenance_lending", "permitted"⟩, ⟨9, "gloss", "merchant_objection", "yes"⟩, ⟨10, "gloss", "merchant_objection", "no"⟩, ⟨11, "gloss", "benefit", "scope"⟩, ⟨12, "gloss", "taxpayer", "protected"⟩, ⟨13, "gloss_opinion", "tax", "proportional"⟩, ⟨14, "gloss", "tax", "full"⟩, ⟨15, "dissent", "tax", "disputed"⟩, ⟨16, "gloss", "scope", "outside"⟩, ⟨17, "gloss", "objection", "yes"⟩, ⟨18, "gloss", "new_resident", "disputed"⟩, ⟨19, "gloss", "exclusion", "permitted"⟩, ⟨20, "gloss", "teacher", "authority"⟩, ⟨21, "gloss_opinion", "scholar", "exempt"⟩, ⟨22, "gloss", "permit", "temporary"⟩, ⟨23, "gloss", "intimidation", "invalid"⟩, ⟨24, "gloss", "sons", "valid"⟩, ⟨25, "gloss_custom", "residence", "lost"⟩, ⟨26, "gloss", "residence", "kept"⟩, ⟨27, "gloss", "residence", "kept"⟩, ⟨28, "gloss_opinion", "residence", "kept"⟩, ⟨29, "gloss", "claim", "none"⟩], [], []⟩
+]
+
+private def cmChapter157 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "partition", "required"⟩, ⟨2, "gloss", "protest", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revocation", "permitted"⟩, ⟨2, "main", "revocation", "forbidden"⟩, ⟨3, "opinion", "acquisition", "valid"⟩, ⟨4, "gloss", "reference", "synagogue"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cost", "shared"⟩, ⟨2, "gloss", "additional", "exempt"⟩, ⟨3, "gloss", "repair", "required"⟩, ⟨5, "gloss", "privacy", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "width", "custom"⟩, ⟨2, "main", "material", "custom"⟩, ⟨4, "main", "privacy", "required"⟩, ⟨5, "gloss", "experts", "required"⟩, ⟨6, "gloss", "agreement", "valid"⟩, ⟨7, "gloss_opinion", "agreement", "invalid"⟩, ⟨8, "gloss", "custom", "binding"⟩, ⟨9, "gloss_opinion", "custom", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "shared"⟩, ⟨2, "opinion", "identification", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "premium", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marker", "insufficient"⟩, ⟨2, "opinion", "marker", "sufficient"⟩, ⟨5, "gloss", "upper", "valid"⟩, ⟨6, "gloss", "custom", "local"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "presumed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "permitted"⟩, ⟨2, "gloss", "height", "permitted"⟩, ⟨3, "opinion", "height", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "excess", "exempt"⟩, ⟨4, "main", "attachment", "liable"⟩, ⟨5, "main", "preparations", "liable"⟩, ⟨7, "gloss", "length", "liable"⟩, ⟨8, "gloss", "benefit", "liable"⟩, ⟨9, "gloss", "benefit", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "payment"⟩, ⟨2, "main", "prior_consent", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "title", "shared"⟩, ⟨3, "main", "credibility", "yes"⟩, ⟨4, "gloss_opinion", "credibility", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "no"⟩, ⟨2, "main", "objection", "yes"⟩], [], []⟩
+]
+
+private def cmChapter158 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "fence", "compel"⟩, ⟨2, "custom", "custom", "local"⟩, ⟨3, "custom", "field", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fence", "conditional"⟩, ⟨2, "opinion", "custom", "only"⟩, ⟨3, "gloss_opinion", "custom", "only"⟩, ⟨4, "gloss_custom", "custom", "only"⟩, ⟨5, "gloss_decision", "custom", "only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marker", "outside"⟩, ⟨2, "gloss", "marker", "custom"⟩, ⟨3, "main", "identification", "required"⟩, ⟨4, "main", "partition", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "shared"⟩, ⟨2, "opinion", "ownership", "individual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cost", "exempt"⟩, ⟨3, "main", "cost", "shared"⟩, ⟨5, "main", "valuation", "required"⟩, ⟨7, "main", "agreement", "required"⟩, ⟨8, "gloss", "scope", "four"⟩, ⟨9, "gloss", "excess", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fourth_wall", "both"⟩, ⟨2, "main", "reeds", "cost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "oath"⟩, ⟨2, "main", "valuation", "permitted"⟩, ⟨3, "main", "payment", "proof"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fee", "minimal"⟩], [], []⟩
+]
+
+private def cmChapter159 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "partition", "required"⟩, ⟨2, "main", "mutual_privacy", "required"⟩, ⟨3, "gloss", "damage", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "four"⟩, ⟨2, "main", "roofs", "exception"⟩, ⟨3, "main", "privacy", "exempt"⟩, ⟨4, "main", "boundary", "required"⟩, ⟨5, "gloss_opinion", "fence", "adjacent"⟩, ⟨6, "gloss", "space", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "lot"⟩, ⟨2, "main", "unilateral", "permitted"⟩, ⟨3, "main", "compel", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner", "builder"⟩, ⟨2, "main", "proof", "required"⟩], [], []⟩
+]
+
+private def cmChapter160 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "harm", "upper"⟩, ⟨2, "main", "boundary", "required"⟩, ⟨3, "main", "height", "four"⟩, ⟨4, "opinion", "sightline", "disputed"⟩, ⟨5, "main", "height", "lower"⟩, ⟨6, "opinion", "obligation", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cost", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partition", "upper"⟩, ⟨2, "main", "cost", "calculated"⟩, ⟨3, "gloss", "height", "additional"⟩], [], []⟩
+]
+
+private def cmChapter161 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "maintenance", "compel"⟩, ⟨2, "main", "extras", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "door", "required"⟩, ⟨3, "main", "extras", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assessment", "proximity"⟩, ⟨2, "main", "exception", "courtyard"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rent", "collect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "yes"⟩, ⟨2, "main", "laundry", "excluded"⟩, ⟨3, "gloss", "scope", "women"⟩, ⟨4, "gloss", "space", "required"⟩, ⟨5, "gloss", "protest", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "drain", "shared"⟩, ⟨2, "gloss", "participation", "required"⟩], [], []⟩
+]
+
+private def cmChapter162 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "entry", "compel"⟩, ⟨2, "main", "objection", "yes"⟩, ⟨3, "gloss", "scope", "closed"⟩, ⟨4, "main", "public", "access"⟩, ⟨5, "gloss", "doors", "permitted"⟩, ⟨6, "gloss_opinion", "doors", "forbidden"⟩, ⟨7, "gloss", "consent", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "passage", "protected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "path", "obstruction"⟩, ⟨4, "main", "access", "night"⟩, ⟨5, "gloss", "protest", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "objection", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reopen", "permitted"⟩, ⟨2, "main", "protest", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "usage", "common"⟩, ⟨2, "main", "reopening", "permitted"⟩, ⟨3, "gloss", "condition", "open"⟩], [], []⟩,
+  ⟨[⟨1, "main", "use", "inner"⟩, ⟨2, "main", "obstruction", "entry"⟩, ⟨4, "main", "objection", "no"⟩, ⟨5, "main", "inner", "protest"⟩, ⟨6, "gloss_opinion", "scope", "optional"⟩, ⟨7, "gloss", "narrowing", "forbidden"⟩, ⟨8, "gloss", "custom", "local"⟩, ⟨9, "gloss", "use", "permitted"⟩, ⟨10, "gloss", "rebuke", "preferred"⟩, ⟨11, "gloss", "raise", "forbidden"⟩, ⟨12, "main", "use", "outward"⟩, ⟨13, "main", "rule", "equal"⟩, ⟨14, "gloss_opinion", "use", "internal"⟩, ⟨15, "gloss", "protest", "yes"⟩], [], []⟩
+]
+
+private def cmChapter163 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "municipal", "compel"⟩, ⟨2, "gloss", "minority", "compel"⟩, ⟨3, "main", "wall", "required"⟩, ⟨4, "gloss", "charity", "required"⟩, ⟨6, "gloss", "majority", "required"⟩, ⟨7, "gloss", "enforcement", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assessment", "infra"⟩, ⟨2, "main", "other", "expenses"⟩, ⟨3, "gloss", "scope", "default"⟩, ⟨4, "gloss_opinion", "immediate", "resident"⟩, ⟨5, "gloss_opinion", "purchase", "required"⟩, ⟨6, "gloss", "residence", "scope"⟩, ⟨7, "gloss", "custom", "binding"⟩, ⟨8, "gloss_opinion", "fixed_tax", "scope"⟩, ⟨9, "gloss", "tax", "required"⟩, ⟨10, "gloss_opinion", "tax", "disputed"⟩, ⟨11, "gloss", "settlement", "conditional"⟩, ⟨13, "gloss", "hearing", "required"⟩, ⟨14, "gloss", "custom", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assessment", "distance"⟩, ⟨2, "opinion", "assessment", "wealth_distance"⟩, ⟨3, "main", "empty_house", "exempt"⟩, ⟨4, "gloss", "majority", "wealth"⟩, ⟨5, "gloss", "selection", "right"⟩, ⟨6, "main", "near", "pay_more"⟩, ⟨7, "main", "wartime", "wealth"⟩, ⟨8, "main", "danger", "split"⟩, ⟨9, "gloss", "danger", "per_capita"⟩, ⟨10, "gloss_opinion", "persecution", "wealth"⟩, ⟨13, "gloss", "guards", "equal"⟩, ⟨14, "gloss_custom", "outside_capital", "disputed"⟩, ⟨15, "gloss", "venture", "half"⟩, ⟨17, "gloss_opinion", "refusal", "no"⟩, ⟨18, "gloss", "timing", "collection"⟩, ⟨19, "gloss", "newcomers", "disputed"⟩, ⟨20, "gloss_custom", "custom_threshold", "three"⟩, ⟨22, "gloss", "debts", "collectible"⟩, ⟨23, "gloss", "deductions", "required"⟩, ⟨24, "gloss", "benefit", "portion"⟩, ⟨25, "a", "deposit", "required"⟩, ⟨26, "b", "deposit", "exempt"⟩, ⟨27, "gloss", "error", "permitted"⟩, ⟨28, "main", "land", "exempt"⟩, ⟨29, "gloss", "residence", "exempt"⟩, ⟨30, "gloss", "income_property", "required"⟩, ⟨31, "gloss", "rate", "lower"⟩, ⟨32, "gloss_custom", "household", "exempt"⟩, ⟨33, "gloss", "jewelry", "required"⟩, ⟨34, "gloss", "rate", "lower"⟩, ⟨35, "gloss_custom", "custom", "local"⟩, ⟨36, "main", "assets_at_risk", "all"⟩, ⟨37, "gloss", "teacher", "wealth"⟩], [], []⟩,
+  ⟨[⟨1, "main", "orphans", "required"⟩, ⟨2, "main", "scholars", "exempt"⟩, ⟨3, "main", "repairs", "required"⟩, ⟨5, "main", "water", "required"⟩, ⟨6, "main", "reimbursement", "required"⟩, ⟨7, "gloss", "temple", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scholars", "exempt"⟩, ⟨2, "gloss", "practice", "exempt"⟩, ⟨3, "gloss_custom", "practice", "exempt"⟩, ⟨4, "gloss", "exemption", "no"⟩, ⟨5, "gloss", "hiring", "renewal"⟩], [], []⟩,
+  ⟨[⟨2, "main", "tax", "required"⟩, ⟨3, "main", "tax", "exempt"⟩, ⟨4, "gloss", "resident", "liable"⟩, ⟨5, "gloss", "visitor", "exempt"⟩, ⟨7, "gloss", "requested_release", "pay"⟩, ⟨8, "gloss", "unsolicited_release", "keep"⟩, ⟨9, "gloss_opinion", "authority", "no"⟩, ⟨10, "gloss", "post_agreement", "keep"⟩, ⟨11, "gloss", "municipal", "required"⟩, ⟨12, "gloss", "partnership", "no"⟩, ⟨13, "gloss", "others", "exempt"⟩, ⟨14, "gloss", "shared_risk", "required"⟩, ⟨15, "gloss", "liability", "informer"⟩, ⟨16, "gloss", "separation", "yes"⟩, ⟨17, "gloss", "separation", "no"⟩, ⟨18, "gloss", "service", "required"⟩, ⟨19, "gloss_opinion", "agreement", "valid"⟩, ⟨20, "gloss", "scope", "year"⟩, ⟨21, "gloss", "treasurer", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter164 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "repair", "owner"⟩, ⟨2, "main", "tenancy", "required"⟩, ⟨3, "gloss_opinion", "repair", "shared"⟩, ⟨4, "gloss_decision", "repair", "shared"⟩, ⟨5, "gloss", "scope", "two"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rebuild", "permitted"⟩, ⟨2, "main", "objection", "no"⟩, ⟨4, "main", "protest", "yes"⟩, ⟨6, "gloss", "protest", "yes"⟩, ⟨7, "gloss", "sharing", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "shared"⟩, ⟨2, "gloss", "allocation", "proportional"⟩, ⟨3, "gloss", "broken", "divide"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stones", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reimbursement", "required"⟩, ⟨2, "main", "allocation", "thirds"⟩, ⟨3, "gloss", "value", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "strengthening", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rebuild", "permitted"⟩, ⟨2, "main", "widen", "forbidden"⟩, ⟨4, "main", "lighten", "permitted"⟩, ⟨5, "main", "raise", "forbidden"⟩, ⟨6, "gloss", "custom", "local"⟩, ⟨7, "gloss_opinion", "scope", "acquired"⟩, ⟨8, "gloss", "change", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "height", "permitted"⟩, ⟨2, "opinion", "scope", "custom"⟩, ⟨3, "main", "protest", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter165 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "plant", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter166 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "clear", "required"⟩, ⟨2, "main", "title", "final"⟩, ⟨4, "main", "demand", "no"⟩, ⟨5, "main", "title", "unacquired"⟩], [], []⟩
+]
+
+private def cmChapter167 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "reach", "upper"⟩, ⟨2, "gloss", "dispute", "required"⟩, ⟨3, "gloss", "possession", "keep"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "shared"⟩, ⟨2, "gloss", "fruit", "owner"⟩], [], []⟩
+]
+
+private def cmChapter168 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "replant", "yes"⟩, ⟨4, "main", "fruit", "shared"⟩, ⟨6, "main", "duration", "three"⟩, ⟨7, "main", "fruit", "landowner"⟩, ⟨8, "main", "removal", "forbidden"⟩, ⟨9, "main", "take_trees", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "landowner"⟩, ⟨2, "main", "fruit", "buyer"⟩, ⟨3, "main", "fruit", "shared"⟩], [], []⟩
+]
+
+private def cmChapter169 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "entry", "limited"⟩, ⟨2, "gloss", "scope", "well"⟩], [], []⟩,
+  ⟨[⟨1, "main", "entry", "limited"⟩, ⟨2, "gloss", "house", "same"⟩, ⟨3, "main", "passage", "forbidden"⟩, ⟨4, "gloss", "traders", "permitted"⟩, ⟨5, "gloss", "planting", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter170 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "drain", "apportioned"⟩], [], []⟩,
+  ⟨[⟨1, "main", "water", "priority"⟩, ⟨2, "main", "possession", "yes"⟩, ⟨3, "gloss", "scope", "flow"⟩, ⟨4, "main", "cistern", "first"⟩, ⟨5, "gloss_opinion", "prior_cistern", "required"⟩, ⟨6, "gloss", "later_cistern", "no"⟩], [], []⟩
 ]
 
 private def cmChapter171 : Array Profile := #[
@@ -13551,12 +15739,200 @@ private def cmChapter171 : Array Profile := #[
   ⟨[⟨1, "main", "partition", "compelled"⟩, ⟨2, "main", "partition", "no"⟩, ⟨3, "main", "scope", "movables"⟩, ⟨4, "main", "agreement", "binding"⟩, ⟨5, "main", "synagogue_wall", "allowed"⟩, ⟨6, "main", "added_seat", "protest"⟩], [], [⟨"partition", "main", [.anyOf [.fact "שותף מבקש לחלוק"]]⟩]⟩,
   ⟨[⟨2, "main", "separation", "compelled"⟩], [], []⟩,
   ⟨[⟨1, "main", "partition", "yes"⟩, ⟨2, "main", "partition", "no"⟩, ⟨3, "main", "courtyard", "insufficient"⟩, ⟨4, "main", "field", "insufficient"⟩, ⟨5, "main", "garden", "insufficient"⟩, ⟨6, "main", "orchard", "insufficient"⟩, ⟨7, "main", "divide_courtyard", "minimum"⟩, ⟨8, "main", "divide_field", "minimum"⟩, ⟨9, "main", "divide_garden", "minimum"⟩, ⟨10, "main", "divide_orchard", "minimum"⟩, ⟨12, "main", "babylon_field", "minimum"⟩, ⟨13, "main", "babylon_orchard", "no"⟩, ⟨15, "main", "irrigation", "minimum"⟩, ⟨16, "main", "veto", "no"⟩, ⟨18, "main", "allocation", "two_continue"⟩, ⟨19, "main", "objection", "no"⟩, ⟨20, "main", "veto", "no"⟩], [], []⟩,
-  ⟨[⟨1, "reported", "partition", "compelled"⟩], [], []⟩
+  ⟨[⟨1, "reported", "partition", "compelled"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "access", "required"⟩, ⟨3, "gloss_opinion", "utility", "required"⟩, ⟨4, "gloss", "division_loss", "forbidden"⟩, ⟨6, "gloss", "thinning", "permitted"⟩, ⟨7, "gloss", "orientation", "width"⟩, ⟨8, "gloss", "equalization", "required"⟩, ⟨9, "gloss", "consent", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "buyout", "permitted"⟩, ⟨2, "gloss", "purchase_choice", "required"⟩, ⟨3, "main", "inability", "excluded"⟩, ⟨5, "main", "partnership", "continue"⟩, ⟨6, "gloss", "rent", "forbidden"⟩, ⟨8, "main", "intent", "income"⟩, ⟨9, "gloss_opinion", "amount", "disputed"⟩, ⟨10, "gloss_opinion", "price", "minimum"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "third_party"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rent", "shared"⟩, ⟨2, "gloss", "buyout", "permitted"⟩, ⟨3, "gloss", "local_custom", "required"⟩, ⟨4, "main", "cohabitation", "no"⟩, ⟨5, "gloss", "scope", "shop"⟩, ⟨6, "main", "residence", "annual"⟩, ⟨7, "gloss_opinion", "courtyard", "exception"⟩, ⟨8, "gloss", "common_entry", "required"⟩, ⟨9, "gloss", "scope", "residential"⟩, ⟨10, "main", "rotation", "proportional"⟩, ⟨11, "main", "shared_use", "required"⟩, ⟨13, "main", "alternate", "days"⟩, ⟨15, "main", "indivisible", "rental"⟩, ⟨16, "gloss", "retroactive", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lessees", "included"⟩, ⟨2, "main", "division", "yes"⟩, ⟨3, "gloss_opinion", "lessees", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compel", "no"⟩, ⟨2, "opinion", "compel", "yes"⟩, ⟨3, "main", "alternative", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partition", "choice"⟩, ⟨2, "main", "access", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "buyout", "yes"⟩, ⟨2, "gloss_opinion", "buyout", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "separate"⟩, ⟨3, "main", "exchange", "forbidden"⟩, ⟨4, "main", "joint_buyout", "no"⟩, ⟨6, "main", "separate", "yes"⟩, ⟨7, "gloss", "use", "equal"⟩, ⟨8, "dissent", "exchange", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partition", "permitted"⟩, ⟨2, "gloss", "partition", "permitted"⟩, ⟨3, "dissent", "partition", "forbidden"⟩, ⟨4, "gloss", "partition", "permitted"⟩, ⟨5, "gloss", "buyout", "joint"⟩, ⟨6, "gloss_opinion", "physical", "title"⟩, ⟨7, "gloss", "pledge", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "payment", "immediate"⟩, ⟨2, "main", "delay", "forbidden"⟩], [], []⟩,
+  ⟨[⟨2, "a", "buyout", "yes"⟩, ⟨3, "b", "buyout", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "buyout", "no"⟩], [], []⟩
+]
+
+private def cmChapter172 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "frontage", "four"⟩, ⟨2, "main", "minimum", "four"⟩, ⟨3, "main", "entrances", "multiple"⟩, ⟨5, "main", "remainder", "equal"⟩, ⟨6, "gloss_opinion", "single_entrance", "required"⟩, ⟨7, "main", "exception", "equal"⟩], [], []⟩,
+  ⟨[⟨2, "main", "ownership", "exclusive"⟩, ⟨3, "gloss", "scope", "shared"⟩, ⟨4, "gloss", "division", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "frontage", "both"⟩, ⟨2, "main", "exclusive", "entrance"⟩], [], []⟩,
+  ⟨[⟨1, "main", "space", "arcade"⟩, ⟨3, "main", "four_cubits", "no"⟩, ⟨4, "gloss", "entrance", "house"⟩, ⟨5, "main", "four_cubits", "yes"⟩, ⟨7, "main", "space", "balcony"⟩, ⟨9, "main", "allotment", "four"⟩], [], []⟩,
+  ⟨[⟨1, "main", "four_cubits", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "four_cubits", "no"⟩, ⟨2, "main", "scope", "uncovered"⟩], [], []⟩,
+  ⟨[⟨1, "main", "space", "closure"⟩, ⟨2, "gloss", "entrance", "prior"⟩], [], []⟩,
+  ⟨[⟨1, "main", "four_cubits", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "persons"⟩], [], []⟩
+]
+
+private def cmChapter173 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "division", "forbidden"⟩, ⟨2, "gloss", "cutting", "permitted"⟩, ⟨3, "main", "buyout", "distinct"⟩, ⟨4, "main", "buyout", "related"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partition", "binding"⟩, ⟨2, "gloss", "partition", "identifies"⟩, ⟨3, "gloss", "possession", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "easement", "no"⟩, ⟨2, "main", "easement", "no"⟩, ⟨3, "main", "former_rights", "retained"⟩, ⟨4, "gloss", "repair", "shared"⟩, ⟨5, "gloss", "easement", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "access", "plowing"⟩], [], []⟩
+]
+
+private def cmChapter174 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "partition", "measure"⟩, ⟨2, "main", "adjacent", "yes"⟩, ⟨3, "gloss_opinion", "adjacent", "no"⟩, ⟨4, "b", "adjacent", "uncertain"⟩, ⟨5, "main", "adjacent", "yes"⟩, ⟨6, "gloss", "fields", "separate"⟩, ⟨7, "gloss", "scope", "equal"⟩, ⟨8, "gloss", "fields", "split"⟩], [], [⟨"fields", "gloss", [.anyOf [.fact "שני שדות"]]⟩]⟩,
+  ⟨[⟨1, "main", "contiguous", "yes"⟩, ⟨2, "main", "lot", "random"⟩, ⟨3, "main", "split", "permitted"⟩, ⟨4, "gloss_opinion", "scope", "equal"⟩, ⟨5, "gloss", "contiguous", "no"⟩, ⟨6, "gloss", "border", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partition", "diagonal"⟩, ⟨2, "main", "adjacent", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contiguous", "yes"⟩, ⟨2, "main", "contiguous", "no"⟩, ⟨3, "gloss", "contiguous", "yes"⟩, ⟨4, "gloss", "contiguous", "no"⟩, ⟨5, "gloss_opinion", "contiguous", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proposal", "accepted"⟩, ⟨2, "main", "lot", "disputed"⟩], [], []⟩
 ]
 
 private def cmChapter175 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "partition", "panel"⟩, ⟨2, "main", "partition", "void"⟩, ⟨3, "main", "partition", "two_witnesses"⟩, ⟨4, "main", "deposit", "same"⟩], [], []⟩
+  ⟨[⟨1, "main", "partition", "panel"⟩, ⟨2, "main", "partition", "void"⟩, ⟨3, "main", "partition", "two_witnesses"⟩, ⟨4, "main", "deposit", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cancel", "permitted"⟩, ⟨2, "main", "cancel", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repartition", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩, ⟨2, "opinion", "priority", "partner"⟩, ⟨3, "gloss", "priority", "partner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩, ⟨2, "gloss", "seller", "objection"⟩, ⟨3, "main", "acquisition", "exempt"⟩, ⟨4, "main", "price", "original"⟩, ⟨5, "main", "price", "original"⟩, ⟨6, "main", "improvement", "conditional"⟩, ⟨7, "main", "lien", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "price", "hundred"⟩, ⟨2, "main", "price", "two_hundred"⟩, ⟨3, "main", "proof", "neighbor"⟩], [], [⟨"price", "main", [.anyOf [.fact "קנה במנה שדה שווה מאתיים"]]⟩]⟩,
+  ⟨[⟨1, "main", "preemption", "no"⟩, ⟨2, "gloss", "credit", "seller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "price", "two_hundred"⟩, ⟨2, "main", "oath", "buyer"⟩, ⟨3, "main", "oath", "exempt"⟩, ⟨4, "gloss", "value", "actual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "deferred"⟩, ⟨2, "main", "displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "frontage"⟩, ⟨2, "main", "priority", "first"⟩, ⟨3, "gloss", "consultation", "required"⟩, ⟨4, "gloss_opinion", "consultation", "disputed"⟩, ⟨5, "main", "allocation", "present"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩, ⟨2, "main", "priority", "first"⟩, ⟨3, "main", "purchase", "priority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "whole"⟩, ⟨2, "gloss", "fields", "separable"⟩, ⟨3, "main", "seller", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "ratify"⟩, ⟨2, "main", "refund", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "neighbor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "forbidden"⟩, ⟨2, "gloss", "displace", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "forbidden"⟩, ⟨2, "gloss_opinion", "displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "forbidden"⟩, ⟨2, "gloss_opinion", "displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foreclosure", "preemption"⟩, ⟨2, "main", "redemption", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "claim", "seller"⟩, ⟨2, "gloss_decision", "claim", "seller"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "delegation", "restricted"⟩, ⟨2, "main", "agent_payment", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "lost"⟩, ⟨2, "main", "tender", "same"⟩, ⟨3, "gloss", "priority", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "preemption", "no"⟩, ⟨2, "gloss_decision", "preemption", "no"⟩, ⟨3, "main", "preemption", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delay", "forbidden"⟩, ⟨2, "main", "delay", "forbidden"⟩, ⟨3, "opinion", "delay", "permitted"⟩, ⟨4, "main", "duration", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "preemption", "no"⟩, ⟨2, "opinion", "preemption", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩, ⟨2, "main", "displace", "forbidden"⟩], [], [⟨"displace", "main", [.anyOf [.fact "מכשול בין השדות"]]⟩]⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩, ⟨3, "main", "token_purchase", "insufficient"⟩, ⟨4, "gloss", "gift", "evasion"⟩, ⟨5, "gloss", "oath", "general"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩, ⟨2, "main", "waiver", "kinyan"⟩, ⟨3, "gloss", "refusal", "permitted"⟩, ⟨4, "gloss_opinion", "ownership", "buyer"⟩], [], []⟩,
+  ⟨[⟨2, "main", "displace", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kinyan", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "lost"⟩, ⟨2, "gloss", "priority", "retained"⟩, ⟨3, "gloss", "priority", "retained"⟩, ⟨4, "main", "deadline", "possession"⟩, ⟨5, "main", "deadline", "later"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "forbidden"⟩, ⟨2, "gloss_opinion", "notice", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seller_displace", "forbidden"⟩, ⟨2, "main", "son_displace", "forbidden"⟩, ⟨3, "opinion", "son_displace", "permitted"⟩, ⟨4, "gloss", "priority", "neighbor"⟩, ⟨5, "gloss", "resale", "displace"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "preemption", "no"⟩, ⟨2, "gloss", "displace", "forbidden"⟩, ⟨3, "gloss_opinion", "displace", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "security", "required"⟩, ⟨2, "main", "payment", "liable"⟩, ⟨3, "gloss", "scope", "ban"⟩, ⟨4, "gloss_opinion", "payment", "exempt"⟩, ⟨5, "main", "heirs", "estate"⟩, ⟨6, "main", "timing", "after_death"⟩, ⟨7, "opinion", "heirs", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "same_price"⟩, ⟨2, "main", "discount", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "preemption", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purpose", "support"⟩, ⟨2, "gloss_opinion", "scope", "self"⟩, ⟨3, "main", "preemption", "no"⟩, ⟨5, "gloss", "priority", "first"⟩, ⟨6, "gloss_opinion", "priority", "neighbor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "neighbor"⟩, ⟨2, "main", "oath", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "neighbor"⟩, ⟨2, "main", "claim", "example"⟩, ⟨3, "gloss", "possession", "buyer"⟩, ⟨4, "gloss", "sale", "neighbor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "restored"⟩, ⟨2, "main", "costs", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protected", "woman_or_orphan"⟩, ⟨2, "gloss", "preemption", "yes"⟩, ⟨3, "main", "preemption", "no"⟩, ⟨5, "gloss", "scope", "independent"⟩, ⟨6, "gloss_opinion", "preemption", "no"⟩, ⟨7, "gloss", "displace", "forbidden"⟩, ⟨8, "gloss", "partner_displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor", "shares"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "neighbor"⟩, ⟨2, "gloss", "need", "housing"⟩, ⟨3, "gloss_opinion", "preemption", "no"⟩, ⟨4, "gloss_opinion", "preemption", "yes"⟩, ⟨5, "gloss", "scope", "need"⟩, ⟨6, "gloss", "preemption", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "neighbor"⟩, ⟨2, "gloss_opinion", "friend", "regular"⟩, ⟨3, "gloss", "proximity", "insufficient"⟩, ⟨4, "b", "friend", "neighbor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "adjacent"⟩, ⟨2, "main", "land", "priority"⟩, ⟨3, "main", "building", "displaced"⟩, ⟨4, "main", "land", "displaces"⟩, ⟨5, "gloss", "upper", "adjacent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "land_rules"⟩], [], []⟩,
+  ⟨[⟨1, "main", "realty", "yes"⟩, ⟨2, "main", "movables", "no"⟩, ⟨3, "gloss", "houses", "yes"⟩, ⟨4, "main", "synagogue", "yes"⟩, ⟨5, "gloss_opinion", "claim", "exception"⟩, ⟨6, "gloss", "loan", "movable"⟩, ⟨7, "gloss", "debtor", "preference"⟩], [], []⟩,
+  ⟨[⟨1, "main", "preemption", "gift_exception"⟩, ⟨2, "main", "price", "two_hundred"⟩, ⟨3, "main", "displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "preemption", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "permitted"⟩, ⟨2, "main", "displace", "forbidden"⟩], [], [⟨"displace", "main", [.anyOf [.fact "החזיק בשדה הפקר סמוכה"]]⟩]⟩,
+  ⟨[⟨1, "main", "neighbor_displace", "forbidden"⟩, ⟨2, "main", "lender_displace", "forbidden"⟩, ⟨3, "gloss_opinion", "lender_displace", "permitted"⟩, ⟨4, "gloss_decision", "lender_displace", "conditional"⟩, ⟨5, "gloss", "cellar_displace", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "forbidden"⟩, ⟨2, "main", "fraud", "exception"⟩, ⟨3, "main", "lender_preemption", "no"⟩, ⟨4, "main", "neighbor", "displaces"⟩, ⟨5, "gloss_opinion", "lender_preemption", "yes"⟩, ⟨6, "gloss_decision", "lender_preemption", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tenant_claim", "denied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tenant_priority", "no"⟩, ⟨2, "main", "neighbor", "displaces"⟩, ⟨3, "gloss_opinion", "tenant_priority", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partner", "priority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "displace", "forbidden"⟩, ⟨2, "gloss", "rentals", "separate"⟩, ⟨3, "gloss", "priority", "occupied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tenant_displace", "forbidden"⟩, ⟨2, "gloss", "tax_priority", "yes"⟩, ⟨3, "gloss", "tax_priority", "no"⟩], [], []⟩
+]
+
+private def cmChapter176 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "acquisition", "required"⟩, ⟨2, "main", "cash", "lifting"⟩, ⟨3, "opinion", "agency", "trade"⟩, ⟨4, "opinion", "agreement", "valid"⟩, ⟨6, "gloss", "debt", "verbal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partnership", "established"⟩, ⟨2, "main", "mixing", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partnership", "invalid"⟩, ⟨2, "gloss_opinion", "partnership", "valid"⟩, ⟨3, "b", "partnership", "binding"⟩, ⟨4, "custom", "partnership", "revocable"⟩, ⟨5, "gloss", "profits", "retained"⟩, ⟨6, "gloss", "reciprocal", "commitment"⟩, ⟨7, "gloss", "acquisition", "required"⟩, ⟨8, "main", "gains", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "account", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "equal"⟩, ⟨2, "main", "allocation", "proportional"⟩, ⟨3, "gloss", "allocation", "proportional"⟩, ⟨4, "main", "stipulation", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "loss", "capital"⟩, ⟨2, "main", "beyond_capital", "exempt"⟩, ⟨3, "opinion", "profit", "proportional"⟩, ⟨4, "main", "allocation", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "loss", "proportional"⟩, ⟨2, "gloss", "profit", "third"⟩, ⟨3, "gloss", "share", "yes"⟩, ⟨4, "gloss", "share", "no"⟩, ⟨6, "gloss", "payment", "exempt"⟩, ⟨7, "gloss", "waiver", "limited"⟩, ⟨8, "gloss", "share", "lost"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "liable"⟩, ⟨3, "gloss", "custody", "unpaid"⟩, ⟨4, "gloss", "custody", "exempt"⟩, ⟨5, "gloss", "negligence", "cross_reference"⟩, ⟨6, "main", "onset", "controls"⟩, ⟨7, "gloss", "loss", "liable"⟩, ⟨8, "gloss", "loss", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "clothing", "deduct"⟩, ⟨2, "main", "valuation", "current"⟩, ⟨3, "main", "worn", "exempt"⟩, ⟨4, "main", "family", "exempt"⟩, ⟨6, "main", "object", "permitted"⟩, ⟨7, "gloss", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deviation", "forbidden"⟩, ⟨2, "custom", "credit", "custom"⟩, ⟨3, "gloss", "warning", "liable"⟩, ⟨5, "main", "deposit", "forbidden"⟩, ⟨6, "main", "liability", "exempt"⟩, ⟨9, "main", "loss", "sole"⟩, ⟨10, "main", "profit", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loss", "sole"⟩, ⟨2, "main", "profit", "shared"⟩, ⟨4, "main", "terms", "control"⟩, ⟨5, "gloss", "claim", "reuven"⟩, ⟨7, "gloss", "denial", "proof"⟩, ⟨8, "gloss", "evidence", "lacking"⟩], [], []⟩,
+  ⟨[⟨1, "main", "profit", "shared"⟩, ⟨2, "main", "loss", "sole"⟩, ⟨3, "gloss", "theft", "shared"⟩, ⟨4, "gloss", "loss", "personal"⟩, ⟨5, "gloss", "finding", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partner_authority", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "veto", "permitted"⟩, ⟨2, "main", "veto", "forbidden"⟩, ⟨3, "main", "remedy", "none"⟩, ⟨4, "gloss", "negligence", "yes"⟩, ⟨5, "gloss", "payment", "liable"⟩, ⟨6, "main", "veto", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duration", "fixed"⟩, ⟨2, "gloss", "termination", "breach"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "goods"⟩, ⟨2, "main", "proceeds", "divide"⟩], [], []⟩,
+  ⟨[⟨1, "main", "timing", "market"⟩], [], []⟩,
+  ⟨[⟨1, "main", "panel", "three"⟩, ⟨2, "main", "division", "invalid"⟩, ⟨3, "gloss", "rescind", "permitted"⟩, ⟨4, "gloss_opinion", "rescind", "forbidden"⟩, ⟨6, "main", "scope", "produce"⟩, ⟨7, "main", "private_division", "permitted"⟩, ⟨8, "main", "court", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "death", "ends"⟩, ⟨2, "gloss_decision", "death", "ends"⟩, ⟨3, "gloss", "compulsion", "exception"⟩, ⟨4, "gloss", "custom", "controls"⟩, ⟨5, "gloss", "negligence", "conduct"⟩, ⟨6, "gloss", "waiver", "widow"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debt", "divide"⟩, ⟨2, "gloss", "division", "buyout"⟩, ⟨3, "gloss", "default", "cross_reference"⟩, ⟨4, "main", "liability", "share"⟩, ⟨5, "main", "payment", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "profit", "joint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "term", "fixed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient_exit", "permitted"⟩, ⟨2, "main", "investor_exit", "forbidden"⟩, ⟨3, "gloss", "partnership", "distinct"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repeat_oath", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retrial", "permitted"⟩, ⟨2, "gloss", "absence", "minor"⟩, ⟨3, "main", "retrial", "forbidden"⟩, ⟨4, "gloss", "scope", "partners"⟩, ⟨5, "gloss", "new_arguments", "permitted"⟩], [], []⟩,
+  ⟨[⟨2, "main", "admission", "personal"⟩, ⟨3, "main", "proof", "permitted"⟩, ⟨4, "main", "contradiction", "conflict"⟩, ⟨5, "main", "reconciliation", "permitted"⟩, ⟨6, "opinion", "joinder", "condition"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "objection", "forbidden"⟩, ⟨2, "main", "rescue", "personal"⟩, ⟨3, "main", "debt", "same"⟩, ⟨4, "main", "wages", "required"⟩, ⟨5, "gloss", "profit", "personal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defense", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "partners"⟩, ⟨2, "main", "exemption", "successors"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guaranty", "joint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "torah"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "other"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "joint"⟩, ⟨2, "main", "payment", "full"⟩, ⟨3, "main", "partial_claim", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "representation", "single"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loss", "shared"⟩, ⟨2, "gloss", "ban", "only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "indemnity", "share"⟩], [], []⟩,
+  ⟨[⟨1, "main", "funds", "return"⟩, ⟨3, "main", "deposit", "shimon"⟩], [], []⟩,
+  ⟨[⟨1, "main", "profit", "per_terms"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "remaining"⟩, ⟨2, "gloss", "profit", "quarter"⟩, ⟨3, "gloss", "loss", "trade_only"⟩, ⟨4, "gloss", "future", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "membership", "ended"⟩, ⟨2, "main", "protest", "preserves"⟩, ⟨3, "main", "heirs", "pay"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "document", "restrict"⟩], [], []⟩,
+  ⟨[⟨1, "main", "expenses", "first"⟩, ⟨2, "main", "allocation", "after"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compensation", "exempt"⟩, ⟨2, "main", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "manager"⟩, ⟨2, "main", "proof", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tax", "share"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loss", "shared"⟩, ⟨2, "gloss", "ransom", "exempt"⟩, ⟨3, "gloss", "custom", "controls"⟩, ⟨4, "gloss", "business", "tax"⟩, ⟨5, "gloss", "scope", "agent"⟩, ⟨6, "gloss_opinion", "agent_ransom", "required"⟩, ⟨8, "b", "agent_ransom", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collect", "shimon"⟩, ⟨2, "main", "collect", "levi"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "share"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partnership", "forbidden"⟩, ⟨2, "main", "oath", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter177 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "wages", "shared"⟩, ⟨2, "main", "wages", "personal"⟩, ⟨3, "main", "loss", "shared"⟩, ⟨4, "main", "loss", "personal"⟩, ⟨5, "gloss", "scope", "brothers"⟩, ⟨6, "gloss_opinion", "scope", "royal"⟩, ⟨7, "gloss", "wages", "daily"⟩], [], []⟩,
+  ⟨[⟨1, "main", "medical", "personal"⟩, ⟨2, "main", "medical", "shared"⟩, ⟨3, "main", "division", "permitted"⟩, ⟨4, "gloss_opinion", "medical", "reverse"⟩, ⟨5, "gloss", "medical", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "brothers"⟩, ⟨2, "main", "medical", "personal"⟩, ⟨3, "gloss", "scope", "food"⟩, ⟨4, "gloss", "ransom", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "expenses", "incremental"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter178 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "relief", "shared"⟩, ⟨2, "main", "relief", "personal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "community", "security"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compensation", "improvement"⟩, ⟨2, "main", "movables", "same"⟩, ⟨3, "gloss", "wages", "improvement"⟩, ⟨4, "gloss", "wages", "none"⟩, ⟨5, "gloss", "protest", "effect"⟩, ⟨6, "gloss", "unnecessary_work", "limited"⟩], [], []⟩
+]
+
+private def cmChapter179 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "no"⟩, ⟨3, "gloss", "possession", "yes"⟩], [], []⟩
+]
+
+private def cmChapter181 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rescue", "personal"⟩, ⟨2, "main", "abandonment", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rescue", "shared"⟩, ⟨2, "main", "rescue", "personal"⟩, ⟨3, "gloss", "excess", "return"⟩, ⟨4, "gloss", "scope", "capable"⟩, ⟨5, "gloss", "rescue", "personal"⟩, ⟨7, "gloss", "statement", "credible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rescue", "employer"⟩, ⟨2, "main", "rescue", "worker"⟩], [], []⟩
 ]
 
 private def cmChapter182 : Array Profile := #[
@@ -13564,7 +15940,77 @@ private def cmChapter182 : Array Profile := #[
   ⟨[⟨1, "main", "agency", "yes"⟩, ⟨2, "main", "agency", "no"⟩, ⟨3, "main", "agency", "yes"⟩, ⟨4, "main", "sale", "valid"⟩, ⟨5, "main", "appointment", "oral"⟩, ⟨6, "main", "evidence", "dispute"⟩, ⟨7, "main", "retraction", "no"⟩], [], [⟨"agency", "main", [.anyOf [.fact "דבר עבירה"]]⟩]⟩,
   ⟨[⟨1, "main", "purchase", "void"⟩, ⟨2, "main", "purchase", "valid"⟩], [], [⟨"purchase", "main", [.anyOf [.fact "עבר השליח על דעת משלחו"]]⟩]⟩,
   ⟨[⟨1, "main", "purchase", "void"⟩, ⟨3, "main", "purchase", "valid"⟩, ⟨4, "main", "expenses", "no"⟩, ⟨6, "main", "expenses", "yes"⟩], [], [⟨"expenses", "main", [.anyOf [.fact "הוציא לצורך העניין שנצטווה בו"]]⟩, ⟨"purchase", "main", [.anyOf [.fact "טעה וקנה ביוקר"]]⟩]⟩,
-  ⟨[⟨1, "reported", "burden", "claimant"⟩], [], []⟩
+  ⟨[⟨1, "reported", "burden", "claimant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "principal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "agent"⟩, ⟨2, "gloss", "confirmation", "condition"⟩, ⟨3, "gloss", "cancel", "permitted"⟩, ⟨4, "gloss_opinion", "refund", "required"⟩, ⟨5, "gloss", "refund", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withdraw", "permitted"⟩, ⟨2, "main", "curse", "exempt"⟩, ⟨3, "gloss", "scope", "undisclosed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "one_seah"⟩, ⟨2, "main", "buyer", "withdraw"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨3, "gloss_opinion", "scope", "two_deeds"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨3, "main", "sale", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "conditional"⟩, ⟨2, "main", "return", "required"⟩], [], []⟩
+]
+
+private def cmChapter183 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "remedy", "grievance"⟩, ⟨2, "main", "funds", "known"⟩, ⟨3, "gloss", "ownership", "principal"⟩, ⟨4, "main", "recovery", "forced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "conduct", "deceptive"⟩, ⟨2, "main", "notice", "required"⟩, ⟨3, "main", "purchase", "self"⟩, ⟨4, "main", "notice", "later"⟩, ⟨5, "gloss", "self_claim", "rejected"⟩, ⟨6, "gloss", "scope", "land"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner", "principal"⟩, ⟨2, "gloss", "revocation", "witnessed"⟩, ⟨3, "gloss_opinion", "owner", "agent"⟩, ⟨4, "b", "owner", "principal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner", "principal"⟩, ⟨2, "main", "owner", "agent"⟩, ⟨3, "main", "owner", "principal"⟩, ⟨4, "main", "owner", "agent"⟩, ⟨5, "gloss", "conduct", "deceptive"⟩, ⟨6, "gloss", "owner", "principal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loss", "agent"⟩, ⟨2, "main", "profit", "principal"⟩, ⟨3, "gloss", "wage", "same"⟩, ⟨4, "gloss", "profit", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "shared"⟩, ⟨2, "main", "surplus", "principal"⟩, ⟨3, "gloss", "surplus", "agent"⟩], [], []⟩,
+  ⟨[⟨2, "main", "surplus", "agent"⟩, ⟨3, "gloss", "scope", "known"⟩, ⟨4, "gloss", "unknown", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "principal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "principal"⟩, ⟨2, "gloss", "surplus", "principal"⟩, ⟨3, "gloss", "surplus", "principal"⟩], [], []⟩
+]
+
+private def cmChapter184 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "shares", "proportional"⟩, ⟨2, "gloss", "designated", "priority"⟩, ⟨3, "main", "purchase", "own_funds"⟩], [], []⟩,
+  ⟨[⟨1, "main", "replacement_deed", "exempt"⟩, ⟨2, "main", "replacement_deed", "required"⟩, ⟨3, "gloss", "retract", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter185 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "surplus", "principal"⟩, ⟨2, "gloss", "custody", "paid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_purchase", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withdraw", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "agent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "torah"⟩, ⟨3, "main", "purchase", "valid"⟩, ⟨4, "main", "buyer", "knowledge"⟩, ⟨5, "gloss_opinion", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "gloss_opinion", "scope", "no_terms"⟩, ⟨3, "gloss", "withdraw", "forbidden"⟩, ⟨4, "gloss", "commission", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loss", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stone", "replace"⟩], [], []⟩,
+  ⟨[⟨1, "main", "negligence", "yes"⟩, ⟨2, "main", "payment", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "permission", "required"⟩, ⟨2, "gloss", "matchmaker", "broker"⟩, ⟨3, "gloss", "fee", "deferred"⟩, ⟨4, "gloss", "terms", "binding"⟩], [], []⟩
+]
+
+private def cmChapter186 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "price", "conditional"⟩, ⟨2, "main", "outward_loss", "liable"⟩, ⟨3, "main", "return_loss", "exempt"⟩, ⟨4, "main", "theft", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "agreed"⟩, ⟨2, "main", "loss", "liable"⟩, ⟨3, "opinion", "loss", "limited"⟩, ⟨4, "gloss", "loss", "liable"⟩], [], []⟩
+]
+
+private def cmChapter187 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "proof", "required"⟩, ⟨3, "main", "payment", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "all"⟩, ⟨2, "main", "testimony", "required"⟩, ⟨3, "gloss", "oath", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "liable"⟩], [], []⟩
+]
+
+private def cmChapter188 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "agency", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agency", "permitted"⟩, ⟨2, "main", "agency", "invalid"⟩, ⟨3, "main", "child", "delivery"⟩, ⟨4, "gloss", "handoff", "child"⟩, ⟨5, "main", "liability", "shopkeeper"⟩, ⟨6, "gloss", "bottle", "exception"⟩, ⟨7, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שלח קטן לחנווני ואבדו השמן והאיסר"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "agency", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "principal_liability", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter189 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sale", "kinyan"⟩, ⟨2, "gloss", "reacquire", "required"⟩], [], []⟩
 ]
 
 private def cmChapter190 : Array Profile := #[
@@ -13574,13 +16020,137 @@ private def cmChapter190 : Array Profile := #[
   ⟨[⟨1, "main", "buyer", "acquires"⟩], [], []⟩,
   ⟨[⟨1, "reported", "recipient", "acquires"⟩, ⟨2, "main", "consent", "required"⟩], [], []⟩,
   ⟨[⟨1, "reported", "recipient", "acquires"⟩, ⟨2, "main", "consent", "required"⟩], [], []⟩,
-  ⟨[⟨1, "reported", "recipient", "acquires"⟩, ⟨2, "main", "payment", "price"⟩, ⟨3, "main", "debt", "after_sale"⟩], [], []⟩
+  ⟨[⟨1, "reported", "recipient", "acquires"⟩, ⟨2, "main", "payment", "price"⟩, ⟨3, "main", "debt", "after_sale"⟩], [], []⟩,
+  ⟨[⟨2, "main", "deed", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed", "required"⟩, ⟨2, "main", "choice", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "gloss", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "inferior"⟩, ⟨2, "gloss", "price", "current"⟩, ⟨3, "main", "land", "best"⟩, ⟨4, "gloss", "price", "agreed"⟩, ⟨5, "main", "balance", "debt"⟩, ⟨6, "gloss", "purchase", "valid"⟩, ⟨7, "gloss", "scope", "payment"⟩, ⟨8, "gloss", "land", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "distress"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "uncertain"⟩, ⟨2, "main", "withdrawal", "restricted"⟩, ⟨3, "main", "retention", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withdraw", "permitted"⟩, ⟨2, "main", "purchase", "uncertain"⟩, ⟨3, "main", "withdrawal", "restricted"⟩, ⟨4, "main", "retention", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "demand", "active"⟩, ⟨2, "main", "timing", "due"⟩, ⟨3, "main", "purchase", "valid"⟩, ⟨5, "gloss", "refund", "condition"⟩, ⟨6, "gloss", "scope", "local"⟩, ⟨7, "gloss", "terms", "control"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨3, "gloss", "purchase", "proportional"⟩, ⟨4, "main", "purchase", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "gloss", "sale", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter191 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "deed", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed", "acquisitive"⟩, ⟨2, "gloss", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cash", "custom"⟩, ⟨2, "main", "credibility", "buyer"⟩, ⟨3, "gloss", "purchase", "invalid"⟩, ⟨4, "gloss", "possession", "same"⟩], [], []⟩
+]
+
+private def cmChapter192 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authorization", "required"⟩, ⟨2, "main", "key", "substitutes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "locking", "valid"⟩, ⟨2, "opinion", "key", "required"⟩, ⟨3, "gloss", "doors", "same"⟩, ⟨4, "gloss_opinion", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "ten"⟩, ⟨2, "gloss_opinion", "height", "less"⟩, ⟨4, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "main", "protection", "insufficient"⟩, ⟨3, "gloss", "drainage", "insufficient"⟩, ⟨4, "main", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "main", "walking", "invalid"⟩, ⟨3, "main", "path", "foot"⟩, ⟨4, "main", "path", "turning"⟩, ⟨5, "gloss_opinion", "path", "foot"⟩], [], [⟨"path", "main", [.anyOf [.fact "שביל כרמים"]]⟩]⟩,
+  ⟨[⟨1, "main", "possession", "use"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨4, "gloss", "benefit", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "all"⟩, ⟨3, "main", "scope", "paid"⟩, ⟨4, "main", "gift", "all"⟩, ⟨5, "gloss_opinion", "gift", "disputed"⟩, ⟨6, "gloss", "slaves", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lease", "all"⟩, ⟨2, "gloss", "payment", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "all"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "possession", "valid"⟩, ⟨2, "gloss", "terms", "control"⟩], [], []⟩
+]
+
+private def cmChapter193 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "status", "land"⟩, ⟨2, "main", "status", "movable"⟩, ⟨3, "gloss_opinion", "status", "land"⟩], [], []⟩
+]
+
+private def cmChapter194 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "possession", "invalid"⟩, ⟨2, "gloss", "cash", "invalid"⟩, ⟨3, "main", "deed", "required"⟩, ⟨4, "gloss", "lease", "cash"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "second"⟩, ⟨2, "gloss_opinion", "priority", "disputed"⟩, ⟨3, "gloss", "priority", "first"⟩, ⟨4, "main", "repayment", "required"⟩, ⟨5, "gloss", "payment", "required"⟩, ⟨7, "main", "law", "local"⟩, ⟨8, "gloss", "delivery", "required"⟩, ⟨9, "gloss", "ownership", "finder"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "timing", "before_payment"⟩, ⟨2, "gloss", "scope", "land"⟩, ⟨3, "gloss", "cash", "valid"⟩], [], []⟩
 ]
 
 private def cmChapter195 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "exchange", "procedure"⟩, ⟨2, "main", "declaration", "omitted"⟩, ⟨3, "main", "acquisition", "valid"⟩, ⟨4, "main", "retraction", "no"⟩, ⟨5, "main", "acquisition", "valid"⟩], [], []⟩,
-  ⟨[⟨1, "main", "value", "no_minimum"⟩, ⟨2, "main", "material", "important"⟩, ⟨3, "main", "exchange", "no"⟩, ⟨4, "gloss", "instrument", "yes"⟩, ⟨5, "gloss", "instrument", "no"⟩, ⟨6, "gloss", "instrument", "yes"⟩, ⟨7, "main", "ownership", "no"⟩], [[.anyOf [.fact "שאר מטלטלים שאינם כלי"], .anyOf [.fact "בהמה", .fact "מטבע שנפסל לגמרי"]]], []⟩
+  ⟨[⟨1, "main", "value", "no_minimum"⟩, ⟨2, "main", "material", "important"⟩, ⟨3, "main", "exchange", "no"⟩, ⟨4, "gloss", "instrument", "yes"⟩, ⟨5, "gloss", "instrument", "no"⟩, ⟨6, "gloss", "instrument", "yes"⟩, ⟨7, "main", "ownership", "no"⟩], [[.anyOf [.fact "שאר מטלטלים שאינם כלי"], .anyOf [.fact "בהמה", .fact "מטבע שנפסל לגמרי"]]], []⟩,
+  ⟨[⟨1, "main", "exchange", "valid"⟩, ⟨2, "gloss", "exchange", "custom"⟩, ⟨3, "gloss", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "grip", "three"⟩, ⟨2, "main", "grip", "control"⟩, ⟨3, "gloss_opinion", "grip", "three"⟩, ⟨4, "gloss", "unauthorized", "invalid"⟩, ⟨5, "gloss_opinion", "borrowed", "invalid"⟩, ⟨6, "gloss_decision", "borrowed", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "timing", "immediate"⟩, ⟨2, "main", "purchase", "invalid"⟩, ⟨4, "main", "purchase", "valid"⟩, ⟨5, "gloss", "presumption", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withdraw", "permitted"⟩, ⟨2, "main", "withdraw", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withdraw", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "withdraw", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lease", "land_rules"⟩, ⟨2, "gloss", "deed", "exempt"⟩, ⟨4, "opinion", "sudar", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debt", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sabbath", "forbidden"⟩, ⟨2, "main", "purchase", "valid"⟩], [], []⟩
+]
+
+private def cmChapter196 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "purchase", "land_rules"⟩, ⟨2, "gloss", "pulling", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "use"⟩, ⟨2, "main", "authorization", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "opinion", "lifting", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "opinion", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "calling", "invalid"⟩, ⟨2, "main", "calling", "valid"⟩], [], []⟩
+]
+
+private def cmChapter197 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "lifting", "exempt"⟩, ⟨2, "gloss_opinion", "delivery", "large"⟩, ⟨3, "b", "delivery", "small"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lifting", "anywhere"⟩, ⟨2, "main", "pulling", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pulling", "lead"⟩, ⟨2, "gloss", "guidance", "permitted"⟩, ⟨3, "gloss", "authorization", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "exempt"⟩, ⟨2, "main", "purchase", "valid"⟩, ⟨3, "gloss", "book_purchase", "invalid"⟩, ⟨4, "gloss", "herd_purchase", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "main", "riding", "field"⟩, ⟨3, "gloss", "alley", "included"⟩, ⟨4, "main", "purchase", "valid"⟩, ⟨5, "gloss", "street", "public"⟩, ⟨6, "main", "purchase", "invalid"⟩, ⟨8, "main", "riding", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "promise", "invalid"⟩, ⟨2, "main", "wording", "invalid"⟩, ⟨3, "gloss", "wording", "imperative"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "main", "purchase", "valid"⟩], [], [⟨"purchase", "main", [.anyOf [.fact "משך"]]⟩]⟩
+]
+
+private def cmChapter198 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "method", "physical"⟩, ⟨2, "gloss", "payment", "exempt"⟩, ⟨5, "main", "pulling", "valid"⟩, ⟨6, "gloss_opinion", "lifting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "three"⟩, ⟨2, "opinion", "height", "one"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pulling", "displacement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cash", "invalid"⟩, ⟨3, "main", "cash", "exception"⟩, ⟨4, "gloss_opinion", "cash", "valid"⟩, ⟨5, "gloss", "agreement", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "lease", "cash"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "permitted"⟩, ⟨2, "main", "pulling", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "hold"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "public"⟩, ⟨2, "gloss", "access", "unauthorized"⟩, ⟨3, "main", "lifting", "anywhere"⟩, ⟨4, "gloss", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pulling", "location"⟩], [], []⟩,
+  ⟨[⟨1, "main", "method", "pulling"⟩], [], []⟩,
+  ⟨[⟨1, "main", "location", "alley"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "pulling", "permitted"⟩, ⟨2, "main", "lifting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pulling", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "deposit"⟩, ⟨2, "main", "theft", "exempt"⟩, ⟨3, "main", "liability", "conditional"⟩, ⟨4, "main", "tender", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter199 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨3, "gloss", "count", "seller"⟩, ⟨4, "gloss_opinion", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "debt"⟩, ⟨2, "main", "cash_exception", "yes"⟩, ⟨3, "main", "purchase", "invalid"⟩, ⟨4, "gloss", "curse", "required"⟩, ⟨5, "gloss", "wording", "condition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cash", "valid"⟩, ⟨3, "main", "slaughter", "required"⟩, ⟨4, "main", "loss", "buyer"⟩, ⟨5, "gloss_opinion", "wine", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withdraw", "permitted"⟩, ⟨2, "gloss", "custody", "paid"⟩, ⟨3, "main", "exception", "limited"⟩, ⟨4, "main", "ordinary_rules", "yes"⟩, ⟨5, "gloss", "dedication", "cash"⟩], [], []⟩
+]
+
+private def cmChapter200 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "guarding", "buyer"⟩, ⟨2, "gloss_opinion", "guarding", "seller"⟩, ⟨3, "gloss_decision", "guarding", "seller"⟩, ⟨4, "gloss", "purchase", "invalid"⟩, ⟨5, "main", "presence", "near"⟩, ⟨6, "gloss_opinion", "presence", "inside"⟩, ⟨7, "gloss", "outside", "insufficient"⟩, ⟨8, "main", "pricing", "required"⟩, ⟨9, "gloss_opinion", "four_cubits", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pulling", "required"⟩, ⟨2, "gloss", "lease", "permitted"⟩, ⟨3, "gloss", "third_party", "acquisition"⟩, ⟨4, "gloss", "seller_consent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "container", "acquires"⟩, ⟨2, "gloss", "instruction", "required"⟩, ⟨3, "main", "location", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "container", "lift"⟩, ⟨2, "main", "permission", "place"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "gloss_opinion", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "price", "required"⟩, ⟨2, "main", "purchase", "invalid"⟩, ⟨4, "main", "purchase", "valid"⟩, ⟨5, "main", "purchase", "valid"⟩, ⟨6, "gloss_opinion", "purchase", "conditional"⟩, ⟨7, "main", "units", "purchase"⟩, ⟨8, "gloss_opinion", "units", "restricted"⟩, ⟨9, "gloss", "payment", "current"⟩, ⟨10, "gloss_opinion", "scope", "seller"⟩, ⟨11, "gloss", "purchase", "valid"⟩, ⟨12, "b", "purchase", "invalid"⟩], [], [⟨"purchase", "main", [.anyOf [.fact "לא פסק מחיר"]]⟩]⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "opinion", "purchase", "invalid"⟩, ⟨3, "gloss_opinion", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "risk", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "graduation", "independent"⟩, ⟨3, "gloss_opinion", "pouring", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "risk", "buyer"⟩, ⟨2, "main", "demand", "condition"⟩, ⟨3, "main", "custody", "paid"⟩, ⟨4, "opinion", "custody", "unpaid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "methods", "equivalent"⟩], [], []⟩
 ]
 
 private def cmChapter201 : Array Profile := #[
@@ -13592,13 +16162,201 @@ private def cmChapter201 : Array Profile := #[
 private def cmChapter202 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "movables", "acquired"⟩, ⟨2, "reported", "movables", "acquired"⟩], [], []⟩,
-  ⟨[⟨1, "main", "movables", "acquired"⟩, ⟨2, "main", "movables", "acquired"⟩, ⟨3, "main", "movables", "no"⟩, ⟨4, "reported", "movables", "no"⟩, ⟨5, "decision", "movables", "no"⟩, ⟨6, "first", "language", "no"⟩, ⟨7, "dissent", "language", "disputed"⟩], [], [⟨"movables", "main", [.anyOf [.fact "קנה הקרקע"]]⟩]⟩
+  ⟨[⟨1, "main", "movables", "acquired"⟩, ⟨2, "main", "movables", "acquired"⟩, ⟨3, "main", "movables", "no"⟩, ⟨4, "reported", "movables", "no"⟩, ⟨5, "decision", "movables", "no"⟩, ⟨6, "first", "language", "no"⟩, ⟨7, "dissent", "language", "disputed"⟩], [], [⟨"movables", "main", [.anyOf [.fact "קנה הקרקע"]]⟩]⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "main", "retention", "permitted"⟩, ⟨4, "gloss_opinion", "retention", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "gloss", "charity", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "animals", "movables"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land_agav", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "size", "any"⟩, ⟨2, "gloss", "ownership", "needed"⟩, ⟨3, "gloss", "declaration", "sufficient"⟩, ⟨4, "gloss", "identification", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "main", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "restraint", "required"⟩, ⟨2, "opinion", "sleep", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pot", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seeds", "possession"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pot", "valid"⟩, ⟨2, "gloss_opinion", "wood", "perforated"⟩, ⟨3, "gloss", "clay", "any"⟩, ⟨4, "b", "material", "reverse"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contents", "owner"⟩, ⟨2, "main", "purchase", "valid"⟩, ⟨3, "opinion", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contents", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contents", "valid"⟩], [], []⟩
+]
+
+private def cmChapter203 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "exchange", "valid"⟩, ⟨2, "gloss", "deeds", "excluded"⟩, ⟨3, "main", "fruits", "exchange"⟩, ⟨4, "main", "coin", "invalid"⟩, ⟨6, "main", "speech", "invalid"⟩, ⟨7, "gloss", "benefit", "invalid"⟩, ⟨8, "gloss", "agreement", "binding"⟩, ⟨9, "main", "trade", "valid"⟩, ⟨10, "gloss_opinion", "fruit_exchange", "permitted"⟩, ⟨11, "b", "fruit_exchange", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨3, "opinion", "scope", "indivisible"⟩, ⟨4, "main", "division", "no"⟩, ⟨5, "main", "purchase", "invalid"⟩, ⟨6, "gloss_opinion", "annulment", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "bullion", "exchange"⟩, ⟨2, "main", "coins", "invalid"⟩, ⟨3, "gloss", "goods", "invalid"⟩, ⟨4, "gloss", "debt", "immediate"⟩], [], []⟩,
+  ⟨[⟨2, "main", "gold", "commodity"⟩, ⟨3, "gloss", "silver", "debt"⟩, ⟨4, "main", "copper", "commodity"⟩, ⟨5, "main", "reverse", "delivery"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quality", "new"⟩, ⟨2, "main", "quality", "old"⟩, ⟨3, "gloss", "currency", "local"⟩], [], []⟩,
+  ⟨[⟨1, "main", "copper", "currency"⟩, ⟨2, "opinion", "copper", "commodity"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "currency"⟩], [], []⟩,
+  ⟨[⟨1, "main", "bad_money", "commodity"⟩, ⟨2, "main", "reverse", "invalid"⟩, ⟨3, "gloss_opinion", "status", "movables"⟩, ⟨4, "gloss_decision", "status", "movables"⟩], [], []⟩,
+  ⟨[⟨1, "main", "coins", "restricted"⟩, ⟨2, "main", "debt", "invalid"⟩, ⟨3, "main", "debt", "assignable"⟩, ⟨4, "gloss", "debtor", "jew"⟩, ⟨5, "main", "method", "three_party"⟩], [], []⟩,
+  ⟨[⟨1, "main", "exchange", "valid"⟩, ⟨2, "gloss", "exchange", "invalid"⟩, ⟨3, "gloss_opinion", "exchange", "valid"⟩, ⟨4, "b", "exchange", "partial"⟩, ⟨5, "gloss", "intangible", "same"⟩, ⟨7, "custom", "exchange", "invalid"⟩, ⟨8, "decision", "exchange", "valid"⟩], [], []⟩
 ]
 
 private def cmChapter204 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "purchase", "no"⟩, ⟨2, "main", "sanction", "required"⟩], [], []⟩,
-  ⟨[⟨1, "main", "refund", "required"⟩, ⟨2, "main", "sanction", "no"⟩, ⟨3, "reported", "sanction", "no"⟩], [], []⟩
+  ⟨[⟨1, "main", "refund", "required"⟩, ⟨2, "main", "sanction", "no"⟩, ⟨3, "reported", "sanction", "no"⟩], [], []⟩,
+  {},
+  ⟨[⟨2, "gloss_opinion", "curse", "personal"⟩, ⟨3, "gloss_opinion", "curse", "public"⟩], [], []⟩,
+  ⟨[⟨1, "main", "curse", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mark", "curse"⟩, ⟨2, "main", "withdrawal", "permitted"⟩, ⟨3, "main", "scope", "consent"⟩], [], []⟩,
+  ⟨[⟨2, "main", "promise", "honor"⟩], [], []⟩,
+  ⟨[⟨1, "main", "breach", "yes"⟩, ⟨3, "main", "breach", "no"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "withdraw", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "debt"⟩, ⟨2, "opinion", "curse", "required"⟩, ⟨3, "b", "curse", "exempt"⟩, ⟨4, "gloss", "debt_benefit", "cash"⟩], [], []⟩,
+  ⟨[⟨1, "main", "curse", "exempt"⟩, ⟨2, "main", "curse", "required"⟩, ⟨3, "gloss", "withdraw", "permitted"⟩, ⟨4, "gloss", "curse", "exempt"⟩, ⟨5, "gloss", "breach", "no"⟩, ⟨6, "gloss_opinion", "withdraw", "forbidden"⟩, ⟨7, "gloss", "breach", "yes"⟩, ⟨8, "gloss_decision", "withdraw", "forbidden"⟩], [], [⟨"curse", "main", [.anyOf [.fact "גבה המנה בחובו"]]⟩]⟩
+]
+
+private def cmChapter205 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "gloss_opinion", "payment_witnesses", "required"⟩, ⟨3, "gloss", "admission", "insufficient"⟩, ⟨4, "gloss_opinion", "cash", "required"⟩, ⟨5, "gloss", "note", "invalid"⟩, ⟨6, "b", "note", "valid"⟩, ⟨7, "main", "proof", "duress"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duress_proof", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compromise", "sale"⟩, ⟨2, "gloss", "gift", "sale"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "price", "full"⟩, ⟨3, "main", "price", "negotiated"⟩, ⟨4, "main", "coercion", "price_free"⟩, ⟨5, "main", "gift", "invalid"⟩, ⟨6, "gloss", "duress_proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "write", "forbidden"⟩, ⟨2, "gloss", "sale", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duress", "forced"⟩, ⟨2, "gloss", "scope", "threats"⟩, ⟨3, "main", "scope", "agents"⟩, ⟨4, "main", "orchard", "example"⟩, ⟨5, "main", "sale", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "notice", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "testimony", "permitted"⟩, ⟨3, "gloss", "deed", "requirements"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment", "exempt"⟩, ⟨2, "main", "repayment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protest", "invalid"⟩, ⟨2, "main", "cancellation", "coerced"⟩, ⟨3, "gloss", "cancellation", "renewed"⟩, ⟨4, "gloss_opinion", "cancellation", "valid"⟩, ⟨5, "gloss", "gift", "exception"⟩, ⟨6, "gloss", "gift", "cancellation"⟩, ⟨7, "gloss", "deed", "gift"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duress", "external"⟩, ⟨2, "main", "self_pressure", "excluded"⟩, ⟨3, "main", "scope", "forced"⟩, ⟨4, "gloss", "sale", "valid"⟩, ⟨5, "gloss", "purchase", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter206 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "priority", "first"⟩, ⟨2, "gloss", "purchase", "invalid"⟩, ⟨4, "main", "premium", "exception"⟩, ⟨5, "gloss", "scope", "affirmative"⟩, ⟨6, "gloss", "restraint", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "panel"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "unanimous"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revalue", "forbidden"⟩, ⟨3, "gloss", "purchase", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter207 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "terms", "binding"⟩, ⟨2, "gloss", "seller_condition", "required"⟩, ⟨3, "gloss", "condition", "valid"⟩, ⟨4, "gloss", "deed", "first_terms"⟩, ⟨5, "main", "performance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "terms", "binding"⟩, ⟨2, "main", "effect", "conditional"⟩, ⟨3, "main", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "conditional"⟩, ⟨2, "main", "refund", "required"⟩, ⟨4, "gloss", "scope", "seller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withdraw", "forbidden"⟩, ⟨3, "gloss", "intent", "evident"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "main", "return", "required"⟩, ⟨3, "gloss", "transfer", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "fruit", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "terms", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "security", "excess"⟩, ⟨2, "gloss_opinion", "enforcement", "invalid"⟩, ⟨3, "main", "default", "three_years"⟩, ⟨4, "gloss", "forfeiture", "claimed"⟩, ⟨5, "main", "purchase", "invalid"⟩, ⟨6, "main", "purchase", "valid"⟩, ⟨7, "gloss_opinion", "purchase", "valid"⟩, ⟨8, "gloss", "redemption", "cash"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨4, "opinion", "fruit", "indirect_interest"⟩, ⟨5, "gloss", "fruit", "return"⟩, ⟨7, "b", "fruit", "mistake"⟩, ⟨8, "gloss", "fruit", "after_term"⟩, ⟨11, "gloss", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "forfeit", "yes"⟩, ⟨3, "main", "double", "exempt"⟩, ⟨4, "gloss_opinion", "forfeit", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "enforcement", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "future"⟩, ⟨2, "main", "enforcement", "invalid"⟩, ⟨4, "gloss_opinion", "asmachta", "variable"⟩, ⟨6, "gloss", "purchase", "valid"⟩, ⟨7, "gloss", "purchase", "invalid"⟩, ⟨8, "gloss", "custody", "buyer"⟩, ⟨9, "gloss", "risk", "accepted"⟩, ⟨10, "gloss", "gaming", "custody"⟩, ⟨11, "gloss_opinion", "collateral", "invalid"⟩, ⟨13, "gloss", "cash", "required"⟩, ⟨14, "gloss_opinion", "gaming", "common_site"⟩, ⟨16, "gloss", "obligation", "pay"⟩, ⟨17, "gloss", "asmachta", "no"⟩, ⟨19, "gloss_opinion", "gaming", "reciprocal"⟩, ⟨20, "gloss", "purchase", "valid"⟩, ⟨21, "gloss", "scope", "uncontrolled"⟩, ⟨22, "gloss", "controlled", "exception"⟩, ⟨23, "b", "controlled", "included"⟩, ⟨24, "custom", "controlled", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "gloss_opinion", "special_court", "required"⟩, ⟨3, "gloss_opinion", "condition", "immediate"⟩, ⟨4, "b", "condition", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "gloss", "court", "three"⟩, ⟨3, "gloss_opinion", "court", "expert"⟩, ⟨4, "gloss", "deed", "instruction"⟩, ⟨5, "gloss", "deed", "valid"⟩, ⟨7, "main", "deposit", "required"⟩, ⟨8, "gloss_opinion", "deposit", "exempt"⟩, ⟨9, "main", "obstruction", "exempt"⟩, ⟨10, "gloss_opinion", "law", "state"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "immediate"⟩, ⟨2, "main", "obligation", "remains"⟩, ⟨3, "custom", "practice", "practiced"⟩, ⟨4, "gloss", "procedure", "documents"⟩, ⟨5, "opinion", "penalty", "valid"⟩, ⟨6, "gloss_custom", "penalty", "valid"⟩, ⟨7, "gloss", "acquisition", "required"⟩, ⟨8, "main", "tuition", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "security", "prior_obligation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "gloss_decision", "burden", "claimant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "valid"⟩, ⟨2, "gloss", "disagreement", "noted"⟩, ⟨3, "gloss", "vow", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "obligation", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "disputed"⟩], [], []⟩
+]
+
+private def cmChapter208 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "gloss", "oath", "same"⟩, ⟨4, "main", "cancel", "permitted"⟩, ⟨5, "main", "price", "high"⟩, ⟨6, "gloss", "scope", "general"⟩], [], []⟩
+]
+
+private def cmChapter209 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "purchase", "valid"⟩, ⟨2, "main", "price_adjustment", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨3, "gloss_opinion", "exchange", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "curse", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "gloss", "tree", "exception"⟩, ⟨3, "main", "retention", "permitted"⟩, ⟨4, "gloss", "possession", "constructive"⟩, ⟨5, "main", "tree_sale", "valid"⟩, ⟨6, "gloss", "classification", "future"⟩, ⟨7, "gloss_opinion", "scope", "general"⟩, ⟨8, "gloss", "timing", "future"⟩, ⟨9, "b", "timing", "invalid"⟩, ⟨11, "gloss_opinion", "obligation", "permitted"⟩, ⟨13, "gloss_opinion", "comparison", "mixed"⟩, ⟨15, "gloss", "oath", "required"⟩, ⟨17, "gloss", "purchase", "invalid"⟩, ⟨18, "gloss", "purchase", "invalid"⟩, ⟨19, "gloss", "release", "effect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "invalid"⟩, ⟨2, "gloss", "performance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "required"⟩, ⟨2, "main", "curse", "required"⟩, ⟨3, "gloss", "withdraw", "permitted"⟩, ⟨4, "gloss", "curse", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "alienation", "invalid"⟩, ⟨2, "main", "reservation", "valid"⟩, ⟨3, "gloss", "scope", "all"⟩, ⟨4, "gloss_opinion", "deathbed", "exception"⟩, ⟨5, "main", "sale", "forbidden"⟩, ⟨6, "main", "payment", "required"⟩, ⟨7, "main", "death", "expires"⟩, ⟨8, "gloss_opinion", "heirs", "explicit"⟩, ⟨9, "gloss", "heirs", "explicit"⟩, ⟨10, "gloss", "heirs", "succeed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "main", "sale", "conditional"⟩, ⟨3, "gloss", "ownership", "later"⟩, ⟨5, "gloss_opinion", "reciprocal", "valid"⟩, ⟨6, "gloss", "partnership", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "second_purchase", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "palm", "valid"⟩, ⟨2, "main", "fruit", "excluded"⟩], [], []⟩
+]
+
+private def cmChapter210 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "acquisition", "invalid"⟩, ⟨2, "main", "acquisition", "invalid"⟩, ⟨3, "gloss", "birth", "opposed"⟩, ⟨5, "main", "acquisition", "valid"⟩, ⟨6, "gloss", "grandson", "other"⟩, ⟨7, "opinion", "acquisition", "valid"⟩, ⟨8, "main", "scope", "deathbed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "half"⟩, ⟨2, "gloss", "purchase", "valid"⟩], [], []⟩
+]
+
+private def cmChapter211 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "future", "invalid"⟩, ⟨2, "gloss", "scope", "heirs"⟩, ⟨3, "main", "sale", "invalid"⟩, ⟨4, "gloss_opinion", "scope", "general"⟩, ⟨5, "gloss", "sale", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "dying"⟩, ⟨3, "main", "burial", "poverty"⟩, ⟨4, "main", "sale", "valid"⟩, ⟨5, "gloss", "price", "flexible"⟩, ⟨6, "main", "catch", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "burial"⟩, ⟨2, "main", "grandson", "recovers"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "loan", "father"⟩, ⟨2, "main", "recovery", "grandson"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "control", "required"⟩, ⟨2, "main", "possession", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deposit", "transfer"⟩, ⟨3, "main", "denial", "invalid"⟩, ⟨4, "main", "loan", "three"⟩, ⟨5, "main", "note", "assign"⟩, ⟨6, "gloss", "resale", "valid"⟩], [], []⟩
+]
+
+private def cmChapter212 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "substance", "required"⟩, ⟨2, "main", "intangible", "invalid"⟩, ⟨3, "main", "usufruct", "body"⟩, ⟨4, "gloss", "residence", "condition"⟩, ⟨5, "gloss", "deed", "proper_form"⟩], [], []⟩,
+  ⟨[⟨1, "main", "airspace", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "projection", "permitted"⟩, ⟨2, "gloss", "reservation", "intent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "construction", "forbidden"⟩, ⟨2, "main", "ownership", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "use", "forbidden"⟩, ⟨3, "main", "entry", "harvest"⟩, ⟨4, "main", "use", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cultivation", "free"⟩], [], []⟩,
+  ⟨[⟨1, "main", "vow", "binding"⟩, ⟨3, "gloss_opinion", "acquisition", "invalid"⟩, ⟨5, "gloss", "vow", "binding"⟩, ⟨6, "gloss", "death", "void"⟩, ⟨9, "gloss", "oath", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "intent", "silent"⟩, ⟨2, "opinion", "charity", "liable"⟩, ⟨3, "b", "charity", "exempt"⟩, ⟨4, "gloss", "charity", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dedication", "invalid"⟩, ⟨2, "main", "vow", "binding"⟩, ⟨3, "main", "perform", "required"⟩, ⟨4, "gloss", "view", "disputed"⟩], [], []⟩
+]
+
+private def cmChapter213 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sale", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nest", "restriction"⟩, ⟨2, "main", "acquisition", "drive_off"⟩, ⟨4, "main", "lifting", "required"⟩, ⟨5, "main", "transfer", "movables"⟩], [], []⟩
+]
+
+private def cmChapter214 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "outbuilding", "excluded"⟩, ⟨2, "gloss_opinion", "boundaries", "same"⟩, ⟨4, "main", "outbuilding", "included"⟩, ⟨5, "gloss", "opening", "exempt"⟩, ⟨6, "main", "upper", "excluded"⟩, ⟨8, "main", "ceiling", "included"⟩, ⟨9, "gloss", "scope", "sale"⟩, ⟨10, "gloss", "admission", "general"⟩], [], []⟩,
+  ⟨[⟨1, "main", "room", "excluded"⟩, ⟨2, "gloss_opinion", "width", "four"⟩, ⟨3, "main", "roof", "excluded"⟩, ⟨5, "main", "cistern", "excluded"⟩, ⟨6, "gloss", "boundaries", "same"⟩, ⟨7, "gloss", "reservation", "none_wording"⟩, ⟨8, "gloss_opinion", "dissent", "broader"⟩, ⟨9, "main", "access", "buy"⟩, ⟨10, "main", "access", "retained"⟩, ⟨12, "gloss", "access", "condition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ground", "included"⟩, ⟨2, "main", "air", "excluded"⟩, ⟨3, "gloss", "roof", "excluded"⟩, ⟨4, "gloss", "roof", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "space", "limited"⟩, ⟨2, "main", "build", "permitted"⟩, ⟨3, "main", "walls", "forbidden"⟩, ⟨4, "main", "excavation", "permitted"⟩, ⟨5, "opinion", "excavation", "forbidden"⟩, ⟨6, "main", "treasure", "seller"⟩, ⟨7, "opinion", "height", "included"⟩, ⟨9, "main", "depth", "excluded"⟩, ⟨11, "main", "underground", "excluded"⟩, ⟨12, "main", "depth_and_height", "included"⟩, ⟨13, "gloss", "structure", "example"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "air", "included"⟩, ⟨2, "b", "air", "excluded"⟩, ⟨3, "gloss", "air_transfer", "invalid"⟩, ⟨5, "gloss", "roof", "included"⟩, ⟨6, "gloss", "courtyard", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "house_rebuild", "original"⟩, ⟨2, "main", "rebuild", "forbidden"⟩, ⟨3, "main", "rebuild", "permitted"⟩], [[.anyOf [.fact "בנויה על עמודים ונמכרה לאחר"], .anyOf [.fact "בנויה על הבית"]]], [⟨"rebuild", "main", [.anyOf [.fact "נפלה העלייה"], .anyOf [.fact "בנויה על עמודים ונמכרה לאחר", .fact "בנויה על הבית"]]⟩]⟩,
+  ⟨[⟨1, "main", "scope", "house"⟩, ⟨2, "gloss", "name", "controls"⟩, ⟨3, "gloss", "mistake", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reservation", "valid"⟩, ⟨2, "main", "projection", "permitted"⟩, ⟨3, "main", "rebuild", "permitted"⟩, ⟨4, "main", "height", "original"⟩, ⟨5, "gloss", "reservation", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "access", "no"⟩, ⟨2, "main", "access", "yes"⟩], [[.anyOf [.fact "מכר את שני הבתים כאחד"], .anyOf [.fact "מכר לחיצון ונתן לפנימי"]], [.anyOf [.fact "נתן את שני הבתים כאחד"], .anyOf [.fact "מכר לחיצון ונתן לפנימי"]], [.anyOf [.fact "נתן לחיצון ומכר לפנימי"], .anyOf [.fact "מכר לחיצון ונתן לפנימי"]]], [⟨"access", "main", [.anyOf [.fact "מכר את שני הבתים כאחד", .fact "נתן את שני הבתים כאחד", .fact "נתן לחיצון ומכר לפנימי", .fact "מכר לחיצון ונתן לפנימי"]]⟩]⟩,
+  ⟨[⟨2, "main", "access", "priority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fixtures", "included"⟩, ⟨2, "gloss_opinion", "attachment", "limited"⟩, ⟨4, "main", "movables", "excluded"⟩, ⟨6, "main", "transfer", "broad"⟩, ⟨7, "gloss", "authority", "cited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "construction", "minimum"⟩, ⟨2, "main", "ox", "same"⟩, ⟨3, "gloss", "upper", "excluded"⟩, ⟨4, "gloss", "upper", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "house", "widow"⟩, ⟨2, "gloss", "obligation", "same"⟩, ⟨3, "main", "dimensions", "four"⟩, ⟨5, "main", "court", "twelve"⟩, ⟨6, "gloss", "wall", "excluded"⟩, ⟨7, "main", "height", "half_sum"⟩], [], []⟩
+]
+
+private def cmChapter215 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rooms", "included"⟩, ⟨2, "main", "rooms", "conditional"⟩, ⟨3, "main", "separate", "excluded"⟩, ⟨4, "gloss", "chattels", "excluded"⟩, ⟨5, "main", "chattels", "included"⟩, ⟨6, "gloss", "grains", "excluded"⟩, ⟨7, "main", "press", "excluded"⟩, ⟨8, "gloss_opinion", "boundaries", "disputed"⟩, ⟨9, "gloss", "scope", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "press", "included"⟩, ⟨3, "main", "mills", "included"⟩, ⟨4, "gloss", "boards", "included"⟩, ⟨5, "main", "beam", "excluded"⟩, ⟨6, "gloss_opinion", "broad", "included"⟩, ⟨7, "main", "sacks", "excluded"⟩, ⟨9, "gloss", "appendages", "included"⟩, ⟨10, "gloss", "contents", "only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "bath", "included"⟩, ⟨3, "main", "towels", "excluded"⟩, ⟨4, "main", "wood_store", "excluded"⟩, ⟨5, "main", "boundaries", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "city", "included"⟩, ⟨3, "main", "forests", "included"⟩, ⟨4, "main", "remnants", "excluded"⟩, ⟨6, "main", "suburbs", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stones", "included"⟩, ⟨2, "gloss", "boundaries", "included"⟩, ⟨3, "main", "reeds", "included"⟩, ⟨5, "main", "sycamore", "included"⟩, ⟨7, "main", "palms", "included"⟩, ⟨8, "gloss", "border", "included"⟩, ⟨9, "main", "loose", "excluded"⟩, ⟨10, "gloss_opinion", "stones", "included"⟩, ⟨11, "main", "reeds", "excluded"⟩, ⟨13, "main", "scope", "expanded"⟩, ⟨14, "main", "access", "buy"⟩, ⟨15, "main", "access", "retained"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "explicit"⟩, ⟨2, "main", "fixtures", "included"⟩, ⟨3, "gloss", "scope", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consecration", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "no_custom"⟩, ⟨2, "custom", "custom", "controls"⟩, ⟨3, "main", "custom", "controls"⟩], [], []⟩
+]
+
+private def cmChapter216 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "deed", "palms"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed", "none_reserved"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reservation", "palm"⟩, ⟨2, "main", "others", "included"⟩, ⟨3, "main", "palms", "excluded"⟩, ⟨4, "gloss_opinion", "better", "excluded"⟩, ⟨5, "gloss", "trees", "included"⟩, ⟨6, "gloss", "species", "limited"⟩, ⟨7, "gloss", "others", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reservation", "palms"⟩, ⟨2, "main", "reservation", "vines"⟩, ⟨3, "gloss", "reservation", "trees"⟩, ⟨4, "main", "interpretation", "generous"⟩, ⟨5, "gloss", "exclusion", "palm"⟩, ⟨6, "gloss", "path", "retained"⟩, ⟨7, "main", "small_palms", "included"⟩, ⟨8, "gloss", "all_reserved", "yes"⟩, ⟨9, "main", "trees", "included"⟩, ⟨10, "gloss", "all_reserved", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "palms"⟩, ⟨2, "main", "purchase", "valid"⟩, ⟨3, "main", "purchase", "invalid"⟩, ⟨4, "main", "palms", "included"⟩, ⟨5, "gloss", "supply", "two"⟩, ⟨6, "gloss", "acquisition", "exempt"⟩, ⟨7, "gloss", "land", "retained"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "included"⟩, ⟨2, "gloss_opinion", "land", "included"⟩, ⟨3, "main", "land", "retained"⟩, ⟨4, "gloss", "replant", "permitted"⟩, ⟨5, "main", "trees", "included"⟩, ⟨7, "main", "consent", "required"⟩, ⟨8, "gloss", "land", "replant"⟩], [], []⟩,
+  ⟨[⟨4, "main", "land", "excluded"⟩, ⟨5, "main", "trees", "excluded"⟩, ⟨6, "main", "removal", "required"⟩, ⟨7, "gloss", "scope", "nonregrowing"⟩, ⟨8, "gloss", "ownership", "tree_owner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "access", "owner"⟩, ⟨2, "gloss", "proof", "buyer"⟩, ⟨3, "main", "branches", "included"⟩, ⟨5, "main", "growth", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "no"⟩, ⟨2, "main", "dead", "rights_lost"⟩, ⟨3, "gloss", "use", "permitted"⟩, ⟨4, "main", "growth", "no_land"⟩, ⟨5, "gloss", "pruning", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offshoots", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "forbidden"⟩, ⟨2, "gloss_opinion", "land", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "species"⟩], [], []⟩
 ]
 
 private def cmChapter217 : Array Profile := #[
@@ -13610,6 +16368,115 @@ private def cmChapter217 : Array Profile := #[
   ⟨[⟨1, "main", "wall", "three"⟩], [], []⟩,
   ⟨[⟨1, "main", "layout", "eight"⟩, ⟨2, "main", "cave", "four_by_six"⟩, ⟨3, "main", "grave", "dimensions"⟩, ⟨4, "main", "spacing", "intervals"⟩], [], []⟩,
   ⟨[⟨1, "main", "burial", "family"⟩, ⟨2, "main", "compensation", "required"⟩], [], []⟩
+]
+
+private def cmChapter218 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "measure", "kor"⟩, ⟨2, "gloss", "wording", "same"⟩, ⟨3, "main", "elevation", "ten"⟩, ⟨4, "gloss", "width", "four"⟩, ⟨5, "main", "area", "excluded"⟩, ⟨6, "gloss_opinion", "ownership", "seller"⟩, ⟨7, "gloss", "plow_access", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "low"⟩, ⟨2, "gloss", "water", "included"⟩, ⟨3, "main", "area", "included"⟩, ⟨4, "main", "excess", "threshold"⟩, ⟨5, "gloss", "height", "three"⟩, ⟨6, "main", "area", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "claimant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "measure", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rock", "excluded"⟩, ⟨2, "main", "boundary", "uncertain"⟩, ⟨3, "gloss", "authorities", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "area", "included"⟩, ⟨2, "gloss_opinion", "scope", "limited"⟩, ⟨3, "gloss", "scope", "outside"⟩, ⟨4, "gloss", "tolerance", "expanded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deduction", "required"⟩, ⟨2, "main", "excess", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "measurement", "nominal"⟩, ⟨3, "main", "tolerance", "partial"⟩, ⟨4, "main", "shortage", "deduct"⟩, ⟨5, "gloss_opinion", "limit", "named"⟩, ⟨6, "gloss", "sale", "invalid"⟩, ⟨7, "gloss", "scope", "no_more"⟩, ⟨8, "gloss", "exact_size", "required"⟩, ⟨9, "main", "excess", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "seller_choice"⟩, ⟨2, "main", "remainder", "land"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "original"⟩], [], []⟩,
+  ⟨[⟨2, "main", "valuation", "current"⟩], [], []⟩,
+  ⟨[⟨1, "main", "price", "lower"⟩, ⟨2, "gloss", "calculation", "disputed"⟩, ⟨3, "gloss_decision", "remedy", "choice"⟩, ⟨4, "gloss", "refund", "value"⟩, ⟨5, "gloss", "land", "return"⟩, ⟨6, "gloss", "allowance", "adjust"⟩], [], []⟩,
+  ⟨[⟨1, "main", "measure", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "measure", "lenient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tolerance", "sixth"⟩], [], []⟩,
+  ⟨[⟨1, "main", "known_size", "accept"⟩], [], []⟩,
+  ⟨[⟨1, "main", "description", "name"⟩, ⟨2, "main", "proof", "name"⟩], [], []⟩,
+  ⟨[⟨1, "main", "description", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "no_custom"⟩, ⟨2, "custom", "custom", "controls"⟩, ⟨3, "custom", "language", "majority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "value"⟩, ⟨2, "main", "fence", "share"⟩, ⟨3, "gloss_opinion", "fence", "cost"⟩, ⟨4, "main", "clearance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "wording"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valley", "restricted"⟩, ⟨3, "gloss", "valley", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "field", "lowest"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fields", "all"⟩, ⟨2, "main", "orchards", "excluded"⟩, ⟨3, "gloss", "houses", "included"⟩, ⟨4, "main", "assets", "limited"⟩, ⟨5, "main", "assets", "all"⟩, ⟨6, "gloss", "scope", "origin"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "seller"⟩, ⟨2, "main", "ownership", "presumed"⟩], [], []⟩
+]
+
+private def cmChapter219 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "field", "all"⟩, ⟨2, "gloss", "field", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "field", "all"⟩, ⟨2, "main", "boundary", "excluded"⟩, ⟨4, "main", "boundary", "included"⟩, ⟨5, "main", "discretion", "court"⟩], [], []⟩,
+  ⟨[⟨1, "main", "extent", "short"⟩, ⟨2, "main", "extent", "diagonal"⟩, ⟨3, "gloss_opinion", "extent", "diagonal"⟩], [], [⟨"extent", "main", [.anyOf [.fact "מצר ארוך מול קצר"], .anyOf [.number "בעלי המצר הארוך" .eq 1, .number "בעלי המצר הארוך" .eq 2]]⟩]⟩,
+  ⟨[⟨1, "main", "corners", "partial"⟩, ⟨2, "gloss", "orientation", "opposed"⟩, ⟨3, "main", "discretion", "court"⟩], [], []⟩,
+  ⟨[⟨1, "main", "boundaries", "specify"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "half"⟩, ⟨2, "main", "share", "nine_kav"⟩], [], []⟩
+]
+
+private def cmChapter220 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "mast", "included"⟩, ⟨3, "main", "sail", "included"⟩, ⟨5, "main", "oars", "included"⟩, ⟨6, "gloss", "ropes", "included"⟩, ⟨7, "main", "ramp", "included"⟩, ⟨9, "main", "water", "included"⟩, ⟨10, "main", "cargo", "express"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cart", "separate"⟩, ⟨2, "gloss", "tethered", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "sale"⟩, ⟨2, "main", "mules", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oxen", "excluded"⟩, ⟨2, "gloss", "oxen", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cow", "included"⟩, ⟨2, "gloss_opinion", "cow", "excluded"⟩, ⟨3, "gloss_decision", "cow", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wagon", "excluded"⟩, ⟨2, "gloss_opinion", "wagon", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cloth", "included"⟩, ⟨3, "main", "saddle", "included"⟩, ⟨5, "main", "accessories", "excluded"⟩, ⟨6, "gloss", "accessories", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pricing", "standard"⟩, ⟨2, "main", "disparity", "gift"⟩, ⟨3, "gloss", "evidence", "price"⟩, ⟨4, "gloss", "slaughter", "presumption"⟩, ⟨5, "gloss", "plowing", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "clothes", "included"⟩, ⟨2, "main", "jewelry", "excluded"⟩, ⟨4, "main", "express", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offspring", "included"⟩, ⟨2, "gloss_opinion", "offspring", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foal", "included"⟩, ⟨3, "main", "purpose", "not_milk"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "half"⟩, ⟨2, "main", "appraisal", "required"⟩, ⟨4, "main", "vital_organs", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "head", "only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lung", "excluded"⟩, ⟨2, "main", "small_animal", "distinct"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "no_custom"⟩, ⟨2, "main", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refuse", "included"⟩, ⟨2, "gloss_opinion", "water", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "bees", "included"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "hive", "included"⟩, ⟨3, "main", "swarms", "three"⟩, ⟨5, "main", "colony", "reserve"⟩, ⟨6, "main", "offspring", "future"⟩, ⟨9, "main", "first_brood", "reserved"⟩, ⟨10, "gloss", "attached", "distinct"⟩], [], []⟩
+]
+
+private def cmChapter221 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "negotiation", "broken"⟩, ⟨2, "main", "price", "hundred"⟩, ⟨3, "main", "price", "two_hundred"⟩, ⟨4, "gloss", "price", "original"⟩], [], []⟩
+]
+
+private def cmChapter222 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "seller", "credible"⟩, ⟨2, "main", "testimony", "single"⟩, ⟨4, "gloss", "payment", "irrelevant"⟩, ⟨5, "gloss", "division", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deposit", "pending"⟩, ⟨2, "main", "piety", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repay", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩, ⟨2, "main", "admission", "partial"⟩, ⟨3, "gloss_opinion", "credibility", "buyer"⟩], [], []⟩
+]
+
+private def cmChapter223 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "proof", "buyer"⟩, ⟨2, "main", "oath", "seller"⟩, ⟨3, "main", "proof", "seller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "buyer"⟩, ⟨2, "gloss_opinion", "proof", "buyer"⟩, ⟨3, "opinion", "division", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offspring", "claimant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "seller"⟩, ⟨2, "main", "land", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "large"⟩, ⟨2, "main", "share", "small"⟩], [], []⟩
+]
+
+private def cmChapter224 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "proof", "holder"⟩, ⟨2, "gloss_opinion", "proof", "owner"⟩, ⟨3, "gloss", "possession", "protected"⟩, ⟨4, "gloss", "foreign_claim", "untrusted"⟩, ⟨5, "gloss", "wine", "transfer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defect", "before_slaughter"⟩, ⟨2, "main", "healing", "sign"⟩, ⟨4, "main", "proof", "buyer"⟩, ⟨6, "main", "payment", "required"⟩], [], []⟩
+]
+
+private def cmChapter225 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "warranty", "seller"⟩], [], []⟩,
+  ⟨[⟨2, "main", "warranty", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "warranty", "liable"⟩, ⟨2, "main", "warranty", "exempt"⟩, ⟨3, "main", "scope", "foreseeable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transport", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "risk", "seller"⟩], [], []⟩
+]
+
+private def cmChapter226 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "standing", "permitted"⟩, ⟨3, "gloss", "standing", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seller", "personal"⟩, ⟨2, "main", "creditor", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_warranty", "liable"⟩, ⟨2, "main", "scope", "previous"⟩], [], []⟩,
+  ⟨[⟨1, "main", "personal_warranty", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dispute", "pending"⟩, ⟨2, "main", "cancel", "permitted"⟩, ⟨3, "main", "buyer", "litigate"⟩, ⟨4, "main", "recovery", "warranty"⟩, ⟨5, "gloss", "scope", "unresolved"⟩, ⟨6, "gloss", "mere_claim", "insufficient"⟩, ⟨7, "gloss", "withdraw", "permitted"⟩, ⟨8, "gloss", "property", "search_optional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "forbidden"⟩, ⟨2, "main", "disclosure", "required"⟩], [], []⟩
 ]
 
 private def cmChapter227 : Array Profile := #[
@@ -13631,368 +16498,1166 @@ private def cmChapter227 : Array Profile := #[
   ⟨[⟨1, "main", "scope", "applies"⟩, ⟨2, "main", "time", "expert_review"⟩, ⟨4, "main", "claim", "yes"⟩], [], []⟩,
   ⟨[⟨1, "main", "threshold", "sixth"⟩, ⟨2, "main", "exchange", "refund"⟩, ⟨3, "main", "exchange", "void"⟩, ⟨4, "main", "coins", "waiver"⟩, ⟨5, "main", "sela", "refund"⟩, ⟨6, "main", "weight", "correction"⟩, ⟨7, "reported", "threshold", "twelfth"⟩, ⟨8, "reported", "coins", "waiver"⟩, ⟨9, "reported", "coins", "void"⟩, ⟨10, "main", "circulation", "allowed"⟩], [[.anyOf [.fact "הפרש פחות מאחד משנים עשר"], .anyOf [.fact "הפרש יתר מאחד משנים עשר"]]], [⟨"exchange", "main", [.anyOf [.number "דינר זהב שווה בדינרי כסף" .eq 24], .anyOf [.number "מחיר בדינרי כסף" .le 20, .number "מחיר בדינרי כסף" .ge 28]]⟩]⟩,
   ⟨[⟨1, "main", "deadline", "moneychanger"⟩, ⟨2, "main", "deadline", "friday"⟩, ⟨4, "main", "exchange", "no"⟩, ⟨5, "main", "piety", "exchange"⟩], [[.anyOf [.fact "כרך"], .anyOf [.fact "כפר שאין שולחני מצוי בו"]]], [⟨"deadline", "main", [.anyOf [.fact "כרך", .fact "כפר שאין שולחני מצוי בו"]]⟩]⟩,
+  ⟨[⟨1, "main", "retain", "forbidden"⟩, ⟨5, "main", "deface", "required"⟩, ⟨6, "main", "side_hole", "forbidden"⟩, ⟨7, "main", "retain", "permitted"⟩, ⟨9, "gloss", "coin", "exception"⟩], [], []⟩,
+  ⟨[⟨3, "main", "purchase", "valid"⟩, ⟨4, "main", "purchase", "valid"⟩, ⟨5, "reported", "purchase", "doubt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "no"⟩, ⟨2, "main", "onaah", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "yes"⟩, ⟨4, "main", "onaah", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "no"⟩, ⟨2, "opinion", "scope", "known"⟩, ⟨3, "main", "onaah", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "sixth"⟩, ⟨2, "main", "ordinary_rules", "yes"⟩, ⟨3, "opinion", "scope", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "yes"⟩, ⟨2, "main", "appraiser", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "expenses", "include"⟩, ⟨2, "main", "labor", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "no"⟩, ⟨2, "gloss_opinion", "scope", "half"⟩, ⟨3, "gloss", "onaah", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent", "return"⟩, ⟨2, "main", "buyer", "overcharged"⟩, ⟨3, "opinion", "surplus", "principal"⟩], [], []⟩,
   {},
-  ⟨[⟨3, "main", "purchase", "valid"⟩, ⟨4, "main", "purchase", "valid"⟩, ⟨5, "reported", "purchase", "doubt"⟩], [], []⟩
+  ⟨[⟨1, "main", "onaah", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "no"⟩, ⟨3, "gloss", "allocation", "split"⟩, ⟨4, "gloss", "refund", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "uncertain"⟩, ⟨2, "main", "recovery", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "yes"⟩, ⟨2, "main", "refund", "unlimited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "onaah", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "required"⟩, ⟨2, "main", "land_valid", "yes"⟩, ⟨3, "gloss_opinion", "scope", "half"⟩, ⟨4, "main", "quantity_error", "return"⟩, ⟨5, "main", "agent_partition", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "partition", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cancel", "permitted"⟩], [], []⟩
 ]
 
 private def cmChapter228 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "fraud", "forbidden"⟩, ⟨2, "main", "severity", "greater"⟩, ⟨4, "main", "response", "immediate"⟩, ⟨5, "reported", "scope", "god_fearing"⟩, ⟨6, "gloss", "fraud", "allowed"⟩], [], []⟩,
   ⟨[⟨1, "main", "caution", "heightened"⟩], [], []⟩,
-  ⟨[⟨1, "main", "caution", "required"⟩], [], []⟩
+  ⟨[⟨1, "main", "caution", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "verbal_wrong", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "nickname", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deception", "forbidden"⟩, ⟨2, "main", "notice", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mislead", "forbidden"⟩, ⟨2, "main", "honor", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mislabel", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cosmetic", "forbidden"⟩, ⟨3, "main", "grooming", "forbidden"⟩, ⟨5, "main", "whitening", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mix", "forbidden"⟩, ⟨2, "gloss", "fresh_old", "forbidden"⟩, ⟨3, "main", "aging", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wine_mix", "permitted"⟩, ⟨2, "gloss", "soft_hard", "permitted"⟩, ⟨3, "main", "taste", "detectable"⟩, ⟨4, "main", "mixing", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "water", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "water", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mix", "permitted"⟩, ⟨2, "main", "mix", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lees", "forbidden"⟩, ⟨2, "main", "lees", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "blending", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sorting", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "discounts", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mixing", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lees", "allowance"⟩, ⟨2, "main", "lees", "only"⟩, ⟨3, "gloss_opinion", "deduction", "restricted"⟩, ⟨4, "gloss", "unmixed", "exception"⟩], [], []⟩
+]
+
+private def cmChapter229 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "tolerance", "standard"⟩, ⟨2, "gloss", "figs", "tenth"⟩, ⟨3, "main", "sift", "required"⟩, ⟨4, "gloss_opinion", "scope", "unknown"⟩, ⟨5, "gloss", "excess", "deduct"⟩, ⟨6, "b", "tolerance", "full"⟩, ⟨8, "gloss", "as_is", "accept"⟩, ⟨9, "gloss", "quality", "prime"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "no_custom"⟩, ⟨2, "custom", "custom", "controls"⟩, ⟨3, "custom", "measure", "wheat"⟩, ⟨4, "main", "mix", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter230 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "cellar", "cooking"⟩, ⟨3, "main", "defects", "allowed"⟩, ⟨4, "main", "cap", "ten"⟩, ⟨5, "gloss", "purpose", "cooking"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cellar", "cooking"⟩, ⟨2, "gloss", "wording", "same"⟩, ⟨3, "main", "quality", "good"⟩, ⟨4, "main", "suitability", "cooking"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quality", "medium"⟩, ⟨2, "gloss", "barrel", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "vinegar", "accepted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purpose", "declared"⟩, ⟨2, "main", "sale", "invalid"⟩, ⟨3, "gloss", "scope", "cooking"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "permitted"⟩, ⟨2, "main", "return", "forbidden"⟩, ⟨4, "gloss", "scope", "delay"⟩], [], [⟨"return", "main", [.anyOf [.fact "החמיץ בקנקני המוכר"]]⟩]⟩,
+  ⟨[⟨1, "main", "risk", "seller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "risk", "seller"⟩, ⟨2, "main", "risk", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "risk", "seller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wine", "cooked"⟩, ⟨2, "gloss", "wine", "spiced"⟩, ⟨3, "main", "endurance", "shavuot"⟩, ⟨4, "gloss", "scope", "seller"⟩, ⟨5, "main", "age", "years"⟩, ⟨6, "main", "custom", "controls"⟩, ⟨7, "gloss", "beer", "buyer"⟩, ⟨8, "gloss", "risk", "transfer"⟩, ⟨9, "gloss", "dispute", "seller"⟩, ⟨10, "gloss", "oath", "required"⟩], [], []⟩
 ]
 
 private def cmChapter231 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "transgression", "yes"⟩], [], []⟩,
   ⟨[⟨1, "main", "oversight", "required"⟩, ⟨2, "main", "penalty", "discretion"⟩], [], []⟩,
-  ⟨[⟨1, "main", "retention", "no"⟩, ⟨3, "main", "retention", "yes"⟩], [], [⟨"retention", "main", [.anyOf [.fact "מידה חסרה"], .noneOf [.fact "נושאת את הרושם הידוע"]]⟩]⟩
+  ⟨[⟨1, "main", "retention", "no"⟩, ⟨3, "main", "retention", "yes"⟩], [], [⟨"retention", "main", [.anyOf [.fact "מידה חסרה"], .noneOf [.fact "נושאת את הרושם הידוע"]]⟩]⟩,
+  ⟨[⟨1, "main", "measures", "standard"⟩, ⟨2, "main", "irregular", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "leveler", "restricted"⟩, ⟨3, "main", "material", "restricted"⟩, ⟨6, "main", "gradual_scraping", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "foam", "forbidden"⟩, ⟨2, "main", "dripping", "required"⟩, ⟨3, "main", "dripping", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cleaning", "twice_weekly"⟩], [], []⟩,
+  ⟨[⟨1, "main", "measure", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "weight", "standard"⟩, ⟨2, "main", "irregular", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "metal", "forbidden"⟩, ⟨2, "opinion", "metal", "permitted"⟩, ⟨3, "gloss_custom", "metal", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "salt", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cleaning", "each"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scale", "standard"⟩, ⟨3, "main", "dimensions", "by_trade"⟩, ⟨4, "main", "other", "flexible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "balance", "handbreadth"⟩, ⟨2, "main", "supplement", "weight"⟩], [], []⟩,
+  ⟨[⟨1, "main", "increase", "sixth"⟩, ⟨3, "main", "excess", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "survey", "accurate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "river", "unmeasured"⟩], [], []⟩,
+  ⟨[⟨1, "main", "season", "same"⟩, ⟨3, "main", "consistency", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "severity", "denial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "price_supervision", "required"⟩, ⟨3, "main", "profit", "cap"⟩, ⟨4, "main", "price_rise", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sanction", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "profit", "once"⟩, ⟨2, "opinion", "profit", "double"⟩, ⟨3, "main", "profit", "ceiling"⟩], [], []⟩,
+  ⟨[⟨1, "main", "trade", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "hoard", "forbidden"⟩, ⟨2, "main", "household", "year"⟩], [], []⟩,
+  ⟨[⟨1, "main", "severity", "interest"⟩], [], []⟩,
+  ⟨[⟨1, "main", "export", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "town_rules", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "authority", "permitted"⟩, ⟨2, "gloss", "regulations", "permitted"⟩, ⟨3, "main", "allocation", "permitted"⟩, ⟨4, "main", "fine", "permitted"⟩, ⟨5, "gloss", "unanimity", "required"⟩, ⟨6, "gloss", "minority", "invalid"⟩, ⟨8, "main", "scholar", "condition"⟩, ⟨9, "gloss", "town", "included"⟩, ⟨10, "main", "approval", "required"⟩, ⟨11, "gloss", "no_loss", "permitted"⟩], [], []⟩
 ]
 
 private def cmChapter232 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "correction", "always"⟩, ⟨3, "main", "purchase", "valid"⟩, ⟨4, "main", "correction", "always"⟩, ⟨5, "main", "release", "ineffective"⟩], [], []⟩
+  ⟨[⟨1, "main", "correction", "always"⟩, ⟨3, "main", "purchase", "valid"⟩, ⟨4, "main", "correction", "always"⟩, ⟨5, "main", "release", "ineffective"⟩], [], []⟩,
+  ⟨[⟨1, "main", "count", "decimal"⟩, ⟨2, "main", "groups", "five"⟩, ⟨3, "main", "remainder", "mixed"⟩, ⟨4, "gloss", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "permitted"⟩, ⟨2, "main", "return", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deduction", "forbidden"⟩, ⟨2, "main", "seller_return", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repair", "permitted"⟩, ⟨3, "gloss", "repair", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "defect", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quality", "whole"⟩, ⟨2, "main", "waiver", "explicit"⟩, ⟨3, "gloss", "representation", "gold"⟩], [], []⟩,
+  ⟨[⟨1, "main", "disclosure", "unconvincing"⟩, ⟨2, "main", "waiver", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "disclosure", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "visible", "accepted"⟩, ⟨2, "main", "hidden", "impairment"⟩, ⟨4, "main", "incapacity", "mental"⟩, ⟨6, "main", "defect", "yes"⟩, ⟨8, "main", "defect", "yes"⟩, ⟨10, "main", "defect", "yes"⟩, ⟨12, "main", "defect", "yes"⟩, ⟨14, "main", "defect", "no"⟩, ⟨15, "gloss_opinion", "kidnapping", "defect"⟩, ⟨16, "gloss", "gambling", "no_defect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨2, "main", "proof", "buyer"⟩, ⟨3, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rescission", "yes"⟩, ⟨2, "opinion", "rescission", "no"⟩, ⟨3, "gloss", "proof", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "מום נוסף לפני ידיעת המום הראשון"]]⟩]⟩,
+  ⟨[⟨1, "main", "use", "ordinary"⟩, ⟨2, "main", "return", "permitted"⟩, ⟨3, "main", "improvement", "pay"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "return"⟩, ⟨2, "main", "rent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "age", "assess"⟩, ⟨2, "main", "sale", "invalid"⟩, ⟨3, "main", "proof", "claimant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "seller"⟩, ⟨3, "main", "oath", "buyer"⟩, ⟨4, "main", "remedy", "return_or_appraise"⟩, ⟨5, "main", "refund", "difference"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "required"⟩, ⟨3, "main", "carcass", "return"⟩, ⟨4, "main", "scope", "broker"⟩, ⟨6, "main", "broker", "exempt"⟩, ⟨8, "gloss_opinion", "broker", "liable"⟩, ⟨9, "gloss", "broker", "liable"⟩, ⟨10, "gloss", "ring", "refund"⟩, ⟨11, "gloss", "oath", "required"⟩, ⟨12, "gloss", "purchase", "tin"⟩, ⟨13, "gloss", "surplus", "title"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eggs", "defective"⟩, ⟨3, "main", "refund", "required"⟩, ⟨4, "custom", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "זרעוני גינה שאינם נאכלים"], .anyOf [.fact "לא צמחו"], .anyOf [.fact "ברור שהסיבה בזרעים עצמם בלבד", .fact "לקתה הארץ בברד וכיוצא בו"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss", "scope", "unpaid"⟩, ⟨3, "gloss_opinion", "buyer", "withhold"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨5, "main", "risk", "seller"⟩, ⟨6, "main", "transport", "known"⟩, ⟨7, "main", "expenses", "return"⟩, ⟨8, "main", "return", "notice"⟩], [], [⟨"liability", "main", [.anyOf [.fact "זרעים נאכלים שנזרעו ולא צמחו"]]⟩]⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "risk", "seller"⟩, ⟨3, "main", "risk", "buyer"⟩], [], [⟨"risk", "main", [.anyOf [.fact "נפסד מחמת המום"]]⟩]⟩,
+  ⟨[⟨1, "main", "proof", "buyer"⟩, ⟨2, "main", "proof", "claimant"⟩, ⟨3, "main", "sale", "invalid"⟩, ⟨4, "main", "purpose", "slaughter"⟩, ⟨5, "main", "sale", "invalid"⟩, ⟨6, "main", "purpose", "slaughter"⟩, ⟨7, "gloss", "refund", "cash"⟩], [], []⟩
+]
+
+private def cmChapter233 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "withdraw", "both"⟩, ⟨2, "main", "withdraw", "buyer"⟩, ⟨3, "main", "withdraw", "seller"⟩, ⟨4, "gloss", "meat", "same"⟩, ⟨5, "gloss", "silver", "same"⟩], [[.anyOf [.fact "הבטיח חיטים יפות ונמצאו רעות"], .anyOf [.fact "הבטיח חיטים רעות ונמצאו יפות"]]], []⟩
+]
+
+private def cmChapter234 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "refund", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "required"⟩, ⟨2, "main", "resale", "difference"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "permitted"⟩, ⟨2, "main", "consumed", "no_refund"⟩, ⟨3, "gloss", "scope", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩], [], []⟩
 ]
 
 private def cmChapter235 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "transfer", "no"⟩, ⟨3, "main", "competence", "yes"⟩, ⟨4, "main", "competence", "yes"⟩, ⟨5, "main", "transfer", "yes"⟩, ⟨7, "reported", "transfer", "no"⟩, ⟨8, "main", "transfer", "no"⟩, ⟨9, "main", "majority", "yes"⟩, ⟨10, "main", "majority", "yes"⟩, ⟨11, "main", "land_gift", "no"⟩, ⟨12, "main", "fruit", "no_payment"⟩, ⟨13, "main", "debt_note", "movable"⟩], [[.anyOf [.fact "מטלטלים"], .anyOf [.fact "קרקע"]]], [⟨"transfer", "main", [.anyOf [.fact "קטן"], .anyOf [.fact "יודע בטיב משא ומתן"], .anyOf [.fact "מטלטלים", .fact "קרקע"]]⟩]⟩,
   ⟨[⟨2, "main", "transfer", "no"⟩, ⟨3, "main", "transfer", "yes"⟩, ⟨4, "main", "guardian", "yes"⟩, ⟨5, "main", "adult_sale", "valid"⟩, ⟨6, "main", "delivery", "wait"⟩, ⟨7, "main", "possession", "retain"⟩], [], [⟨"transfer", "main", [.anyOf [.fact "קטן"], .anyOf [.fact "יש אפוטרופוס"], .anyOf [.fact "מטלטלים"]]⟩]⟩,
-  ⟨[⟨1, "main", "standard", "adult"⟩, ⟨2, "main", "remedy", "waiver"⟩, ⟨3, "main", "remedy", "refund"⟩, ⟨4, "main", "remedy", "void"⟩], [[.anyOf [.fact "פחות משתות"], .anyOf [.fact "יתר משתות"]], [.anyOf [.fact "פחות משתות"], .anyOf [.fact "שתות"]], [.anyOf [.fact "שתות"], .anyOf [.fact "יתר משתות"]]], [⟨"remedy", "main", [.anyOf [.fact "קטן"], .anyOf [.fact "יודע בטיב משא ומתן"], .noneOf [.fact "אפוטרופוס"], .anyOf [.fact "טעה במטלטלים"], .anyOf [.fact "פחות משתות", .fact "שתות", .fact "יתר משתות"]]⟩]⟩
+  ⟨[⟨1, "main", "standard", "adult"⟩, ⟨2, "main", "remedy", "waiver"⟩, ⟨3, "main", "remedy", "refund"⟩, ⟨4, "main", "remedy", "void"⟩], [[.anyOf [.fact "פחות משתות"], .anyOf [.fact "יתר משתות"]], [.anyOf [.fact "פחות משתות"], .anyOf [.fact "שתות"]], [.anyOf [.fact "שתות"], .anyOf [.fact "יתר משתות"]]], [⟨"remedy", "main", [.anyOf [.fact "קטן"], .anyOf [.fact "יודע בטיב משא ומתן"], .noneOf [.fact "אפוטרופוס"], .anyOf [.fact "טעה במטלטלים"], .anyOf [.fact "פחות משתות", .fact "שתות", .fact "יתר משתות"]]⟩]⟩,
+  ⟨[⟨1, "main", "pulling", "required"⟩, ⟨2, "main", "curse", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pulling", "required"⟩, ⟨4, "main", "courtyard", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "movables", "valid"⟩, ⟨2, "main", "land", "competency"⟩, ⟨3, "gloss", "scope", "sale"⟩], [], []⟩,
+  ⟨[⟨2, "main", "age", "twenty"⟩, ⟨3, "main", "sale", "invalid"⟩, ⟨5, "gloss", "dissent", "age"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "majority", "delayed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨2, "main", "sale", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "challenge", "forbidden"⟩, ⟨2, "gloss", "presumption", "witnesses"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "return"⟩, ⟨2, "main", "expenses", "recover"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debt", "liable"⟩, ⟨2, "opinion", "debt", "disputed"⟩, ⟨3, "main", "collection", "forbidden"⟩, ⟨4, "gloss_opinion", "lien", "permitted"⟩, ⟨5, "gloss", "recovery", "free_assets"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guaranty", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "movables", "gesture"⟩, ⟨2, "main", "land", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "writing", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "capacity", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "invalid"⟩, ⟨2, "gloss", "acquisition", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "capacity", "lucid"⟩, ⟨2, "gloss", "possession", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contract", "capacity"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "main", "sale", "invalid"⟩], [], [⟨"sale", "main", [.anyOf [.fact "זיכה ללוקח שלא מדעתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "contract", "valid"⟩, ⟨2, "main", "contract", "invalid"⟩], [], [⟨"contract", "main", [.anyOf [.fact "מקח או מתנה בעבד"]]⟩]⟩,
+  {},
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "main", "gift", "invalid"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "scope", "holidays"⟩, ⟨2, "main", "sale", "valid"⟩], [], []⟩
+]
+
+private def cmChapter236 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "oppressor"⟩, ⟨2, "main", "priority", "owners"⟩, ⟨3, "main", "share", "quarter"⟩, ⟨6, "main", "land", "return"⟩, ⟨7, "main", "ownership", "conditional"⟩, ⟨8, "gloss", "possession", "buyers"⟩, ⟨9, "gloss_opinion", "scope", "life_threat"⟩, ⟨10, "gloss", "scope", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "price"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repurchase", "same_price"⟩, ⟨2, "main", "compensation", "additional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "order", "owner_first"⟩, ⟨2, "main", "priority", "owner"⟩, ⟨3, "main", "proof", "payment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "presumed"⟩, ⟨2, "main", "possession", "three_years"⟩, ⟨3, "gloss_opinion", "scope", "jewish"⟩, ⟨4, "gloss", "purchaser", "direct"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heirs", "defended"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recover", "forbidden"⟩, ⟨2, "main", "scope", "admission"⟩], [], []⟩,
+  ⟨[⟨1, "main", "property", "restore"⟩, ⟨2, "main", "reimbursement", "price"⟩, ⟨3, "main", "gift", "return"⟩, ⟨4, "main", "improvements", "remove"⟩, ⟨5, "gloss", "scope", "land"⟩], [], []⟩,
+  ⟨[⟨2, "main", "compensation", "exempt"⟩, ⟨3, "gloss", "scope", "oppressor"⟩, ⟨4, "gloss", "sale", "valid"⟩, ⟨6, "gloss", "sale", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter237 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "competition", "wicked"⟩, ⟨2, "main", "scope", "scarcity"⟩, ⟨3, "gloss", "land", "special"⟩, ⟨6, "opinion", "scope", "universal"⟩, ⟨7, "gloss", "scope", "poor"⟩, ⟨8, "gloss", "wealthy", "exception"⟩, ⟨10, "gloss", "scope", "price"⟩, ⟨11, "gloss", "negotiation", "incomplete"⟩, ⟨12, "gloss_opinion", "homes", "exception"⟩, ⟨13, "gloss", "local", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "competition", "forbidden"⟩, ⟨2, "main", "hiring", "same_teacher"⟩], [], []⟩
+]
+
+private def cmChapter238 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "seller_deed", "permitted"⟩, ⟨2, "main", "consent", "required"⟩, ⟨3, "opinion", "presence", "required"⟩, ⟨4, "gloss", "evidence", "gift"⟩, ⟨5, "gloss", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fee", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "seller_deed", "permitted"⟩, ⟨2, "main", "receipt", "required"⟩, ⟨3, "main", "consent", "exempt"⟩, ⟨4, "b", "presence", "both"⟩, ⟨5, "custom", "receipt", "admission"⟩, ⟨7, "gloss", "deed", "valid"⟩], [], []⟩
+]
+
+private def cmChapter239 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "replace", "permitted"⟩, ⟨2, "gloss", "multiple", "permitted"⟩, ⟨3, "main", "collection", "forbidden"⟩, ⟨4, "opinion", "wording", "repurchased"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter240 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "effect", "strengthen"⟩, ⟨3, "gloss", "priority", "first"⟩, ⟨4, "gloss_opinion", "validity", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "first", "valid"⟩, ⟨2, "main", "first", "invalid"⟩, ⟨3, "main", "fruit", "return"⟩, ⟨4, "main", "tax", "seller"⟩, ⟨5, "gloss", "renewal", "limited"⟩], [], [⟨"first", "main", [.anyOf [.fact "שני שטרות מאותו סוג"]]⟩]⟩,
+  ⟨[⟨1, "main", "scope", "simultaneous"⟩, ⟨3, "main", "allocation", "judges"⟩, ⟨4, "gloss_opinion", "scope", "land"⟩, ⟨5, "gloss_opinion", "scope", "movables"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "delivery"⟩, ⟨2, "main", "priority", "time"⟩, ⟨3, "main", "priority", "first"⟩, ⟨4, "gloss", "gift", "bounded"⟩, ⟨5, "gloss", "gift", "unbounded"⟩, ⟨6, "gloss_opinion", "priority", "first"⟩, ⟨7, "b", "priority", "second"⟩, ⟨8, "gloss", "scope", "deathbed"⟩], [], []⟩
 ]
 
 private def cmChapter241 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "gift", "valid"⟩, ⟨2, "main", "oral_gift", "invalid"⟩, ⟨3, "main", "promise", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "verbal"⟩, ⟨2, "gloss_opinion", "waiver", "extended"⟩, ⟨3, "gloss_opinion", "scope", "money"⟩, ⟨4, "gloss", "object_waiver", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revoke", "permitted"⟩, ⟨2, "main", "revoke", "forbidden"⟩, ⟨3, "main", "land", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "specify", "required"⟩, ⟨2, "main", "gift", "invalid"⟩, ⟨3, "main", "share", "lowest"⟩, ⟨4, "b", "specify", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "usage", "unrestricted"⟩, ⟨3, "main", "usage", "specified"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "gift", "invalid"⟩, ⟨3, "gloss", "timing", "demand"⟩, ⟨4, "gloss", "timing", "purpose"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dedication", "valid"⟩, ⟨2, "main", "return", "usable"⟩, ⟨3, "gloss", "condition", "get_exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "valid"⟩, ⟨2, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "recipient"⟩, ⟨2, "main", "proof", "donor"⟩], [[.anyOf [.fact "מתנה בתנאי עשה"], .anyOf [.fact "מתנה בתנאי שלא יעשה"]]], [⟨"proof", "main", [.anyOf [.fact "מתנה בתנאי עשה", .fact "מתנה בתנאי שלא יעשה"]]⟩]⟩,
+  ⟨[⟨1, "main", "breach", "individual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "invalid"⟩, ⟨2, "gloss", "rights", "land"⟩], [], []⟩
+]
+
+private def cmChapter242 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  ⟨[⟨1, "main", "payment", "exempt"⟩], [], []⟩
+  ⟨[⟨1, "main", "gift", "invalid"⟩, ⟨2, "main", "protest", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duress", "invalid"⟩, ⟨2, "main", "protest", "valid"⟩, ⟨3, "main", "cancellation", "valid"⟩, ⟨4, "custom", "cancellation", "practiced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "publicity", "required"⟩, ⟨2, "main", "deed", "invalid"⟩, ⟨3, "gloss", "possession", "return"⟩, ⟨4, "gloss", "possession", "public"⟩, ⟨5, "gloss", "deed", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "valid"⟩, ⟨2, "main", "gift", "valid"⟩, ⟨3, "gloss", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "secrecy", "presumed_absent"⟩, ⟨3, "gloss", "explicit", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "secrecy", "no_concern"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "second"⟩, ⟨2, "gloss", "protest", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "promise"⟩, ⟨2, "main", "acquisition", "no"⟩, ⟨5, "gloss", "coercion", "incomplete"⟩], [], []⟩
 ]
 
 private def cmChapter243 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "accept", "permitted"⟩, ⟨2, "main", "decline", "permitted"⟩, ⟨3, "gloss", "agent", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agency", "acquire"⟩, ⟨2, "main", "revoke", "permitted"⟩, ⟨3, "main", "revoke", "forbidden"⟩, ⟨4, "gloss", "breach", "yes"⟩, ⟨5, "main", "scope", "small"⟩, ⟨6, "gloss", "waiver", "consent"⟩, ⟨7, "gloss", "revoke", "forbidden"⟩], [], []⟩,
   {},
+  ⟨[⟨1, "main", "possession", "required"⟩, ⟨2, "main", "acquisition", "later"⟩], [], []⟩,
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "revoke_gift", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩, ⟨2, "gloss", "exchange", "same"⟩, ⟨3, "gloss", "withdrawal", "cancellation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deed", "veto"⟩, ⟨2, "gloss", "warranty", "free_assets"⟩, ⟨3, "gloss", "lien", "forbidden"⟩, ⟨4, "main", "cancel", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "explicit"⟩, ⟨2, "main", "veto", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revoke", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revoke", "permitted"⟩, ⟨2, "opinion", "revoke", "forbidden"⟩, ⟨3, "gloss", "delivery", "condition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
   ⟨[⟨1, "main", "document", "donor_heirs"⟩], [], []⟩,
-  {},
-  {},
+  ⟨[⟨1, "main", "agency", "eligible"⟩, ⟨2, "gloss", "scope", "others"⟩, ⟨3, "main", "agency", "invalid"⟩, ⟨4, "main", "recipient", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minors", "self"⟩, ⟨2, "gloss", "consent", "required"⟩, ⟨3, "main", "others", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "capacity", "ineligible"⟩, ⟨2, "main", "benefit", "acquired"⟩], [], []⟩,
   ⟨[⟨1, "main", "acquisition", "effective"⟩, ⟨2, "main", "acquisition", "ineffective"⟩], [[.anyOf [.fact "לעצמו"], .anyOf [.fact "לאחרים"]]], [⟨"acquisition", "main", [.anyOf [.fact "חרש"], .anyOf [.fact "לעצמו", .fact "לאחרים"]]⟩]⟩,
-  ⟨[⟨1, "main", "benefit", "allowed"⟩, ⟨2, "main", "benefit", "allowed"⟩], [], []⟩
+  ⟨[⟨1, "main", "benefit", "allowed"⟩, ⟨2, "main", "benefit", "allowed"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "agent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "gloss_opinion", "courtyard", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "four_cubits", "permitted"⟩, ⟨2, "main", "street", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "courtyard", "permitted"⟩, ⟨2, "gloss", "scope", "fatherless"⟩, ⟨3, "main", "courtyard", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "uncertain"⟩, ⟨3, "main", "surrender", "householder"⟩], [], []⟩,
+  ⟨[⟨2, "main", "courtyard", "valid"⟩], [], []⟩
+]
+
+private def cmChapter244 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "delegation", "invalid"⟩, ⟨2, "main", "gift", "invalid"⟩, ⟨3, "gloss", "gift", "invalid"⟩, ⟨4, "main", "delivery", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter245 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "gift", "valid"⟩, ⟨2, "gloss", "speech", "invalid"⟩, ⟨3, "gloss", "wording", "present"⟩, ⟨4, "main", "promise", "invalid"⟩, ⟨5, "gloss", "kinyan", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "promise", "valid"⟩, ⟨2, "gloss", "deed", "required"⟩, ⟨3, "gloss", "custom", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "transfer", "priority"⟩, ⟨2, "main", "creditor", "priority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "donor"⟩, ⟨2, "main", "heir", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "denial", "recipient"⟩, ⟨2, "main", "refusal", "exception"⟩, ⟨3, "gloss", "deed", "unauthorized"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "recipient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rejection", "after"⟩, ⟨2, "decision", "gift", "ownerless"⟩, ⟨3, "gloss", "creditor", "collection"⟩, ⟨4, "main", "rejection", "return"⟩, ⟨5, "gloss", "scope", "refusal"⟩, ⟨6, "gloss", "movables", "ownerless"⟩, ⟨7, "gloss", "land", "effect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acceptance", "uncertain"⟩, ⟨3, "main", "possession", "valid"⟩, ⟨4, "main", "retention", "owners"⟩, ⟨5, "opinion", "acceptance", "valid"⟩, ⟨6, "gloss", "acceptance", "valid"⟩], [], []⟩
 ]
 
 private def cmChapter246 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "intent", "infer"⟩, ⟨2, "main", "gift", "invalid"⟩, ⟨4, "main", "gift", "valid"⟩], [], [⟨"gift", "main", [.anyOf [.fact "שמע שמת בנו שבמדינת הים"], .anyOf [.fact "כתב מתנה לאחר וחזר הבן"]]⟩]⟩,
   ⟨[⟨1, "first", "application", "no"⟩, ⟨2, "second", "application", "yes"⟩], [], []⟩,
-  {},
-  {},
+  ⟨[⟨1, "opinion", "scope", "flight"⟩, ⟨2, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "trustee"⟩, ⟨2, "gloss_opinion", "scope", "gift"⟩, ⟨3, "gloss", "acquisition", "valid"⟩, ⟨4, "main", "authority", "son"⟩, ⟨5, "main", "gift", "valid"⟩, ⟨6, "main", "intent", "gift"⟩, ⟨7, "gloss", "appointment", "express"⟩], [], []⟩,
   ⟨[⟨1, "main", "burden", "recipient"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "daughter", "included"⟩, ⟨3, "main", "gift", "valid"⟩, ⟨4, "gloss_opinion", "daughter", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "gift", "valid"⟩, ⟨2, "b", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "half"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "son", "gift"⟩, ⟨2, "main", "son", "trustee"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "trustees"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wife", "guardian"⟩], [], []⟩,
   {},
   {},
   {},
   {},
+  ⟨[⟨1, "main", "fruit", "return"⟩, ⟨2, "gloss", "transfer", "gift"⟩, ⟨3, "gloss", "payment", "required"⟩, ⟨4, "gloss", "wife_support", "exempt"⟩, ⟨5, "gloss", "scope", "no_quarrel"⟩, ⟨6, "gloss", "payment", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter247 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "recipient", "sons"⟩, ⟨2, "gloss", "recipient", "example"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient", "daughters"⟩, ⟨2, "main", "recipient", "relatives"⟩, ⟨3, "opinion", "scope", "no_wife"⟩, ⟨4, "main", "recipient", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient", "sons"⟩, ⟨2, "gloss", "recipient", "sons"⟩, ⟨3, "main", "daughters", "excluded"⟩, ⟨4, "gloss", "explicit", "all"⟩, ⟨5, "main", "grandson", "excluded"⟩, ⟨6, "gloss", "division", "example"⟩, ⟨7, "opinion", "grandson", "included"⟩, ⟨8, "gloss", "daughters_same", "yes"⟩, ⟨9, "gloss", "wording", "exception"⟩, ⟨10, "gloss", "descendants", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "orphans", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "group"⟩, ⟨3, "main", "group", "single"⟩, ⟨4, "gloss", "relatives", "half"⟩], [], []⟩
+]
+
+private def cmChapter248 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "wife", "guardian"⟩], [], []⟩
+  ⟨[⟨1, "main", "remainder", "second"⟩, ⟨2, "main", "heir", "first"⟩, ⟨3, "gloss", "heir", "second"⟩, ⟨4, "main", "inheritance", "continuous"⟩, ⟨5, "gloss", "condition", "exception"⟩, ⟨6, "main", "healthy_gift", "valid"⟩, ⟨7, "main", "heir", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "succession"⟩, ⟨2, "main", "remainder", "second"⟩, ⟨3, "main", "allowance", "fixed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "remainder", "first_heirs"⟩, ⟨2, "gloss", "third", "same"⟩, ⟨3, "main", "preserve", "required"⟩, ⟨4, "main", "sale", "valid"⟩, ⟨5, "gloss", "buyers", "recovery"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩, ⟨2, "main", "deathbed", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "fruit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "forbidden"⟩, ⟨2, "gloss_decision", "collection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "no_present"⟩, ⟨2, "main", "remainder", "secured"⟩, ⟨3, "gloss_opinion", "scope", "inheritance"⟩, ⟨6, "main", "heir", "second"⟩, ⟨7, "main", "heir", "donor"⟩, ⟨8, "gloss", "scope", "recipient"⟩, ⟨9, "gloss", "fruit", "only"⟩, ⟨10, "gloss", "representation", "descendants"⟩, ⟨11, "gloss", "daughter", "exception"⟩, ⟨12, "gloss", "later_children", "included"⟩, ⟨13, "gloss_opinion", "heirs", "named"⟩, ⟨14, "gloss", "death", "effect"⟩, ⟨15, "gloss", "condition", "distinct"⟩, ⟨16, "gloss", "breach", "forfeit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "second"⟩, ⟨2, "main", "priority", "second"⟩, ⟨3, "main", "buyers", "retain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "husband_inherits", "no"⟩, ⟨3, "main", "descendants", "inherit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "utensils", "included"⟩, ⟨2, "main", "grain", "excluded"⟩, ⟨3, "main", "scope", "expanded"⟩, ⟨4, "main", "mill", "excluded"⟩, ⟨6, "main", "mill", "included"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "all"⟩, ⟨2, "main", "scroll", "retention"⟩, ⟨3, "gloss", "clothes", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "excluded"⟩, ⟨4, "gloss", "scroll", "retention"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debts", "included"⟩, ⟨2, "main", "note", "assignment"⟩, ⟨3, "main", "heirs", "acquire"⟩, ⟨4, "gloss", "debt", "unreleased"⟩], [], []⟩
+]
+
+private def cmChapter249 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "breach", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gratuitous_gift", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruits", "only"⟩, ⟨2, "main", "title", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "emancipation", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gifts", "avoid"⟩], [], []⟩
+]
+
+private def cmChapter250 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "gift", "verbal"⟩, ⟨2, "gloss", "payment", "later"⟩, ⟨3, "gloss", "execution", "agent"⟩, ⟨4, "gloss_opinion", "words", "invalid"⟩, ⟨5, "b", "words", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "revokes"⟩, ⟨2, "gloss", "stipulation", "kinyan"⟩, ⟨3, "main", "gift", "valid"⟩, ⟨4, "gloss", "movement", "supported"⟩, ⟨5, "main", "illness", "link"⟩, ⟨6, "main", "prior_gifts", "revoked"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revoke", "forbidden"⟩, ⟨2, "gloss", "formula", "gift"⟩, ⟨3, "gloss", "formula", "admission"⟩, ⟨4, "main", "charity", "gift"⟩, ⟨5, "gloss", "revoke", "permitted"⟩, ⟨6, "main", "sale", "revocable"⟩, ⟨7, "main", "revoke", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "all"⟩, ⟨2, "main", "kinyan", "required"⟩, ⟨3, "gloss", "method", "flexible"⟩, ⟨4, "gloss", "possession", "insufficient"⟩, ⟨6, "main", "kinyan", "required"⟩, ⟨7, "main", "revoke", "forbidden"⟩, ⟨8, "gloss_opinion", "reservation", "support"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "healthy"⟩, ⟨2, "main", "status", "deathbed"⟩, ⟨3, "gloss", "declaration", "exempt"⟩, ⟨4, "gloss_opinion", "period", "three"⟩, ⟨5, "gloss", "subsequent", "illness"⟩], [], []⟩,
+  ⟨[⟨1, "main", "test", "capacity"⟩, ⟨2, "main", "response", "condition"⟩, ⟨3, "gloss", "deed", "formality"⟩, ⟨4, "main", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "revoke", "forbidden"⟩, ⟨3, "main", "kinyan", "exempt"⟩, ⟨4, "main", "revoke", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "valid"⟩, ⟨2, "main", "recovery", "revokes"⟩], [], []⟩,
+  ⟨[⟨2, "main", "kinyan", "exempt"⟩, ⟨3, "main", "revoke", "permitted"⟩, ⟨4, "main", "enhancement", "required"⟩, ⟨5, "main", "revoke", "forbidden"⟩, ⟨6, "gloss_opinion", "kinyan", "required"⟩, ⟨7, "gloss", "timing", "caution"⟩, ⟨8, "gloss", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "partial"⟩, ⟨2, "gloss", "kinyan", "required"⟩, ⟨3, "main", "acquisition", "effect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "multiple"⟩, ⟨2, "main", "gift", "whole"⟩, ⟨3, "main", "kinyan", "required"⟩, ⟨4, "main", "revoke", "forbidden"⟩, ⟨5, "main", "kinyan", "exempt"⟩, ⟨6, "main", "revoke", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revocation", "total"⟩, ⟨2, "gloss", "second", "invalid"⟩, ⟨3, "gloss", "remainder", "valid"⟩, ⟨5, "gloss_opinion", "scope", "regift"⟩, ⟨6, "gloss", "reservation", "inheritance"⟩, ⟨7, "main", "first", "invalid"⟩, ⟨9, "main", "partial", "valid"⟩, ⟨10, "main", "partial", "invalid"⟩, ⟨11, "main", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revoke", "permitted"⟩, ⟨2, "gloss", "stipulation", "scope"⟩, ⟨3, "main", "gift", "deathbed"⟩, ⟨5, "gloss", "authority", "uncertain"⟩, ⟨6, "main", "revoke", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "revoke", "permitted"⟩, ⟨2, "gloss", "purchase", "valid"⟩, ⟨3, "opinion", "status", "deathbed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "slave", "irrevocable"⟩, ⟨3, "main", "revoke", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "will", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩, ⟨2, "main", "gift", "valid"⟩, ⟨3, "gloss", "enhancement", "valid"⟩, ⟨4, "opinion", "enhancement", "required"⟩, ⟨5, "gloss_opinion", "enhancement", "valid"⟩, ⟨6, "gloss", "land", "agav"⟩, ⟨7, "gloss", "transfer", "valid"⟩, ⟨8, "gloss", "enhancement", "exempt"⟩, ⟨9, "gloss", "transfer", "valid"⟩, ⟨10, "gloss", "enhancement", "exempt"⟩], [], [⟨"gift", "main", [.anyOf [.fact "מתנת שכיב מרע בכל נכסיו בקנין"]]⟩]⟩,
+  ⟨[⟨1, "main", "write", "additionally"⟩, ⟨2, "main", "posthumous_delivery", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "enhancement", "required"⟩, ⟨2, "main", "delivery", "kinyan"⟩, ⟨3, "main", "delivery", "valid"⟩, ⟨4, "gloss", "enhancement", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "lifetime"⟩, ⟨2, "main", "priority", "second"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "deed"⟩, ⟨2, "main", "enhancement", "exempt"⟩, ⟨3, "gloss", "authority", "prior"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "order", "give_first"⟩, ⟨2, "opinion", "enhancement", "required"⟩, ⟨3, "main", "scope", "write_first"⟩, ⟨4, "main", "enhancement", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩, ⟨2, "opinion", "scope", "write_first"⟩, ⟨3, "main", "performance", "required"⟩, ⟨4, "opinion", "escrow", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delivery", "required"⟩, ⟨2, "main", "kinyan", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unissued", "invalid"⟩, ⟨2, "main", "vesting", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "ownership"⟩], [], []⟩
+]
+
+private def cmChapter251 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "gift", "deathbed"⟩, ⟨2, "main", "gift", "immediate"⟩], [[.anyOf [.fact "שכיב מרע"], .anyOf [.fact "בריא"]]], []⟩,
+  ⟨[⟨1, "main", "proof", "witnesses"⟩, ⟨2, "gloss", "testimony", "permitted"⟩, ⟨3, "main", "recovery", "doubt"⟩, ⟨4, "main", "proof", "illness"⟩, ⟨5, "gloss", "possession", "retained"⟩, ⟨6, "gloss", "scope", "same"⟩], [], []⟩
+]
+
+private def cmChapter252 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "effect", "death"⟩, ⟨2, "main", "debts", "priority"⟩, ⟨4, "gloss", "scope", "assets"⟩, ⟨5, "gloss", "ketubah", "recovery"⟩, ⟨7, "gloss_opinion", "ketubah", "recovery"⟩], [], []⟩,
+  ⟨[⟨1, "main", "execution", "escrow"⟩, ⟨2, "gloss", "sale", "binding"⟩, ⟨3, "gloss", "recovery", "forbidden"⟩], [], []⟩
 ]
 
 private def cmChapter253 : Array Profile := #[
   {},
-  {},
-  {},
+  ⟨[⟨1, "main", "two", "witnesses"⟩, ⟨2, "main", "three", "judges"⟩, ⟨3, "gloss", "venue", "other"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wording", "gift"⟩, ⟨2, "main", "heir", "valid"⟩, ⟨3, "main", "benefit", "invalid"⟩, ⟨4, "main", "wording", "gift"⟩, ⟨5, "main", "wording", "inheritance"⟩, ⟨6, "gloss", "scope", "limited"⟩], [], []⟩,
   ⟨[⟨1, "first", "gift", "valid"⟩, ⟨2, "second", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "valid"⟩, ⟨2, "gloss", "deed", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heir", "inheritance"⟩, ⟨2, "main", "nonheir", "gift"⟩, ⟨3, "gloss", "explicit", "gift"⟩], [], []⟩,
+  ⟨[⟨2, "main", "appointment", "trustee"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "additional"⟩, ⟨2, "main", "choice", "recipient"⟩, ⟨3, "main", "payment", "debt"⟩, ⟨4, "gloss", "payment", "fixed"⟩, ⟨5, "main", "choice", "debt"⟩, ⟨6, "opinion", "gift", "additional"⟩, ⟨7, "gloss", "creditor", "included"⟩, ⟨8, "main", "wording", "additional"⟩, ⟨9, "gloss", "priority", "first"⟩, ⟨10, "gloss", "explicit", "dowry"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "none"⟩, ⟨2, "gloss", "scope", "continuous"⟩, ⟨3, "main", "division", "proportional"⟩, ⟨4, "main", "debt", "proportional"⟩, ⟨5, "main", "priority", "earlier"⟩, ⟨6, "gloss", "equal", "same"⟩, ⟨8, "gloss_opinion", "priority", "disputed"⟩, ⟨10, "main", "debt", "reverse_order"⟩, ⟨11, "gloss", "scope", "healthy"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debt", "heirs"⟩, ⟨2, "main", "balance", "shared"⟩, ⟨3, "main", "debt", "last"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "choice", "recipient"⟩, ⟨2, "main", "payment", "independent"⟩, ⟨3, "main", "payment", "conditional"⟩, ⟨4, "gloss", "inheritance", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "loss", "proportional"⟩, ⟨2, "main", "loss", "heirs"⟩, ⟨3, "gloss", "asset", "specific"⟩], [], []⟩,
+  ⟨[⟨1, "main", "house", "larger"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dowry", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "heirs", "nothing"⟩, ⟨2, "main", "risk", "recipient"⟩, ⟨3, "main", "heirs", "inherit"⟩, ⟨4, "gloss", "scope", "same"⟩, ⟨5, "gloss_opinion", "scope", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "needs"⟩, ⟨2, "main", "support", "fixed"⟩, ⟨4, "gloss", "remainder", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "deathbed"⟩, ⟨2, "main", "exchange", "invalid"⟩, ⟨3, "main", "transfer", "land"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "amount", "literal"⟩, ⟨2, "main", "loss", "designated"⟩, ⟨3, "main", "payment", "money"⟩, ⟨4, "main", "payment", "proportional"⟩, ⟨5, "main", "acquisition", "uncertain"⟩, ⟨6, "gloss", "wording", "literal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gift", "valid"⟩, ⟨2, "main", "three_party", "exempt"⟩, ⟨3, "gloss_opinion", "scope", "israel"⟩, ⟨4, "gloss", "scope", "foreign_excluded"⟩, ⟨5, "gloss_opinion", "transfer", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "intangible", "invalid"⟩, ⟨2, "main", "usufruct", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "palm", "intent"⟩, ⟨2, "gloss", "designation", "intent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient", "usual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "sixteenth"⟩, ⟨2, "opinion", "share", "quarter"⟩, ⟨3, "gloss", "share", "equal"⟩, ⟨4, "gloss", "condition", "valid"⟩, ⟨5, "gloss", "marriage", "choice"⟩, ⟨6, "gloss", "unilateral", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "portion", "by_purpose"⟩, ⟨3, "main", "share", "sixteenth"⟩, ⟨5, "gloss_opinion", "share", "minimum"⟩, ⟨6, "gloss", "scope", "sale"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fetus", "acquires"⟩], [], []⟩,
+  ⟨[⟨1, "main", "son", "hundred"⟩, ⟨2, "main", "daughter", "two_hundred"⟩, ⟨3, "main", "son", "hundred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "allocation", "third"⟩, ⟨2, "main", "allocation", "son"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient", "claimant"⟩, ⟨2, "gloss", "delay", "exempt"⟩, ⟨3, "main", "title", "excluded"⟩, ⟨4, "main", "priority", "scholar"⟩, ⟨5, "gloss", "intent", "controls"⟩, ⟨6, "main", "priority", "intimate"⟩, ⟨7, "main", "scope", "multiple"⟩, ⟨8, "gloss", "neighbor", "friend"⟩, ⟨9, "gloss", "scope", "gift"⟩, ⟨10, "main", "claims", "equal"⟩, ⟨11, "gloss", "division", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burial", "estate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burial", "required"⟩, ⟨2, "gloss", "share", "fixed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wills", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient", "future_sons"⟩, ⟨2, "main", "fallback", "heirs"⟩, ⟨3, "gloss", "witnesses", "permitted"⟩, ⟨4, "gloss", "witnesses", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter254 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "sabbath", "permitted"⟩, ⟨2, "gloss_opinion", "sabbath", "disputed"⟩], [], []⟩
+]
+
+private def cmChapter255 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "proof", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "limited"⟩, ⟨2, "main", "payment", "required"⟩, ⟨3, "main", "admission", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "creditor"⟩, ⟨2, "main", "deathbed", "presumption"⟩, ⟨4, "main", "oath", "exempt"⟩, ⟨5, "main", "dedication", "priority"⟩, ⟨6, "main", "recovery", "redeemer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "untrusted"⟩, ⟨3, "main", "payment", "oath"⟩, ⟨4, "gloss_opinion", "payment", "credible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "oath"⟩, ⟨2, "main", "denial", "untrusted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "document", "proof"⟩, ⟨2, "main", "payment", "credible"⟩, ⟨3, "main", "collusion", "concern"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "valid"⟩, ⟨2, "main", "instruction", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "credibility", "no"⟩], [], [⟨"credibility", "main", [.anyOf [.fact "טענת אחר לגבי מעות שהניח האב"]]⟩]⟩,
+  ⟨[⟨1, "main", "dream", "ignored"⟩], [], []⟩
+]
+
+private def cmChapter256 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "gift", "restricted"⟩, ⟨2, "main", "gift", "valid"⟩, ⟨3, "gloss_opinion", "admission", "only"⟩, ⟨4, "gloss_decision", "admission", "only"⟩, ⟨5, "gloss_opinion", "performance", "required"⟩, ⟨6, "b", "performance", "disputed"⟩, ⟨7, "gloss", "division", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "orphan", "acquires"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "required"⟩, ⟨2, "main", "prohibited_gift", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "release", "required"⟩, ⟨2, "gloss_opinion", "release", "required"⟩], [], []⟩
+]
+
+private def cmChapter257 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "fruit", "father"⟩, ⟨2, "main", "sale", "forbidden"⟩, ⟨5, "gloss", "dedication", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "son"⟩, ⟨3, "gloss", "growth", "buyer"⟩, ⟨4, "gloss", "scope", "nonson"⟩, ⟨5, "gloss", "related_gift", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fruit", "lifetime"⟩, ⟨2, "gloss", "resale", "same"⟩, ⟨3, "main", "recovery", "son"⟩, ⟨4, "gloss", "recovery", "heirs"⟩, ⟨5, "main", "fruit", "buyer"⟩, ⟨6, "gloss_opinion", "fruit", "son"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "son"⟩], [], []⟩,
+  ⟨[⟨1, "main", "enjoyment", "deferred"⟩, ⟨2, "gloss", "residence", "permitted"⟩, ⟨3, "gloss", "reimbursement", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "consumption", "permitted"⟩, ⟨2, "gloss", "kinyan", "required"⟩, ⟨3, "gloss", "transfer", "current_assets"⟩], [], []⟩
+]
+
+private def cmChapter258 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  ⟨[⟨1, "main", "wills", "valid"⟩], [], []⟩
+  ⟨[⟨1, "main", "date", "evidence"⟩, ⟨2, "main", "acquisition", "deferred"⟩, ⟨3, "gloss", "effective", "today"⟩, ⟨4, "main", "explicit", "optional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "undated", "valid"⟩, ⟨3, "gloss", "date", "insufficient"⟩, ⟨4, "gloss", "gift", "invalid"⟩, ⟨5, "gloss", "revoke", "permitted"⟩, ⟨7, "gloss", "will", "exception"⟩, ⟨8, "gloss_opinion", "scope", "disputed"⟩], [], []⟩
 ]
 
 private def cmChapter259 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "violations", "all"⟩, ⟨3, "main", "ignored", "violated"⟩, ⟨4, "main", "violations", "return_only"⟩, ⟨5, "main", "violations", "ignored_only"⟩], [], []⟩,
-  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "return", "exempt"⟩, ⟨3, "main", "return", "exempt"⟩, ⟨4, "main", "return", "exempt"⟩, ⟨5, "main", "return", "exempt"⟩, ⟨6, "main", "return", "exempt"⟩, ⟨7, "main", "return", "exempt"⟩, ⟨8, "main", "return", "exempt"⟩, ⟨9, "main", "return", "exempt"⟩], [], [⟨"return", "main", [.anyOf [.fact "מקום שחייב להשיב משם"]]⟩]⟩
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "return", "exempt"⟩, ⟨3, "main", "return", "exempt"⟩, ⟨4, "main", "return", "exempt"⟩, ⟨5, "main", "return", "exempt"⟩, ⟨6, "main", "return", "exempt"⟩, ⟨7, "main", "return", "exempt"⟩, ⟨8, "main", "return", "exempt"⟩, ⟨9, "main", "return", "exempt"⟩], [], [⟨"return", "main", [.anyOf [.fact "מקום שחייב להשיב משם"]]⟩]⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "return", "exempt"⟩, ⟨4, "gloss_opinion", "return", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "container", "permitted"⟩, ⟨2, "main", "wine", "sealed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "exempt"⟩, ⟨2, "main", "return", "preferred"⟩, ⟨3, "gloss", "piety", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner", "finder"⟩, ⟨2, "main", "abandonment", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "predators"⟩, ⟨3, "main", "scope", "flood"⟩, ⟨5, "main", "ownership", "finder"⟩, ⟨6, "gloss", "return", "preferred"⟩, ⟨7, "gloss", "repayment", "cost"⟩, ⟨8, "main", "abandonment", "no"⟩, ⟨9, "gloss", "ownership", "original"⟩, ⟨10, "gloss", "ownership", "finder"⟩, ⟨11, "gloss", "recovery", "impossible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "announce", "required"⟩, ⟨2, "gloss", "announce", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "protect_land", "required"⟩], [], []⟩
+]
+
+private def cmChapter260 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨2, "main", "touch", "forbidden"⟩, ⟨3, "main", "distribution", "gradient"⟩], [], []⟩,
+  ⟨[⟨2, "main", "ownership", "finder"⟩, ⟨3, "main", "ownership", "householder"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨2, "main", "ownership", "tenant"⟩, ⟨3, "main", "ownership", "finder"⟩], [], [⟨"ownership", "main", [.anyOf [.fact "היה משכיר לאחרים"]]⟩]⟩,
+  ⟨[⟨1, "main", "ownership", "shared"⟩, ⟨2, "gloss", "entitlement", "joint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "shopkeeper"⟩, ⟨2, "main", "ownership", "finder"⟩, ⟨3, "gloss", "mark", "irrelevant"⟩, ⟨4, "gloss_opinion", "ownership", "disputed"⟩, ⟨5, "main", "announce", "required"⟩], [[.anyOf [.fact "בין תיבה לחנווני"], .anyOf [.fact "על התיבה או לחוץ"]]], []⟩,
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨3, "main", "consent", "condition"⟩, ⟨5, "main", "take", "forbidden"⟩, ⟨6, "main", "take", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨3, "gloss", "ownership", "finder"⟩, ⟨4, "main", "ownership", "uncertain"⟩, ⟨5, "main", "take", "forbidden"⟩, ⟨6, "main", "announce", "exempt"⟩, ⟨7, "gloss_opinion", "ownership", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "walking"⟩, ⟨3, "main", "ownership", "by_distance"⟩, ⟨4, "gloss", "ownership", "loft"⟩, ⟨5, "main", "ownership", "nearest"⟩, ⟨7, "gloss", "ownership", "finder"⟩], [], []⟩,
+  ⟨[⟨1, "main", "leave", "required"⟩, ⟨2, "main", "identification", "risk"⟩, ⟨3, "main", "claimant", "burden"⟩, ⟨4, "main", "touch", "forbidden"⟩, ⟨5, "main", "replace", "forbidden"⟩, ⟨6, "main", "return", "exempt"⟩, ⟨7, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "leave", "required"⟩, ⟨3, "main", "announce", "required"⟩, ⟨5, "main", "location", "behind_fence"⟩, ⟨7, "main", "leave", "required"⟩, ⟨8, "main", "ownership", "finder"⟩, ⟨9, "main", "announce", "required"⟩, ⟨10, "main", "announce", "required"⟩, ⟨11, "gloss", "owner", "finder"⟩, ⟨12, "gloss", "announce", "required"⟩, ⟨13, "gloss", "take", "forbidden"⟩, ⟨14, "gloss", "replace", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "touch", "forbidden"⟩, ⟨3, "main", "announce", "required"⟩, ⟨4, "main", "announce", "required"⟩], [], []⟩
+]
+
+private def cmChapter261 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "loss", "time"⟩, ⟨2, "gloss", "gear", "inverted"⟩, ⟨3, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "return"⟩, ⟨2, "main", "return", "exempt"⟩, ⟨3, "main", "announce", "required"⟩, ⟨4, "gloss", "scope", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "exempt"⟩, ⟨2, "gloss_opinion", "return", "required"⟩, ⟨3, "gloss", "supervision", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deliberate_loss", "yes"⟩, ⟨2, "gloss_opinion", "deliberate_loss", "no"⟩, ⟨3, "gloss", "return", "required"⟩, ⟨4, "main", "return", "exempt"⟩, ⟨5, "gloss_opinion", "ownerless", "yes"⟩], [], []⟩
+]
+
+private def cmChapter262 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "announce", "exempt"⟩, ⟨2, "main", "announce", "required"⟩], [], [⟨"announce", "main", [.anyOf [.number "שווי בפרוטות שלמות באבדה" .ge 0], .anyOf [.number "שווי בפרוטות שלמות במציאה" .ge 0]]⟩]⟩,
+  ⟨[⟨1, "main", "return", "exempt"⟩, ⟨2, "main", "scope", "shared"⟩, ⟨3, "main", "ownership", "known"⟩, ⟨4, "main", "value", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mark", "required"⟩, ⟨2, "main", "ownership", "finder"⟩, ⟨4, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "announce", "required"⟩, ⟨3, "main", "hold", "required"⟩, ⟨4, "gloss", "scope", "value"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨2, "gloss", "abandonment", "condition"⟩, ⟨3, "gloss", "abandonment", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "abandonment", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "touch", "forbidden"⟩, ⟨2, "main", "ownership", "finder"⟩], [], []⟩,
+  ⟨[⟨1, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨3, "main", "ownership", "finder"⟩, ⟨4, "main", "announce", "required"⟩, ⟨5, "main", "announce", "required"⟩, ⟨6, "gloss", "place", "mark"⟩, ⟨7, "gloss", "scope", "measure"⟩], [], []⟩,
+  ⟨[⟨1, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨2, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stack", "mark"⟩, ⟨3, "main", "arrangement", "pattern"⟩, ⟨5, "main", "arrangement", "rows"⟩, ⟨7, "main", "take", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "forbidden"⟩, ⟨3, "gloss_opinion", "crack", "mark"⟩], [], []⟩,
+  ⟨[⟨1, "main", "take", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mark", "yes"⟩, ⟨2, "gloss_opinion", "mark", "no"⟩, ⟨3, "main", "mark", "cutting"⟩, ⟨4, "main", "mark", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "announce", "required"⟩, ⟨2, "main", "ownership", "finder"⟩, ⟨4, "main", "mixing", "same"⟩, ⟨5, "gloss", "abandonment", "yes"⟩, ⟨6, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "donkey"⟩], [], []⟩,
+  ⟨[⟨1, "main", "contents", "unmarked"⟩, ⟨2, "main", "spill", "concern"⟩, ⟨3, "main", "rim", "condition"⟩, ⟨5, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨2, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "finder"⟩, ⟨2, "main", "recognition", "return"⟩, ⟨5, "main", "bed", "exception"⟩, ⟨7, "main", "lodging", "exception"⟩, ⟨9, "main", "conduct", "careful"⟩, ⟨10, "gloss", "scope", "study_hall"⟩, ⟨11, "gloss", "proof_needed", "yes"⟩], [], []⟩
+]
+
+private def cmChapter263 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "return", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨3, "gloss_opinion", "return", "forbidden"⟩, ⟨4, "main", "continuation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "preferred"⟩, ⟨2, "gloss_opinion", "return", "forbidden"⟩], [], []⟩
 ]
 
 private def cmChapter264 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "return", "both"⟩, ⟨2, "main", "priority", "self"⟩, ⟨3, "main", "generosity", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "father"⟩, ⟨2, "main", "priority", "teacher"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "ordinary"⟩, ⟨2, "main", "compensation", "agreed"⟩, ⟨3, "gloss", "ownerless", "yes"⟩, ⟨4, "gloss", "absence", "assumed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "ordinary"⟩, ⟨2, "gloss", "wage", "none"⟩, ⟨4, "gloss", "payment", "rescue"⟩, ⟨5, "gloss", "expenses", "court"⟩, ⟨7, "gloss", "benefit", "shared"⟩, ⟨8, "gloss_opinion", "wage", "shared"⟩, ⟨9, "gloss", "wage", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "ordinary"⟩, ⟨2, "main", "compensation", "agreed"⟩, ⟨4, "gloss_opinion", "compensation", "disputed"⟩, ⟨5, "main", "ownership", "rescuer"⟩, ⟨6, "gloss_opinion", "ownerless", "yes"⟩, ⟨7, "gloss", "ownerless", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "ordinary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "ordinary"⟩, ⟨2, "main", "hunter", "loss"⟩, ⟨3, "gloss_opinion", "scope", "normal"⟩, ⟨4, "gloss", "compensation", "agreed"⟩], [], []⟩,
   ⟨[⟨1, "main", "recovery", "denied"⟩], [], []⟩
+]
+
+private def cmChapter265 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "wage", "none"⟩, ⟨2, "main", "wage", "idle"⟩, ⟨3, "gloss_opinion", "wage", "idle"⟩, ⟨4, "gloss", "calculation", "example"⟩, ⟨5, "gloss", "scope", "voluntary"⟩, ⟨6, "gloss", "wage", "effort"⟩, ⟨7, "gloss", "payment", "agreed"⟩, ⟨8, "gloss", "excess", "return"⟩, ⟨9, "main", "priority", "self"⟩], [], []⟩
+]
+
+private def cmChapter266 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "return", "forbidden"⟩, ⟨3, "main", "return", "praise"⟩, ⟨4, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "return", "forbidden"⟩], [[.anyOf [.fact "לתיאבון"], .anyOf [.fact "להכעיס"]]], []⟩,
+  {},
+  ⟨[⟨1, "main", "skin", "finder"⟩], [], []⟩,
+  ⟨[⟨1, "main", "obey", "forbidden"⟩], [], []⟩
 ]
 
 private def cmChapter267 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "safekeeping", "required"⟩, ⟨2, "main", "custody", "exempt"⟩, ⟨4, "main", "animals", "notice_optional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "repeated"⟩], [], []⟩,
+  ⟨[⟨1, "main", "find", "scope"⟩, ⟨2, "gloss", "owner", "unknown"⟩, ⟨3, "main", "announce", "required"⟩], [], []⟩,
+  ⟨[⟨3, "main", "identification", "strong"⟩], [], []⟩,
+  ⟨[⟨1, "main", "evidence", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "witnesses", "required"⟩, ⟨2, "gloss_opinion", "mark", "sufficient"⟩, ⟨3, "gloss", "witnesses", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "marks", "distinctive"⟩], [], []⟩,
+  ⟨[⟨1, "main", "resolution", "compromise"⟩, ⟨2, "gloss", "proof", "additional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "witnesses"⟩], [], []⟩,
+  ⟨[⟨1, "main", "resolution", "hold"⟩, ⟨2, "gloss_opinion", "resolution", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "loss_witnesses"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "length"⟩], [], []⟩,
   ⟨[⟨1, "main", "claim", "weight"⟩], [], []⟩,
   ⟨[⟨1, "main", "dimension_claim", "separate_dimensions"⟩, ⟨2, "main", "claim", "weight"⟩], [], []⟩,
   ⟨[⟨1, "main", "custody", "retain"⟩], [], []⟩,
   ⟨[⟨1, "main", "custodian", "paid"⟩, ⟨2, "reported", "custodian", "unpaid"⟩], [], []⟩,
   ⟨[⟨1, "main", "care", "required"⟩, ⟨2, "main", "care", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "inspection", "required"⟩, ⟨2, "main", "shaking", "monthly"⟩, ⟨3, "main", "method", "forbidden"⟩, ⟨4, "main", "spreading", "permitted"⟩, ⟨5, "main", "spreading", "forbidden"⟩, ⟨6, "main", "spreading", "forbidden"⟩], [], [⟨"spreading", "main", [.anyOf [.fact "כסות צמר"], .anyOf [.fact "לצרכה"]]⟩]⟩,
-  {},
+  ⟨[⟨1, "main", "use", "hot"⟩, ⟨2, "main", "use", "cold"⟩, ⟨3, "main", "heat", "forbidden"⟩, ⟨5, "main", "axes", "included"⟩, ⟨7, "main", "use", "soft"⟩], [], []⟩,
   ⟨[⟨1, "main", "care", "read"⟩, ⟨2, "main", "care", "roll"⟩, ⟨3, "main", "learning", "forbidden"⟩, ⟨4, "main", "repetition", "forbidden"⟩, ⟨5, "main", "translation", "forbidden"⟩, ⟨6, "main", "opening", "forbidden"⟩, ⟨7, "main", "shared_reading", "forbidden"⟩, ⟨8, "main", "shared_reading", "permitted"⟩, ⟨9, "main", "shared_reading", "forbidden"⟩], [], [⟨"care", "main", [.anyOf [.fact "מצא ספרים"]]⟩, ⟨"shared_reading", "main", [.anyOf [.fact "מצא ספרים"], .anyOf [.number "קוראים" .eq 2, .number "קוראים" .eq 3]]⟩]⟩,
-  ⟨[⟨1, "main", "use", "allowed"⟩], [], []⟩
+  ⟨[⟨1, "main", "use", "allowed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rent", "feed"⟩, ⟨2, "main", "appraisal", "limit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "care", "duration"⟩], [], []⟩,
+  ⟨[⟨1, "main", "care", "duration"⟩, ⟨2, "main", "sale", "court"⟩, ⟨3, "gloss_opinion", "court", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "use", "permitted"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨4, "main", "use", "forbidden"⟩, ⟨5, "main", "liability", "exempt"⟩, ⟨6, "gloss", "custody", "unpaid"⟩], [[.anyOf [.fact "דמי מכירת האבידה"], .anyOf [.fact "כסף שנמצא בעינו"]]], [⟨"liability", "main", [.anyOf [.fact "נאנסו"], .anyOf [.fact "דמי מכירת האבידה", .fact "כסף שנמצא בעינו"]]⟩]⟩,
+  ⟨[⟨1, "main", "expenses", "no_oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter268 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "acquisition", "control"⟩, ⟨2, "main", "sight", "insufficient"⟩, ⟨3, "gloss", "scope", "public"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "yes"⟩, ⟨2, "main", "priority", "finder"⟩, ⟨4, "main", "street", "excluded"⟩, ⟨5, "gloss", "ownership", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "courtyard", "acquires"⟩, ⟨2, "main", "ownership", "courtyard"⟩, ⟨4, "gloss", "expectation", "required"⟩, ⟨5, "gloss", "unexpected", "invalid"⟩, ⟨6, "gloss", "purchase", "invalid"⟩, ⟨7, "gloss_opinion", "purchase", "valid"⟩, ⟨8, "gloss", "proof", "claimant"⟩, ⟨9, "gloss", "judgment", "joint"⟩, ⟨10, "main", "acquisition", "valid"⟩, ⟨11, "main", "acquisition", "invalid"⟩, ⟨12, "gloss_opinion", "declaration", "exempt"⟩], [], [⟨"acquisition", "main", [.anyOf [.fact "שדה שאינה משתמרת"]]⟩]⟩,
+  ⟨[⟨1, "main", "acquisition", "valid"⟩, ⟨2, "main", "acquisition", "invalid"⟩, ⟨3, "main", "gift", "valid"⟩, ⟨4, "main", "mobile", "invalid"⟩], [], [⟨"acquisition", "main", [.anyOf [.fact "צבי שבור או גוזלות שלא פרחו בשדהו"], .anyOf [.fact "עומד בצד השדה"], .anyOf [.fact "אמר זכתה לי שדי"]]⟩]⟩,
+  ⟨[⟨1, "main", "domain", "yes"⟩, ⟨2, "main", "domain", "no"⟩], [], []⟩
+]
+
+private def cmChapter269 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "acquisition", "beneficiary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "competent_party", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "invalid"⟩, ⟨2, "main", "held_parts", "yes"⟩, ⟨3, "main", "acquisition", "peace"⟩], [], []⟩,
+  ⟨[⟨1, "main", "height", "three"⟩, ⟨2, "main", "force", "exception"⟩, ⟨3, "main", "acquisition", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "rider"⟩, ⟨2, "gloss", "rescind", "forbidden"⟩, ⟨3, "main", "ownership", "lifter"⟩, ⟨4, "main", "late_claim", "rejected"⟩, ⟨5, "gloss", "purchase", "stock"⟩, ⟨6, "gloss", "claim", "other"⟩, ⟨7, "gloss_opinion", "agency", "funds"⟩, ⟨8, "gloss", "consent", "effect"⟩], [], []⟩
+]
+
+private def cmChapter270 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "protection", "peace"⟩, ⟨2, "main", "judicial_recovery", "forbidden"⟩, ⟨3, "gloss", "scope", "unassigned"⟩, ⟨4, "gloss", "judicial_recovery", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "father"⟩, ⟨2, "gloss", "earnings", "included"⟩, ⟨3, "main", "ownership", "independent"⟩, ⟨4, "gloss", "gift", "father"⟩, ⟨5, "gloss", "gift", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "worker"⟩, ⟨2, "main", "ownership", "employer"⟩, ⟨3, "gloss_opinion", "ownership", "employer"⟩], [], [⟨"ownership", "main", [.anyOf [.fact "מציאת פועל"]]⟩]⟩
+]
+
+private def cmChapter271 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "acquisition", "both"⟩, ⟨2, "main", "acquisition", "puller"⟩, ⟨3, "main", "leader", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "leader"⟩, ⟨2, "main", "relinquishment", "only"⟩], [], []⟩,
+  ⟨[⟨1, "main", "ownership", "none"⟩, ⟨2, "gloss", "ownership", "shared"⟩], [], []⟩
 ]
 
 private def cmChapter272 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "unload", "required"⟩, ⟨2, "gloss", "habitual", "exempt"⟩, ⟨3, "main", "reload", "required"⟩, ⟨4, "main", "neglect", "violation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "impurity", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dignity", "exempt"⟩, ⟨3, "main", "duty", "self_standard"⟩, ⟨4, "main", "piety", "assist"⟩, ⟨5, "gloss_opinion", "piety", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assist", "repeated"⟩, ⟨2, "main", "escort", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "threshold"⟩], [], []⟩,
+  ⟨[⟨1, "main", "unload", "free"⟩, ⟨3, "main", "loading", "paid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refusal", "exempt"⟩, ⟨2, "main", "illness", "assist"⟩], [], []⟩,
+  ⟨[⟨1, "main", "assist", "exempt"⟩, ⟨2, "main", "assist", "required"⟩], [], [⟨"assist", "main", [.anyOf [.fact "בהמת גוי ומשא ישראל"]]⟩]⟩,
+  ⟨[⟨1, "main", "assist", "required"⟩, ⟨2, "main", "duty", "enmity"⟩, ⟨3, "gloss_opinion", "duty", "animal_pain"⟩, ⟨5, "gloss", "wages", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "unload"⟩, ⟨2, "main", "loading", "second"⟩, ⟨3, "main", "priority", "enemy"⟩, ⟨4, "gloss", "scope", "ordinary_enemy"⟩], [], []⟩,
+  ⟨[⟨1, "main", "enemy", "assistance"⟩], [], []⟩,
   ⟨[⟨1, "main", "passing", "forbidden"⟩, ⟨2, "main", "passing", "allowed"⟩], [], [⟨"passing", "main", [.anyOf [.fact "רגלי חמור רעועות"]]⟩]⟩,
   ⟨[⟨1, "main", "priority", "loaded"⟩, ⟨2, "main", "priority", "loaded"⟩, ⟨3, "main", "priority", "compromise"⟩], [[.anyOf [.fact "אחד טעון ואחד רכוב", .fact "אחד טעון ואחד ריקן"], .anyOf [.fact "שניהם טעונים", .fact "שניהם רוכבים", .fact "שניהם ריקנים"]]], [⟨"priority", "main", [.anyOf [.fact "דרך צרה"], .anyOf [.fact "אחד טעון ואחד רכוב", .fact "אחד טעון ואחד ריקן", .fact "שניהם טעונים", .fact "שניהם רוכבים", .fact "שניהם ריקנים"]]⟩]⟩,
-  {},
+  ⟨[⟨1, "main", "crossing", "danger"⟩, ⟨2, "main", "priority", "equity"⟩], [], []⟩,
   ⟨[⟨1, "main", "allocation", "wealth"⟩, ⟨2, "main", "guide", "wealth_and_people"⟩, ⟨3, "main", "custom", "binding"⟩], [], []⟩,
   ⟨[⟨1, "main", "replacement", "required"⟩, ⟨2, "main", "replacement", "exempt"⟩, ⟨3, "main", "cash", "denied"⟩], [], [⟨"replacement", "main", [.anyOf [.fact "התנו החמרים"], .anyOf [.fact "אבדה חמורו"]]⟩]⟩,
   ⟨[⟨1, "main", "allocation", "load"⟩, ⟨3, "main", "custom", "binding"⟩], [], []⟩,
   ⟨[⟨1, "main", "replacement", "required"⟩, ⟨2, "main", "replacement", "exempt"⟩], [], [⟨"replacement", "main", [.anyOf [.fact "התנו הספנים"], .anyOf [.fact "אבדה ספינתו"]]⟩]⟩
 ]
 
+private def cmChapter273 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "abandonment", "public"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "declaration", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "abandonment", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "torah", "publicity", "one"⟩, ⟨2, "rabbinic", "publicity", "three"⟩, ⟨3, "gloss_opinion", "publicity", "private"⟩], [], []⟩,
+  ⟨[⟨1, "main", "second", "uncertain"⟩, ⟨2, "main", "second", "abandoned"⟩], [], [⟨"second", "main", [.anyOf [.fact "הוסיף חפץ שני להכרזת הפקר"]]⟩]⟩,
+  ⟨[⟨1, "main", "retraction", "three_days"⟩], [], []⟩,
+  ⟨[⟨1, "main", "retraction", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "watching", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "capture", "yes"⟩, ⟨2, "main", "title", "yes"⟩, ⟨3, "main", "theft", "rabbinic"⟩, ⟨4, "main", "theft", "yes"⟩], [], [⟨"theft", "main", [.anyOf [.fact "נטל מתוך מצודת חברו"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "trapper"⟩, ⟨2, "main", "title", "owner"⟩, ⟨3, "gloss", "courtyard", "secured"⟩], [], [⟨"title", "main", [.anyOf [.fact "צד במצודה בשדה חברו"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "boat_owner"⟩], [], []⟩,
+  ⟨[⟨3, "main", "recovery", "yes"⟩, ⟨4, "main", "recovery", "no"⟩, ⟨5, "main", "taking", "forbidden"⟩], [], [⟨"recovery", "main", [.anyOf [.fact "פירות שהפיל העני"]]⟩]⟩,
+  ⟨[⟨3, "main", "taking", "permitted"⟩, ⟨5, "main", "taking", "forbidden"⟩], [], [⟨"taking", "main", [.anyOf [.fact "שחלים בשדה פשתן"]]⟩]⟩,
+  ⟨[⟨1, "main", "forfeiture", "whole"⟩], [], []⟩
+]
+
+private def cmChapter274 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "ownership", "free"⟩, ⟨2, "gloss", "conditions", "suspended"⟩, ⟨4, "a", "use", "permitted"⟩, ⟨5, "b", "use", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter275 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "title", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burial", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "boundary", "marked"⟩, ⟨2, "gloss", "stroke", "single"⟩, ⟨3, "main", "title", "whole"⟩, ⟨4, "main", "title", "furrow"⟩], [], [⟨"title", "main", [.anyOf [.fact "הכה מכוש אחד בשדה הגר"]]⟩]⟩,
+  ⟨[⟨1, "main", "landmark", "divider"⟩, ⟨3, "main", "plant", "divider"⟩, ⟨5, "main", "division", "marked"⟩, ⟨7, "main", "title", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "yes"⟩, ⟨3, "main", "division", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "single"⟩, ⟨2, "gloss_opinion", "scope", "irrigated"⟩, ⟨3, "gloss", "title", "all"⟩, ⟨4, "gloss", "title", "limited"⟩, ⟨5, "gloss", "title", "bounded"⟩], [], [⟨"title", "gloss", [.anyOf [.fact "בית הבעל"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "possessed"⟩, ⟨2, "main", "other_field", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "initial_acquisition", "uncertain"⟩, ⟨2, "main", "title", "last"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "possessed"⟩, ⟨2, "gloss_opinion", "title", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "paper"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "yes"⟩, ⟨2, "main", "fruit", "excluded"⟩, ⟨3, "main", "possession", "no"⟩, ⟨4, "gloss", "possession", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale_insufficient", "required"⟩, ⟨2, "main", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩, ⟨2, "gloss_opinion", "scope", "use"⟩, ⟨3, "gloss_opinion", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩, ⟨2, "main", "title", "no"⟩], [[.anyOf [.fact "לעבודת האילן"], .anyOf [.fact "למאכל בהמה"]]], [⟨"title", "main", [.anyOf [.fact "מפצל זמורות בנכסי הגר"], .anyOf [.fact "לעבודת האילן", .fact "למאכל בהמה"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩, ⟨2, "main", "title", "no"⟩, ⟨3, "gloss", "evidence", "conduct"⟩], [[.anyOf [.fact "לתיקון הקרקע"], .anyOf [.fact "לצורך העצים"]]], [⟨"title", "main", [.anyOf [.fact "מלקט אבנים ועצים"], .anyOf [.fact "לתיקון הקרקע", .fact "לצורך העצים"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩, ⟨2, "main", "title", "no"⟩, ⟨3, "main", "intent", "threshing"⟩], [[.anyOf [.fact "לתיקון הקרקע"], .anyOf [.fact "להעמדת גורן"]]], [⟨"title", "main", [.anyOf [.fact "משווה פני הארץ"], .anyOf [.fact "לתיקון הקרקע", .fact "להעמדת גורן"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩, ⟨2, "main", "title", "no"⟩], [[.anyOf [.fact "לתיקון הקרקע"], .anyOf [.fact "לציד דגים"]]], [⟨"title", "main", [.anyOf [.fact "פותח מים לקרקע"], .anyOf [.fact "לתיקון הקרקע", .fact "לציד דגים"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "last"⟩, ⟨4, "locking_view", "title", "last"⟩, ⟨5, "b", "title", "last"⟩, ⟨6, "gloss", "construction", "limited"⟩, ⟨7, "b", "title", "open"⟩, ⟨8, "a", "title", "last"⟩, ⟨9, "a", "title", "builder"⟩, ⟨10, "dissent", "foundation", "insufficient"⟩], [], [⟨"title", "a", [.anyOf [.fact "השני העמיד דלתות"]]⟩, ⟨"title", "b", [.anyOf [.fact "השני העמיד דלתות"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lien", "extinguished"⟩, ⟨2, "main", "land_lien", "extinguished"⟩], [], []⟩,
+  ⟨[⟨1, "main", "surplus", "last"⟩, ⟨3, "gloss", "deposit", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "initial_title", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "debt", "recoverable"⟩], [], []⟩
+]
+
 private def cmChapter276 : Array Profile := #[
   {},
-  {},
+  ⟨[⟨1, "main", "priority", "descendants"⟩, ⟨2, "main", "priority", "siblings"⟩, ⟨3, "main", "representation", "required"⟩, ⟨4, "main", "priority", "sisters"⟩, ⟨5, "main", "priority", "great_grandfather"⟩, ⟨6, "main", "ascent", "paternal"⟩], [], []⟩,
   ⟨[⟨1, "main", "priority", "son_line"⟩, ⟨2, "main", "collateral_priority", "brother_line"⟩], [], []⟩,
-  ⟨[⟨1, "main", "granddaughter", "half"⟩, ⟨2, "main", "grandsons", "half"⟩, ⟨4, "main", "division", "by_branch"⟩], [], []⟩
+  ⟨[⟨1, "main", "granddaughter", "half"⟩, ⟨2, "main", "grandsons", "half"⟩, ⟨4, "main", "division", "by_branch"⟩], [], []⟩,
+  ⟨[⟨1, "main", "maternal_line", "excluded"⟩, ⟨2, "gloss", "foundling", "ownerless"⟩, ⟨3, "main", "maternal_estate", "inherited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transmission", "no"⟩, ⟨2, "main", "maternal_heirs", "inherit"⟩, ⟨3, "main", "transmission", "yes"⟩, ⟨4, "gloss", "birth", "required"⟩], [[.anyOf [.fact "הבן מת לפני אמו"], .anyOf [.fact "האם מתה לפני בנה"]]], [⟨"transmission", "main", [.anyOf [.fact "הבן מת לפני אמו", .fact "האם מתה לפני בנה"]]⟩]⟩,
+  ⟨[⟨1, "main", "inheritance", "yes"⟩, ⟨2, "main", "inheritance", "no"⟩, ⟨3, "gloss", "nonproperty", "excluded"⟩], [], []⟩
 ]
 
 private def cmChapter277 : Array Profile := #[
   {},
-  {},
+  ⟨[⟨1, "main", "share", "double"⟩], [], []⟩,
   ⟨[⟨1, "main", "boundary", "contiguous"⟩], [], []⟩,
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  ⟨[⟨1, "main", "examination", "required"⟩, ⟨2, "main", "share", "double"⟩], [], []⟩
+  ⟨[⟨1, "main", "double", "no"⟩, ⟨2, "main", "double", "yes"⟩, ⟨3, "gloss_opinion", "double", "no"⟩], [], [⟨"double", "main", [.anyOf [.fact "נולד אחרי מות האב"]]⟩]⟩,
+  ⟨[⟨1, "main", "double", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reduction", "living_child"⟩], [], []⟩,
+  ⟨[⟨1, "main", "primogeniture", "preserved"⟩, ⟨2, "main", "status", "ordinary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "firstborn", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "double", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "primogeniture", "no"⟩, ⟨2, "main", "primogeniture", "yes"⟩], [[.anyOf [.fact "בנים קודם גיור האב"], .anyOf [.fact "האב היה ישראל בלידת הבן הקודם משפחה או נכרית"]]], []⟩,
+  ⟨[⟨1, "main", "double", "yes"⟩, ⟨2, "main", "double", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "double", "no"⟩, ⟨2, "main", "allocation", "no"⟩, ⟨3, "gloss", "assignment", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recognition", "credible"⟩, ⟨2, "main", "recognition", "credible"⟩, ⟨3, "gloss", "recognition", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "evidence", "insufficient"⟩, ⟨2, "main", "double", "yes"⟩, ⟨3, "gloss", "recognition", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "examination", "required"⟩, ⟨2, "main", "share", "double"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "representation"⟩], [], []⟩
 ]
 
 private def cmChapter278 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "double", "paternal"⟩, ⟨2, "main", "maternal", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "double", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prospective", "equal"⟩, ⟨2, "main", "prospective", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cow", "leased"⟩, ⟨3, "main", "double", "yes"⟩, ⟨4, "gloss_opinion", "double", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "double"⟩], [], []⟩,
+  ⟨[⟨1, "main", "growth", "excluded"⟩, ⟨3, "main", "fruit", "changed"⟩, ⟨5, "main", "double", "yes"⟩, ⟨6, "main", "double", "no"⟩, ⟨8, "gloss", "improvement", "double"⟩, ⟨9, "gloss", "improvement", "equal"⟩], [], [⟨"improvement", "gloss", [.anyOf [.fact "מיחה הבכור והשביחו למרות מחאתו"]]⟩]⟩,
+  ⟨[⟨1, "main", "loan", "excluded"⟩, ⟨2, "gloss", "partnership", "possessed"⟩, ⟨3, "main", "debt", "uncertain"⟩, ⟨4, "main", "double", "no"⟩, ⟨6, "main", "pledge", "included"⟩, ⟨7, "gloss_opinion", "scope", "limited"⟩, ⟨8, "gloss", "pledge", "excluded"⟩, ⟨9, "main", "loan", "possessed"⟩, ⟨10, "gloss", "possession", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "main", "waiver", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "no"⟩, ⟨2, "main", "waiver", "yes"⟩, ⟨4, "main", "scope", "other"⟩], [], [⟨"waiver", "main", [.anyOf [.fact "מיחה בענבים וחלקו בשווה"]]⟩]⟩,
+  ⟨[⟨1, "main", "debt", "double"⟩, ⟨2, "main", "relinquishment", "permitted"⟩, ⟨3, "opinion", "relinquishment", "forbidden"⟩, ⟨4, "gloss", "land", "possessed"⟩, ⟨5, "gloss", "status", "prospective"⟩], [], []⟩
+]
+
+private def cmChapter279 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  ⟨[⟨1, "main", "share", "double"⟩], [], []⟩
+  ⟨[⟨1, "main", "recognition", "credible"⟩, ⟨2, "gloss", "recognition", "credible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "disinheritance", "credible"⟩, ⟨3, "gloss", "limitation", "descendants"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "credibility", "no"⟩], [], [⟨"credibility", "main", [.anyOf [.fact "אמר עבדי וחזר ואמר בני"]]⟩]⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨2, "main", "credibility", "no"⟩, ⟨3, "main", "credibility", "no"⟩], [[.anyOf [.fact "במכס אמר בני וחזר ואמר עבדי"], .anyOf [.fact "במכס אמר עבדי וחזר ואמר בני"]]], []⟩,
+  ⟨[⟨1, "main", "address", "restricted"⟩, ⟨2, "main", "address", "allowed"⟩], [], [⟨"address", "main", [.anyOf [.fact "כינוי עבדים אבא ואמא"]]⟩]⟩,
+  ⟨[⟨1, "main", "parentage", "uncertain"⟩, ⟨2, "custom", "conduct", "filial"⟩, ⟨3, "main", "sale", "forbidden"⟩, ⟨4, "main", "heir", "only"⟩, ⟨5, "main", "levirate", "permitted"⟩, ⟨6, "gloss_opinion", "release", "required"⟩, ⟨8, "gloss_opinion", "evidence", "required"⟩], [], []⟩
 ]
 
 private def cmChapter280 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  ⟨[⟨1, "main", "share", "equal"⟩], [], []⟩
+  ⟨[⟨1, "main", "presumption", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "third"⟩, ⟨4, "gloss", "restoration", "first"⟩, ⟨5, "gloss", "division", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "growth", "shared"⟩, ⟨2, "main", "growth", "individual"⟩], [], [⟨"growth", "main", [.anyOf [.fact "שבח השתות מאליו קודם מות לוי"]]⟩]⟩,
+  ⟨[⟨1, "main", "claim", "denial"⟩, ⟨2, "main", "heirs", "partition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "parallel"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "credible"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "uncertain"⟩, ⟨2, "gloss", "priority", "certain"⟩, ⟨3, "gloss", "life", "presumed"⟩, ⟨4, "gloss", "concern", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "support", "daughter"⟩, ⟨2, "gloss_opinion", "share", "quarter"⟩, ⟨3, "gloss", "share", "none"⟩, ⟨4, "gloss", "maintenance", "daughter"⟩, ⟨5, "gloss", "androgynous", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "maternal_estate", "maternal_heirs"⟩, ⟨2, "main", "paternal_estate", "paternal_heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "half"⟩, ⟨2, "main", "maternal_case", "same"⟩, ⟨3, "gloss_opinion", "division", "variant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "creditor", "none"⟩, ⟨2, "gloss", "maternal_heirs", "inherit"⟩, ⟨4, "gloss", "division", "proportional"⟩], [], []⟩
 ]
 
 private def cmChapter281 : Array Profile := #[
   {},
-  {},
+  ⟨[⟨1, "main", "succession", "fixed"⟩, ⟨2, "main", "alteration", "invalid"⟩, ⟨3, "main", "allocation", "permitted"⟩, ⟨4, "gloss", "variation", "permitted"⟩, ⟨5, "main", "declaration", "valid"⟩, ⟨6, "main", "exception", "invalid"⟩], [], []⟩,
   ⟨[⟨1, "main", "division", "valid"⟩], [], []⟩,
-  {},
-  {},
+  ⟨[⟨1, "main", "declaration", "invalid"⟩, ⟨2, "main", "declaration", "valid"⟩, ⟨3, "gloss", "declaration", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "firstborn", "protected"⟩, ⟨2, "gloss", "custom", "rejected"⟩, ⟨3, "gloss_custom", "custom", "rejected"⟩], [], []⟩,
   ⟨[⟨1, "main", "adjustment", "denied"⟩], [], []⟩,
-  {},
-  {},
+  ⟨[⟨1, "main", "allocation", "invalid"⟩, ⟨2, "opinion", "allocation", "partial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inheritance", "restricted"⟩, ⟨2, "main", "gift", "valid"⟩, ⟨3, "main", "mixed", "valid"⟩, ⟨4, "main", "timing", "one_speech"⟩, ⟨5, "main", "wording", "linked"⟩, ⟨7, "gloss_opinion", "conjunction", "required"⟩, ⟨8, "gloss", "wording", "invalid"⟩, ⟨9, "gloss", "timing", "late"⟩, ⟨10, "gloss", "debt", "primary"⟩, ⟨11, "gloss", "obligation", "enforce"⟩, ⟨12, "gloss_custom", "custom", "practiced"⟩, ⟨13, "gloss", "half_share", "included"⟩, ⟨14, "gloss", "half_share", "excluded"⟩], [], [⟨"half_share", "gloss", [.anyOf [.fact "ספרים שמועטו משטר חצי זכר והלווה עליהם"]]⟩]⟩,
   ⟨[⟨1, "main", "classification", "gift"⟩, ⟨2, "main", "classification", "gift"⟩], [], []⟩,
-  ⟨[⟨1, "main", "gift", "valid"⟩], [], []⟩
+  ⟨[⟨1, "main", "gift", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inheritance", "brother"⟩, ⟨2, "gloss", "sisters", "equal"⟩, ⟨3, "gloss", "funds", "exception"⟩, ⟨4, "gloss", "deed", "controls"⟩], [], []⟩
+]
+
+private def cmChapter282 : Array Profile := #[
+  {},
+  ⟨[⟨2, "main", "transfer", "disfavored"⟩, ⟨3, "gloss", "charity", "praised"⟩], [], []⟩
+]
+
+private def cmChapter283 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "succession", "yes"⟩, ⟨3, "gloss", "debt", "heirs"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inheritance", "yes"⟩, ⟨2, "main", "forfeiture", "permitted"⟩, ⟨3, "gloss", "gift", "limited"⟩, ⟨4, "gloss_opinion", "custody", "court"⟩, ⟨5, "gloss", "repentance", "restored"⟩, ⟨6, "gloss", "posthumous_gift", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "funds", "redemption"⟩, ⟨2, "main", "priority", "captive"⟩], [], []⟩
 ]
 
 private def cmChapter284 : Array Profile := #[
   {},
+  ⟨[⟨1, "gloss", "lineage", "presumed"⟩, ⟨2, "gloss", "proof", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "death_proof", "required"⟩, ⟨2, "main", "hearsay", "insufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "succession", "brother"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inheritance", "yes"⟩, ⟨2, "main", "identification", "yes"⟩, ⟨3, "main", "marital_status", "strict"⟩, ⟨4, "main", "property", "lenient"⟩, ⟨5, "main", "inheritance", "yes"⟩], [], []⟩
+]
+
+private def cmChapter285 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "retention", "permitted"⟩, ⟨2, "main", "departure", "voluntary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "court_management", "required"⟩, ⟨2, "gloss", "appointment", "farmers"⟩, ⟨3, "main", "share", "local"⟩, ⟨4, "gloss_opinion", "share", "limited"⟩, ⟨5, "gloss", "fruit", "all"⟩, ⟨6, "gloss", "improvement", "none"⟩, ⟨7, "main", "guardian", "disfavored"⟩, ⟨9, "gloss", "benefit", "exception"⟩, ⟨10, "gloss", "objection", "permitted"⟩, ⟨11, "gloss_opinion", "objection", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "court"⟩, ⟨2, "main", "relative", "management"⟩, ⟨3, "main", "rental", "management"⟩, ⟨6, "main", "vacancy", "preserved"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relative", "entry_denied"⟩, ⟨2, "main", "removal", "required"⟩, ⟨4, "gloss", "scope", "assets"⟩, ⟨5, "main", "purchase", "forbidden"⟩, ⟨7, "gloss", "exception", "loss"⟩, ⟨8, "gloss", "absence", "involuntary"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "court"⟩, ⟨2, "gloss", "possession", "forbidden"⟩, ⟨3, "gloss", "appointment", "permitted"⟩, ⟨4, "main", "land", "relatives"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minor_entry", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "relative_entry", "forbidden"⟩, ⟨2, "gloss", "property", "minor"⟩, ⟨3, "main", "tenancy", "forbidden"⟩, ⟨5, "gloss", "scope", "divided"⟩, ⟨6, "gloss", "undivided", "exception"⟩, ⟨7, "gloss_opinion", "fruit", "exception"⟩, ⟨8, "gloss", "guardianship", "permitted"⟩, ⟨9, "gloss", "necessity", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "land", "restricted"⟩, ⟨2, "main", "funds", "permitted"⟩, ⟨3, "gloss", "preference", "relative"⟩, ⟨4, "gloss", "credibility", "no"⟩, ⟨6, "gloss", "father", "preferred"⟩, ⟨7, "gloss", "conduct", "relevant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "captive", "same"⟩], [], []⟩
+]
+
+private def cmChapter286 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "accounting", "required"⟩, ⟨2, "main", "protest", "required"⟩, ⟨3, "gloss", "protest", "valid"⟩, ⟨4, "main", "waiver", "presumed"⟩, ⟨5, "opinion", "waiver", "disputed"⟩], [], []⟩,
+  ⟨[⟨2, "main", "clothing", "permitted"⟩, ⟨3, "main", "objection", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "funding", "common"⟩, ⟨2, "main", "division", "later"⟩, ⟨3, "gloss", "dowry", "individual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gifts", "common"⟩, ⟨2, "main", "gifts", "individual"⟩], [[.anyOf [.fact "המשתה על חשבון האב"], .anyOf [.fact "המשתה על חשבון הבן"]]], []⟩,
+  ⟨[⟨1, "main", "ownership", "recipient"⟩, ⟨2, "main", "shared_gift", "all"⟩, ⟨4, "main", "gift", "common"⟩], [], []⟩
+]
+
+private def cmChapter287 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "gain", "common"⟩, ⟨2, "main", "notice", "required"⟩, ⟨3, "main", "notice", "required"⟩, ⟨4, "gloss", "forum", "witnesses"⟩, ⟨5, "gloss", "forum", "court"⟩, ⟨6, "gloss", "waiver", "required"⟩], [], [⟨"forum", "gloss", [.anyOf [.fact "אחים המודיעים על השבחה לעצמם"]]⟩]⟩,
+  ⟨[⟨1, "main", "profit", "individual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "occupation", "improvement"⟩, ⟨2, "main", "improvement", "shared"⟩, ⟨3, "main", "improvement", "tenant"⟩], [[.anyOf [.fact "האחים גדולים"], .anyOf [.fact "נודע שהאחים קטנים"]]], []⟩
+]
+
+private def cmChapter288 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "valuation", "required"⟩, ⟨2, "gloss_opinion", "elder", "exception"⟩, ⟨3, "main", "clothing", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "invalid"⟩, ⟨2, "main", "repartition", "required"⟩, ⟨3, "gloss", "cash", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter289 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "allocation", "best"⟩, ⟨2, "gloss_opinion", "lots", "required"⟩, ⟨3, "main", "objection", "no"⟩, ⟨5, "main", "objection", "yes"⟩, ⟨6, "gloss", "guardian", "sale_restricted"⟩], [], [⟨"objection", "main", [.anyOf [.fact "גדלו לאחר חלוקת בית דין"]]⟩]⟩,
   {},
   {},
-  ⟨[⟨1, "main", "succession", "brother"⟩], [], []⟩
+  {},
+  ⟨[⟨1, "main", "accounting", "required"⟩], [], []⟩
 ]
 
 private def cmChapter290 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "appointment", "required"⟩, ⟨2, "main", "court_appointment", "required"⟩, ⟨3, "gloss", "court_discretion", "required"⟩, ⟨4, "gloss_opinion", "qualifications", "required"⟩, ⟨5, "gloss", "authority", "limited"⟩, ⟨6, "main", "designation", "permitted"⟩, ⟨7, "gloss", "wording", "guardianship"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "forbidden"⟩, ⟨2, "gloss", "appointment", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "inventory", "required"⟩, ⟨2, "main", "accounting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "clothing", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "required"⟩, ⟨2, "main", "retention", "required"⟩, ⟨3, "main", "removal", "required"⟩, ⟨4, "gloss_opinion", "removal", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "removal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "supervision", "required"⟩, ⟨2, "main", "benefit", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "appointment", "exempt"⟩, ⟨2, "gloss_opinion", "appointment", "required"⟩, ⟨3, "main", "investment", "safe"⟩, ⟨5, "main", "security", "required"⟩, ⟨6, "gloss_opinion", "reputation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "court"⟩, ⟨2, "gloss", "scope", "no_guardian"⟩, ⟨3, "gloss", "guardian", "authorized"⟩, ⟨4, "gloss", "purchaser", "obligation"⟩, ⟨5, "main", "market_exception", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "risky_transport", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "permitted"⟩, ⟨2, "gloss", "sale", "permitted"⟩, ⟨3, "main", "speculation", "forbidden"⟩, ⟨4, "gloss_opinion", "speculation", "permitted"⟩, ⟨5, "main", "exchange", "permitted"⟩, ⟨6, "gloss", "self_purchase", "forbidden"⟩, ⟨7, "gloss", "purchase", "valid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "litigation", "forbidden"⟩, ⟨3, "main", "judgment", "valid"⟩, ⟨4, "gloss", "representation", "required"⟩, ⟨6, "gloss", "defense", "permitted"⟩, ⟨8, "gloss", "claim", "limited"⟩, ⟨9, "gloss", "pleading", "priority"⟩], [], []⟩,
+  ⟨[⟨1, "main", "emancipation", "forbidden"⟩, ⟨2, "main", "sale", "permitted"⟩, ⟨3, "gloss", "authorization", "required"⟩, ⟨4, "gloss", "permission", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tithing", "consumption"⟩, ⟨2, "main", "surplus", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "education", "required"⟩, ⟨2, "main", "charity", "forbidden"⟩, ⟨4, "main", "reputation", "exception"⟩, ⟨5, "main", "means", "considered"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return_and_oath", "required"⟩, ⟨2, "main", "doubt_oath", "exempt"⟩, ⟨3, "gloss_opinion", "oath", "required"⟩, ⟨4, "gloss", "oath", "exception"⟩, ⟨5, "gloss", "minors", "oath"⟩, ⟨6, "main", "certain_oath", "required"⟩, ⟨7, "main", "loss", "oath"⟩, ⟨8, "main", "doubt_oath", "required"⟩], [], [⟨"doubt_oath", "main", [.anyOf [.fact "מינהו אבי היתומים"]]⟩]⟩,
+  ⟨[⟨1, "main", "accounting", "exempt"⟩, ⟨2, "gloss", "accounting", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "minimum_claim", "required"⟩, ⟨2, "main", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "theft", "exempt"⟩, ⟨2, "main", "negligence", "liable"⟩, ⟨3, "gloss", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  ⟨[⟨1, "main", "guardian", "appoint"⟩], [], []⟩
+  ⟨[⟨1, "main", "appointment", "father_or_court"⟩, ⟨2, "gloss", "prior_activity", "none"⟩, ⟨3, "main", "withdrawal", "permitted"⟩, ⟨4, "gloss", "equivalent_start", "activity"⟩, ⟨5, "main", "withdrawal", "forbidden"⟩, ⟨6, "main", "departure", "exception"⟩], [], [⟨"withdrawal", "main", [.anyOf [.fact "אפוטרופוס שנשאר בעיר"]]⟩]⟩,
+  ⟨[⟨1, "main", "guardianship", "yes"⟩, ⟨2, "a", "oath", "exempt"⟩, ⟨3, "b", "oath", "required"⟩, ⟨4, "gloss", "benefit", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reimbursement", "exempt"⟩, ⟨2, "gloss", "loan", "required"⟩, ⟨3, "gloss", "charity", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withholding", "forbidden"⟩, ⟨2, "gloss", "adults", "objection"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guardian", "appoint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "forbidden"⟩, ⟨2, "gloss", "oath", "collection"⟩], [], []⟩
 ]
 
 private def cmChapter291 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שומר חנם"], .anyOf [.fact "גניבה", .fact "אבידה", .fact "פשיעה"]]⟩]⟩,
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "custody", "unpaid"⟩, ⟨2, "main", "custody", "no"⟩, ⟨3, "main", "ban", "permitted"⟩, ⟨4, "main", "negligence", "yes"⟩, ⟨5, "main", "payment", "required"⟩, ⟨6, "gloss", "liability", "limited"⟩, ⟨7, "gloss", "road", "custody"⟩, ⟨8, "gloss_opinion", "road", "disputed"⟩], [[.anyOf [.fact "אמר רק הנח לפניך או הנח סתם או הבית לפניך"], .anyOf [.fact "הסכים לשמור במפורש", .fact "אמר הנח לפני"]]], []⟩,
+  ⟨[⟨1, "main", "custody", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "value", "limited"⟩, ⟨2, "main", "damage", "gold"⟩, ⟨3, "gloss", "claim", "direct"⟩], [], []⟩,
+  ⟨[⟨1, "a", "liability", "liable"⟩, ⟨2, "b", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "negligence", "yes"⟩, ⟨2, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "main", "liability", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "main", "liability", "liable"⟩], [[.anyOf [.fact "מתה שם כדרכה"], .anyOf [.fact "טרפה זאב", .fact "נגנבה משם"]]], [⟨"liability", "main", [.anyOf [.fact "פשע ויצאה לאגם"], .anyOf [.fact "מתה שם כדרכה", .fact "טרפה זאב", .fact "נגנבה משם"]]⟩]⟩,
   ⟨[⟨1, "main", "negligence", "yes"⟩, ⟨2, "main", "liability", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נטרפה בהמת שומר חינם"]]⟩]⟩,
+  ⟨[⟨2, "gloss_opinion", "storage", "risk"⟩, ⟨3, "gloss", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "negligence", "yes"⟩, ⟨2, "main", "payment", "liable"⟩, ⟨3, "main", "personal_standard", "rejected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "storage", "burial"⟩, ⟨2, "main", "wall", "forbidden"⟩, ⟨4, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burial", "deferred"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "burial", "deferred"⟩, ⟨4, "gloss_opinion", "scholar_exception", "extended"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agreement", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "storage", "burial"⟩, ⟨2, "main", "burial", "exempt"⟩, ⟨3, "gloss", "storage", "local"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delegation", "permitted"⟩, ⟨2, "main", "burial", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "secure"⟩, ⟨2, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "family", "permitted"⟩, ⟨2, "gloss", "family", "permitted"⟩, ⟨3, "main", "delegation", "negligent"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨5, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "customary_transfer", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨4, "gloss", "oaths", "both"⟩, ⟨5, "gloss", "oath", "second"⟩], [], []⟩,
+  ⟨[⟨1, "main", "delegation", "family"⟩, ⟨2, "gloss", "insolvency", "condition"⟩, ⟨3, "a", "owner", "liable"⟩, ⟨4, "b", "owner", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "servant", "exempt"⟩, ⟨4, "main", "benefit_payment", "exempt"⟩, ⟨5, "main", "negligence", "liable"⟩, ⟨7, "main", "warning", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "restricted"⟩, ⟨2, "main", "quality", "better"⟩, ⟨3, "gloss", "liability", "exempt"⟩, ⟨4, "main", "liability", "exempt"⟩, ⟨5, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שומר חינם באונס"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שכר או שאל את הבעלים"]]⟩]⟩
+]
+
+private def cmChapter292 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "use", "forbidden"⟩, ⟨2, "main", "status", "robber"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "main", "liability", "exempt"⟩, ⟨7, "gloss", "restoration", "required"⟩], [], [⟨"liability", "main", [.anyOf [.fact "הגביה לצורך תשמיש וטרם השתמש"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "limited"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "purse_liability", "uncertain"⟩], [], [⟨"liability", "main", [.anyOf [.fact "חבית שנשברה"], .anyOf [.fact "נטל רביעית"], .anyOf [.fact "לשם נטילת רביעית"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "full"⟩, ⟨3, "main", "liability", "partial"⟩], [[.anyOf [.fact "יין שהחמיץ מחמת החיסרון"], .anyOf [.fact "שאר פירות"]]], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "robber"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "gloss", "negligence", "liable"⟩, ⟨4, "gloss", "liability", "liable"⟩, ⟨5, "gloss", "liability", "exempt"⟩], [[.anyOf [.fact "טלטל לצורכו ונשברה"], .anyOf [.fact "טלטל לצורך החבית ונשברה"]]], [⟨"liability", "gloss", [.anyOf [.fact "אונס מחמת שינוי מקום אחרי שהניחה"]]⟩]⟩,
+  ⟨[⟨1, "main", "use", "permitted"⟩, ⟨2, "main", "status", "paid"⟩, ⟨3, "main", "force_majeure", "liable"⟩, ⟨4, "main", "use", "forbidden"⟩, ⟨5, "main", "liability", "exempt"⟩, ⟨6, "main", "use", "forbidden"⟩, ⟨7, "main", "liability", "exempt"⟩, ⟨9, "main", "merchant", "limited"⟩, ⟨10, "gloss", "money_type", "limit"⟩, ⟨11, "gloss", "profit", "exempt"⟩, ⟨12, "gloss", "profit", "due"⟩, ⟨13, "gloss", "notice", "exception"⟩], [[.anyOf [.fact "מעות אצל בעל בית שאינו כשולחני"], .anyOf [.fact "מעות אצל שולחני או חנווני"]]], [⟨"profit", "gloss", [.anyOf [.fact "הרוויח במעות לעצמו"]]⟩, ⟨"use", "main", [.anyOf [.fact "מעות אצל שולחני או חנווני"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נתן לגנבים את הפיקדון להציל עצמו"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "הציל עצמו בממון פדיון שבויים בלי ממון אחר"]]⟩]⟩,
+  ⟨[⟨1, "main", "mixing", "forbidden"⟩, ⟨2, "gloss", "claim", "rejected"⟩, ⟨3, "gloss", "loss", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shrinkage", "annual"⟩], [], []⟩,
+  ⟨[⟨2, "main", "shrinkage", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deduction", "oil"⟩, ⟨2, "main", "sediment", "exempt"⟩, ⟨3, "main", "absorption", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "negligence", "yes"⟩, ⟨2, "main", "payment", "unconditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "handling", "forbidden"⟩, ⟨3, "main", "sale", "court"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "court"⟩], [], []⟩,
+  ⟨[⟨1, "main", "handling", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "handling", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "third_party"⟩, ⟨2, "main", "custody", "paid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scroll", "air"⟩, ⟨2, "main", "reading", "permitted"⟩, ⟨3, "main", "reading", "forbidden"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨5, "gloss", "reading", "forbidden"⟩, ⟨6, "gloss", "reading", "permitted"⟩], [[.anyOf [.fact "עם הארץ"], .anyOf [.fact "תלמיד חכם שאין לו ספר כזה"]]], []⟩,
+  ⟨[⟨1, "main", "airing", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "handling", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter293 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  ⟨[⟨1, "main", "agreement", "binding"⟩], [], []⟩
+  ⟨[⟨1, "main", "demand", "limited"⟩, ⟨2, "main", "acceptance", "required"⟩, ⟨3, "gloss", "liability", "continues"⟩, ⟨4, "main", "premature_return", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "settled"⟩, ⟨2, "main", "return", "desert"⟩], [], [⟨"return", "main", [.anyOf [.fact "הפקיד ביישוב והביא למדבר"]]⟩]⟩,
+  ⟨[⟨1, "main", "transport", "forbidden"⟩, ⟨3, "gloss", "force_majeure", "claim"⟩, ⟨4, "gloss_opinion", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "recall", "permitted"⟩, ⟨4, "main", "recall", "forbidden"⟩, ⟨5, "main", "liability", "liable"⟩, ⟨7, "opinion", "dissent", "recall"⟩, ⟨8, "main", "recall", "forbidden"⟩, ⟨9, "main", "liability", "liable"⟩], [], []⟩
 ]
 
 private def cmChapter294 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "denial", "robbery"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "exception", "absent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "payment", "required"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "gloss_opinion", "oath", "scope"⟩, ⟨5, "gloss", "oath", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "required"⟩, ⟨2, "main", "evidence", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "credibility", "guardian"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agreement", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "pursuit", "optional"⟩, ⟨3, "main", "pursuit", "guardian"⟩, ⟨4, "gloss", "broker", "claim"⟩, ⟨5, "gloss", "debt", "setoff"⟩, ⟨6, "gloss_opinion", "claim", "disputed"⟩], [[.anyOf [.fact "שומר שכר"], .anyOf [.fact "שומר חינם"]]], []⟩
+]
+
+private def cmChapter295 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "payment", "without_oath"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "payment", "after_oath"⟩, ⟨4, "main", "valuation", "oath"⟩, ⟨5, "main", "proof", "value"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exemption"⟩, ⟨2, "main", "oath", "possession"⟩, ⟨3, "gloss", "payment", "required"⟩, ⟨4, "gloss", "external_gain", "acquired"⟩, ⟨5, "gloss", "intrinsic_gain", "excluded"⟩], [], [⟨"oath", "main", [.anyOf [.fact "שומר שדינו בשבועה"]]⟩]⟩,
+  ⟨[⟨1, "opinion", "oath", "minimum"⟩], [], []⟩
+]
+
+private def cmChapter296 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "gloss_opinion", "migo", "permitted"⟩, ⟨3, "gloss", "migo", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "denial", "oath"⟩, ⟨2, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return_claim", "permitted"⟩, ⟨2, "main", "proof", "required"⟩, ⟨3, "main", "doubt_rule", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "deposit", "no"⟩, ⟨2, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stipulation", "valid"⟩, ⟨2, "main", "acquisition", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "guardian"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "heset"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "admitted"⟩, ⟨2, "main", "condition", "unknown"⟩, ⟨3, "main", "oath", "required"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨6, "gloss", "knowledge", "required"⟩], [], []⟩
+]
+
+private def cmChapter297 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "deposit_denial", "yes"⟩, ⟨2, "main", "repurchase_claim", "no"⟩, ⟨3, "gloss", "production", "required"⟩, ⟨4, "gloss", "oath", "required"⟩, ⟨5, "main", "heir_claim", "required"⟩, ⟨6, "main", "judicial_discretion", "required"⟩, ⟨7, "gloss", "liability", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter298 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "agreement", "binding"⟩], [], []⟩
+  ⟨[⟨1, "main", "payment", "required"⟩, ⟨2, "main", "oath_effect", "payment"⟩, ⟨3, "main", "owner", "claim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "admitted"⟩, ⟨2, "gloss", "liability", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter299 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "partition", "forbidden"⟩, ⟨3, "gloss", "joint_deposit", "exception"⟩], [], []⟩
+]
+
+private def cmChapter300 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "heavenly"⟩, ⟨3, "main", "court_liability", "exempt"⟩, ⟨4, "main", "custody", "guardian"⟩, ⟨5, "gloss_opinion", "custody", "court"⟩, ⟨6, "main", "liability", "exempt"⟩, ⟨7, "gloss_opinion", "heavenly", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "indefinite"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "both"⟩, ⟨2, "gloss", "liability", "exempt"⟩, ⟨3, "gloss", "heavenly", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "both"⟩, ⟨2, "main", "custody", "indefinite"⟩], [], []⟩
+]
+
+private def cmChapter301 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "negligence", "exempt"⟩, ⟨3, "gloss", "ruling", "exempt"⟩, ⟨4, "main", "oath", "required"⟩, ⟨6, "gloss_opinion", "opinion", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "exempt"⟩, ⟨2, "main", "oath", "required"⟩], [], [⟨"oath", "main", [.anyOf [.fact "הדברים שאין נשבעים עליהם בפני עצמם"]]⟩]⟩,
+  ⟨[⟨1, "main", "oath_torah", "exempt"⟩, ⟨2, "main", "oath_heset", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "classification", "land"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "gloss", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "מעות עניים או פדיון שבויים שנגנבו בפשיעתו"]]⟩]⟩,
+  {},
+  ⟨[⟨1, "main", "custody", "standard"⟩, ⟨2, "main", "use", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss", "sanctity", "same"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custody", "intended"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "exemption", "conditional"⟩], [], []⟩
+]
+
+private def cmChapter302 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "gender", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "gloss_opinion", "oath", "exempt"⟩], [], []⟩
 ]
 
 private def cmChapter303 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "status", "paid"⟩, ⟨2, "gloss_opinion", "status", "paid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "theft", "liable"⟩, ⟨2, "opinion", "theft", "liable"⟩, ⟨3, "main", "rescue", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "force_majeure", "exempt"⟩, ⟨3, "gloss", "fire", "exception"⟩, ⟨4, "gloss", "proof", "required"⟩, ⟨5, "gloss", "liability", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "attack", "avoidable"⟩, ⟨2, "main", "force_majeure", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "limited"⟩, ⟨3, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨4, "main", "force_majeure", "yes"⟩, ⟨5, "main", "force_majeure", "no"⟩, ⟨6, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rescue", "required"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "hiring", "required"⟩, ⟨4, "main", "liability", "liable"⟩], [[.anyOf [.fact "שומר חינם"], .anyOf [.fact "שומר שכר"]]], []⟩,
+  ⟨[⟨1, "main", "reimbursement", "oath"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "gloss_opinion", "liability", "liable"⟩], [[.anyOf [.fact "אפשר היה להציל ברועים ומקלות"], .anyOf [.fact "ידוע שלא יכול היה להציל"]]], []⟩,
+  ⟨[⟨1, "main", "crossing", "negligent"⟩, ⟨3, "main", "liability", "liable"⟩], [], []⟩,
   ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [[.anyOf [.fact "מתה כדרכה"], .anyOf [.fact "סיגפה ומתה"]]], [⟨"liability", "main", [.anyOf [.fact "מתה כדרכה", .fact "סיגפה ומתה"]]⟩]⟩,
-  ⟨[⟨1, "main", "event", "force_majeure"⟩], [], []⟩
+  ⟨[⟨1, "main", "event", "force_majeure"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [[.anyOf [.fact "מתה כדרכה בהר או באגם"], .anyOf [.fact "נגנבה מהאגם ומתה בבית הגנב"]]], []⟩
+]
+
+private def cmChapter304 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "relief", "oath"⟩, ⟨3, "main", "analogy", "breakage"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "negligence", "yes"⟩, ⟨2, "main", "damages", "full"⟩, ⟨3, "gloss", "opinion", "disagreement"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "four"⟩, ⟨2, "main", "valuation", "three"⟩, ⟨3, "gloss", "valuation", "days"⟩, ⟨4, "gloss", "replacement", "forbidden"⟩, ⟨5, "gloss", "replacement", "permitted"⟩, ⟨6, "gloss", "scope", "other"⟩, ⟨7, "gloss", "payment", "required"⟩], [], [⟨"replacement", "gloss", [.anyOf [.fact "שבר ביום השוק"], .anyOf [.fact "אין לחנווני יין אחר למכור"]]⟩, ⟨"valuation", "main", [.anyOf [.fact "סבל שבר חבית לחנווני וחייב לשלם"]]⟩]⟩,
+  ⟨[⟨1, "main", "status", "unpaid"⟩], [], []⟩
 ]
 
 private def cmChapter305 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "denial_oath", "heset"⟩, ⟨2, "main", "choice", "oath_or_pay"⟩, ⟨3, "main", "oath", "full"⟩, ⟨4, "main", "oath", "possession"⟩], [[.anyOf [.fact "טען אונס ובא להיפטר"], .anyOf [.fact "טען גניבה או פשיעה ומשלם"]]], []⟩,
+  ⟨[⟨1, "main", "payment", "required"⟩, ⟨2, "main", "pursuit", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condition", "binding"⟩, ⟨2, "gloss", "liability", "exempt"⟩], [], []⟩,
   {},
+  ⟨[⟨1, "main", "safekeeping", "reciprocal"⟩, ⟨2, "gloss_opinion", "scope", "loans"⟩, ⟨3, "main", "status", "owner_present"⟩, ⟨4, "gloss_opinion", "exception", "timing"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner_present", "yes"⟩, ⟨3, "gloss", "owner_present", "limited"⟩], [], []⟩
+]
+
+private def cmChapter306 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩
+  ⟨[⟨1, "main", "status", "unpaid"⟩, ⟨2, "main", "status", "paid"⟩, ⟨3, "gloss", "liability", "exempt"⟩], [[.anyOf [.fact "אמר טול את שלך והבא מעות או גמרתיו"], .anyOf [.fact "אמר הבא מעות וטול את שלך"]]], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨3, "gloss", "builder", "liable"⟩, ⟨4, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "artisan_payment", "materials_or_cost"⟩, ⟨2, "main", "artisan_fee", "gain"⟩, ⟨3, "gloss", "cost", "calculation"⟩, ⟨4, "main", "demand", "rejected"⟩, ⟨5, "main", "demand", "rejected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "gloss", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "ניבל הטבח"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "gloss", "doubt", "rule"⟩, ⟨4, "gloss", "fee", "withheld"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "gloss_opinion", "liability", "liable"⟩, ⟨5, "gloss", "ruling", "first"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שולחני אישר דינר רע"], .anyOf [.fact "הסתמכות מפורשת או ניכרת"]]⟩]⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dismissal", "required"⟩, ⟨2, "gloss_opinion", "scope", "private"⟩, ⟨3, "main", "dismissal", "required"⟩, ⟨4, "gloss", "absence", "brief"⟩, ⟨5, "main", "errors", "dismissal"⟩, ⟨6, "gloss_opinion", "notice", "required"⟩, ⟨7, "gloss", "hire", "required"⟩, ⟨8, "gloss", "liability", "liable"⟩, ⟨9, "gloss", "custom", "controls"⟩], [], []⟩
+]
+
+private def cmChapter307 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "status", "paid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "start", "acquisition"⟩, ⟨2, "opinion", "start", "relinquishment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sublease", "forbidden"⟩, ⟨2, "main", "liability", "delegation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recipient", "owner"⟩, ⟨2, "main", "recipient", "tenant"⟩], [], [⟨"recipient", "main", [.anyOf [.fact "שוכר שהשאיל והשואל חייב בתשלום"]]⟩]⟩,
+  ⟨[⟨2, "opinion", "liability", "exempt"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "gloss", "ruling", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prior_use", "forbidden"⟩], [], []⟩
 ]
 
 private def cmChapter308 : Array Profile := #[
   {},
-  {},
+  ⟨[⟨1, "main", "substitute_woman", "forbidden"⟩, ⟨2, "gloss", "scope", "initial"⟩, ⟨3, "gloss", "liability", "exempt"⟩, ⟨4, "gloss_opinion", "liability", "disputed"⟩, ⟨5, "gloss", "custom", "controls"⟩, ⟨6, "main", "substitute_man", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "main", "rider", "any_woman"⟩], [], []⟩,
   ⟨[⟨1, "main", "renter_provisions", "journey"⟩, ⟨3, "main", "owner_objection", "permitted"⟩, ⟨4, "main", "owner_provisions", "day"⟩, ⟨5, "main", "renter_objection", "permitted"⟩, ⟨7, "main", "owner_provisions", "journey"⟩, ⟨8, "main", "owner_provisions", "custom"⟩], [], [⟨"owner_provisions", "main", [.anyOf [.fact "שוכר סתם"]]⟩]⟩,
   ⟨[⟨1, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "main", "liability", "exempt"⟩], [[.anyOf [.fact "שכרה לחטים", .fact "שכרה לתבואה והביא תבן במשקלה"], .anyOf [.fact "שכרה לשעורים והביא חטים במשקלן"]]], []⟩,
-  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "extra_fare", "due"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שכרה למשקל ידוע"], .anyOf [.fact "הוסיף על המשא"], .anyOf [.fact "מתה"]]⟩]⟩
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "extra_fare", "due"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שכרה למשקל ידוע"], .anyOf [.fact "הוסיף על המשא"], .anyOf [.fact "מתה"]]⟩]⟩,
+  ⟨[⟨1, "main", "load", "custom"⟩, ⟨2, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss", "status", "robber"⟩, ⟨3, "gloss", "status", "lawful"⟩, ⟨4, "gloss", "status", "robber"⟩, ⟨5, "gloss", "rescue_status", "lawful"⟩], [], [⟨"status", "gloss", [.anyOf [.fact "לקח חמור למלאכתו בלי רשות"]]⟩]⟩
 ]
 
 private def cmChapter309 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [[.anyOf [.fact "הוחלקה"], .anyOf [.fact "הוחמה"]]], [⟨"liability", "main", [.anyOf [.fact "שכר להר והוליך בבקעה"], .anyOf [.fact "הוחלקה", .fact "הוחמה"]]⟩]⟩,
   ⟨[⟨1, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨5, "main", "liability", "liable"⟩, ⟨6, "main", "exhaustion", "liable"⟩, ⟨7, "main", "climate", "liable"⟩], [[.anyOf [.fact "הוחלקה"], .anyOf [.fact "הוחמה"]]], [⟨"liability", "main", [.anyOf [.fact "שכר לבקעה והוליך בהר"], .anyOf [.fact "הוחלקה", .fact "הוחמה"]]⟩]⟩,
-  {},
-  {},
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss", "load", "exception"⟩, ⟨3, "gloss", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "tenant", "exempt"⟩, ⟨2, "main", "owner", "remedy"⟩, ⟨3, "gloss_opinion", "workers", "exempt"⟩, ⟨4, "main", "workers", "conditional"⟩, ⟨5, "main", "liability", "shared"⟩], [], []⟩,
   ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [[.anyOf [.fact "שכר לדוש בקטנית ודש בתבואה"], .anyOf [.fact "שכר לדוש בתבואה ודש בקטנית"]]], [⟨"liability", "main", [.anyOf [.fact "הוחלקה"], .anyOf [.fact "שכר לדוש בקטנית ודש בתבואה", .fact "שכר לדוש בתבואה ודש בקטנית"]]⟩]⟩
+]
+
+private def cmChapter310 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "illness", "trigger"⟩, ⟨2, "gloss", "usable", "condition"⟩, ⟨3, "main", "rent", "full"⟩, ⟨5, "main", "replacement", "required"⟩, ⟨6, "main", "refund", "required"⟩, ⟨7, "main", "replacement", "required"⟩, ⟨8, "main", "sale", "limit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "replacement", "purchase"⟩, ⟨2, "main", "replacement", "hire"⟩, ⟨3, "main", "replacement", "complaint"⟩, ⟨4, "main", "replacement", "exempt"⟩, ⟨5, "gloss_opinion", "replacement", "disputed"⟩, ⟨7, "gloss", "rent", "none"⟩], [], [⟨"replacement", "main", [.anyOf [.fact "חמור מסוים מת בחצי הדרך"], .anyOf [.fact "שכרו לרכיבה או לכלי זכוכית"]]⟩]⟩,
+  ⟨[⟨1, "main", "rate", "daily"⟩, ⟨2, "main", "term", "fixed"⟩, ⟨3, "main", "custom", "equal"⟩], [], []⟩
+]
+
+private def cmChapter311 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "full"⟩, ⟨3, "gloss", "hire", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "full"⟩, ⟨3, "main", "deduction", "required"⟩, ⟨4, "gloss_opinion", "payment", "partial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "refund", "no"⟩, ⟨2, "main", "payment", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "half"⟩, ⟨2, "main", "division", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rent", "full"⟩, ⟨2, "main", "substitution", "complaint"⟩, ⟨3, "gloss", "fee", "required"⟩, ⟨4, "main", "sale", "complaint"⟩], [], []⟩
 ]
 
 private def cmChapter312 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "eviction", "forbidden"⟩, ⟨2, "main", "sale", "subject"⟩, ⟨3, "gloss", "eviction", "permitted"⟩, ⟨4, "main", "eviction", "forbidden"⟩, ⟨5, "gloss", "protection", "extended"⟩, ⟨6, "gloss", "request", "preferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "forbidden"⟩, ⟨2, "main", "recovery", "permitted"⟩], [], [⟨"recovery", "main", [.anyOf [.fact "מכר בית ממושכן בתנאי פדיון שנתי"]]⟩]⟩,
+  ⟨[⟨1, "main", "term", "minimum"⟩], [], []⟩,
   ⟨[⟨1, "main", "eviction", "denied"⟩, ⟨3, "main", "eviction", "allowed"⟩, ⟨4, "main", "eviction", "denied"⟩], [], [⟨"eviction", "main", [.anyOf [.fact "שכירות סתם בעיירות"], .anyOf [.fact "ימות החמה", .fact "מהחג עד הפסח"]]⟩]⟩,
   ⟨[⟨1, "main", "eviction", "delayed"⟩, ⟨2, "main", "notice", "year"⟩, ⟨3, "main", "notice", "year"⟩, ⟨4, "main", "notice", "three_years"⟩], [[.anyOf [.fact "בית בכרך"], .anyOf [.fact "חנות"]]], [⟨"notice", "main", [.anyOf [.fact "בית בכרך", .fact "חנות"]]⟩]⟩,
   ⟨[⟨1, "main", "tenant_notice", "month"⟩, ⟨2, "main", "tenant_notice", "year"⟩, ⟨4, "main", "rent", "due"⟩, ⟨5, "main", "substitution", "allowed"⟩, ⟨6, "main", "acceptance", "not_required"⟩], [[.anyOf [.fact "בעיירות"], .anyOf [.fact "בכרכים"]]], [⟨"tenant_notice", "main", [.anyOf [.fact "בעיירות", .fact "בכרכים"]]⟩]⟩,
   ⟨[⟨1, "main", "eviction", "allowed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rent", "adjustable"⟩, ⟨2, "main", "rent", "adjustable"⟩, ⟨3, "main", "notice", "scope"⟩, ⟨4, "main", "rent", "original"⟩, ⟨5, "gloss", "term", "fixed"⟩, ⟨6, "gloss", "eviction", "permitted"⟩], [], [⟨"rent", "main", [.anyOf [.fact "שכירות הטעונה הודעה"], .anyOf [.fact "הוקרו הבתים", .fact "הוזלו הבתים"]]⟩]⟩,
+  ⟨[⟨1, "main", "rent", "fixed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eviction", "permitted"⟩, ⟨2, "main", "eviction", "forbidden"⟩], [], [⟨"eviction", "main", [.anyOf [.fact "נפל בית המשכיר בתוך השכירות"]]⟩]⟩,
+  ⟨[⟨1, "main", "eviction", "forbidden"⟩, ⟨2, "main", "eviction", "permitted"⟩], [[.anyOf [.fact "ידע מראש והיה יכול להודיע"], .anyOf [.fact "נזדמנה אשה כעת ונושאה מיד"]]], []⟩,
+  ⟨[⟨1, "main", "notice", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "custom", "controls"⟩, ⟨2, "gloss", "dispute", "vacancy"⟩, ⟨3, "gloss", "departure", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "leap_month", "owner"⟩, ⟨2, "gloss", "leap_month", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "gloss", "possession", "owner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "permitted"⟩, ⟨2, "main", "replacement", "required"⟩, ⟨3, "main", "rebuilding", "exempt"⟩, ⟨4, "gloss", "occupancy", "denied"⟩, ⟨5, "main", "rent", "prorated"⟩, ⟨6, "gloss", "demand", "rejected"⟩, ⟨7, "opinion", "scope", "total"⟩, ⟨8, "main", "repair", "required"⟩, ⟨9, "main", "replacement", "required"⟩, ⟨10, "main", "size", "required"⟩, ⟨11, "gloss", "substitution", "forbidden"⟩, ⟨12, "main", "equivalent", "required"⟩, ⟨13, "gloss", "design", "required"⟩, ⟨14, "main", "changes", "bilateral"⟩, ⟨15, "gloss", "fire", "loss"⟩], [], []⟩,
+  ⟨[⟨1, "main", "replacement", "required"⟩, ⟨2, "main", "repair", "required"⟩, ⟨3, "main", "occupancy", "required"⟩, ⟨4, "main", "rebuilding", "exempt"⟩, ⟨5, "gloss", "rebuilding", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "residence_location", "uncertain"⟩, ⟨2, "main", "occupancy", "forbidden"⟩, ⟨3, "main", "eviction", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lease", "vine"⟩, ⟨3, "main", "support", "replacement"⟩, ⟨4, "gloss", "scope", "same"⟩, ⟨5, "gloss", "replacement", "exempt"⟩, ⟨6, "gloss", "replacement", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter313 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "rent", "fixed"⟩], [], []⟩
+  ⟨[⟨1, "main", "inclusions", "custom"⟩, ⟨2, "custom", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stable", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "manure", "tenant"⟩, ⟨2, "main", "removal", "required"⟩, ⟨3, "custom", "custom", "controls"⟩, ⟨4, "custom", "scope", "tenant_animals"⟩, ⟨5, "main", "manure", "owner"⟩, ⟨6, "gloss", "manure", "collector"⟩], [], [⟨"manure", "main", [.anyOf [.fact "זבל בחצר שכורה"]]⟩]⟩,
+  ⟨[⟨1, "main", "ashes", "tenant"⟩, ⟨2, "gloss", "ashes", "tenant"⟩], [], []⟩
 ]
 
 private def cmChapter314 : Array Profile := #[
@@ -14001,20 +17666,193 @@ private def cmChapter314 : Array Profile := #[
   ⟨[⟨1, "main", "expenses", "tenant"⟩, ⟨2, "main", "expenses", "tenant"⟩, ⟨3, "main", "expenses", "tenant"⟩, ⟨4, "main", "custom", "binding"⟩], [], []⟩
 ]
 
+private def cmChapter315 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "acquisition", "land"⟩, ⟨2, "gloss", "overcharge", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lease_capacity", "limited"⟩, ⟨2, "main", "exception", "right"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter316 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sublease", "limited"⟩, ⟨2, "main", "priority", "owner"⟩, ⟨4, "gloss", "prevention", "permitted"⟩, ⟨5, "gloss", "eviction", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "additional_occupant", "household"⟩, ⟨2, "main", "outsider", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sublease", "permitted"⟩, ⟨2, "opinion", "scope", "limited"⟩, ⟨3, "gloss", "household", "size"⟩, ⟨4, "main", "condition", "expands"⟩], [], []⟩
+]
+
+private def cmChapter317 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "claim"⟩, ⟨5, "main", "proof", "tenant"⟩, ⟨6, "main", "oath", "tenant"⟩, ⟨7, "main", "proof", "tenant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "tenant"⟩, ⟨2, "main", "oath", "owner"⟩, ⟨3, "gloss", "credibility", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "proof", "owner"⟩, ⟨2, "opinion", "removal", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "possession", "claim"⟩, ⟨3, "main", "evidence", "limited"⟩], [], []⟩
+]
+
+private def cmChapter318 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "cash"⟩, ⟨2, "main", "service", "original"⟩, ⟨3, "main", "demand", "sale"⟩], [], []⟩
+]
+
+private def cmChapter319 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "removal", "permitted"⟩, ⟨2, "gloss_opinion", "notice", "required"⟩, ⟨3, "gloss", "liability", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter320 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rent", "equivalence"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "sharecropper"⟩, ⟨2, "gloss", "contract", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cost", "owner"⟩, ⟨2, "main", "cost", "worker"⟩, ⟨3, "opinion", "tenant", "exempt"⟩, ⟨4, "opinion", "tenant", "exempt"⟩], [[.anyOf [.fact "נצרך לסייג הארץ"], .anyOf [.fact "שמירה יתירה"]]], []⟩,
+  ⟨[⟨1, "main", "harvest", "custom"⟩, ⟨2, "main", "plowing", "required"⟩, ⟨3, "custom", "weeding", "custom"⟩, ⟨4, "main", "terms", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "trees", "shared"⟩, ⟨2, "main", "trees", "owner"⟩], [], [⟨"trees", "main", [.anyOf [.fact "חכר שדה בסתם ויש מנהג בעניין האילנות"]]⟩]⟩
+]
+
+private def cmChapter321 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "reduction", "no"⟩, ⟨2, "main", "reduction", "yes"⟩, ⟨3, "gloss", "sharecropper", "exception"⟩, ⟨5, "gloss", "remedy", "blocks_reduction"⟩, ⟨6, "gloss", "area_loss", "deduct"⟩, ⟨8, "gloss_opinion", "rescission", "required"⟩, ⟨9, "gloss", "notice", "required"⟩], [], [⟨"reduction", "main", [.anyOf [.fact "יבש המעיין או נקצץ האילן בשדה חכורה"]]⟩]⟩,
+  ⟨[⟨1, "main", "reduction", "yes"⟩, ⟨2, "gloss_opinion", "loss_threshold", "total"⟩, ⟨3, "loss_view", "reduction", "no"⟩, ⟨4, "main", "reduction", "no"⟩, ⟨5, "gloss_opinion", "speaker", "lessor"⟩, ⟨6, "speaker_view", "reduction", "yes"⟩], [], []⟩
+]
+
+private def cmChapter322 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "reduction", "yes"⟩, ⟨2, "main", "reduction", "no"⟩], [], [⟨"reduction", "main", [.anyOf [.fact "שדה שהוכתה בחגב או בשדפון"]]⟩]⟩,
+  ⟨[⟨1, "main", "sowing", "required"⟩, ⟨2, "gloss", "rent_fixed", "required"⟩], [], []⟩
+]
+
+private def cmChapter323 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rent", "harvest"⟩, ⟨3, "gloss", "substitute", "market"⟩, ⟨4, "main", "vineyard", "loss"⟩, ⟨6, "main", "souring", "harvest"⟩, ⟨7, "main", "rent", "good"⟩], [[.anyOf [.fact "שכר שדה בחטים"], .anyOf [.fact "שכר כרם בכדי יין"]]], []⟩
+]
+
+private def cmChapter324 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "crop", "restricted"⟩, ⟨3, "gloss_opinion", "crop", "reversed"⟩, ⟨4, "main", "regional", "custom"⟩, ⟨7, "gloss_opinion", "regional", "free"⟩, ⟨8, "gloss_opinion", "scope", "lease"⟩, ⟨9, "gloss", "change", "permitted"⟩, ⟨10, "gloss_opinion", "change", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter325 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "trees", "excluded"⟩, ⟨2, "main", "land", "deduction"⟩, ⟨3, "gloss_opinion", "trees", "full"⟩, ⟨4, "gloss", "transplant", "value"⟩, ⟨5, "gloss", "wood", "value"⟩, ⟨6, "main", "growth", "excluded"⟩, ⟨7, "main", "contract", "scope"⟩], [], []⟩
+]
+
+private def cmChapter326 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "recovery", "complaint"⟩], [], []⟩
+]
+
+private def cmChapter327 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "valuation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "produce", "shared"⟩, ⟨2, "main", "canes", "shared"⟩, ⟨3, "main", "canes", "owner"⟩], [], [⟨"canes", "main", [.anyOf [.fact "קנים להעמדת גפנים"]]⟩]⟩
+]
+
+private def cmChapter328 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "cultivation", "required"⟩, ⟨2, "gloss", "obligation", "implied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compensation", "proportional"⟩, ⟨2, "main", "penalty", "invalid"⟩], [], []⟩
+]
+
+private def cmChapter329 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "settlement", "valuation"⟩], [], []⟩
+]
+
 private def cmChapter330 : Array Profile := #[
   {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "loss_allowance", "ten"⟩, ⟨3, "main", "unit", "seah"⟩, ⟨4, "gloss_opinion", "unit", "hundred"⟩, ⟨5, "main", "excess", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "net_gain", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "substitute", "required"⟩, ⟨2, "gloss", "share", "third"⟩, ⟨3, "main", "remainder", "planter"⟩, ⟨5, "gloss", "limit", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "half"⟩, ⟨2, "main", "share", "quarter"⟩], [], [⟨"share", "main", [.anyOf [.fact "שתלן הנוטל מחצית בפירות וגפניו הזקינו או נעקרו"]]⟩]⟩,
   ⟨[⟨1, "main", "division", "custom"⟩], [], []⟩
+]
+
+private def cmChapter331 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "hours", "custom"⟩, ⟨2, "gloss", "default", "hours"⟩, ⟨3, "gloss", "majority", "local"⟩, ⟨4, "gloss_custom", "custom", "controls"⟩, ⟨5, "gloss_custom", "place", "city"⟩, ⟨6, "gloss_custom", "repetition", "required"⟩, ⟨7, "gloss", "custom", "isolated_invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "benefits", "custom"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "midpoint"⟩], [], []⟩
+]
+
+private def cmChapter332 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "wage", "four"⟩, ⟨2, "gloss_opinion", "reimbursement", "benefit"⟩, ⟨3, "main", "wage", "market"⟩, ⟨4, "main", "scope", "quality"⟩], [], [⟨"wage", "main", [.anyOf [.fact "נשלח לשכור בשלושה ושכר בארבעה ופירש על מי השכר"]]⟩]⟩,
+  ⟨[⟨1, "main", "wage", "three"⟩, ⟨3, "gloss", "variation", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "intent", "more"⟩, ⟨2, "main", "wage", "four"⟩, ⟨3, "main", "wage", "three"⟩, ⟨4, "gloss", "wage", "four"⟩, ⟨5, "gloss", "minimum", "four"⟩], [], [⟨"wage", "main", [.anyOf [.fact "נשלח בשלושה ואמר ארבעה והסכימו כדברי בעל הבית"]]⟩]⟩,
+  ⟨[⟨1, "main", "wage", "three"⟩, ⟨3, "gloss", "acquisition", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reduction", "forbidden"⟩, ⟨2, "gloss", "reduction", "disputed"⟩, ⟨3, "main", "increase", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "four"⟩, ⟨2, "gloss", "underpayment", "forbidden"⟩, ⟨3, "main", "current_rate", "required"⟩], [], []⟩
+]
+
+private def cmChapter333 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "remedy", "complaint"⟩, ⟨4, "gloss", "withdrawal", "forbidden"⟩, ⟨5, "gloss", "withdrawal", "permitted"⟩, ⟨6, "gloss", "tools", "retain"⟩, ⟨7, "main", "inspection", "required"⟩, ⟨8, "main", "payment", "idle"⟩, ⟨10, "main", "valuation", "idle"⟩], [], [⟨"withdrawal", "gloss", [.anyOf [.fact "משך בעל הבית כלי האומנות של קבלן או שכיר יום"]]⟩]⟩,
+  ⟨[⟨2, "main", "scope", "alternatives"⟩, ⟨3, "main", "payment", "idle"⟩, ⟨4, "main", "damages", "difference"⟩, ⟨5, "main", "travel", "trigger"⟩, ⟨6, "gloss", "travel", "personal"⟩, ⟨7, "main", "payment", "idle"⟩, ⟨8, "main", "remedy", "complaint"⟩, ⟨9, "a", "search", "exempt"⟩, ⟨10, "b", "search", "required"⟩, ⟨11, "main", "damages", "difference"⟩, ⟨12, "main", "payment", "exempt"⟩, ⟨14, "gloss", "scope", "all"⟩], [], [⟨"payment", "main", [.anyOf [.fact "עכשיו אינם נשכרים כלל"], .anyOf [.fact "הלכו", .fact "היו נשכרים אמש"]]⟩]⟩,
+  ⟨[⟨1, "main", "withdrawal", "permitted"⟩, ⟨2, "gloss", "long_term", "forbidden"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "wage", "adjusted"⟩, ⟨3, "gloss", "withdrawal", "forbidden"⟩, ⟨4, "main", "contractor", "valuation"⟩, ⟨6, "main", "valuation", "remaining"⟩, ⟨7, "gloss", "wine", "example"⟩, ⟨8, "main", "work", "partial"⟩, ⟨9, "main", "cost", "deduct"⟩, ⟨11, "gloss", "employer", "disadvantaged"⟩], [], []⟩,
+  ⟨[⟨1, "main", "withdrawal", "forbidden"⟩, ⟨2, "gloss", "loss", "household"⟩, ⟨3, "main", "illness", "excuses"⟩, ⟨4, "gloss", "scope", "family"⟩, ⟨5, "main", "death", "excuses"⟩, ⟨6, "gloss", "payment", "earned"⟩, ⟨8, "gloss", "rehiring", "original"⟩, ⟨9, "gloss", "wage", "conditional"⟩, ⟨10, "gloss", "teacher", "same"⟩, ⟨11, "gloss_opinion", "term_pay", "limited"⟩, ⟨12, "gloss", "classification", "worker"⟩, ⟨13, "gloss", "classification", "contractor"⟩, ⟨15, "main", "remedies", "substitute"⟩, ⟨17, "gloss", "alternative_wage", "required"⟩, ⟨18, "main", "payment", "original"⟩, ⟨19, "gloss", "withdrawal", "permitted"⟩], [], [⟨"classification", "gloss", [.anyOf [.fact "שכר מלמד לזמן או לספר"]]⟩]⟩,
+  ⟨[⟨1, "main", "substitute", "worker_cost"⟩, ⟨2, "main", "recovery", "agreed"⟩, ⟨3, "gloss", "liability", "loss"⟩, ⟨4, "gloss_opinion", "scope", "limit"⟩, ⟨5, "gloss", "possession", "condition"⟩, ⟨6, "gloss", "damages", "full"⟩], [], []⟩,
+  ⟨[⟨2, "main", "remedy", "complaint"⟩], [], []⟩,
+  ⟨[⟨1, "main", "commission", "accepted"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "gloss", "hiring", "term"⟩, ⟨4, "main", "renewal", "original"⟩, ⟨5, "main", "continuity", "condition"⟩, ⟨6, "main", "payment", "exempt"⟩, ⟨7, "opinion", "terms", "disputed"⟩], [], []⟩
+]
+
+private def cmChapter334 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "loss", "worker"⟩, ⟨2, "main", "payment", "idle"⟩, ⟨3, "gloss", "loss", "worker"⟩, ⟨4, "gloss", "loss", "employer"⟩, ⟨5, "gloss", "rent", "exempt"⟩, ⟨6, "gloss", "refund", "disputed"⟩, ⟨7, "gloss_decision", "ruling", "first"⟩], [[.anyOf [.fact "רק בעל הבית ידע"], .anyOf [.fact "שניהם ידעו או שניהם לא ידעו"]]], [⟨"loss", "gloss", [.anyOf [.fact "שניהם ידעו או שניהם לא ידעו", .fact "רק בעל הבית ידע"]]⟩]⟩,
+  ⟨[⟨1, "main", "rain", "no_pay"⟩, ⟨2, "main", "payment", "none"⟩, ⟨3, "main", "wage", "full"⟩, ⟨4, "gloss", "notice", "required"⟩, ⟨5, "gloss_opinion", "payment", "exempt"⟩, ⟨6, "gloss_opinion", "scope", "specific"⟩, ⟨7, "gloss", "substitution", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "illness", "loss"⟩, ⟨2, "gloss", "death", "same"⟩, ⟨3, "main", "loss", "teacher"⟩, ⟨4, "main", "payment", "required"⟩], [], []⟩
+]
+
+private def cmChapter335 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "task", "equal"⟩, ⟨2, "main", "payment", "idle"⟩, ⟨3, "gloss", "performance", "required"⟩, ⟨4, "main", "wage", "full"⟩, ⟨5, "main", "scope", "general"⟩, ⟨6, "main", "specific", "unchanged"⟩, ⟨8, "main", "substitution", "permitted"⟩, ⟨9, "gloss", "teacher_payment", "required"⟩, ⟨10, "gloss_opinion", "teacher_replacement", "permitted"⟩, ⟨11, "gloss", "difficulty", "limit"⟩, ⟨12, "gloss", "willingness", "required"⟩, ⟨13, "gloss", "learning", "benefit"⟩, ⟨14, "a", "payment", "required"⟩, ⟨15, "b", "payment", "disputed"⟩, ⟨16, "gloss", "compensation", "rate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "full"⟩, ⟨2, "gloss", "risk", "employer"⟩, ⟨4, "main", "customary_effort", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "substitution", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter336 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "wage", "personal"⟩, ⟨2, "main", "payment", "in_kind"⟩, ⟨3, "main", "payment_in_kind", "forbidden"⟩, ⟨4, "gloss", "payment", "required"⟩, ⟨5, "gloss", "teaching", "required"⟩, ⟨6, "gloss", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment_in_kind", "forbidden"⟩, ⟨2, "main", "consent", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment_in_kind", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "wage", "proportional"⟩], [], []⟩
+]
+
+private def cmChapter337 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "eating", "permitted"⟩, ⟨2, "main", "muzzle", "forbidden"⟩, ⟨3, "gloss", "compensation", "required"⟩], [], []⟩,
+  ⟨[⟨2, "main", "dairy", "excluded"⟩, ⟨4, "main", "eating", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "completion", "tithe"⟩, ⟨3, "main", "eating", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eating", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "eating", "forbidden"⟩, ⟨2, "main", "feeding", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "guard_eating", "forbidden"⟩, ⟨2, "main", "custom", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "quantity", "free"⟩, ⟨2, "main", "moderation", "preferred"⟩, ⟨3, "gloss_opinion", "scope", "day"⟩, ⟨4, "gloss", "sequence", "owner_first"⟩, ⟨5, "gloss", "eating", "after"⟩], [], []⟩,
+  ⟨[⟨1, "main", "watch", "proportional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "other_fruit", "forbidden"⟩, ⟨2, "main", "choice", "permitted"⟩, ⟨3, "main", "drink", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "other_vine", "forbidden"⟩, ⟨2, "main", "other_vine", "permitted"⟩], [], [⟨"other_vine", "main", [.anyOf [.fact "עושה בגפן ורוצה לאכול מחברתה"]]⟩]⟩,
+  ⟨[⟨1, "main", "eating", "working_time"⟩], [], []⟩,
+  ⟨[⟨1, "main", "condiments", "forbidden"⟩, ⟨2, "main", "condiments", "permitted"⟩], [], [⟨"condiments", "main", [.anyOf [.fact "פועל אוכל ענבים עם פת או מלח"]]⟩]⟩,
+  ⟨[⟨1, "main", "processing", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "excess", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dipping", "permitted"⟩, ⟨3, "main", "appetite", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waiver", "adults"⟩, ⟨2, "gloss", "consent", "required"⟩, ⟨3, "main", "eating", "forbidden"⟩, ⟨4, "main", "eating", "permitted"⟩], [], [⟨"eating", "main", [.anyOf [.fact "התנה הפועל שבני ביתו העובדים עמו לא יאכלו"]]⟩]⟩,
+  ⟨[⟨1, "main", "timing", "prohibited"⟩, ⟨2, "main", "removal", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "night_work", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "effort", "required"⟩, ⟨4, "main", "duty", "full"⟩], [], []⟩
 ]
 
 private def cmChapter338 : Array Profile := #[
   {},
-  {},
-  {},
-  ⟨[⟨1, "main", "penalty", "lashes"⟩], [], []⟩
+  ⟨[⟨1, "main", "feeding", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lashes", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "penalty", "lashes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compensation", "required"⟩, ⟨2, "gloss", "rate", "required"⟩, ⟨3, "main", "liability", "start"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "operator"⟩], [], []⟩,
+  ⟨[⟨1, "main", "instruction", "forbidden"⟩, ⟨2, "gloss", "prohibition", "required"⟩, ⟨3, "main", "lashes", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "harm", "digestive"⟩, ⟨2, "main", "illness", "diarrhea"⟩, ⟨4, "main", "prevention", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "muzzling", "exception"⟩, ⟨2, "gloss", "tithe", "concern"⟩, ⟨3, "gloss", "appearance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prefeeding", "permitted"⟩, ⟨3, "main", "purpose", "reduction"⟩], [], []⟩
 ]
 
 private def cmChapter339 : Array Profile := #[
@@ -14033,44 +17871,110 @@ private def cmChapter339 : Array Profile := #[
 
 private def cmChapter340 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss", "liability", "exempt"⟩, ⟨3, "gloss", "liability", "exempt"⟩, ⟨5, "main", "other_use", "liable"⟩, ⟨6, "main", "work", "exception"⟩, ⟨7, "main", "death", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [[.anyOf [.fact "סופו לחזור"], .anyOf [.fact "נכחשה מאליה ומתה אחר כך"]]], []⟩,
+  ⟨[⟨1, "main", "work_loss", "exempt"⟩, ⟨2, "gloss_opinion", "work_loss", "liable"⟩, ⟨3, "gloss", "lender", "exception"⟩, ⟨4, "gloss", "scope", "cause"⟩], [], []⟩,
+  ⟨[⟨1, "main", "start", "acquisition"⟩, ⟨2, "gloss_opinion", "start", "withdrawal"⟩, ⟨3, "main", "depreciation", "payment"⟩, ⟨4, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "משאיל שלח פרה בידי אחר מן המנויים ומתה בדרך"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "start", "entry"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss_opinion", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨5, "main", "status", "paid"⟩, ⟨6, "gloss", "returned_carrier", "forbidden"⟩, ⟨8, "gloss", "liability", "uncertain"⟩], [], [⟨"liability", "main", [.anyOf [.fact "השואל החזיר בידי אחר ומתה לפני שבאה לרשות המשאיל בתוך הזמן"]]⟩]⟩
+]
+
+private def cmChapter341 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [[.anyOf [.fact "סופו לחזור"], .anyOf [.fact "נכחשה מאליה ומתה אחר כך"]]], []⟩
+  ⟨[⟨1, "main", "recall", "permitted"⟩, ⟨2, "gloss", "demand", "required"⟩, ⟨3, "main", "term", "fixed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "duration", "seven"⟩, ⟨2, "gloss_opinion", "duration", "festivities"⟩], [], []⟩,
+  ⟨[⟨1, "main", "force_majeure", "exempt"⟩, ⟨2, "main", "loss", "liable"⟩, ⟨4, "main", "use", "immaterial"⟩, ⟨5, "opinion", "refusal", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "discounted"⟩, ⟨2, "main", "estate", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "term", "task"⟩, ⟨2, "main", "travel", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "term", "indefinite"⟩, ⟨2, "gloss_opinion", "recall", "permitted"⟩, ⟨3, "gloss", "acquisition", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "scope", "designated"⟩, ⟨2, "opinion", "term", "year"⟩, ⟨3, "main", "extension", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rebuilding", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter342 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "relending", "forbidden"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "gloss", "exception", "custom"⟩], [], []⟩
 ]
 
 private def cmChapter343 : Array Profile := #[
   {},
-  {},
+  ⟨[⟨1, "main", "term", "end"⟩, ⟨2, "main", "liability", "paid"⟩, ⟨3, "main", "dispatch", "rules"⟩], [], []⟩,
   ⟨[⟨1, "main", "custody", "unpaid"⟩], [], []⟩
+]
+
+private def cmChapter344 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "proof", "required"⟩, ⟨2, "main", "oath", "required"⟩, ⟨3, "main", "terms", "required"⟩, ⟨4, "gloss", "acquisition", "exempt"⟩, ⟨6, "gloss", "timing", "initial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "remaining"⟩, ⟨2, "main", "depreciation", "required"⟩, ⟨3, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burden", "claimant"⟩, ⟨2, "main", "oath", "ignorance"⟩, ⟨3, "main", "uncertainty", "same"⟩], [], []⟩
+]
+
+private def cmChapter345 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "both"⟩], [], []⟩,
+  ⟨[⟨1, "main", "admission", "one"⟩, ⟨2, "main", "payment", "both"⟩], [], []⟩
 ]
 
 private def cmChapter346 : Array Profile := #[
   {},
+  ⟨[⟨1, "main", "owner_present", "yes"⟩, ⟨2, "main", "owner_present", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "either"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "timing", "initial"⟩, ⟨4, "main", "owner_present", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner_present", "yes"⟩, ⟨2, "main", "owner_present", "no"⟩], [], [⟨"owner_present", "main", [.anyOf [.fact "נתרצה המשאיל לעבוד וטרם התחיל בעת משיכת הפרה"]]⟩]⟩,
+  ⟨[⟨1, "main", "owner_present", "yes"⟩, ⟨2, "dissent", "owner_present", "no"⟩, ⟨3, "main", "owner_present", "no"⟩, ⟨4, "gloss", "owner_present", "no"⟩], [], []⟩,
   {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "owner_present", "no"⟩, ⟨2, "gloss_opinion", "owner_present", "yes"⟩, ⟨3, "main", "servant", "yes"⟩, ⟨4, "gloss", "service", "owner_present"⟩], [], []⟩,
   ⟨[⟨1, "main", "owner_present", "yes"⟩], [], []⟩,
   ⟨[⟨1, "main", "owner_present", "no"⟩], [], []⟩,
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "owner_present", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "use", "unusual"⟩, ⟨3, "main", "liability", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner_present", "uncertain"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "seizure", "retained"⟩, ⟨4, "main", "negligence", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "reverse", "liable"⟩, ⟨3, "opinion", "scope", "active"⟩], [], []⟩,
+  ⟨[⟨1, "main", "teacher", "service"⟩, ⟨2, "main", "owner_present", "no"⟩, ⟨3, "main", "obligation", "students"⟩, ⟨4, "main", "control", "teacher"⟩, ⟨5, "gloss", "communal", "parallel"⟩, ⟨6, "gloss", "service", "public"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "owner_present", "uncertain"⟩, ⟨3, "gloss_opinion", "owner_present", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "continuity", "yes"⟩, ⟨2, "main", "retroactivity", "no"⟩], [], []⟩,
   ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
-  {},
+  ⟨[⟨1, "main", "husband_status", "purchaser"⟩, ⟨2, "main", "husband_liability", "exempt"⟩, ⟨4, "gloss", "owner_exemption", "no"⟩, ⟨6, "main", "wife", "liable"⟩, ⟨8, "main", "substitution", "yes"⟩, ⟨9, "gloss", "use", "condition"⟩], [], []⟩,
   ⟨[⟨1, "main", "custody", "unpaid"⟩], [], []⟩,
   ⟨[⟨1, "main", "scope", "all"⟩], [], []⟩
+]
+
+private def cmChapter347 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "damages", "full"⟩, ⟨2, "main", "scope", "guard"⟩, ⟨3, "main", "duties", "agreed"⟩], [], []⟩
 ]
 
 private def cmChapter348 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "theft", "forbidden"⟩, ⟨2, "main", "theft", "forbidden"⟩], [], []⟩,
   ⟨[⟨1, "main", "theft", "liable"⟩, ⟨2, "main", "miscalculation", "allowed"⟩, ⟨3, "main", "debt", "allowed"⟩, ⟨4, "reported", "miscalculation", "forbidden"⟩, ⟨5, "reported", "miscalculation", "allowed"⟩], [], []⟩,
-  ⟨[⟨1, "main", "classification", "thief"⟩, ⟨2, "main", "classification", "robber"⟩], [[.anyOf [.fact "נטל בסתר"], .anyOf [.fact "נטל בגלוי ובפרהסיא"]]], [⟨"classification", "main", [.anyOf [.fact "נטל בסתר", .fact "נטל בגלוי ובפרהסיא"], .noneOf [.fact "ידעו הבעלים"]]⟩]⟩
+  ⟨[⟨1, "main", "classification", "thief"⟩, ⟨2, "main", "classification", "robber"⟩], [[.anyOf [.fact "נטל בסתר"], .anyOf [.fact "נטל בגלוי ובפרהסיא"]]], [⟨"classification", "main", [.anyOf [.fact "נטל בסתר", .fact "נטל בגלוי ובפרהסיא"], .noneOf [.fact "ידעו הבעלים"]]⟩]⟩,
+  ⟨[⟨1, "main", "start", "withdrawal"⟩, ⟨2, "main", "start", "lifting"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "gloss", "penalties", "liable"⟩, ⟨7, "gloss", "seizure", "relevant"⟩], [], [⟨"start", "main", [.anyOf [.fact "משך גניבה ברשות הבעלים או הוציאה במשיכה"]]⟩]⟩,
+  ⟨[⟨1, "main", "collection", "movables"⟩, ⟨2, "main", "collection", "land"⟩], [], [⟨"collection", "main", [.anyOf [.fact "גביית תשלומי גניבה ממי שיש לו נכסים"]]⟩]⟩,
+  ⟨[⟨1, "main", "helper", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "return"⟩, ⟨2, "gloss", "recipient", "simon"⟩, ⟨3, "main", "claim", "rejected"⟩, ⟨4, "gloss", "scope", "defense"⟩, ⟨5, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "evidence", "required"⟩, ⟨2, "main", "demand", "refused"⟩, ⟨3, "main", "recovery", "permitted"⟩, ⟨4, "gloss", "sender", "liable"⟩, ⟨6, "gloss", "agency", "exception"⟩, ⟨7, "gloss_opinion", "sender", "liable"⟩], [], []⟩
+]
+
+private def cmChapter349 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "liability", "deferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "discipline", "preferred"⟩, ⟨2, "main", "damages", "prevent"⟩], [], []⟩
+]
+
+private def cmChapter350 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "milk"⟩], [], []⟩
+]
+
+private def cmChapter351 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss", "liability", "liable"⟩, ⟨3, "gloss_opinion", "liability", "exempt"⟩, ⟨4, "main", "liability", "exempt"⟩, ⟨5, "main", "liability", "liable"⟩], [], []⟩
 ]
 
 private def cmChapter352 : Array Profile := #[
@@ -14078,24 +17982,94 @@ private def cmChapter352 : Array Profile := #[
   ⟨[⟨1, "main", "principal", "shared"⟩], [], []⟩
 ]
 
+private def cmChapter353 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "acquisition", "yes"⟩, ⟨2, "main", "acquisition", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "no"⟩, ⟨2, "main", "return", "required"⟩, ⟨3, "opinion", "acquisition", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "condition"⟩, ⟨2, "main", "timing", "either"⟩, ⟨3, "gloss_opinion", "timing", "disputed"⟩, ⟨4, "main", "acquisition", "yes"⟩, ⟨5, "main", "price", "required"⟩, ⟨6, "gloss_opinion", "price", "exempt"⟩, ⟨7, "main", "recourse", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "sale_or_gift"⟩], [], []⟩
+]
+
+private def cmChapter354 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "growth", "owner"⟩, ⟨2, "main", "growth", "thief"⟩, ⟨3, "gloss_opinion", "growth", "thief"⟩], [], [⟨"growth", "main", [.anyOf [.fact "הגניבה השביחה מאליה בלידה או גיזה"]]⟩]⟩,
+  ⟨[⟨1, "main", "return", "unchanged"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "theft"⟩, ⟨2, "main", "valuation", "theft"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "theft"⟩, ⟨2, "gloss", "valuation", "theft"⟩, ⟨3, "gloss", "scope", "expense"⟩, ⟨4, "gloss", "valuation", "trial"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "full"⟩, ⟨3, "gloss", "alternative", "assets"⟩, ⟨4, "main", "owner_choice", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "dedication", "forbidden"⟩, ⟨2, "main", "land", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter355 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "notice", "required"⟩, ⟨2, "main", "count", "sufficient"⟩, ⟨3, "main", "money", "return"⟩, ⟨4, "main", "return", "invalid"⟩, ⟨5, "main", "liability", "liable"⟩, ⟨6, "main", "return", "valid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨6, "main", "exception", "custom"⟩], [], [⟨"liability", "main", [.anyOf [.fact "החזיר טלה לעדר בלי ידיעת הבעלים"]]⟩]⟩,
+  ⟨[⟨2, "main", "notice", "required"⟩], [], []⟩
+]
+
+private def cmChapter356 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "purchase", "forbidden"⟩, ⟨2, "gloss", "assistance", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "theft", "sale"⟩, ⟨3, "main", "return", "required"⟩, ⟨4, "main", "market_rule", "no"⟩, ⟨6, "main", "reimbursement", "exempt"⟩, ⟨7, "gloss_opinion", "market_rule", "yes"⟩, ⟨8, "gloss", "reimbursement", "required"⟩, ⟨9, "gloss", "credibility", "yes"⟩, ⟨10, "gloss", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acquisition", "yes"⟩, ⟨2, "gloss_opinion", "acquisition", "no"⟩, ⟨4, "main", "price", "exempt"⟩, ⟨6, "gloss", "acquisition", "full"⟩, ⟨7, "gloss", "payment", "exempt"⟩], [[.anyOf [.fact "נתייאשו קודם המכירה"], .anyOf [.fact "נתייאשו לאחר המכירה"]]], []⟩,
+  ⟨[⟨1, "main", "oath", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "market_rule", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reimbursement", "required"⟩, ⟨2, "gloss", "amount", "principal"⟩, ⟨3, "main", "recourse", "required"⟩, ⟨4, "gloss", "reimbursement", "required"⟩, ⟨5, "gloss", "interest", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reimbursement", "required"⟩, ⟨2, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pledge", "debt"⟩, ⟨3, "main", "claim", "thief"⟩, ⟨4, "main", "exception", "explicit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "price", "refund"⟩, ⟨2, "main", "known_thief", "limited"⟩, ⟨3, "main", "extension", "same"⟩, ⟨4, "gloss", "reimbursement", "required"⟩, ⟨5, "gloss", "proof", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter357 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "gloss_opinion", "proof", "disputed"⟩, ⟨3, "gloss", "sale", "presumed"⟩, ⟨4, "main", "sale", "possible"⟩, ⟨5, "main", "return", "required"⟩], [], []⟩
+]
+
+private def cmChapter358 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "purchase", "forbidden"⟩, ⟨2, "main", "purchase", "forbidden"⟩, ⟨3, "main", "purchase", "forbidden"⟩, ⟨4, "main", "purchase", "permitted"⟩, ⟨5, "main", "purchase", "permitted"⟩, ⟨6, "main", "purchase", "forbidden"⟩], [], [⟨"purchase", "main", [.anyOf [.fact "מכירת רועה"]]⟩]⟩,
+  ⟨[⟨1, "main", "purchase", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "permitted"⟩, ⟨3, "gloss_opinion", "scope", "after_division"⟩, ⟨4, "gloss", "purchase", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "forbidden"⟩, ⟨2, "gloss", "precedent", "wife"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "permitted"⟩, ⟨2, "gloss", "scope", "public"⟩, ⟨3, "main", "measured_sale", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "waste", "owner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "share", "three_threads"⟩, ⟨2, "main", "share", "all"⟩], [], [⟨"share", "main", [.anyOf [.fact "כובס"]]⟩]⟩,
+  ⟨[⟨1, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shavings", "tool_dependent"⟩, ⟨2, "main", "shavings", "owner"⟩, ⟨3, "gloss", "custom", "worker"⟩], [], [⟨"shavings", "main", [.anyOf [.fact "נסורת חרש"]]⟩]⟩,
+  ⟨[⟨1, "main", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "purchase", "forbidden"⟩, ⟨2, "main", "purchase", "permitted"⟩, ⟨4, "main", "purchase", "forbidden"⟩], [], []⟩
+]
+
 private def cmChapter359 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "taking", "forbidden"⟩, ⟨2, "main", "taking", "allowed"⟩, ⟨3, "piety", "taking", "forbidden"⟩], [], []⟩,
-  {},
-  ⟨[⟨1, "main", "gravity", "life"⟩], [], []⟩
+  ⟨[⟨1, "main", "taking", "forbidden"⟩, ⟨2, "opinion", "taking", "forbidden"⟩, ⟨4, "opinion", "taking", "permitted"⟩], [], [⟨"taking", "opinion", [.anyOf [.fact "יפים מן הניטל"]]⟩]⟩,
+  ⟨[⟨1, "main", "gravity", "life"⟩], [], []⟩,
+  ⟨[⟨1, "main", "repayment_intent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "classification", "robber"⟩], [], []⟩,
+  ⟨[⟨1, "main", "classification", "robber"⟩], [], []⟩,
+  ⟨[⟨1, "main", "taker", "robber"⟩], [], []⟩,
+  ⟨[⟨1, "main", "classification", "oppression"⟩], [], []⟩,
+  ⟨[⟨1, "main", "coercion", "forbidden"⟩, ⟨2, "main", "remedy", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "coveting", "action"⟩], [], []⟩,
+  ⟨[⟨1, "main", "desire", "leads_to_theft"⟩, ⟨2, "main", "resistance", "danger"⟩], [], []⟩,
+  ⟨[⟨1, "main", "violations", "two"⟩, ⟨2, "main", "violations", "three"⟩], [], []⟩
 ]
 
 private def cmChapter360 : Array Profile := #[
   {},
-  {},
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨2, "main", "value", "required"⟩, ⟨3, "main", "beam_value", "required"⟩, ⟨4, "main", "beam_return", "required"⟩, ⟨5, "gloss", "demolition", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "restitution", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "third", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "restitution", "unfulfilled"⟩], [], []⟩,
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "return_value", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "change", "acquires"⟩, ⟨2, "gloss", "change", "definition"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "no"⟩, ⟨3, "gloss", "title", "yes"⟩, ⟨4, "gloss", "title", "yes"⟩], [], []⟩,
   ⟨[⟨1, "main", "acquisition", "no"⟩, ⟨2, "main", "acquisition", "yes"⟩], [], [⟨"acquisition", "main", [.anyOf [.fact "גזל דקל מחובר וקצצו"]]⟩]⟩,
-  ⟨[⟨1, "main", "acquisition", "no"⟩, ⟨2, "main", "acquisition", "yes"⟩], [], [⟨"acquisition", "main", [.anyOf [.fact "גזל קורות גדולות"], .anyOf [.fact "עשאן קטנות", .fact "קצצן ללוחות ונשתנה שמם"]]⟩]⟩
+  ⟨[⟨1, "main", "acquisition", "no"⟩, ⟨2, "main", "acquisition", "yes"⟩], [], [⟨"acquisition", "main", [.anyOf [.fact "גזל קורות גדולות"], .anyOf [.fact "עשאן קטנות", .fact "קצצן ללוחות ונשתנה שמם"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩, ⟨2, "gloss", "title", "yes"⟩], [], []⟩
 ]
 
 private def cmChapter361 : Array Profile := #[
@@ -14104,79 +18078,459 @@ private def cmChapter361 : Array Profile := #[
   ⟨[⟨1, "reported", "acquisition", "yes"⟩], [], []⟩,
   ⟨[⟨1, "main", "despair", "not_presumed"⟩], [], []⟩,
   ⟨[⟨1, "main", "acquisition", "yes"⟩], [], []⟩,
-  {},
-  ⟨[⟨2, "main", "consumer", "exempt"⟩, ⟨3, "main", "return", "required"⟩], [], []⟩
+  ⟨[⟨1, "main", "transfer", "sale_or_gift"⟩, ⟨2, "gloss_opinion", "transfer", "exceptions"⟩, ⟨3, "main", "recovery", "choice"⟩, ⟨4, "main", "settlement", "invalid"⟩], [], []⟩,
+  ⟨[⟨2, "main", "consumer", "exempt"⟩, ⟨3, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "no"⟩, ⟨2, "main", "changed", "value"⟩, ⟨3, "main", "payment", "required"⟩, ⟨4, "main", "liability", "required"⟩, ⟨5, "main", "credibility", "yes"⟩, ⟨6, "opinion", "credibility", "yes"⟩, ⟨7, "opinion", "credibility", "no"⟩], [], []⟩,
+  ⟨[⟨1, "a", "return_witnesses", "exempt"⟩, ⟨2, "b", "return_witnesses", "required"⟩], [], []⟩
 ]
 
 private def cmChapter362 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "restitution", "in_kind"⟩, ⟨2, "main", "restitution", "value"⟩], [], []⟩,
   ⟨[⟨1, "main", "appreciation", "robber"⟩, ⟨3, "main", "valuation", "appraise"⟩], [], []⟩,
-  ⟨[⟨1, "main", "acquisition", "yes"⟩], [], []⟩
+  ⟨[⟨1, "main", "acquisition", "yes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gain", "buyer"⟩, ⟨2, "main", "gain", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gain", "owner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gain", "buyer"⟩, ⟨2, "main", "seizure", "retained"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "theft"⟩, ⟨2, "main", "animal", "return"⟩], [], []⟩,
+  ⟨[⟨1, "main", "growth", "after_despair"⟩, ⟨2, "main", "valuation", "theft"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "gloss", "gain", "thief"⟩, ⟨6, "gloss", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "improvement", "expenses"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "in_kind"⟩, ⟨2, "main", "growth", "value"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "four"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "bulk"⟩, ⟨2, "main", "payment", "forty_nine"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fragments", "insufficient"⟩], [], []⟩
+]
+
+private def cmChapter363 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "coin", "value"⟩, ⟨2, "gloss_opinion", "coin", "return"⟩, ⟨3, "main", "valuation", "theft"⟩, ⟨4, "main", "return", "in_kind"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "theft"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "exempt"⟩, ⟨3, "main", "payment", "liable"⟩], [], [⟨"payment", "main", [.anyOf [.fact "גזל בהמה והשתמש והחזירה"]]⟩]⟩,
+  ⟨[⟨1, "main", "payment", "exempt"⟩, ⟨2, "main", "payment", "liable"⟩], [], [⟨"payment", "main", [.anyOf [.fact "עשה מלאכה בעבד חבירו"]]⟩]⟩,
+  ⟨[⟨1, "main", "payment", "depreciation"⟩, ⟨2, "main", "payment", "choice"⟩, ⟨3, "main", "payment", "depreciation"⟩, ⟨4, "main", "status", "robber"⟩, ⟨5, "gloss", "repayment", "required"⟩], [[.anyOf [.fact "ירד בתורת גזל"], .anyOf [.fact "ירד בתורת שכירות"]]], [⟨"payment", "main", [.anyOf [.fact "השתמש בספינה בלי רשות"], .anyOf [.fact "ירד בתורת שכירות", .fact "ירד בתורת גזל"]]⟩]⟩,
+  ⟨[⟨1, "main", "rent", "full"⟩, ⟨2, "main", "rent", "exempt"⟩, ⟨3, "gloss", "timing", "current"⟩, ⟨5, "gloss", "scope", "past"⟩, ⟨6, "gloss", "use", "not_compelled"⟩, ⟨7, "main", "rent", "full"⟩, ⟨9, "gloss", "rent", "exempt"⟩], [], [⟨"rent", "main", [.anyOf [.fact "דר שלא מדעת"], .anyOf [.fact "לא יצא"]]⟩]⟩,
+  ⟨[⟨1, "opinion", "rent", "benefit"⟩, ⟨2, "gloss", "rent", "exempt"⟩, ⟨4, "gloss_opinion", "rent", "disputed"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "scope", "no_assent"⟩, ⟨3, "main", "free_use", "permitted"⟩, ⟨4, "main", "rent", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "refund", "exempt"⟩, ⟨2, "main", "refund", "required"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "rent", "obligation"⟩, ⟨2, "gloss", "scope", "authorized"⟩, ⟨3, "gloss", "exception", "unauthorized"⟩, ⟨4, "main", "reimbursement", "required"⟩, ⟨5, "main", "rent", "market"⟩, ⟨6, "main", "seizure", "retained"⟩, ⟨7, "gloss", "rent", "exempt"⟩, ⟨9, "gloss", "rent", "exempt"⟩, ⟨10, "gloss", "rent", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "seizure", "retained"⟩], [], []⟩
+]
+
+private def cmChapter364 : Array Profile := #[
+  {},
+  {},
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩, ⟨3, "main", "payment", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "twenty"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "twenty"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "ten"⟩], [], []⟩,
+  ⟨[⟨2, "main", "oath", "required"⟩, ⟨3, "main", "payment", "fifty"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "oath"⟩], [], []⟩
+]
+
+private def cmChapter365 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "each"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "each"⟩, ⟨2, "main", "debt", "distinct"⟩, ⟨3, "main", "payment", "each"⟩, ⟨4, "gloss", "heavenly", "duty"⟩, ⟨5, "gloss", "payment", "exempt"⟩], [], []⟩
 ]
 
 private def cmChapter366 : Array Profile := #[
   {},
+  ⟨[⟨3, "main", "acceptance", "forbidden"⟩, ⟨4, "main", "acceptance", "permitted"⟩, ⟨5, "gloss", "demand", "required"⟩], [], [⟨"acceptance", "main", [.anyOf [.fact "בא מעצמו לשוב והגזילה אינה קיימת"]]⟩]⟩,
+  ⟨[⟨1, "main", "restitution", "public"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "invalid"⟩, ⟨2, "main", "delay_allowed", "permitted"⟩, ⟨3, "main", "return", "valid"⟩], [[.anyOf [.fact "מחזיר במדבר"], .anyOf [.fact "מחזיר ביישוב"]]], [⟨"return", "main", [.anyOf [.fact "גזל ביישוב"], .anyOf [.fact "מחזיר במדבר", .fact "מחזיר ביישוב"]]⟩]⟩
+]
+
+private def cmChapter367 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "restitution", "public"⟩], [], []⟩
+  ⟨[⟨1, "main", "pursuit", "exempt"⟩, ⟨2, "gloss", "notification", "required"⟩, ⟨3, "main", "collection", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "agent", "insufficient"⟩, ⟨2, "main", "court", "sufficient"⟩], [], []⟩,
+  ⟨[⟨1, "main", "balance", "pursuit"⟩, ⟨2, "main", "minimum", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "heirs"⟩, ⟨2, "main", "payment", "value"⟩], [], []⟩,
+  ⟨[⟨2, "main", "share", "principal"⟩, ⟨3, "main", "surrender", "required"⟩, ⟨4, "main", "distribution", "required"⟩, ⟨5, "gloss_opinion", "offset", "none"⟩, ⟨6, "gloss", "debt", "coverage"⟩, ⟨7, "main", "transfer", "children"⟩, ⟨8, "main", "transfer", "creditor_or_charity"⟩, ⟨9, "gloss_opinion", "transfer", "uncles"⟩], [], [⟨"transfer", "main", [.noneOf [.fact "יש אחים"]]⟩]⟩,
+  ⟨[⟨1, "main", "surrender", "required"⟩], [], []⟩
+]
+
+private def cmChapter368 : Array Profile := #[
+  {},
+  ⟨[⟨2, "main", "title", "rescuer"⟩, ⟨4, "main", "return", "required"⟩, ⟨5, "main", "return", "required"⟩, ⟨6, "main", "title", "rescuer"⟩, ⟨8, "gloss", "presumption", "no_despair"⟩, ⟨11, "gloss", "return", "required"⟩, ⟨12, "gloss_custom", "custom", "return"⟩, ⟨13, "gloss_decision", "ruling", "custom"⟩], [], []⟩
 ]
 
 private def cmChapter369 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "purchase", "forbidden"⟩, ⟨2, "main", "assistance", "forbidden"⟩], [], []⟩
+  ⟨[⟨1, "main", "purchase", "forbidden"⟩, ⟨2, "main", "assistance", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "benefit", "forbidden"⟩, ⟨2, "main", "rent", "required"⟩, ⟨3, "gloss", "benefit", "permitted"⟩, ⟨5, "main", "passage", "permitted"⟩, ⟨6, "main", "royal_law", "binding"⟩], [], []⟩,
+  ⟨[⟨1, "main", "benefit", "forbidden"⟩, ⟨3, "main", "benefit", "permitted"⟩], [], [⟨"benefit", "main", [.anyOf [.fact "הוחזק ממונו מגזילה"], .noneOf [.fact "ידוע שחפץ זה גזול"]]⟩]⟩,
+  ⟨[⟨1, "main", "benefit", "forbidden"⟩, ⟨2, "main", "exchange", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "yes"⟩, ⟨3, "main", "restitution", "preferred"⟩, ⟨4, "gloss", "return", "required"⟩], [], []⟩,
+  ⟨[⟨3, "gloss", "assessment", "fixed"⟩, ⟨4, "main", "collector", "authorized"⟩, ⟨8, "main", "evasion", "forbidden"⟩, ⟨9, "gloss_opinion", "evasion", "forbidden"⟩, ⟨11, "main", "evasion", "permitted"⟩, ⟨12, "gloss_opinion", "coercion", "forbidden"⟩, ⟨14, "gloss", "coercion", "permitted"⟩], [[.anyOf [.fact "ישראל קנה המכס"], .anyOf [.fact "נכרי קנה המכס"]]], []⟩,
+  ⟨[⟨1, "main", "tax", "authorized"⟩], [], []⟩,
+  ⟨[⟨1, "main", "taking", "lawful"⟩, ⟨2, "main", "benefit", "permitted"⟩, ⟨4, "main", "taking", "theft"⟩, ⟨5, "gloss", "royal_law", "binding"⟩, ⟨6, "gloss", "lender", "application"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "valid"⟩, ⟨2, "main", "collection", "personal"⟩, ⟨3, "main", "sale", "invalid"⟩], [[.anyOf [.fact "מס קצוב על השדה"], .anyOf [.fact "מס גולגולת"]]], [⟨"sale", "main", [.anyOf [.fact "מכירת שדה לגביית מס"], .anyOf [.fact "מס קצוב על השדה", .fact "מס גולגולת"], .noneOf [.fact "דין המלך מתיר"]]⟩]⟩,
+  ⟨[⟨1, "main", "tax", "collection"⟩, ⟨2, "gloss", "payment", "current"⟩], [], []⟩,
+  ⟨[⟨1, "main", "royal_law", "binding"⟩, ⟨2, "main", "slavery", "forbidden"⟩, ⟨3, "gloss", "enforcement", "permitted"⟩, ⟨5, "gloss", "substitution", "forbidden"⟩], [], []⟩
+]
+
+private def cmChapter370 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "theft", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "gambling", "rabbinic_theft"⟩], [], []⟩,
+  ⟨[⟨2, "opinion", "theft", "no"⟩, ⟨3, "main", "occupation", "restricted"⟩, ⟨4, "gloss", "disqualification", "no"⟩, ⟨6, "gloss_custom", "custom", "first"⟩], [], []⟩,
+  ⟨[⟨1, "main", "theft", "rabbinic"⟩, ⟨2, "gloss", "theft", "biblical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "theft", "rabbinic"⟩, ⟨2, "gloss", "theft", "biblical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "theft", "rabbinic"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "no"⟩], [], []⟩
 ]
 
 private def cmChapter371 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "land", "returned"⟩, ⟨2, "main", "buyer", "claim_seller"⟩], [], []⟩
+  ⟨[⟨1, "main", "land", "returned"⟩, ⟨2, "main", "buyer", "claim_seller"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "in_kind"⟩, ⟨2, "main", "damages", "required"⟩, ⟨3, "gloss", "benefit", "payment"⟩], [], []⟩,
+  ⟨[⟨1, "main", "return", "in_kind"⟩, ⟨2, "main", "replacement", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "replacement_or_value", "required"⟩], [], []⟩
 ]
 
 private def cmChapter372 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "collection", "free_only"⟩, ⟨2, "main", "collection", "encumbered"⟩, ⟨3, "main", "other_claim", "free_only"⟩], [], [⟨"collection", "main", [.anyOf [.fact "הפסיד קרקע גזולה", .fact "אכל פירותיה"]]⟩]⟩
+  ⟨[⟨1, "main", "collection", "free_only"⟩, ⟨2, "main", "collection", "encumbered"⟩, ⟨3, "main", "other_claim", "free_only"⟩], [], [⟨"collection", "main", [.anyOf [.fact "הפסיד קרקע גזולה", .fact "אכל פירותיה"]]⟩]⟩,
+  ⟨[⟨1, "main", "replacement", "field"⟩, ⟨2, "main", "collection", "transferred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "compensation", "cost"⟩, ⟨2, "main", "cap", "gain"⟩], [], []⟩
+]
+
+private def cmChapter373 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "expense", "owner"⟩, ⟨2, "gloss_opinion", "expense", "owner"⟩, ⟨3, "other_gloss", "expense", "none"⟩, ⟨4, "main", "principal", "encumbered"⟩, ⟨5, "main", "expense", "capped"⟩, ⟨6, "gloss_known", "expense", "none"⟩, ⟨7, "gloss_opinion", "warranty", "required"⟩, ⟨8, "other_gloss", "warranty", "disputed"⟩, ⟨9, "main", "principal", "encumbered"⟩], [], [⟨"principal", "main", [.anyOf [.fact "לוקח השביח"]]⟩]⟩,
+  ⟨[⟨1, "main", "recourse", "free_assets"⟩, ⟨2, "main", "recourse", "none"⟩], [], [⟨"recourse", "main", [.anyOf [.fact "לוקח אכל פירות"]]⟩]⟩,
+  ⟨[⟨1, "main", "proof", "seller"⟩], [], []⟩
+]
+
+private def cmChapter374 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "title", "buyer"⟩, ⟨2, "main", "scope", "intended"⟩, ⟨3, "main", "resale", "barred"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "no"⟩, ⟨2, "main", "inheritance", "excluded"⟩, ⟨3, "gloss_opinion", "title", "yes"⟩, ⟨4, "gloss_opinion", "title", "no"⟩, ⟨5, "gloss", "scope", "ignorance"⟩, ⟨6, "gloss_opinion", "title", "no"⟩], [], [⟨"title", "gloss_opinion", [.anyOf [.fact "מכר או נתן לאחר"]]⟩]⟩,
+  ⟨[⟨1, "main", "title", "creditor"⟩, ⟨2, "main", "intent", "buyer"⟩], [], []⟩,
+  ⟨[⟨1, "main", "title", "buyer"⟩, ⟨2, "gloss_opinion", "proof", "buyer"⟩], [], []⟩
 ]
 
 private def cmChapter375 : Array Profile := #[
   {},
   ⟨[⟨1, "main", "valuation", "market"⟩, ⟨2, "main", "valuation", "lower"⟩, ⟨3, "gloss", "suitability", "plantable"⟩], [], [⟨"valuation", "main", [.anyOf [.fact "נטע בשדה חברו ללא רשות"]]⟩]⟩,
-  ⟨[⟨1, "main", "owner_request", "accepted"⟩, ⟨2, "main", "planter_request", "denied"⟩], [], []⟩
+  ⟨[⟨1, "main", "owner_request", "accepted"⟩, ⟨2, "main", "planter_request", "denied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "work", "unauthorized"⟩, ⟨2, "main", "valuation", "upper"⟩, ⟨3, "gloss", "scope", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "expenses"⟩, ⟨2, "main", "payment", "gain"⟩, ⟨3, "gloss", "owner_labor", "exception"⟩], [[.anyOf [.fact "הוצאה יתרה על השבח"], .anyOf [.fact "שבח יתר על ההוצאה"]]], [⟨"payment", "main", [.anyOf [.fact "ירד ברשות"], .anyOf [.fact "הוצאה יתרה על השבח", .fact "שבח יתר על ההוצאה"]]⟩]⟩,
+  ⟨[⟨1, "main", "valuation", "upper"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "lower"⟩, ⟨2, "main", "removal", "permitted"⟩, ⟨4, "main", "materials", "permitted"⟩, ⟨5, "gloss", "scope", "unfit"⟩, ⟨6, "gloss", "removal", "forbidden"⟩], [], []⟩,
+  ⟨[⟨2, "main", "courtyard", "buildable"⟩, ⟨3, "main", "valuation", "custom"⟩, ⟨4, "gloss", "rent", "deduct_from_expenses"⟩, ⟨5, "gloss", "benefit", "payment"⟩, ⟨7, "gloss", "decoration_cost", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨4, "main", "oath", "exempt"⟩], [], [⟨"oath", "main", [.anyOf [.fact "שומת הוצאות"]]⟩]⟩,
+  ⟨[⟨1, "main", "credibility", "yes"⟩, ⟨3, "main", "title", "owner"⟩], [], []⟩
+]
+
+private def cmChapter376 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "trespass", "robbery"⟩, ⟨2, "main", "trespass", "theft"⟩, ⟨3, "main", "prohibition", "required"⟩, ⟨4, "gloss", "boundary", "concern"⟩], [[.anyOf [.fact "עשה בחזקה"], .anyOf [.fact "עשה בסתר"]]], [⟨"trespass", "main", [.anyOf [.fact "הסיג גבול"], .anyOf [.fact "עשה בחזקה", .fact "עשה בסתר"]]⟩]⟩
+]
+
+private def cmChapter377 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "public_road", "retained"⟩, ⟨2, "gloss", "damage", "forbidden"⟩], [], []⟩
 ]
 
 private def cmChapter378 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "damage", "forbidden"⟩, ⟨2, "main", "payment", "full"⟩, ⟨3, "gloss", "scope", "limited"⟩], [], []⟩
+  ⟨[⟨1, "main", "damage", "forbidden"⟩, ⟨2, "main", "payment", "full"⟩, ⟨3, "gloss", "scope", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss", "force_majeure", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נשמטה שליבה ונפל והזיק"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "intent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "looking", "forbidden"⟩, ⟨2, "main", "standing", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "entrant", "liable"⟩, ⟨4, "opinion", "entrant", "liable"⟩, ⟨5, "opinion", "entrant", "exempt"⟩], [], [⟨"entrant", "opinion", [.anyOf [.fact "בעל הבית הוזק בנכנס שלא ברשות"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "collision", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "שניהם ברשות או שניהם שלא ברשות והוזקו זה בזה"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨3, "main", "sabbath", "exempt"⟩, ⟨5, "gloss", "exception", "running"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "appraisal", "required"⟩, ⟨3, "gloss", "celebration", "exempt"⟩, ⟨4, "gloss_custom", "custom", "practiced"⟩], [], []⟩
 ]
 
 private def cmChapter379 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "main", "liability", "exempt"⟩], [[.anyOf [.fact "עמד לנוח"], .anyOf [.fact "עמד לתקן משאו"]]], [⟨"liability", "main", [.anyOf [.fact "בעל הקורה ראשון ונשברה החבית בקורה"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "main", "liability", "liable"⟩], [[.anyOf [.fact "עמד לנוח"], .anyOf [.fact "עמד לתקן משאו"]]], [⟨"liability", "main", [.anyOf [.fact "בעל החבית ראשון ונשברה החבית בקורה"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "מילא חצר חבירו כדים ולא קיבל שמירה"]]⟩]⟩
+]
+
+private def cmChapter380 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss_opinion", "liability", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨5, "main", "liability", "exempt"⟩, ⟨7, "gloss_dispute", "liability", "disputed"⟩], [], [⟨"liability", "main", [.anyOf [.fact "הרשה להשחית"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "exempt"⟩, ⟨3, "main", "payment", "exempt"⟩, ⟨4, "main", "pursued", "exempt"⟩, ⟨5, "main", "third_party", "liable"⟩, ⟨7, "main", "rescuer", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss_opinion", "liability", "exempt"⟩, ⟨3, "gloss", "shared_cost", "by_load"⟩, ⟨4, "gloss", "donkey_thrower", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter381 : Array Profile := #[
+  {},
+  ⟨[⟨2, "main", "last_seat", "liable"⟩, ⟨4, "main", "joint", "liable"⟩, ⟨5, "gloss_opinion", "custom", "capacity"⟩, ⟨6, "gloss", "heavy_group", "liable"⟩, ⟨7, "gloss", "last_seat", "liable"⟩, ⟨8, "gloss", "last_seat", "exempt"⟩, ⟨9, "gloss", "last_seat", "liable"⟩, ⟨10, "gloss", "last_seat", "shared"⟩], [], [⟨"last_seat", "gloss", [.anyOf [.fact "ישבו בזה אחר זה"]]⟩]⟩
+]
+
+private def cmChapter382 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "damages", "assessed"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "gloss", "permission_claim", "no"⟩, ⟨6, "gloss", "denial_claim", "yes"⟩, ⟨7, "main", "damages", "assessed"⟩, ⟨8, "opinion", "damages", "ten"⟩, ⟨9, "gloss", "circumcision", "liable"⟩, ⟨10, "gloss", "circumcision", "exempt"⟩, ⟨11, "main", "collection", "no"⟩, ⟨12, "main", "seizure", "retained"⟩], [], [⟨"circumcision", "gloss", [.anyOf [.fact "אחר קדם ומל"]]⟩]⟩
+]
+
+private def cmChapter383 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "gloss", "scope", "extended"⟩], [], [⟨"liability", "main", [.anyOf [.fact "דחף השור העליון ומת"]]⟩]⟩,
+  ⟨[⟨1, "main", "payment", "shared"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "last"⟩, ⟨2, "main", "last", "exempt"⟩, ⟨3, "main", "payment", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss", "scope", "direct"⟩, ⟨3, "gloss_opinion", "civil_liability", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter384 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "bodily_damage", "direct"⟩, ⟨2, "gloss", "bodily_damage", "direct"⟩, ⟨3, "main", "projected_damage", "direct"⟩, ⟨9, "main", "classification", "direct"⟩, ⟨10, "main", "classification", "pit"⟩], [], []⟩,
+  ⟨[⟨1, "main", "spark", "generated"⟩, ⟨3, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨5, "main", "liability", "current"⟩, ⟨6, "main", "liability", "shared"⟩, ⟨7, "main", "liability", "last"⟩], [[.anyOf [.fact "קבלנים שותפים"], .anyOf [.fact "שכירי יום"]]], [⟨"liability", "main", [.anyOf [.fact "נזק מאבן בבנייה"], .anyOf [.fact "קבלנים שותפים", .fact "שכירי יום"]]⟩]⟩
+]
+
+private def cmChapter385 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "torah_liability", "exempt"⟩, ⟨2, "main", "rabbinic_liability", "liable"⟩, ⟨3, "main", "heirs", "exempt"⟩, ⟨4, "main", "liability", "intent"⟩], [], []⟩,
+  ⟨[⟨1, "main", "prohibition", "no"⟩, ⟨2, "main", "prohibition", "yes"⟩, ⟨3, "main", "liability", "liable"⟩], [], [⟨"prohibition", "main", [.anyOf [.fact "מנסך יין חבירו"]]⟩]⟩
 ]
 
 private def cmChapter386 : Array Profile := #[
   {},
-  ⟨[⟨1, "decision", "indirect", "actionable"⟩, ⟨2, "gloss", "scope", "person"⟩, ⟨3, "main", "coin_sea", "liable"⟩, ⟨4, "main", "coin_face", "liable"⟩, ⟨5, "main", "debt_sale", "liable"⟩], [], []⟩
+  ⟨[⟨1, "decision", "indirect", "actionable"⟩, ⟨2, "gloss", "scope", "person"⟩, ⟨3, "main", "coin_sea", "liable"⟩, ⟨4, "main", "coin_face", "liable"⟩, ⟨5, "main", "debt_sale", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "debt"⟩, ⟨2, "main", "damages", "paper"⟩, ⟨3, "gloss", "damages", "none"⟩], [], [⟨"damages", "main", [.anyOf [.fact "שרף שטר חוב"], .noneOf [.fact "עדים יודעים סכום"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss_opinion", "liability", "exempt"⟩, ⟨4, "gloss", "indirect", "exempt"⟩, ⟨5, "gloss", "sanction", "required"⟩, ⟨6, "gloss_opinion", "scope", "common"⟩, ⟨7, "gloss", "reporting", "liable"⟩, ⟨10, "gloss", "classification", "indirect"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "thrower"⟩], [], []⟩
+]
+
+private def cmChapter387 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "valuation", "depreciation"⟩], [], []⟩
+]
+
+private def cmChapter388 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "oath", "claim"⟩, ⟨2, "main", "content", "money"⟩, ⟨3, "gloss", "scope", "purse"⟩, ⟨5, "gloss", "liability", "exempt"⟩, ⟨6, "main", "credibility", "no"⟩, ⟨7, "gloss_opinion", "witness_proof", "insufficient"⟩, ⟨8, "main", "seizure", "retained"⟩, ⟨9, "gloss_opinion", "seizure", "rejected"⟩, ⟨10, "main", "oath", "claim"⟩, ⟨11, "main", "oath", "exempt"⟩, ⟨13, "gloss_opinion", "oath", "claim"⟩, ⟨14, "gloss_decision", "oath", "claim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "estate", "liable"⟩, ⟨3, "gloss_opinion", "judgment", "condition"⟩, ⟨4, "gloss", "collection", "forbidden"⟩, ⟨5, "gloss", "separate_assets", "liable"⟩, ⟨6, "gloss", "duration", "life"⟩, ⟨7, "gloss", "death", "liable"⟩, ⟨8, "main", "force", "exempt"⟩, ⟨9, "gloss", "force", "liable"⟩, ⟨10, "main", "handover", "liable"⟩, ⟨11, "gloss", "duress", "immaterial"⟩, ⟨12, "gloss", "diversion", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss", "debt_release", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨7, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נשא ונתן ממון חבירו לאנס"], .anyOf [.fact "אנסו להביא"]]⟩]⟩,
+  ⟨[⟨1, "main", "jurisdiction", "local"⟩, ⟨2, "gloss", "status", "not_informer"⟩, ⟨3, "gloss", "intent", "exception"⟩, ⟨4, "gloss_opinion", "status", "informer"⟩, ⟨5, "gloss", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "exception", "tax"⟩], [], []⟩,
+  ⟨[⟨1, "main", "seizure", "retained"⟩, ⟨2, "gloss_opinion", "seizure", "rejected"⟩, ⟨3, "main", "recovery", "no"⟩, ⟨4, "gloss", "claimant_oath", "claim"⟩, ⟨5, "opinion", "claimant_oath", "claim"⟩, ⟨7, "gloss", "bodily_report", "swear_collect"⟩, ⟨8, "gloss", "denial_oath", "heset"⟩, ⟨9, "gloss_opinion", "denial_oath", "before_official"⟩, ⟨10, "gloss", "witness", "exempt"⟩, ⟨11, "gloss", "credibility", "no"⟩, ⟨12, "gloss", "last", "exempt"⟩, ⟨13, "gloss_opinion", "complaint", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "oath", "forbidden"⟩, ⟨3, "gloss", "scope", "risk"⟩, ⟨4, "main", "oath", "permitted"⟩, ⟨5, "gloss", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reporting", "forbidden"⟩, ⟨2, "gloss", "scope", "alternative"⟩, ⟨3, "gloss", "remedy", "local"⟩, ⟨4, "gloss", "damages", "full"⟩, ⟨5, "main", "consequence", "exclusion"⟩], [], []⟩,
+  ⟨[⟨1, "main", "permission", "yes"⟩, ⟨2, "main", "warning", "required"⟩, ⟨3, "gloss", "priority", "urgency"⟩, ⟨4, "gloss_opinion", "scope", "restricted"⟩, ⟨5, "gloss", "permission", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "permission", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "reporting", "permitted"⟩, ⟨2, "main", "reporting", "forbidden"⟩, ⟨4, "gloss", "warning", "required"⟩, ⟨5, "gloss", "reporting", "permitted"⟩, ⟨8, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "property_destruction", "forbidden"⟩, ⟨4, "gloss_opinion", "benefit", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "evidence", "absent"⟩, ⟨2, "gloss", "examination", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "established"⟩, ⟨2, "gloss", "scope", "indirect"⟩, ⟨3, "gloss", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "expenses", "shared"⟩], [], []⟩
+]
+
+private def cmChapter389 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "owner", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "normal", "full"⟩, ⟨2, "main", "unusual", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "eight"⟩], [], []⟩,
+  ⟨[⟨1, "main", "cap", "animal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "habitual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "acts", "five"⟩, ⟨2, "main", "scope", "specific"⟩, ⟨3, "main", "habit", "established"⟩, ⟨4, "main", "tooth", "normal"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "forewarned", "yes"⟩, ⟨2, "other_opinion", "forewarned", "no"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "habitual"⟩, ⟨2, "main", "damages", "full"⟩, ⟨3, "gloss_opinion", "scope", "limited"⟩, ⟨4, "gloss", "species", "typical"⟩, ⟨5, "gloss", "reverse", "excluded"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨3, "gloss", "scope", "shared"⟩, ⟨5, "gloss", "liability", "exempt"⟩, ⟨6, "gloss", "liability", "liable"⟩], [], [⟨"liability", "gloss", [.anyOf [.fact "נכנס לרשות המזיק"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨3, "main", "damages", "half"⟩, ⟨4, "main", "damages", "full"⟩], [], [⟨"damages", "main", [.anyOf [.fact "נזק קרן"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "domain", "owner"⟩, ⟨2, "main", "horn", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "domain", "victim"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offset", "required"⟩, ⟨2, "main", "payment", "difference"⟩], [], []⟩,
+  ⟨[⟨1, "main", "classification", "same"⟩, ⟨2, "main", "pebbles", "exception"⟩], [], []⟩,
+  ⟨[⟨2, "main", "damages", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "kick", "forbidden"⟩, ⟨2, "main", "liability", "exempt"⟩], [], []⟩
 ]
 
 private def cmChapter390 : Array Profile := #[
   {},
-  {},
-  {},
+  ⟨[⟨1, "main", "classification", "foot"⟩, ⟨3, "main", "harness", "attached"⟩, ⟨5, "main", "normal_motion", "exemplified"⟩, ⟨7, "main", "derivatives", "foot"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "seizure", "half"⟩, ⟨3, "gloss_opinion", "seizure", "none"⟩, ⟨4, "gloss", "return", "required"⟩], [], []⟩,
   ⟨[⟨1, "main", "gravel", "exempt"⟩, ⟨2, "main", "gravel", "half"⟩], [[.anyOf [.fact "נזק ברשות הרבים"], .anyOf [.fact "נזק ברשות הניזק"]]], [⟨"gravel", "main", [.anyOf [.fact "צרורות כדרך הילוכה"], .anyOf [.fact "נזק ברשות הרבים", .fact "נזק ברשות הניזק"]]⟩]⟩,
   ⟨[⟨1, "main", "gravel", "half"⟩], [], []⟩,
   ⟨[⟨1, "main", "first_vessel", "full"⟩, ⟨2, "main", "second_vessel", "half"⟩, ⟨3, "reported", "indirect", "half"⟩, ⟨4, "gloss", "rolled", "full"⟩], [], []⟩,
   ⟨[⟨1, "main", "award", "exempt"⟩, ⟨2, "main", "seizure", "retain_quarter"⟩, ⟨3, "main", "classification", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "award", "quarter"⟩, ⟨2, "main", "seizure", "half"⟩, ⟨3, "main", "seizure", "half"⟩, ⟨5, "gloss", "seizure", "none"⟩], [], []⟩,
+  ⟨[⟨1, "main", "classification", "gravel"⟩, ⟨2, "main", "classification", "horn"⟩], [], []⟩,
+  ⟨[⟨1, "main", "force", "intangible"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨5, "main", "classification", "unusual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "half"⟩, ⟨2, "gloss", "dragging", "full"⟩, ⟨3, "gloss", "settled", "exempt"⟩, ⟨5, "gloss", "damages", "full"⟩, ⟨6, "gloss", "damages", "full"⟩, ⟨7, "gloss", "string_owner", "liable"⟩, ⟨8, "gloss", "rolling_pit", "liable"⟩, ⟨9, "gloss", "liability", "both"⟩, ⟨10, "gloss", "division", "quarter"⟩, ⟨11, "gloss", "rooster", "exempt"⟩, ⟨12, "gloss", "binder", "liable"⟩, ⟨13, "gloss", "extension", "bound"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "full"⟩, ⟨2, "main", "strong_rope", "partial"⟩, ⟨3, "main", "pulling", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "full"⟩, ⟨3, "main", "liability", "liable"⟩, ⟨4, "gloss_opinion", "liability", "exempt"⟩, ⟨5, "gloss", "liability", "liable"⟩, ⟨6, "gloss", "damages", "half"⟩, ⟨7, "main", "damages", "half"⟩, ⟨9, "main", "damages", "full"⟩, ⟨10, "main", "child_supervision", "required"⟩], [[.anyOf [.fact "מלמעלה למטה"], .anyOf [.fact "מלמטה למעלה"]]], [⟨"damages", "main", [.anyOf [.fact "כלב וגדי שברו בקפיצה"], .anyOf [.fact "מלמטה למעלה", .fact "מלמעלה למטה"]]⟩]⟩
+]
+
+private def cmChapter391 : Array Profile := #[
   {},
-  ⟨[⟨1, "main", "classification", "gravel"⟩, ⟨2, "main", "classification", "horn"⟩], [], []⟩
+  ⟨[⟨1, "main", "classification", "tooth"⟩, ⟨2, "main", "derivatives", "tooth"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "classification", "normal"⟩, ⟨2, "main", "food", "normal"⟩, ⟨3, "main", "wild", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "basket", "full"⟩, ⟨2, "main", "basket", "half"⟩], [[.anyOf [.fact "שברה כדי לאכול"], .anyOf [.fact "אכלה לפני שבירת הסל"]]], [⟨"basket", "main", [.anyOf [.fact "אכלה את הלחם ושברה את הסל"], .anyOf [.fact "שברה כדי לאכול", .fact "אכלה לפני שבירת הסל"]]⟩]⟩,
+  ⟨[⟨1, "main", "vessel_payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "full"⟩, ⟨2, "main", "damages", "half"⟩, ⟨3, "main", "carcass_value", "by_location"⟩], [], []⟩,
+  ⟨[⟨1, "main", "domain", "victim"⟩, ⟨2, "main", "benefit", "only"⟩, ⟨3, "main", "damages", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "benefit"⟩, ⟨2, "gloss_opinion", "payment", "discounted"⟩, ⟨3, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "benefit"⟩, ⟨3, "main", "payment", "damage"⟩], [], [⟨"payment", "main", [.anyOf [.fact "אכלה פירות בצידי רחבה"]]⟩]⟩,
+  ⟨[⟨1, "main", "domain", "public"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "benefit"⟩, ⟨2, "main", "payment", "damage"⟩, ⟨3, "gloss_opinion", "payment", "damage"⟩, ⟨4, "gloss_opinion", "payment", "benefit"⟩, ⟨5, "main", "extension", "basket"⟩], [], [⟨"payment", "gloss_opinion", [.anyOf [.fact "אכלה מעל חבירתה ברשות הרבים"], .anyOf [.fact "קפצה"]]⟩, ⟨"payment", "main", [.anyOf [.fact "אכלה מעל חבירתה ברשות הרבים"]]⟩]⟩,
+  ⟨[⟨1, "main", "domain", "uncertain"⟩, ⟨2, "gloss", "domain", "uncertain"⟩, ⟨3, "gloss", "scope", "crossing"⟩, ⟨4, "gloss", "domain", "starting_place"⟩, ⟨5, "main", "payment", "benefit"⟩, ⟨6, "main", "seizure", "retained"⟩, ⟨8, "gloss_opinion", "seizure", "denied"⟩], [], []⟩
+]
+
+private def cmChapter392 : Array Profile := #[
+  {},
+  ⟨[⟨3, "main", "stack", "half"⟩, ⟨4, "main", "stack", "exempt"⟩, ⟨5, "gloss_opinion", "stack", "half"⟩, ⟨7, "main", "fire_owner", "liable"⟩, ⟨9, "gloss", "division", "three_quarters"⟩], [[.anyOf [.fact "הניחה"], .anyOf [.fact "גררה"]]], [⟨"stack", "main", [.anyOf [.fact "כלב שרף גדיש בחררה"], .anyOf [.fact "הניחה", .fact "גררה"]]⟩]⟩
+]
+
+private def cmChapter393 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss", "entry", "unlicensed"⟩, ⟨3, "main", "fruit_owner", "liable"⟩, ⟨4, "main", "liability", "exempt"⟩, ⟨5, "gloss_opinion", "liability", "liable"⟩, ⟨6, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "בהמת בעל הבית אכלה פירות"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "field_owner", "exempt"⟩, ⟨2, "main", "fruit_owner", "liable"⟩, ⟨3, "main", "field_owner", "liable"⟩], [], [⟨"field_owner", "main", [.anyOf [.fact "בהמת בעל השדה אכלה גדיש"]]⟩]⟩
+]
+
+private def cmChapter394 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "payment", "benefit"⟩, ⟨3, "main", "payment", "damage"⟩, ⟨5, "main", "payment", "damage"⟩, ⟨8, "gloss_opinion", "payment", "exempt"⟩, ⟨10, "other_gloss", "passage_liability", "disputed"⟩], [[.anyOf [.fact "החליקה ונפלה"], .anyOf [.fact "דחפתה חבירתה"]], [.anyOf [.fact "החליקה ונפלה"], .anyOf [.fact "ירדה כדרכה"]]], [⟨"payment", "main", [.anyOf [.fact "בהמה הזיקה בגינה"], .anyOf [.fact "החליקה ונפלה", .fact "ירדה כדרכה", .fact "דחפתה חבירתה"]]⟩]⟩,
+  ⟨[⟨1, "main", "fall", "accidental"⟩, ⟨2, "gloss", "knowledge", "required"⟩, ⟨3, "main", "payment", "damage"⟩, ⟨5, "gloss", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "direction", "hitting"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨5, "gloss", "scope", "food"⟩, ⟨6, "gloss", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "sixty"⟩, ⟨2, "main", "valuation", "sixty"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "actual"⟩, ⟨2, "main", "payment", "actual"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "sixty"⟩, ⟨2, "main", "valuation", "single"⟩, ⟨3, "gloss_opinion", "valuation", "sixty"⟩, ⟨4, "gloss_opinion", "valuation", "single"⟩], [[.anyOf [.fact "דקל רומי"], .anyOf [.fact "דקל פרסי"]]], [⟨"valuation", "gloss_opinion", [.anyOf [.fact "שומת פירות דקל"]]⟩, ⟨"valuation", "main", [.anyOf [.fact "שומת פירות דקל"], .anyOf [.fact "דקל רומי", .fact "דקל פרסי"]]⟩]⟩
+]
+
+private def cmChapter395 : Array Profile := #[
+  {},
+  ⟨[⟨3, "main", "civil", "exempt"⟩, ⟨4, "main", "heavenly", "liable"⟩, ⟨5, "main", "owner", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter396 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "standard", "low"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨4, "main", "inadequate", "negligent"⟩, ⟨5, "main", "liability", "liable"⟩, ⟨6, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "מועדת שיצאה והזיקה"], .anyOf [.fact "נזק מחמת הפשיעה", .fact "חתרה פרצה"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "scope", "night"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩], [[.anyOf [.fact "כדי לגזלה"], .anyOf [.fact "כדי לאבדה"]]], [⟨"liability", "main", [.anyOf [.fact "הוציאוה לסטים"], .anyOf [.fact "כדי לגזלה", .fact "כדי לאבדה"]]⟩]⟩,
+  ⟨[⟨1, "main", "civil", "liable"⟩, ⟨2, "gloss_opinion", "civil", "conditional"⟩, ⟨3, "gloss_decision", "ruling", "conditional"⟩, ⟨4, "main", "civil", "exempt"⟩, ⟨5, "main", "heavenly", "liable"⟩], [[.anyOf [.fact "גדר בריא"], .anyOf [.fact "כותל רעוע"]]], [⟨"civil", "main", [.anyOf [.fact "פרץ גדר ויצאה בהמה והזיקה"], .anyOf [.fact "גדר בריא", .fact "כותל רעוע"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owners", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "others", "liable"⟩, ⟨3, "opinion", "liability", "liable"⟩, ⟨4, "opinion", "liability", "exempt"⟩], [], [⟨"liability", "opinion", [.anyOf [.fact "פשע אחד מחמישה"], .anyOf [.fact "משתמר בשאר"]]⟩]⟩,
+  ⟨[⟨1, "main", "acceptance", "required"⟩, ⟨2, "main", "scope", "limited"⟩, ⟨3, "main", "injury", "excluded"⟩, ⟨4, "main", "owners", "exempt"⟩, ⟨5, "main", "withdrawal", "invalid"⟩, ⟨7, "main", "guardians", "exempt"⟩, ⟨8, "main", "owners", "exempt"⟩, ⟨9, "main", "unpaid", "exempt"⟩, ⟨10, "main", "paid", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transfer", "restricted"⟩, ⟨2, "main", "first", "liable"⟩, ⟨3, "main", "others", "liable"⟩], [], []⟩
+]
+
+private def cmChapter397 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "warning", "permitted"⟩, ⟨2, "main", "guarding", "required"⟩, ⟨3, "gloss", "liability", "liable"⟩, ⟨4, "main", "fencing", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "notice", "three"⟩, ⟨2, "main", "remedy", "permitted"⟩], [], []⟩
+]
+
+private def cmChapter398 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "main", "intent", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "by_status"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נפל לבור והבאיש את המים"]]⟩]⟩,
+  ⟨[⟨1, "main", "ox_owner", "exempt"⟩, ⟨2, "main", "damage", "actor"⟩, ⟨4, "main", "courtyard_owner", "exempt"⟩, ⟨5, "gloss_opinion", "courtyard_owner", "liable"⟩, ⟨6, "gloss", "outside_damage", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter399 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "both"⟩, ⟨3, "main", "eggs", "excluded"⟩, ⟨5, "gloss", "eggs", "conditional"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss", "seizure", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "combined"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "loss"⟩, ⟨3, "main", "allocation", "calf"⟩], [], []⟩
+]
+
+private def cmChapter400 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "proof", "claimant"⟩, ⟨2, "main", "oath", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "damages", "minimum"⟩, ⟨3, "main", "damages", "full"⟩, ⟨4, "main", "liability", "exempt"⟩], [[.anyOf [.fact "שניהם מועדים"], .anyOf [.fact "אחד לפחות תם"]]], [⟨"damages", "main", [.anyOf [.fact "רק אחד משני השוורים הזיק ואין ידוע מי"], .anyOf [.fact "בעלים אחד"], .anyOf [.fact "שני השוורים לפנינו"]]⟩]⟩,
+  ⟨[⟨1, "main", "oath", "required"⟩, ⟨2, "gloss_opinion", "seizure", "retained"⟩, ⟨3, "gloss", "scope", "claim"⟩], [], []⟩,
+  ⟨[⟨1, "main", "burden", "claimant"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨4, "gloss", "proof", "opinion"⟩, ⟨5, "main", "seizure", "limited"⟩, ⟨6, "main", "excess", "forbidden"⟩, ⟨7, "main", "scope", "possession"⟩], [], []⟩
+]
+
+private def cmChapter401 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "division", "successive"⟩], [], []⟩,
+  ⟨[⟨1, "main", "status", "paid"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "gloss_opinion", "division", "half"⟩], [], []⟩
+]
+
+private def cmChapter402 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "damages", "half"⟩, ⟨2, "gloss", "survival", "independent"⟩, ⟨3, "gloss", "cap", "body"⟩, ⟨4, "main", "damages", "full"⟩, ⟨5, "main", "damages", "mixed"⟩, ⟨6, "gloss_opinion", "scope", "simultaneous"⟩, ⟨7, "gloss", "scope", "simultaneous"⟩, ⟨8, "gloss", "aggressor", "liable"⟩], [], [⟨"damages", "main", [.anyOf [.fact "שני שוורים שחבלו זה בזה"], .anyOf [.number "מספר המועדים" .le 2]]⟩]⟩
+]
+
+private def cmChapter403 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "valuation", "depreciation"⟩], [], []⟩,
+  ⟨[⟨1, "main", "depreciation", "victim"⟩, ⟨2, "main", "damages", "half"⟩, ⟨4, "gloss", "notice", "required"⟩, ⟨5, "a", "price_drop", "damager"⟩, ⟨6, "b", "price_drop", "injured"⟩, ⟨7, "main", "gain", "shared"⟩, ⟨8, "main", "award", "half"⟩, ⟨9, "gloss", "profit", "capped"⟩], [], []⟩,
+  ⟨[⟨1, "main", "transport", "required"⟩, ⟨2, "main", "valuation", "loss"⟩, ⟨3, "main", "award", "half"⟩], [], []⟩
+]
+
+private def cmChapter404 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "valuation", "at_damage"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "damage"⟩, ⟨2, "gloss_opinion", "growth", "allocated"⟩, ⟨3, "main", "valuation", "trial"⟩], [], [⟨"valuation", "main", [.anyOf [.fact "השביח שור המזיק עד העמדה בדין"]]⟩]⟩
+]
+
+private def cmChapter405 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "damages", "by_status"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "fetal_damages", "exempt"⟩, ⟨2, "main", "fetal_damages", "liable"⟩], [], [⟨"fetal_damages", "main", [.anyOf [.fact "נגח אשה ויצאו ילדיה"]]⟩]⟩
+]
+
+private def cmChapter406 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "asymmetric"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "הפקיר אחרי הנגיחה לפני הדין וזכו בשור"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "asymmetric"⟩], [], []⟩
+]
+
+private def cmChapter407 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "from_ox"⟩, ⟨2, "gloss", "sale", "subject"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "meat"⟩, ⟨2, "gloss_opinion", "depreciation", "required"⟩, ⟨3, "gloss", "rent", "required"⟩, ⟨4, "main", "gift", "subject"⟩], [], []⟩,
+  ⟨[⟨2, "main", "transfer", "invalid"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "victim"⟩, ⟨2, "gloss_opinion", "priority", "limited"⟩, ⟨3, "gloss", "priority", "debt"⟩], [], []⟩
+]
+
+private def cmChapter408 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "witnesses", "required"⟩, ⟨2, "gloss", "hearing", "scope"⟩], [], []⟩,
+  ⟨[⟨1, "main", "circumstantial_proof", "no"⟩], [], []⟩
+]
+
+private def cmChapter409 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "raising", "forbidden"⟩, ⟨3, "main", "raising", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "raising", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "keeping", "forbidden"⟩, ⟨2, "gloss_opinion", "keeping", "permitted"⟩, ⟨3, "gloss", "restraint", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sale", "gradual"⟩], [], []⟩
 ]
 
 private def cmChapter410 : Array Profile := #[
   {},
-  {},
+  ⟨[⟨1, "main", "classification", "pit"⟩, ⟨2, "main", "liability", "liable"⟩], [], []⟩,
   ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
   ⟨[⟨1, "main", "cover", "owner"⟩, ⟨2, "main", "fill", "last"⟩], [], []⟩,
-  {},
+  ⟨[⟨1, "main", "owner", "liable"⟩, ⟨2, "main", "owner", "liable"⟩, ⟨3, "gloss", "covering", "required"⟩, ⟨4, "gloss", "damage", "liable"⟩], [], []⟩,
   ⟨[⟨1, "main", "ox_owner", "exempt"⟩], [], []⟩,
-  {},
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩], [[.anyOf [.fact "הפקיר רק את רשותו"], .anyOf [.fact "הפקיר את הבור"]], [.anyOf [.fact "חפר ופתח ברשותו"], .anyOf [.fact "חפר ברשות הרבים", .fact "פתח לרשות הרבים", .fact "פתח לרשות חברו"]]], []⟩,
   ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "digger", "liable"⟩, ⟨2, "main", "sender", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "permission", "allowed"⟩, ⟨2, "main", "liability", "exempt"⟩], [], []⟩,
@@ -14185,23 +18539,23 @@ private def cmChapter410 : Array Profile := #[
   ⟨[⟨1, "main", "award", "no_collection"⟩, ⟨2, "main", "award", "no_collection"⟩, ⟨3, "main", "seizure", "retained"⟩, ⟨4, "main", "seizure", "retained"⟩], [], []⟩,
   ⟨[⟨1, "main", "division", "proportional"⟩], [], []⟩,
   ⟨[⟨1, "main", "liability", "all"⟩], [], []⟩,
-  {},
-  {},
-  {},
+  ⟨[⟨1, "main", "last", "liable"⟩, ⟨2, "gloss", "injury", "included"⟩, ⟨3, "main", "responsibility", "uncertain"⟩], [], []⟩,
+  ⟨[⟨1, "main", "last", "exempt"⟩, ⟨3, "main", "last", "liable"⟩, ⟨5, "main", "last", "liable"⟩, ⟨7, "main", "first", "liable"⟩, ⟨8, "gloss_opinion", "last", "liable"⟩, ⟨9, "gloss_opinion", "last", "exempt"⟩], [[.anyOf [.fact "מת מהבל הבור"], .anyOf [.fact "מת מחבטה"]]], [⟨"last", "main", [.anyOf [.fact "מת מהבל הבור", .fact "מת מחבטה"]]⟩]⟩,
+  ⟨[⟨1, "main", "death", "liable"⟩, ⟨2, "main", "vapor", "no"⟩, ⟨3, "main", "death", "exempt"⟩, ⟨4, "main", "death", "liable"⟩], [[.anyOf [.fact "לא נחבטה"], .anyOf [.fact "מת מחבטה"]], [.anyOf [.fact "עומק הבור כרחבו"], .anyOf [.fact "מת מהבל הבור"]], [.anyOf [.fact "עומק הבור כרחבו"], .anyOf [.fact "עמוק יותר מרחבו"]]], []⟩,
   ⟨[⟨1, "main", "death", "liable"⟩, ⟨2, "main", "death", "exempt"⟩, ⟨3, "main", "injury", "full"⟩], [[.anyOf [.fact "בהמה נחבטה ומתה"], .anyOf [.fact "בהמה הוזקה בלבד"]]], [⟨"death", "main", [.anyOf [.fact "תל ברשות הרבים"], .anyOf [.fact "בהמה נחבטה ומתה"], .anyOf [.number "גובה בטפחים" .ge 1]]⟩]⟩,
   ⟨[⟨1, "main", "death_condition", "eligible"⟩, ⟨2, "main", "death", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "human_death", "exempt"⟩, ⟨2, "main", "human_injury", "full"⟩, ⟨3, "main", "animal_injury", "full"⟩, ⟨4, "gloss_reported", "animal_injury", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "vessels", "exempt"⟩, ⟨2, "main", "human_injury", "liable"⟩], [], []⟩,
   ⟨[⟨1, "main", "death", "exempt"⟩], [], []⟩,
   ⟨[⟨1, "main", "ox_damage", "exempt"⟩, ⟨2, "gloss", "camel_damage", "liable"⟩, ⟨3, "main", "ox_damage", "liable"⟩], [], [⟨"ox_damage", "main", [.anyOf [.fact "כיסוי העומד בשוורים בלבד"], .anyOf [.fact "גמלים רופפו את הכיסוי ונפלו השוורים"]]⟩]⟩,
-  {},
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss_opinion", "liability", "exempt"⟩, ⟨3, "gloss", "scope", "weakening"⟩, ⟨4, "gloss_opinion", "liability", "liable"⟩], [], []⟩,
   ⟨[⟨1, "main", "first", "liable"⟩, ⟨2, "gloss_reported", "before_handoff", "both"⟩, ⟨3, "main", "first", "exempt"⟩, ⟨4, "main", "second_cover", "required"⟩], [], [⟨"first", "main", [.anyOf [.fact "עברו שניהם ולא כיסו"]]⟩]⟩,
-  {},
+  ⟨[⟨1, "main", "second", "liable"⟩, ⟨3, "gloss_opinion", "second_delay", "permitted"⟩], [], []⟩,
   ⟨[⟨1, "reported", "waiting", "allowed"⟩], [], []⟩,
   ⟨[⟨1, "main", "timing", "wait"⟩, ⟨2, "main", "timing", "immediate"⟩], [[.anyOf [.fact "אנוס"], .anyOf [.fact "הניח בור מגולה בפשיעה"]]], []⟩,
   ⟨[⟨1, "main", "pit_owner", "liable"⟩], [], []⟩,
-  {},
-  {},
+  ⟨[⟨1, "main", "guardian", "liable"⟩, ⟨2, "main", "owners", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נבעת השור מקול הכורה ונפל לבור או לאחוריו"]]⟩]⟩,
   ⟨[⟨1, "main", "division", "equal"⟩, ⟨2, "main", "division", "quarter"⟩], [[.anyOf [.fact "שור תם"], .anyOf [.fact "שור מועד"]]], [⟨"division", "main", [.anyOf [.fact "שור דחף בהמה לבור ומתה"], .anyOf [.fact "שור תם", .fact "שור מועד"]]⟩]⟩,
   ⟨[⟨1, "main", "division", "equal"⟩], [], []⟩,
   ⟨[⟨1, "main", "pit_owner", "exempt"⟩, ⟨2, "main", "division", "thirds"⟩, ⟨3, "main", "division", "sixth"⟩], [[.anyOf [.fact "שור תם"], .anyOf [.fact "שור מועד"]]], [⟨"division", "main", [.anyOf [.fact "אדם ושור דחפו שור לבור"], .noneOf [.fact "האדם התכוון"], .anyOf [.fact "שור תם", .fact "שור מועד"]]⟩]⟩,
@@ -14209,6 +18563,198 @@ private def cmChapter410 : Array Profile := #[
   ⟨[⟨1, "main", "damages", "all"⟩, ⟨2, "main", "other_four", "person"⟩, ⟨3, "main", "vessels", "two"⟩], [], []⟩,
   ⟨[⟨1, "reported", "shortfall", "recover"⟩, ⟨2, "dissent", "shortfall", "no_recovery"⟩], [], []⟩,
   ⟨[⟨1, "main", "ox_owner", "exempt"⟩, ⟨2, "main", "heirs", "pay"⟩], [], []⟩
+]
+
+private def cmChapter411 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "classification", "pit"⟩, ⟨2, "main", "scope", "stone"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "gloss", "exempt_scope", "death"⟩, ⟨5, "main", "damage", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נפלו ברוח שאינה מצויה והזיקו"], .noneOf [.fact "הפקירם"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "mover"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "half"⟩], [], []⟩,
+  ⟨[⟨1, "main", "division", "quarter"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "owner"⟩], [], []⟩,
+  ⟨[⟨1, "main", "owner", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter412 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "breaker", "exempt"⟩, ⟨2, "main", "owner", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "breaker", "liable"⟩, ⟨2, "main", "owner", "exempt"⟩, ⟨4, "main", "breaker", "exempt"⟩, ⟨5, "main", "owner", "liable"⟩, ⟨6, "main", "breaker", "exempt"⟩, ⟨7, "main", "shard_injury", "exempt"⟩], [], [⟨"breaker", "main", [.anyOf [.fact "הניח כד ברשות ונתקל בו אחר ושברו"]]⟩, ⟨"owner", "main", [.anyOf [.fact "הניח כד ברשות והמהלך נתקל בו והוזק"]]⟩]⟩,
+  ⟨[⟨1, "main", "pedestrian", "exempt"⟩, ⟨2, "main", "animal", "different"⟩, ⟨3, "main", "owner", "exempt"⟩, ⟨4, "main", "horn", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "stumble", "not_negligent"⟩, ⟨3, "main", "civil", "exempt"⟩, ⟨4, "main", "heavenly", "liable"⟩, ⟨5, "main", "liability", "liable"⟩, ⟨6, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "utensils", "exempt"⟩, ⟨2, "main", "injury", "liable"⟩], [], []⟩
+]
+
+private def cmChapter413 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨4, "gloss_opinion", "liability", "liable"⟩, ⟨5, "main", "scope", "body"⟩, ⟨6, "main", "property", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נפילת הקדרים והוזק גופו של שני"]]⟩]⟩,
+  ⟨[⟨1, "main", "group", "potters"⟩, ⟨3, "main", "first", "liable"⟩, ⟨4, "gloss_opinion", "first", "exempt"⟩, ⟨5, "main", "second", "liable"⟩, ⟨6, "main", "second", "exempt"⟩, ⟨9, "main", "warning", "exempts"⟩], [], [⟨"second", "main", [.anyOf [.fact "הוזק גופו של שלישי בשני או במשאו"], .anyOf [.fact "היה לשני לעמוד ולא עמד"]]⟩]⟩,
+  ⟨[⟨1, "main", "first", "liable"⟩, ⟨2, "gloss_opinion", "scope", "diagonal"⟩], [], []⟩
+]
+
+private def cmChapter414 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "placing", "forbidden"⟩, ⟨2, "main", "acquisition", "yes"⟩, ⟨3, "gloss", "acquisition", "growth_only"⟩, ⟨4, "gloss", "principal", "excluded"⟩, ⟨5, "main", "seizure", "retained"⟩, ⟨6, "gloss_opinion", "seizure", "denied"⟩, ⟨7, "main", "damages", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "placement", "permitted"⟩, ⟨2, "gloss", "placement", "forbidden"⟩, ⟨3, "gloss", "removal", "permitted"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨5, "gloss_opinion", "acquisition", "yes"⟩], [], []⟩
+]
+
+private def cmChapter415 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "גדר בקוצים והוזק אחר"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "hider"⟩, ⟨2, "main", "wall_owner", "liable"⟩, ⟨3, "gloss", "injury", "liable"⟩, ⟨4, "gloss", "liability", "exempt"⟩, ⟨5, "gloss", "hider", "liable"⟩, ⟨6, "gloss", "demolisher", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "disposal", "preferred"⟩], [], []⟩
+]
+
+private def cmChapter416 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨3, "gloss_opinion", "liability", "liable"⟩, ⟨4, "main", "notice", "required"⟩, ⟨5, "gloss", "warning", "required"⟩, ⟨6, "gloss", "excavation", "liable"⟩, ⟨7, "main", "term", "thirty_days"⟩, ⟨8, "gloss", "delay", "exempt"⟩, ⟨9, "main", "fall", "timing"⟩, ⟨11, "gloss", "construction", "exception"⟩], [], []⟩
+]
+
+private def cmChapter417 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "clearing", "forbidden"⟩, ⟨2, "gloss_opinion", "law", "restricted"⟩, ⟨3, "gloss_custom", "custom", "practiced"⟩, ⟨4, "gloss_custom", "scope", "local"⟩, ⟨6, "main", "public_need", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "projection", "forbidden"⟩, ⟨2, "main", "projection", "permitted"⟩, ⟨3, "main", "restoration", "forbidden"⟩, ⟨4, "gloss", "scope", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "yes"⟩, ⟨2, "main", "rebuilding", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "clearance", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "mixing", "forbidden"⟩, ⟨2, "main", "mixing", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "construction", "immediate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "full"⟩], [], []⟩
+]
+
+private def cmChapter418 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "classification", "fire"⟩, ⟨2, "main", "concealed", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "required"⟩, ⟨2, "main", "liability", "exempt"⟩, ⟨3, "gloss", "scope", "extended"⟩], [], []⟩,
+  ⟨[⟨1, "main", "measure", "height"⟩, ⟨2, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "distance", "exempt"⟩, ⟨2, "gloss_opinion", "barrier", "exempts"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "main", "liability", "liable"⟩], [], [⟨"liability", "main", [.anyOf [.fact "עברה גדר"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "civil", "exempt"⟩, ⟨2, "main", "heavenly", "liable"⟩, ⟨4, "main", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "actor"⟩, ⟨2, "main", "guardian", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sequence", "last"⟩, ⟨2, "gloss", "last", "liable"⟩, ⟨3, "gloss", "last", "liable"⟩, ⟨4, "main", "liability", "liable"⟩, ⟨5, "gloss_opinion", "liability", "liable"⟩, ⟨6, "gloss_opinion", "liability", "exempt"⟩, ⟨7, "gloss_opinion", "two_contributors", "exempt"⟩], [[.noneOf [.fact "די ברוח לבדה"], .anyOf [.fact "יש בכל אחד כדי ללבות"]], [.anyOf [.fact "די בכוחו"], .anyOf [.fact "אין באף אחד כדי ללבות"]]], []⟩,
+  ⟨[⟨1, "main", "first", "liable"⟩, ⟨2, "main", "liability", "last"⟩], [], []⟩,
+  ⟨[⟨1, "main", "civil", "liable"⟩, ⟨2, "main", "civil", "exempt"⟩, ⟨3, "main", "heavenly", "liable"⟩, ⟨4, "gloss", "liability", "liable"⟩], [], [⟨"civil", "main", [.anyOf [.fact "מקרה כפיפת הקמה שבסעיף"]]⟩]⟩,
+  ⟨[⟨1, "main", "camel_owner", "liable"⟩, ⟨3, "main", "shopkeeper", "liable"⟩, ⟨4, "gloss_opinion", "damages", "partial"⟩, ⟨5, "gloss", "damages", "full"⟩], [], []⟩,
+  ⟨[⟨1, "main", "concealed", "exempt"⟩, ⟨3, "main", "contents", "exempt"⟩, ⟨5, "main", "exception", "storage"⟩], [], []⟩,
+  ⟨[⟨1, "main", "storage", "permission"⟩, ⟨3, "main", "damages", "stack"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "barley"⟩], [], []⟩,
+  ⟨[⟨1, "main", "civil", "exempt"⟩, ⟨2, "main", "heavenly", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "foreseeability", "required"⟩, ⟨3, "main", "additional_damages", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "property", "liable"⟩, ⟨3, "gloss_opinion", "status", "animal"⟩, ⟨4, "gloss_opinion", "scope", "restricted"⟩, ⟨5, "gloss", "liability", "exempt"⟩], [], []⟩
+]
+
+private def cmChapter419 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "collection", "movables"⟩, ⟨2, "main", "balance", "land"⟩], [], []⟩,
+  ⟨[⟨1, "main", "asset_choice", "debtor"⟩, ⟨2, "main", "valuation", "current"⟩], [], []⟩,
+  ⟨[⟨1, "main", "orphans", "collection"⟩, ⟨2, "main", "land", "inferior"⟩], [], []⟩
+]
+
+private def cmChapter420 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "injury", "forbidden"⟩, ⟨2, "main", "prohibition", "yes"⟩, ⟨3, "main", "status", "wicked"⟩, ⟨5, "gloss", "consent", "scope"⟩], [], []⟩,
+  ⟨[⟨1, "main", "sanction", "lashes"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "five"⟩, ⟨2, "gloss_opinion", "medical", "assessment"⟩, ⟨3, "main", "damages", "four"⟩, ⟨4, "main", "damages", "actual"⟩], [], [⟨"damages", "main", [.anyOf [.number "מספר ראשי הנזק שנתקיימו" .ge 1], .anyOf [.number "מספר ראשי הנזק שנתקיימו" .le 5]]⟩]⟩,
+  ⟨[⟨1, "main", "damages", "five"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "four"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "three"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "pain_and_medical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "humiliation"⟩, ⟨2, "gloss_opinion", "scope", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "pain"⟩, ⟨2, "gloss", "humiliation", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "medical"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "lost_time"⟩, ⟨2, "main", "civil", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "five"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "five"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damages", "five"⟩, ⟨3, "main", "damages", "five"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "market"⟩, ⟨2, "gloss", "occupation", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "pain", "compensation"⟩, ⟨3, "main", "measure", "difference"⟩, ⟨4, "gloss", "measure", "avoidance"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lost_time", "occupation"⟩, ⟨2, "main", "residual_wage", "required"⟩, ⟨3, "main", "lost_time", "alternative"⟩, ⟨4, "gloss", "specialist", "rate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "recovery", "fixed_estimate"⟩, ⟨2, "main", "recovery", "fixed_estimate"⟩], [], []⟩,
+  ⟨[⟨1, "main", "daily_costs", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "treatment", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "free_care", "rejected"⟩], [], []⟩,
+  ⟨[⟨1, "main", "local_physician", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_care", "refusable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shame", "context"⟩, ⟨2, "gloss", "parties", "relevant"⟩], [], []⟩,
+  ⟨[⟨1, "main", "civil", "exempt"⟩, ⟨2, "main", "heavenly", "liable"⟩, ⟨3, "main", "earnings", "specialist"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "pending"⟩, ⟨2, "main", "total_value", "required"⟩, ⟨3, "gloss", "ancillary_damages", "required"⟩, ⟨4, "main", "total_value", "required"⟩, ⟨5, "main", "seizure", "retained"⟩, ⟨6, "gloss", "seizure", "denied"⟩], [], []⟩,
+  ⟨[⟨1, "main", "extension", "no"⟩, ⟨2, "main", "extension", "yes"⟩], [[.anyOf [.fact "בית דין גובה ארבעה דברים"], .anyOf [.fact "בושת בלבד"]]], [⟨"extension", "main", [.anyOf [.fact "בית דין גובה ארבעה דברים", .fact "בושת בלבד"]]⟩]⟩,
+  ⟨[⟨1, "main", "assessment", "required"⟩, ⟨2, "main", "capacity", "threshold"⟩, ⟨3, "main", "shame", "liable"⟩, ⟨4, "main", "evidence", "required"⟩, ⟨5, "main", "oath", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "presumption", "scope"⟩, ⟨2, "main", "damages", "included"⟩, ⟨3, "main", "scope", "limited"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "self_harm", "restricted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "civil", "exempt"⟩, ⟨2, "main", "heavenly", "liable"⟩, ⟨3, "main", "civil", "exempt"⟩, ⟨4, "main", "heavenly", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "credibility", "no"⟩, ⟨2, "main", "payment", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shame", "exempt"⟩, ⟨2, "main", "reduction", "required"⟩, ⟨3, "main", "shame", "liable"⟩, ⟨4, "main", "valuation", "lower"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shame", "claim"⟩, ⟨2, "main", "seizure", "retained"⟩, ⟨3, "gloss_opinion", "shame", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shame", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shame", "limited"⟩, ⟨2, "main", "valuation", "reduced"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shame", "liable"⟩, ⟨2, "main", "verbal", "exempt"⟩, ⟨3, "a", "sanction", "yes"⟩, ⟨4, "b", "sanction", "no"⟩, ⟨5, "gloss", "condition", "ineffective"⟩, ⟨6, "a", "claim", "no"⟩, ⟨7, "b", "claim", "yes"⟩, ⟨8, "gloss", "discretion", "court"⟩, ⟨10, "gloss", "truth", "exempts"⟩, ⟨11, "gloss", "exception", "unproven"⟩], [], []⟩,
+  ⟨[⟨1, "main", "public_humiliation", "forbidden"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "amount", "fixed"⟩, ⟨2, "main", "amount", "fixed"⟩, ⟨3, "gloss_opinion", "assessment", "local"⟩, ⟨4, "gloss_custom", "custom", "controls"⟩], [], []⟩,
+  ⟨[⟨1, "main", "currency", "local"⟩], [], []⟩,
+  ⟨[⟨2, "gloss_opinion", "scope", "shame_and_pain"⟩, ⟨3, "gloss", "medical", "additional"⟩], [], []⟩
+]
+
+private def cmChapter421 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "intent", "required"⟩, ⟨2, "main", "sleeping", "exempt"⟩, ⟨3, "gloss", "intention", "required"⟩], [], []⟩,
+  ⟨[⟨1, "main", "valuation", "intended"⟩], [], []⟩,
+  ⟨[⟨1, "opinion", "fault", "near_intent"⟩, ⟨2, "main", "damage", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "main", "liability", "exempt"⟩, ⟨4, "gloss", "contributory_fault", "exempts"⟩, ⟨5, "main", "objects", "owner"⟩], [], [⟨"liability", "main", [.anyOf [.fact "הזיק מתוך שינה"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "five"⟩, ⟨2, "main", "removal", "permitted"⟩, ⟨3, "gloss", "tenancy", "end"⟩, ⟨4, "gloss", "refusal", "exception"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "entrant", "liable"⟩, ⟨3, "main", "knowledge", "condition"⟩, ⟨4, "main", "owner", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "shame", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damage", "liable"⟩, ⟨2, "main", "other_payments", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "damage", "liable"⟩, ⟨3, "main", "damages", "all"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "liable"⟩, ⟨2, "gloss_opinion", "consent", "exempts"⟩, ⟨3, "gloss", "liability", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "offset", "full"⟩, ⟨2, "main", "scope", "simultaneous"⟩, ⟨3, "main", "responder", "exempt"⟩, ⟨4, "gloss", "spouse", "parallel"⟩, ⟨6, "main", "excess", "liable"⟩, ⟨7, "gloss", "scope", "accidental"⟩, ⟨8, "gloss", "shame", "exempt"⟩, ⟨10, "gloss", "liability", "conduct"⟩, ⟨11, "gloss", "exception", "parallel"⟩, ⟨12, "main", "discipline", "scope"⟩, ⟨13, "gloss", "prevention", "scope"⟩, ⟨14, "gloss", "court", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "shared"⟩], [], []⟩
+]
+
+private def cmChapter422 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "appeasement", "required"⟩, ⟨2, "main", "cruelty", "forbidden"⟩, ⟨4, "gloss", "scope", "sincere"⟩, ⟨5, "gloss_opinion", "exception", "forgiveness"⟩], [], []⟩
+]
+
+private def cmChapter423 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "award", "husband"⟩, ⟨2, "gloss", "valuation", "required"⟩, ⟨3, "main", "award", "heirs"⟩, ⟨5, "main", "award", "wife"⟩, ⟨6, "gloss_opinion", "award", "heirs"⟩], [[.anyOf [.fact "הבעל חי בעת הגבייה"], .anyOf [.fact "נגפה אחרי מות הבעל"]]], [⟨"award", "main", [.anyOf [.fact "חיוב דמי ולדות"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "exempt"⟩, ⟨2, "main", "liability", "liable"⟩, ⟨3, "gloss_opinion", "liability", "exempt"⟩], [], [⟨"liability", "main", [.anyOf [.fact "נשואה לגר ומת הגר"]]⟩]⟩,
+  ⟨[⟨1, "main", "award", "wife"⟩, ⟨2, "gloss_opinion", "award", "husband"⟩, ⟨3, "gloss", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "exempt"⟩, ⟨2, "main", "payment", "liable"⟩, ⟨3, "gloss_opinion", "payment", "exempt"⟩], [], [⟨"payment", "main", [.anyOf [.fact "המקרה של מיתת האשה בסעיף"]]⟩]⟩
+]
+
+private def cmChapter424 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "sanction", "severe"⟩, ⟨2, "main", "payment", "exempt"⟩, ⟨3, "main", "intervention", "forbidden"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "exempt"⟩, ⟨2, "main", "payment", "liable"⟩], [[.anyOf [.fact "חבלה שיש בה חיוב מיתת בית דין בשבת"], .anyOf [.fact "חבלה ביום הכיפורים בלא חיוב מיתת בית דין"]]], [⟨"payment", "main", [.anyOf [.fact "חבלה שיש בה חיוב מיתת בית דין בשבת", .fact "חבלה ביום הכיפורים בלא חיוב מיתת בית דין"]]⟩]⟩,
+  ⟨[⟨1, "main", "liability", "limited"⟩], [], []⟩,
+  {},
+  ⟨[⟨1, "main", "liability", "exempt"⟩], [], []⟩,
+  ⟨[⟨1, "main", "lost_time", "father"⟩, ⟨3, "gloss_opinion", "scope", "dependent"⟩, ⟨4, "gloss", "allocation", "daughter"⟩, ⟨5, "gloss_opinion", "allocation", "father"⟩, ⟨6, "main", "personal_awards", "daughter"⟩, ⟨7, "gloss_decision", "ruling", "dependency"⟩, ⟨8, "gloss", "scope", "supported"⟩], [], []⟩,
+  ⟨[⟨1, "main", "payment", "direct"⟩, ⟨2, "gloss_opinion", "investment", "scroll"⟩, ⟨3, "main", "income", "children"⟩, ⟨7, "main", "father", "exempt"⟩, ⟨8, "main", "others", "liable"⟩, ⟨9, "gloss_opinion", "exemption", "lost_time"⟩, ⟨10, "gloss", "damages", "liable"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "asymmetric"⟩], [], []⟩,
+  ⟨[⟨1, "main", "liability", "asymmetric"⟩, ⟨2, "main", "payment", "deferred"⟩, ⟨3, "gloss", "assets", "available"⟩], [], []⟩,
+  ⟨[⟨1, "main", "collection", "conditional"⟩, ⟨2, "main", "collection", "full"⟩, ⟨3, "main", "ketubah", "protected"⟩, ⟨4, "gloss", "injury", "exception"⟩], [], []⟩,
+  ⟨[⟨2, "gloss", "offset", "full"⟩], [], []⟩
+]
+
+private def cmChapter425 : Array Profile := #[
+  {},
+  ⟨[⟨1, "gloss", "jurisdiction", "exclusion"⟩, ⟨2, "gloss", "discretion", "public"⟩, ⟨4, "gloss", "scope", "capital"⟩, ⟨5, "main", "rescue", "required"⟩, ⟨6, "main", "duty", "priority"⟩, ⟨8, "gloss", "status", "limited"⟩, ⟨10, "gloss", "referral", "permitted"⟩], [], []⟩,
+  ⟨[⟨1, "main", "priority", "mother"⟩, ⟨3, "main", "status", "equal"⟩], [], []⟩,
+  ⟨[⟨1, "main", "rescue", "required"⟩, ⟨3, "main", "scope", "excluded"⟩, ⟨4, "main", "jurisdiction", "afterward"⟩], [], []⟩,
+  ⟨[⟨1, "main", "objection", "rejected"⟩, ⟨2, "main", "rescue", "required"⟩, ⟨3, "gloss", "authority", "limited"⟩, ⟨4, "gloss", "timing", "restricted"⟩, ⟨5, "gloss", "scope", "public"⟩], [], []⟩,
+  ⟨[⟨1, "main", "classification", "apostasy"⟩, ⟨2, "main", "legal_status", "exception"⟩, ⟨3, "main", "rescue", "forbidden"⟩, ⟨5, "main", "scope", "rebellion"⟩, ⟨6, "main", "rescue", "required"⟩, ⟨7, "main", "duty", "nonintervention_prohibited"⟩], [], []⟩
+]
+
+private def cmChapter426 : Array Profile := #[
+  {},
+  ⟨[⟨1, "main", "rescue", "required"⟩], [], []⟩
 ]
 
 private def cmChapter427 : Array Profile := #[
@@ -14228,431 +18774,431 @@ private def cmChapter427 : Array Profile := #[
 private def cmTable : Array (Array Profile) := #[
   #[],
   cmChapter1,
-  #[],
+  cmChapter2,
   cmChapter3,
-  #[],
-  #[],
+  cmChapter4,
+  cmChapter5,
   cmChapter6,
   cmChapter7,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter8,
+  cmChapter9,
+  cmChapter10,
+  cmChapter11,
+  cmChapter12,
+  cmChapter13,
+  cmChapter14,
+  cmChapter15,
+  cmChapter16,
+  cmChapter17,
   cmChapter18,
   cmChapter19,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter20,
+  cmChapter21,
+  cmChapter22,
+  cmChapter23,
+  cmChapter24,
+  cmChapter25,
+  cmChapter26,
+  cmChapter27,
+  cmChapter28,
+  cmChapter29,
+  cmChapter30,
+  cmChapter31,
+  cmChapter32,
+  cmChapter33,
+  cmChapter34,
+  cmChapter35,
+  cmChapter36,
+  cmChapter37,
+  cmChapter38,
+  cmChapter39,
+  cmChapter40,
+  cmChapter41,
+  cmChapter42,
+  cmChapter43,
+  cmChapter44,
+  cmChapter45,
+  cmChapter46,
+  cmChapter47,
+  cmChapter48,
+  cmChapter49,
+  cmChapter50,
+  cmChapter51,
+  cmChapter52,
+  cmChapter53,
+  cmChapter54,
+  cmChapter55,
+  cmChapter56,
+  cmChapter57,
+  cmChapter58,
+  cmChapter59,
+  cmChapter60,
+  cmChapter61,
+  cmChapter62,
+  cmChapter63,
+  cmChapter64,
+  cmChapter65,
+  cmChapter66,
+  cmChapter67,
+  cmChapter68,
+  cmChapter69,
+  cmChapter70,
+  cmChapter71,
+  cmChapter72,
   cmChapter73,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter74,
+  cmChapter75,
+  cmChapter76,
+  cmChapter77,
+  cmChapter78,
+  cmChapter79,
+  cmChapter80,
+  cmChapter81,
+  cmChapter82,
+  cmChapter83,
+  cmChapter84,
+  cmChapter85,
+  cmChapter86,
+  cmChapter87,
   cmChapter88,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter89,
+  cmChapter90,
+  cmChapter91,
+  cmChapter92,
+  cmChapter93,
+  cmChapter94,
+  cmChapter95,
+  cmChapter96,
+  cmChapter97,
+  cmChapter98,
+  cmChapter99,
   cmChapter100,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter101,
+  cmChapter102,
+  cmChapter103,
+  cmChapter104,
+  cmChapter105,
+  cmChapter106,
+  cmChapter107,
+  cmChapter108,
+  cmChapter109,
+  cmChapter110,
+  cmChapter111,
+  cmChapter112,
+  cmChapter113,
+  cmChapter114,
+  cmChapter115,
+  cmChapter116,
+  cmChapter117,
+  cmChapter118,
+  cmChapter119,
+  cmChapter120,
   cmChapter121,
   cmChapter122,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter123,
+  cmChapter124,
+  cmChapter125,
+  cmChapter126,
+  cmChapter127,
+  cmChapter128,
   cmChapter129,
   cmChapter130,
   cmChapter131,
   cmChapter132,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter133,
+  cmChapter134,
+  cmChapter135,
+  cmChapter136,
+  cmChapter137,
   cmChapter138,
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter139,
+  cmChapter140,
+  cmChapter141,
+  cmChapter142,
   cmChapter143,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter144,
+  cmChapter145,
+  cmChapter146,
+  cmChapter147,
+  cmChapter148,
+  cmChapter149,
+  cmChapter150,
+  cmChapter151,
+  cmChapter152,
+  cmChapter153,
+  cmChapter154,
   cmChapter155,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter156,
+  cmChapter157,
+  cmChapter158,
+  cmChapter159,
+  cmChapter160,
+  cmChapter161,
+  cmChapter162,
+  cmChapter163,
+  cmChapter164,
+  cmChapter165,
+  cmChapter166,
+  cmChapter167,
+  cmChapter168,
+  cmChapter169,
+  cmChapter170,
   cmChapter171,
-  #[],
-  #[],
-  #[],
+  cmChapter172,
+  cmChapter173,
+  cmChapter174,
   cmChapter175,
+  cmChapter176,
+  cmChapter177,
+  cmChapter178,
+  cmChapter179,
   #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter181,
   cmChapter182,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter183,
+  cmChapter184,
+  cmChapter185,
+  cmChapter186,
+  cmChapter187,
+  cmChapter188,
+  cmChapter189,
   cmChapter190,
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter191,
+  cmChapter192,
+  cmChapter193,
+  cmChapter194,
   cmChapter195,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter196,
+  cmChapter197,
+  cmChapter198,
+  cmChapter199,
+  cmChapter200,
   cmChapter201,
   cmChapter202,
-  #[],
+  cmChapter203,
   cmChapter204,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter205,
+  cmChapter206,
+  cmChapter207,
+  cmChapter208,
+  cmChapter209,
+  cmChapter210,
+  cmChapter211,
+  cmChapter212,
+  cmChapter213,
+  cmChapter214,
+  cmChapter215,
+  cmChapter216,
   cmChapter217,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter218,
+  cmChapter219,
+  cmChapter220,
+  cmChapter221,
+  cmChapter222,
+  cmChapter223,
+  cmChapter224,
+  cmChapter225,
+  cmChapter226,
   cmChapter227,
   cmChapter228,
-  #[],
-  #[],
+  cmChapter229,
+  cmChapter230,
   cmChapter231,
   cmChapter232,
-  #[],
-  #[],
+  cmChapter233,
+  cmChapter234,
   cmChapter235,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter236,
+  cmChapter237,
+  cmChapter238,
+  cmChapter239,
+  cmChapter240,
   cmChapter241,
-  #[],
+  cmChapter242,
   cmChapter243,
-  #[],
-  #[],
+  cmChapter244,
+  cmChapter245,
   cmChapter246,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter247,
+  cmChapter248,
+  cmChapter249,
+  cmChapter250,
+  cmChapter251,
+  cmChapter252,
   cmChapter253,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter254,
+  cmChapter255,
+  cmChapter256,
+  cmChapter257,
+  cmChapter258,
   cmChapter259,
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter260,
+  cmChapter261,
+  cmChapter262,
+  cmChapter263,
   cmChapter264,
-  #[],
-  #[],
+  cmChapter265,
+  cmChapter266,
   cmChapter267,
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter268,
+  cmChapter269,
+  cmChapter270,
+  cmChapter271,
   cmChapter272,
-  #[],
-  #[],
-  #[],
+  cmChapter273,
+  cmChapter274,
+  cmChapter275,
   cmChapter276,
   cmChapter277,
   cmChapter278,
-  #[],
+  cmChapter279,
   cmChapter280,
   cmChapter281,
-  #[],
-  #[],
+  cmChapter282,
+  cmChapter283,
   cmChapter284,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter285,
+  cmChapter286,
+  cmChapter287,
+  cmChapter288,
+  cmChapter289,
   cmChapter290,
   cmChapter291,
-  #[],
-  #[],
+  cmChapter292,
+  cmChapter293,
   cmChapter294,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter295,
+  cmChapter296,
+  cmChapter297,
+  cmChapter298,
+  cmChapter299,
+  cmChapter300,
+  cmChapter301,
+  cmChapter302,
   cmChapter303,
-  #[],
+  cmChapter304,
   cmChapter305,
-  #[],
-  #[],
+  cmChapter306,
+  cmChapter307,
   cmChapter308,
   cmChapter309,
-  #[],
-  #[],
+  cmChapter310,
+  cmChapter311,
   cmChapter312,
-  #[],
+  cmChapter313,
   cmChapter314,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter315,
+  cmChapter316,
+  cmChapter317,
+  cmChapter318,
+  cmChapter319,
+  cmChapter320,
+  cmChapter321,
+  cmChapter322,
+  cmChapter323,
+  cmChapter324,
+  cmChapter325,
+  cmChapter326,
+  cmChapter327,
+  cmChapter328,
+  cmChapter329,
   cmChapter330,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter331,
+  cmChapter332,
+  cmChapter333,
+  cmChapter334,
+  cmChapter335,
+  cmChapter336,
+  cmChapter337,
   cmChapter338,
   cmChapter339,
   cmChapter340,
-  #[],
-  #[],
+  cmChapter341,
+  cmChapter342,
   cmChapter343,
-  #[],
-  #[],
+  cmChapter344,
+  cmChapter345,
   cmChapter346,
-  #[],
+  cmChapter347,
   cmChapter348,
-  #[],
-  #[],
-  #[],
+  cmChapter349,
+  cmChapter350,
+  cmChapter351,
   cmChapter352,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter353,
+  cmChapter354,
+  cmChapter355,
+  cmChapter356,
+  cmChapter357,
+  cmChapter358,
   cmChapter359,
   cmChapter360,
   cmChapter361,
   cmChapter362,
-  #[],
-  #[],
-  #[],
+  cmChapter363,
+  cmChapter364,
+  cmChapter365,
   cmChapter366,
-  #[],
-  #[],
+  cmChapter367,
+  cmChapter368,
   cmChapter369,
-  #[],
+  cmChapter370,
   cmChapter371,
   cmChapter372,
-  #[],
-  #[],
+  cmChapter373,
+  cmChapter374,
   cmChapter375,
-  #[],
-  #[],
+  cmChapter376,
+  cmChapter377,
   cmChapter378,
   cmChapter379,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter380,
+  cmChapter381,
+  cmChapter382,
+  cmChapter383,
+  cmChapter384,
+  cmChapter385,
   cmChapter386,
-  #[],
-  #[],
-  #[],
+  cmChapter387,
+  cmChapter388,
+  cmChapter389,
   cmChapter390,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter391,
+  cmChapter392,
+  cmChapter393,
+  cmChapter394,
+  cmChapter395,
+  cmChapter396,
+  cmChapter397,
+  cmChapter398,
+  cmChapter399,
+  cmChapter400,
+  cmChapter401,
+  cmChapter402,
+  cmChapter403,
+  cmChapter404,
+  cmChapter405,
+  cmChapter406,
+  cmChapter407,
+  cmChapter408,
+  cmChapter409,
   cmChapter410,
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
-  #[],
+  cmChapter411,
+  cmChapter412,
+  cmChapter413,
+  cmChapter414,
+  cmChapter415,
+  cmChapter416,
+  cmChapter417,
+  cmChapter418,
+  cmChapter419,
+  cmChapter420,
+  cmChapter421,
+  cmChapter422,
+  cmChapter423,
+  cmChapter424,
+  cmChapter425,
+  cmChapter426,
   cmChapter427
 ]
 

@@ -23,16 +23,16 @@ Each seif has source quotations, editable readings and Lean checks. The new read
 
 | Research volume | Seifim | Seifim with tags | Tagged / operational rows | Coverage questions | Checks |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [Choshen Mishpat](results/cm/README.md) | 3,692 | 292 | 849 / 11,643 | 90 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) |
+| [Choshen Mishpat](results/cm/README.md) | 3,692 | 3,644 | 11,158 / 11,158 | 291 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) |
 
-A row marked **מופה** has a reading, question and result in the [semantic registry](rules/consistency). The scan compares different answers to the same question within a seif. A row marked **טיוטה** has no such mapping. A seif made up entirely of notes has no operational rows to tag. Only the listed coverage questions test for missing answers.
+Each operational row has a reading, question and result. In the Choshen Mishpat tables, these appear beside the quoted words as `reading / issue = result`. Within one seif, different results for the same issue can trigger a comparison. Different readings remain separate. The [registry](rules/consistency/books.json) requires complete mappings. Seifim that only point elsewhere remain in the index with zero operational rows.
 
-The draft split uses wording, punctuation and printed gloss markers. Check the quoted words and surrounding seif before relying on any condition. A positive match means only that the supplied facts satisfy that row. No commentary resolution or practical ruling follows from it.
+The AI-assisted division into clauses uses wording, punctuation and printed gloss markers. A clause can contain several rulings. Its tag identifies the primary question used for the comparison. Check the quoted words and surrounding seif before relying on any condition. A positive match means only that the supplied facts satisfy that row. No commentary resolution or practical ruling follows from it.
 
 ```sh
 lake build ShulchanAruch.Research.Interpretations
-lake env lean --run Details.lean cm 427 5 --matches 'גובה המעקה בטפחים=10'
-python3 tools/consistency.py cm 410 20
+lake env lean --run Details.lean cm 379 2 --matches 'בעל הקורה ראשון ונשברה החבית בקורה=כן' 'עמד לנוח=כן' 'הזהיר=לא'
+python3 tools/consistency.py cm 410 16
 ```
 
 Edit `rules/<book>/FromNNN.txt` and the corresponding `rules/consistency/<book>.tsv` and `.json` files. The [format guide](rules/consistency/README.md) explains the anchors and the meaning of each report. Regenerate with `make generate` and verify with `make check-external`.
@@ -96,11 +96,13 @@ Nine additional English passages are AI-assisted project drafts translated from 
 
 [אורח חיים לפי קטעי המקור](results/details/README.md) · [יורה דעה לפי קטעי המקור](results/yoreh/README.md) · [מלאי אורח חיים](results/details/inventory.csv) · [בירור 15 ההפניות](results/README.md) · [המהדורות והמספור](SOURCES.md)
 
-### טיוטות המחקר הנוספות
+### המיפוי לפי סעיף
 
 [חושן משפט](results/cm/README.md) · [דוח הדפוס](results/cm/layout.md)
 
-הקריאות נוסחו בסיוע בינה מלאכותית. כל כתובת כוללת את מלוא מילות המהדורה. סימון ״מופה״ מציין שורה שנקשרה לשיטה, שאלה ותוצאה. סימון ״טיוטה״ מציין שורה מעשית שטרם מופתה. במקום שמופיע ״ייחוס לבירור״ יש לבדוק את הגבול בין הטקסט העיקרי לתוספת. היעדר התראה בסריקה אינו מעיד על שלמות המיפוי או על נכונות הקריאה.
+הקריאות נוסחו בסיוע בינה מלאכותית. כל כתובת כוללת את מלוא מילות המהדורה. סימון ״מופה״ מציין שורה שנקשרה לשיטה, שאלה ותוצאה. לכל שורה מעשית יש מיפוי. סעיף שכולו הפניות נשאר במפתח ללא תוצאה עצמאית. במקום שמופיע ״ייחוס לבירור״ יש לבדוק את הגבול בין הטקסט העיקרי לתוספת. תחומי הכיסוי מוגבלים לשאלות שהוגדרו במפורש. היעדר התראה אינו מעיד על נכונות הקריאה.
+
+* [חושן משפט](results/consistency/cm/README.md) · 11,158 שורות מעשיות ב־3,644 סעיפים ועוד 48 סעיפי הפניה. נבדקו 22,490 זוגות. מתוכם 2,018 עונים תשובות שונות לאותה שאלה. [התראות באותה שיטה](results/consistency/cm/conflict.md) · 1 בתנאים מפורשים ועוד [מקרים לבירור ההקשר](results/consistency/cm/context_conflict.md) · 363. [פערי כיסוי](results/consistency/cm/gap.md) · 0 מתוך 291 תחומים.
 
 ## בדיקת עקביות
 

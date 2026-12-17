@@ -212,6 +212,9 @@ def main (args : List String) : IO UInt32 := do
     let mark := if code == "oc" || yd || !c.role.operational then mark
       else if (book.profile i j).tags.any (·.row == idx+1) then "מופה · " else "טיוטה · "
     IO.println s!"\n{idx+1}. {mark}{tag} · {roleName c.role} · {state}"
+    if code == "eh" || code == "cm" then
+      if let some t := (book.profile i j).tags.find? (·.row == idx+1) then
+        IO.println s!"  {t.reading} / {t.issue} = {t.result}"
     if yd then
       IO.println s!"  {renderGuards c} ← {c.outcome}"
       IO.println s!"  [{c.first}–{c.last}] {c.quote source}"

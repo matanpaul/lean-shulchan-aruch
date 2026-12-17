@@ -226,4 +226,36 @@ example : check cm427_5 3 [] = some .pending := by decide
 example : check cm427_5 3 [("גובה המעקה בטפחים", .amount 10)] = some .supported := by decide
 example : check cm427_5 3 [("גובה המעקה בטפחים", .amount 9)] = some .excluded := by decide
 
+-- 67.14 · Changing the status of a shop account reverses the two branches.
+private def account (v : Value) : Facts := [("הקפת חנות", .yes), ("זקפה במלוה", v)]
+example : check cm067_14 3 (account .no) = some .supported := by decide
+example : check cm067_14 4 (account .no) = some .excluded := by decide
+example : check cm067_14 4 (account .yes) = some .supported := by decide
+example : check cm067_14 3 (account .missing) = some .pending := by decide
+
+-- 379.2–3 · The lead carrier stops to rest. A warning changes the applicable row.
+private def stopped (lead : String) (warning : Value) : Facts :=
+  [(lead, .yes), ("עמד לנוח", .yes), ("הזהיר", warning)]
+
+example : check cm379_2 2 (stopped "בעל הקורה ראשון ונשברה החבית בקורה" .no) =
+    some .supported := by decide
+example : check cm379_2 3 (stopped "בעל הקורה ראשון ונשברה החבית בקורה" .yes) =
+    some .supported := by decide
+example : check cm379_3 2 (stopped "בעל החבית ראשון ונשברה החבית בקורה" .missing) =
+    some .pending := by decide
+
+-- 413.1 · Both readings stay visible when the first person could warn but could not rise.
+private def fall : Facts :=
+  [("נפילת הקדרים והוזק גופו של שני", .yes), ("יכול היה הראשון לעמוד ולא עמד", .no),
+   ("היה לו פנאי להזהיר ולא הזהיר", .yes)]
+example : check cm413_1 2 fall = some .supported := by decide
+example : check cm413_1 4 fall = some .supported := by decide
+
+-- 420.3 · Count only components that actually apply.
+private def heads (n : Nat) : Facts := [("מספר ראשי הנזק שנתקיימו", .amount n)]
+example : check cm420_3 4 (heads 0) = some .excluded := by decide
+example : check cm420_3 4 (heads 3) = some .supported := by decide
+example : check cm420_3 3 (heads 4) = some .supported := by decide
+example : check cm420_3 1 (heads 5) = some .supported := by decide
+
 end ShulchanAruch.ChoshenMishpat.Detail.Cases
