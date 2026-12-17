@@ -137,7 +137,7 @@ const beyond=(()=>{
     <select id="bx-volume" aria-label="${t('Volume','חלק')}">${['',...Object.keys(books)].map(p=>option(p,p?book(p):t('All books','כל החלקים'),f.volume)).join('')}</select>
     <select id="bx-stage" aria-label="${t('Review round','סבב סקירה')}">${['',1,2,3].map(n=>option(n,[t('All rounds','כל הסבבים'),t('First review','סקירה ראשונה'),t('Second review','סקירה שנייה'),t('Third review','סקירה שלישית')][+n],f.stage)).join('')}</select>
    </div>
-   <div class="bx-status"><span role="status"></span><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button data-mode="followup">${cats.followup} <bdi>${counts.followup}</bdi></button><button data-mode="open">${cats.open} <bdi>${counts.open}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
+   <div class="bx-status"><span role="status"></span><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button data-mode="followup">${cats.followup} <bdi>${counts.followup}</bdi></button><button data-mode="prints">${cats.prints} <bdi>${counts.prints}</bdi></button><button data-mode="open">${cats.open} <bdi>${counts.open}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
    <div id="bx-queue" hidden>${beyondReview.queue()}</div>
    <section id="bx-research" hidden>
     ${heading('research',findings)}
@@ -154,7 +154,7 @@ const beyond=(()=>{
    <div id="bx-list"></div><div class="bx-paging"></div>
    <details class="bx-method"><summary>${t('How we reviewed the passages','איך סקרנו את הסעיפים')}</summary>
     <p>${t('In Orach Chayim and Yoreh De’ah we screened 4,884 reasons and reviewed 1,341 selected passages. In Even HaEzer, its two appendices and Choshen Mishpat we reviewed every passage with a reason, covering 1,081 reasons in 871 passages. Each entry highlights one reason.','באורח חיים וביורה דעה סיננו 4,884 טעמים וסקרנו 1,341 סעיפים שנבחרו. באבן העזר, בשני הנספחים ובחושן משפט בדקנו כל סעיף עם טעם מסומן, בסך הכול 1,081 טעמים ב־871 סעיפים. בכל סעיף מודגש טעם אחד.')}</p>
-    <p>${t('All 70 new questions pair a commentary with a responsum. Some sources discuss a related case only. We tested 16 pairs across the collection with Lean. The questions and AI-assisted summaries await human review.','בכל אחת מ־70 השאלות החדשות נבדקו פירוש ותשובה. מקצת המקורות עוסקים רק במקרה קרוב. באוסף כולו נבדקו 16 זוגות ב־Lean. השאלות והתמציות שנערכו בסיוע בינה מלאכותית ממתינות לביקורת אנושית.')}</p>
+    <p>${t('Each of the 72 follow-ups in Orach Chayim and Yoreh De’ah pairs a commentary with a responsum and links to a scan of the se’if. The 70 questions in Even HaEzer and Choshen Mishpat also pair both kinds of sources. We tested 16 pairs across the collection with Lean. The questions and AI-assisted summaries await human review.','בכל אחד מ־72 העיונים החוזרים באורח חיים וביורה דעה נבדקו פירוש ותשובה וצורף קישור לסריקת הסעיף. גם ב־70 השאלות באבן העזר ובחושן משפט נבדקו שני סוגי המקורות. באוסף כולו נבדקו 16 זוגות ב־Lean. השאלות והתמציות שנערכו בסיוע בינה מלאכותית ממתינות לביקורת אנושית.')}</p>
     <p>${credit()}</p>
    </details>
   </section>`
@@ -184,7 +184,7 @@ const beyond=(()=>{
     else a.removeAttribute('aria-current')
    }
    $('#bx-type').value=f.mode
-   $('#bx-stage').disabled=['new','followup','prints'].includes(f.mode)
+   $('#bx-stage').disabled=f.mode==='new'
    if($('#bx-stage').disabled)$('#bx-stage').value=3
    else $('#bx-stage').value=f.stage
    $('.bx-status span').innerHTML=total?(t('Showing ','מציגים ')+'<bdi dir="ltr">'+(start+1)+'–'+(start+rows.length)+'</bdi>'+t(' of ',' מתוך ')+total):t('No results in this collection','אין תוצאות באוסף הזה')

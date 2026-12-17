@@ -1,5 +1,30 @@
 'use strict'
+// Only related readings enter the open queue.
 const beyondRequests={
+ "oc-339-2": [
+  "Does any source count a sloped bank that returns all displaced water as a rim even without a raised wall?",
+  "האם יש מקור המחשיב גדה משופעת המחזירה את כל המים לשפה גם בלי דופן מוגבהת?"
+ ],
+ "yd-190-28": [
+  "Does a source allow two separate deductions for two identifiable crushed lice in one continuous stain?",
+  "האם מקור מתיר להפחית שני גריסים כנגד שתי כינים מעוכות הניכרות בנפרד בכתם רצוף אחד?"
+ ],
+ "yd-201-71": [
+  "Does the rule for fixed locations apply when someone forgets which of three known pools they entered, two full and one deficient?",
+  "האם חל דין קבוע כששכח באיזה משלושה מקוואות ידועים טבל, שניים מלאים ואחד חסר?"
+ ],
+ "yd-286-6": [
+  "Do posts intended from the outset to support a roof and later frame a gate count as doorposts before any gate is installed?",
+  "האם עמודים שנועדו מתחילה לתמוך בגג ולשמש בעתיד מסגרת לשער נחשבים מזוזות פתח עוד לפני התקנתו?"
+ ],
+ "yd-331-89": [
+  "Does standing on an independent ladder at canopy height count as bringing the figs down into the courtyard?",
+  "האם עמידה על סולם עצמאי בגובה הצמרת נחשבת הורדת התאנים לחצר?"
+ ]
+}
+
+// A conditional inference can still benefit from a closer source.
+const printQuestions={
  'oc-8-4':['Who discusses wearing one fringe in front and three behind on a tallit?','מי דן בטלית שציצית אחת שלה מלפנים ושלוש הציציות האחרות מאחור?'],
  'oc-32-23':['Find a source on erasing a narrow extra letter when ordinary spacing remains without further repair.','חפשו מקור למחיקת אות יתרה צרה כשנותר רווח רגיל בין האותיות בלי תיקון נוסף.'],
  'oc-54-3':['Who discusses announcing a lost item between Yishtabach and Yotzer as a mitzvah need?','מי דן בהכרזה על אבדה בין ישתבח ליוצר כצורך מצווה?'],
@@ -15,7 +40,6 @@ const beyondRequests={
  'oc-319-3':['Who discusses picking large pieces from all three foods in a mixture without separating the kinds?','מי דן בבחירת חתיכות גדולות מכל שלושת המינים שבתערובת בלי להפריד בין המינים?'],
  'oc-320-17':['Find a discussion of squeezing when an absorbent cleaning pad has a fixed handle.','חפשו דיון בחשש סחיטה בשימוש בכרית ניקוי סופגת בעלת ידית קבועה.'],
  'oc-323-6':['Which source addresses washing a jug used only for pouring drinks late on Shabbat?','איזה מקור דן בהדחת קנקן המשמש למזיגה בלבד לקראת סוף השבת?'],
- 'oc-339-2':['Who compares a raised pool rim with a sloping edge that returns all displaced water?','מי משווה שפה מוגבהת של בריכה לשיפוע המחזיר לבריכה את כל המים שיצאו ממנה?'],
  'oc-363-12':['Look for a source on distinguishing an alley post from an equally thick projection by color alone.','חפשו מקור להיכר באמצעות צבע בלבד בין לחי במבוי לבליטה באותו עובי.'],
  'oc-372-13':['Who counts the width of two narrow ladders joined by wooden rungs that support a foot?','מי דן במדידת הרוחב של שני סולמות צרים שחיברו ביניהם שלבי עץ שאפשר לדרוך עליהם?'],
  'oc-399-2':['Find a measurement example with the river eighty cubits away, specifying its width and the surveyor’s retreat.','חפשו דוגמה לנהר במרחק שמונים אמה המפרטת את רוחבו וכמה אמות המודד חוזר לאחור.'],
@@ -33,7 +57,6 @@ const beyondRequests={
  'oc-671-2':['Who discusses dividers separating each person’s Hanukkah lights on a single shared stand?','מי דן במחיצות המפרידות בין נרות החנוכה של בני הבית על גבי מעמד משותף?'],
  'oc-671-8':['Find a Hanukkah lighting discussion covering three entrances on two sides and visibility from each.','חפשו דיון בהדלקת נרות חנוכה בשלושה פתחים בשתי חזיתות ובאפשרות לראות את הנרות מכל פתח.'],
  'oc-690-18':['Who addresses two people reading separately after both missed the town’s public Megillah reading?','מי דן בשניים שהחמיצו את קריאת המגילה בציבור בעירם וכל אחד מהם קורא לבדו?'],
-
  'yd-58-8':['Find a source on a falling bird whose free wing was already too injured to fly.','חפשו מקור לנפילת עוף שכנפו האחת דבוקה וכנפו החופשית כבר הייתה פצועה מכדי לעוף.'],
  'yd-83-4':['Who assesses three matching fish pieces with one scale when a fourth piece does not fit?','מי דן בשלוש חתיכות דג מתאימות שרק על אחת מהן קשקש כשהרביעית אינה מתאימה?'],
  'yd-87-3':['Does any source discuss whether visible oats identify oat milk served with meat?','האם יש מקור שדן בשיבולת שועל גלויה כהיכר למשקה שיבולת שועל המוגש עם בשר?'],
@@ -47,11 +70,9 @@ const beyondRequests={
  'yd-134-13':['Find a source addressing mouth contact when ink is used exclusively with a large printing roller.','חפשו מקור לחשש מגע בפה כשהדיו משמש אך ורק לגליל דפוס גדול.'],
  'yd-136-1':['Who addresses temporary use during repairs of an oversized wine vessel other than a barrel?','מי דן בחשש לשימוש זמני בשעת תיקון של כלי יין גדול ומסורבל שאינו חבית?'],
  'yd-174-1':['Look for a local buyback custom affecting the original sale of property other than land.','חפשו דיון בהשפעת מנהג מקומי של רכישה חוזרת על המכר המקורי של נכס שאינו קרקע.'],
- 'yd-190-28':['Who calculates the remainder of a three-gris stain containing two crushed lice?','מי דן בחישוב השארית בכתם בגודל שלושה גריסים שנמצאו בו שתי כינים מעוכות?'],
  'yd-198-34':['Which source discusses rushing immersion because of closing time despite complete privacy?','איזה מקור דן בטבילה בחיפזון מחמת שעת הסגירה גם כשיש פרטיות מלאה?'],
  'yd-201-55':['Who discusses joining eighteen and twenty-two se’ah with a third pool of drawn water alongside?','מי דן בחיבור שמונה עשרה ועשרים ושתיים סאה כשבצד מקווה שלישי של מים שאובים?'],
  'yd-201-68':['Find a source on attributing drawn water to the only full pool among three.','חפשו מקור לתליית נפילת מים שאובים במקווה המלא היחיד מבין שלושה מקוואות.'],
- 'yd-201-71':['Who weighs prior impurity against a majority when two of three possible immersion pools are full?','מי שוקל חזקת טומאה כנגד רוב כששניים משלושת המקוואות שבהם אולי טבל מלאים?'],
  'yd-216-7':['Which source distinguishes requiring two people’s consent in a vow from appointing two agents to sell?','איזה מקור מבחין בין שבועה למכור רק בהסכמת שני אנשים לבין מינוי שני שליחים למכור?'],
  'yd-221-5':['Who discusses a fixed divider separating portions in a shared bowl under a vow barring benefit?','מי דן במחיצה קבועה בין מנות בקערה משותפת כשאחד הסועדים מודר הנאה מחברו?'],
  'yd-228-21':['Find an example of five people each swearing with the other four in mind.','חפשו דוגמה לחמישה שנשבעו יחד וכל אחד נשבע על דעת ארבעת חבריו.'],
@@ -63,20 +84,14 @@ const beyondRequests={
  'yd-256-3':['Which source considers another communal fund whose collectors assess each contribution individually according to need?','איזה מקור דן בקרן ציבורית נוספת שגבאיה קובעים את הסכום לכל תורם בנפרד לפי הצורך?'],
  'yd-259-2':['Find a discussion of local custom governing synagogue furniture donated without express conditions.','חפשו דיון בכוחו של מנהג המקום לגבי ריהוט שנתרם לבית הכנסת בלי תנאי מפורש.'],
  'yd-280-2':['Who addresses replacing one worn Torah sheet with a matching spare from the original batch?','מי דן בהחלפת יריעה בלויה אחת בספר תורה ביריעה תואמת שנשמרה מאותה הכנה?'],
- 'yd-286-6':['Find a mezuzah discussion about roof supports also designed as doorposts before the gate is installed.','חפשו דיון בחיוב מזוזה בעמודי תמיכה שנועדו מראש גם לשמש כמזוזות לפתח לפני התקנת השער.'],
  'yd-295-4':['Which source tests another barrier material by whether roots can grow through it?','איזה מקור בוחן חומר חוצץ נוסף לפי יכולתם של השורשים לחדור דרכו?'],
  'yd-297-23':['Who discusses a single flax furrow where farmers routinely grow one furrow for harvest?','מי דן בתלם פשתן יחיד במקום שבו חקלאים נוהגים לזרוע תלם אחד לקציר?'],
  'yd-300-4':['Find a source about layered stockings when the inner stocking opens sideways and comes off independently.','חפשו מקור לגרביים זה על זה כשהגרב הפנימי נפתח לאורכו בצד וניתן להסרה בנפרד.'],
- 'yd-331-89':['Who discusses tithing when a picker eats several figs while standing on a ladder beside the tree?','מי דן בחיוב מעשר כשקוטפים ואוכלים כמה תאנים בעמידה על סולם לצד העץ?'],
  'yd-331-117':['Which source considers a recipient’s written acknowledgment that produce is untithed and undertaking to tithe it?','איזה מקור דן במקבל שמאשר בכתב שהפירות לא עושרו ומתחייב לעשרם בעצמו?'],
  'yd-335-4':['Who considers a morning visitor who already knows how much worse the patient feels each evening?','מי דן בביקור חולים בבוקר כשהמבקר כבר יודע עד כמה מצבו של החולה מחמיר בערב?'],
  'yd-378-1':['Find a source on a colleague providing a mourner’s first meal in place of the neighbors.','חפשו מקור לסעודת הבראה שחבר לעבודה מביא לאבל במקום שכניו.'],
  'yd-380-21':['Who discusses two partners keeping a shared shop open while their third partner is in mourning?','מי דן בשני שותפים שממשיכים לפתוח את החנות המשותפת בזמן שהשותף השלישי באבל?'],
- 'yd-400-1':['Look for a mourner whose absence from opening the ark every Shabbat would attract attention.','חפשו דיון באבל הרגיל לפתוח את ארון הקודש בכל שבת והיעדרו יורגש בציבור.']
-}
-
-// These questions refine an inference after the print review.
-const printQuestions={
+ 'yd-400-1':['Look for a mourner whose absence from opening the ark every Shabbat would attract attention.','חפשו דיון באבל הרגיל לפתוח את ארון הקודש בכל שבת והיעדרו יורגש בציבור.'],
  "cm-97-2": [
   "If the only road makes a demand implausible but the borrower still feels ashamed, must the lender change the time of the walk home?",
   "אם ברור שהמלוה עובר בדרך היחידה לביתו ואינו בא לתבוע, אך הלוה עודנו נכלם, האם על המלוה לשנות את שעת חזרתו?"

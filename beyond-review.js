@@ -134,7 +134,7 @@ const beyondReview=(()=>{
   return `<section class="bx-compare bx-print">
    <div><h3>${t('What the printed pages say','מה כתוב בדפוס')}</h3>
     <p>${esc(t(r.printNote.en,r.printNote.he))}</p>
-    <small>${t('Short transcriptions with normalized punctuation. The Jerusalem volumes are large PDFs.','מובאות קצרות בפיסוק אחיד. כרכי דפוס ירושלים הם קובצי PDF גדולים.')}</small></div>
+    <small>${t('Quotations use normalized punctuation. Jerusalem scans open as large PDFs.','מובאות קצרות בפיסוק אחיד. סריקות דפוס ירושלים נפתחות כקובצי PDF גדולים.')}</small></div>
    <div class="bx-excerpts"><div class="micro">${t('View the scans','עיון בסריקות')}</div>
     ${r.scans.map(s=>`<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
      <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
