@@ -1229,10 +1229,10 @@
 
 `main / rollover` · פירוש מפורש
 
-- **1 · טענת ודאי בעניין הנוסף** · `no` · אין מגלגלין אלא כשהנתבע טוען ודאי ונתחייב שבועה
-- **2 · טענת ספק בעניין הנוסף** · `yes` · אבל אם טוען טענת ספק ונתחייב שבועה אין מגלגלין עליו
+- **1 · הנתבע טוען ודאי בעניין הנוסף** · `yes` · אין מגלגלין אלא כשהנתבע טוען ודאי ונתחייב שבועה
+- **2 · הנתבע טוען ספק בעניין הנוסף** · `no` · אבל אם טוען טענת ספק ונתחייב שבועה אין מגלגלין עליו
 
-נתיבות המשפט מפרש שדרישת הוודאות נוגעת לגלגול עצמו. הלשון ״אין מגלגלין אלא״ מתירה בתנאי, והסיפא שוללת גלגול בספק. כיווני הסימון הפוכים.
+נתיבות המשפט מפרש שדרישת הוודאות נוגעת לגלגול עצמו. כשכבר נתחייב הנתבע שבועה, מגלגלים עליו בטענת ודאי שלו ואין מגלגלים עליו בטענת ספק שלו. השורה השלישית דנה בנפרד בספק של התובע כשיש רגליים לדבר.
 
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 94:2](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.94.2) · ״שהגילגול הוא על טענת ודאי״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain
 - [Netivot HaMishpat, Hidushim on Shulchan Arukh, Choshen Mishpat 94:2](https://www.sefaria.org/Netivot_HaMishpat,_Hidushim_on_Shulchan_Arukh,_Choshen_Mishpat.94.2) · ״טענת ספק היינו שהגילגול הוא על טענת ספק״ · Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898 · Public Domain

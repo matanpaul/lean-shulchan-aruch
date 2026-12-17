@@ -3013,8 +3013,8 @@ siman	seif	row	reading	issue	result	anchor
 94	1	2	opinion	reversal	excluded	13d10102a95354de
 94	1	3	main	rollover	forbidden	e813e6eb5abc3e8b
 94	1	4	main	worker	excluded	cb58a270fa7844c4
-94	2	1	main	rollover	no	601728563e7029d8
-94	2	2	main	rollover	yes	5771c18eec34be6c
+94	2	1	main	rollover	yes	601728563e7029d8
+94	2	2	main	rollover	no	5771c18eec34be6c
 94	2	3	main	partner_exception	required	ad3a25fc2697a296
 94	3	1	main	oath	all	cae17773752f5767
 94	3	2	gloss	payment	all	08b7983949002438
