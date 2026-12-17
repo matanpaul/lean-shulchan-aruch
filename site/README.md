@@ -1,0 +1,130 @@
+# Shulchan Aruch Lab
+
+Start at [Home](http://127.0.0.1:8741/#en/home) or [בית](http://127.0.0.1:8741/#he/home). The courtyard demonstration reads the same Lean results as the guided experiment. Open `dist/index.html` after building, or serve `site/dist` on loopback. The Hebrew text, available English translations, search, diagrams, and model results work offline. Edition links open external sources on request.
+
+## Using the playground
+
+[Open the gallery](http://127.0.0.1:8741/#en/play) or [גלריית הניסויים](http://127.0.0.1:8741/#he/play). Each experiment in the export gets an illustrated link. Hover or focus a drawing to preview a different configuration without changing your inputs. Choose a volume to filter the gallery. The link includes that filter when copied or opened in the other language. Playground and All experiments return to the full gallery.
+
+Brass diamonds mark interactive objects in an open engraving. Hover over a marked part or focus a linked control to preview the change beside the object. Click to apply. On a touchscreen, tap an object to preview, then tap it again or choose **Apply change**. A different object previews a different change. Tap elsewhere, scroll or press Escape to dismiss. The controls below the engraving and the draggable roof still respond immediately. In comparisons the hint also shows how the two readings would respond. Guided predictions keep the answer hidden.
+
+### Guided cases
+
+The sixteen illustrated cases use the inputs defined in `build.py`. Each engraving changes the same facts as the keyboard controls. Predict lets readers compare their answer with the result computed by Lean at build time. Study shows the result immediately. Source, English and Lean 4 open the selected evidence. Predictions are held in memory for this page and cleared on reload.
+
+[Compare the two courtyard readings](https://matanpaul.github.io/lean-shulchan-aruch/#en/play/courts/5/readings) · [השוואת הקריאות בשתי החצרות](https://matanpaul.github.io/lean-shulchan-aruch/#he/play/courts/5/readings). אוהב בן ינאי ([@ohavben](https://github.com/matanpaul/lean-shulchan-aruch/issues/1)) proposed the comparison and supplied the first Lean checks. The [bounded Lean model](../ShulchanAruch/External/Courtyards.lean) checks all nine positive splits of ten in the given layout. Arukh HaShulchan 55:22 addresses six and four directly. Reading “individual” as a strict numerical limit in Mishnah Berurah 55:55 and Levushei Serad 55:17 is a hypothesis. Compare is opt-in and never changes the score or the three printed examples.
+
+### Beyond the Example · מעבר לדוגמה
+
+[Illustrated gallery](http://127.0.0.1:8741/#en/beyond) · [גלריית האיורים](http://127.0.0.1:8741/#he/beyond) · [New questions](http://127.0.0.1:8741/#en/beyond/new) · [שאלות חדשות](http://127.0.0.1:8741/#he/beyond/new)
+
+The collection follows [Ohav Ben Yanai’s courtyard question](https://github.com/matanpaul/lean-shulchan-aruch/issues/1). All 143 questions have individual illustrations and bilingual controls. The gallery opens with 24 previews per page. Hover or focus to preview the change. In a case, select the drawing or use the labeled controls. On a touch screen, tap the drawing to preview and again to apply. Switching languages keeps the selected variation. The 10 pairs in [beyond.lean](beyond.lean) use the existing evaluator at build time. In each pair the original input matches a conditional outcome. A condition of each matching rule fails on the second input and the model returns no matching conditional outcome after excluding classifications. The rope and pool illustrations show arithmetic only. The other 131 comparisons are thought experiments. Each shows the original situation and a proposed variation, with a link to the highlighted source. Responses are unscored and temporary.
+
+We screened 4,884 annotated reason clauses across 3,017 passages for numeric conditions, number words, general phrasing, risk language and repeated wording. An initial sample of 114 included three outside those filters. Three parallel AI-assisted reviews screened paired Hebrew excerpts for the remaining 1,227 flagged passages and checked the proposed questions against the complete Hebrew passages. Each of the 1,341 passages has one classification and a selected reason in [beyond.tsv](beyond.tsv). N and A mark 59 numerical questions and 84 analogies. The remaining entries comprise 126 explicit extensions (E), 142 parallels (P) and 930 set aside (R). Screening labels and English [reason summaries](beyond-reasons.txt) are editorial and await human review. The rule model and printed text remain unchanged.
+
+הסקירה החלה בעקבות [שאלת החצרות של אוהב בן ינאי](https://github.com/matanpaul/lean-shulchan-aruch/issues/1). מתוך 1,341 סעיפים שנסקרו נבחרו 143 שאלות, מהן 75 בסבב השני. לכל שאלה איור אינטראקטיבי משלה. בחרו באיור או באחד משני המצבים כדי להשוות ביניהם. במסך מגע לחצו פעם אחת לתצוגה מקדימה ופעם נוספת להחלת השינוי. החלפת השפה שומרת על המצב שנבחר. בעשרה מקרים נבדקו שני מצבים ב־Lean. בדוגמאות החבל והמקוואות מוצג החישוב בלבד. ב־131 הניסויים המחשבתיים אפשר לבחור עמדה ולבדוק את הטעם המודגש במקור. כשאין התאמה במודל השאלה נשארת פתוחה. הסיווגים ותמציות הטעמים הוכנו בסיוע בינה מלאכותית וממתינים לביקורת אנושית.
+
+#### Predictions and source requests · השערות וחיפוש מקורות
+
+[Help find sources](http://127.0.0.1:8741/#en/beyond/open) · [עזרה בחיפוש מקורות](http://127.0.0.1:8741/#he/beyond/open)
+
+All 143 questions reveal commentary after a prediction, including “Unsure”. The choice stays in page memory across language changes and disappears on reset or reload. The review covers selected sources. We found 17 explicit discussions, 54 cases where the editors apply a broader rule and 72 cases where the cited material only addresses a related point. Explicit discussions can be tentative. The last group has a specific research request for each case. In 50 cases we identify differing views, sometimes about the premise or an adjacent example. The 102 positions distinguish an author's own words from views they report. The summaries are bilingual. Brief quotations retain their original Hebrew and link to the work and location on Sefaria or the cited edition. The evidence is for study and does not determine a practical ruling.
+
+בכל 143 השאלות אפשר לעיין במפרשים אחרי בחירת השערה, גם אם בוחרים ״לא בטוח״. הבחירה נשמרת בזיכרון הדף בעת החלפת שפה ונמחקת באיפוס או בטעינה מחדש. במקורות שנבדקו מצאנו 17 דיונים מפורשים, 54 מקרים שבהם החלת כלל רחב היא הסקה שלנו ו־72 מקרים שבהם מצאנו רק דיון קרוב. גם דיון מפורש יכול להסתיים בספק. לכל שאלה בקבוצה האחרונה ניסחנו בקשה ממוקדת למקור. ב־50 מקרים מוצגות דעות שונות, לעיתים בנוגע להנחה או לדוגמה סמוכה. ב־102 העמדות המוצגות הבחַנו בין דעת המחבר לדעות שהוא מביא. התמציות מופיעות בשתי השפות, והמובאות הקצרות בעברית מקושרות למראה המקום בספריא או במהדורה המצוטטת. העיון נועד ללימוד ואין בו פסיקה למעשה.
+
+Use one GitHub issue per question. Search by the shared title key (for example `BTE-YD-87-3`) before opening a draft. The courtyard links to the original issue. Only the reader submits a post. Include an exact location, a short quote and the fact that connects it to the proposed variation. A reviewer should check the source in context, identify direct or reported views, explain what changed in both languages and credit the contribution in the issue. Retain competing views and record any remaining gap. An issue can close after the reviewed update or a documented decision. Closing a thread alone never changes the classification.
+
+רכזו את הדיון בכל שאלה בפנייה אחת ב־GitHub. לפני פתיחת טיוטה חפשו לפי המזהה המשותף בכותרת, למשל `BTE-YD-87-3`. שאלת החצרות מקושרת לדיון המקורי. הפרסום נעשה רק ביוזמת הקורא. צרפו מראה מקום מדויק, מובאה קצרה והסבר מה קושר אותה למקרה המוצע. בבדיקה יש לעיין בהקשר, להבחין בין דעת המחבר לדעה המובאת בשמו של אחר, להסביר את השינוי בשתי השפות ולתת קרדיט לתורמים בדיון. יש לשמור על דעות חולקות ולתעד את מה שנותר פתוח. אפשר לסגור פנייה לאחר עדכון שנבדק או החלטה מנומקת. סגירת הפנייה כשלעצמה אינה משנה את הסיווג.
+
+The reviewed snapshot lives in [beyond-commentary.json](beyond-commentary.json), with separate [OC](beyond-views-oc.json) and [YD](beyond-views-yd.json) positions. Each position refers to a zero-based index in that case’s sources. Use [beyond_commentary.py](beyond_commentary.py) to check the fingerprint against the question and ordered evidence. Keep [source requests](src/beyond-requests.js) aligned with the related-only cases and review the totals in the tests after reclassification.
+
+#### Community review · בדיקת הקהילה
+
+[Latest activity](http://127.0.0.1:8741/#en/home/community) · [פעילות אחרונה](http://127.0.0.1:8741/#he/home/community) · [GitHub labels](https://github.com/matanpaul/lean-shulchan-aruch/labels)
+
+Keep the bracketed key at the beginning of the issue title, such as `[BTE-YD-87-3]`. The original [courtyard discussion](https://github.com/matanpaul/lean-shulchan-aruch/issues/1) maps to OC 55:16. Each question starts open for community review, including those with an explicit source. Maintainers choose one label per issue and remove the previous label when moving a case. Status changes appear on the next refresh. To change an editorial conclusion, check the underlying source and update the bilingual evidence separately.
+
+השאירו בתחילת כותרת הפנייה את המזהה בסוגריים מרובעים, לדוגמה `[BTE-YD-87-3]`. הדיון המקורי על החצרות מקושר לאורח חיים נ״ה ט״ז. כל שאלה מתחילה כפתוחה לבדיקת הקהילה, גם כשנמצא מקור מפורש. מנהלי המאגר בוחרים תווית אחת ומסירים את הקודמת בעת שינוי המצב. השינוי יופיע ברענון הבא. שינוי במסקנה מחייב עיון במקור ועדכון נפרד של ההסבר בשתי השפות.
+
+| GitHub label · תווית | English | עברית |
+| --- | --- | --- |
+| `bte: open` | [Open](http://127.0.0.1:8741/#en/beyond/community-open) for sources or corrections | [פתוח](http://127.0.0.1:8741/#he/beyond/community-open) להצעת מקור או תיקון |
+| `bte: source proposed` | [Source proposed](http://127.0.0.1:8741/#en/beyond/community-proposed) and awaiting verification | [הוצע מקור](http://127.0.0.1:8741/#he/beyond/community-proposed) שממתין לאימות |
+| `bte: disputed` | [Disputed](http://127.0.0.1:8741/#en/beyond/community-disputed) readings need review | [במחלוקת](http://127.0.0.1:8741/#he/beyond/community-disputed) ויש לברר את הדעות |
+| `bte: reviewed` | [Reviewed](http://127.0.0.1:8741/#en/beyond/community-reviewed) with the finding incorporated and credited | [נבדק](http://127.0.0.1:8741/#he/beyond/community-reviewed), הממצא שולב וניתן קרדיט |
+
+The homepage lists five recently updated threads and up to three links per thread from the latest 100 repository comments. Counts cover distinct questions. If several threads match, the original courtyard issue takes priority, then the latest labeled thread, then the latest remaining thread. Conflicting labels on one issue count as disputed. Unlabeled and unlinked questions stay open. Closing a thread does not mark it reviewed.
+
+דף הבית מציג את חמשת הדיונים שעודכנו לאחרונה ועד שלושה קישורים לתגובות בכל דיון מתוך מאה התגובות האחרונות במאגר. כל שאלה נספרת פעם אחת. כשיש כמה פניות לאותה שאלה, ניתנת קדימות לדיון המקורי בחצרות, אחריו לדיון האחרון עם תווית מצב ולבסוף לדיון האחרון ללא תווית. תוויות סותרות באותה פנייה מסומנות כמחלוקת. שאלות ללא תווית או ללא דיון נשארות פתוחות. סגירת פנייה אינה מעידה על השלמת הבדיקה.
+
+[The browser](src/community.js) checks public GitHub issues while Home or Beyond the Example is visible, about every four minutes or on manual refresh. It reads up to ten pages of 100 issues and pull requests, ignoring pull requests. On error or incomplete pagination it shows the last complete issue snapshot or the dated [bundled copy](src/community-snapshot.js). Reply links are optional if the comments service is unavailable. Requests omit credentials and referrers. Cached metadata excludes issue bodies, titles, comment text and reader predictions.
+
+הדפדפן קורא את הפניות הפומביות ב־GitHub כל עוד דף הבית או ״מעבר לדוגמה״ מוצג, בערך אחת לארבע דקות או ברענון ידני. הוא בודק עד עשרה עמודים של מאה רשומות ומסנן בקשות מיזוג. אם הקריאה נכשלת או חלקית, מוצג העותק המלא האחרון או העותק המתוארך המצורף לאתר. אם שירות התגובות אינו זמין, קישורי התגובות עשויים להיעדר. הבקשות נשלחות ללא פרטי התחברות או כתובת הדף המפנה. כותרות, תוכן הפניות והתגובות והשערות הקוראים אינם נשמרים במטמון.
+
+### Commentators · מפרשים
+
+[Commentators](http://127.0.0.1:8741/#en/study) and [מפרשים](http://127.0.0.1:8741/#he/study) open 98 illustrated cases in 76 passages. Search by citation, case or commentator and filter by volume. Select a name for the bilingual study summary and citations to Sefaria, Wikisource or the relevant edition. The case, selected perspective and language travel in the link. In Explorer, select an annotated phrase in either language to see the related reading. On narrow screens the commentary opens in a sheet. The original Lean readings remain available.
+
+* [A lamp for two](http://127.0.0.1:8741/#en/study/lamp) distinguishes a [documented disagreement](../results/consistency/oc/competition.md#oc-276-1-1-4) from the wider set of inputs where the encodings diverge.
+* [A seat in the sukkah](http://127.0.0.1:8741/#en/study/sukkah) explores the [combined clauses](../results/consistency/oc/refinements.md) and separates action, degree of obligation and grounds.
+* [Awake all night](http://127.0.0.1:8741/#en/study/wash) keeps the [open question](../results/consistency/oc/external/README.md#oc-4-13) distinct from the Rema’s guidance, additional circumstances and reported views.
+
+The Orach Chayim collection has 43 illustrated comparisons, the combined sukkah analysis, four additional passages with notes and 17 external studies. It includes 97 attributed notes, 11 related disputes, 59 competing readings, 39 follow-up branches, 76 external readings and 40 parallel passages. A linked source without a reviewed note or interpretation does not establish a position. The 29 Yoreh De’ah cases include 72 initial readings and 60 follow-up readings, with 15 responsa. Use the case selector to change the question at a shared address.
+
+The exporters in `oc_studies.py`, `external_studies.py`, `yd_studies.py` and `pair_reviews.py` consume the repository’s commentary research. The browser runs the bounded tests locally. Where a study uses representative sizes, the Rule Lab retains the underlying numeric controls. All 76 study passages now include English text. Study summaries in both languages are editorial. The original text, gloss and translation credits remain in Explorer. Run `node site/check-studies.cjs` to verify the cases against the repository’s JSONL research records and source tables.
+
+The three Even HaEzer diagrams address the timing of an objection in [50:1](http://127.0.0.1:8741/#en/study/eh-50-1-1-4), a trustee’s role in [118:19](http://127.0.0.1:8741/#en/study/eh-118-19-14-15) and evidence of incomplete signs in [164:6](http://127.0.0.1:8741/#en/study/eh-164-6-1-6). [Choshen Mishpat 410:16](http://127.0.0.1:8741/#en/study/cm-410-16-1-5) varies the side from which the animal fell. These are editorial scope tests. Each one links to its complete review.
+
+### Compare readings
+
+[Even HaEzer](http://127.0.0.1:8741/#en/compare/eh) has 163 pairs and [Choshen Mishpat](http://127.0.0.1:8741/#en/compare/cm) has 364. The lists include four guarded alerts and 523 context comparisons. Search by author, address, model label or Hebrew wording. Open a pair to read the editorial notes and links to the cited editions. The three open questions include a separate list of [printed witnesses](../results/consistency/eh/print-audit.md). Row links select the source words in Explorer. Where the passage contains conditional rules, Rule Lab accepts the shared inputs. It evaluates only those conditional rules. Unconditional clauses still need interpretation.
+
+The build checks row identities and source links against the pair ledgers. It loads the full reviews on demand. The English summaries, Hebrew study notes and print observations are separate from the source text and original consistency results.
+
+[Compare readings](http://127.0.0.1:8741/#en/compare) and [השוואת קריאות](http://127.0.0.1:8741/#he/compare) cover all 43 pairs from [the commentary experiments](../results/consistency/oc/experiments.md) across 36 Orach Chayim passages. Open the [torn corner](http://127.0.0.1:8741/#en/compare/15-5-2-4) and switch between the original model and the proposed reading. Each comparison has its own interactive illustration. Select an object to change the corresponding fact, or use Tab and Enter or Space. Focusing an object shows the fact and its current value. The two text rows report which readings match. Switching models preserves the facts. Open either reading to inspect its Hebrew excerpt, conditions and proposed additions. An empty original condition in this comparison uses the context assumed by the repository’s consistency scan.
+
+The across-input result is independent of the current example. Under the proposed restrictions, 16 pairs have no common input and 27 still do. These findings describe the encoding. A proposed interpretation or a restricted case does not establish a ruling. The English questions, model labels, study paraphrases and notes in `compare_titles.txt` and `compare_glosses.py` are editorial. The commentary links and Hebrew explanations come from the project’s experiment records.
+
+### Rule lab
+
+[Rule lab](http://127.0.0.1:8741/#en/lab) and [מעבדת הכללים](http://127.0.0.1:8741/#he/lab) generate controls from 30,138 conditional readings in 10,515 passages. Search by citation or phrase, choose a reading in Explorer, or bring the shared inputs from a guided case or comparison. The lab evaluates the original conditions only. The catalog includes 3,681 Orach Chayim passages, 3,535 Yoreh De’ah, 1,094 Even HaEzer, 63 Seder HaGet, 20 Seder Halitzah and 2,122 Choshen Mishpat. A passage may appear in multiple collections.
+
+The browser evaluates exported conditions locally using `rule-engine.js`. Missing facts remain unknown. Natural numbers, Boolean alternatives, conjunctions and negated groups retain their Lean semantics. The lab excludes notes and rows without explicit conditions. It warns about incompatible inputs from the registered profiles. Load example replaces the facts with one set that triggers the chosen reading. The Lean panel supplies the corresponding query. English model tags come from the anchored consistency tables. Untranslated conditions retain their Hebrew text.
+
+## Build
+
+From the repository root, with the Lean toolchain, Python 3, curl, and the detailed files for all four books and both appendices present, run
+
+```sh
+lake build ShulchanAruch.Consistency.Registry ShulchanAruch.Consistency.Experiments ShulchanAruch.External.Courtyards
+python3 site/fetch_english.py --fetch
+python3 site/build.py
+node site/check.cjs
+node site/check-preview.cjs
+node site/check-beyond.cjs
+node site/check-community.cjs
+node site/check-studies.cjs
+node site/check-rules.cjs --lean
+python3 -B site/check_comparisons.py
+python3 -m http.server 8741 --bind 127.0.0.1 --directory site/dist
+```
+
+[Open the explorer](http://127.0.0.1:8741/#en/read/oc/55/16/5) or [compare the three playground studies](http://127.0.0.1:8741/concepts.html#en/folio/9). All three use the nine courtyard distributions at OC 55:16. Switching design or language preserves the distribution.
+
+Run `python3 site/fetch_english.py` without flags to reconstruct the bilingual data from the ignored local cache. Both `dist-private/` and `dist/` are ignored by Git. Only serve `dist/`. The download step checks SHA-256 pins, edition names, actual language and licenses. If an export changes, review the new source, license, coverage, and address exceptions before updating a pin. Node is only used for tests.
+
+## Texts and credits
+
+- Hebrew comes from the public-domain Lemberg editions of Rabbi Yosef Karo’s Shulchan Aruch, including the glosses of Rabbi Moshe Isserles, via [Sefaria](https://www.sefaria.org/texts/Halakhah/Shulchan%20Arukh). See [SOURCES.md](../SOURCES.md). The explorer preserves empty YD 169 in the numbering and offers both appendices separately.
+- Most English text comes from individual [Sefaria exports](https://github.com/Sefaria/Sefaria-Export) selected in [fetch_english.py](fetch_english.py). The edition, translator or contributor credit, source and license are recorded per version. The reader links to each translated passage and its license. **Editions & credits** lists all editions used and shows coverage by volume. Third-party texts retain their respective licenses. See [Sefaria’s data use guidance](https://developers.sefaria.org/docs/usage-of-our-name-and-logo).
+- The default selection includes public domain, CC0, CC BY and CC BY-SA versions. It omits unknown licenses and noncommercial editions. The optional `--include-nc` flag on the importer adds a CC BY-NC edition by Rabbi Ari Enkin for noncommercial use. The flag must be supplied with `--fetch` when initially obtaining that edition.
+- We normalize whitespace, remove HTML, images and marked footnotes, and join reviewed split segments at OC 449:1 and YD 185:4. The importer skips known mismatches and flags known partial translations. A match is by seif, without any claim of word-level alignment or complete translation. The default snapshot covers 7,800 of 13,552 addresses, including 27 known partials. Missing passages link to Sefaria and, when available, the next translated passage in the volume.
+- The [twelve supplemental translations](study-translations.json) are paired with the original Hebrew by [the site builder](study_translations.py). OC 204:12 comes from the [Sefaria Community Translation](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.204.12?lang=bi&ven=Sefaria%20Community%20Translation), CC0. The other eleven are AI-assisted project drafts based directly on the pinned Lemberg Hebrew and await human review. The drafts cover OC 161:2, 240:5, 303:18, 570:1 and YD 37:3, 153:3, 218:1, 227:1, 267:80, plus CM 94:2 and 410:16. The partial Asher Meza text at YD 267:80 was excluded. Original citation abbreviations are retained where their expansion is uncertain. The English links follow the project's clause divisions. Translation choices and segment boundaries remain editorial.
+- Lean readings and highlights refer to the Hebrew edition. The experimental controls, English summaries and model labels belong to the project. The translations do not verify the project’s interpretations. These results are for study only.
+- The bundled DM Sans and Rubik font files retain their SIL Open Font License notices in `src/fonts/`.
+
+## How results work
+
+The exporter verifies Hebrew source hashes, parses detailed readings, compares them with the generated Lean source at the inventory line and runs every guided configuration through Lean. The separate Lean checks verify all 30,138 generated example presets and every one of the 2,472 Boolean combinations across the 43 pairs. It checks that matched rows reproduce the displayed query outcomes. The courtyard query excludes the geometry classifications from the question of joining. After changing rules, regenerate the Lean files and inventories and rebuild Lean before exporting the site.
+
+The search indexes load on first search. A book loads when opened. Search accepts English and Hebrew text, citations such as `OC 55:16` or `או״ח נ״ה ט״ז`, and guided case names. The URL fragment stores language, case and input selection or passage and reading. Localhost links work on the same machine while the server runs.

@@ -1,0 +1,162 @@
+'use strict'
+// Predictions stay on this page. Commentary never changes the Lean result.
+const beyondReview=(()=>{
+ const predictions=new Map()
+ const choices=()=>[t('Yes','כן'),t('No','לא'),t('Unsure','לא בטוח')]
+ const request=d=>beyondRequests[d.id]?t(...beyondRequests[d.id]):d.review.cat==='G'?
+  t('Can you find a commentator who names this variation or limits the general rule?','האם יש מפרש שדן בשינוי הזה במפורש או מסייג את הכלל?'):
+  t('Can you verify the reading or point to a different view on this case?','האם תוכלו לאמת את הקריאה או להצביע על דעה אחרת במקרה הזה?')
+ const classification=cat=>({
+  D:[t('Explicit discussion','דיון מפורש'),t('A source discusses this variation. It may still be disputed or tentative.','מקור דן בשינוי הזה במפורש. ייתכן שיש מחלוקת או שהדברים נאמרו בלשון ספק.')],
+  G:[t('Our inference from a rule','הסקה שלנו מכלל רחב'),t('The source gives a rule. Applying it to the proposed case is our interpretation.','המקור מציג כלל. החלתו על המקרה המוצע היא פרשנות שלנו.')],
+  R:[t('Related discussion','דיון קרוב'),t('The sources we checked leave a step open. A closer source may exist.','במקורות שבדקנו חסר שלב בהסבר. ייתכן שיש מקור קרוב יותר.')]
+ })[cat]
+ const issueKey=d=>'BTE-'+d.id.toUpperCase()
+ const thread=d=>community.issue(d.id)?.url||
+  projectRepo+'/issues?q='+encodeURIComponent('is:issue in:title "'+issueKey(d)+'"')
+ const tracker=()=>projectRepo+'/issues?q='+encodeURIComponent('is:issue is:open sort:updated-desc')
+ function draft(d){
+  const subject='['+issueKey(d)+'] '+d.part.toUpperCase()+' '+d.s+':'+d.k+' · '+t('Source review','בדיקת מקור')
+  const body=[t('Question','השאלה')+' · '+cite(d),t(d.en,d.he),
+   'https://matanpaul.github.io/lean-shulchan-aruch/#'+lang+'/beyond/'+d.id+'/1',
+   '',request(d),'',t('**Source or correction**','**מקור או תיקון**'),
+   t('Author, work, exact location and link','מחבר, חיבור, מראה מקום מדויק וקישור'),'',
+   t('**Short quotation**','**מובאה קצרה**'),'',
+   t('**What changes?**','**מה משתנה?**'),
+   t('Does it discuss this case explicitly, support an inference, or challenge a reading? Note any limits.','האם המקור דן במקרה במפורש, תומך בהסקה או חולק על קריאה? ציינו סייגים.')].join('\n')
+  return projectRepo+'/issues/new?title='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
+ }
+ function freshness(){
+  const {state,asOf,busy}=community.snapshot()
+  if(state==='live')return ''
+  if(busy||state==='loading')return t('Checking GitHub…','הנתונים מ־GitHub בטעינה…')
+  const when=asOf&&new Date(asOf).toLocaleString(t('en','he'),{dateStyle:'short',timeStyle:'short'})
+  return when?t('GitHub unavailable. Showing saved data from ','אין חיבור ל־GitHub. מוצגים נתונים שנשמרו ב־')+when:
+   t('GitHub unavailable. Statuses may be out of date.','אין חיבור ל־GitHub. ייתכן שהמידע על מצב הדיונים אינו עדכני.')
+ }
+ function communityNote(){
+  return t('This status tracks the discussion on GitHub. The editors assess the sources separately.','המצב מתאר את הדיון ב־GitHub. העורכים בוחנים את המקורות בנפרד.')
+ }
+ function discussion(d){
+  const issue=community.issue(d.id),key=community.status(d.id)
+  return `<div class="bx-thread-label">${community.badge(key)}<span>${t('Community review','הקהילה בודקת')}</span></div>
+   <p>${community.description(key)}</p>
+   <div class="bx-actions">
+    ${external(thread(d),issue?t('View issue #'+issue.number,'לדיון מס׳ '+issue.number):t('Find discussions','חיפוש דיונים'))}
+    ${issue?'':external(draft(d),t('Draft a GitHub issue','הכנת פנייה ב־GitHub'))}
+   </div>
+   <small>${issue?`${issue.closed?t('Closed on GitHub','הדיון נסגר ב־GitHub'):t('Discussion open on GitHub','הדיון פתוח ב־GitHub')} · ${t('Comments','תגובות')} <bdi>${esc(issue.comments)}</bdi>`:t('Check existing threads first. You review the public post on GitHub before submitting.','בדקו תחילה אם יש דיון קיים. אפשר לערוך את הטיוטה לפני פרסום פומבי ב־GitHub.')}</small>
+   <small class="bx-freshness">${freshness()}</small>`
+ }
+ const threadState=d=>{
+  const issue=community.issue(d.id)
+  return [community.status(d.id),issue?.number,issue?.comments,issue?.closed,freshness()].join('-')
+ }
+ function updateDiscussion(d){
+  const panel=$('#bx-thread')
+  if(!panel||panel.dataset.state===threadState(d))return
+  const active=document.activeElement
+  const focused=panel.contains(active)
+  panel.innerHTML=discussion(d)
+  panel.dataset.state=threadState(d)
+  if(focused){
+   const target=Array.from(panel.querySelectorAll('a')).find(a=>a.href===active.href)||panel.querySelector('a')
+   target.focus({preventScroll:true})
+  }
+ }
+ function help(d){
+  return `<section class="bx-contribute">
+   <div><h3>${t('Help check this reading','עזרו לבדוק את הקריאה')}</h3><p>${esc(request(d))}</p></div>
+   <div id="bx-thread" data-state="${esc(threadState(d))}">${discussion(d)}</div>
+   <details class="bx-guidelines"><summary>${t('How can a source change this reading?','איך מקור יכול לשנות את הקריאה?')}</summary>
+    <p>${communityNote()}</p>
+    <p>${t('Give the exact reference, a short quotation and the fact that makes the passage relevant. A reviewer checks the context and who is speaking. A source that addresses this variation directly can move the case to explicit discussion. If applying a general rule still takes an extra step, we mark that step as an inference. Conflicting views stay side by side.','צרפו מראה מקום מדויק, מובאה קצרה והסבר איזה פרט קושר אותה לשאלה. בבדיקה נברר את ההקשר ואת זהות בעל הדעה. מקור שמתייחס במישרין לשינוי המוצע יכול להעביר את השאלה לדיון מפורש. אם החלת כלל רחב מצריכה צעד נוסף, נסמן אותו כהסקה שלנו. דעות חולקות יופיעו זו לצד זו.')}</p>
+   </details>
+  </section>`
+ }
+ function queue(){
+  return `<section class="bx-queue"><div><h2>${t('Help find a closer source','עזרו למצוא מקור ישיר')}</h2>
+   <p>${t('Choose a question, make a prediction, then see which sources we checked. If you find a closer source, share it in the case discussion on GitHub.','בחרו שאלה, שערו מה התשובה ואז עיינו במקורות שבדקנו. אם מצאתם מקור קרוב יותר, שתפו אותו בדיון על המקרה ב־GitHub.')}</p>
+   <small>${t('This is a research list. Suggestions need review before they appear as evidence.','זוהי רשימת שאלות למחקר. הצעות הקהילה טעונות בדיקה לפני שילובן כמקורות.')}</small>
+   </div><span>${icon('github',19)}${external(tracker(),t('Open issues on GitHub','פניות פתוחות ב־GitHub'))}</span></section>`
+ }
+ function prompt(d){
+  const prediction=predictions.get(d.id)
+  if(prediction!==undefined)return `<div class="bx-vote"><span>${t('Your prediction','ההשערה שלך')} · <strong>${choices()[prediction]}</strong></span>
+   <button data-show>${t('Read commentary','לקריאת הפירושים')} ↓</button>
+   <button data-reset>${t('Try again','ניסיון נוסף')}</button></div>`
+  return `<div class="bx-reflect">
+   <h2 id="bx-predict">${t('Would the same reasoning apply to the proposed change?','האם אותו טעם חל גם במקרה המוצע?')}</h2>
+   <div class="bx-choices" role="group" aria-labelledby="bx-predict" aria-describedby="bx-hint">
+    ${choices().map((choice,i)=>`<button data-opinion="${i}" aria-controls="bx-reading">${choice}</button>`).join('')}
+   </div><small id="bx-hint">${t('Choose to reveal the commentators. Your prediction is private and unscored.','בחרו כדי לגלות מה כתבו המפרשים. ההשערה פרטית וללא ציון.')}</small>
+  </div>`
+ }
+ function citation(s){
+  const via=s.url.startsWith('https://www.sefaria.org/')?t(' · Sefaria',' · ספריא'):''
+  return `<span class="bx-cite">${external(s.url,t(s.ref,s.he)+via)}${icon('open',15)}</span>`
+ }
+ function differences({views,sources}){
+  if(!views.length)return ''
+  return `<section class="bx-positions">
+   <h3>${t('Where the readings differ','במה נחלקו הדעות')}</h3>
+   <p>${t('The disagreement may concern the original example or its reasoning. Check how far each view goes.','המחלוקת עשויה לעסוק בדוגמה המקורית או בטעם שלה. בדקו עד היכן מגיעה כל דעה.')}</p>
+   <div>${views.map(v=>`<article>
+    <div class="micro">${v.kind==='direct'?t('Author’s view','דעת המחבר'):t('View cited by the author','דעה המובאת בשם אחרים')}</div>
+    <p>${esc(t(v.en,v.he))}</p>
+    <blockquote lang="he" dir="rtl">${esc(v.quote)}</blockquote>
+    ${citation(sources[v.source])}</article>`).join('')}</div>
+   </section>`
+ }
+ function reading(d,answer){
+  if(answer===undefined)return ''
+  const r=d.review,[title,note]=classification(r.cat)
+  const courtyard=d.id==='oc-55-16'
+  return `<section class="bx-review" data-kind="${r.cat}" aria-labelledby="bx-verdict">
+    <div class="bx-compare">
+     <div>
+      <div class="micro">${t('Your prediction','ההשערה שלך')} · ${choices()[answer]}</div>
+      <h2 tabindex="-1" id="bx-verdict">${title}</h2>
+      <p>${esc(t(r.en,r.he))}</p>
+      <small>${note}</small>
+      ${courtyard?`<a class="bx-link" href="${href('play/courts/5/readings')}">${t('Compare the two courtyard readings','השוואת שתי הקריאות בחצרות')}${icon('arrow',18)}</a><small>${t('The one-person limit is a hypothesis about the wording.','ההגבלה ליחיד היא השערה על משמעות הנוסח.')}</small><small>${t('Question raised by ','השאלה הועלתה בידי ')}${external(projectRepo+'/issues/1',t('Ohav Ben Yanai','אוהב בן ינאי')+' (@ohavben)')}</small>`:''}
+     </div>
+     <div class="bx-excerpts">
+      <div class="micro">${t('Commentary excerpts','מובאות מהמקורות')}</div>
+      ${r.sources.map(s=>`<div>${citation(s)}<blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
+     </div>
+    </div>
+    ${differences(r)}
+    <small class="bx-limit">${t('AI-assisted editorial notes for study. The quoted sources and proposed applications do not change the Lean model.','הערות לימודיות שנערכו בסיוע בינה מלאכותית. המקורות והיישומים המוצעים אינם משנים את מודל Lean.')}</small>
+    ${help(d)}
+  </section>`
+ }
+ function mount(d){
+  const vote=$('#bx-vote'),panel=$('#bx-reading')
+  function focusReading(){
+   const heading=panel.querySelector('h2')
+   heading.focus({preventScroll:true})
+   panel.scrollIntoView({block:'start'})
+  }
+  function refresh(){
+   vote.innerHTML=prompt(d)
+   panel.hidden=!predictions.has(d.id)
+   panel.innerHTML=reading(d,predictions.get(d.id))
+   for(const b of vote.querySelectorAll('[data-opinion]'))b.onclick=()=>{
+    predictions.set(d.id,Number(b.dataset.opinion))
+    refresh()
+    focusReading()
+   }
+   if(!panel.hidden){
+    vote.querySelector('[data-show]').onclick=focusReading
+    vote.querySelector('[data-reset]').onclick=()=>{
+     predictions.delete(d.id)
+     refresh()
+     vote.querySelector('[data-opinion]').focus()
+    }
+   }
+  }
+  refresh()
+ }
+ return {mount,request,queue,reading,prompt,thread,draft,updateDiscussion,communityNote,freshness}
+})()

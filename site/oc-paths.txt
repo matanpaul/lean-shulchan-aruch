@@ -1,0 +1,31 @@
+no_veto|No veto|אין זכות עיכוב|After rejection, a missing condition defeats the objection. Actual disqualification is separate.
+elders_or_exception|Authority unresolved|סמכות לא מוכרעת|Known hostility might be an independent exception or might still need the elders’ approval.
+run_to_mitzvah|Running to a mitzvah|ריצה למצווה|The collection permits running outside to another mitzvah. The positive value is inferred from the opening clause.
+custom_blocks|Custom applies|המנהג חל|The binding custom includes this purpose. The Sidon market illustrates a specific accepted practice.
+mitzvah_permitted|Mitzvah journey allowed|הפלגה למצווה מותרת|A custom limited to optional journeys leaves the mitzvah allowance in place. The sailor’s agreement is separate.
+custom_scope|Check local custom|בירור מנהג המקום|Knowing a custom exists does not establish whether it includes mitzvah journeys.
+ornamental_wear|Ornamental wear|לבישה לנוי|The model combines the Gra with a coverage test and gives weight to adornment when the garment is still worn.
+wearing_unclear|How is it worn?|צורת הלבישה בספק|Ornamental permission depends on the form of wear. Failing one condition alone establishes no liability.
+full_hem_forbidden|Whole hem prohibited|העלאת כל השוליים אסורה|The entire back hem rests on the shoulder. Section 29 imposes liability for that form.
+fold_geometry|Check the fold|בירור צורת הקיפול|Knowing the corners alone were not folded is insufficient. How the fabric was held matters.
+mixed_before|Earlier mixing|עירוב מבעוד יום|Direct mixing before Shabbat is allowed on this reading, outside the enclosed pipe question. Rashi differs.
+mechanism_unknown|Contact unclear|אופן המגע חסר|The way the water came into contact is unknown.
+sabbath_restrictions|Shabbat limits apply|דיני שבת חלים|Enclosure and blocking the outlet differ. Meeting both rules restricts drinking and washing hands while preserving festival status.
+renewed_flow|Renewed flow in doubt|ספק בזרימה מתחדשת|Biur Halacha questions whether water entering by itself on Shabbat counts as insulated.
+water_timing|Timing unclear|זמן הכניסה חסר|Entry time and human intervention are unclear.
+trade_forbidden|Commercial hole forbidden|נקב למכירה אסור|Arukh HaShulchan excludes hanging intent from identification. A butcher selling meat cannot rely on dual purpose.
+broad_hanging_ban|Broader prohibition|איסור תלייה רחב|Combining a broad ban with excluding hanging from identification outside sales is an inference.
+mixed_help|Mixed participation|השתתפות מעורבת|No common measure settles consolation when someone assists in one way and abstains in another.
+shares_consolation|Shares in consolation|זוכה בנחמה|Leaving a place can coexist with sharing in the community’s trouble. The model includes real participation in the promise.
+withdrawal|Withdrawal|פרישה|The model applies the warning to someone who could help but abstains even while feeling sorrow.
+passive_distress|Sorrow alone unresolved|צער בלבד בספק|Inability to help removes the warning’s basis but alone does not establish the promise.
+drawing_forbidden|Drawing forbidden|ציור אסור|Intentional drawing remains forbidden even under an allowance for domestic hanging. The debate about letters does not cover pictures.
+lettering|Writing disputed|מחלוקת על אותיות|A writing prohibition and a narrow allowance for recording slaughter details are reported. Circumstances matter.
+household_permitted|Household use allowed|שימוש ביתי מותר|Rashi’s reading allows domestic hanging. Applying this to a simple identifying hole is an inference.
+context_unknown|Setting unclear|הנסיבות חסרות|Absence of a seller alone cannot establish private household use.
+no_penalty|No later penalty|אין קנס בדיעבד|Ritva accepts a later claim of permitted intent for avoiding a penalty. Advance permission and known dual intent remain separate.
+claim_missing|Claim unknown|הטענה חסרה|No guidance here addresses a penalty without the claim. Its absence cannot itself establish a penalty.
+ordinary_acceptance|Ordinary undertaking|קבלה רגילה|An ordinary declaration of fasting does not bind this day and needs no release. The model returns to the first clause.
+vow_wording|Wording disputed|מחלוקת על הלשון|Arukh HaShulchan treats this as acceptance. Kaf HaChayim also takes a stricter reading seriously. Wording comes first.
+exact_wording|Check the wording|בירור הנוסח|Knowing that eating was not expressly forbidden still leaves the wording unknown.
+conflicting_wording|Conflicting descriptions|תיאורים סותרים|Both descriptions were supplied. Check the original declaration before choosing either.

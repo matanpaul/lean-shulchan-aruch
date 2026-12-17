@@ -2,6 +2,8 @@
 
 [Open the Lab](https://matanpaul.github.io/lean-shulchan-aruch/#en/home) · [למעבדה בעברית](https://matanpaul.github.io/lean-shulchan-aruch/#he/home) · [Data sources and license](#data-sources-and-license) · [מקורות ורישיון](#מקורות-ורישיון)
 
+[Build the four-book playground](site/README.md) to explore the Hebrew text, 10,515 interactive Rule Lab passages and the linked [Even HaEzer](results/consistency/eh/refinements.md) and [Choshen Mishpat](results/consistency/cm/competition.md) reviews locally.
+
 ## What can a formal model tell us about a text?
 
 [Orach Chayim 55:16](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.55.16?lang=bi) describes two adjoining courtyards. Nine people in the larger courtyard and one in the smaller count together for a minyan. Five in each do not. What about six and four? The passage mentions a majority, but applying that reason to another division of the ten is an interpretive step.
@@ -28,7 +30,7 @@ Each seif has source quotations, editable readings and Lean checks. The new read
 | [Seder Halitzah](results/halitzah/README.md) | 57 | 57 | 143 / 143 | 1 | [Scan](results/consistency/halitzah/README.md) · [Cases](ShulchanAruch/SederHalitzah/Cases.lean) |
 | [Choshen Mishpat](results/cm/README.md) | 3,692 | 3,644 | 11,158 / 11,158 | 291 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) · [Alerts](results/consistency/cm/competition.md) · [Context](results/consistency/cm/context-review.md) |
 
-Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Even HaEzer studies cover 3 alerts and 160 context comparisons. [Follow-up studies of 50:1, 118:19 and 164:6](results/consistency/eh/refinements.md) compare the responsa and identify the limits of each reading. The Choshen Mishpat studies cover 1 alert and 363 context comparisons.
+Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Even HaEzer studies cover 3 alerts and 160 context comparisons. [Follow-up studies of 50:1, 118:19 and 164:6](results/consistency/eh/refinements.md) compare the responsa and identify the limits of each reading. The [printed witnesses](results/consistency/eh/print-audit.md) document the variants by page and edition. The Choshen Mishpat studies cover 1 alert and 363 context comparisons.
 
 Each operational row has a reading, question and result. In the Even HaEzer and Choshen Mishpat tables, these appear beside the quoted words as `reading / issue = result`. Within one seif, different results for the same issue can trigger a comparison. Different readings remain separate. The [registry](rules/consistency/books.json) requires complete mappings. Seifim that only point elsewhere remain in the index with zero operational rows.
 

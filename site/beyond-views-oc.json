@@ -1,0 +1,441 @@
+{
+  "oc-12-1": [
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan explains that Rabbenu Tam requires two completely intact threads. Even three distinct breaks are too many.",
+      "he": "לפי ביאור ערוך השולחן, רבנו תם דורש שני חוטים שלמים לגמרי. אפילו שלושה חוטים שנפסקו פוסלים.",
+      "kind": "reported",
+      "quote": "אין כשר אלא אם כן שני חוטין ישארו שלמין לגמרי"
+    },
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan attributes to Rambam and the majority the view that all four ends on one side may break if they were divided carefully and each opposite end can still be tied.",
+      "he": "ערוך השולחן מייחס לרמב״ם ולרוב הפוסקים הכשר אף כשנפסקו ארבעת הראשים בצד אחד, בתנאי שהופרדו בקפידה ובכל חוט בצד השני נשאר כדי עניבה.",
+      "kind": "reported",
+      "quote": "אפילו נפסקו כל ארבעה חוטין שמצד אחד לגמרי עד הגדיל – כשר"
+    }
+  ],
+  "oc-162-8": [
+    {
+      "source": 1,
+      "en": "Kaf HaChayim reports that Beit Yosef and Levush explain purification with less than a revi’it by the status of water left from a valid washing.",
+      "he": "כף החיים מביא את הסבר הבית יוסף והלבוש לטהרה בפחות מרביעית על סמך מעמדם של המים כשיירי טהרה.",
+      "kind": "reported",
+      "quote": "משום דאתו משיירי טהרה"
+    },
+    {
+      "source": 1,
+      "en": "Kaf HaChayim reports that Lechem Chamudot credits drying in place of a second rinse. Touching the removed water can still transfer impurity.",
+      "he": "כף החיים מביא בשם לחם חמודות שהניגוב מטהר את היד במקום מים שניים. נגיעה חוזרת במים שסולקו עדיין עלולה לטמא.",
+      "kind": "reported",
+      "quote": "היא המטהרת היד במקום מים שניים"
+    }
+  ],
+  "oc-197-2": [
+    {
+      "source": 0,
+      "en": "In Steinsaltz’s account, Rabbi Yirmeya sees a majority even at six grain eaters. The dispute concerns six, while the answer for eight is affirmative.",
+      "he": "לפי ביאור שטיינזלץ, רבי ירמיה רואה רוב גם בשישה אוכלי דגן. המחלוקת נוגעת לשישה, ואילו בשמונה התשובה חיובית.",
+      "kind": "reported",
+      "quote": "הכא נמי איכא רובא"
+    },
+    {
+      "source": 0,
+      "en": "Steinsaltz explains that Rabbi Zeira requires a conspicuous majority and regards six as insufficient.",
+      "he": "שטיינזלץ מבאר שרבי זירא דורש רוב ניכר ולכן שישה אינם מספיקים לדעתו.",
+      "kind": "reported",
+      "quote": "רובא דמינכר בעינן"
+    }
+  ],
+  "oc-249-1": [
+    {
+      "source": 0,
+      "en": "Mishnah Berurah allows fast travel by carriage or horse to exceed three parasangs within the first third of Friday.",
+      "he": "המשנה ברורה מתיר לנוסע במהירות בעגלה או ברכיבה לעבור יותר משלוש פרסאות עד שליש יום שישי.",
+      "kind": "direct",
+      "quote": "יוכל ליסע הרבה יותר מג' פרסאות עד שליש היום"
+    },
+    {
+      "source": 0,
+      "en": "Mishnah Berurah reads Bach more leniently for a carriage, even after midday if enough daylight remains for Shabbat preparations.",
+      "he": "לפי הבנת המשנה ברורה, הב״ח מקל לנוסע בעגלה אף לאחר חצות אם נותר די זמן להכנות לשבת.",
+      "kind": "reported",
+      "quote": "ומהב\"ח משמע להקל בנוסע בעגלה ליסע אפילו אחר חצות היום"
+    }
+  ],
+  "oc-303-12": [
+    {
+      "source": 0,
+      "en": "Kaf HaChayim cites Tzedah LaDerekh treating a wooden replacement tooth like a silver one.",
+      "he": "כף החיים מביא בשם צידה לדרך שדין שן מעץ כדין שן מכסף.",
+      "kind": "reported",
+      "quote": "אבל של כסף וכו' וה\"ה של עץ"
+    },
+    {
+      "source": 0,
+      "en": "Kaf HaChayim reports that Ran, citing the Jerusalem Talmud, groups wood with gold instead.",
+      "he": "כף החיים מביא בשם הר״ן על פי הירושלמי שדין עץ כדין זהב.",
+      "kind": "reported",
+      "quote": "אבל הר\"ן כתב בשם הירושלמי דעץ דינו כשל זהב"
+    }
+  ],
+  "oc-314-5": [
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan explains the concern that shaping a leaf could make constructing a spout seem permissible.",
+      "he": "ערוך השולחן מסביר שהפיכת עלה למרזב עלולה ליצור רושם שמותר לתקן מרזב.",
+      "kind": "direct",
+      "quote": "דגזרינן אם אתה מתירו בזה יאמר שמותר לתקן מרזב"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan attributes to Rosh and Tur a concern about plucking. They allow this use when many detached leaves are already available.",
+      "he": "ערוך השולחן מייחס לרא״ש ולטור את החשש מקטיפה. לשיטתם מותר כשכבר יש עלים קטומים רבים.",
+      "kind": "reported",
+      "quote": "אם יש לו הרבה קטומים דלא אתי למיקטם – מותר"
+    }
+  ],
+  "oc-319-3": [
+    {
+      "source": 0,
+      "en": "Mishnah Berurah reports that Taz restricts selection even within a single kind to what one wants to eat now.",
+      "he": "המשנה ברורה מביא שהט״ז מגביל ברירה גם במין אחד למה שרוצים לאכול עכשיו.",
+      "kind": "reported",
+      "quote": "הט\"ז מחמיר אפילו במין אחד שלא יברור אלא אותו שרוצה לאכול עתה"
+    },
+    {
+      "source": 0,
+      "en": "Mishnah Berurah reports that many later authorities side with Rema against this restriction within one kind. The three-kind case requires a further step.",
+      "he": "המשנה ברורה מביא שאחרונים רבים חולקים על חומרה זו במין אחד ומסכימים עם הרמ״א. המקרה של שלושה מינים טעון בירור נוסף.",
+      "kind": "reported",
+      "quote": "אבל הרבה אחרונים חלקו עליו והסכימו עם הרמ\"א שפסק כתה\"ד"
+    }
+  ],
+  "oc-320-17": [
+    {
+      "source": 0,
+      "en": "Magen Avraham reports that Rambam and Rashi view the handle as making it possible to wipe without squeezing.",
+      "he": "המגן אברהם מביא בשם הרמב״ם ורש״י שבית האחיזה מאפשר לקנח בלי לסחוט.",
+      "kind": "reported",
+      "quote": "והרמב\"ם ורש\"י כתבו דכשיש לו בית אחיזה אז אפשר בלא סחיטה"
+    },
+    {
+      "source": 0,
+      "en": "Magen Avraham reports that Raavad sees squeezing as unavoidable. A handle makes the act comparable to pouring out water from a vessel.",
+      "he": "לפי הראב״ד המובא במגן אברהם, הסחיטה בלתי נמנעת. בית האחיזה עושה את הפעולה דומה לריקון מים מכלי.",
+      "kind": "reported",
+      "quote": "אעפ\"י שסוחט ה\"ל כמריק מצלוחית מים"
+    }
+  ],
+  "oc-324-4": [
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan explains that fodder ties opened daily are treated as temporary.",
+      "he": "ערוך השולחן מסביר שקשרי המספוא העומדים להתרה בכל יום אינם קשרי קיימא.",
+      "kind": "direct",
+      "quote": "לא שייך קשר של קיימא, שהרי עומדים בכל יום להתירם"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan reports a stricter view distinguishing a bow from a double knot that may have been meant to last. This dispute concerns the type of knot.",
+      "he": "ערוך השולחן מביא דעה מחמירה שמבחינה בין עניבה לקשר כפול שאולי נועד להתקיים. הדיון נוגע לסוג הקשר ולא למספר הקשירות.",
+      "kind": "reported",
+      "quote": "אבל קשור בשני קשרים זה על גבי זה - אסור להתירן בשבת"
+    }
+  ],
+  "oc-333-2": [
+    {
+      "source": 0,
+      "en": "Machatzit HaShekel reports that Beit Yosef understood the Tur to disagree with Tosafot about minimizing trips on Shabbat.",
+      "he": "מחצית השקל מביא שהבית יוסף הבין שהטור חולק על התוספות בעניין צמצום ההליכה בשבת.",
+      "kind": "reported",
+      "quote": "דמזה שפט הרב\"י דהטור חולק על התו'"
+    },
+    {
+      "source": 0,
+      "en": "Machatzit HaShekel questions the disagreement. The Tur may be speaking of an alley where carrying is permitted and visible, unlike an unobserved move indoors.",
+      "he": "מחצית השקל מפקפק במחלוקת. ייתכן שהטור מדבר במבוי מעורב שבו מותר להוציא ואנשים רואים, בשונה מפינוי בתוך הבית בלי רואים.",
+      "kind": "direct",
+      "quote": "ואין מדברי הטו' הכרח דהטו' מיירי במבוי המעורבת"
+    }
+  ],
+  "oc-360-2": [
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan quotes Rashi reading the enclosure case as using only upright or only horizontal elements.",
+      "he": "ערוך השולחן מביא את פירוש רש״י שהמקרה עוסק בהיקף של שתי בלבד או של ערב בלבד.",
+      "kind": "reported",
+      "quote": "שהקיפו בשל שתי או בשל ערב"
+    },
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan proposes that Rambam applies the area limit even to sturdy temporary partitions. The dispute concerns the type of enclosure.",
+      "he": "ערוך השולחן מציע שלרמב״ם הגבלת השטח חלה גם במחיצות זמניות טובות. ההבדל כאן נוגע למחיצות ולא למספר השובתים.",
+      "kind": "direct",
+      "quote": "דאפילו במחיצות טובות הדין כן"
+    }
+  ],
+  "oc-363-12": [
+    {
+      "source": 0,
+      "en": "Kaf HaChayim cites Rashi’s first reading that changing the post’s height relative to the projection also works.",
+      "he": "כף החיים מביא את לשונו הראשונה של רש״י שלפיה מועיל גם שינוי בגובה לעומת הבליטה.",
+      "kind": "reported",
+      "quote": "ורש\"י כתב בלשון ראשון דגם אם עשה גובה או נמוך מהבליטה מועיל"
+    },
+    {
+      "source": 0,
+      "en": "Kaf HaChayim understands the Shulchan Aruch to require a difference in thickness. Neither reading explicitly tests color.",
+      "he": "כף החיים מבין שלדעת המחבר נדרש הבדל בעובי. אין באף קריאה מבחן מפורש של צבע.",
+      "kind": "reported",
+      "quote": "אבל דעת המחבר אינו כן"
+    }
+  ],
+  "oc-370-7": [
+    {
+      "source": 0,
+      "en": "Mishnah Berurah treats each house traversed by multiple households as a passageway. This leaves the two innermost homes.",
+      "he": "המשנה ברורה רואה כל בית שרבים עוברים בו כבית שער. כך נותרים שני הבתים הפנימיים.",
+      "kind": "direct",
+      "quote": "ואינו חשיב דירה כיון שרבים עוברים עליו"
+    },
+    {
+      "source": 1,
+      "en": "Biur Halacha identifies a reading in Rabbenu Chananel under which only the outermost house serves everyone. He does not adopt it in practice.",
+      "he": "ביאור הלכה מוצא ברבנו חננאל פירוש שלפיו רק הבית החיצוני משמש את כולם כבית שער. הוא אינו מאמץ פירוש זה למעשה.",
+      "kind": "reported",
+      "quote": "שזולת האחרון שהוא דריסת הרגל לכולם לא מיקרי בית שער דרבים"
+    }
+  ],
+  "oc-397-5": [
+    {
+      "source": 0,
+      "en": "Mishnah Berurah reads the author’s unqualified wording as treating delivery to two shepherds before Shabbat like delivery on Shabbat.",
+      "he": "המשנה ברורה מדייק מסתימת המחבר שמסירה לשני רועים מערב שבת דינה כמסירה בשבת.",
+      "kind": "reported",
+      "quote": "ומסתימת המחבר משמע דלא שני לן בין אם מסר לשני רועים מע\"ש"
+    },
+    {
+      "source": 0,
+      "en": "Mishnah Berurah reports that many disagree when custody was assigned in advance. The animal then follows the shared travel limits of the designated shepherds.",
+      "he": "המשנה ברורה מביא שרבים חולקים אם השמירה נמסרה מראש לרועים מסוימים. אז הבהמה מוגבלת לתחום המשותף להם.",
+      "kind": "reported",
+      "quote": "דבמסר להם בע\"ש אין נ\"מ בין רועה אחד לכמה רועים"
+    }
+  ],
+  "oc-409-3": [
+    {
+      "source": 0,
+      "en": "In Biur Halacha’s account, Rashi fears a soft reed may snap. A shoot as soft as a vegetable is a distinct exception.",
+      "he": "לפי ביאור הלכה, רש״י חושש שיקטום קנה רך. קנה רך לגמרי כירק הוא מקרה נפרד.",
+      "kind": "reported",
+      "quote": "כך פירש\"י בסוגיא דמשום דקנה רך הוא קרוב לודאי שיקטום"
+    },
+    {
+      "source": 0,
+      "en": "Biur Halacha reports Ritva’s opposite concern. A flexible reed bends, whereas a rigid one may break. Some teachers also distinguish the species.",
+      "he": "ביאור הלכה מביא את חששו ההפוך של הריטב״א. קנה רך ניתן להטות ואילו קשה עלול להישבר. מקצת רבותיו מבחינים גם במין הקנה.",
+      "kind": "reported",
+      "quote": "וברך שרי דיכול לנטותו אבל בקשה שא\"א לנטותו אסור"
+    }
+  ],
+  "oc-438-1": [
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan explains that even a partial quantity of crumbs can suffice in the child case, since the child may have eaten the rest.",
+      "he": "ערוך השולחן מסביר שבמקרה התינוק גם פירורים בכמות חלקית עשויים להספיק, כי ייתכן שאכל את השאר.",
+      "kind": "direct",
+      "quote": "ואין חילוק בין יש בהפירורין כדי כל הככר, בין אין בו"
+    },
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan records a view requiring enough crumbs for the whole loaf. For a full quantity, the remaining issue is whether the child analogy extends to another creature.",
+      "he": "ערוך השולחן מביא דעה הדורשת פירורים כנגד כל הכיכר. בכמות מלאה נשארת שאלת ההשוואה בין תינוק לבעל חיים אחר.",
+      "kind": "reported",
+      "quote": "ויש אומרים דדווקא כשיש בהפירורין כדי כל הככר"
+    }
+  ],
+  "oc-451-14": [
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan reports a stringent view in Yoreh De’ah treating a deep, narrow lid as recently used even after a day.",
+      "he": "ערוך השולחן מביא חומרה ביורה דעה שלפיה מתייחסים לכיסוי עמוק וקצר כאילו הוא בן יומו גם לאחר יום.",
+      "kind": "reported",
+      "quote": "דמשוינן אינו בן יומו כבן יומו"
+    },
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan reports many dissenters on that point. His separate Passover discussion concerns prior use and dryness, leaving the copper example open.",
+      "he": "ערוך השולחן מציין שרבים חולקים שם. בדיון הנפרד לפסח הוא מבחין לפי השימוש הקודם והיובש, ושאלת הנחושת נשארת פתוחה.",
+      "kind": "reported",
+      "quote": "ואף שרבים חולקים שם על זה"
+    }
+  ],
+  "oc-498-16": [
+    {
+      "source": 0,
+      "en": "Mishnah Berurah first explains that one basket earmarked for a garden remains set aside even in a designated corner of the house.",
+      "he": "המשנה ברורה מסביר תחילה שעפר בכמות של קופה שיועד לגינה נותר מוקצה אף אם הונח בפינה מיוחדת בבית.",
+      "kind": "direct",
+      "quote": "ואפי' הניחם בקרן זוית לא מהני"
+    },
+    {
+      "source": 0,
+      "en": "Mishnah Berurah reports that others distinguish actual placement in the garden. A designated place in the house or courtyard preserves even one basket’s independent status.",
+      "he": "המשנה ברורה מביא פוסקים המבחינים בין הכנסה לגינה עצמה לבין ייחוד מקום בבית או בחצר, שבו אפילו קופה אחת אינה בטלה.",
+      "kind": "reported",
+      "quote": "במכניסו לבית או לחצר אע\"פ שלא הכניס אלא מלא קופה וייחד לו מקום אינו בטל"
+    }
+  ],
+  "oc-526-8": [
+    {
+      "source": 1,
+      "en": "Biur Halacha reports Rivash’s objection to traveling beyond the boundary on the second festival day. Onlookers could mistake the journey for personal travel.",
+      "he": "ביאור הלכה מביא את התנגדות הריב״ש ליציאה מחוץ לתחום ביום טוב שני, מחשש שהרואים יחשבו שההולך יוצא לצורכו.",
+      "kind": "reported",
+      "quote": "שהרואה יאמר שהולך לצרכו"
+    },
+    {
+      "source": 1,
+      "en": "Biur Halacha reports that Tashbetz permits the urgent journey if it hastens burial, even when burial itself must wait until after the festival.",
+      "he": "ביאור הלכה מביא בשם התשב״ץ שבמצב הדחוף הנדון אפשר לצאת אם היציאה מזרזת את הקבורה, גם כשהקבורה עצמה תהיה לאחר החג.",
+      "kind": "reported",
+      "quote": "דכל שמעשה יו\"ט ממהר קבורתו לא איכפת לן"
+    }
+  ],
+  "oc-539-3": [
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan records a view limiting collection of the sale price during the festival to a rare encounter with a buyer normally absent.",
+      "he": "ערוך השולחן מביא דעה המצמצמת את תביעת דמי הסחורה במועד למפגש מזדמן עם קונה שאינו מצוי במקום.",
+      "kind": "reported",
+      "quote": "אלא אם כן יהא הלוקח אדם שאינו מצוי במקום המוכר"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan attributes to Beit Yosef a different reading. Once the amount became a debt before the festival, even a local buyer can be approached.",
+      "he": "ערוך השולחן מביא בשם הבית יוסף שאם הסכום נזקף כחוב לפני המועד, דינו כהלוואה ואפשר לתובעו אפילו מקונה מקומי.",
+      "kind": "reported",
+      "quote": "הוה ליה כהלואה, ומותר לגבות ממנו בחול המועד אפילו אם דר עמו באותה העיר"
+    }
+  ],
+  "oc-539-5": [
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan presents a Yerushalmi test focusing on lost principal. He discusses extra festival spending separately.",
+      "he": "ערוך השולחן מביא מהירושלמי מבחן של הפסד הקרן. הוצאה נוספת לשמחת החג נדונה בנפרד.",
+      "kind": "reported",
+      "quote": "אבל אם לא יפסיד מהקרן – אסור למוכרה"
+    },
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan reports that Rivash includes lost profit as well. Spoilage threatening the principal meets even the narrower test.",
+      "he": "ערוך השולחן מביא שלריב״ש גם פחת ברווח נחשב דבר האבד. קלקול המסכן את הקרן עומד גם במבחן המצומצם.",
+      "kind": "reported",
+      "quote": "הריב\"ש מפרש דפחת הריוח הוי גם כן דבר האבד"
+    }
+  ],
+  "oc-587-2": [
+    {
+      "source": 0,
+      "en": "Mishnah Berurah reports a lenient view for listeners who stay in the pit when the blower exits. On that view the echo concern works only in the other direction.",
+      "he": "המשנה ברורה מביא דעה המקלה בשומעים שנשארו בבור כשהתוקע יצא. לשיטה זו החשש לקול הברה הוא רק מהפנים החוצה.",
+      "kind": "reported",
+      "quote": "דדוקא מבפנים לחוץ נשמע קול הברה אבל לא מבחוץ לפנים"
+    },
+    {
+      "source": 0,
+      "en": "Mishnah Berurah advises repeating without a blessing if those listeners are unsure they heard the shofar itself. This does not describe a listener entering the pit.",
+      "he": "המשנה ברורה מציע לחזור ולתקוע בלי ברכה אם הנשארים בבור אינם בטוחים ששמעו קול שופר. אין זו דוגמה לשומע הנכנס לבור.",
+      "kind": "direct",
+      "quote": "לתקוע שנית בלי ברכה אם אינו ברור להם שקול שופר שמעו"
+    }
+  ],
+  "oc-588-3": [
+    {
+      "source": 0,
+      "en": "Kaf HaChayim cites Rivash as counting three simultaneous sequences of teki’ah, shevarim and teki’ah as three.",
+      "he": "כף החיים מביא בשם הריב״ש ששלושה התוקעים יחד, כל אחד תקיעה־שברים־תקיעה, עולים לשלושה סדרי תש״ת.",
+      "kind": "reported",
+      "quote": "יצא ידי ג' תש\"ת. כ\"כ הריב\"ש בתשו'"
+    },
+    {
+      "source": 0,
+      "en": "Kaf HaChayim reports a contrary view counting only one sequence because the ear cannot follow all three at once.",
+      "he": "כף החיים מביא דעה חולקת שלפיה עולה רק סדר אחד, כי האוזן אינה יכולה לשמוע את כולם יחד.",
+      "kind": "reported",
+      "quote": "דלא יצא אלא ידי בבא א'"
+    },
+    {
+      "source": 1,
+      "en": "Biur Halacha interprets the stricter view as counting one only if the listener focused on one. Intending to count all would yield none on that reading.",
+      "he": "ביאור הלכה מפרש את הדעה המחמירה כך שסדר אחד עולה רק למי שהתכוון לאחד. לפי פירושו, המתכוון לכולם לא יצא אף באחד.",
+      "kind": "direct",
+      "quote": "אם כיון לצאת ידי כולם גם ידי אחד לא יצא"
+    }
+  ],
+  "oc-607-2": [
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan explains that the shared wording of Al Chet makes it a communal prayer formula.",
+      "he": "ערוך השולחן מסביר שהנוסח השווה לכולם עושה את ״על חטא״ לנוסח תפילה שאינו נחשב לפירוט אישי בפומבי.",
+      "kind": "direct",
+      "quote": "כיון שהוא נוסחא בשוה לכל, והוי כנוסח תפילה"
+    },
+    {
+      "source": 1,
+      "en": "Torah Temimah challenges the formula argument. He reads Rabbi Akiva as permitting details without requiring them, offering a different basis for the practice.",
+      "he": "תורה תמימה מקשה על נימוק הנוסח הקבוע. הוא מסביר שלרבי עקיבא פירוט החטאים הוא רשות, ומציע בכך טעם אחר למנהג.",
+      "kind": "direct",
+      "quote": "שרק אין חיוב בזה אבל בודאי רשאי לומר"
+    }
+  ],
+  "oc-634-4": [
+    {
+      "source": 0,
+      "en": "Magen Avraham reports that many accept a large sukkah even when the table is inside the house.",
+      "he": "המגן אברהם מביא שרבים מכשירים בסוכה גדולה גם כשהשולחן בתוך הבית.",
+      "kind": "reported",
+      "quote": "גם בשלחנו תוך הבית רבים מכשירים בסוכה גדולה"
+    },
+    {
+      "source": 0,
+      "en": "Magen Avraham retains the concern when the whole table is in the house but permits a table partly in the sukkah.",
+      "he": "המגן אברהם חושש להימשכות אם כל השולחן בבית, אך מתיר כשחלקו בסוכה.",
+      "kind": "direct",
+      "quote": "אבל אם שלחנו בבית אפי' הוא יושב כולו בסוכה גזרינן שמא ימשך אחר שלחנו"
+    }
+  ],
+  "oc-658-9": [
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan quotes Rashba. When someone takes the communal etrog for the mitzvah, their ownership becomes clear without an express gift or condition.",
+      "he": "ערוך השולחן מצטט את הרשב״א. בשעת הנטילה מתברר שהנוטל את אתרוג הציבור למצווה נוטל את שלו, בלי מתנה או תנאי מפורש.",
+      "kind": "reported",
+      "quote": "אינו צריך מתנה, ולא תנאי מפורש"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan notes dissent about this principle of retroactive designation and recommends announcing the gift as a precaution. He still recognizes the usual implicit intent.",
+      "he": "ערוך השולחן מציין שאין הכל מסכימים לעקרון הברירה וממליץ להכריז על נתינת החלק במתנה ליתר ביטחון. הוא מכיר גם בכוונה המשתמעת מן המנהג.",
+      "kind": "direct",
+      "quote": "ולפי שאין הכל מודים בזה, כמבואר שם, לכן טוב להכריז"
+    }
+  ],
+  "oc-690-18": [
+    {
+      "source": 0,
+      "en": "Mishnah Berurah explains that once the miracle has been publicly proclaimed, a latecomer need not assemble ten people.",
+      "he": "המשנה ברורה מסביר שאחרי שכבר התפרסם הנס אין מחייבים את מי שאיחר לכנס עשרה.",
+      "kind": "direct",
+      "quote": "לא מטרחינן ליה למכנף עשרה"
+    },
+    {
+      "source": 0,
+      "en": "Mishnah Berurah cites Yad Ephraim’s report of dissent and recommendation to seek ten even then. Two latecomers are a separate question.",
+      "he": "המשנה ברורה מביא בשם יד אפרים שיש פוסקים החולקים, ולכן אף אז יש להדר אחר עשרה. דינם של שני מאחרים נותר שאלה נפרדת.",
+      "kind": "reported",
+      "quote": "אינו מוסכם לשארי פוסקים ולכן אף בכה\"ג יהדר אחר עשרה אנשים"
+    }
+  ]
+}

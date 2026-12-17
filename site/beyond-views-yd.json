@@ -1,0 +1,377 @@
+{
+  "yd-83-4": [
+    {
+      "source": 0,
+      "en": "Shakh accepts a close fit between the fish pieces even without a visible pattern in the cuts.",
+      "he": "הש״ך מסתפק בהתאמה טובה בין החתיכות גם כשלא ניכר מהחיתוך שבאו מדג אחד.",
+      "kind": "direct",
+      "quote": "דהיינו שמתחברות יפה מותר וא\"צ שיהא נראה מתוך חיתוכן"
+    },
+    {
+      "source": 0,
+      "en": "Bach requires both a close fit and cuts showing that the pieces came from one fish, as Shakh reports.",
+      "he": "לפי הב״ח המובא בש״ך דרושים גם חיבור טוב וגם חיתוך המעיד שהחתיכות מדג אחד.",
+      "kind": "reported",
+      "quote": "דלרש\"י תרוייהו בעינן ופסק כך הלכה"
+    }
+  ],
+  "yd-84-12": [
+    {
+      "source": 0,
+      "en": "Kaf HaChayim reports a broad reading that extends the doubt about preservation to water and all liquids.",
+      "he": "כף החיים מביא קריאה המרחיבה את הספק בדבר השימור גם למים ולכל דבר לח.",
+      "kind": "reported",
+      "quote": "דלאו דוקא דבש אלא ה\"ה מים וכל דבר לח"
+    },
+    {
+      "source": 0,
+      "en": "Kenesset HaGedolah objects to that blanket extension. This objection alone does not decide the separate question about sugar.",
+      "he": "כנסת הגדולה מסתייג מהרחבה גורפת זו. אין בהסתייגות לבדה הכרעה בשאלה הנפרדת על סוכר.",
+      "kind": "reported",
+      "quote": "ואין נראה לי כן. כנה\"ג"
+    }
+  ],
+  "yd-87-3": [
+    {
+      "source": 0,
+      "en": "Maharshal, as cited by Taz, requires visible almonds even with poultry to prevent a misleading appearance.",
+      "he": "המהרש״ל המובא בט״ז דורש שקדים כהיכר גם בבשר עוף, מחשש למראית עין.",
+      "kind": "reported",
+      "quote": "לאסור לאכול בשר עוף בחלב של שקדים אא\"כ הניחו משקדים אצלו"
+    },
+    {
+      "source": 0,
+      "en": "Rema rejects that requirement for poultry, where the underlying restriction is rabbinic, according to Taz.",
+      "he": "לפי הט״ז הרמ״א דוחה את החיוב בעוף, שבו האיסור עצמו מדרבנן.",
+      "kind": "reported",
+      "quote": "משא\"כ בבשר עוף בחלב שהוא דרבנן"
+    },
+    {
+      "source": 0,
+      "en": "Taz prefers a visible cue for poultry when possible but does not make eating depend on having almonds available.",
+      "he": "הט״ז מעדיף לכתחילה היכר גם בעוף אך אינו אוסר את האכילה כשאין שקדים.",
+      "kind": "direct",
+      "quote": "במקום שאין לו שקדים אין לאסור בשביל זה האכילה"
+    }
+  ],
+  "yd-94-1": [
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan cites a view counting the whole metal spoon because the heat spreads through it.",
+      "he": "ערוך השולחן מביא דעה שלפיה משערים כנגד כל כף המתכת משום שהחום מתפשט בכולה.",
+      "kind": "reported",
+      "quote": "דבכף של מתכת משערים בכולו אף אם תחב מקצתה"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan prefers measuring only the immersed part. Heat alone does not show that flavor spreads through the spoon.",
+      "he": "ערוך השולחן מעדיף לשער כנגד החלק שנטבל בלבד. הולכת חום אינה מוכיחה שהבליעה מתפשטת בכל הכף.",
+      "kind": "direct",
+      "quote": "מ\"מ אינו מוליך בליעתו בכולו"
+    }
+  ],
+  "yd-98-4": [
+    {
+      "source": 0,
+      "en": "Kaf HaChayim cites the stricter calculation against the entire metal spoon. He gives it weight where the loss is small.",
+      "he": "כף החיים מביא את הדעה המחמירה לשער כנגד כל כף המתכת ונותן לה משקל בהפסד מועט.",
+      "kind": "reported",
+      "quote": "ויש מי שמחמיר בכף של מתכת להצריך ס' כנגד כולו"
+    },
+    {
+      "source": 0,
+      "en": "For substantial loss, Kaf HaChayim relies on the view counting only what entered the food.",
+      "he": "בהפסד מרובה כף החיים מסתמך על הדעה המשערת רק כנגד מה שנכנס לתבשיל.",
+      "kind": "direct",
+      "quote": "ואין לשער אלא רק כנגד מה שנכנס בתוך התבשיל"
+    }
+  ],
+  "yd-101-3": [
+    {
+      "source": 0,
+      "en": "Rashba, quoted by Arukh HaShulchan, excludes a portion too large to offer whole to one honored guest.",
+      "he": "לפי הרשב״א המובא בערוך השולחן, חתיכה גדולה מכדי להגישה בשלמותה לאורח נכבד אינה ראויה להתכבד.",
+      "kind": "reported",
+      "quote": "הגדולה עומדת היא לחתוך שאין דרכן להניחה כולה בפני אורח אחד"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan identifies the Tur with the dissenting view on these restrictions. The citation does not mention a whole fish.",
+      "he": "ערוך השולחן מייחס לטור את הדעה החולקת על הגבלות אלו. דג שלם אינו נזכר במובאה.",
+      "kind": "reported",
+      "quote": "שעל דעת הטור כתב ויש חולקים בכל זה"
+    }
+  ],
+  "yd-110-6": [
+    {
+      "source": 0,
+      "en": "Kereti distinguishes a witnessed laying from finding an egg. Where an egg lacks special importance, he allows cancellation even when the laying was seen.",
+      "he": "הכרתי מבחין בין מציאת ביצה לראיית ההטלה. במקום שאין לביצה חשיבות מיוחדת הוא מתיר ביטול גם כשההטלה נראתה.",
+      "kind": "direct",
+      "quote": "אבל במקום שאין ביצה חשוב א\"כ ממילא בטל אפילו פירש לפנינו"
+    },
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan treats witnessed laying as taking from a fixed source even when eggs are not individually counted.",
+      "he": "ערוך השולחן רואה בהטלה בפנינו נטילה מן הקבוע גם לדעה שביצה אינה דבר שבמניין.",
+      "kind": "direct",
+      "quote": "אם הטילה התרנגולת הביצה בפנינו אסור אפילו למאן דס\"ל דאינה דבר שבמנין"
+    }
+  ],
+  "yd-130-6": [
+    {
+      "source": 0,
+      "en": "Noda BiYehudah, cited by Arukh HaShulchan, counts multiple impressions of the same stamp as one seal.",
+      "he": "הנודע ביהודה, המובא בערוך השולחן, מונה הטבעות חוזרות של אותו דפוס כחותם אחד.",
+      "kind": "reported",
+      "quote": "דחותם אפילו הניחו בכמה מקומות לא חשיב רק כחותם אחד"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan counts two impressions as two seals if forgery is not a concern. If the stamp can be copied or stolen, even one seal may be unreliable.",
+      "he": "ערוך השולחן מונה שתי הטבעות כשני חותמות כשאין חשש לזיוף. אם אפשר לחקות את החותם או לגנוב אותו, גם חותם אחד עלול שלא להספיק.",
+      "kind": "direct",
+      "quote": "ואם אין חשש זה שפיר הוי כב׳ חותמות"
+    }
+  ],
+  "yd-134-13": [
+    {
+      "source": 0,
+      "en": "On the separate question of benefit, Kol Bo cites Ri against writing with this liquid ink because the wine remains present.",
+      "he": "בשאלת ההנאה הנפרדת, הכל בו מביא בשם ר״י איסור לכתוב בדיו הצלול משום שהיין עדיין בעינו.",
+      "kind": "reported",
+      "quote": "אסור לכתוב ממנו משום שהיין הוי בעי׳ ואסור בהנאה"
+    },
+    {
+      "source": 0,
+      "en": "Rabbenu Tam permits that benefit in the circumstances he describes. Kol Bo still cautions about putting the pen in one’s mouth.",
+      "he": "רבנו תם מתיר את ההנאה בנסיבות המתוארות. הכל בו עדיין חושש להכנסת הקולמוס לפה.",
+      "kind": "reported",
+      "quote": "אבל ר״ת מתיר משום כך דאפילו יינם עתה אין אסור בהנאה"
+    }
+  ],
+  "yd-190-28": [
+    {
+      "source": 1,
+      "en": "For several lice known to have been killed, Tosafot allow attribution in proportion to their number, according to Arukh HaShulchan.",
+      "he": "כשהרגה כמה כינים, ערוך השולחן מביא בשם התוספות שתולים לפי מספרן.",
+      "kind": "reported",
+      "quote": "דכשהרגה הרבה מאכולות תולה כפי מה שהרגה"
+    },
+    {
+      "source": 1,
+      "en": "Rosh keeps a one-gris limit in that case. Arukh HaShulchan distinguishes finding a crushed louse in the stain itself.",
+      "he": "הרא״ש משאיר את הגבול של גריס אחד במקרה זה. ערוך השולחן מבחין בין מקרה זה למציאת כינה מעוכה בכתם עצמו.",
+      "kind": "reported",
+      "quote": "דלא פלוג רבנן ויותר מכגריס אינה תולה בשום עניין"
+    }
+  ],
+  "yd-216-7": [
+    {
+      "source": 1,
+      "en": "Sha’ar Mishpat, quoted in Pitchei Teshuva, applies Rema’s reading to a sale mandate naming two agents. Either may sell alone absent a joint requirement.",
+      "he": "לפי שער משפט המובא בפתחי תשובה, לשיטת הרמ״א בהרשאה לשניים למכור, כל אחד רשאי למכור לבדו אם לא נדרשה פעולה משותפת.",
+      "kind": "reported",
+      "quote": "א\"כ ה\"ה הכא הרשות ביד א' מהם למכרו לבדו"
+    },
+    {
+      "source": 1,
+      "en": "On Rabbi Eliyahu Mizrachi’s reading, Sha’ar Mishpat says ordinary usage requires both agents to act together.",
+      "he": "לפי שער משפט, לשיטת רבי אליהו מזרחי לשון בני אדם מורה ששני המורשים צריכים לפעול יחד.",
+      "kind": "reported",
+      "quote": "דוקא שניהם יחד א\"כ ה\"ה בשטרות נמי"
+    }
+  ],
+  "yd-217-4": [
+    {
+      "source": 0,
+      "en": "The Ran explains that the Mishnah’s example treats a servant who brings liver instead of meat as departing from the instructions.",
+      "he": "הר״ן מסביר שבדוגמת המשנה שליח שנתן כבד במקום בשר נחשב למי שלא עשה את שליחותו.",
+      "kind": "reported",
+      "quote": "תן בשר לאורחים ונתן להם כבד מיקרי לא עשה שליחותו"
+    },
+    {
+      "source": 0,
+      "en": "For Rabbi Akiva, as the Ran explains, the very fact that the servant would ask about substituting liver brings it within the category.",
+      "he": "לפי רבי עקיבא, כפי שמבאר הר״ן, עצם העובדה שהשליח נמלך אם להחליף בשר בכבד מצרפת את הכבד למין המבוקש.",
+      "kind": "reported",
+      "quote": "דכל מילתא דמימליך שליח מיניה הוא והא עביד דמימליך מבשר לכבד"
+    }
+  ],
+  "yd-228-21": [
+    {
+      "source": 1,
+      "en": "Mabit distinguishes swearing on the understanding of each person individually from doing so on the understanding of the entire group.",
+      "he": "המבי״ט מבחין בין שבועה על דעת כל אחד בנפרד לשבועה על דעת הקבוצה כולה.",
+      "kind": "reported",
+      "quote": "שאם נשבעו ע\"ד כ\"א מהם לא מיקרי ע\"ד רבים"
+    },
+    {
+      "source": 1,
+      "en": "Shakh questions whether Mabit’s distinction follows. He does not decide the five-person variation.",
+      "he": "הש״ך מסתייג מההכרח בחילוקו של המבי״ט. הוא אינו מכריע בדוגמת החמישה.",
+      "kind": "direct",
+      "quote": "ואין זה מוכרח"
+    }
+  ],
+  "yd-239-14": [
+    {
+      "source": 0,
+      "en": "Shakh cites Rema’s reading that saying “twenty days” twice yields forty days.",
+      "he": "הש״ך מביא את קריאת הרמ״א שלפיה אמירת ״עשרים יום״ פעמיים מצטרפת לארבעים יום.",
+      "kind": "reported",
+      "quote": "דאם אמר שתי פעמים עשרים יום אסור בבשר מ' יום"
+    },
+    {
+      "source": 0,
+      "en": "Shakh rejects automatic addition. If the second vow applies to the same days, he counts twenty. Intent to cover forty changes the analysis.",
+      "he": "הש״ך אינו מצרף את התקופות מאליהן. אם הנדר השני חל על אותם ימים הוא מונה עשרים. כוונה לארבעים יום משנה את הניתוח.",
+      "kind": "direct",
+      "quote": "ודאי אינו אסור אלא עשרים יום"
+    }
+  ],
+  "yd-240-9": [
+    {
+      "source": 0,
+      "en": "One view reported by Rema allows “of blessed memory” in writing during the first year, since the writing will outlast it.",
+      "he": "דעה שמביא הרמ״א מתירה לכתוב ״זכרונו לברכה״ גם בשנה הראשונה מפני שהכתב נשמר אחריה.",
+      "kind": "reported",
+      "quote": "דהא כתיבתו מתקיימת לאחר שנים עשר חודש"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan cites Rema’s stricter practice of using “may I serve as his atonement” even in writing during that year.",
+      "he": "ערוך השולחן מביא בשם הרמ״א את המנהג המחמיר לציין ״הריני כפרת משכבו״ באותה שנה גם בכתב.",
+      "kind": "reported",
+      "quote": "ויש מחמירים אפילו בכתיבה, וכן נוהגין"
+    }
+  ],
+  "yd-259-2": [
+    {
+      "source": 0,
+      "en": "Shakh explains Rema’s reading that the decisive issue is whether the custom is established. He notes that Bach follows Rema.",
+      "he": "הש״ך מבאר שלפי הרמ״א העיקר הוא אם המנהג קבוע ומציין שהב״ח הלך בעקבותיו.",
+      "kind": "reported",
+      "quote": "דהעיקר תלוי שיהא מנהג קבוע וגם הב\"ח נמשך אחר דברו הרב"
+    },
+    {
+      "source": 0,
+      "en": "Shakh questions that reading of Maharik, who distinguishes a custom established by local sages from practice among householders alone.",
+      "he": "הש״ך מקשה על קריאה זו במהרי״ק, המבחין בין מנהג שקבעו חכמי המקום לבין נוהג של בעלי בתים בלבד.",
+      "kind": "reported",
+      "quote": "מנהג קבוע על פי חכמי המקום ולא ע\"פ המון בעלי בתים"
+    }
+  ],
+  "yd-279-3": [
+    {
+      "source": 1,
+      "en": "Benei Yonah, cited by Pitchei Teshuva, does not require a full review if repairs intervened and three errors were never present together.",
+      "he": "לפי בני יונה המובא בפתחי תשובה, כשהטעויות תוקנו בינתיים ולא נמצאו שלוש יחד, אין צורך בהגהת כל הספר.",
+      "kind": "reported",
+      "quote": "עד שלא היו ג' טעיות יחד א\"צ להגיה כולה"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan requires a complete new review after three errors emerge in a previously checked scroll, even at separate times.",
+      "he": "ערוך השולחן מצריך הגהה חוזרת של הספר כולו אם נמצאו בו שלוש טעויות לאחר הגהתו, גם בזמנים שונים.",
+      "kind": "direct",
+      "quote": "ואחרי ההגהה אם נמצא שלוש טעיות אפילו שלא ביחד"
+    }
+  ],
+  "yd-280-2": [
+    {
+      "source": 1,
+      "en": "Shakh starts from the three-sheet replacement rule and prefers the original scribe where possible.",
+      "he": "הש״ך יוצא מן הכלל של החלפת שלוש יריעות ומעדיף שהסופר הראשון יכתבן במידת האפשר.",
+      "kind": "direct",
+      "quote": "צריך להחליף ג'"
+    },
+    {
+      "source": 0,
+      "en": "HaElef Lekha Shlomo leaves the broader dispute open but suggests replacing one sheet and retracing the two adjoining sheets to match.",
+      "he": "האלף לך שלמה אינו מכריע במחלוקת הכללית אך מציע להחליף יריעה אחת ולעבור בקולמוס על שתי שכנותיה לשם אחידות.",
+      "kind": "direct",
+      "quote": "ואז ע\"י שיעבור עליהם קולמס מחדש לא מחזי כמנומר די בזה"
+    }
+  ],
+  "yd-286-6": [
+    {
+      "source": 0,
+      "en": "In the portico example, Arukh HaShulchan treats a fourth partition, even a low one, as sufficient for the mezuzah obligation.",
+      "he": "בדוגמת האכסדרה, ערוך השולחן רואה במחיצה רביעית, אפילו נמוכה, תנאי מספיק לחיוב במזוזה.",
+      "kind": "direct",
+      "quote": "אבל אם יש לה מחיצה גם ברוח הרביעית, אף על פי שהיא נמוכה"
+    },
+    {
+      "source": 0,
+      "en": "Rambam, as cited there, additionally requires a door. This distinction does not resolve dual-purpose support posts.",
+      "he": "לפי הרמב״ם המובא שם נדרשת גם דלת. הבדל זה אינו מכריע בשאלת העמודים בעלי התפקיד הכפול.",
+      "kind": "reported",
+      "quote": "ולדעת הרמב\"ם דווקא כשיש דלת"
+    }
+  ],
+  "yd-296-33": [
+    {
+      "source": 0,
+      "en": "Mishnat Eretz Yisrael explains that the Sages disregard the interior rows marked for removal and count the outer ones together.",
+      "he": "לפי משנת ארץ ישראל, חכמים מתעלמים מהשורות הפנימיות העתידות להיעקר ומצרפים את החיצוניות.",
+      "kind": "reported",
+      "quote": "השורות האמצעיות העומדות להיעקר יש לראות \"כאילו אינן\""
+    },
+    {
+      "source": 0,
+      "en": "Rabbi Shimon objects that the inner vines may flourish and the outer ones be removed instead, in this account of the dispute.",
+      "he": "בקריאה זו של המחלוקת רבי שמעון משיב שייתכן שהגפנים הפנימיות ישגשגו ודווקא החיצוניות ייעקרו.",
+      "kind": "reported",
+      "quote": "ייתכן שהשורות האמצעיות הן שתעלינה יפה והוא יעקור את החיצוניות"
+    }
+  ],
+  "yd-297-26": [
+    {
+      "source": 0,
+      "en": "Tosafot Yom Tov allows a row of gourds and a row of Egyptian beans beside two adjacent cucumber rows.",
+      "he": "תוספות יום טוב מתיר לסמוך לשתי שורות קישואים שורה של דלועים ושורה של פול המצרי.",
+      "kind": "reported",
+      "quote": "מותר לסמוך אפילו שורה אחת של דלועים ושורה אחת של פול המצרי"
+    },
+    {
+      "source": 0,
+      "en": "Arukh HaShulchan would allow just one neighboring row in that layout. He objects to adding two rows of different species.",
+      "he": "ערוך השולחן מתיר בסידור זה לסמוך רק שורה אחת ומסתייג מהוספת שתי שורות של מינים שונים.",
+      "kind": "direct",
+      "quote": "דרק שורה אחת מותר לסמוך ולא שתי שורות של שני מינים"
+    }
+  ],
+  "yd-297-34": [
+    {
+      "source": 0,
+      "en": "Albeck, as cited in Mishnat Eretz Yisrael, assigns the spacing requirements to open fields rather than enclosed beds.",
+      "he": "אלבק, המובא במשנת ארץ ישראל, מייחס את דיני ההרחקה לשדה פתוח ולא לערוגה סגורה.",
+      "kind": "reported",
+      "quote": "אלבק פירש שכל דיני ההרחקה הם בשדה פתוח ולא בערוגה סגורה"
+    },
+    {
+      "source": 0,
+      "en": "Mishnat Eretz Yisrael argues that an enclosed bed looks like a single field and intensifies the appearance of mixing.",
+      "he": "משנת ארץ ישראל טוענת שדווקא בערוגה הנראית כשדה אחד גובר החשש למראית עין של ערבוביה.",
+      "kind": "direct",
+      "quote": "הערוגה נראית כשדה אחד וחשש מראית העין של כלאיים גדול עוד יותר"
+    }
+  ],
+  "yd-300-4": [
+    {
+      "source": 1,
+      "en": "Rema cites the concern that wearing the two stockings together joins them because the inner stocking cannot come off first.",
+      "he": "הרמ״א מביא חשש שלבישת הגרביים זה על גבי זה מחברת אותם מפני שאי אפשר להסיר את הפנימי תחילה.",
+      "kind": "reported",
+      "quote": "דמאחר דא\"א לפשוט התחתונה בלא העליונה הוי כחיבור"
+    },
+    {
+      "source": 1,
+      "en": "Arukh HaShulchan reports that common practice does not follow that restriction and questions its premise.",
+      "he": "ערוך השולחן מעיד שהמנהג להקל ואינו מקבל את יסוד החומרה.",
+      "kind": "direct",
+      "quote": "והעולם נוהגים להקל דלא ס\"ל כדיעה זו"
+    }
+  ]
+}

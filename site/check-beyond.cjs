@@ -1,0 +1,139 @@
+// Run after site/build.py. Check all reviewed addresses against the browser snapshot.
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
+const root=__dirname+'/dist/'
+const library={}
+const ctx=vm.createContext({assert,window:{library},library,console,document:{querySelector(){}},addEventListener(){}})
+const read=file=>fs.readFileSync(root+file,'utf8')
+for(const file of ['data/oc.js','data/yd.js','data/beyond.js',...Array.from(read('index.html').matchAll(/<script defer src="([^"?]+)/g),m=>m[1])]){
+ const code=read(file)
+ vm.runInContext(file==='app.js'?code.replace(/\nrender\(\)\s*$/,''):code,ctx,{filename:file})
+}
+vm.runInContext(`
+const all=library.beyond
+assert.equal(all.length,1341)
+assert.equal(new Set(all.map(d=>d.id)).size,1341)
+assert.equal(all.filter(d=>d.stage===2).length,1227)
+assert.equal(all.filter(d=>d.test).length,10)
+assert.equal(all.filter(d=>!!d.links).length,142)
+for(const d of all){
+ const page=library[d.part][d.s-1][d.k-1],row=page.rows[d.i]
+ assert.equal(row.role,'reason')
+ assert.equal(page.text.split(' ').slice(row.first-1,row.last).join(' '),d.reason)
+ assert.ok(d.en&&d.he)
+ assert.equal(!!d.paraphrase,library.meta.beyond.includes(d.id))
+ for(const x of d.links||[])assert.ok(library[x.part][x.s-1][x.k-1].text)
+}
+for(lang of ['en','he']){
+ const find=(mode,q='',volume='',stage='')=>beyond.find(all,{mode,q,volume,stage})
+ for(const [cat,total] of Object.entries({N:59,A:84,P:142,R:930,E:126,illustrated:143,questions:143,new:75,all:1341})){
+  assert.equal(find(cat).length,total)
+ }
+ assert.equal(find('questions','','oc',2).length,39)
+ assert.equal(find('questions','','yd',2).length,36)
+ assert.equal(find('questions','YD 87:3')[0].id,'yd-87-3')
+ assert.equal(find('new','OC 399:2')[0].id,'oc-399-2')
+ assert.ok(find('questions','חצר').some(d=>d.id==='oc-55-16'))
+ const questions=find('questions')
+ assert.equal(all.filter(d=>d.review).length,143)
+ assert.equal(questions.filter(d=>d.review.views.length).length,50)
+ assert.equal(questions.flatMap(d=>d.review.views).length,102)
+ const citations=questions.flatMap(d=>d.review.sources)
+ assert.equal(citations.length,197)
+ assert.equal(new Set(citations.map(s=>s.url)).size,197)
+ for(const [cat,n] of Object.entries({D:17,G:54,R:72}))
+  assert.equal(questions.filter(d=>d.review.cat===cat).length,n)
+ assert.deepEqual(Object.keys(beyondRequests).sort(),find('open').map(d=>d.id).sort())
+ assert.equal(find('open').length,72)
+ const state=community.snapshot()
+ assert.deepEqual(community.keys,['open','proposed','disputed','reviewed'])
+ const grouped=community.keys.flatMap(key=>{
+  const matches=find('community-'+key)
+  assert.equal(matches.length,state.counts[key])
+  assert.ok(matches.every(d=>community.status(d.id)===key))
+  for(const part of ['oc','yd']){
+   assert.deepEqual(find('community-'+key,'',part),matches.filter(d=>d.part===part))
+  }
+  return matches
+ })
+ assert.deepEqual(grouped.map(d=>d.id).sort(),questions.map(d=>d.id).sort())
+ for(const d of questions){
+  const prompt=beyondReview.prompt(d), review=d.review
+  assert.equal(prompt.split('data-opinion').length-1,3)
+  assert.equal(beyondReview.reading(d,undefined),'')
+  const html=beyondReview.reading(d,0)
+  assert.ok(html.includes(esc(t(review.en,review.he))))
+  assert.ok(!prompt.includes(esc(t(review.en,review.he))))
+  const status=community.status(d.id)
+  assert.ok(html.includes(community.badge(status))&&html.includes(community.description(status)))
+  assert.ok(!prompt.includes(community.badge(status))&&!prompt.includes('/issues/'))
+  for(const s of review.sources){
+   assert.ok(html.includes(esc(s.url))&&html.includes(esc(s.quote)))
+   assert.ok(!prompt.includes(s.url))
+  }
+  for(const v of review.views){
+   assert.ok(html.includes(esc(t(v.en,v.he)))&&html.includes(esc(v.quote)))
+   assert.ok(html.includes(v.kind==='direct'?t('Author’s view','דעת המחבר'):t('View cited by the author','דעה המובאת בשם אחרים')))
+  }
+  assert.ok(html.includes(esc(beyondReview.thread(d))))
+  assert.ok(html.includes('bx-guidelines'))
+  assert.ok(!/undefined|NaN/.test(html))
+  if(d.id==='oc-55-16')assert.ok(html.includes('/issues/1'))
+  const issue=community.issue(d.id)
+  if(issue){
+   assert.ok(html.includes(esc(issue.url))&&!html.includes('/issues/new'))
+  }else{
+   const draft=beyondReview.draft(d), text=decodeURIComponent(draft)
+   assert.ok(html.includes(esc(draft))&&text.includes('BTE-'+d.id.toUpperCase()))
+   assert.ok(text.includes('#'+lang+'/beyond/'+d.id+'/1')&&text.includes(t(d.en,d.he)))
+   assert.ok(text.includes(beyondReview.request(d)))
+  }
+  if(review.cat==='R'){
+   const q=beyondReview.request(d)
+   assert.match(q,lang==='he'?/[א-ת]/:/[A-Za-z]/)
+   assert.ok(find('open',q).includes(d))
+  }
+ }
+ assert.equal(bxScenes.size,131)
+ assert.deepEqual(find('illustrated').map(d=>d.id).sort(),find('questions').map(d=>d.id).sort())
+ assert.equal(find('illustrated','','oc').length,77)
+ assert.equal(find('illustrated','','yd').length,66)
+ const ids=new Set(),artworks=new Set()
+ let stateCount=0
+ for(const [id,entry] of bxScenes){
+  for(const pair of [entry.title,...entry.labels]){
+   assert.match(pair[0],/[a-zA-Z0-9]/,id)
+   assert.match(pair[1],/[א-ת0-9]/,id)
+  }
+  assert.notEqual(t(...entry.labels[0]),t(...entry.labels[1]),id)
+  const [x,y]=entry.anchor
+  assert.ok(x>0&&x<800&&y>0&&y<420,id)
+ }
+ for(const d of find('illustrated')){
+  const values=beyond.choices(d)
+  const drawings=values.map((n,i)=>{
+   const svg=beyondArt(d,n)
+   stateCount++
+   const drawing=svg.replaceAll('beyond-'+d.id+'-','')
+   assert.ok(!artworks.has(drawing),d.id+' repeated drawing')
+   artworks.add(drawing)
+   assert.ok(svg.includes('<svg')&&!/undefined|NaN/.test(svg))
+   const local=new Set(Array.from(svg.matchAll(/ id="([^"]+)"/g),m=>m[1]))
+   if(!i)for(const id of local){assert.ok(!ids.has(id));ids.add(id)}
+   for(const match of svg.matchAll(/url\\(#([^)]+)\\)/g))assert.ok(local.has(match[1]))
+   const html=beyond.outcome(d,i)
+   assert.ok(!/undefined|NaN/.test(html))
+   if(d.test){
+    assert.equal(!!d.test.results[i].length,i===0)
+    assert.equal(html.includes(t('No matching example','אין דוגמה מתאימה')),i===1)
+   }else if(bxScenes.has(d.id)){
+    assert.ok(html.includes(t('Thought experiment','ניסוי מחשבתי')))
+    assert.ok(!html.includes('Lean'))
+   }else assert.ok(html.includes(t('Arithmetic only','חישוב בלבד')))
+   return svg
+  })
+  assert.equal(new Set(drawings).size,values.length)
+ }
+ assert.equal(stateCount,296)
+ console.log(lang, 'verified 1,341 reviews, 143 illustrated questions and all',stateCount,'states')
+}
+`,ctx)
