@@ -57,9 +57,9 @@ function sourceText(page,ids=[]){
 }
 function leanCode(c,st){
  const rows=c.page.rows, focus=st.matches.length?st.matches:rows.map((_,i)=>i)
- return `<div class="lean"><div class="micro">${t('Lean query','שאילתה ב־Lean')}</div><pre dir="ltr">import ShulchanAruch.${c.part==='oc'?'Orach':'Yoreh'}.Details
+ return `<div class="lean"><div class="micro">${t('Lean query','שאילתה ב־Lean')}</div><pre dir="ltr">import ShulchanAruch.${books[c.part].module}.Details
 open ShulchanAruch.Orach
-open ShulchanAruch.Orach.Detail${c.part==='yd'?'\nopen ShulchanAruch.Yoreh.Detail':''}
+open ShulchanAruch.Orach.Detail${c.part==='oc'?'':'\nopen ShulchanAruch.'+books[c.part].module+'.Detail'}
 
 #eval (${esc(st.call)}).map Clause.outcome
 -- ${esc(JSON.stringify(st.matches.map(i=>rows[i].outcome)))}</pre>
@@ -122,7 +122,7 @@ function render(scroll=true){
   })
   watchCommunity()
  }else if(view==='studies'){
-  route='study'
+  route=studyList().some(d=>d.part===parts[1])?'study/'+parts[1]:'study'
   chrome()
   studyGallery()
  }else if(view==='study'){
@@ -144,9 +144,14 @@ function render(scroll=true){
   chrome()
   playground(id,index,compare)
  }else if(view==='comparisons'){
-  route='compare'
+  const volume=['eh','cm'].includes(parts[1])?parts[1]:''
+  route=volume?parts.slice(0,3).join('/'):'compare'
   chrome()
-  comparisonGallery()
+  if(volume)openReview(volume,parts[2],turn).catch(error=>{
+   if(turn===token)app.textContent=t('Could not load the local reviews.','טעינת העיונים נכשלה.')
+   console.error(error)
+  })
+  else comparisonGallery()
  }else if(view==='compare'){
   compareCase(comparison,parts)
  }else{
@@ -162,4 +167,3 @@ function render(scroll=true){
 }
 addEventListener('hashchange',()=>render())
 render()
-

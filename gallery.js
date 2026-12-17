@@ -5,7 +5,7 @@ function playgroundNav(){
   ['gallery','play',t('Guided cases','ניסויים מודרכים'),Object.keys(cases).length],
   ['beyond','beyond',t('Beyond the Example','מעבר לדוגמה'),library.meta.beyond.length],
   ['studies','study',t('Commentators','מפרשים'),studyList().length],
-  ['comparisons','compare',t('Compare readings','השוואת קריאות'),comparisons.length],
+  ['comparisons','compare',t('Compare readings','השוואת קריאות'),comparisons.length+Object.values(books).reduce((n,b)=>n+(b.pairs||0),0)],
   ['lab','lab',t('Rule lab','מעבדת הכללים'),total]
  ]
  return `<div class="collection-tabs" role="navigation" aria-label="${t('Playground collections','אוספי ניסויים')}">${sections.map(([v,path,name,n])=>`<a href="${href(path)}" ${v===view?'aria-current="page"':''}>${name} <bdi>${n.toLocaleString('en')}</bdi></a>`).join('')}</div>`

@@ -22,12 +22,18 @@ const ruleLab=(()=>{
  const starterList=()=>[
   ['oc',364,2,0,t('Gates at night','שערים בלילה'),t('Must the gates be locked?','האם יש לנעול את השערים?')],
   ['yd',249,1,4,t('Giving a fifth','נתינת חומש'),t('Capital or annual profits?','מהקרן או מהרווח השנתי?')],
+  ['eh',1,2,1,t('A Torah scroll','ספר תורה'),t('Which purposes allow a sale?','לאיזו מטרה מוכרים?')],
+  ['cm',6,1,1,t('A small claim','תביעה קטנה'),t('When does the value matter?','מתי השווי קובע?')],
+  ['get',1,5,0,t('Identifying the couple','הכרת בני הזוג'),t('What changes in danger?','מה הדין בשעת הסכנה?')],
   ['yd',89,1,6,t('After eating meat','אחרי אכילת בשר'),t('What changes after an hour?','מה משתנה אחרי שעה?')]
  ]
  function insignia(i){
   const motifs=[
    '<path d="M19 69V41Q19 24 40 14Q61 24 61 41V69H19ZM23 69V42Q23 27 40 19Q57 27 57 42V69M16 69H64M40 19V69M23 46H57M23 62H57"/>'+repeat(6,j=>`<path d="M${27+j*5.2} 46V62"/>`)+ring(40,37,5,brass),
    '<path d="M40 15V63M27 66H53L40 60ZM12 28H68M24 28L12 51H36ZM56 28L44 51H68ZM12 51Q24 65 36 51M44 51Q56 65 68 51"/>'+rosette(40,28,6),
+   traced('M20 18V62M60 18V62M20 25H60V55H20Z',brass,3)+repeat(5,j=>traced(`M28 ${31+j*4}h24`)),
+   ring(40,40,23,brass)+ring(40,40,20,brass)+lettering(40,49,'פ',29),
+   traced('M18 22H52V62H18ZM33 55L63 17Q64 40 33 55Z',brass,2,paper)+repeat(4,j=>traced(`M24 ${28+j*5}h14`)),
    ring(40,41,26,brass)+ring(40,41,22,brass)+repeat(12,j=>turn(30*j,'<path d="M40 19V23"/>',40,41))+traced('M40 26V41L51 48',pale,2)+ring(40,41,2,brass,pale)
   ]
   return `<svg aria-hidden="true" viewBox="0 0 80 80" stroke="${brass}" stroke-width="1.15" fill="none" stroke-linejoin="round">${ring(40,40,37,patina)}${repeat(48,j=>turn(7.5*j,'<path d="M40 3V6"/>',40,40))}${motifs[i]}</svg>`
@@ -141,6 +147,7 @@ const ruleLab=(()=>{
   return `<section class="wb wb-editor">
    <div class="wb-line">${link('lab',heading(),'list')}${link(readPath(c.part,c.s,c.k),t('Open in Explorer','פתיחה בעיון'),'book')}</div>
    <h1>${cite(c)}</h1>
+   ${reviewLinks(c.part,c.page)}
    <p class="wb-intro">${t('Change a fact or load an example to replace all facts. Matching readings appear in gold.','שנו נתון או טענו דוגמה להחלפת כל הנתונים. קריאות מתאימות מסומנות בזהב.')}</p>
    <details class="wb-source"><summary>${t('Read the passage','קריאת הסעיף')}${c.page.translation?' · עברית / English':''}</summary>
    <div class="parallel" data-mode="both">
@@ -159,7 +166,7 @@ const ruleLab=(()=>{
    </div>
    <details class="wb-code"><summary>${t('Inspect Lean query','בדיקת השאילתה ב־Lean')}</summary><pre dir="ltr"></pre></details>
    <p class="wb-info">${t('The browser evaluates the conditions exported from Lean. Only conditional readings are tested. Unknown facts stay open. English glosses and model tags are study aids. Untranslated labels remain in Hebrew.','הדפדפן בודק את התנאים שיוצאו מ־Lean. נבדקות רק קריאות מותנות. נתון חסר נשאר לא ידוע. התמציות ותגיות המודל באנגלית נועדו לסיוע בלימוד.')}</p>
-   ${c.part==='yd'?`<p class="wb-info">${t('Provisional readings, edited with AI assistance.','קריאות ראשוניות שנערכו בסיוע בינה מלאכותית.')}</p>`:''}
+   ${c.part!=='oc'?`<p class="wb-info">${t('Provisional readings, edited with AI assistance.','קריאות ראשוניות שנערכו בסיוע בינה מלאכותית.')}</p>`:''}
   </section>`
  }
  // Paths connect each fact control to the readings which use it.
@@ -296,7 +303,7 @@ const ruleLab=(()=>{
 async function workbench(parts,turn){
  const p=parts[1],s=+parts[2],k=+parts[3]
  if(!p)return ruleLab.landing(turn)
- if(!['oc','yd'].includes(p)||!library.meta.rules[p].some(([i,j])=>s===i&&k===j)){
+ if(!Object.hasOwn(library.meta.rules,p)||!library.meta.rules[p].some(([i,j])=>s===i&&k===j)){
   app.innerHTML=`<div class="wb"><p>${t('No conditional readings at this address.','אין קריאות מותנות במראה מקום זה.')}</p><a class="wb-link" href="${href('lab')}">${t('Choose another passage','בחירת סעיף אחר')}</a></div>`
   return
  }

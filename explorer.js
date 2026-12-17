@@ -4,7 +4,7 @@ function loadBook(key){
  if(library[key])return Promise.resolve(library[key])
  if(!loading.has(key))loading.set(key,new Promise((resolve,reject)=>{
   const script=document.createElement('script')
-  script.src='data/'+key+'.js'+(key==='beyond'?'?v=review1':'')
+  script.src='data/'+key+'.js?v=fourbooks1'
   script.onload=()=>resolve(library[key])
   script.onerror=()=>{loading.delete(key);reject(new Error(key))}
   document.head.appendChild(script)
@@ -133,6 +133,7 @@ function passageRows(page,selected,experiment,pairs=[]){
   const note=['definition','reference','reason','illustration'].includes(r.role)
   const extra=selected===i?`<div class="explain"><small>${r.when?t('Conditions','תנאים'):note?t('For context only','לעיון בלבד'):t('Local reading without input conditions','קריאה מקומית ללא תנאי קלט')}</small>
    ${r.when?`<div class="conditions">${condition(r.when)}</div>`:''}
+   ${r.issue?`<p class="model-tag">${t('Model tags','תגיות המודל')} · <bdi dir="ltr">${esc([r.reading,r.issue,r.result].join(' · '))}</bdi></p>`:''}
    <details><summary>${t('Inspect Lean definition','הגדרה ב־Lean')}</summary>${definition(page,i)}</details></div>`:''
   return `<div class="clause ${i===selected?'selected':''}"><button data-row="${i}" aria-expanded="${i===selected}">
    <small>${role(r.role)} · ${layer(r.layer)} <span>${t('Words','מילים')} <bdi dir="ltr">${r.first}–${r.last}</bdi></span></small>
@@ -214,8 +215,9 @@ async function explorer(parts,turn){
  ${study?'<div id="margin-tools"></div><div id="study-margin"></div>':''}
  <div id="lean-margin"><h2 class="micro">${icon('list',19)}${t('Lean readings','קריאות ב־Lean')} ${page.rows?'· '+page.rows.length:''}</h2>
  <p>${t('Select a reading to see its conditions and the corresponding Hebrew words.','בחרו קריאה כדי לראות את התנאים ואת מילות המקור שלה.')}</p>
- ${p==='yd'?`<p class="warning">${t('Provisional readings, edited with AI assistance.','קריאות ראשוניות שנערכו בסיוע בינה מלאכותית.')}</p>`:''}
- ${labLink||hasQuestion||pairs.length?`<div class="reader-labs">
+ ${p!=='oc'?`<p class="warning">${t('Provisional readings, edited with AI assistance.','קריאות ראשוניות שנערכו בסיוע בינה מלאכותית.')}</p>`:''}
+ ${labLink||hasQuestion||pairs.length||page.reviews?`<div class="reader-labs">
+ ${reviewLinks(p,page)}
  ${hasQuestion?`<a href="${href('beyond/'+question)}">${icon('arrow',17)}${t('Beyond the Example','מעבר לדוגמה')}</a>`:''}
  ${labLink?`<a id="to-lab" href="${href('lab/'+p+'/'+s+'/'+k)}">${icon('play',17)}${t('Test these rules','בדיקת הכללים')}</a>`:''}
  ${pairs.map(c=>`<a href="${href('compare/'+c.id)}">${icon('book',17)}${t('Compare','השוואה')} · ${esc(c.title[lang])}</a>`).join('')}
@@ -279,4 +281,3 @@ async function explorer(parts,turn){
  $('#passage').onchange=e=>location.hash=href(readPath(p,s,e.target.value))
  searchBox(p)
 }
-

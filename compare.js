@@ -14,7 +14,7 @@ function compareShelf(filter=''){
   const n=comparisons.filter(c=>!key||c.basis===key).length
   return `<button data-basis="${key}" aria-pressed="${key===filter}">${key?basisName(key):t('All','הכול')} <bdi>${n}</bdi></button>`
  }).join('')
- return `<section class="gallery comparisons"><div class="gallery-head">
+ return `<section class="gallery comparisons">${reviewNav("oc")}<div class="gallery-head">
   <div><h1>${t('Compare readings','השוואת קריאות')}</h1>
   <p>${t('Two rules fit the same facts. Does a change in interpretation separate them?','שני כללים חלים על אותו מקרה. האם שינוי בפרשנות מפריד ביניהם?')}</p></div>
   <div class="volumes" role="group" aria-label="${t('Type of comparison','סוג ההשוואה')}">${filters}</div></div>
@@ -169,4 +169,121 @@ function compareCase(c,parts){
   bindComparisonArt(c,facts,variant,update)
  }
  update()
+}
+
+// Pair studies retain their own identities and do not edit the clauses.
+function reviewNav(active,studies=false){
+ const links=studies?['eh','cm']:['oc','yd','eh','cm']
+ return `<nav class="review-nav" aria-label="${t('Study collections','אוספי עיון')}">
+  ${studies?`<span>${t('More commentary and responsa','עוד מפרשים ותשובות')}</span>`:''}
+  ${links.map(p=>`<a href="${href(p==='oc'?'compare':p==='yd'?'study/yd':'compare/'+p)}" ${p===active?'aria-current="page"':''}>${book(p)} <bdi>${books[p].pairs||(p==='oc'?comparisons.length:t('studies','עיונים'))}</bdi></a>`).join('')}</nav>`
+}
+function reviewLinks(p,page){
+ return (page.reviews||[]).map(id=>`<a class="review-link" href="${href('compare/'+p+'/'+id)}">${t('Compare rows','השוואת שורות')} <bdi dir="ltr">${id.split('-').slice(2).join(' · ')}</bdi></a>`).join('')
+}
+function reviewReason(r,data){
+ const en={scope:'Scope',stage:'Stage',subject:'Subject',opinion:'Opinions',exception:'Exception',cumulative:'Complementary rules',wording:'Wording',open:'Open question'}
+ return t(en[r.reason],data.reasons[r.reason])
+}
+function reviewNotes(row,refs,data){
+ const via={direct:'Explicit interpretation',reported:'Reported view',inference:'Proposed application',limit:'Limit of the evidence'}
+ function item(entry){
+  const citations=entry.sources.split(' ').map(key=>refs[key])
+  const unique=[...new Map(citations.map(c=>[c.ref+' '+c.edition,c])).values()]
+  return `<small>${t(via[entry.via],data.modes[entry.via])}</small>
+  <p lang="he" dir="rtl">${esc(entry.note)}</p>
+  <ul dir="ltr">${unique.map(c=>`<li>${external(c.url,c.ref)} · ${esc(c.edition)} · ${esc(c.category)}</li>`).join('')}</ul>`
+ }
+ const order=[...new Set([...(row.topic?.sequence.split(' ')||[]),...Object.keys(row.studies)])]
+ return item(row)+order.map(k=>{
+  const study=row.studies[k]
+  return `<details><summary><bdi lang="he" dir="rtl">${esc(study.title)}</bdi></summary>${item(study)}</details>`
+ }).join('')
+}
+function reviewMarkup(p,id,data,page){
+ const {rows,refs}=data.books[p],r=rows[id],s=+r.siman,k=+r.seif
+ const heading=cite({part:p,s,k})
+ const model=ruleEngine.compile(page)
+ const code=ruleEngine.encode(model,r.facts)||'blank'
+ const sides=['a','b'].map((key,i)=>{
+  const row=+r[key],clause=page.rows[row-1]
+  return `<article><a href="${href(readPath(p,s,k,row-1))}">${t('Row','שורה')} ${row} · ${layer(clause.layer)} ${icon('arrow',15)}</a>
+   <blockquote dir="rtl" lang="he">${esc(r.excerpts[i])}</blockquote>
+   <p dir="rtl" lang="he">${esc(i?r.right:r.left)}</p>
+   <small dir="ltr">${esc(clause.issue)} · ${esc(clause.result)}</small></article>`
+ }).join('')
+ const entries=Object.entries(r.facts)
+ const scans=r.scans?.map(x=>`<li>${external(x.url,x.witness+' · '+x.page)}
+   <blockquote dir="rtl" lang="he">${esc(x.reading)}</blockquote><p dir="ltr" lang="en">${esc(x.note)}</p></li>`).join('')
+ return `<section class="pair-review">${reviewNav(p)}
+  <a href="${href('compare/'+p)}">${t('All comparisons','כל ההשוואות')} · ${book(p)}</a>
+  <h1>${heading}</h1>
+  <div class="micro">${reviewReason(r,data)} · ${r.kind==='conflict'?t('Alert','התראה'):t('Context comparison','השוואה לפי הקשר')}</div>
+  ${r.topic?`<h2>${esc(t(r.topic.title,studyById(p+'-'+id).title))}</h2>`:''}
+  <div class="review-sides">${sides}</div>
+  <div class="review-actions">
+  ${books[p].diagrams?.[id]?`<a href="${href('study/'+p+'-'+id)}">${t('Explore with commentators','ניסוי עם המפרשים')}</a>`:''}
+  <a href="${href(readPath(p,s,k))}">${t('Open in Explorer','פתיחה בעיון')}</a>
+  ${model.rules.length?`<a href="${href('lab/'+p+'/'+s+'/'+k+'/'+code)}">${t('Test conditional rows','בדיקת שורות מותנות')}</a>`:''}</div>
+  ${entries.length?`<div class="review-facts"><small>${t('Shared facts in the scan','נתונים משותפים בסריקה')}</small>
+   ${entries.map(([name,v])=>`<bdi dir="rtl">${esc(name)} · ${typeof v==='boolean'?(v?'כן':'לא'):esc(v)}</bdi>`).join('')}</div>`:''}
+  <p>${t('The scan pairs these rows under the recorded facts. A row without conditions still needs interpretation. The notes leave the baseline unchanged.','הסריקה מצמידה את שתי השורות לפי הנתונים שנבדקו. שורה ללא תנאים עדיין טעונה פירוש. העיונים שלהלן מציעים דרכי קריאה בלי לשנות את המודל הבסיסי.')}</p>
+  ${r.topic?`<p lang="en" dir="ltr">${esc(r.topic.analysis)}</p>
+  <p class="review-open" lang="en" dir="ltr">${esc(r.topic.remaining)}</p>
+  <details class="print-notes"><summary>${t('Printed witnesses','עדי דפוס')} · ${r.scans.length}</summary>
+   <ol dir="ltr">${scans}</ol></details>`:''}
+  <h2>${t('Commentators and responsa','מפרשים ותשובות')}</h2>
+  ${reviewNotes(r,refs,data)}
+  <small>${t('Provisional study notes prepared with AI assistance.','הערות עיון ראשוניות שנערכו בסיוע בינה מלאכותית.')}</small>
+ </section>`
+}
+async function openReview(p,id,turn){
+ app.textContent=t('Opening reviews…','טעינת עיונים…')
+ const [data,pages]=await Promise.all([loadBook('reviews'),loadBook(p)])
+ if(turn!==token)return
+ const {rows,refs}=data.books[p]
+ if(Object.hasOwn(rows,id)){
+  const {siman:s,seif:k}=rows[id]
+  document.title=cite({part:p,s:+s,k:+k})+' · '+t('Compare readings','השוואת קריאות')
+  lastRead=readPath(p,s,k)
+  chrome()
+  app.innerHTML=reviewMarkup(p,id,data,pages[s-1][k-1])
+  return
+ }
+ const items=Object.entries(rows).map(([key,r])=>{
+  const c={part:p,s:+r.siman,k:+r.seif}
+  const notes=[r,...Object.values(r.studies)]
+  const sources=notes.flatMap(n=>n.sources.split(' ').map(x=>refs[x].ref))
+  const label=(r.topic?.title||[r.issue,r.result_a+' / '+r.result_b].join(' · ')).replaceAll('_',' ')
+  const text=normal([p+' '+c.s+':'+c.k,cite(c),cite(c,true),key,label,r.left,r.right,...r.excerpts,...sources,...notes.flatMap(n=>[n.title,n.note])].join(' '))
+  const html=`<a href="${href('compare/'+p+'/'+key)}"><small>${cite(c,true)} · <bdi dir="ltr">${r.a} / ${r.b}</bdi></small>
+    <span lang="he" dir="rtl">${esc(r.left)} · ${esc(r.right)}</span>
+    <span dir="ltr">${esc(label)}</span><small>${reviewReason(r,data)}</small></a>`
+  return {text,html,reason:r.reason,alert:r.kind==='conflict'}
+ }).sort((a,b)=>Number(b.alert)-Number(a.alert))
+ const search=t('Citation, phrase or commentator','מראה מקום, ביטוי או מפרש')
+ document.title=book(p)+' · '+t('Compare readings','השוואת קריאות')
+ const categories=[...new Set(items.map(x=>x.reason))]
+ app.innerHTML=`<section class="pair-review review-index">${reviewNav(p)}
+  <h1>${book(p)}</h1>
+  <p>${t('Compare the Hebrew clauses, the facts they share and the readings proposed by commentators. Search in Hebrew or by source name in English.','השוו בין לשון הסעיפים, הנתונים המשותפים והקריאות המוצעות במפרשים. ניתן לחפש בעברית או לפי שם מקור באנגלית.')}</p>
+  <div class="review-actions">
+   <input type="search" dir="auto" id="review-query" placeholder="${search}" aria-label="${search}">
+   <select id="review-type" aria-label="${t('Category','סוג')}"><option value="">${t('All comparisons','כל ההשוואות')}</option>
+    <option value="alert">${t('Alerts','התראות')}</option>
+    ${categories.map(x=>`<option value="${x}">${reviewReason({reason:x},data)}</option>`).join('')}</select>
+   <output id="review-count" aria-live="polite"></output>
+  </div><div id="review-list"></div></section>`
+ const query=$('#review-query'),type=$('#review-type')
+ function refresh(){
+  const terms=normal(query.value).split(' ')
+  const hits=items.filter(i=>(!type.value||(type.value==='alert'?i.alert:i.reason===type.value))&&terms.every(x=>i.text.includes(x)))
+  $('#review-count').textContent=hits.length+' / '+items.length
+  $('#review-list').innerHTML=hits.map(x=>x.html).join('')||t('No matches','אין תוצאות')
+  history.replaceState({query:query.value,reason:type.value},'',href(route))
+ }
+ query.value=history.state?.query||''
+ type.value=history.state?.reason||''
+ query.oninput=type.onchange=refresh
+ refresh()
 }

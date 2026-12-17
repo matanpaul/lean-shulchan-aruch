@@ -201,7 +201,7 @@ body[data-view=gallery] main{max-width:1250px}
 .gallery-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.2rem;margin-bottom:2rem}
 .gallery h1{font:normal clamp(3rem,4.8vw,4.8rem)/1 var(--serif);letter-spacing:-.046em}
 .gallery-head p{color:var(--muted);margin-top:.75rem;text-wrap:balance}
-.volumes{display:flex;gap:clamp(.9rem,2vw,2rem);border-bottom:1px solid var(--rule);align-items:stretch}
+.volumes{display:flex;flex-wrap:wrap;gap:clamp(.9rem,2vw,2rem);border-bottom:1px solid var(--rule);align-items:stretch}
 .volumes button{display:flex;align-items:center;gap:.48em;min-height:44px;border-bottom:2px solid transparent;margin-bottom:-1px;color:var(--muted);font-size:.95rem}
 .volumes bdi{font:.82em var(--mono);opacity:.9}
 .volumes button[aria-pressed=true],.volumes button:hover{color:var(--brass);border-color:currentColor}

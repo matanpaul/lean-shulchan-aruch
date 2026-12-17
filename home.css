@@ -253,3 +253,12 @@ html[dir=rtl] .home-community :is(.home-tally,.home-community-head a) .icon{tran
  .home-replies a .icon{grid-column:2;grid-row:1}
  .home-replies time{grid-column:1}
 }
+
+.book-shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);margin:0 0 2.5rem}
+.book-shelf article{display:flex;flex-direction:column;gap:.5rem;background:var(--panel);padding:clamp(1rem,2vw,2rem)}
+.book-shelf a{display:block;color:var(--brass);font-size:.92rem}
+.book-shelf a:first-child{margin-bottom:.6rem;color:var(--muted)}
+.book-shelf h2{font-size:clamp(1.45rem,2.2vw,2rem);margin-bottom:.3rem;color:var(--ink)}
+.book-shelf svg{vertical-align:middle}
+@media(max-width:880px){.book-shelf{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.book-shelf{grid-template-columns:1fr}}

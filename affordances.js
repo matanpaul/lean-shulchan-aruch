@@ -77,6 +77,10 @@ function guidedMarks(id,choices,svg){
  case 'sukkah':return engrave(366,341-18*v,brassMark([0,0],'data-scale="height"')+
   traced('M-7 -20L0 -27L7 -20M-7 20L0 27L7 20',pale,2.8))
  case 'ratio':return (v>55?mark(132,163,v-56):'')+(v<65?mark(668,163,v-54):'')
+ case 'scroll':return mark(173,340,cycle(v))+mark(627,340,cycle(choices[1]),1)
+ case 'coin':return set(400,343)
+ case 'scribe':return set(525,333)
+ case 'dusk':return set(550,195)
  case 'needle':return set(692,183)
  case 'omer':return set(475,210)
  case 'key':return [182,618,400].map((x,i)=>[true,false,null][i]===v?set(x+30,188):mark(x,362,i)).join('')

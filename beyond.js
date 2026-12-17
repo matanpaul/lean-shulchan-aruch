@@ -111,6 +111,10 @@ const beyond=(()=>{
     <p>${t('Change the example and make a prediction to reveal the commentaries.','שנו את הדוגמה ובחרו השערה כדי לגלות מה כתבו המפרשים.')}</p></div>
     <div class="volumes">${['illustrated','questions','all'].map(m=>`<button data-mode="${m}">${cats[m]} <bdi>${counts[m]}</bdi></button>`).join('')}</div>
    </div>
+   <div class="review-nav">
+    <span>${t('This collection covers Orach Chayim and Yoreh De’ah. Explore pair studies in','האוסף עוסק באורח חיים וביורה דעה. לעיונים בהשוואת סעיפים בחלקים נוספים')}</span>
+    ${['eh','cm'].map(p=>`<a href="${href('compare/'+p)}">${book(p)} ${icon('arrow',15)}</a>`).join('')}
+   </div>
    <div class="bx-tools">
     <input type="search" id="bx-query" dir="auto" value="${esc(f.q)}" aria-label="${t('Search the review','חיפוש בסקירה')}" placeholder="${t('Topic, phrase or OC 399:2','נושא, ביטוי או או״ח שצ״ט ב׳')}">
     <select id="bx-type" aria-label="${t('Collection','אוסף')}">

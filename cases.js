@@ -1,5 +1,9 @@
 // English glosses are scoped to the experiments. The Hebrew outcomes come from Lean.
 const english={
+ 'אין מוכרין ספר תורה':'The scroll may not be sold','מוכרין ספר תורה':'The scroll may be sold',
+ 'אין יושבים לדון':'The court does not take up the claim','גומרים דינם':'The court finishes the case',
+ 'צריך להכיר את זהות הבעל ואשתו':'Both spouses must be identified','חריג לחובת ההיכרות':'The danger exception applies',
+ 'אין חולצין':'Do not perform halitzah','חולצין':'Halitzah may be performed',
  'לא יצא ידי חובתו':'Obligation unfulfilled','מתקיים תנאי הכוונה של שניהם':'Both meet the intent condition',
  'על טבילת כלי':'“On immersing a vessel”','על טבילת כלים':'“On immersing vessels”',
  'מצטרפים':'They count together', 'אין מצטרפים':'They do not count together',
@@ -19,6 +23,22 @@ function descriptions(){
  const yes=t('Yes','כן'),no=t('No','לא'),unknown=t('Unknown','לא ידוע')
  const waiting=t('The missing fact leaves both branches open.','הנתון החסר משאיר את שני הענפים פתוחים.')
  return {
+ scroll:{name:t('Selling a Torah scroll','מכירת ספר תורה'),initial:4,
+ question:t('Can the scroll be sold for either of these purposes?', 'האם ניתן למכור ספר תורה לצורך אחת מהמטרות האלה?'),
+ label:t('To study Torah?', 'ללימוד תורה?'),second:t('To marry?', 'לנישואין?'),options:[yes,no,unknown],
+ note:(_,hit)=>hit?t('The model treats study and marriage as separate exceptions. Either one suffices.', 'במודל לימוד תורה ונישואין הם שני חריגים נפרדים. די באחד מהם.'):waiting},
+ coin:{name:t('A claim below a perutah','פחות משווה פרוטה'),initial:0,
+ question:t('The sum at stake is now less than one perutah. Can the court hear the case?', 'כעת הסכום שבמחלוקת קטן משווה פרוטה. האם בית הדין דן בו?'),
+ label:t('Did the court start with at least a perutah?', 'האם בתחילת הדיון היה הסכום שווה פרוטה לפחות?'),options:[yes,no,unknown],
+ note:(_,hit)=>hit?t('The threshold governs opening the case. The second clause concerns finishing a case already begun.', 'הסף נוגע לפתיחת הדיון. הסיפא עוסקת בגמר דין לאחר שנזקקו לו.'):waiting},
+ scribe:{name:t('Identifying the couple','הכרת בני הזוג'),initial:1,
+ question:t('When preparing a get, must those involved know the identities of the husband and wife?', 'בסידור גט, האם צריך להכיר את זהות הבעל ואשתו?'),
+ label:t('Is this a time of danger?', 'האם זו שעת הסכנה?'),options:[yes,no,unknown],
+ note:(_,hit)=>hit?t('The exception concerns identification alone. This experiment does not test the validity of a get.', 'החריג מתייחס לחובת ההיכרות בלבד. הניסוי אינו בוחן את כשרות הגט.'):waiting},
+ dusk:{name:t('The time for halitzah','זמן החליצה'),initial:1,
+ question:t('On an intermediate festival day, away from Shabbat and festival eves, does the time of day matter?', 'בחול המועד, שלא בשבת או בערב שבת ויום טוב, האם השעה משנה?'),
+ label:t('Is it night?', 'האם לילה כעת?'),options:[yes,no,unknown],
+ note:(_,hit)=>hit?t('The gloss includes the intermediate days of a festival. The night restriction still applies.', 'ההגהה מתירה בחול המועד. האיסור בלילה עדיין חל.'):waiting},
  shofar:{name:t('The shofar','כוונה בשופר'),initial:1,
  question:t('The listener hears the shofar. Whose intention matters for the mitzvah?', 'השומע שמע את קול השופר. כוונתו של מי נדרשת לקיום המצווה?'),
  label:t('Listener intends to fulfill the mitzvah?', 'השומע התכוון לצאת?'),second:t('Blower intends to include this listener?', 'התוקע התכוון להוציאו?'),options:[yes,no,unknown],
@@ -85,6 +105,10 @@ function descriptions(){
 
 // Study paraphrases keyed to first word of each source span, separate from edition text.
 const glosses={
+ scroll:{1:'The text lists Torah study and marriage as exceptions to the ban on selling a Torah scroll.'},
+ coin:{7:'The court does not open proceedings for less than one perutah.',15:'Once it has taken up a perutah claim it may finish even for less.'},
+ scribe:{1:'Recognize the husband and wife, with an exception in a time of danger.'},
+ dusk:{1:'Halitzah is excluded at night and on the specified days.',13:'The gloss permits the intermediate festival days.'},
  shofar:{1:'Blowing for practice does not fulfill the obligation.',9:'Nor does hearing someone practice.',15:'The same applies to blowing for music without intending the mitzvah.',24:'If only the listener has intent,',33:'or only the blower has intent, the listener does not fulfill the obligation.',45:'Both must have intent.'},
  vessels:{1:'For one vessel the blessing uses the singular “vessel.”',5:'For two or more it uses the plural “vessels.”'},
  courts:{1:'When the whole dividing wall on the smaller side falls, the larger courtyard retains strips of wall',26:'[short straight sections]',31:'on either side.',33:'The larger courtyard is treated as separate from the smaller one.',37:'The smaller one, however, is treated as a corner of the larger one.',48:'Nine in the larger courtyard and one in the smaller count together.',55:'The smaller courtyard follows the larger one because the majority are in the larger one.',68:'Nine in the smaller and one in the larger, or five in each, do not count together.'},
@@ -103,4 +127,3 @@ function studyText(id,ids){
  const matched=new Set(ids.map(i=>c.page.rows[i].first))
  return Object.entries(glosses[id]).map(([first,text])=>matched.has(+first)?`<mark>${esc(text)}</mark>`:esc(text)).join(' ')
 }
-

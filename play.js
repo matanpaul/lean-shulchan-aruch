@@ -6,6 +6,10 @@ const casePath=id=>'play/'+id+'/'+(positions.get(id)??desc[id].initial)
 function presentation(id,[v,custom]){
  const d=desc[id], opt=d.options?.[cases[id].axes[0].indexOf(v)]
  const data={
+  scroll:[6,t('A scroll','ספר תורה'),t('for sale?','למכירה?'),d.question,t('Select the book or ring to change each purpose.','בחרו בספר או בטבעת לשינוי מטרת המכירה.')],
+  coin:[6,t('Less than','פחות'),t('a perutah.','משווה פרוטה.'),d.question,t('Select the scales to change the original claim.','בחרו במאזניים לשינוי סכום התביעה המקורית.')],
+  scribe:[6,t('Who are','מי הם'),t('the spouses?','בני הזוג?'),d.question,t('Select the seal to change the circumstances.','בחרו בחותם לשינוי הנסיבות.')],
+  dusk:[3,t('By day','ביום'),t('or by night?','או בלילה?'),d.question,t('Select the sky to change the time.','בחרו בשמים לשינוי השעה.')],
   shofar:[4,t('Whose intent','של מי'),t('matters?','הכוונה נדרשת?'),d.question,t('Select a seal to change that person’s intent.','לחצו על חותם לשינוי הכוונה של השומע או התוקע.')],
   vessels:[4,t('One vessel','כלי אחד'),t('or many?','או כמה כלים?'),d.question,t('Select a cup to set the count. Select the last lit cup to remove it.','בחרו גביע לקביעת הכמות. לחצו שוב על הגביע המואר האחרון כדי להסירו.')],
   courts:[5,t('Can they form','האם העשרה'),t('a minyan?','מצטרפים למניין?'),d.premise,t('Select a light to move one person across.','לחצו על נקודת אור כדי להעביר אדם לחצר השנייה.')],
@@ -21,7 +25,7 @@ function presentation(id,[v,custom]){
  }[id]
  const [length,first,last,context,hint]=data
  let caption=opt
- if(id==='shofar')caption=[t('Listener','שומע'),t('Blower','תוקע')].map((label,i)=>`<span>${label} · ${d.options[cases[id].axes[i].indexOf(i?custom:v)]}</span>`).join('<i></i>')
+ if(id==='shofar'||id==='scroll')caption=(id==='scroll'?[t('Study','לימוד'),t('Marriage','נישואין')]:[t('Listener','שומע'),t('Blower','תוקע')]).map((label,i)=>`<span>${label} · ${d.options[cases[id].axes[i].indexOf(i?custom:v)]}</span>`).join('<i></i>')
  else if(id==='vessels')caption=`<b>${v}</b> ${v===1?t('vessel','כלי'):t('vessels','כלים')}`
  else if(id==='courts')caption=`<span dir="${t('ltr','rtl')}"><b>${v}</b> ${t('Large courtyard','חצר גדולה')}</span><i></i><span dir="${t('ltr','rtl')}"><b>${10-v}</b> ${t('Small courtyard','חצר קטנה')}</span>`
  else if(id==='lights')caption=t('Night','לילה')+' <b>'+v+'</b>'
@@ -32,7 +36,7 @@ function presentation(id,[v,custom]){
  else if(id==='key')caption=v===null?t('Time unknown','זמן לא ידוע'):v?t('Before the 14th','לפני י״ד'):t('On or after the 14th','מי״ד ואילך')
  else if(id==='mixture')caption=v===null?t('No information','אין מידע'):v?t('Permitted majority established','נודע שרובו היתר'):t('Majority not established','לא נודע שרובו היתר')
  else if(id==='matzah')caption=v===null?t('Wrapping unknown','לא ידוע אם נכרכו'):v?t('Wrapped in fiber','כרוכים בסיב'):t('Unwrapped','ללא כריכה')
- const [start,end]=({shofar:[44,48],key:[3,8],matzah:[13,19],omer:[17,24]})[id]||[0,length]
+ const [start,end]=({coin:[6,14],shofar:[44,48],key:[3,8],matzah:[13,19],omer:[17,24]})[id]||[0,length]
  const phrase=cases[id].page.text.split(' ').slice(start,end).join(' ')
  return {phrase,first,last,context,hint,caption}
 }
@@ -216,4 +220,3 @@ function enableRoof(drawing,index,change){
  }
  drawing.onpointercancel=()=>{value=null;drawing.innerHTML=guidedDrawing('sukkah',[index+5]);$('figcaption b').textContent=index+5}
 }
-

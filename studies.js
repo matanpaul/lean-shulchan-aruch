@@ -63,6 +63,7 @@ function studyMarkup(d,state){
   <div class="experiment-bar"><a class="open" href="${href('study')}">${icon('gallery',17)}${t('Commentators','מפרשים')}</a>
    <a class="open" href="${href(marginPath(d,state))}">${icon('book',17)}${cite(d)}</a></div>
   ${studyPicker(d,state,false)}
+  ${d.review?`<a class="review-link" href="${href('compare/'+d.part+'/'+d.review)}">${t('Pair study and sources','ההשוואה ומקורותיה')} ${icon('arrow',16)}</a>`:''}
   <div class="study-spread">
    <div class="study-title cmp-question"><h1>${esc(d.title)}</h1><p>${esc(state.example?d.exampleText:d.question)}</p></div>
    <figure class="model-figure">

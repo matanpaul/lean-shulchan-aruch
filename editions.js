@@ -30,7 +30,7 @@ function sourcesContent(p){
  <div class="credit-body">
  <p>${t('Shulchan Aruch by Rabbi Yosef Karo, with glosses by Rabbi Moshe Isserles. The Hebrew editions and most translations come from','שולחן ערוך מאת רבי יוסף קארו, עם הגהות רבי משה איסרליש. המהדורות העבריות ורוב התרגומים התקבלו דרך')} ${external('https://www.sefaria.org/texts/Halakhah/Shulchan%20Arukh',t('Sefaria','ספריא'))}.</p>
  <p>${t('English translations are paired by passage. Editions can differ in numbering, wording and completeness. Highlights and Lean readings refer to the Hebrew edition.','התרגומים משויכים לפי סעיף. המספור, הנוסח והיקף התרגום עשויים להשתנות בין מהדורות. ההדגשות והקריאות ב־Lean מתייחסות למקור העברי.')}</p>
- <p>${t('The Lab prepared nine AI-assisted English drafts directly from the Lemberg Hebrew. Each is marked for review. OC 204:12 uses the Sefaria Community Translation (CC0).','המעבדה הכינה תשע טיוטות תרגום לאנגלית בסיוע בינה מלאכותית ישירות מנוסח למברג. הן מסומנות כטעונות בדיקה. באורח חיים ר״ד י״ב מובא תרגום קהילת ספריא (CC0).')}</p>
+ <p>${t('The Lab prepared eleven AI-assisted English drafts directly from the Lemberg Hebrew. Each is marked for review. OC 204:12 uses the Sefaria Community Translation (CC0).','המעבדה הכינה אחת עשרה טיוטות תרגום לאנגלית בסיוע בינה מלאכותית ישירות מנוסח למברג. הן מסומנות כטעונות בדיקה. באורח חיים ר״ד י״ב מובא תרגום קהילת ספריא (CC0).')}</p>
  <table><thead><tr><th>${t('Volume','חלק')}</th><th>${t('With English','עם תרגום')}</th><th>${t('Total','סך הכול')}</th></tr></thead><tbody>
  ${Object.entries(books).map(([code,b])=>`<tr ${code===p?'class="current-volume"':''}><td>${book(code)}</td><td>${b.english.toLocaleString('en')}</td><td>${b.count.toLocaleString('en')}</td></tr>`).join('')}
  </tbody><tfoot><tr><th>${t('All volumes','כל החלקים')}</th><th>${total('english')}</th><th>${total('count')}</th></tr></tfoot></table>
@@ -104,4 +104,3 @@ function englishFact(term){
  const gloss=ruleEngine.gloss(name)
  return gloss?gloss+(op?' '+op+' '+n:''):term
 }
-

@@ -225,7 +225,53 @@ function vessels(n){
 function scene(id,choices){
  const [v]=choices
  if(id==='courts')return courtyardEngraving(v)
- const renderPlate={shofar,vessels,lights:hanukkah,sukkah,needle,omer,key:houseKey,mixture:spilled,ratio,matzah,minyan:synagogue}[id]
+ const renderPlate={scroll:scrollPlate,coin:claimPlate,scribe:scribePlate,dusk:duskPlate,shofar,vessels,lights:hanukkah,sukkah,needle,omer,key:houseKey,mixture:spilled,ratio,matzah,minyan:synagogue}[id]
  return `<svg class="engraving" viewBox="0 0 800 420" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs>${Object.values(engravings).join('')}</defs>${drafting()}${renderPlate(...choices)}</svg>`
 }
 
+
+// The two purposes can be selected independently of one another.
+function scrollPlate(study,marriage){
+ const parchment=traced('M305 94Q400 114 495 94V312Q400 292 305 312Z',brass,2,'url(#shade)')+
+  repeat(2,i=>engrave(305+190*i,0,
+   traced('M-4 49h8v307h-8Z M-13 83h26v239h-26Z',brass,1,'url(#metal)')+
+   repeat(2,j=>engrave(0,90+j*224,traced('M-23 -8H23V8H-23Z',pale,1,'url(#metal)')+rosette(0,j?36:-36,10)))+
+   repeat(19,j=>traced(`M${i?-86:23} ${128+j*8}h${j%6===5?42:63}`,j%6===0?pale:brass,2))))
+ const book=engrave(173,187,traced('M-78 -52Q-41 -68 0 -45Q41 -68 78 -52V55Q41 42 0 65Q-41 42 -78 55Z',brass,3,'url(#shade)')+
+  traced('M0 -45V65M-82 -46V62Q-40 49 0 72Q40 49 82 62V-46',pale)+
+  repeat(10,i=>traced(`M-66 ${-38+i*8}q27 -6 56 6m20 0q29 -12 56 -6`,brass,1.8)))
+ const wedding=ring(627,188,65,pale,'none',3)+ring(627,188,57,'url(#metal)','none',12)+
+  repeat(32,i=>turn(i*11.25,ring(627,130,2,brass,paper),627,188))+rosette(627,125,13)
+ return parchment+target(cycle(study),book+seal(173,291,study,32)+hitBox(82,107,182,220))+
+  target(cycle(marriage),wedding+seal(627,291,marriage,32)+hitBox(542,107,170,220),1)
+}
+function claimPlate(v){
+ const support=traced('M320 344L380 322L394 64H406L420 322L480 344Z',brass,2,'url(#hatch)')
+ const y=v===null?0:v?25:-25
+ const scales=traced(`M190 ${105+y}L400 92L610 ${105-y}L400 110Z`,pale,1,'url(#metal)')+rosette(400,99,18)+
+  repeat(2,i=>engrave(i?610:190,105+(i?-y:y),ring(0,0,7,pale,paper)+
+   traced('M0 7L-85 147H85L0 7V147M-85 147Q0 240 85 147Z',brass,2,'url(#shade)')+
+   traced('M-71 156Q0 216 71 156',pale)+
+   (!i&&v===null?lettering(0,125,'?',53):repeat(i||!v?1:3,j=>engrave((j===1?-28:j===2?28:0),j?117:98,
+    ring(0,0,29,pale,'url(#metal)')+ring(0,0,24,paper)+lettering(0,9,'פ',29,paper))))))
+ return target(cycle(v),support+scales+seal(400,273,v)+hitBox(94,58,612,280))
+}
+function scribePlate(v){
+ const sheet=traced('M215 71H542Q525 230 554 338H227Q205 225 215 71Z',brass,2,'url(#shade)')+
+  traced('M219 85H533M232 327H539',patina)+repeat(12,i=>traced(`M${251+i%3*11} ${111+i*16}h${244-i%3*11}`,brass,2))+
+  repeat(2,i=>traced(`M${266+100*i} 312q40 -19 60 0t20 -11l-39 17`,pale))
+ const feather=traced('M516 242Q494 133 661 38Q660 98 611 139L628 136Q611 172 578 181L596 178Q555 226 516 242Z',pale,2,'url(#hatch)')+
+  traced('M490 285Q562 136 645 59',pale,4)
+ return target(cycle(v),sheet+feather+seal(525,267,v,47)+hitBox(210,46,450,292))
+}
+function duskPlate(v){
+ const sky=v===null?lettering(550,143,'?',79):v?
+  traced('M560 60A55 55 0 1 0 600 151Q522 150 560 60Z',pale,2,'url(#hatch)')+
+  repeat(6,i=>rosette(395+i*54,85+(i%3)*29,4)):
+  beam(550,117,123)+ring(550,117,43,pale,'url(#hatch)')+repeat(24,i=>turn(i*15,traced('M550 65V49',pale,2),550,117))
+ const shoe=traced('M231 102H371Q353 232 497 249Q601 270 571 322H221Q204 280 226 227Z',brass,2,'url(#shade)')+
+  traced('M222 305H577L571 325H220Z M232 106H369V129H232Z',pale,1,'url(#cross)')+
+  traced('M281 135Q292 279 441 303M290 135Q301 277 458 303',patina,2)+
+  repeat(4,i=>engrave(329+i*i*4,149+i*26,ring(-14,0,6,pale,paper)+traced('M-14 0l48 -12m-48 12l56 13',brass,4)))
+ return target(cycle(v),sky+shoe+hitBox(205,42,475,295))
+}
