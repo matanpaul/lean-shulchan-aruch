@@ -3,7 +3,7 @@
 const beyondReview=(()=>{
  const predictions=new Map()
  const choices=()=>[t('Yes','כן'),t('No','לא'),t('Unsure','לא בטוח')]
- const request=d=>beyondRequests[d.id]?t(...beyondRequests[d.id]):d.review.cat==='G'?
+ const request=d=>printQuestions[d.id]?t(...printQuestions[d.id]):beyondRequests[d.id]?t(...beyondRequests[d.id]):d.review.cat==='G'?
   t('Can you find a commentator who names this variation or limits the general rule?','האם יש מפרש שדן בשינוי הזה במפורש או מסייג את הכלל?'):
   t('Can you verify the reading or point to a different view on this case?','האם תוכלו לאמת את הקריאה או להצביע על דעה אחרת במקרה הזה?')
  const classification=cat=>({
@@ -115,6 +115,32 @@ const beyondReview=(()=>{
    ${sources.map(s=>`<div>${citation(s)}<blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
   </div>`
  }
+ function earlierReadings(r){
+  const rounds=[]
+  for(let prior=r.previous;prior;prior=prior.previous){
+   const sources=r.sources.slice(prior.previous?.sourceCount,prior.sourceCount)
+   rounds.push(`<div class="bx-compare"><div><div class="micro">${classification(prior.cat)[0]}</div>
+    <p>${esc(t(prior.en,prior.he))}</p></div>
+    ${excerpts(sources,prior.previous?t('Follow-up sources','מקורות העיון הנוסף'):t('Earlier sources','מקורות קודמים'))}
+   </div>`)
+  }
+  return rounds.length?`<details class="bx-guidelines bx-prior">
+   <summary>${t('Compare earlier readings and sources','השוואה לעיונים קודמים ולמקורותיהם')}</summary>
+   ${rounds.join('')}
+  </details>`:''
+ }
+ function printComparison(r){
+  if(!r.scans)return ''
+  return `<section class="bx-compare bx-print">
+   <div><h3>${t('What the printed pages say','מה כתוב בדפוס')}</h3>
+    <p>${esc(t(r.printNote.en,r.printNote.he))}</p>
+    <small>${t('Short transcriptions with normalized punctuation. The Jerusalem volumes are large PDFs.','מובאות קצרות בפיסוק אחיד. כרכי דפוס ירושלים הם קובצי PDF גדולים.')}</small></div>
+   <div class="bx-excerpts"><div class="micro">${t('View the scans','עיון בסריקות')}</div>
+    ${r.scans.map(s=>`<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
+     <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
+   </div>
+  </section>`
+ }
  function reading(d,answer){
   if(answer===undefined)return ''
   const r=d.review,[title,note]=classification(r.cat)
@@ -131,13 +157,8 @@ const beyondReview=(()=>{
      </div>
      ${excerpts(r.sources.slice(prior?.sourceCount),prior?t('Additional sources','מקורות נוספים'):t('Commentary excerpts','מובאות מהמקורות'))}
     </div>
-    ${prior?`<details class="bx-guidelines bx-prior">
-     <summary>${t('Compare the earlier reading and sources','השוואה לעיון הקודם ולמקורותיו')}</summary>
-     <div class="bx-compare"><div><div class="micro">${classification('R')[0]}</div>
-      <p>${esc(t(prior.en,prior.he))}</p></div>
-      ${excerpts(r.sources.slice(0,prior.sourceCount),t('Earlier sources','מקורות קודמים'))}
-     </div>
-    </details>`:''}
+    ${printComparison(r)}
+    ${earlierReadings(r)}
     ${differences(r)}
     <small class="bx-limit">${t('AI-assisted editorial notes for study. The quoted sources and proposed applications do not change the Lean model.','הערות לימודיות שנערכו בסיוע בינה מלאכותית. המקורות והיישומים המוצעים אינם משנים את מודל Lean.')}</small>
     ${help(d)}
