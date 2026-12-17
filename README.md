@@ -23,7 +23,9 @@ Each seif has source quotations, editable readings and Lean checks. The new read
 
 | Research volume | Seifim | Seifim with tags | Tagged / operational rows | Coverage questions | Checks |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [Choshen Mishpat](results/cm/README.md) | 3,692 | 3,644 | 11,158 / 11,158 | 291 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) |
+| [Choshen Mishpat](results/cm/README.md) | 3,692 | 3,644 | 11,158 / 11,158 | 291 | [Scan](results/consistency/cm/README.md) · [Cases](ShulchanAruch/ChoshenMishpat/Cases.lean) · [Alerts](results/consistency/cm/competition.md) · [Context](results/consistency/cm/context-review.md) |
+
+Read the [pair review guide](rules/review/PAIR_REVIEW.md) for source attribution and reproducible checks. The Choshen Mishpat studies cover 1 alert and 363 context comparisons. At 94:2 the original yes and no labels run opposite to the wording. The review preserves those labels and explains the discrepancy.
 
 Each operational row has a reading, question and result. In the Choshen Mishpat tables, these appear beside the quoted words as `reading / issue = result`. Within one seif, different results for the same issue can trigger a comparison. Different readings remain separate. The [registry](rules/consistency/books.json) requires complete mappings. Seifim that only point elsewhere remain in the index with zero operational rows.
 
@@ -102,7 +104,7 @@ Nine additional English passages are AI-assisted project drafts translated from 
 
 הקריאות נוסחו בסיוע בינה מלאכותית. כל כתובת כוללת את מלוא מילות המהדורה. סימון ״מופה״ מציין שורה שנקשרה לשיטה, שאלה ותוצאה. לכל שורה מעשית יש מיפוי. סעיף שכולו הפניות נשאר במפתח ללא תוצאה עצמאית. במקום שמופיע ״ייחוס לבירור״ יש לבדוק את הגבול בין הטקסט העיקרי לתוספת. תחומי הכיסוי מוגבלים לשאלות שהוגדרו במפורש. היעדר התראה אינו מעיד על נכונות הקריאה.
 
-* [חושן משפט](results/consistency/cm/README.md) · 11,158 שורות מעשיות ב־3,644 סעיפים ועוד 48 סעיפי הפניה. נבדקו 22,490 זוגות. מתוכם 2,018 עונים תשובות שונות לאותה שאלה. [התראות באותה שיטה](results/consistency/cm/conflict.md) · 1 בתנאים מפורשים ועוד [מקרים לבירור ההקשר](results/consistency/cm/context_conflict.md) · 363. [פערי כיסוי](results/consistency/cm/gap.md) · 0 מתוך 291 תחומים.
+* [חושן משפט](results/consistency/cm/README.md) · 11,158 שורות מעשיות ב־3,644 סעיפים ועוד 48 סעיפי הפניה. נבדקו 22,490 זוגות. מתוכם 2,018 עונים תשובות שונות לאותה שאלה. [התראות באותה שיטה](results/consistency/cm/conflict.md) · 1 בתנאים מפורשים ועוד [מקרים לבירור ההקשר](results/consistency/cm/context_conflict.md) · 363. [פערי כיסוי](results/consistency/cm/gap.md) · 0 מתוך 291 תחומים. [פירושים להתראות](results/consistency/cm/competition.md) · [בירור כל זוג תלוי הקשר](results/consistency/cm/context-review.md).
 
 ## בדיקת עקביות
 
