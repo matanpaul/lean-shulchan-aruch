@@ -30,7 +30,7 @@
     "volume": "ShulchanAruch.SederHalitzah.Detail.volume"
   },
   "cm": {
-    "mapping": "partial",
+    "mapping": "complete",
     "source": "rules/cm",
     "module": "ShulchanAruch.ChoshenMishpat.Details",
     "volume": "ShulchanAruch.ChoshenMishpat.Detail.volume"
