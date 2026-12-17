@@ -116,4 +116,19 @@ example : check eh164_1 1 [] = some .pending := by decide
 example : check eh164_1 1 [("ימים שלמים בין המיתה למעשה", .amount 89)] = some .supported := by decide
 example : check eh164_1 1 [("ימים שלמים בין המיתה למעשה", .amount 90)] = some .excluded := by decide
 
+-- 38.12 · Evidence changes certainty. Missing evidence in the input stays pending.
+private def witnesses (v : Value) : Facts :=
+  [("התנה בעבודה או דיבור לשלטון", .yes), ("יש עדים לקיום", v)]
+
+example : check eh038_12 1 (witnesses .yes) = some .supported := by decide
+example : check eh038_12 2 (witnesses .yes) = some .excluded := by decide
+example : check eh038_12 2 (witnesses .no) = some .supported := by decide
+example : check eh038_12 2 (witnesses .missing) = some .pending := by decide
+
+-- 100.5 · Without a specified currency, compare the two local values.
+example : check eh100_5 3 [("מעות סתם", .yes), ("מטבע מקום הנישואין עדיף", .yes)] =
+    some .supported := by decide
+example : check eh100_5 4 [("מעות סתם", .yes), ("מטבע מקום הגירושין עדיף", .yes)] =
+    some .supported := by decide
+
 end ShulchanAruch.EvenHaEzer.Detail.Cases

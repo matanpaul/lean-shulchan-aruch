@@ -215,6 +215,13 @@ def reports(code, results, rows, ps):
     elif code == "yd":
         summary[2] += " · [בירור 2,348 זוגות מותנים](expanded.md) · [בירור 255 מקרי הקשר](context-review.md)"
         summary[2] += " · [בירור 27 זוגות ושני פערים לפי המפרשים](competition.md) · [עיון נוסף בתשובות](refinements.md)"
+    elif code in ("eh", "cm"):
+        summary[2] += (f" · [קריאות לפי סעיף](../../{code}/README.md)"
+                       f" · [מיפוי כל שורה](../../../rules/consistency/{code}.tsv)"
+                       f" · [אילוצים ושאלות](../../../rules/consistency/{code}.json)")
+        summary[4] = ("המיפוי נעשה בסיוע בינה מלאכותית. ההשוואה מקומית לכל סעיף. "
+                      "שורות שמביאות הפניה בלבד נשמרו לעיון. "
+                      "גם מיפוי של כל השורות המעשיות אינו מאשר פרשנות או פסק.\n\n" + summary[4])
     out = {}
     for kind, (title, description) in KINDS.items():
         if kind.startswith("context_") and not contextual_pairs:

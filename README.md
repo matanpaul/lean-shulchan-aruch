@@ -23,20 +23,20 @@ Each seif has source quotations, editable readings and Lean checks. The new read
 
 | Research volume | Seifim | Seifim with tags | Tagged / operational rows | Coverage questions | Checks |
 | --- | ---: | ---: | ---: | ---: | --- |
-| [Even HaEzer](results/eh/README.md) | 1,830 | 193 | 734 / 5,705 | 59 | [Scan](results/consistency/eh/README.md) · [Cases](ShulchanAruch/EvenHaEzer/Cases.lean) |
+| [Even HaEzer](results/eh/README.md) | 1,830 | 1,826 | 5,608 / 5,608 | 206 | [Scan](results/consistency/eh/README.md) · [Cases](ShulchanAruch/EvenHaEzer/Cases.lean) |
 | [Seder HaGet](results/get/README.md) | 101 | 100 | 309 / 309 | 4 | [Scan](results/consistency/get/README.md) · [Cases](ShulchanAruch/SederHaGet/Cases.lean) |
 | [Seder Halitzah](results/halitzah/README.md) | 57 | 57 | 143 / 143 | 1 | [Scan](results/consistency/halitzah/README.md) · [Cases](ShulchanAruch/SederHalitzah/Cases.lean) |
 
-A row marked **מופה** has a reading, question and result in the [semantic registry](rules/consistency). The scan compares different answers to the same question within a seif. A row marked **טיוטה** has no such mapping. A seif made up entirely of notes has no operational rows to tag. Only the listed coverage questions test for missing answers.
+Each operational row has a reading, question and result. In the Even HaEzer tables, these appear beside the quoted words as `reading / issue = result`. Within one seif, different results for the same issue can trigger a comparison. Different readings remain separate. The [registry](rules/consistency/books.json) requires complete mappings. Seifim that only point elsewhere remain in the index with zero operational rows.
 
-The draft split uses wording, punctuation and printed gloss markers. Check the quoted words and surrounding seif before relying on any condition. A positive match means only that the supplied facts satisfy that row. No commentary resolution or practical ruling follows from it.
+The AI-assisted division into clauses uses wording, punctuation and printed gloss markers. A clause can contain several rulings. Its tag identifies the primary question used for the comparison. Check the quoted words and surrounding seif before relying on any condition. A positive match means only that the supplied facts satisfy that row. No commentary resolution or practical ruling follows from it.
 
 ```sh
 lake build ShulchanAruch.Research.Interpretations
-lake env lean --run Details.lean eh 1 5
+lake env lean --run Details.lean eh 38 12 --matches 'התנה בעבודה או דיבור לשלטון=כן' 'יש עדים לקיום=לא'
 lake env lean --run Details.lean get 61
 lake env lean --run Details.lean halitzah 1
-python3 tools/consistency.py eh 27 8
+python3 tools/consistency.py eh 38 12
 ```
 
 The appendices retain their own numbering. Use `get 61` in the reader and `get 1 61` in a scan. The first coordinate is always 1 for an appendix.
@@ -102,13 +102,15 @@ Nine additional English passages are AI-assisted project drafts translated from 
 
 [אורח חיים לפי קטעי המקור](results/details/README.md) · [יורה דעה לפי קטעי המקור](results/yoreh/README.md) · [מלאי אורח חיים](results/details/inventory.csv) · [בירור 15 ההפניות](results/README.md) · [המהדורות והמספור](SOURCES.md)
 
-### טיוטות המחקר הנוספות
+### המיפוי לפי סעיף
 
 [אבן העזר](results/eh/README.md) · [דוח הדפוס](results/eh/layout.md) · [סדר הגט](results/get/README.md) · [דוח הדפוס](results/get/layout.md) · [סדר חליצה](results/halitzah/README.md) · [דוח הדפוס](results/halitzah/layout.md)
 
-הקריאות נוסחו בסיוע בינה מלאכותית. כל כתובת כוללת את מלוא מילות המהדורה. סימון ״מופה״ מציין שורה שנקשרה לשיטה, שאלה ותוצאה. סימון ״טיוטה״ מציין שורה מעשית שטרם מופתה. במקום שמופיע ״ייחוס לבירור״ יש לבדוק את הגבול בין הטקסט העיקרי לתוספת. היעדר התראה בסריקה אינו מעיד על שלמות המיפוי או על נכונות הקריאה.
+הקריאות נוסחו בסיוע בינה מלאכותית. כל כתובת כוללת את מלוא מילות המהדורה. סימון ״מופה״ מציין שורה שנקשרה לשיטה, שאלה ותוצאה. לכל שורה מעשית יש מיפוי. סעיף שכולו הפניות נשאר במפתח ללא תוצאה עצמאית. במקום שמופיע ״ייחוס לבירור״ יש לבדוק את הגבול בין הטקסט העיקרי לתוספת. תחומי הכיסוי מוגבלים לשאלות שהוגדרו במפורש. היעדר התראה אינו מעיד על נכונות הקריאה.
 
 לשני הנספחים מספור עצמאי. לבדיקת סעיף בסדר הגט או בסדר חליצה משתמשים בסימן 1 לפני מספר הסעיף.
+
+* [אבן העזר](results/consistency/eh/README.md) · 5,608 שורות מעשיות ב־1,826 סעיפים ועוד 4 סעיפי הפניה. נבדקו 12,006 זוגות. מתוכם 1,254 עונים תשובות שונות לאותה שאלה. [התראות באותה שיטה](results/consistency/eh/conflict.md) · 3 בתנאים מפורשים ועוד [מקרים לבירור ההקשר](results/consistency/eh/context_conflict.md) · 160. [פערי כיסוי](results/consistency/eh/gap.md) · 0 מתוך 206 תחומים.
 
 ## בדיקת עקביות
 

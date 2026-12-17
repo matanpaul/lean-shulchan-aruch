@@ -189,13 +189,13 @@ def layout_report(edition, flags):
 def make(parts, edition=OC):
     readings = read(parts, edition.src, edition.part)
     flags = {}
-    mapped = set()
+    mapped = {}
     if edition not in (OC, YD):
         flags = print_flags(parts, readings)
         path = ROOT / "rules/consistency" / f"{edition.part}.tsv"
         with path.open(encoding="utf-8", newline="") as f:
-            mapped = {(int(t["siman"]), int(t["seif"]), int(t["row"]))
-                      for t in csv.DictReader(f, delimiter="\t")}
+            mapped = {(int(t["siman"]), int(t["seif"]), int(t["row"])):
+                      (t["reading"], t["issue"], t["result"]) for t in csv.DictReader(f, delimiter="\t")}
     namespace = f"ShulchanAruch.{edition.module}.Detail"
     src = edition.src.relative_to(ROOT)
     header = f"-- Generated from {src} by tools/details.py. Read within the cited seif."
@@ -249,6 +249,11 @@ def make(parts, edition=OC):
                          "השיוך לגוף או להגהה, הסוג, התנאים והתוכן הם הצעת קריאה של העורכים.", ""])
         if edition not in (OC, YD):
             page.extend([DRAFT, ""])
+            if edition.part in ("eh", "cm"):
+                page.extend(["המזהים מוצגים משמאל לימין בסדר שיטה / שאלה = תוצאה. "
+                             "משווים תשובות לאותה שאלה רק בתוך סעיף אחד. "
+                             f"[מיפוי וחתימות](../../rules/consistency/{edition.part}.tsv) · "
+                             f"[תחומי הבדיקה וההתראות](../consistency/{edition.part}/README.md)", ""])
         stats = Counter()
         for s in range(start, last+1):
             if not parts[s-1] and edition == YD and s == 169:
@@ -274,7 +279,11 @@ def make(parts, edition=OC):
                     link = f"[{k}.{v}](../../{code.relative_to(ROOT)}#L{len(lines)})"
                     label = ("מ" if c.layer == "M" else "ה") + " · " + ROLES[c.role]
                     if edition not in (OC, YD) and c.role not in NOTES:
-                        label += " · מופה" if (s, k, v) in mapped else " · טיוטה"
+                        tag = mapped.get((s, k, v))
+                        label += " · מופה" if tag else " · טיוטה"
+                        if tag and edition.part in ("eh", "cm"):
+                            voice, issue, result = tag
+                            label += f'<br><code dir="ltr">{voice} / {issue} = {result}</code>'
                     if (s, k, v) in flags:
                         label += " · [ייחוס לבירור](layout.md)"
                     page.append(f"| {link} | {label} | {render_guards(c.guards)} | "
