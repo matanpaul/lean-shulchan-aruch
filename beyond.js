@@ -55,11 +55,11 @@ const beyond=(()=>{
    'בכל ארבעת החלקים, '+n+' מתוך '+research.counts[key]+' השאלות בקבוצה זו מופיעות גם ברשימת ״'+research.label('disagreements')+'״.')
   const {explicit,inferred,related}=research.overlap
   return t(
-   'These questions also appear in the three research groups. '+explicit+' have explicit discussions, '+inferred+' involve inferences and '+related+' have only related sources.',
-   'השאלות האלה מופיעות גם בשלוש קבוצות המחקר. ב־'+explicit+' מהן מצאנו דיון מפורש, ב־'+inferred+' הסקנו מכלל רחב וב־'+related+' מצאנו רק דיון קרוב.')
+   'These questions also appear in the research totals. '+explicit+' have explicit discussions, '+inferred+' involve inferences and '+related+' have only related sources.',
+   'השאלות האלה נכללות גם בסיכום הממצאים. ב־'+explicit+' מהן מצאנו דיון מפורש, ב־'+inferred+' הסקנו מכלל רחב וב־'+related+' מצאנו רק דיון קרוב.')
  }
  const categories=()=>({
-  illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),open:t('Help find sources','חיפוש מקורות'),new:t('New questions','שאלות חדשות'),followup:t('Further study','עיון נוסף'),prints:t('Printed sources','מקורות בדפוס'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
+  illustrated:t('Gallery','גלריה'),questions:t('Question list','רשימת שאלות'),open:t('Help find sources','חיפוש מקורות'),new:t('New questions','שאלות חדשות'),followup:t('Further study','עיון נוסף'),prints:t('Se’if scans','סריקות הסעיפים'),ahs:t('Arukh HaShulchan','ערוך השולחן'),focus:t('Five questions revisited','חמש שאלות בעיון חוזר'),N:t('Numbers and measures','מספרים ומידות'),A:t('Analogies','מקרים דומים'),
   E:t('Extended in the text','הרחבה מפורשת'),P:t('Parallel wording','לשון מקבילה'),R:t('Set aside','נותרו בצד'),all:t('Full review','כל הסקירה')
  })
  const isQuestion=d=>d.cat==='A'||d.cat==='N'
@@ -91,10 +91,12 @@ const beyond=(()=>{
   const pool=f.mode==='illustrated'?Object.keys(namesById).map(key=>byId.get(key)):data
   return pool.filter(d=>{
    if(f.mode==='new'&&(!isQuestion(d)||d.stage!==3))return false
+   if(f.mode==='ahs'&&!d.review?.ahs)return false
+   if(f.mode==='focus'&&!d.review?.ahs?.focus)return false
    if(f.mode==='prints'&&!d.review?.scans)return false
    if(f.mode==='followup'&&!d.review?.previous)return false
    if(f.mode==='questions'&&!isQuestion(d))return false
-   if(f.mode==='open'&&d.review?.cat!=='R')return false
+   if(f.mode==='open'&&!beyondRequests[d.id])return false
    if(finding&&(!isQuestion(d)||!research.matches(d,finding)))return false
    if(status&&(!isQuestion(d)||community.status(d.id)!==status))return false
    if(f.mode.length===1&&f.mode!==d.cat)return false
@@ -102,7 +104,7 @@ const beyond=(()=>{
    if(!q)return true
    const hebRef=heb(d.s)+' '+heb(d.k)
    const abbreviation=({oc:'או״ח',yd:'יו״ד',eh:'אה״ע',cm:'חו״מ'})[d.part]||books[d.part].he
-   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||'',...(d.review?.sources||[]).flatMap(s=>[s.ref,s.he]),...(d.review?.scans||[]).flatMap(s=>[s.en,s.he])].join(' ')).includes(q)
+   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||'',...(d.review?.ahs?['Arukh HaShulchan','Aruch HaShulchan','ערוך השולחן','ערוך השלחן',...d.review.ahs.sources.flatMap(s=>[s.ref,ahsAddress(s,'en'),ahsAddress(s,'he')])]:[]),...(d.review?.sources||[]).flatMap(s=>[s.ref,s.he]),...(d.review?.scans||[]).flatMap(s=>[s.en,s.he])].join(' ')).includes(q)
   })
  }
  function credit(){
@@ -137,7 +139,11 @@ const beyond=(()=>{
     <select id="bx-volume" aria-label="${t('Volume','חלק')}">${['',...Object.keys(books)].map(p=>option(p,p?book(p):t('All books','כל החלקים'),f.volume)).join('')}</select>
     <select id="bx-stage" aria-label="${t('Review round','סבב סקירה')}">${['',1,2,3].map(n=>option(n,[t('All rounds','כל הסבבים'),t('First review','סקירה ראשונה'),t('Second review','סקירה שנייה'),t('Third review','סקירה שלישית')][+n],f.stage)).join('')}</select>
    </div>
-   <div class="bx-status"><span role="status"></span><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button data-mode="followup">${cats.followup} <bdi>${counts.followup}</bdi></button><button data-mode="prints">${cats.prints} <bdi>${counts.prints}</bdi></button><button data-mode="open">${cats.open} <bdi>${counts.open}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
+   <div class="bx-status"><span role="status"></span><button data-mode="ahs">${cats.ahs} <bdi>${counts.ahs}</bdi></button><button data-mode="new">${t('New questions','שאלות חדשות')} <bdi>${counts.new}</bdi></button><button data-mode="followup">${cats.followup} <bdi>${counts.followup}</bdi></button><button data-mode="prints">${cats.prints} <bdi>${counts.prints}</bdi></button><button data-mode="open">${cats.open} <bdi>${counts.open}</bdi></button><button id="bx-clear">${icon('reset',15)}${t('Clear filters','ניקוי מסננים')}</button></div>
+   <div id="bx-ahs" class="bx-queue" hidden>
+    <div><h2>${cats.ahs}</h2><p>${t('Choose a question and make a prediction to see the Hebrew excerpt, its printed page and the limits of the comparison. Some passages come from another chapter.','בחרו שאלה והשערה כדי לראות את המובאה, את העמוד הסרוק ואת גבולות ההשוואה. חלק מהמקורות מובאים מסימן אחר.')}</p></div>
+    <button class="bx-link" data-mode="focus">${cats.focus} ${icon('arrow',18)}</button>
+   </div>
    <div id="bx-queue" hidden>${beyondReview.queue()}</div>
    <section id="bx-research" hidden>
     ${heading('research',findings)}
@@ -160,7 +166,7 @@ const beyond=(()=>{
   </section>`
   let displayed=[]
   function draw(fromUpdate=false){
-   const matches=find(data,f), illustrated=['illustrated','N','A','new','followup','prints'].includes(f.mode), size=24
+   const matches=find(data,f), illustrated=['illustrated','N','A','new','followup','prints','ahs','focus'].includes(f.mode), size=24
    const total=matches.length, pages=Math.ceil(total/size)
    const status=communityKey(f.mode),finding=researchKey(f.mode)
    $('#bx-research').hidden=!finding
@@ -177,7 +183,11 @@ const beyond=(()=>{
    $('#bx-community').hidden=!status
    f.page=Math.max(0,Math.min(f.page,pages-1))
    const start=f.page*size,rows=matches.slice(start,start+size)
-   for(const b of app.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',b.dataset.mode===f.mode)
+   for(const b of app.querySelectorAll('[data-mode]:not(.bx-link)'))b.setAttribute('aria-pressed',b.dataset.mode===f.mode)
+   $('#bx-ahs').hidden=!['ahs','focus'].includes(f.mode)
+   const switchView=$('#bx-ahs button')
+   switchView.dataset.mode=f.mode==='ahs'?'focus':'ahs'
+   switchView.innerHTML=(f.mode==='ahs'?cats.focus:t('All 213 questions','כל 213 השאלות'))+icon('arrow',18)
    $('#bx-queue').hidden=f.mode!=='open'
    for(const a of app.querySelectorAll('.review-nav a')){
     if(a.hash===href('beyond/illustrated/'+f.volume))a.setAttribute('aria-current','page')
@@ -223,13 +233,18 @@ const beyond=(()=>{
   function set(key,value){
    f[key]=value;f.page=0
    if(key==='mode'||key==='volume'){
-    if(['new','followup','prints','open'].includes(value)||communityKey(value)||researchKey(value))f.stage=''
+    if(['new','followup','prints','open','ahs','focus'].includes(value)||communityKey(value)||researchKey(value))f.stage=''
     route=galleryPath()
     history.replaceState(null,'',href(route));chrome()
    }
    draw()
   }
   for(const b of app.querySelectorAll('[data-mode]'))b.onclick=()=>set('mode',b.dataset.mode)
+  $('#bx-ahs button').onclick=e=>{
+   Object.assign(f,defaults)
+   $('#bx-volume').value=$('#bx-query').value=''
+   set('mode',e.currentTarget.dataset.mode)
+  }
   $('#bx-type').onchange=e=>set('mode',e.target.value)
   $('#bx-query').oninput=e=>set('q',e.target.value)
   $('#bx-volume').onchange=e=>set('volume',e.target.value)

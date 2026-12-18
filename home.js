@@ -117,14 +117,14 @@ function homePage(start,compare=false){
 function homeResearch(){
  const total=library.meta.beyond.length
  const differing=research.counts.disagreements
- const groups=research.keys.filter(key=>key!=='disagreements')
+ const groups=research.keys.filter(key=>key!=='disagreements'&&research.counts[key])
  return `<section class="home-research" aria-labelledby="home-research-title">
   <div class="micro">${t('Beyond the Example','מעבר לדוגמה')}</div>
   <div class="home-community-head">
    <h2 id="home-research-title">${t('Research findings','ממצאי המחקר')}</h2>
-   <a href="${href('beyond')}">${t(`All ${total} questions`,`לכל ${total} השאלות`)}${icon('arrow',18)}</a>
+   <a href="${href('beyond/ahs')}">${t(`Arukh HaShulchan · ${total} questions`,`ערוך השולחן · ${total} שאלות`)}${icon('arrow',18)}</a>
   </div>
-  <p>${t('We checked each question against selected commentaries. How closely do the sources address the change we proposed?', 'בדקנו כל שאלה מול מבחר פירושים. עד כמה המקורות מתייחסים לשינוי שהצענו בדוגמה?')}</p>
+  <p>${t('We checked each question against Arukh HaShulchan and other sources. How closely do they address the proposed change?', 'בדקנו כל שאלה מול ערוך השולחן ומקורות נוספים. עד כמה המקורות מתייחסים לשינוי שהצענו בדוגמה?')}</p>
   <div class="home-findings">
    ${groups.map(key=>{
     const count=research.counts[key],overlap=research.overlap[key]
@@ -138,11 +138,17 @@ function homeResearch(){
      <small><i class="home-diamond" aria-hidden="true"></i>${t(`Differing views in ${overlap} of these`,`ב־${overlap} מהן מצאנו דעות שונות`)}</small>
     </a>`
    }).join('')}
+   <a href="${href('beyond/focus')}">
+    <span class="home-figures"><bdi>5</bdi>${icon('arrow',19)}</span>
+    <h3>${t('Five questions revisited','חמש שאלות בעיון חוזר')}</h3>
+    <p>${t('Read the printed sources for the pool, stains, mikvaot, doorway and ladder. See what remains open.','עיינו בדפוס בסוגיות הבריכה, הכתמים, המקוואות, הפתח והסולם ובדקו מה נותר פתוח.')}</p>
+    <small>${t('Included in the findings','כלולות בממצאים')}</small>
+   </a>
   </div>
   <a class="home-disagreements" href="${href('beyond/research-disagreements')}">
    <bdi>${differing}</bdi>
    <div><h3>${esc(research.label('disagreements'))}</h3>
-    <p>${t('These questions are included in the three groups above.','שאלות אלו כבר נכללות בשלוש הקבוצות שלמעלה.')} ${esc(research.description('disagreements'))}</p>
+    <p>${t('These questions are already included in the totals.','שאלות אלו כבר נכללות בסיכום.')} ${esc(research.description('disagreements'))}</p>
    </div>
    ${icon('arrow',19)}
   </a>
