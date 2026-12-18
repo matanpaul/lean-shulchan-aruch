@@ -1,0 +1,3907 @@
+{
+  "oc-8-4": {
+    "cat": "G",
+    "en": "He suggests that two corners on each side are essential, reading the verse about four corners that way. A one-to-three split would fail that test even though fringes remain visible on both sides.",
+    "he": "לדעתו נראה שחלוקת הכנפות שתיים לכל צד מעכבת, על פי הפסוק העוסק בארבע כנפות. אחת מלפנים ושלוש מאחור אינן עומדות במבחן זה אף שיש ציציות משני הצדדים.",
+    "sources": [
+      {
+        "ref": "oc-8-10",
+        "quote": "והכנפות הם שתים לפניהם ושתים לאחריהם",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "abb1f921487f4984a14fdf2548a4ff406af25d390d8087c0eb3c18ce34015c9e",
+        "volume": "oc1",
+        "page": 18,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "af69fc22cdbbabdb1c92b125d1642bc52780a4e1ac01cb6701c6aadd211685da"
+  },
+  "oc-12-1": {
+    "cat": "G",
+    "en": "On his presentation of Rabbenu Tam, two original threads must remain intact. If the markings identify four different threads, breaking all four on that side leaves none intact.",
+    "he": "לפי הסברו בשיטת רבנו תם נחוצים שני חוטים מקוריים שלמים. אם הסימון מזהה ארבעה חוטים נפרדים, פסיקת כולם בצד המסומן אינה משאירה אף חוט שלם.",
+    "sources": [
+      {
+        "ref": "oc-12-9",
+        "quote": "שני חוטין ישארו שלמין לגמרי",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "51824c6f5c751473c542bc946e39899b7bdc988c800940bd073b384adbbaba3c",
+        "volume": "oc1",
+        "page": 33,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "2e2606612f5533046066866b2a5632d25b5402b3d6a9e1e8b0a70dd017110596"
+  },
+  "oc-25-1": {
+    "cat": "G",
+    "en": "He explicitly mentions proximity to the opening. Side by side, the concern remains if the first thing one reaches is the tefillin pouch.",
+    "he": "הוא מזכיר במפורש קרבה לפתח הכיס. גם בהנחה זה לצד זה החשש קיים אם פוגשים תחילה בכיס התפילין.",
+    "sources": [
+      {
+        "ref": "oc-25-3",
+        "quote": "וסמוך לפתח הכיס יותר מהטלית",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "66939491a1eabdce7e5744362b746198d3aefd1ebce148f8f6a5f546595a93ab",
+        "volume": "oc1",
+        "page": 47,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "76bbffdc5a8d5c6a6fd26ef7f3ddb0da8a003d44d8f4fed1a597c932285bb86b"
+  },
+  "oc-32-23": {
+    "cat": "G",
+    "en": "He proposes a visual test, including asking a child who can read the word. If the narrow gap still reads as one word, that addresses the spacing concern alone.",
+    "he": "הוא מציע מבחן חזותי ואף שאלה לתינוק היודע לקרוא את המילה. אם למרות הרווח הצר המילה נקראת כאחת, נפתר בכך רק חשש ההפרדה.",
+    "sources": [
+      {
+        "ref": "oc-32-44",
+        "quote": "ונראה לי דזה תלוי בראיית העין",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "001adf76e834e3e34f4ad4fd0f79aad7816928449f54965f264bacd8df236cc0",
+        "volume": "oc1",
+        "page": 67,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "c62b2fbe1637efd759b8737fc2ee629458c20bc33c9b799ecd5d3fac658a30e4"
+  },
+  "oc-54-3": {
+    "cat": "G",
+    "en": "He reports that even the customary mitzvah interruption had disappeared in his community. Calling a lost-property announcement a mitzvah would not by itself revive the practice.",
+    "he": "הוא מעיד שבקהילתו כבר לא נהגו להפסיק אף לצורך מצווה. סיווג ההכרזה על אבדה כמצווה אינו מספיק לבדו להחזרת המנהג.",
+    "sources": [
+      {
+        "ref": "oc-54-4",
+        "quote": "לא שמענו מעולם לעשות הפסק",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "6a8f0c152bec3b876c00b8f82670e20159cf1f5abfe519d2c1bd404df0370f61",
+        "volume": "oc1",
+        "page": 109,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "b976d191d4b0bbff8344e3810b1273b409cfb99908b3b40650d1225dffae7e19"
+  },
+  "oc-55-16": {
+    "cat": "D",
+    "en": "He explicitly joins six in the larger courtyard to four in the smaller. He excludes both the reverse arrangement and an even split. This is his reading of the example.",
+    "he": "הוא מצרף במפורש שישה בגדולה וארבעה בקטנה ושולל הן את ההפך הן חלוקה שווה. זו פרשנותו לדוגמה.",
+    "sources": [
+      {
+        "ref": "oc-55-22",
+        "quote": "דאם ארבעה בקטנה וששה בגדולה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "0cde42ee6d1a04f6730e4439abeb385043e3a7c13c14970351672a6b2ef406cf",
+        "volume": "oc1",
+        "page": 112,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "fe44e9171cb3f812d47b02d6dc9c2ee6ccbeb8ec07668ab8893c801f34782b4c"
+  },
+  "oc-55-19": {
+    "cat": "G",
+    "en": "He treats the platform and hall as one space for this purpose and even suggests joining nine above to one below. On those premises, two above and eight below would also join.",
+    "he": "הוא רואה בבימה ובאולם מקום אחד לעניין זה ואף מציע לצרף תשעה למעלה לאחד למטה. לפי הנחות אלה יצטרפו גם שניים למעלה ושמונה למטה.",
+    "sources": [
+      {
+        "ref": "oc-55-24",
+        "quote": "דהבימה והבית הכנסת כחד ממש חשיבא לענין צירוף",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "23c4cc3bc3e4f675a06e27b50c43f485fdba7b9da7ab7827c6d36b51234e9f1a",
+        "volume": "oc1",
+        "page": 113,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "3083ff46d78e8ace19a44c14f6688aa0c9f5aeb79840f3f85316e8d20c4301c6"
+  },
+  "oc-105-1": {
+    "cat": "G",
+    "en": "He explains that waiting the time it takes to walk four cubits suffices. Three successive prayers contain two transitions of the kind described.",
+    "he": "הוא מסביר שדי בהמתנה כדי הילוך ארבע אמות. בשלוש תפילות רצופות יש שני מעברים מהסוג המתואר.",
+    "sources": [
+      {
+        "ref": "oc-105-2",
+        "quote": "אלא אפילו שהה כדי הילוך ארבע אמות",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "962e85432b4fa951b71760975703f0625a92e755f58c20cc94e229bccf3c092b",
+        "volume": "oc1",
+        "page": 183,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "b9f7938c0e8db42ec1a2ba6d436e147616a37d0a44791176cd05a0dc72e3278e"
+  },
+  "oc-114-9": {
+    "cat": "G",
+    "en": "He counts a leader’s repetitions aloud and adjusts for the absence of an evening repetition. This supports adding actual recitations across settings. Mixing thirty prayers with sixty drills also assumes that a drill counts like a prayer.",
+    "he": "הוא מונה לש״ץ גם את החזרות בקול ומתקן את החשבון בגלל היעדר חזרה בערבית. מכאן יסוד לצירוף אמירות במסגרות שונות. צירוף שלושים תפילות לשישים תרגולים מניח גם שתרגול נחשב כתפילה.",
+    "sources": [
+      {
+        "ref": "oc-114-14",
+        "quote": "שהרי התפלל גם בקול רם",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "dd651badb80444ede73b39924c2c0d2c5f602b5a13e6a5b6b973c202eaefd646",
+        "volume": "oc1",
+        "page": 200,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "4701a58cbd88f183dcef05da05495b92e9719f417f1d83a4071735e82aa3b9f5"
+  },
+  "oc-147-8": {
+    "cat": "G",
+    "en": "He records the custom of overlapping the two scrolls on the table. Applying the same concern about attention would put the third scroll in place before removing the second.",
+    "he": "הוא מתעד את המנהג להניח את הספר השני לפני סילוק הראשון. החלת אותו חשש להיסח הדעת תביא להנחת השלישי לפני סילוק השני.",
+    "sources": [
+      {
+        "ref": "oc-147-17",
+        "quote": "עד שכבר הניחו השנייה על השולחן",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "af242867aec09495100778ebdd64f38cbfe53e3711f7f5ce37890567959700d8",
+        "volume": "oc1",
+        "page": 257,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "28fdd5e34e01e9d69bb84bf91e2175dab823137b6deedcbd0627b589c2ef7912"
+  },
+  "oc-153-14": {
+    "cat": "G",
+    "en": "He questions equating seven town officers with a single recognized authority. For donated materials, ask whether donors actually entrusted this decision to that authority.",
+    "he": "הוא מקשה על השוואת שבעה טובי העיר לחבר עיר. בתרומת חומרי בניין יש לברר אם התורמים אכן מסרו את ההכרעה לאותה סמכות.",
+    "sources": [
+      {
+        "ref": "oc-153-37",
+        "quote": "דבשלמא חבר עיר כולם נותנים על דעתו לבדו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "e8fd018e82daa81c884938df52270a0ee24fdf58336d027a72f556123829a941",
+        "volume": "oc1",
+        "page": 270,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "77b950635753f40e626c415655577da9e0af8c29fc84a959215111604e7cbe6c"
+  },
+  "oc-162-8": {
+    "cat": "G",
+    "en": "On his reading, droplets from the first washing can contaminate a hand again. A glass pane preserving those same droplets would work like the wall. The status of water from the second washing is disputed.",
+    "he": "לפי פירושו טיפות מן הנטילה הראשונה עלולות לחזור ולטמא את היד. זכוכית ששומרת את אותן טיפות דומה לכותל. במעמד המים השניים נחלקו.",
+    "sources": [
+      {
+        "ref": "oc-162-25",
+        "quote": "שאותן מים טמאין הן וחוזרין ומטמאין היד שנגע בהן",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "6e3c7b4eeb822915614a5a382c2685127a853ff72f7b7e2c0d033e828585d1e5",
+        "volume": "oc1",
+        "page": 298,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "0858d32277c1f31c0a3cbf107f9b93457dbbd2e7ee4de6603375e22e0cbb8678"
+  },
+  "oc-168-3": {
+    "cat": "G",
+    "en": "He even avoids breaking the roll at the former join because that spot looks cut. With three, the visible join on each outer roll matters when that roll is chosen for the blessing.",
+    "he": "הוא אף נמנע מבציעה במקום החיבור מפני שהוא נראה כפרוס. בשלוש לחמניות יש לבחון את מראה החיבור בכל אחת מהחיצוניות כשבוחרים בה לבציעה.",
+    "sources": [
+      {
+        "ref": "oc-168-10",
+        "quote": "שהיתה דבוקה בחבירתה, ששם נראית כפרוסה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "8a7b50cc0f0302ab14586a144e20bb8d0b0a9b77b93a7ce567d80cb3b66a02d6",
+        "volume": "oc1",
+        "page": 309,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "62dfe2aacd9c252b0b020749dfbdd4769670e9e8d6dc09f0155462cc03b782fb"
+  },
+  "oc-169-3": {
+    "cat": "G",
+    "en": "He presumes the two diners welcome their server and notes they already owe him food. Nine can already form a zimmun. Their consent to add the divine name cannot be assumed from the case of two alone.",
+    "he": "הוא מניח שנוח לשניים בצירוף השמש ומציין שממילא עליהם לתת לו לאכול. תשעה כבר יכולים לזמן. מן המקרה של שניים בלבד אין להסיק שמסכימים לצירוף לשם הזכרת השם.",
+    "sources": [
+      {
+        "ref": "oc-170-18",
+        "quote": "דוודאי ניחא להו כדי שיצטרף לזימון",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "9f56c08d5283d276c2c0afbe7117241ae4ab32433f8b5d7caaa59728c239a194",
+        "volume": "oc1",
+        "page": 320,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "d3c6800b6125963957a1d2e7b817e10af63e0cdedbf86854476d8e8c7cd6d6a8"
+  },
+  "oc-170-15": {
+    "cat": "G",
+    "en": "He explains that even one companion might find the bitten piece repulsive. A visibly bitten fruit put back in the shared dish presents the same possibility.",
+    "he": "הוא מסביר שאפילו חבר אחד עלול למאוס בפרוסה הנגוסה. אותו חשש עולה בפרי שסימן הנשיכה ניכר בו ומוחזר לקערה המשותפת.",
+    "sources": [
+      {
+        "ref": "oc-170-16",
+        "quote": "כלומר שיש שמאוס עליו דבר כזה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "4335643c43f69ecbc5f889e5f8a0411fc790638a50ab35ef73d3fd080cb8cacb",
+        "volume": "oc1",
+        "page": 320,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "043eb7fb654cf83691521044ad7c615ec51680c151fb6a4af491b9be1c21a2a7"
+  },
+  "oc-193-6": {
+    "cat": "G",
+    "en": "He allows one of four to leave for another eligible group because three remain. Leaving four out of five preserves that minimum at each table.",
+    "he": "הוא מתיר לאחד מארבעה להצטרף לאחרים החייבים בזימון מפני שנותרו שלושה. ארבעה הנותרים מתוך חמישה מקיימים אותו מינימום בכל חבורה.",
+    "sources": [
+      {
+        "ref": "oc-193-18",
+        "quote": "שהרי עדיין נשארו שלושה לזימון",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "638e4db29c57ef4db90182a79a0f882897c3d8e529e7d836679e662cdf7f730c",
+        "volume": "oc1",
+        "page": 360,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "b16af33d7bf578c23577e16c2fb219392e92a47c55200b2e37612400268775b7"
+  },
+  "oc-197-2": {
+    "cat": "G",
+    "en": "He accepts three vegetable eaters alongside seven grain eaters but excludes four. With eight plus two the grain majority is stronger, assuming the other conditions for joining hold.",
+    "he": "הוא מצרף שלושה אוכלי ירק לשבעה אוכלי דגן ושולל צירוף ארבעה. בשמונה ושניים הרוב ניכר עוד יותר בהתקיים יתר תנאי הצירוף.",
+    "sources": [
+      {
+        "ref": "oc-197-5",
+        "quote": "שבעה שאכלו דגן ושלושה ירק",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "7e59a63978490fcceae915ab54074efd7e5513f1705130d874cacd4f5cb10a5d",
+        "volume": "oc1",
+        "page": 364,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "50ecf83e503eb68afe817cc493a6e2eff1ef08fa360ffac251a017f822390e40"
+  },
+  "oc-208-13": {
+    "cat": "G",
+    "en": "He quotes the ruling covering apples because they are tree fruit. That reason includes a pear eaten with the figs under the same conditions.",
+    "he": "הוא מצטט את הכללת התפוחים בברכה מפני שהם פרי עץ. טעם זה כולל גם אגס שנאכל עם התאנים באותם תנאים.",
+    "sources": [
+      {
+        "ref": "oc-208-27",
+        "quote": "שגם הם בכלל ברכת 'על העץ'",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "75e88d993365897dd8a81712d76a420137e591f2c884da5cf1365bce0a545ac4",
+        "volume": "oc1",
+        "page": 391,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "ce14df7df99957ac415d5ec9f13c283d605fa65f9d4e1a7a342805f07aecaaac"
+  },
+  "oc-212-2": {
+    "cat": "G",
+    "en": "His wafer keeps honey off the fingers. An edible handle serving only that purpose is comparable if eaten with the confection. Eating it separately afterward changes its role.",
+    "he": "הרקיק מונע לכלוך הידיים בדבש. ידית אכילה המיועדת רק לכך דומה לו כשאוכלים אותה עם המרקחת. אכילתה בנפרד אחר כך משנה את תפקידה.",
+    "sources": [
+      {
+        "ref": "oc-212-8",
+        "quote": "שלא יטנפו הידים בדבש",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "37ab49f300d2a0f4529136f9a2ce716d12d5cf2aef7a87df6d01176e07c19df4",
+        "volume": "oc1",
+        "page": 399,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "0f835907b79b9f6c196132522fcbe60259d16f2028af53c6ef7717cdaedc9f46"
+  },
+  "oc-232-2": {
+    "cat": "G",
+    "en": "He says the explanation based on the public call lapses where nobody calls and looks for another basis. A dependable friend might address forgetting, but he gives no such substitution here.",
+    "he": "הוא אומר שטעם הקריאה בטל כשאין קוראים ומחפש יסוד אחר. חבר נאמן עשוי למנוע שכחה, אך אין כאן הוראה להחליף את הקריאה בתזכורת אישית.",
+    "sources": [
+      {
+        "ref": "oc-232-15",
+        "quote": "שאין קוראין לבית הכנסת במנחה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "f91e9e0d4b8388c0278b9cd12f499159b5290fe2b31611afad4720ae4499cc04",
+        "volume": "oc1",
+        "page": 423,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "ad375ced8404b355e862a9faffa9b6e8185befd403857f58419c5dde40e280e5"
+  },
+  "oc-249-1": {
+    "cat": "G",
+    "en": "He explicitly allows a longer ride because it is faster. Six parasangs is our example. His warning to arrive early still requires enough time for preparations.",
+    "he": "הוא מתיר במפורש נסיעה למרחק רב יותר בגלל המהירות. שש פרסאות הן הדוגמה שלנו. אזהרתו להקדים עדיין מצריכה זמן מספיק להכנות.",
+    "sources": [
+      {
+        "ref": "oc-249-3",
+        "quote": "יכול ליסע יותר מג' פרסאות",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "b4ac8087ac414adbf80322ffa0f562c9ed3da7ceed746366acfeda3f900ae24c",
+        "volume": "oc2",
+        "page": 33,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "a617350f93434e8e5a0d3baef7dfedca157bc801bf5c9646e222da94e2b0f269"
+  },
+  "oc-259-2": {
+    "cat": "G",
+    "en": "He requires lasting designation for loose stones discarded after use. A disposable clay shard resembles them if it never had an established function. A purpose-made support adds a separate issue.",
+    "he": "הוא דורש ייחוד לעולם באבנים שמושלכות לאחר השימוש. חרס חד־פעמי דומה להן אם לא היה לו ייעוד קבוע. תומך שיוצר במיוחד מעורר שאלה נוספת.",
+    "sources": [
+      {
+        "ref": "oc-259-3",
+        "quote": "צריך שייחדן לכך לעולם",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "1355840abaa778259e2fca14a39bed0ec795e85ddf5d554581e1eb4d87069864",
+        "volume": "oc2",
+        "page": 60,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "1e5d8487d34842eb09fb876e90b3622235493fced702b4c8201b2cd0865dd902"
+  },
+  "oc-268-10": {
+    "cat": "D",
+    "en": "He expressly extends the omission to occasional gatherings for other reasons, contrasting a regular minyan. This covers the proposed one-time service.",
+    "he": "הוא כולל במפורש תפילה באקראי גם מסיבה אחרת ומבחין בינה לבין מניין קבוע. התפילה החד־פעמית שבשאלה כלולה בכך.",
+    "sources": [
+      {
+        "ref": "oc-268-17",
+        "quote": "אבל כשמתפללים שם באקראי",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "b11c85223032103c5714abe27e35a22b4d669ca7f3803a1b0401cfb921c5c43d",
+        "volume": "oc2",
+        "page": 87,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "924392f048974b50b1849228213c4c8dc85f59fbad3a283c6b336c0bf3c9814b"
+  },
+  "oc-275-2": {
+    "cat": "G",
+    "en": "He relies on a reader noticing the other’s actions. Three following one text could provide the safeguard if each can actually see the others.",
+    "he": "הוא סומך על כך שהקורא רואה את מעשי חברו. שלושה הקוראים יחד באותו טקסט עשויים לשמור זה על זה אם הם אכן רואים את מעשי חבריהם.",
+    "sources": [
+      {
+        "ref": "oc-275-9",
+        "quote": "רואה מה שחבירו עושה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "d9dc08a042bcd87623d1532195e5282482c5d8325950ddba3ab1925cb0317f38",
+        "volume": "oc2",
+        "page": 107,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "dff4e3568f9790444b40ed1e10106f5e15f3de0d36582ae2c65de6ba1f406fd4"
+  },
+  "oc-284-5": {
+    "cat": "G",
+    "en": "He limits the difficulty to people relying on a reader. Three competing voices would still interfere. When everyone reads from a book, he expressly distinguishes that practice.",
+    "he": "הוא מגביל את הקושי למצב שבו סומכים על הקורא. גם שלושה קולות מתחרים יפריעו לשמיעה. הוא מבחין במפורש במנהג שבו כולם קוראים מתוך הספר.",
+    "sources": [
+      {
+        "ref": "oc-284-14",
+        "quote": "או המפטיר עצמו קורא בחומש וכולם שומעים",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "6d7c3bc3a74e71cf4715063263d9a20e67a745656f42d07393cbf1aabaf2d28a",
+        "volume": "oc2",
+        "page": 129,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "e96a3fd58d9f3f9b807f202087d1c53068e4cd13bc4aa39cd9cb389ce9a38b48"
+  },
+  "oc-303-12": {
+    "cat": "G",
+    "en": "He ties ridicule to a visible difference from the other teeth. Another conspicuous material could raise that concern if ridicule would prompt removal.",
+    "he": "הוא תולה את הלעג בשוני החזותי משאר השיניים. גם חומר בולט אחר עשוי לעורר חשש זה אם לעג יביא להסרה.",
+    "sources": [
+      {
+        "ref": "oc-303-16",
+        "quote": "דכיון שמשונה במראה משאר שינים",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "4bac36d81b2dc7dfd6f764beca235b24c49cb249b869f554dbe653eb8b7faf4a",
+        "volume": "oc2",
+        "page": 192,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "512765411d4a04cee6e235a610447e3c748483c8f91a42322d4481deafb526d1"
+  },
+  "oc-305-19": {
+    "cat": "G",
+    "en": "The inability to feed the animal and risk of death could persist in a dry pit. His distinction between rescue methods still matters.",
+    "he": "חוסר האפשרות להאכיל את הבהמה וסכנת המיתה עשויים להתקיים גם בבור יבש. ההבחנה בין דרכי ההצלה עדיין נחוצה.",
+    "sources": [
+      {
+        "ref": "oc-305-19",
+        "quote": "וגם אין לה פרנסה במקומה ותוכל למות",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "803ebac8b54b1ae5df00e5a85a13e4b15736a6488358d263e287b083715d3e94",
+        "volume": "oc2",
+        "page": 201,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "19394b6536e52c8bae77d47403aa11e7ecc5631e4db22dce73ba19b90df78821"
+  },
+  "oc-314-5": {
+    "cat": "G",
+    "en": "He explicitly includes leaves of other trees and explains the concern about making a spout. A grape leaf formed into the same channel falls within that general wording.",
+    "he": "הוא כולל במפורש עלה של אילן אחר ומסביר את החשש מעשיית מרזב. עלה גפן המקופל לאותה צורה נכלל בלשון הכללית.",
+    "sources": [
+      {
+        "ref": "oc-314-13",
+        "quote": "עלה של הדס או של אילן אחר",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "5798570a8dad4e5b78a95ea7dec98521a7fa70f9f5be4b640aea3643bfac2068",
+        "volume": "oc2",
+        "page": 252,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "4b021178e18c7506234728d725877f8431a69e1aa7c03ace8ec5f949fea71a24"
+  },
+  "oc-314-8": {
+    "cat": "G",
+    "en": "His suggested wrapper is perforated rush material for ripening dates. Changing the fruit alone need not matter if the wrapper remains equally makeshift. He separately debates a proper vessel.",
+    "he": "הוא מציע שמדובר בחותלות גמי נקובות להבשלת תמרים. שינוי הפרי לבדו אינו מוכרח לשנות בחותלת ארעית דומה. בכלי גמור הוא דן בנפרד.",
+    "sources": [
+      {
+        "ref": "oc-314-19",
+        "quote": "ונראה שהם של גמי ונקובים",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "4d8a5b5330b01de2e7d5f8b8e0f11701aabd2bdc1759f20a03baa807ca59a403",
+        "volume": "oc2",
+        "page": 253,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "bd5715b5e862a38866346faf250f08f5e86ef521af2768f89a3403b2bbe5e17b"
+  },
+  "oc-319-3": {
+    "cat": "G",
+    "en": "He quotes the gloss allowing selection by size across two kinds. Taking large pieces from all three would preserve that feature if no kind is singled out.",
+    "he": "הוא מצטט את ההגהה המתירה בחירה לפי גודל משני מינים יחד. לקיחת הגדולים מכל שלושת המינים תשמור על תנאי זה אם אין בוררים מין מסוים.",
+    "sources": [
+      {
+        "ref": "oc-319-17",
+        "quote": "הואיל ואינו בורר מין אחד מתוך חבירו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "9c38d6bd4e9e361cbd656ad03e38f26e2279d89b0eebd55c052618ca58342692",
+        "volume": "oc2",
+        "page": 288,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "635828fe5eeaf13d70fb8fb905e0ba8ee2e2a0287be25699bfacaeb9edeb9d5e"
+  },
+  "oc-320-15": {
+    "cat": "G",
+    "en": "He quotes the exception for a dedicated cover and reads the concern as applying to water. It could extend to another water vessel if the user is equally indifferent to wringing out the cover.",
+    "he": "הוא מביא את ההיתר בבגד המיועד לכיסוי ומפרש את החשש במים. יש מקום להרחיבו לכלי מים אחר אם גם בו אין למשתמש עניין לסחוט את הכיסוי.",
+    "sources": [
+      {
+        "ref": "oc-320-30",
+        "quote": "אבל בגד העשוי לפרוס עליו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "226e86476d934bc015522cf1a2b0460b2f0f87bcef79038ca12ce503c6610169",
+        "volume": "oc2",
+        "page": 299,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "df420797fa04ac8534ac4393cffd3359b48f72e57742c96b7f0f56c16a1b29df"
+  },
+  "oc-320-17": {
+    "cat": "G",
+    "en": "In explaining Rambam he asks whether squeezing is inevitable. For another pad, test whether one can actually wipe by its handle without squeezing. He attributes a different account to Raavad.",
+    "he": "בהסבר הרמב״ם הוא בוחן אם הסחיטה הכרחית. במטלית אחרת יש לבדוק אם אפשר לקנח בפועל בעזרת הידית בלי לסחוט. הוא מביא הסבר אחר בשם הראב״ד.",
+    "sources": [
+      {
+        "ref": "oc-320-31",
+        "quote": "אך אם יש לו בית אחיזה אינו בהכרח שיסחוט",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "1458fddf0b583fb5b6136395acefa99359b442dfe5af5349212d37b83ca0dd19",
+        "volume": "oc2",
+        "page": 299,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "60fd3e6101220af3c6ac406bf4e290e0b7e39f5cb207e67c41b8e78447da3bdb"
+  },
+  "oc-321-3": {
+    "cat": "G",
+    "en": "He distinguishes salting several together to stand from dipping even many individually at mealtime. Three left together could raise the same concern. He gives no cutoff of three.",
+    "he": "הוא מבחין בין מליחת הרבה יחד לשהייה לטבילת רבים אחד אחד בשעת האכילה. שלושה השוהים יחד עשויים לעורר אותו חשש. הוא אינו קובע סף של שלושה.",
+    "sources": [
+      {
+        "ref": "oc-321-33",
+        "quote": "למלוח הרבה ביחד שתשהה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "4f4ef42ecc19fb29e385386501e2004723730b850b5aed1fdf5b9cda954fa89d",
+        "volume": "oc2",
+        "page": 306,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "912560ac1908289810b98b6ef5a57a90602e4aea8464161d246b4acbfccf24fe"
+  },
+  "oc-323-6": {
+    "cat": "G",
+    "en": "He asks whether further use that day is possible. A serving jug may still be needed for drinks. He discourages washing when clean vessels are plentiful.",
+    "he": "הוא שואל אם ייתכן עוד צורך בכלים היום. קנקן הגשה עשוי להידרש לשתייה. הוא מסתייג מהדחה כשיש כלים בשפע.",
+    "sources": [
+      {
+        "ref": "oc-323-7",
+        "quote": "אם יכול להיות שיצטרך להם עוד היום",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "9b24279518bfb1996517fa834689aeaa32e369a6e2c2836c0cf99ef6a6896e68",
+        "volume": "oc2",
+        "page": 311,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "ce1a3059b310ef224cc4f26934870b38815ccfd14f7c88f9e1fb10e9b0fdab21"
+  },
+  "oc-324-4": {
+    "cat": "G",
+    "en": "He distinguishes making feed edible from merely improving it. Undoing a fourth temporary tie could serve the first purpose if it still blocks access.",
+    "he": "הוא מבחין בין הכשרת המזון לאכילה לבין שיפורו בלבד. פתיחת קשר רביעי זמני עשויה להכשירו לאכילה אם הקשר עדיין מונע גישה.",
+    "sources": [
+      {
+        "ref": "oc-324-8",
+        "quote": "ובהכרח להתיר הקשרים כדי שתוכל לאכלם",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "8ab2416a99608f378a75b2bae52ceda14d334b21a435bb8fae78c85c107e5d63",
+        "volume": "oc2",
+        "page": 314,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "57574befff808750ffd1efd76d63e149fbe47fd140ba6767c7d65dc66b6dd1e7"
+  },
+  "oc-333-1": {
+    "cat": "G",
+    "en": "He quotes the warning against clearing the entire store. Taking three of four would leave one, just as taking four of five does. That comparison concerns the risk of leveling the floor.",
+    "he": "הוא מצטט את האזהרה מפינוי האוצר כולו. פינוי שלוש מארבע משאיר אחת כמו פינוי ארבע מחמש. ההשוואה נוגעת לחשש השוואת גומות.",
+    "sources": [
+      {
+        "ref": "oc-333-4",
+        "quote": "אבל כולו לא יפנה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "a03b532a5e4265fcddb449011a86c320d9b829fd07e449ddb6b4a4d0a35c5fe6",
+        "volume": "oc2",
+        "page": 345,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "d2aafed4812e750971ad38dc52540558f3e7c4ba06da9f3d2a2084bc83b32683"
+  },
+  "oc-333-2": {
+    "cat": "G",
+    "en": "He weighs a lighter load against extra walking and commotion. Dividing three loads into six reproduces that tradeoff even with fewer baskets at the start.",
+    "he": "הוא מציב מול הקלת המשא את ריבוי ההילוך והרעש. חלוקת שלושה משאות לשישה חוזרת על אותו שיקול גם כשמלכתחילה היו פחות קופות.",
+    "sources": [
+      {
+        "ref": "oc-333-6",
+        "quote": "מפני שכנגד זה מרבה בהילוך",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "adb94e7fbc89fb84acc0bba0ba4be95b922fee8063597183fb2187a069e1a79d",
+        "volume": "oc2",
+        "page": 346,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "86bad8d16e912b14f5b4a9587c991d019d239f2b688d100604417a4d670009cc"
+  },
+  "oc-333-3": {
+    "cat": "G",
+    "en": "He allows another person to act for a guest. That does not establish a right to accumulate two full allowances. If the work exceeds a single share, the concern about excessive effort remains.",
+    "he": "הוא מתיר לאחר לפנות בעד אורח. מכאן אין ללמוד שאפשר לצבור שתי מכסות מלאות. אם העבודה חורגת ממכסה אחת עדיין קיים חשש טורח יתר.",
+    "sources": [
+      {
+        "ref": "oc-333-6",
+        "quote": "אלא כל אחד יפנה לעצמו או אחר יפנה בעדו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "adb94e7fbc89fb84acc0bba0ba4be95b922fee8063597183fb2187a069e1a79d",
+        "volume": "oc2",
+        "page": 346,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "732c70a02d54b9bcfd14689ced2bb56d9a808e72d658da764b225a8bc569c36f"
+  },
+  "oc-339-2": {
+    "cat": "G",
+    "en": "Arukh HaShulchan contrasts an enclosing rim that turns water back with a pool flush with the ground whose water escapes. A continuous slope that turns every splash back inside the basin could distinguish it from the river on his account. Water draining back after spilling onto the ground would still have escaped. He does not say whether the slope itself counts as a rim.",
+    "he": "ערוך השולחן מבחין בין בריכה ששפתה מחזירה את המים לבין בריכה שמפלסה שווה לקרקע שמחוץ לה ומימיה גולשים החוצה. אם מדרון רצוף מחזיר את כל המים לפני שיצאו, יש מקום להבחין בינה לבין נהר לפי טעמו. מים שגלשו לקרקע וחזרו בניקוז כבר יצאו. לא נאמר אם המדרון עצמו נחשב שפה.",
+    "sources": [
+      {
+        "ref": "oc-339-4",
+        "quote": "השפה מחזרת אותם למקומן",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "8f63fb86f21b273459a46ce9d9c9af9eff0762a3d2976d8bb3aabe76157432c6",
+        "volume": "oc2",
+        "page": 368,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "e56d759973740450d69250a004581b8184cdb746e969a8fb19a8d50a9e16f04c"
+  },
+  "oc-357-2": {
+    "cat": "G",
+    "en": "He locates absorption in gaps between stones and rejects a solid stone pipe. Clay would resemble the paving only if water can actually soak away through it.",
+    "he": "הוא תולה את הבליעה ברווחים שבין האבנים ושולל צינור אבן רצוף. חרס ידמה לריצוף רק אם המים יכולים להיבלע בו בפועל.",
+    "sources": [
+      {
+        "ref": "oc-357-7",
+        "quote": "אבל צנור של אבנים וודאי אינו בולע",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "db03b348aa9545e946dd537e5eb5085722ca60a1b16ed2aee67157304db92995",
+        "volume": "oc2",
+        "page": 411,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "21fbffa55437fc2444a68fbcbf4a942838f0cacd67a6a9c8e3ca138897899868"
+  },
+  "oc-360-2": {
+    "cat": "G",
+    "en": "He says later arrivals cannot cure the original excess. Applying that timing rule to a lone occupant assumes the enclosure already exceeded that person’s allowance at nightfall.",
+    "he": "לדבריו המצטרפים בשבת אינם מתקנים את החריגה המקורית. החלת העיקרון על יחיד מניחה שההיקף כבר חרג מהשיעור המותר לו בכניסת שבת.",
+    "sources": [
+      {
+        "ref": "oc-360-7",
+        "quote": "כיון שנכנס שבת באיסור",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "1fc9dc3f75f900aa77f66afcc39212780ef94960761c97199750956d51dc69a4",
+        "volume": "oc2",
+        "page": 419,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "b5ac5ddec7a27da546abb63a65ff288fd01fdcacac9d4772d666feb5ecfca082"
+  },
+  "oc-363-12": {
+    "cat": "R",
+    "en": "He requires the new post to look distinct from an extension of the first. Color could help identification but he specifies a thickness change and does not establish that paint suffices.",
+    "he": "הוא דורש שהלחי השני לא ייראה כתוספת לראשון. צבע עשוי לסייע בזיהוי, אך הוא מציין שינוי עובי ואינו קובע שצבע מספיק.",
+    "sources": [
+      {
+        "ref": "oc-363-15",
+        "quote": "ולא יהיה כמוסיף על הראשון",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "328c2b031350a451b99b990ea43aa840e7f46c42bee9a3bdfc83b3d444823c85",
+        "volume": "oc2",
+        "page": 431,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "86edacdbae3088f62e9676fbac433b02a839defd2fb9a6fa74c106701e251a46"
+  },
+  "oc-370-7": {
+    "cat": "G",
+    "en": "His chain of ten uses a single route out. With the same passage pattern in six, four would serve the inner two as passageways. Independent exits would change the comparison.",
+    "he": "בעשרת הבתים שלו יש דרך יציאה משותפת. באותו דפוס מעבר בשישה בתים ישמשו ארבעה מעבר לשני הפנימיים. פתחים נפרדים ישנו את ההשוואה.",
+    "sources": [
+      {
+        "ref": "oc-370-21",
+        "quote": "שנים הפנימיים לבד צריכים ליתן בעירוב",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "3f6e5fa283b309186e004c3a197a54e90f54e27716472382318dd82ce879d49e",
+        "volume": "oc2",
+        "page": 460,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "c9af7e26a4c5ab3425f819309ea82420d8bbef807108e9120d47961f6d2fac7e"
+  },
+  "oc-372-8": {
+    "cat": "G",
+    "en": "He states a gap of less than three from the top. Just over eight on an eleven-handbreadth wall leaves just under three, assuming the other ladder conditions hold.",
+    "he": "הוא מצריך מרווח קטן משלושה עד לראש הכותל. מעט יותר משמונה בכותל של אחד עשר משאיר מעט פחות משלושה בהתקיים יתר תנאי הסולם.",
+    "sources": [
+      {
+        "ref": "oc-372-17",
+        "quote": "או פחות מג' טפחים מראשו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "b881a51716fd96259f826412a576b19facc252e7b838b2953160ed3da45cc7ca",
+        "volume": "oc2",
+        "page": 465,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "a7b97504b3480df39b49f38fae99e99c741c8b98c4d5fe94bc3e33c331006ea2"
+  },
+  "oc-372-12": {
+    "cat": "G",
+    "en": "On a wall of twenty-one, the proposed ledges are each seven from the nearest end and seven apart. This fits his placement logic if the stagger permits a usable inclined ladder.",
+    "he": "בכותל של עשרים ואחד כל זיז מרוחק שבעה מן הקצה הקרוב ושבעה מחברו. הדבר תואם את היגיון הסידור אם ההסטה מאפשרת סולם משופע נוח.",
+    "sources": [
+      {
+        "ref": "oc-372-24",
+        "quote": "אחד בתוך י' התחתונים, ואחד בתוך י' העליונים",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "9cc273a38137da32d9aa60a8556f91e314d2c4309aaaaf9324ad40b33942ee58",
+        "volume": "oc2",
+        "page": 467,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "5c29dbdccad67b5f38428988b77fdbd1bd04855878d93ba5ea9f195cf1552d37"
+  },
+  "oc-372-13": {
+    "cat": "G",
+    "en": "He contrasts straw underfoot with firm central footing. Fixed wooden rungs could supply the missing support, provided the assembly works as one climbable ladder.",
+    "he": "הוא מבחין בין קש מתחת לרגליים למדרך יציב באמצע. שליבות עץ קבועות עשויות לספק את התמיכה החסרה אם המכלול משמש סולם אחד נוח לעלייה.",
+    "sources": [
+      {
+        "ref": "oc-372-25",
+        "quote": "מפני שמקום מעמד הרגלים הוא באמצע הסולם",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "167825ede6128dea2095659a2b5ea0275423c72f6e2e96e386cf738b98243df5",
+        "volume": "oc2",
+        "page": 467,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "7270365751fa6cab65c0b50e7697c864a977679e0d9d463378dab4304acb17a8"
+  },
+  "oc-397-5": {
+    "cat": "G",
+    "en": "He rejects a designation first clarified on the festival. With three shepherds and none selected beforehand, the reason for retaining the owner’s boundary still applies.",
+    "he": "הוא שולל בירור ראשון של הבחירה ביום טוב. בשלושה רועים שלא נבחר אחד מהם מראש עדיין חל הטעם להשארת תחום הבעלים.",
+    "sources": [
+      {
+        "ref": "oc-397-6",
+        "quote": "מדלא בירר דבריו מערב יום טוב",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "d81d00a5f98bf5a445dc26635d40d32abb363f75858314e3db4f5fb53be0a9a9",
+        "volume": "oc2",
+        "page": 503,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "d842caaac4f6c55c5bdbc35045003375b9a5936945a1c8b02c5a38b0c3c6b575"
+  },
+  "oc-399-2": {
+    "cat": "G",
+    "en": "He requires backing up when the remaining rope cannot span the river. At eighty, measuring fifty from thirty reaches the bank. Backing up twenty makes sense only if the final twenty would otherwise be insufficient.",
+    "he": "הוא מצריך חזרה כשהחבל הנותר לא יספיק להבלעת הנהר. בשמונים מדידת חמישים משלושים מגיעה לגדה. יש טעם לחזור עשרים רק אם עשרים הנותרות לא היו מספיקות.",
+    "sources": [
+      {
+        "ref": "oc-399-2",
+        "quote": "ומודד בהחבל עד הנהר",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "5c59e3243344fcb57fb6f8953fb054627902414cca58e6fce50b3bff5f7d99f4",
+        "volume": "oc2",
+        "page": 510,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "ed4cd4c16ce5d4f6c12f7bfee4bcca7b0ca0c9abd150828398f1a8190b07fb83"
+  },
+  "oc-409-3": {
+    "cat": "G",
+    "en": "He contrasts growing stalks with detached ones planted in the ground. A similarly fragile rooted stalk raises the concern if breaking it would involve the same Torah prohibition.",
+    "he": "הוא מבחין בין צמחים מחוברים לתלושים הנעוצים בקרקע. גבעול מחובר ושביר דומה מעורר אותו חשש אם קטימתו כרוכה באותו איסור תורה.",
+    "sources": [
+      {
+        "ref": "oc-409-3",
+        "quote": "מטעם שהם רכים ונוחים לקטום",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "0047f64d674d0e3727138aeb98f7c67e35954a58f7a38f0ce6b4470718e9ce35",
+        "volume": "oc2",
+        "page": 521,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "4eaf9aa9ac57a32f01e2ab63c6ac577c210ffdc45f93bccc6c3b28c34a8bb7e9"
+  },
+  "oc-422-2": {
+    "cat": "G",
+    "en": "He sets a minimum of three for these responses. One leader with three respondents exceeds that minimum without constituting a minyan.",
+    "he": "הוא קובע מינימום של שלושה למענה זה. אחד האומר ושלושה העונים עוברים את הסף בלי שיהיו מניין.",
+    "sources": [
+      {
+        "ref": "oc-422-9",
+        "quote": "או לפחות כשהם שלושה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "b223e3431b72249320f1042432e1da4b7c71a8076cd537bfb527155ee532bde6",
+        "volume": "oc2",
+        "page": 533,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "ab0aef8d5876a718c422f14f4d280f9a5024122e1e5fa620233dc07722e1afcc"
+  },
+  "oc-438-1": {
+    "cat": "G",
+    "en": "He uses the child’s habit to identify the crumbs and reports a stricter view requiring a full loaf’s worth. The proposed creature would need a comparably reliable habit. Matching quantity alone does not identify the crumbs.",
+    "he": "הוא מזהה את הפירורים לפי דרכו של התינוק ומביא דעה המצריכה פירורים בשיעור הכיכר. בבעל חיים אחר נדרש הרגל מובהק דומה. הכמות לבדה אינה מזהה את הפירורים.",
+    "sources": [
+      {
+        "ref": "oc-438-4",
+        "quote": "הוא מפני שדרכו של תינוק לפרר",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "80557c29dd80ed377a12793a56752ccdba36750a681f56c4b108a12cae361920",
+        "volume": "oc3",
+        "page": 17,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "eb0ffac1ec911324bf870926691924437a02ab02d73c3d970e27fb9a3857e0ea"
+  },
+  "oc-439-1": {
+    "cat": "G",
+    "en": "His opening distinction turns on seeing the mouse take from a fixed pile. Eight matzah piles still form a majority after separation. The effect on a further search also depends on the dispute about nullification.",
+    "he": "הבחנתו בפתיחה תלויה בראיית העכבר נוטל ממקום הקביעות. שמונה צבורי מצה עדיין יוצרים רוב לאחר פרישה. ההשלכה על בדיקה חוזרת תלויה גם במחלוקת בעניין ביטול.",
+    "sources": [
+      {
+        "ref": "oc-439-1",
+        "quote": "כיון שראינו שהעכבר נטל ממקום הקביעות",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "3546945cace025197a17810b23f1ec2b217b1bf2f3d0ef7d482eaf3fdb3ea9a9",
+        "volume": "oc3",
+        "page": 18,
+        "column": "r",
+        "excerpt": "שראינו שהעכבר נטל ממקום הקביעות"
+      }
+    ],
+    "evidenceSha256": "c4702a0f8ace6657ae2e620ce878c092ce74f6a512606d72fd7102ca370bcb76"
+  },
+  "oc-439-3": {
+    "cat": "G",
+    "en": "In the Tur’s account he quotes, a missing loaf raises concern for replacement of the entire bundle when tied. Eight tied loaves becoming seven reproduce that mismatch. Loose loaves present a different question.",
+    "he": "בדברי הטור שהוא מביא, חסרון כיכר מעורר חשש להחלפת האגודה כולה כשהכיכרות קשורות. מעבר משמונה קשורות לשבע יוצר אותה אי־התאמה. בכיכרות נפרדות השאלה שונה.",
+    "sources": [
+      {
+        "ref": "oc-439-10",
+        "quote": "דווקא כשקשורין ביחד. אבל אם אינן קשורין ביחד",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "d0592843425a08092c62ce38c50791e26f1f742f6601da60811c69cc1e89f6c9",
+        "volume": "oc3",
+        "page": 19,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "51eebfe3ad8cb9c0142e3eb61233c670aa7a84cc9fde448d76ed61af7134ef10"
+  },
+  "oc-442-8": {
+    "cat": "G",
+    "en": "He identifies sweeping as the way halves can come together. Three thirds could likewise reach a full olive’s volume if a single sweep could collect all three.",
+    "he": "הוא מזהה את כיבוד הבית כדרך לצירוף החצאים. גם שלושה שלישים עשויים להצטרף לכזית אם אפשר לאסוף את שלושתם בטאטוא אחד.",
+    "sources": [
+      {
+        "ref": "oc-442-28",
+        "quote": "מפני שפעמים מקבץ אותם יחד",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "b21e96297f83bf1feb1a55972e51e0f15bdfd02fc1f47ab8ac53003e06594907",
+        "volume": "oc3",
+        "page": 28,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9b8a66c57077d19a2a820418e9b5cdfc28f49b4a209346ab7cbf473a414eef98"
+  },
+  "oc-451-14": {
+    "cat": "G",
+    "en": "He describes steam rising from food and being absorbed by the lid. A copper lid with the same exposure and absorption would fit that explanation.",
+    "he": "הוא מתאר הבל העולה מן האוכל ונבלע בכיסוי. כיסוי נחושת החשוף לאותו הבל ובולע באותו אופן מתאים לטעם זה.",
+    "sources": [
+      {
+        "ref": "oc-451-27",
+        "quote": "ומההבל העולה מהמאכל, ונבלע בתוכו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "f09141150ea3723275bde35b0a900514caa1c2795eaf1125877f72707e8940a6",
+        "volume": "oc3",
+        "page": 56,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "05c85fc26acff17b64368237344ffcc1e33ce94653982f2c1982ec6ea26c303e"
+  },
+  "oc-461-5": {
+    "cat": "G",
+    "en": "He contrasts stacked dough with pieces both receiving heat from below. Three stacked matzot would raise the concern wherever contact blocks effective heat.",
+    "he": "הוא מבחין בין מצות המונחות זו על זו לבין מצות שהחום מגיע לשתיהן מלמטה. בשלוש זו על זו החשש קיים בכל מגע המונע חימום מספיק.",
+    "sources": [
+      {
+        "ref": "oc-461-13",
+        "quote": "כי אין האור שולט במקום נגיעתן",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "060e342253ef3320d1e8489a7c66b114d1033115c142290f5a646b834867b7eb",
+        "volume": "oc3",
+        "page": 79,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9cefeb84f073cc3586a12b4803d9d58ef2d5050c2795074153bb66b746f6a797"
+  },
+  "oc-497-14": {
+    "cat": "G",
+    "en": "For chicks that only walk, he explains the corner by loss of sight. A screen would be comparable if it blocks the same view along the route.",
+    "he": "באפרוחים המדדים הוא מסביר את דין הקרן בחסימת הראייה. מחיצה דומה לכך אם היא חוסמת את אותו מראה לאורך הדרך.",
+    "sources": [
+      {
+        "ref": "oc-497-23",
+        "quote": "דכל שאינן רואות את הקן לפניהן",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "74c05fe7fcb76090cbd274076ae41897ea0d89ccd9ce6e150ec57f96a9b62d88",
+        "volume": "oc3",
+        "page": 135,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "f6b0171b7d7009d153eb551509d6b966b5b693b0a5868c6eae8a7c11639bb689"
+  },
+  "oc-498-16": {
+    "cat": "G",
+    "en": "He contrasts a small amount reserved for necessary repairs with a large supply. Several baskets could function as a reserve if their combined contents exceed the assigned need.",
+    "he": "הוא מבחין בין מעט עפר המיועד לצורך חיוני לבין כמות גדולה. כמה קופות עשויות לשמש מלאי אם הכמות הכוללת עולה על הצורך המיועד.",
+    "sources": [
+      {
+        "ref": "oc-498-30",
+        "quote": "והעפר מועט, וודאי אקציניה רק לזה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "a7ce981d17856a8d813598a7b7cca50e3f9bad864185dca2d6cb76463df75407",
+        "volume": "oc3",
+        "page": 141,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "8532956a90d092068ab0db88841fe8bbd78a8f7da67a54b7d1cb838fa4b373f5"
+  },
+  "oc-510-8": {
+    "cat": "G",
+    "en": "He stresses a large weekday-style load as well as the manner of carrying. Three jars held by hand remove the basket but could still look like a substantial load. He gives no test for three.",
+    "he": "הוא מדגיש גם משא גדול כדרך חול וגם את צורת הנשיאה. בשלושה כדים ביד אין סל אך ייתכן שהמשא עדיין נראה גדול. לא נקבע מבחן למספר שלושה.",
+    "sources": [
+      {
+        "ref": "oc-510-13",
+        "quote": "שלא ישא משאות גדולות ביום טוב",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "7355284a801e344f32cbbcaf086ee88224db5d49ea741fbbc373cb92c78b4c34",
+        "volume": "oc3",
+        "page": 168,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "4b01ada1222299c49f80968aaf802b01199a08cbdd7ff5ad65a9686ebad173b1"
+  },
+  "oc-526-8": {
+    "cat": "G",
+    "en": "He favors setting out on the second festival day where the unburied body lies in disgrace and reports dissent. A six-day journey fits that rationale only if leaving now actually hastens burial.",
+    "he": "הוא מצדד ביציאה ביום טוב שני כשהמת מוטל בביזיון ומביא חולקים. מסע של שישה ימים מתאים לטעם זה רק אם היציאה כעת אכן מזרזת את הקבורה.",
+    "sources": [
+      {
+        "ref": "oc-526-16",
+        "quote": "אבל כשמוטל בבזיון – שויוהו כחול לעניין למהר קבורתו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "ebcc7ba504e86ac52d9fe308e72634cdc6930b40828354f84697884bbfa53131",
+        "volume": "oc3",
+        "page": 193,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "a0d2acd46b89bfc455fe53f765b6d8192016e59715498b1ff0b7863cf7c9cad4"
+  },
+  "oc-534-1": {
+    "cat": "D",
+    "en": "He expressly includes more than five repeatedly soiled infant wraps in one wash and declines to set a fixed limit. Six needed wraps fall within those words.",
+    "he": "הוא מתיר במפורש לכבס גם יותר מחמש מטפחות תינוק המתלכלכות תדיר בבת אחת ואינו קובע גבול מספרי. שש הנחוצות לכך בכלל דבריו.",
+    "sources": [
+      {
+        "ref": "oc-534-8",
+        "quote": "אפילו ארבעה וחמישה ויותר בפעם אחת",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "f054f25530fb50033bb2f290b6792de1191ae05e4a9f54c7359eba2a7a26a858",
+        "volume": "oc3",
+        "page": 207,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "645b501255e376e9095e006b30ff59e5ce2f2448f08b227e07fdae71c809e9a5"
+  },
+  "oc-539-3": {
+    "cat": "G",
+    "en": "He contrasts the first view’s rare opportunity to collect with the broader treatment of an existing debt. Under the first view, departure matters if it truly threatens collection.",
+    "he": "הוא מבחין בין הזדמנות נדירה לגבייה בדעה הראשונה לבין היחס המרחיב לחוב קיים. לפי הדעה הראשונה יש משמעות לנסיעה אם היא אכן מסכנת את הגבייה.",
+    "sources": [
+      {
+        "ref": "oc-539-9",
+        "quote": "אלא אם כן יהא הלוקח אדם שאינו מצוי",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "e889ac240892174a94bbce589b44679f08aae9e439de0949acbf840401ae27e1",
+        "volume": "oc3",
+        "page": 213,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "ad08cadad7fe4cd8765d7fc01030a925f9e99492e39e68da703fecd3288ccd60"
+  },
+  "oc-539-5": {
+    "cat": "G",
+    "en": "He cites loss of principal as a test. If the next available market comes after spoilage, waiting now threatens principal, even though the market usually recurs weekly.",
+    "he": "הוא מביא את הפגיעה בקרן כמבחן. אם השוק הבא בפועל יתקיים לאחר הקלקול, ההמתנה מסכנת כעת את הקרן אף שבדרך כלל השוק שבועי.",
+    "sources": [
+      {
+        "ref": "oc-539-10",
+        "quote": "שכל שלאחר המועד יצטרך לפחות מהקרן",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "4862772cf58bba6c815cc4591283dd78aced45225c56c39dc42c648ff56b743b",
+        "volume": "oc3",
+        "page": 213,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "993216b24c4b3b89c6a3e5d02852e36d0a118f32e4b3c70f0db22412616adf4f"
+  },
+  "oc-540-4": {
+    "cat": "G",
+    "en": "He includes securing a lintel against thieves and similar cases. A shutter leaving equivalent access fits if the repair was not deliberately postponed to the festival.",
+    "he": "הוא כולל חיזוק משקוף מחשש גנבים ומקרים דומים. תריס המאפשר גישה דומה מתאים לכך אם התיקון לא נדחה בכוונה למועד.",
+    "sources": [
+      {
+        "ref": "oc-540-5",
+        "quote": "וכן מותר לתקוע המשקוף במסמרים כשיש לחוש לגנבי",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "76afa71b512f895235f93c6d285860ec679aed7cad5cb5331ffb4c4f237cf058",
+        "volume": "oc3",
+        "page": 216,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "04b1e5c43cfbc2bb2c45a87b1ad6bd3befcebc0ee9e205c38d970e154ecbc638"
+  },
+  "oc-548-20": {
+    "cat": "G",
+    "en": "For someone unaware he counts ordinary elapsed days. Changing ten days to eleven would add just one day. It would not activate the special festival reckoning.",
+    "he": "במי שלא שמע הוא מונה ימים רגילים. מעבר מעשרה ימים לאחד עשר יוסיף יום אחד בלבד ולא יפעיל את החשבון המיוחד לרגל.",
+    "sources": [
+      {
+        "ref": "oc-548-12",
+        "quote": "דאינם נחשבים רק כשארי ימים",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "a4f7952e454101f0a2b27913621bfed0822244cb58b9780cce045e2da117b0e3",
+        "volume": "oc3",
+        "page": 228,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "5baecc38332720a737fa4c014058d2df7e98f69c7113aa42a07aae1f16212ff7"
+  },
+  "oc-587-2": {
+    "cat": "G",
+    "en": "He distinguishes the blower emerging from the pit from listeners who remain inside. On the reading that depends on actual sound, a listener entering would need direct sound through the entire transition.",
+    "he": "הוא מבחין בין התוקע היוצא מן הבור לשומעים הנשארים בו. לפי הקריאה התלויה בקול הנשמע בפועל יצטרך השומע הנכנס לשמוע קול שופר רצוף גם במעבר.",
+    "sources": [
+      {
+        "ref": "oc-587-8",
+        "quote": "דבעינן שישמעו כל התקיעה בהכשר",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "f6f35e3387637d86b6e941de7bd90bf5b52bd3c63703a902a922c1ed71da5c89",
+        "volume": "oc3",
+        "page": 294,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "cb461dea0e538db4d29128f27e0ed0c82220719e08644b3ea68b646393811193"
+  },
+  "oc-588-3": {
+    "cat": "D",
+    "en": "He explicitly allows two or more sounding the same blast together in the proper sequence. This includes three in unison. Sounding different stages simultaneously is a different case.",
+    "he": "הוא מתיר במפורש לשניים או יותר לתקוע אותה תקיעה יחד לפי הסדר. בכלל זה שלושה התוקעים כאחד. השמעת שלבים שונים בבת אחת היא מקרה אחר.",
+    "sources": [
+      {
+        "ref": "oc-588-5",
+        "quote": "אם שני בני אדם או יותר תקעו כאחד",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "276ca0ce539db438747c63b1480a6e9007fceca4ca24bc4863e938aad24a0dfa",
+        "volume": "oc3",
+        "page": 295,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "c9998038c272dcddfe13601d8de8914887c7a5a1a2806e60f6283563537297ee"
+  },
+  "oc-607-2": {
+    "cat": "G",
+    "en": "He distinguishes a shared prayer formula from disclosing private sins. A different list could fit only if its recitation likewise discloses nothing personal.",
+    "he": "הוא מבחין בין נוסח תפילה משותף לגילוי חטאים פרטיים. רשימה אחרת עשויה להתאים רק אם גם אמירתה אינה מגלה דבר אישי.",
+    "sources": [
+      {
+        "ref": "oc-607-4",
+        "quote": "כיון שהוא נוסחא בשוה לכל",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "2cc68236bbca373038acb4d6040af8aa02a7f3e5f01b6de922570e147fd684f8",
+        "volume": "oc3",
+        "page": 318,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "61f90e1a374d70d65e4cb3b7e2a595307559db5ea367b731bde9fa01e3c1a240"
+  },
+  "oc-630-9": {
+    "cat": "G",
+    "en": "His test applies separately above and below. Both two and two and a half fall below three. He prefers a proper wall when one is available.",
+    "he": "המבחן חל בנפרד למעלה ולמטה. גם שני טפחים וגם שניים וחצי פחותים משלושה. הוא מעדיף דופן כהלכתה כשישנה.",
+    "sources": [
+      {
+        "ref": "oc-630-30",
+        "quote": "בפחות משלושה סמוך לסכך ובפחות משלושה סמוך לארץ",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "fcd7e505567b2802263698d9dd9b8067e16361121e9b11cde001e786b7abbb39",
+        "volume": "oc3",
+        "page": 361,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "966db7cad2a4367fa07b566fdd0aeebada11d8eb6cf2d1979e6d1ef6e0f91456"
+  },
+  "oc-634-4": {
+    "cat": "G",
+    "en": "He describes eating at the entrance from the table outside. A trolley could serve the same role if the diner keeps reaching out to it, unlike a cart used only to deliver food inside.",
+    "he": "הוא מתאר אכילה בפתח משולחן שבחוץ. עגלה שהסועד שב ומושיט יד אליה החוצה עשויה למלא אותו תפקיד, בשונה מעגלה המשמשת רק להעברת אוכל פנימה.",
+    "sources": [
+      {
+        "ref": "oc-634-4",
+        "quote": "אין לישב על הפתח ולאכול משולחנו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "98b82c998f2e968a791e55e5abac479c16a912a19ce1b2de21ad3ce5b353a2ea",
+        "volume": "oc3",
+        "page": 370,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "80b15a89d3b94b7bb529d2413c7f2e29b1354c2fec31bee895ccfbbdcce38f33"
+  },
+  "oc-636-2": {
+    "cat": "G",
+    "en": "He distinguishes the two huts by year-round residence. A weaver with the same living arrangement would present the same problem of recognizing festival use.",
+    "he": "הוא מבחין בין הסוכות לפי המגורים במשך השנה. אצל אורג המתגורר באותו אופן יתעורר אותו קושי לזהות מגורים לשם מצוות החג.",
+    "sources": [
+      {
+        "ref": "oc-636-3",
+        "quote": "כיון שהיא דירתו כל השנה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "0949d0eaa9834d856ed374c9e501f8c7dd3fd889fd89075f9e018a720b64a75c",
+        "volume": "oc3",
+        "page": 372,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9079a45e4cb1136a7cdcb77c1d1e4faff6f28eac7c3311706b1beaedc725e35a"
+  },
+  "oc-648-2": {
+    "cat": "G",
+    "en": "His explanation looks for intact skin at the base of the depression. A twig mark could fit if the skin remains intact. A natural cause alone is insufficient.",
+    "he": "הסברו בוחן אם העור קיים בתחתית הגומה. סימן מענף עשוי להתאים אם העור נשאר שלם. גורם טבעי לבדו אינו מספיק.",
+    "sources": [
+      {
+        "ref": "oc-648-9",
+        "quote": "אם העור קיים בתחתיתו של הגומא",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "838783661e7acf8e751078fe1cecb58ac7bd93d8e105ae880a06a9cbfa9f7d33",
+        "volume": "oc3",
+        "page": 396,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "29f48aed3edcaee5cd12675df50422f604106e4353a097cd8c9e8a3f75a434ea"
+  },
+  "oc-658-9": {
+    "cat": "G",
+    "en": "He expressly extends the presumption to partners who bought for the mitzvah. Applied to two families, each user would still have to receive the other owners’ shares.",
+    "he": "הוא מחיל במפורש את האומדנה על שותפים שקנו לצורך מצווה. ביישום לשתי משפחות עדיין נדרש שכל נוטל יקבל את חלקי שאר הבעלים.",
+    "sources": [
+      {
+        "ref": "oc-658-20",
+        "quote": "אבל אם קנו לצורך מצוה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "e59e84d941511efaf53327213f2824705431316531735d430e12dbcd25a19a86",
+        "volume": "oc3",
+        "page": 420,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "227baf15e7b001b476f97e138d7f55ac8618d435449607add65cbebbdc42299a"
+  },
+  "oc-671-2": {
+    "cat": "G",
+    "en": "He accepts widely separated groups on opposite ends of one large lamp. A divider could serve that purpose if it makes each group equally distinct. He does not specify a divider.",
+    "he": "הוא מקבל קבוצות מרוחקות בשני קצות נר גדול אחד. מחיצה עשויה למלא תפקיד זה אם תבדיל בין הקבוצות באותה מידה. הוא אינו מפרט דין מחיצה.",
+    "sources": [
+      {
+        "ref": "oc-671-11",
+        "quote": "באופן שיהיה הפסק רב בין זה לזה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "ac30bf20373af719f9d2ac9f5294dff76b36e25fbf28ddac102b2f962827338a",
+        "volume": "oc3",
+        "page": 432,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "8ce3bb3ed15d9e9a39da31998898e649f49e8b0844a59c5fc95c0f3fe61699ba"
+  },
+  "oc-671-6": {
+    "cat": "G",
+    "en": "He requires a valid location when lighting. Another placement defect would fit if it invalidated the location at that moment, beyond merely falling short of ideal placement.",
+    "he": "הוא מצריך מקום כשר בשעת ההדלקה. פגם אחר יתאים אם פסל את המקום באותה שעה, מעבר לחיסרון במיקום המועדף לכתחילה.",
+    "sources": [
+      {
+        "ref": "oc-671-22",
+        "quote": "דבעינן הדלקה במקום הכשר",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "f9a497319abd8340f05880751a70475be28a6d2a10d86d6e2432c4e0e5b58577",
+        "volume": "oc3",
+        "page": 434,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "83ab6b2ca1a5d0daa56e4d83c429c540839e0353a0037f83c5ff611e00aadfe8"
+  },
+  "oc-671-8": {
+    "cat": "G",
+    "en": "He considers why observers might identify same-side entrances with one owner. Outdoors, two such doors could form a recognizable pair while the third side still raises suspicion.",
+    "he": "הוא דן מדוע עשויים הרואים לייחס פתחים שבאותה רוח לבעל בית אחד. בהדלקה בחוץ שני פתחים כאלה עשויים להיראות כשייכים לאחד, בעוד שהפתח ברוח האחרת עדיין מעורר חשד.",
+    "sources": [
+      {
+        "ref": "oc-671-28",
+        "quote": "כשהן ברוח אחת ובבית אחד",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "f1279cc77a72ecf29b78655514ee7c8c80ecc5f362e58e4b5788a597336d050c",
+        "volume": "oc3",
+        "page": 435,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "d13c9067aa7af10a4c8cd2eacb78640a342bfaedccab5055be55eda5ed228c55"
+  },
+  "oc-690-18": {
+    "cat": "G",
+    "en": "He explains why a latecomer need not assemble another ten after the town reading. Two latecomers face similar difficulty. This leaves open whether they should read together.",
+    "he": "הוא מסביר מדוע אין מטריחים את המאחר לאסוף עשרה אחרי קריאת העיר. קושי דומה קיים לשני מאחרים. עדיין יש לברר אם יקראו יחד.",
+    "sources": [
+      {
+        "ref": "oc-690-25",
+        "quote": "ולא מטרחינן ליה למיכנף עשרה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "bb7a20f2fc8e8e1c689328adcb1e216a3fa585e7dd3a0b8a8fed8a8377d52a21",
+        "volume": "oc3",
+        "page": 465,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "a9ffea1469e1515507911e83ac5b22c1540edcab1d4a44032594d897c6349e23"
+  },
+  "yd-16-6": {
+    "cat": "G",
+    "en": "He cites Bach and Shakh on slaughter spread over several days before a wedding. We would ask when the two caterers plan to slaughter. Sharing a wedding date need not synchronize their work.",
+    "he": "הוא מביא את הב״ח והש״ך על מנהג לשחוט כמה ימים קודם החופה. לפי זה נברר מתי שני הקייטרינגים מתכננים לשחוט. מועד חתונה משותף אינו מחייב יום שחיטה משותף.",
+    "sources": [
+      {
+        "ref": "yd-16-13",
+        "quote": "שעכשיו שהמנהג ששוחטים מכמה ימים קודם החופה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "d9539c4e884e52d6e3f0c1dfa1eec863ba24421c6eaaa5ccabfc917982ac45de",
+        "volume": "yd1",
+        "page": 43,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9e8dc6f5a9997d4d4a62d74d4f0f33df909ef36f6d4bdfabcae32784dfd15243"
+  },
+  "yd-58-8": {
+    "cat": "G",
+    "en": "The remaining wing matters because even slight flight cushions impact. If injury removes that protection, a free wing alone cannot support the same exemption from examination.",
+    "he": "הכנף השנייה חשובה מפני שגם פריחה מועטת מונעת חבטה. אם הפציעה שוללת הגנה זו, היות הכנף חופשית לבדה אינה בסיס לאותו פטור מבדיקה.",
+    "sources": [
+      {
+        "ref": "yd-58-18",
+        "quote": "מפני שהוא פורח מעט בכנף השני ואינו נחבט",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "ac6baad5b025e52e0edf9d74952bc35996f58043aed378c1d18334655dad046a",
+        "volume": "yd1",
+        "page": 248,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "ad0f3bcb58bf8e35f9a517ff7206ca2c1b1947de7c6eb2bf9be0699bed262f13"
+  },
+  "yd-61-20": {
+    "cat": "G",
+    "en": "He limits a person slaughtering several animals to one possible firstborn. Applying that ceiling separately to two independent slaughterers gives one possible claim each, without asserting that there were two firstborns.",
+    "he": "הוא מגביל את השוחט כמה בהמות לפטור אחד של ספק בכור. החלת התקרה על שני שוחטים נפרדים מאפשרת טענה אחת לכל אחד בלי לקבוע שהיו שני בכורות.",
+    "sources": [
+      {
+        "ref": "yd-61-6",
+        "quote": "אין פוטרין לו אלא בהמה אחת",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "d5d7caa31e03f56335b4f8296ffbfa53d2f6932b5481f5aa2c718c54ad86f73b",
+        "volume": "yd1",
+        "page": 255,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "be61de436554366a7cb157806727b8aaaef4aadce36ff83cfcbd317dcd1de14d"
+  },
+  "yd-69-16": {
+    "cat": "G",
+    "en": "He describes woven reeds with generous gaps and warns that meat can block holes. A raised mesh fits the example if liquid still escapes freely under the meat’s weight.",
+    "he": "הוא מתאר קנים קלועים ברווחים גדולים ומזהיר שהבשר עלול לסתום נקבים. רשת מוגבהת דומה לכך אם הציר זב בחופשיות גם תחת כובד הבשר.",
+    "sources": [
+      {
+        "ref": "yd-69-87",
+        "quote": "יש שעושים מקנים קלועים ויש הרבה ריוח בין קנה לקנה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "55363feb77d3b06f9a6aac80c1ef494f8bb2d12b43aca0a662c5699b3929ec59",
+        "volume": "yd1",
+        "page": 316,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "d65cc83ac87c85f9f6057f212dff1ae7598e81f0bd4fa29f941c8d79bba42638"
+  },
+  "yd-83-4": {
+    "cat": "G",
+    "en": "He looks for an actual fit. If only the three pieces form a convincing join, the scale supports identifying those three. Proximity gives the fourth no such link.",
+    "he": "הוא דורש התאמה בחיבור החתיכות. אם רק שלוש מתחברות בבירור, הקשקשת מסייעת בזיהוי שלושתן. עצם הסמיכות אינה קושרת את הרביעית.",
+    "sources": [
+      {
+        "ref": "yd-83-17",
+        "quote": "וכשמניחן יחד זו אצל זו מתחברות",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "8320719751c082eb2d99ae1e6950e87c5d26863356825eea35e0396a3385d673",
+        "volume": "yd1",
+        "page": 367,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "278938852cf75c2e21f97647b57494c3bc680f05c37ca1566b64afe8fd36f30a"
+  },
+  "yd-84-12": {
+    "cat": "G",
+    "en": "He distinguishes an intact creature preserved in honey from fragments that honey can dissolve. For another preserve we would need evidence about its effect on the intact creature over twelve months.",
+    "he": "הוא מבחין בין ברייה שלמה שהדבש משמר לחלקים שהוא עשוי לכלות. בחומר שימור אחר צריך לברר מה השפעתו על ברייה שלמה במשך שנים עשר חודש.",
+    "sources": [
+      {
+        "ref": "yd-84-83",
+        "quote": "טבע הדבש הוא להעמיד הדברים השלימים הטמונים בתוכו",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "0272e38c254fdba04400bdf49bd137b1d888188b96850fdb8b7ea9a007331903",
+        "volume": "yd1",
+        "page": 387,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "3517302c56811789d90a3ec78f09ac17f449bf762875a8ec5df91a736f018845"
+  },
+  "yd-87-3": {
+    "cat": "G",
+    "en": "He quotes Rema on almonds beside the milk. Oats would serve that explanatory function only if observers could recognize the drink’s origin from them.",
+    "he": "הוא מצטט את הרמ״א בעניין שקדים ליד החלב. שיבולת שועל תמלא תפקיד דומה רק אם הרואים יזהו באמצעותה את מקור המשקה.",
+    "sources": [
+      {
+        "ref": "yd-87-16",
+        "quote": "יש להניח אצל החלב שקדים משום מראית העין",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "6cdf379267e3b4990e24b89bfa16f7d8908b0ec18dfc600f7a4bc0e9cd662dcf",
+        "volume": "yd1",
+        "page": 405,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "ee8764dfb93dee31941d7a8cac557f23c922ada579e37a6af32353d4cdaf0d75"
+  },
+  "yd-88-2": {
+    "cat": "G",
+    "en": "He traces residue even from hands to salt. If food or fingers carry remnants into shared oil, the same transfer concern arises. Pouring from a clean bottle changes the mechanism.",
+    "he": "הוא מתאר מעבר שיירי מאכל למלח אפילו מן הידיים. אם מזון או אצבעות מעבירים שיירים לשמן משותף, החשש דומה. מזיגה מבקבוק נקי משנה את דרך המעבר.",
+    "sources": [
+      {
+        "ref": "yd-88-11",
+        "quote": "ואף אם לוקחים המלח בידם יש בהם שיורי מאכל",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "e1bf1c213104d894897123a3d6e0b428c263cf8fe0410fc036baefa609ae3602",
+        "volume": "yd1",
+        "page": 411,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "1b0496adf6f026701167c901e99572e5afc33f2dbc54db69840dda80fb0d9171"
+  },
+  "yd-94-1": {
+    "cat": "G",
+    "en": "The stricter heat argument could extend to a continuous metal ladle or tongs. He favors distinguishing heat from the movement of absorbed flavor in a brief dip.",
+    "he": "טענת החום של המחמירים עשויה לחול גם במצקת או במלקחיים ממתכת רצופה. הוא מעדיף להבחין בין התפשטות החום למעבר הבליעה בתחיבה בעלמא.",
+    "sources": [
+      {
+        "ref": "yd-94-6",
+        "quote": "אינו מוליך בליעתו בכולו, וכ\"ש שאינה מפלטת מכולה",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "595aa2f8b195f9cef4f18205921691bd19af9b8aec6ce5a6ff541e33c115cd1e",
+        "volume": "yd1",
+        "page": 438,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "617ef63b553db587032bb94a7b5c2e98501461b6b5fc4c26b5cf5344d9b16a68"
+  },
+  "yd-98-4": {
+    "cat": "G",
+    "en": "He reports the whole-spoon stringency but says it is not customary. On his preferred measure a fork dipped to a known depth would be assessed up to that point.",
+    "he": "הוא מביא את חומרת הכף כולה ומציין שאין המנהג כן. לפי השיעור המועדף עליו, במזלג שנודע עומק תחיבתו נשער עד אותו מקום.",
+    "sources": [
+      {
+        "ref": "yd-98-52",
+        "quote": "אבל כשיודע כמה תחב ממנה א\"צ לשער רק עד מקום התחיבה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "aa1e3d8e3845b19b65a3004aa09070564892b14223dfa3929eff54cc1b0820b4",
+        "volume": "yd1",
+        "page": 463,
+        "column": "both"
+      }
+    ],
+    "evidenceSha256": "6fa4b614678a74f53faa00733198455836da388a5592cfaeed3545ac005ec95c"
+  },
+  "yd-101-3": {
+    "cat": "G",
+    "en": "He quotes Rashba’s test of customary individual presentation. A cooked fish ordinarily served whole to an honored guest escapes the objection that the lamb must first be cut.",
+    "he": "הוא מביא את מבחן הרשב״א לפי דרך ההגשה לאורח יחיד. בדג מבושל שמקובל להגישו שלם לאורח נכבד אין קושי כמו בכבש שדרכו להיחתך תחילה.",
+    "sources": [
+      {
+        "ref": "yd-101-11",
+        "quote": "שאין דרכן להניחה כולה בפני אורח אחד",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "7d57daad042c4bdcc3a20e509939b29468bb347fe98ea6197f3225c3a74949be",
+        "volume": "yd1",
+        "page": 481,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "36b964bd1a87a1e5493af897683a8eb64068e7277163d05dd8692e39d00d09aa"
+  },
+  "yd-105-14": {
+    "cat": "G",
+    "en": "In the salt example the remaining taste is harmless once the blood is neutralized. The same limit fits a different carrier only where its prohibition derives entirely from the absorbed substance.",
+    "he": "בדוגמת המלח הטעם שנותר אינו אוסר לאחר ביטול הדם. הגבול מתאים לנשא אחר רק אם כל איסורו בא מן החומר שבלע.",
+    "sources": [
+      {
+        "ref": "yd-105-72",
+        "quote": "אין הנאסר אוסר יותר מן האוסרו",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "562576ebbc73c5955008dac18a580ea54a17624dccb4b3dfde55249de4b68e5c",
+        "volume": "yd1",
+        "page": 509,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "9ce5235ad273f54c0eff0684de1fd37c3eddb65e4b46870ba218baea9702c733"
+  },
+  "yd-110-3": {
+    "cat": "G",
+    "en": "He distinguishes when the doubt arose. With seven known kosher shops and three forbidden ones, seven still form a majority for a piece found apart. A purchase from a fixed shop remains a separate case.",
+    "he": "הוא מבחין מתי נולד הספק. בשבע חנויות כשרות ידועות ושלוש אסורות השבע עדיין רוב לחתיכה שנמצאה לאחר הפרישה. לקיחה ממקום הקביעות היא מקרה נפרד.",
+    "sources": [
+      {
+        "ref": "yd-110-11",
+        "quote": "כיון שהספק לא נולד במקום הקביעות",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "c745c5f6758c318fc902f967d482e9291c83c613b6e6605ec2849b1dfaa6567a",
+        "volume": "yd1",
+        "page": 526,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "ca7eb249690aca26f49796d4d2ed89e89eea666285a50e9f45ea65efc85d8ca7"
+  },
+  "yd-110-6": {
+    "cat": "G",
+    "en": "He explains Rema by treating the egg as separated. Five fit hens out of seven still supply a majority if the egg is found apart under the same conditions.",
+    "he": "הוא מסביר את הרמ״א בכך שהביצה נחשבת כפרושה. חמש תרנגולות כשרות מתוך שבע עדיין יוצרות רוב אם הביצה נמצאה בנפרד באותם תנאים.",
+    "sources": [
+      {
+        "ref": "yd-110-33",
+        "quote": "לגבי ביצה אזלינן בתר רובא",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "eb653bfed73f2716c443e488c3a698044546e1973d9ba07c86e32415cc4b76bf",
+        "volume": "yd1",
+        "page": 530,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "53011d20788b6fe2caf4cc4b1f0bc42f34bc16fbd5fc2df560af5dff47c02443"
+  },
+  "yd-110-8": {
+    "cat": "G",
+    "en": "In his account of Rambam the majority enables a later double doubt. Three other items instead of two preserve that majority without dispensing with the further transfer.",
+    "he": "בהבאת דברי הרמב״ם הרוב מאפשר ספק ספיקא בהמשך. שלושה פריטים אחרים במקום שניים משמרים את הרוב ואינם מייתרים את הנפילה הבאה.",
+    "sources": [
+      {
+        "ref": "yd-110-65",
+        "quote": "לא נאמר בטל ברוב אלא להתיר ס\"ס",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "f0cda5fcbd7976c430d8e9ae9f7cf2c1e1ddcfb4269c670140fb2a75c97989d6",
+        "volume": "yd1",
+        "page": 536,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "7368b47023211664b3b7bde25befd10cf275288924b5e4c69f9605dea1360c64"
+  },
+  "yd-115-1": {
+    "cat": "G",
+    "en": "He links fear of being seen to the milker’s knowledge of the restriction. An unannounced view through a shutter could substitute if the milker knows observation is possible and cannot conceal an addition in time.",
+    "he": "הוא קושר את הפחד להיראות לידיעת החולב על האיסור. הצצה פתאומית בתריס עשויה למלא תפקיד דומה אם החולב יודע על האפשרות ולא יספיק להסתיר תוספת.",
+    "sources": [
+      {
+        "ref": "yd-115-3",
+        "quote": "שירא שמא יעמוד ויראהו",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "61c4272e0955c20796a66379d7c7df03a7680d120b1f3a9185cda682c164815a",
+        "volume": "yd1",
+        "page": 570,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "bb0e68b4179e7cf966ae0cd0cdfa431e1a65c4fbee3e6ff26f19653ecb7360e4"
+  },
+  "yd-118-3": {
+    "cat": "G",
+    "en": "He quotes the rule for a single stamp and describes letters disrupted when the container opens. The analogy is strongest if one movement can also restore both marks. Timing alone leaves that unclear.",
+    "he": "הוא מביא את דין הדפוס האחד ומתאר אותיות המתקלקלות בפתיחה. ההשוואה מתחזקת אם גם שחזור שני הסימנים נעשה בפעולה אחת. העיתוי לבדו אינו מברר זאת.",
+    "sources": [
+      {
+        "ref": "yd-118-14",
+        "quote": "כיון שקובעים אותם בבת אחת",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "5c0f0215c60fc4e23c13afb407fa74f26285c1021b7e18fc1d644024336e6010",
+        "volume": "yd1",
+        "page": 587,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "833ca66069828fd0d641d058a8bd09aff0c0bb6a137f5d37e80c3a1a118e90c4"
+  },
+  "yd-118-5": {
+    "cat": "G",
+    "en": "He quotes the inference from retaining the best cheeses and limits its force to a rabbinic concern. A local premium for a lower grade could redirect the person’s incentive if the gain is available to them.",
+    "he": "הוא מצטט את ההוכחה מהישארות הגבינות הטובות ומגביל את כוחה לחשש דרבנן. מחיר מקומי גבוה לזן נחות עשוי לשנות את הכדאיות למחליף אם יוכל ליהנות מההפרש.",
+    "sources": [
+      {
+        "ref": "yd-118-21",
+        "quote": "דוודאי אם החליף היה לוקח הטובים שבהם",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "ce4351c7f882a77c038f6249bf2fa038bd99530570cc52d9e79748650afcf921",
+        "volume": "yd1",
+        "page": 588,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "34cdb39ac63f9cfc57a9b272670a0ce9618be5227cb57d3ca218a31314321ba2"
+  },
+  "yd-122-6": {
+    "cat": "D",
+    "en": "He specifically includes confectionery among trades with dedicated utensils. The passage also quotes the caution that the general assumption about artisans needs examination.",
+    "he": "הוא מונה במפורש את מלאכת הקונדיטוריה בין האומנויות שיש להן כלים מיוחדים. בהמשך הוא מביא גם את ההסתייגות שההנחה הכללית על האומנים צריכה עיון.",
+    "sources": [
+      {
+        "ref": "yd-122-15",
+        "quote": "וכן כל מיני אומנות כמו הקאנדיטערסקי",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "bd3199722eaefec69d91ec32061222370b1dd49ec74c64dbab7e20da66ac320e",
+        "volume": "yd1",
+        "page": 624,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "0ba6cd9b7c68c153c969f1c91ced6c76f9e0e9419319028276c9155d1d435bb1"
+  },
+  "yd-129-6": {
+    "cat": "G",
+    "en": "The parallel at 118 concerns surprise return. A distant warehouse preserves that deterrent only if immediate unannounced entry remains credible. The missing chapter on wine cannot be reconstructed from this alone.",
+    "he": "המקבילה בסימן קיח עוסקת בחזרה פתאומית. במחסן רחוק יישמר החשש רק אם כניסה מידית ללא הודעה עדיין מתקבלת על הדעת. אין בכך לשחזר את הפרק החסר על היין.",
+    "sources": [
+      {
+        "ref": "yd-118-29",
+        "quote": "לפי שהוא מתיירא בכל שעה לאמר עתה יבא ויראני",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "e7cb6a57b44f919b2ee54ac2046ea1d7f5fc2766017a241b248aa27b30c64628",
+        "volume": "yd1",
+        "page": 589,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "08fa76fc59510f893c581660289afd66c1f781c93442c8bfa3c1ff7e9f0ff07b"
+  },
+  "yd-129-10": {
+    "cat": "G",
+    "en": "The parallel at 118 turns on fear of a witness who can expose interference. Another alarm would have to make unseen witnesses plausible, not merely cause fear. The wine chapter is missing.",
+    "he": "המקבילה בסימן קיח תלויה בחשש מעד שיכול לחשוף מעשה. באזעקה אחרת נחוץ יסוד לחשש מצופים נסתרים מעבר לעצם הבהלה. פרק היין חסר.",
+    "sources": [
+      {
+        "ref": "yd-118-24",
+        "quote": "שהוא ירא שמא יראנו אחד מהעוברים",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "360aa6002f4cbb712c586a77a94196f2275efdb74196c028f48320d5fba4e6c6",
+        "volume": "yd1",
+        "page": 589,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "b939004d651448dc481be529670f3350d44c2803ede00d3d332e434c1eecff52"
+  },
+  "yd-130-6": {
+    "cat": "D",
+    "en": "At 118 he explicitly questions Noda BiYehudah’s count of one for the same seal in several places. He counts two when there is no realistic concern about copying or stealing the stamp. This is a parallel to the missing wine chapter.",
+    "he": "בסימן קיח הוא תמה במפורש על הנודע ביהודה שמנה חותם אחד בכמה מקומות כאחד. כשאין חשש מציאותי להעתקת הדפוס או לגנבתו הוא מונה שניים. זו מקבילה לפרק היין החסר.",
+    "sources": [
+      {
+        "ref": "yd-118-15",
+        "quote": "ואם אין חשש זה שפיר הוי כב׳ חותמות",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "b07da868d0e06292fbe7e1708383dda03f81e469cb67d5b4f58b1ca04586abe8",
+        "volume": "yd1",
+        "page": 587,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f168ea513ecbf33c608d9ed5a631895aefa421900ae088016862963e518797ea"
+  },
+  "yd-133-3": {
+    "cat": "G",
+    "en": "OC 450 explicitly refers to the missing wine chapter and asks if payment depends on the prohibited work. Fifty barrels for one fee retain that dependence if omitting one loses the whole fee. Separate unit prices change it.",
+    "he": "אורח חיים תנ מפנה במפורש לפרק היין החסר ובוחן אם השכר תלוי במלאכה האסורה. בחמישים חביות בשכר אחד התלות נשמרת אם השמטת אחת מפסידה הכול. מחיר נפרד ליחידה משנה זאת.",
+    "sources": [
+      {
+        "ref": "oc-450-6",
+        "quote": "אם לא היה עושה המלאכה לא היה נוטל כלום",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "5ba0a95a0f21a7ef11331307877653518acb7ed8cbe4cfa92c7b133440fce260",
+        "volume": "oc3",
+        "page": 51,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "b06ebfdf15de169f3321e4e3623d0828923daa38e0e6f8b890a477a7cc6b1a23"
+  },
+  "yd-134-13": {
+    "cat": "G",
+    "en": "In the Passover ink case he doubts that writers put even the inked end of the quill in their mouths. A large roller makes this route still less plausible. Wine ink itself would require separate analysis.",
+    "he": "בדיו של פסח הוא מפקפק אם רגילים להכניס לפה אפילו את צד הדיו בקולמוס. בגליל דפוס גדול דרך זו סבירה עוד פחות. דין דיו של יין עצמו דורש דיון נפרד.",
+    "sources": [
+      {
+        "ref": "oc-442-32",
+        "quote": "משום דאין דרך ליתן עם צד הדיו לפיו",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "9b1c31e7ab677d1d0ddda48d35c36e4d09fd94ac14624d825a2b014d3aedac12",
+        "volume": "oc3",
+        "page": 29,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f17eb92027921ef646d9cff94c53e50e9ade0005d2f4026d8c2feb8eb48c2738"
+  },
+  "yd-136-1": {
+    "cat": "R",
+    "en": "He distinguishes retinning from ordinary repair because the craftsman wants the item to look new. That is evidence about incentives, leaving the separate effect of a wine vessel’s size unresolved.",
+    "he": "הוא מבדיל ציפוי בבדיל מתיקון רגיל כי האומן רוצה שהכלי ייראה כחדש. זו ראיה על התמריץ, ועדיין לא התברר משקלו של גודל כלי היין.",
+    "sources": [
+      {
+        "ref": "yd-122-21",
+        "quote": "שרוצה האומן שתתראה כחדשה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "769b35baa31553b63cac43b5b16ebc04470df76bce4482f93240319771a1a84a",
+        "volume": "yd1",
+        "page": 625,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "b7af649688ac13afc19ce39f976da6f555e6af07764515cca4a8e97ee6e95269"
+  },
+  "yd-162-2": {
+    "cat": "G",
+    "en": "CM 290 describes a specially protected investment for orphans. A lender entitled to choose the higher repayment similarly shifts downside risk. The special allowance there cannot be transferred to an ordinary wheat loan.",
+    "he": "בחושן משפט רצ מתוארת השקעה מוגנת במיוחד ליתומים. בחירת דרך הפירעון העדיפה למלווה מעבירה בדומה את סיכון ההפסד. אין ללמוד משם את ההיתר המיוחד להלוואה רגילה של חיטים.",
+    "sources": [
+      {
+        "ref": "cm-290-12",
+        "quote": "קרוב לשכר ורחוק להפסד",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "017c876e6d42f905d455aacbaf09ace438dafd0b3ad4d85d3592f40582d61925",
+        "volume": "cm2",
+        "page": 242,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "54f15bf4b55f06e39c206e6fd0866501f51409f8e0ce29455c14694cd751cb6a"
+  },
+  "yd-174-1": {
+    "cat": "G",
+    "en": "CM 214 extends customary sale terms to movables. That supports asking whether a buyback term is equally established in the new trade. The missing YD discussion cannot be used to settle the interest question.",
+    "he": "בחושן משפט ריד הוא מחיל מנהגי מכר גם על מיטלטלין. יש אפוא לברר אם תנאי הרכישה החוזרת מקובל באותה מידה במסחר החדש. אין בכך להשלים את הדיון החסר בריבית.",
+    "sources": [
+      {
+        "ref": "cm-214-1",
+        "quote": "וסומכים על המנהג בין בקרקעות בין במטלטלין",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "a263d523f48ae17dc72b62cf2cae647157a857abca3be0dd87be3ef60574b6e5",
+        "volume": "cm2",
+        "page": 65,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "554e1f779d309e717e0a803b61be1893d1b6a7328ae91a4f586100fa1c91517b"
+  },
+  "yd-190-28": {
+    "cat": "G",
+    "en": "Section 18 allows attribution of up to two grisin when both lice are known to have been crushed together. Section 27 records a dispute over killing several lice. Section 81 distinguishes one visibly crushed louse from conjecture. Applying that distinction to the remaining gris is our inference. Two lice found in the stain need not have been crushed together.",
+    "he": "בסעיף יח אפשר לתלות עד שני גריסין כשידוע ששתי הכינים נמעכו יחד. בסעיף כז מובאת מחלוקת בהריגת כינים רבות. סעיף פא מבדיל כינה מעוכה שלפנינו מתלייה מספק. אם ברור ששתיהן יחד מסבירות שני גריסין, החלת סעיף פא על הגריס הנותר היא הסקה שלנו. עצם מציאת שתיים אינה מוכיחה בהכרח שנמעכו יחד.",
+    "sources": [
+      {
+        "ref": "yd-190-18",
+        "quote": "תתלה בהם עד שני גריסין",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "cb123476fc90ac236ff413684e3142b7c8fe38c79c6ef6edd7b2c2ce4a2a16dc",
+        "volume": "yd2",
+        "page": 79,
+        "column": "l"
+      },
+      {
+        "ref": "yd-190-27",
+        "quote": "דכשהרגה הרבה מאכולות תולה כפי מה שהרגה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "f8db38d897f2a6d2d8d8288ba4ec377b99b5983045ea98f5759865b999e47f1d",
+        "volume": "yd2",
+        "page": 80,
+        "column": "l"
+      },
+      {
+        "ref": "yd-190-81",
+        "quote": "ואין זה תלייה כלל",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "817087dc2f14dc72bf9ee3dba2e4f5ccdcafe46a1b1d38c868c66f1e64a23bc4",
+        "volume": "yd2",
+        "page": 89,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "a5179b0ac51bf1eb143fe1526f09490d35bbe0d25fcf62c912d9f3d00e0d0539"
+  },
+  "yd-198-17": {
+    "cat": "G",
+    "en": "He considers both the trade and individual objection. Ordinary printer’s ink fits the dyer analogy only if tolerated both by printers and by this person.",
+    "he": "הוא מתחשב הן באומנות והן בהקפדה אישית. דיו רגיל של דפוס דומה לצבע רק אם המדפיסים והאדם המסוים אינם מקפידים עליו.",
+    "sources": [
+      {
+        "ref": "yd-198-44",
+        "quote": "אם האשה ההיא ביחוד מקפדת שחוצץ אצלה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "af43ee05b4dcc801a75b6de211a1c80118c3e718c926848b7e1d1751e31c6c6b",
+        "volume": "yd2",
+        "page": 139,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f37accf978e37abac6bdd1c3df84e4046937674276b2a2d4099a2c5c09cbae49"
+  },
+  "yd-198-34": {
+    "cat": "G",
+    "en": "He distinguishes reason for caution from actual failure. A bell inducing haste could raise the former even in private, without proving the latter.",
+    "he": "הוא מבחין בין טעם לזהירות לפגם בפועל. פעמון שגורם לחיפזון עשוי לעורר את החשש גם בפרטיות בלי להוכיח פגם.",
+    "sources": [
+      {
+        "ref": "yd-198-81",
+        "quote": "ומיהו בדיעבד אם אמרה שדקדקה יפה עלתה לה טבילה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "f31649db14b90c9494fd692efe2390f8e3273a9d84df004bc96747bc0aefce29",
+        "volume": "yd2",
+        "page": 145,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "504f6ca616c2888bfdee58ef4a4d1e520d401cff1f4a8f407b594f4421e6e8d1"
+  },
+  "yd-201-19": {
+    "cat": "G",
+    "en": "He tests each pool before merger. With two log in one and one in the other, neither separately reaches the three-log threshold of §114, assuming no prior disqualification.",
+    "he": "הוא בוחן כל מקווה לפני החיבור. בשני לוגין באחד ולוג בשני אין באף אחד שלושה לוגין כבסעיף קיד, בהנחה שלא היה פסול קודם.",
+    "sources": [
+      {
+        "ref": "yd-201-126",
+        "quote": "מפני שעל כל א' מהם לא נקרא שם פסול",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "033cda34b59913397da82bf25550b265d8b0354013e4aa263bded9486dc45641",
+        "volume": "yd2",
+        "page": 174,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "cbb15715d14a79a1ebf04b3fba537fe66b4bd74e171782500ffc355fe1b1dfc6"
+  },
+  "yd-201-37": {
+    "cat": "G",
+    "en": "He asks what the recess was made for. Grooves formed only to stiffen a panel resemble the hollows in his tiles even if they incidentally retain rain.",
+    "he": "הוא בוחן את מטרת השקע. חריצים שנועדו רק לחיזוק הלוח דומים לגומות ברעפים גם אם מי גשם נקווים בהם באקראי.",
+    "sources": [
+      {
+        "ref": "yd-201-96",
+        "quote": "כיון שלא נעשו לקבלה אינן פוסלין המקוה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "30ed001e74dd42ae96aa0ecc53be8552d82b684bed34276b0ba3a9270e1a4b08",
+        "volume": "yd2",
+        "page": 168,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "8a62bc3dd2530a252944eb53f598d6638191e3e257ab009f282a7ccf2eb00211"
+  },
+  "yd-201-55": {
+    "cat": "G",
+    "en": "He describes the effective connection of valid rainwater and the pool at the side. Eighteen plus twenty-two could supply forty only if the valid pools actually join as required. The sum alone cannot establish that.",
+    "he": "הוא מתאר את החיבור בפועל של מי הגשמים הכשרים עם המקווה שבצד. שמונה עשרה ועוד עשרים ושתיים עשויות להשלים לארבעים רק אם המקוואות הכשרים מתחברים כנדרש. הסכום לבדו אינו מוכיח זאת.",
+    "sources": [
+      {
+        "ref": "yd-201-183",
+        "quote": "שהרי נתחברה למי גשמים ע\"י חיבור גדול",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "674f87a0db4996f0bf1d612c9e7d71a8c880b7f942309f475b4b69ad108ea62a",
+        "volume": "yd2",
+        "page": 184,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "e1b9827aba20615bb8db53300ca6295cf0004c721e649c0d896ffbd3c11e5838"
+  },
+  "yd-201-68": {
+    "cat": "G",
+    "en": "He begins with a pot whose status would not worsen and applies the principle to pools. If the drawn water could have fallen into the already full pool harmlessly, that rationale could protect both smaller pools if each already contained a majority of valid water.",
+    "he": "תחילה הוא דן בקדרה שמעמדה לא יורע ומחיל את העיקרון במקוואות. אם השאובים יכלו ליפול במקווה המלא בלי לפסול אותו, הטעם עשוי לסייע לשני החסרים אם בכל אחד מהם כבר היה רוב מים כשרים.",
+    "sources": [
+      {
+        "ref": "yd-201-208",
+        "quote": "שאין אתה מקלקלו והחסר מותר אם ישלימוהו",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "9f7e88f01ef35f3d3a1dd3fc456202b42ab5d257612465680f0377b0ca04081f",
+        "volume": "yd2",
+        "page": 189,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "3d2c5bee5e4b6a357c24f0e77d7cf5a8a1fa407b4149f763e8b0726223f4cc4f"
+  },
+  "yd-201-71": {
+    "cat": "G",
+    "en": "Section 211 preserves the prior status in the two-pool case and discusses limits for rabbinic impurity. At 110:15–16 he argues that fixed locations equalize minority and majority, leaving independent presumptions operative. If the three pools are fixed in that sense, the two full pools alone would not displace prior impurity. He does not decide whether that rule applies here.",
+    "he": "בסעיף ריא נשמרת חזקת הטומאה בספק בין שני מקוואות, ונידונים סייגים בטומאה דרבנן. בסימן קי סעיפים טו–טז הוא מסביר שקבוע משווה מיעוט לרוב ומותיר מקום לחזקה עצמאית. אם דין זה חל בשלושה מקוואות מזוהים, שני מקוואות מלאים לבדם לא יוציאו מחזקת טומאה. הוא אינו מכריע אם דין קבוע חל כאן.",
+    "sources": [
+      {
+        "ref": "yd-201-211",
+        "quote": "לפי שהטמא בחזקתו עד שיוודע שטבל כראוי",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "8d1f89c5258b435c1c5906d9345d5619b4eac311508a2cfa5662e15d44c41bb4",
+        "volume": "yd2",
+        "page": 189,
+        "column": "l"
+      },
+      {
+        "ref": "yd-110-15",
+        "quote": "אלא שקבועים במקומם והוה כמחצה על מחצה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "3bd355d36e1e4ea3137ab89dbaf8adb4dceaffacff1eff3a5b7b7edd206f2da1",
+        "volume": "yd1",
+        "page": 526,
+        "column": "l"
+      },
+      {
+        "ref": "yd-110-16",
+        "quote": "דבקבוע נתנה התורה כח להמיעוט כמו להרוב",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "efb6505330ab7c77a3dded5f3c88475833b6bcd84c96ed089b4a2df2a1210d75",
+        "volume": "yd1",
+        "page": 527,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "d359ddab496e85efe0233c9d9184fd65ed88c95707a3d33a7dddf4d8dbabe264"
+  },
+  "yd-216-4": {
+    "cat": "R",
+    "en": "CM 248 recognizes descendants of descendants under particular inheritance wording. It supports a broad lineage concept while leaving the scope of a vow about a father’s house uncertain.",
+    "he": "חושן משפט רמח מכיר בזרע זרעו בנוסח מסוים של הורשה. מכאן סיוע למושג רחב של ייחוס, ועדיין היקף הנדר על בית האב טעון בירור.",
+    "sources": [
+      {
+        "ref": "cm-248-13",
+        "quote": "דכל זרע זרעו כזרעו דמי דיוצאי חלציו הם",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "83ab0473aef2c7eda8a97c50934a395a1e5f1956a46496229110eb4138a2fd39",
+        "volume": "cm2",
+        "page": 152,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "00db9133af0f1c374cc10b2e29ef6de5478e2da8496804981d65f84458a6d1b5"
+  },
+  "yd-216-7": {
+    "cat": "G",
+    "en": "In a written authorization he reads two named agents as acting jointly according to ordinary language. If the sale uses a joint mandate, that weighs against carrying over the loan example automatically.",
+    "he": "בהרשאה הוא מפרש שני שמות כפעולה משותפת לפי לשון בני אדם. אם המכירה מבוססת על הרשאה משותפת, יש בכך טעם להסתייג מהעתקה אוטומטית של דוגמת ההלוואה.",
+    "sources": [
+      {
+        "ref": "cm-123-6",
+        "quote": "כוונתו לשניהם ביחד דכן הוא בלשון בני אדם",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "08fc8cc9d6427168b540dab626fa05624ff926e7b0765ace1d8f6ca9d83609aa",
+        "volume": "cm1",
+        "page": 371,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "98c1e45ff3b7dc403c713d84355fb40671875c027b8cba704eacab61224ff58e"
+  },
+  "yd-217-4": {
+    "cat": "G",
+    "en": "He invokes ordinary language for vows. A messenger’s question helps only if it shows that speakers treat the vegetable as a possible instance of the requested kind, rather than merely offering something else.",
+    "he": "הוא נוקט לשון בני אדם בנדרים. שאלת השליח מסייעת רק כשהיא מלמדת שהירק יכול להיחשב בלשון המדברים למין שהתבקש, מעבר להצעת תחליף אחר.",
+    "sources": [
+      {
+        "ref": "cm-60-6",
+        "quote": "בנדרים דהולכין אחר לשון בני אדם",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "67c9622d9a9bc5ed94645c030fad22121207154827769a5d2b82ea64defd1a15",
+        "volume": "cm1",
+        "page": 149,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "bc2350e8abb13e7ee0c78ae2921ea51e77750c9e64517cfaff62458229e59677"
+  },
+  "yd-217-48": {
+    "cat": "R",
+    "en": "In discussing a diminished quorum he separates the maftir from the Torah reading already begun. The fact that both are public sacred readings leaves open which acts a particular communal vow includes.",
+    "he": "בדיון במניין שהתמעט הוא מבחין בין המפטיר לקריאה שכבר החלה. גם כששתיהן קריאות קודש בציבור, עדיין יש לברר אילו מעשים כלולים בנדר הציבור.",
+    "sources": [
+      {
+        "ref": "oc-143-1",
+        "quote": "אבל אין קוראין למפטיר, שזהו מילתא אחרינא",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "326ff9926509acc93f1eedc6855629a51ecae0f53032e0a6413ea3427b640282",
+        "volume": "oc1",
+        "page": 250,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "0f5615e8d4623be14a8cb772486127c8f98dcd7d2b0c61807fa6d35f8ad33c40"
+  },
+  "yd-221-5": {
+    "cat": "R",
+    "en": "In the courtyard case he asks which partner’s right accounts for a visitor’s use. A divider marks portions but does not itself determine who supplied them or when the shares became separate.",
+    "he": "בדין חצר השותפים הוא בוחן מכוח איזה שותף נכנס האורח. מחיצה מסמנת מנות אך אינה קובעת לבדה מי סיפק אותן ומתי הופרדו החלקים.",
+    "sources": [
+      {
+        "ref": "cm-180-1",
+        "quote": "איני נכנס לתוך שלך אלא לשל חבירך",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "a6751c4300511c4bf4a4ecab25adc586294932dd265566f72d8f42ec3a0f681e",
+        "volume": "cm1",
+        "page": 529,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "8fb90048002687a6e524b221591b261f457712e4457c0175e2041bd9498189c9"
+  },
+  "yd-228-21": {
+    "cat": "R",
+    "en": "He cites YD 228 in discussing the protection against release from a vow. This explains why collective assent matters. It does not establish that each of five swore in reliance on the other four.",
+    "he": "הוא מפנה ליורה דעה רכח בדיון במניעת התרה לנדר. מכאן חשיבות דעת הרבים, אך עדיין יש לברר אם כל אחד מחמישה נשבע על דעת ארבעת חבריו.",
+    "sources": [
+      {
+        "ref": "oc-128-59",
+        "quote": "ולכן צריך על דעת רבים, דאין לזה התרה",
+        "edition": "Arukh HaShulchan, Orach Chayim -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "a7d5e1adf8987756c9d1fa5dbed4a99affbd2b42b5bd6334dcc185c60a17b9b7",
+        "volume": "oc1",
+        "page": 224,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "7ae5d381e976938b292e55798076ccaf113342b529413744433e10da1897047a"
+  },
+  "yd-239-14": {
+    "cat": "G",
+    "en": "He distinguishes preserving an undertaking from extending its duration. If a repeated expression already has legal effect without adding days, his reasoning cautions against inferring fourteen merely from repetition.",
+    "he": "הוא מבחין בין קיום ההתחייבות להארכת משכה. אם יש לאמירה החוזרת תוקף גם בלי הוספת ימים, טעמו מחליש את ההיסק לארבעה עשר מעצם החזרה.",
+    "sources": [
+      {
+        "ref": "cm-60-6",
+        "quote": "רק שיש הפרש בהמשכת הזמן לא מחמרינן בנדרים יותר",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "67c9622d9a9bc5ed94645c030fad22121207154827769a5d2b82ea64defd1a15",
+        "volume": "cm1",
+        "page": 149,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "86d3d98c59ed537fb81c819d81ede55e47316e56ded12346ef6b499d567db866"
+  },
+  "yd-240-9": {
+    "cat": "G",
+    "en": "He quotes the durability argument but records stricter practice even for writing. A recording resembles writing in its persistence. Whether replay counts as speaking again remains distinct.",
+    "he": "הוא מצטט את טעם קיום הכתב ומביא מנהג להחמיר גם בכתיבה. הקלטה דומה לכתיבה בהישארותה. השאלה אם השמעתה נחשבת אמירה חדשה נפרדת.",
+    "sources": [
+      {
+        "ref": "yd-240-31",
+        "quote": "דהא כתיבתו מתקיימת לאחר שנים עשר חודש",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "13a177f6af3e7c84e3c20dc406124b1519537d929aacdbe5c6d51a440702897c",
+        "volume": "yd2",
+        "page": 200,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "b2ac574480e29ba62135fbbe279efb83af8c7a41522cd40d41128f9823f8b4cc"
+  },
+  "yd-245-17": {
+    "cat": "G",
+    "en": "His examples include doing other work while teaching. An outside commitment fits that concern when it predictably brings comparable neglect of the students.",
+    "he": "בין דוגמאותיו עבודה אחרת בשעת ההוראה. התחייבות חיצונית דומה לכך כשהיא צפויה לגרום להזנחה דומה של התלמידים.",
+    "sources": [
+      {
+        "ref": "yd-245-16",
+        "quote": "או שעושה מלאכה אחרת עמהם, או שמתרשל בתלמודו",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "8ef919924867fab8c5a340054dccb8eb3a9250c4ce4f834f30814eb9575a70a8",
+        "volume": "yd2",
+        "page": 223,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "53e6635dc564d11c816644502e68651fd3efbe9d779df60fa559d07a25e0d4f2"
+  },
+  "yd-249-6": {
+    "cat": "G",
+    "en": "He praises placing poor youths with artisans in this very discussion. That strengthens the case for training with a credible path to earning. He does not rank every tuition payment.",
+    "he": "בדיון זה עצמו הוא משבח מסירת נערים עניים לבעלי מלאכה. מכאן חיזוק להכשרה שיש בה מסלול ממשי לפרנסה, בלי לדרג כך כל תשלום שכר לימוד.",
+    "sources": [
+      {
+        "ref": "yd-249-15",
+        "quote": "יש חברות שנותנים נערי עניי ישראל לבעלי מלאכות",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "94bd7cadf13cfd26df48756de8cb043fc93ea6556ef9f602725e209200ec7065",
+        "volume": "yd2",
+        "page": 240,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "a25be297775a4b007d3d1f5551321d47b1717b28f886c6946149b0e50695f6eb"
+  },
+  "yd-251-12": {
+    "cat": "G",
+    "en": "He distinguishes later support by the collector from a prearranged return. A three-way circuit promised in advance could defeat the penalty just as a direct exchange would.",
+    "he": "הוא מבחין בין תמיכה מאוחרת מצד הגבאי להחזרה שהובטחה מראש. סיבוב תשלומים בין שלושה שהובטח מראש עלול לרוקן את הקנס מתוכנו כבהחלפה ישירה.",
+    "sources": [
+      {
+        "ref": "yd-251-18",
+        "quote": "אלא שלא יבטיח להם מקודם על זה",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "b07048043845626cbd4cd7d0054625b7fa8737a8737fddb7e558da249123c257",
+        "volume": "yd2",
+        "page": 247,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "6d6b1801aa9f52b877aa0a79ad6a3223c850279c0eed1a6650d6e986715f10e7"
+  },
+  "yd-256-3": {
+    "cat": "G",
+    "en": "He connects three collectors with determining individual amounts. The rationale could follow a new fund if its collectors exercise that same discretion.",
+    "he": "הוא מקשר שלושה גובים לקביעת סכומים אישיים. הטעם עשוי לחול בקרן חדשה אם גוביה מפעילים שיקול דעת כזה.",
+    "sources": [
+      {
+        "ref": "yd-256-4",
+        "quote": "לפי שאינו דבר קצוב, וצריכין לעיין על כל אחד ואחד",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "1e064ca30f1ba8d428ffe44e0c77922edcd2c4d473e26c13732802edff8ec2c2",
+        "volume": "yd2",
+        "page": 255,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "bec4401abca0fcdf7a746e728431d2023eb5d110606c4e72d4876eedc2832157"
+  },
+  "yd-259-2": {
+    "cat": "G",
+    "en": "He reasons that voluntary gifts can follow settled usage even among lay donors. For furnishings, establish a practice covering those gifts before inferring the donor’s intent.",
+    "he": "לשיטתו בנדבות מועיל מנהג קבוע אפילו של בעלי בתים. בריהוט יש לברר אם נוהג כזה מקיף גם תרומות אלו לפני שמסיקים את דעת הנותן.",
+    "sources": [
+      {
+        "ref": "yd-259-10",
+        "quote": "אם הוא רק מנהג קבוע – הוי מנהג",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "448e8cf12680604f61277dcfe10ead1e5d70fa47e48ed4738172fa41477a8c88",
+        "volume": "yd2",
+        "page": 269,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "5fa54b96801ec4cce8b2b464451849f8f5b8a2e2b096d7a1ef9c81a719f8e646"
+  },
+  "yd-279-3": {
+    "cat": "G",
+    "en": "He questions the reliability of proofreading after three errors even at separate times. Four discovered together already meet that test, distinct from errors per sheet.",
+    "he": "הוא מערער על אמינות ההגהה בשלוש טעויות אפילו בזמנים נפרדים. ארבע שנמצאו יחד מקיימות מבחן זה, בנפרד מדין מניין הטעויות ביריעה.",
+    "sources": [
+      {
+        "ref": "yd-279-15",
+        "quote": "אם נמצא שלוש טעיות אפילו שלא ביחד",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "aa5773da3e82b8fdb5196c11ac5d8d41f349e813019d8f2823fcb591eb36ae89",
+        "volume": "yd2",
+        "page": 359,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "7046c7cd212a0a22813e91f181d01e183c06a20e8bb33f86b8b936116d05700f"
+  },
+  "yd-279-5": {
+    "cat": "G",
+    "en": "He quotes the concern about patchy writing and Rema’s report of scribal repair. Four omissions causing the same visible compression preserve the concern without erasing that practice.",
+    "he": "הוא מביא את חשש הכתב המנומר ואת עדות הרמ״א על מנהג הסופרים לתקן. דילוג ארבע שורות היוצר דוחק ניכר דומה משמר את החשש בלי לבטל את המנהג.",
+    "sources": [
+      {
+        "ref": "yd-279-16",
+        "quote": "מפני שממעט הכתב ומיחזי כמנומר",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "b6191fc2021931fa8887ae96404a4ecb33a90c09e2c9ac015eb6858a403eb5df",
+        "volume": "yd2",
+        "page": 359,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f58dc178cbbeb2106c1844c0917d1fb3591e4c4c8d57c0c6b765436df26ce62e"
+  },
+  "yd-280-2": {
+    "cat": "G",
+    "en": "He reads the three as columns and objects to replacing sound sheets. On that reading one damaged sheet could be replaced alone. A matching spare helps appearance but is not the basis of his argument.",
+    "he": "הוא מפרש ששלושה הם עמודים ומתנגד להחלפת יריעות טובות. לפי זה אפשר להחליף יריעה פגומה לבדה. התאמת היריעה החלופית מסייעת למראה אך אינה יסוד טיעונו.",
+    "sources": [
+      {
+        "ref": "yd-280-15",
+        "quote": "אבל לא להחליף יריעה טובה בשביל יריעה אחרת המקולקלת",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "964b0f04a4129a69df734c04c9befa8703f6ad20b24c8033fbc50a933bc53669",
+        "volume": "yd2",
+        "page": 362,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f90232653cdae24323b45446c48560764380682db4adecf950fd8a07baea1b85"
+  },
+  "yd-286-6": {
+    "cat": "G",
+    "en": "Section 30 treats the posts as roof supports only. Sections 37 and 40 distinguish openings made for passage from one for unloading, even where a real entrance is seldom used. If the posts already frame a finished entrance intended for passage, that points beyond mere support. A plan to construct a gate later does not establish a present entrance.",
+    "he": "בסעיף ל הפצימין משמשים לתמיכה בלבד. סעיפים לז ומ מבחינים בין פתח שנעשה להילוך לפתח לפריקת משאות, גם כשממעטים להשתמש בפתח ממש. אם העמודים כבר תוחמים פתח גמור המיועד להילוך, יש להם תפקיד מעבר לתמיכה. תכנית להתקנת שער בעתיד אינה מוכיחה שיש פתח כעת.",
+    "sources": [
+      {
+        "ref": "yd-286-40",
+        "quote": "דדווקא פתח שנעשה להילוך הוה פתח לעניין מזוזה",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "26b61fdb47db6d20fee37b1d6afacb82fbd75fb1a1256e53dcc15d16c8955a10",
+        "volume": "yd2",
+        "page": 377,
+        "column": "l"
+      },
+      {
+        "ref": "yd-286-30",
+        "quote": "להעמיד התקרה הם עשויין",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "13320db107a6af05b93aa3c3bb9a6820370c9c798db2d3f0a0e1bc2ebbcab0e8",
+        "volume": "yd2",
+        "page": 376,
+        "column": "r"
+      },
+      {
+        "ref": "yd-286-37",
+        "quote": "הואיל ונעשו לכניסה ויציאה",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "37e33c2bd54b725569a5db72e969d14e9124004e4a9284344c89fad1a7f8060f",
+        "volume": "yd2",
+        "page": 377,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "bbaf05aa345c90b2f1b209403f5041b97f8dccf14b59615a52a245692073a35c"
+  },
+  "yd-295-4": {
+    "cat": "G",
+    "en": "He links penetration by roots with grafting. Another material allowing the same rooting would raise that concern. Water permeability alone would not show it.",
+    "he": "הוא קושר השתרשות להרכבה. חומר אחר המאפשר השתרשות דומה יעורר אותו חשש. חדירות למים לבדה אינה מוכיחה זאת.",
+    "sources": [
+      {
+        "ref": "yd-295-9",
+        "quote": "מפני שנשרש בה והו\"ל מרכיב ירק באילן",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "45522d405e3abcfabcb2ba01a96c735c679fd9725961904d4c90432fefe320c0",
+        "volume": "yd2",
+        "page": 403,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9c8530eb3951a3b200fb80503bfcc2da2c242481cfe640407e4057e2462a061f"
+  },
+  "yd-296-33": {
+    "cat": "G",
+    "en": "His three-row explanation asks whether a recognizable vineyard remains. Removing both inner rows would leave six cubits between the outer two. The geometry supports an analogy only if both inner rows can be disregarded together.",
+    "he": "הסברו בשלוש שורות בוחן אם תישאר תמונת כרם. השמטת שתי הפנימיות משאירה שש אמות בין החיצוניות. החשבון תומך בהשוואה רק אם אפשר להתעלם משתיהן יחד.",
+    "sources": [
+      {
+        "ref": "yd-296-55",
+        "quote": "דעדיין ישאר תמונת כרם",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "2343061549e0d8c1e4341c7aad62816057fd3a294bef9d987f89a4f5517308c3",
+        "volume": "yd2",
+        "page": 415,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "75ca9fee5abf500a4a4d0755fcce6fbc3eccdf703763c7c145e3d7c212c165f7"
+  },
+  "yd-297-23": {
+    "cat": "G",
+    "en": "He requires genuine intent to test the field. Where a single furrow is a normal harvest crop, observers could still read the planting as mixed even if the farmer intended a test.",
+    "he": "הוא מצריך כוונה ממשית לבדוק את השדה. במקום שתלם אחד רגיל לגידול לשם יבול, הרואים עלולים לראות בזריעה ערבוב גם כשהחקלאי התכוון לבדיקה.",
+    "sources": [
+      {
+        "ref": "yd-297-39",
+        "quote": "צריך שתהא כוונתו דווקא לבדוק את השדה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "f075d986042bf12182dbef9eba357313b2a038c7acad25782c8b26062355d39b",
+        "volume": "yd2",
+        "page": 426,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "4ea8129aaa87d56227834af48923e7bd8eedb4a315bdf4db40ceaca66eb13e46"
+  },
+  "yd-297-26": {
+    "cat": "G",
+    "en": "He quotes the reason of tangled leaves and says the number three is not essential. Applying it to an unnamed crop still requires comparable visible intermingling.",
+    "he": "הוא מביא את טעם הסתבכות העלים וכותב שמניין שלושה אינו דווקא. ההרחבה למין אחר זקוקה לדמיון במראה הערבוב.",
+    "sources": [
+      {
+        "ref": "yd-297-42",
+        "quote": "מפני שמינים אלו עלים שלהם ארוכים ונמשכים ומסתבכים",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "784c991054b0a65800ee819cdf2e425270636cf3e6a72a8223bd1cef51540adf",
+        "volume": "yd2",
+        "page": 426,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "b401b5dfc33ae7a5231f464ae6ebe97075a11540cb42c97c7d2187b08abdaaba"
+  },
+  "yd-297-34": {
+    "cat": "G",
+    "en": "He permits more than five with striking visual separation, such as distinct circles. A larger bed might provide such separation, but its extra area alone is no stated test.",
+    "he": "הוא מתיר יותר מחמישה בהיכר גדול כגון עיגולים נפרדים. ערוגה גדולה עשויה לאפשר היכר כזה, אך אין כאן מבחן של תוספת שטח בלבד.",
+    "sources": [
+      {
+        "ref": "yd-297-57",
+        "quote": "ולכן בהיכר גדול כגון לזרוע כל מין בעיגול",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "6e9a33790b487ec4d2371e11bebd0c07c05c8213c2c53666c75cf6fa361226e0",
+        "volume": "yd2",
+        "page": 429,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f744883443e1b06f569ba4ecb7d441c8661d4dca4f0982b34f7b18b6c0679262"
+  },
+  "yd-300-4": {
+    "cat": "G",
+    "en": "Under the restrictive view he cites, a side opening that allows independent removal resembles the two shirts. He also reports a lenient practice that does not adopt this restriction.",
+    "he": "לפי הדעה האוסרת שהוא מביא, פתיחה בצד שמאפשרת הפשטה נפרדת מקרבת את המקרה לשני חלוקים. הוא מציין גם מנהג להקל שאינו מקבל את החומרה.",
+    "sources": [
+      {
+        "ref": "yd-300-24",
+        "quote": "דמאחר דא\"א לפשוט התחתונה בלא העליונה הוי כחיבור",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "d6010e47b319e7bf463551c312442f9c860184b311fb2adafb9418e1e64e43ce",
+        "volume": "yd2",
+        "page": 440,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "96e73980fa8d91209646d55dca9074ab274076b61b10b1e98f48dd70081da444"
+  },
+  "yd-320-5": {
+    "cat": "G",
+    "en": "He tests whether the owner may sell before the ruler takes his share. If every animal remains encumbered in that sense, reducing the share to a twentieth need not remove the ruler’s stake.",
+    "he": "הוא בוחן אם הבעלים רשאי למכור לפני נטילת חלק השר. אם כל בהמה נשארת כפופה לזכות כזו, הקטנת החלק לאחד מעשרים אינה מבטלת בהכרח את אחיזת השר.",
+    "sources": [
+      {
+        "ref": "yd-320-8",
+        "quote": "כשאין רשות להישראל למכור שום בהמה עד שיקח השר חלקו",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "9681e761a86a55a3430bed1ce0f03c1f8a5d45f0b74b1fb60a4fab94d9f7f270",
+        "volume": "yd2",
+        "page": 484,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "165a1906b7ff10f631d9dbd92e726ad7b42844f0d6d8a7974a92f1839067a83c"
+  },
+  "yd-331-89": {
+    "cat": "R",
+    "en": "He expressly omits these laws and points to a separate treatment. The digital text of HeAtid, Zeraim that we checked ends with the laws of terumah in chapter 91. We found no ruling there on moving from the tree to a ladder at the same height.",
+    "he": "הוא משמיט כאן את הדינים במפורש ומפנה לחיבור אחר. הנוסח המקוון של ערוך השולחן העתיד, זרעים, שנבדק מסתיים בסימן צא בדיני תרומה. לא מצאנו בו הכרעה במעבר מן העץ לסולם באותו גובה.",
+    "sources": [
+      {
+        "ref": "yd-331-1",
+        "quote": "על כן נמנעתי מלכותבן פה",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "5155f1677fcb90f992b2a49eb9e479a9bf7c7fb06de1b99560471a774a0a0541",
+        "volume": "yd2",
+        "page": 515,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "b1018a0f6ee2aaa8bc1157732e58ea1f037ce85e4b6da2f11df83634ba5e91d6"
+  },
+  "yd-331-117": {
+    "cat": "G",
+    "en": "YD 331 refers the reader elsewhere. In CM 290 he records a disputed allowance for a guardian to sell untithed produce with notice. A written acknowledgment could document notice. Extending that allowance to ordinary sales requires another argument.",
+    "he": "ביו״ד של״א המחבר מפנה לחיבור אחר. בחו״מ רצ הוא מביא היתר שנוי במחלוקת לאפוטרופוס למכור טבל בהודעה. אישור בכתב עשוי לתעד הודעה. החלת ההיתר במכירה רגילה טעונה ראיה נוספת.",
+    "sources": [
+      {
+        "ref": "cm-290-29",
+        "quote": "ויודיע להקונים שהוא טבל",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "18296a2647785d4a7c3bd274f796cfa2709ada3f8b5060bc582cd1704ea3a80c",
+        "volume": "cm2",
+        "page": 246,
+        "column": "r"
+      },
+      {
+        "ref": "yd-331-1",
+        "quote": "על כן נמנעתי מלכותבן פה",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "5155f1677fcb90f992b2a49eb9e479a9bf7c7fb06de1b99560471a774a0a0541",
+        "volume": "yd2",
+        "page": 515,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "d37228c8e93a10f7da9675f394c5ebc82adfed079cd187202279b5d7c50aa790"
+  },
+  "yd-335-4": {
+    "cat": "G",
+    "en": "He expressly calls the timing advice and stresses prayer. Knowing about evening deterioration may help if it leads the visitor to pray, but knowledge alone does not achieve that aim.",
+    "he": "הוא מגדיר את זמני הביקור כעצה ומדגיש תפילה. ידיעת ההחמרה בערב עשויה להועיל אם תביא לבקשת רחמים, אך הידיעה לבדה אינה משיגה מטרה זו.",
+    "sources": [
+      {
+        "ref": "yd-335-8",
+        "quote": "ואין זה איסור אלא עצה בעלמא",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "1cf7b5e06b4e174c95a43731d15d26d39e0f13f828d7fee2d87e321dff079b6f",
+        "volume": "yd2",
+        "page": 526,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "12c2ce854489fadb173f6f02ba553961bebec3579d664cba34dae885d2428e5f"
+  },
+  "yd-378-1": {
+    "cat": "G",
+    "en": "He distinguishes a genuine gift from an exchange owed by agreement. A colleague’s freely provided meal could therefore serve the purpose without resolving who must organize it.",
+    "he": "הוא מבחין בין מתנה ממש לתמורה המתחייבת מתנאי. לכן ארוחה שעמית נותן ללא תנאי עשויה להשיג את המטרה בלי להכריע מי חייב לארגן אותה.",
+    "sources": [
+      {
+        "ref": "yd-378-2",
+        "quote": "אין זה כפרעון חוב, אלא מתנה בעלמא ושרי",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "373e398be53c38f12dc194cb41b0c97840b9b2e5ea4f30c91a90fe85896ba047",
+        "volume": "yd2",
+        "page": 579,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "a5741c1c507204807650dd8e5fc3610a539722799a0e5a34032ae6fffe9e2cd6"
+  },
+  "yd-379-4": {
+    "cat": "G",
+    "en": "He expressly includes many diners when all are mourners. Four fit that wording. The privacy classification concerns the added blessing on Shabbat.",
+    "he": "הוא כולל במפורש סועדים רבים כשכולם אבלים. ארבעה נכללים בלשון זו. הגדרת הצנעה נוגעת לברכה הנוספת בשבת.",
+    "sources": [
+      {
+        "ref": "yd-379-4",
+        "quote": "או אפילו אוכלים הרבה רק שכולם אבלים",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "c707dcd1393b9c50e9dc3f1d614ceb8116659f29d11add0c9d6ed98f00111a76",
+        "volume": "yd2",
+        "page": 581,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "6f6bbde59fb85339607a285e5c805435f6a503538a9c1799be1f13f07cdfe8a9"
+  },
+  "yd-380-21": {
+    "cat": "G",
+    "en": "He separates a shared enterprise from separate traders sharing premises. Two active partners could still make a third partner’s business visibly open if the public identifies the shop with all three.",
+    "he": "הוא מבדיל שותפות בעסק מסוחרים נפרדים החולקים מקום. פעילות שניים עשויה להציג גם את עסק השלישי כפתוח אם הציבור מזהה את החנות עם שלושתם.",
+    "sources": [
+      {
+        "ref": "yd-380-29",
+        "quote": "שהחנות פתוחה שהכל יודעים שהיא של האבל",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "48411dcf279a9db9fd752034bb0fbbb3eb94c9a7ffd0b57a3ff672e761160386",
+        "volume": "yd2",
+        "page": 586,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "2f1e8ca1c3634422f1e262d8ae55f0ac50690614af7ea403ea3b4c853c7b0386"
+  },
+  "yd-400-1": {
+    "cat": "R",
+    "en": "He expressly questions extrapolation from Rabbenu Tam because of his exceptional prominence. Even weekly ark opening would require showing why everyone would understand the absence as mourning.",
+    "he": "הוא מסופק במפורש בלימוד מרבנו תם בשל מעמדו החריג. גם בפתיחת הארון מדי שבת צריך לבאר מדוע יכירו הכול שההיעדרות נובעת מאבלות.",
+    "sources": [
+      {
+        "ref": "yd-400-8",
+        "quote": "ואם יש ללמוד מרבינו תם על איש אחר צריך עיון",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "7df774245536f04cc6b0536bedce45cd9452b599c92b555305b2352c5383d42b",
+        "volume": "yd2",
+        "page": 609,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "7d9baf26520187a4aaa5774507cd0e188e30b97cc3c7416149f75f988558cae2"
+  },
+  "cm-3-1": {
+    "cat": "G",
+    "en": "Compulsory jurisdiction requires at least one judge with legal judgment. Adding two novices still leaves none. Acceptance by the parties is a separate ground.",
+    "he": "לכפייה דרוש לפחות דיין אחד בעל שיקול דעת בדין. הוספת שני חסרי ניסיון עדיין משאירה את ההרכב בלי דיין כזה. קבלת הצדדים היא מסלול נפרד.",
+    "sources": [
+      {
+        "ref": "cm-3-1",
+        "quote": "לפחות אחד שיודע דינים ויש לו שיקול הדעת",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "73d61f4c5f5c646be854a8b982129ad8869fc14409897f38feb77e9336199a8f",
+        "volume": "cm1",
+        "page": 12,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "80bc4cdd4e6850686bae426e2dbc88510c07ef4e767e4b7750116935941d4651"
+  },
+  "cm-7-8": {
+    "cat": "G",
+    "en": "The danger is a reflex to contradict a colleague. A silent observer outside deliberations gives the judge nothing to rebut. Silence alone does not establish that the observer has no influence.",
+    "he": "החשש הוא לנטייה לסתור את החבר. צופה שותק שאינו שותף לדיון אינו מציג טענה לסתירה. השתיקה לבדה אינה מוכיחה שאין לו השפעה.",
+    "sources": [
+      {
+        "ref": "cm-7-17",
+        "quote": "לב כל אחד יטה לסתור דברי חבירו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "e613be8a886609791be6c9a01f76c47efe4ac4c15ea6cd09c8785f7ca1c28f60",
+        "volume": "cm1",
+        "page": 21,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "e4bfba5126fd9f9d0807835c43b04766373bd6112bf19ac6e2ba672bed712ed8"
+  },
+  "cm-11-3": {
+    "cat": "G",
+    "en": "Reliance turns on what the neighbors know about direct notice. If the closure rules out contact and he returns tonight, their reason to leave the message undelivered weakens.",
+    "he": "ההסתמכות תלויה בידיעת השכנים אם תהיה הודעה ישירה. אם החסימה שוללת מפגש והוא חוזר הערב, נחלש הטעם לחשוש שלא ימסרו לו.",
+    "sources": [
+      {
+        "ref": "cm-11-5",
+        "quote": "דהא יודעים שהשליח ב\"ד לא יראה אותו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "a817e9caac2aa87aa0928cc7e472f0b2379d647d85586840b30efd7282591686",
+        "volume": "cm1",
+        "page": 25,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9d776953ac7992af2b85cae17879c927cea53ceb9e7ccf391422fd92638e84cf"
+  },
+  "cm-18-1": {
+    "cat": "G",
+    "en": "Community delegates need an advance stipulation to decide by majority. Merely reducing their number to three would still leave two votes short of unanimity.",
+    "he": "מבוררי הציבור צריכים להתנות מראש כדי להכריע ברוב. גם אם מספרם ירד לשלושה, שני קולות עדיין אינם הסכמת כולם.",
+    "sources": [
+      {
+        "ref": "cm-18-4",
+        "quote": "צריכים להתנות קודם ישיבתם בעסק זה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "cf0c8f83d7cc2cb9c2b749ce6b1c5779fcd587276facf9512583b7d1bfa758e1",
+        "volume": "cm1",
+        "page": 38,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "83c8b4f5820f1b9ed7d0b05f4b2d9b6c83087d9542cb47c56a19600952966c8d"
+  },
+  "cm-28-25": {
+    "cat": "G",
+    "en": "Imminent travel permits immediate testimony in the defendant’s absence only if no time remains to wait. With a day available, try to summon a local defendant while an answer is still possible.",
+    "he": "ביציאה לדרך מקבלים עדות מיד שלא בפני הנתבע כשאין פנאי להמתין כלל. אם נותר יום ויש שהות לתשובה, יש מקום לשלוח תחילה לנתבע שבעיר.",
+    "sources": [
+      {
+        "ref": "cm-28-24",
+        "quote": "שאין להם פנאי כלל להמתין מקבלים מיד שלא בפניו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "69cc043c0222dc6d521b0bd2b4714b3d975875de5618c84aea4fb4c470cf9c5d",
+        "volume": "cm1",
+        "page": 53,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "652c38f1977bf8c5ce9886d0e6fb4ffbed33ea1b54edf5bcc3cba0f99a9672d8"
+  },
+  "cm-29-3": {
+    "cat": "G",
+    "en": "He reconciles the accounts because a witness can misremember company. A joint summons could make the companion more memorable but does not prove attendance.",
+    "he": "הוא מיישב את העדויות משום שהעד עלול לטעות בזהות מי שהיה עמו. הזמנה משותפת עשויה לחדד את הזיכרון, אך אינה מוכיחה נוכחות.",
+    "sources": [
+      {
+        "ref": "cm-29-8",
+        "quote": "דאין העד מדקדק מי היה עמו בשעת העדות",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "c405f951084eb20a3a77cee0f7dab04852bded4bd7043c3ae9910eea169bd9cf",
+        "volume": "cm1",
+        "page": 56,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "c597de11d7b6aacb8dfd594c3e476ef888867ec488b4d4b48bd1654ae721d1fd"
+  },
+  "cm-35-14": {
+    "cat": "G",
+    "en": "The reported exception assumes difficulty securing ordinary witnesses. Guards already watching that spot weaken this premise even when the claimant is certain.",
+    "he": "החריג המובא מניח קושי בהזמנת עדים כשרים. שומרים שכבר משקיפים על המקום מחלישים הנחה זו גם כשטענת התובע ברורה.",
+    "sources": [
+      {
+        "ref": "cm-35-13",
+        "quote": "אין דרך להזמין עדים כשירים על זה ואין פנאי להזמין",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "b0b385777ead224ff6a4afa83f3a385b13345f1429e8eb721e232ff9e8f04ade",
+        "volume": "cm1",
+        "page": 75,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f18a6d8305e1363038c9bfe4567c0e1bf98da01b0ea1d32cb79c8235b862b821"
+  },
+  "cm-41-1": {
+    "cat": "G",
+    "en": "Silence can leave a presumption that the court tore the note. A custody record displaces that presumption even if custody prevents reuse. Equivalence to tearing remains unproved.",
+    "he": "בשתיקה אפשר להניח שבית הדין קרע את השטר כדין. תיעוד שמירתו שולל הנחה זו גם אם השמירה מונעת שימוש חוזר. לא הוכח ששמירה שקולה לקריעה.",
+    "sources": [
+      {
+        "ref": "cm-41-5",
+        "quote": "מסתמא כדין עשו וקרעו השטר",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "10f7e898138d1d190afd8f2038d2debc4afe0f6b5c949e639933498db019b603",
+        "volume": "cm1",
+        "page": 100,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "80df3adafce9157eac6d917cd203d1d40a7fb80e9aba15e002455ec3f8bf3f7e"
+  },
+  "cm-46-11": {
+    "cat": "D",
+    "en": "He explicitly calls for two outsiders to identify the absent signer’s signature. The signer present can then establish his own without also supplying evidence for the other.",
+    "he": "הוא דורש בפירוש שניים מן השוק לקיום חתימת הנעדר. כך העד הנוכח מקיים את חתימתו בלי להשתתף בקיום חתימת חברו.",
+    "sources": [
+      {
+        "ref": "cm-46-16",
+        "quote": "צריך שנים מן השוק להעיד על חתימת ידו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "2b8f56f9edb4e60906be14c34fa8dd0e0cc1b509defb2016432bae8423edb383",
+        "volume": "cm1",
+        "page": 120,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "62eff9e99365d1e634490b1dad0311cc548ebfa6f4419696d0c5df3355d9d9fc"
+  },
+  "cm-67-20": {
+    "cat": "D",
+    "en": "He explicitly allows a traveler to write to the judges transferring all debts and notes. That addresses a letter of transfer, not just a signed inventory.",
+    "he": "הוא מתיר בפירוש להולך בדרך לכתוב לדיינים שהוא מוסר להם את כל חובותיו ושטרותיו. מדובר במכתב מסירה, ולא די להוכיח מכאן שרשימה חתומה מועילה.",
+    "sources": [
+      {
+        "ref": "cm-67-10",
+        "quote": "יכול לכתוב להדיינים שמוסר להם כל חובותיו ושטרותיו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "63668ff263792b86134157ed63b192aab2a3f8182030bf4537c20ea6376e1a11",
+        "volume": "cm1",
+        "page": 177,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "aa525a42bb883ca4075e68a01ef19e50e0fa3db1a9d81ce8bf3b54cdcc29c111"
+  },
+  "cm-72-15": {
+    "cat": "G",
+    "en": "With no oath on the borrower, the test is whether the money buys a replacement on the market. An order today may secure the price while leaving a gap in use. No delivery period is specified.",
+    "he": "כשאין שבועה על הלווה המבחן הוא זמינות תחליף בשוק בדמים המשולמים. הזמנה היום עשויה להבטיח מחיר אך להשאיר פער בשימוש. לא נקבע מועד אספקה.",
+    "sources": [
+      {
+        "ref": "cm-72-17",
+        "quote": "מצוי בשוק לקנותה באותן הדמים שהמלוה משלם",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "cf088d8dd2b64e9ef02dd33a8cc85470d814cea79523ea91c397bda23e352ba8",
+        "volume": "cm1",
+        "page": 192,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "a4a4c9a4de78f6da3739a1b01055a6dc2d5d748d5f4dcf57ff3f4dd033595b38"
+  },
+  "cm-81-1": {
+    "cat": "G",
+    "en": "His contrast is between an individual and the public. Three partners acknowledging their own debt do not obviously speak for the public. Their number alone does not answer the plea.",
+    "he": "הוא מבחין בין יחיד לציבור. שלושה שותפים המודים בחובם הפרטי אינם בהכרח דוברים בשם ציבור. מספרם לבדו אינו מכריע בטענת השטאה.",
+    "sources": [
+      {
+        "ref": "cm-81-14",
+        "quote": "שאין דרך הציבור להשטות",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "bf5970a86d76b622c89fc3d8868ca85ce579e67c91cefee399f6823eb8d4d8f1",
+        "volume": "cm1",
+        "page": 237,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "34cfdad96434a2c30d257a7666a27727db6f7a5bcff0fe581fef5fd75768e8ac"
+  },
+  "cm-91-2": {
+    "cat": "G",
+    "en": "He separates death before and after contradictory claims. One view he cites dispenses with the worker’s oath because only one payment remains. A waiver fits that reason even if it leaves the contradiction intact.",
+    "he": "הוא מבחין אם הייתה הכחשה בחיים. לדעה שהוא מביא הפועל פטור משבועה משום שנותר תשלום אחד. ויתור מתאים לטעם זה גם כשההכחשה עומדת בעינה.",
+    "sources": [
+      {
+        "ref": "cm-91-3",
+        "quote": "כיון שאינו משלם רק תשלום אחד",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "3cf61ea537209006e92c99f11f9a10ad796caf850ec1b8421b75d16d574587a6",
+        "volume": "cm1",
+        "page": 279,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "d315044d67728f230316a8d7a3a844d3898eaf7607d8243a1795fd9474f9ad4b"
+  },
+  "cm-97-2": {
+    "cat": "G",
+    "en": "His permission requires familiarity to have removed distress and shame as well as absence of intent to cause them. An unavoidable route may explain intent while leaving embarrassment unchanged.",
+    "he": "ההיתר שלו דורש שההרגל יסלק צער ובושה וגם שלא תהיה כוונה לגרמם. דרך הכרחית עשויה להסביר את הכוונה גם אם הבושה בעינה.",
+    "sources": [
+      {
+        "ref": "cm-97-2",
+        "quote": "והורגל בכך עד שאין לו צער ובושה מזה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "1e2d48feca9f4a74abd480e9570350ff3b82e426f19d9f9d02642f5e2c74adae",
+        "volume": "cm1",
+        "page": 297,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "0abf075b87e7ad7a4f56eda0cdc8fa0d244c20edf3eb7fea2db2c392a61c2fee"
+  },
+  "cm-103-2": {
+    "cat": "D",
+    "en": "He expressly distinguishes an enlarged panel agreed on by the parties. With five such appraisers, three votes do not control unless majority voting was specified.",
+    "he": "הוא מבחין במפורש בהרכב מורחב שהצדדים הסכימו עליו. בחמישה שמאים כאלה אין שלושה מכריעים אלא אם פורש שילכו אחר הרוב.",
+    "sources": [
+      {
+        "ref": "cm-103-5",
+        "quote": "אין הולכין אחר הרוב אא\"כ פירשו שילכו אחר הרוב",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "ccd4684232927a4830b99cd91730b90318ec587f4bcf68364ace037a3ff892af",
+        "volume": "cm1",
+        "page": 313,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "e450e5abd0a49bf321c2700b9c307ae8223d49af185eb6fcd1b3405fa7fa6abc"
+  },
+  "cm-104-5": {
+    "cat": "G",
+    "en": "Even for coins he allows the earlier lender to prevail if witnesses establish the facts. A dated list may assist identification but does not itself put those coins in the borrower’s hands at the required time.",
+    "he": "גם במטבעות הוא מאפשר לראשון לזכות אם יתברר הדבר בעדים. רשימה מתוארכת יכולה לסייע בזיהוי בלי להוכיח לבדה שהמטבעות היו אז בידי הלווה.",
+    "sources": [
+      {
+        "ref": "cm-104-12",
+        "quote": "ואם אפשר לברר בעדים זכה הראשון",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "49d839d5108d9168eb428793b06ddf6fba41526e49fc6599bb46f833de23590b",
+        "volume": "cm1",
+        "page": 319,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "adbd56614e1fd80b358080240231d37b8f13d7e6b2635147db667f94f7fab7af"
+  },
+  "cm-121-1": {
+    "cat": "G",
+    "en": "He tests negligence at handover. A new danger arising only after a safe dispatch weakens that charge. His separately cited emergency concerns all roads, and its timing relative to dispatch matters.",
+    "he": "הוא בוחן פשיעה בתחילת המסירה. סכנה שהתחדשה רק לאחר משלוח בטוח מחלישה טענה זו. מקרה החירום שהוא מביא בנפרד עוסק בכל הדרכים, ויש לברר את עיתויו ביחס למשלוח.",
+    "sources": [
+      {
+        "ref": "cm-121-2",
+        "quote": "מפני שתחלת נתינתו היתה בפשיעה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "085b7cd7ee65d64b4fd845a17b583b4defaeac903e93cfd00037baab385fb33c",
+        "volume": "cm1",
+        "page": 360,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9e9bc03fec2e8eaaef7704585bcf629cf6b696e5a5e9546993fe625ee6d407e5"
+  },
+  "cm-129-2": {
+    "cat": "G",
+    "en": "He distinguishes volunteering the assurance from answering an inquiry, but grounds liability in lending on that advice. A truly irrevocable prior commitment weakens that causal link.",
+    "he": "הוא מבחין בין יוזמת הממליץ לתשובה לשאלה, אך תולה את החיוב בכך שההלוואה נעשתה על פיו. התחייבות קודמת שאי אפשר לחזור ממנה מחלישה קשר זה.",
+    "sources": [
+      {
+        "ref": "cm-129-3",
+        "quote": "כיון שעל פיו הלוהו ואין לך גרמי גדול מזה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "b507a5950c8eacee28c718e145f4cd58e40d74b0ba238b13d27b301c09c141e3",
+        "volume": "cm1",
+        "page": 388,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "3a91600ad7a520b7cecfc5472c131d1e46461a5dceb91f004a148a07d50a5da1"
+  },
+  "cm-143-1": {
+    "cat": "G",
+    "en": "For thirty days he requires a credible account of ignorance while lodging elsewhere. He cites a narrower view confined to crowded village fairs. A sixty-day stay would require that explanation throughout.",
+    "he": "בשלושים יום הוא מצריך הסבר לאי הידיעה כשהמערער לן בבית אחר. הוא מביא דעה המצמצמת לשוק כפרי צפוף. בהרחבה לשישים יום ההסבר נדרש לאורך כל התקופה.",
+    "sources": [
+      {
+        "ref": "cm-143-2",
+        "quote": "הייתי טרוד בשוק ולא ידעתי שהיית מחזיק בביתי",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "b62202dd5de238a13866fbc060f345bd1defccf0ea5300c36aa6eb6b018cc1dd",
+        "volume": "cm1",
+        "page": 420,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "d1ece8db2cee2f5f4a0431055ee96dcd98b6a233cdd669738edfe0aaf48637f0"
+  },
+  "cm-155-7": {
+    "cat": "G",
+    "en": "Padding addresses only one rationale. Noise remains relevant, but he assumes proper separation prevents harm from a hand mill. An extra distance for unusual noise would require further support.",
+    "he": "הריפוד עונה לטעם אחד בלבד. הקול עדיין חשוב, אך הוא מניח שהרחקה כדין מונעת נזק בריחיים של יד. תוספת מרחק בגלל רעש חריג טעונה ראיה.",
+    "sources": [
+      {
+        "ref": "cm-155-8",
+        "quote": "או כדי שלא יבהילנו בקול הרחים",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "39d376241e5c3c180287f1e234cefe092ac6f8d5e0ac67270aa0296194bb42ef",
+        "volume": "cm1",
+        "page": 457,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "ce5de5df15441d850680eceef3e63cd34e79a93fc7a74a1cf79438d62c7022f5"
+  },
+  "cm-155-36": {
+    "cat": "G",
+    "en": "He measures how long smoke lingers. Evening recurrence alone leaves that unknown. For shorter exposure, he reports disagreement about whether there was a right to object whose nonuse could show consent.",
+    "he": "הוא בוחן כמה זמן העשן שוהה. עצם החזרה בכל ערב אינה קובעת את המשך. בחשיפה קצרה יותר הוא מביא מחלוקת אם קיימת זכות מחאה ששתיקה לגביה עשויה להעיד על מחילה.",
+    "sources": [
+      {
+        "ref": "cm-155-30",
+        "quote": "אם שוהה רוב היום נקרא עשן תדיר",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "8a4950bf9b9dee0bcba46f8c0a260b59de035a6ccb22a8f28f6349b7c38209ca",
+        "volume": "cm1",
+        "page": 461,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "2104a9902e1404800450a10392b37fa6266ee2b5fc2a4879b4d904a89792c412"
+  },
+  "cm-156-5": {
+    "cat": "R",
+    "en": "He quotes the rule allowing a competing establishment opposite an existing one. Whether an entrance location that intercepts every customer changes that rule is left open here.",
+    "he": "הוא מצטט את הדין המתיר עסק מתחרה מול עסק קיים. אין כאן הכרעה אם מיקום בפתח המושך את כל הלקוחות משנה את הדין.",
+    "sources": [
+      {
+        "ref": "cm-156-6",
+        "quote": "אינו יכול למונעו ולומר לו אתה פוסק חיי",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "7a2a0e0bec926f746a78ed9794dce9310874fe252b9270a9bccd5bc95ae12b79",
+        "volume": "cm1",
+        "page": 464,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "75da11c953fc42489da30f24aa73d89a4e19659db02fbe2f9dd04e4b5bb06009"
+  },
+  "cm-163-3": {
+    "cat": "G",
+    "en": "He treats the historical threats individually. Under the danger view, a nearby market would matter if everyone at risk could actually obtain enough bread there.",
+    "he": "הוא מבחין בין העלילות לפי נסיבותיהן. לשיטה התולה בסכנה יש משמעות לשוק סמוך אם כל הנתונים בסכנה יכולים להשיג בו די לחם בפועל.",
+    "sources": [
+      {
+        "ref": "cm-163-13",
+        "quote": "ודבר זה תלוי לפי העניין והעלילות אינן שוות",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "3ddd0d0c6c4c34ec8499e4c75d6e15631c896964f7360e9b3705fcd22f458e32",
+        "volume": "cm1",
+        "page": 478,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "7fd6995e1e5c05b0c640d67a8fd7694d9cc1d7ca39afe2eba4d5c89c7d5f53b2"
+  },
+  "cm-171-3": {
+    "cat": "G",
+    "en": "He explains that hiring for a full day wastes money on a smaller task. Thirty-five trees requiring a full day avoid that waste, though he still states thirty-six as the orchard measure.",
+    "he": "הוא מסביר ששכירת פועל ליום שלם מפסידה את בעל המלאכה הקטנה. שלושים וחמישה אילנות המצריכים יום שלם מונעים הפסד זה, אף שהוא נוקב בשיעור של שלושים ושישה.",
+    "sources": [
+      {
+        "ref": "cm-171-4",
+        "quote": "שהוא שיעור עבודת אדם ביום אחד",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "241a84bb8bfbcca82fe86d1ebd4b95f75f2185a2a9fb55f1ddbe7c16f026ff0c",
+        "volume": "cm1",
+        "page": 485,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9fd4e12033a6c3e53929b147232a0c2bf2eaaf7872674e231fcca9767ed7023c"
+  },
+  "cm-171-8": {
+    "cat": "G",
+    "en": "He divides time for movable items that cannot be used together. If only the same hour is useful, alternating days could allocate that hour, assuming the book follows the ordinary rule for movables.",
+    "he": "הוא מחלק זמני שימוש במיטלטלין שאי אפשר להשתמש בהם יחד. אם רק אותה שעה מועילה, חלוקה לימים עשויה להקצות אותה, בהנחה שדין הספר כשאר מיטלטלין.",
+    "sources": [
+      {
+        "ref": "cm-171-11",
+        "quote": "ואם הוא דבר המטלטל שא\"א להשתמש בו כאחד",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "413d73f10d323bddf5b31b7144db6b14d568de7bdd4b08001edf70a0da7672cc",
+        "volume": "cm1",
+        "page": 487,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "28b4055632cb42c71b6742bf71d225d1fb74e6ed89fd4a701ce950b42f4088c9"
+  },
+  "cm-179-1": {
+    "cat": "G",
+    "en": "The holder needs proof for a larger share when witnesses can identify the partnership goods still held before division. On those assumptions, the same presumption would yield thirds rather than a half for the holder.",
+    "he": "המחזיק צריך ראיה לחלק גדול יותר כשעדים מזהים בידו את סחורת השותפות לפני חלוקה. בהנחות אלה אותה חזקה מובילה לשליש לכל אחד, גם למחזיק הטוען למחצית.",
+    "sources": [
+      {
+        "ref": "cm-179-1",
+        "quote": "אינו נאמן אלא חולקין בשוה עד שיביא ראיה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "fece7bbe014d71abb6da0a530104dbbc0bfb3d2d069376ddc6626f0737ff2557",
+        "volume": "cm1",
+        "page": 528,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f83ff9978af2f0626b1962923dd72baa0d21a570ac1b10f5952ee93465413e8c"
+  },
+  "cm-182-3": {
+    "cat": "G",
+    "en": "He distinguishes express instructions from matters left to discretion in a sale. If cash was an express condition, the recipient’s agreement to goods does not show the principal authorized that change.",
+    "he": "הוא מבחין במכר בין הוראות מפורשות לפרטים שנמסרו לשיקול הדעת. אם מזומן היה תנאי מפורש, הסכמת המקבל לסחורה אינה מוכיחה שהמשלח אישר את השינוי.",
+    "sources": [
+      {
+        "ref": "cm-182-17",
+        "quote": "במה שדיבר עמו מפורש שיעשה כך וכך והשליח שינה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "74e82a9ea5f1853537990b5cab3314f9e6a0f8e5430585b49048fa7b175c790e",
+        "volume": "cm1",
+        "page": 534,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9be6a9df62e63e20f3d0c05f100fb1083d9e88e4dd1d0dfa7b1ad56bbca04acf"
+  },
+  "cm-198-5": {
+    "cat": "G",
+    "en": "He cites Sema on the rarity of other mishaps and records the later objection to exceptions altogether. Frequent theft undermines the first approach to the exception even in a fireproof store.",
+    "he": "הוא מביא את הסמ״ע על נדירות אונסים אחרים ואת הסתייגות האחרונים מעצם החריגה מהתקנה. גניבות שכיחות מחלישות את הבסיס להקלה לפי הסמ״ע גם במחסן חסין אש.",
+    "sources": [
+      {
+        "ref": "cm-198-5",
+        "quote": "וכן שארי אונסין אם לא שכיחא בשם",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "3ded084b95df9d593e26f60db9165843e6d958d255742b61046f7031004fbc52",
+        "volume": "cm2",
+        "page": 21,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "a55a371f3b11a6f77030858de37deb2b2a777d94f98944008e4d9f64570d0729"
+  },
+  "cm-207-4": {
+    "cat": "G",
+    "en": "An earlier statement can lapse at closing, but compelling evidence of an exclusive purpose matters. Writing could prove the earlier words without proving the sale depended on that purpose.",
+    "he": "אמירה מוקדמת עלולה לאבד תוקף בשעת המכר, אך אומדנה מוכחת שהמכר תלוי רק באותה מטרה חשובה. הכתב עשוי להוכיח מה נאמר בלי להוכיח תלות זו.",
+    "sources": [
+      {
+        "ref": "cm-207-12",
+        "quote": "כיון דבשעת המכר לא אמר כלום אינו חוזר",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "2dc3da7f06a305c5905a456df7f38ccf831e1d3bc3e1c17bc6c2fed7e0786af8",
+        "volume": "cm2",
+        "page": 46,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "42939daa099b306742e34db25673e6a4324ffb31af9f1145e8f2ff97fcd02f90"
+  },
+  "cm-209-2": {
+    "cat": "G",
+    "en": "His examples identify wheat, wine or figs despite unknown quantities. A description covering different leavened foods may still leave the commercial kind uncertain.",
+    "he": "בדוגמאותיו ידוע שמדובר בחיטים, יין או תאנים גם כשהכמות אינה ידועה. תיאור הכולל מאכלי חמץ שונים עשוי להשאיר את מין הסחורה בלתי מסוים.",
+    "sources": [
+      {
+        "ref": "cm-209-1",
+        "quote": "אם היה מינו ידוע אע\"פ שאין מדתו ומשקלו ידוע",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "d97f7ef1bd31bb9f58e80c8c9489d23f5ce60838976a404b36c89e01f64586bb",
+        "volume": "cm2",
+        "page": 56,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "24d73efa2e206fe6bceffaef01caa62dbce1ed5656dd2d034d149df1d4e07121"
+  },
+  "cm-227-10": {
+    "cat": "G",
+    "en": "He links appreciation to the likelihood the buyer wants to keep the bargain. Six still exceeds the five paid, so a smaller rise preserves that inference without binding the buyer.",
+    "he": "הוא קושר את ההתייקרות לסבירות שהקונה רוצה בקיום המקח. גם שש עולה על חמש ששילם, ולכן ההסקה נשמרת בעלייה קטנה יותר בלי לכבול את הקונה.",
+    "sources": [
+      {
+        "ref": "cm-227-13",
+        "quote": "כשהמתאנה נתרצה לקיים המקח ולא לבקש אונאתה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "a5e222e835113aac52bf3e0b786ba372314138cd11f02829e014bc5877730e02",
+        "volume": "cm2",
+        "page": 96,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "8c70a08fcded0a1482e1e7c6cb2b1af0707a2b3fcecfb4d3561e08d8a341d1e1"
+  },
+  "cm-227-12": {
+    "cat": "G",
+    "en": "The one-unit refund follows from the original sixth. Appreciation belongs to the buyer, so rising to seven would leave the original refund intact.",
+    "he": "החזר היחידה נובע מהשתות המקורית. ההתייקרות היא ברשות הקונה, ולכן גם בעלייה לשבע ההחזר המקורי עומד בעינו.",
+    "sources": [
+      {
+        "ref": "cm-227-14",
+        "quote": "וכשהוקר ברשות לוקח הוקר",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "23c6821343e831038dfde7adf938d2a3bab5729fe5c14ad549beb66b4da49567",
+        "volume": "cm2",
+        "page": 96,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "64223e537d380e342d6fa74c4281f736a2c07ff743a27f557ac7a9f8c21f38be"
+  },
+  "cm-232-1": {
+    "cat": "D",
+    "en": "He expressly extends the sale of a hundred nuts to a larger shortfall. Two missing nuts require correction. He separately distinguishes buying a particular sack described by measure.",
+    "he": "הוא מרחיב בפירוש את מכירת מאה האגוזים לחסרון גדול יותר. גם חסרון שניים טעון השלמה. הוא מבחין בנפרד בקניית שק מסוים שתואר במידה.",
+    "sources": [
+      {
+        "ref": "cm-232-1",
+        "quote": "וכן הרבה פחות או הרבה יתר נקנה המקח ומחזיר הטעות",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "7983c13a7491fa64fff61dd4b005a515cc17ec8407fa81234575022ada768259",
+        "volume": "cm2",
+        "page": 110,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "d6f5ae0ea843a43b0e8530185fad2f3c3cc5b645504d2c230c186afea9251457"
+  },
+  "cm-232-5": {
+    "cat": "G",
+    "en": "He contrasts replacing doors with rebuilding a defective wall. A small opening could leave the original structure intact. Reconstructing the wall itself approaches his example of a materially new structure.",
+    "he": "הוא מבחין בין החלפת דלתות לבנייה מחדש של כותל פגום. פתח קטן עשוי להשאיר את עיקר הבית בעינו. בניית הכותל מחדש מתקרבת לדוגמת פנים חדשות.",
+    "sources": [
+      {
+        "ref": "cm-232-10",
+        "quote": "אין זה כפנים חדשות כיון דעיקר הבית קיים",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "386b4b561472874684a4a1756cb19a02c62d969f33cee9704a545d61f0732edd",
+        "volume": "cm2",
+        "page": 112,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "ea7bd1116a9c3a2e9a908c388e694a4f7bd14fa293b398863ae694ea6bf08eb2"
+  },
+  "cm-237-1": {
+    "cat": "G",
+    "en": "He records the bargain exception but prefers the view rejecting it for sales. On his preferred reading, a long journey would not itself authorize displacing a buyer already protected.",
+    "he": "הוא מביא את החריג בקנייה בזול אך מעדיף את הדעה שאינה מחלקת במכר. לשיטתו המועדפת מסע ארוך כשלעצמו אינו מתיר לדחות קונה שכבר מוגן.",
+    "sources": [
+      {
+        "ref": "cm-237-1",
+        "quote": "דלא פלוג רבנן במכר [ש\"ך] ואסור לקנות וכן עיקר",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "10750d6def9ad28c1acdff01d4112beff0edccfa03e4d249e118755d2f2b183e",
+        "volume": "cm2",
+        "page": 126,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "65cbeb6149eb05fc69f4f658db3c6532a4fd80b4b57355ec56c034d7f9166506"
+  },
+  "cm-264-4": {
+    "cat": "G",
+    "en": "He asks whether the owner actually received a benefit from the act. Keeping the animal afloat could meet that test if it enabled its return. He gives no division between rescuers.",
+    "he": "המבחן הוא אם פעולת המציל הביאה טובה לבעלים בפועל. החזקת החמור מעל המים עשויה להספיק אם אפשרה את החזרתו. אין כאן חלוקה בין המצילים.",
+    "sources": [
+      {
+        "ref": "cm-264-7",
+        "quote": "אבל אם הגיע לחבירו טובה ע\"י פעולתו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "87abba10c113588e8e0db2cc368bb0508db9687603abde6f9b2a7dbe44d95c53",
+        "volume": "cm2",
+        "page": 192,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "d566c294811e375688efac37a129dd74d64bd52bc1972858f3c3d60a7ef339ad"
+  },
+  "cm-290-15": {
+    "cat": "G",
+    "en": "He quotes permission to give with court approval but questions its basis and treats reputational benefit separately. Without that benefit, approval alone rests on the very reading he questions.",
+    "he": "הוא מביא היתר לתת ברשות בית דין אך מקשה על מקורו ודן בנפרד בתועלת של שם טוב. בלי תועלת זו ההסתמכות על רשות בלבד תלויה בקריאה שעליה הקשה.",
+    "sources": [
+      {
+        "ref": "cm-290-30",
+        "quote": "אבל ברשות ב\"ד יתן",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "3f7e5bfc7d9cd3ec7d61ccbae52c46bde9c058668cec4bfcc2154f2d0c4a3f6f",
+        "volume": "cm2",
+        "page": 246,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "7adb4beafc2dac5bc0acf554767043d574eb15a675ddba8d4759901bfbdd08f2"
+  },
+  "cm-291-8": {
+    "cat": "G",
+    "en": "The cry summons help, subject to feasibility and danger. If a bell safely brings the same free help in time, silence and failure to ring would leave the same preventable loss.",
+    "he": "הצעקה מזעיקה עזרה בכפוף ליכולת ולסכנה. אם צלצול בטוח יביא אותה עזרה בחינם ובזמן, הימנעות ממנו תשאיר אותו הפסד שניתן למנוע.",
+    "sources": [
+      {
+        "ref": "cm-291-37",
+        "quote": "לצעוק שיבואו אנשים לעזרו לעמוד כנגדם",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "b1f8ccb22058c9ef305c4b81a8781c93b789148e50ef0c46d9ee83265640cb86",
+        "volume": "cm2",
+        "page": 255,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "2b8e9dda8e8380bce46ea1d3af0a020351c687599a3d90c7e1ff9af20e6781d9"
+  },
+  "cm-292-18": {
+    "cat": "D",
+    "en": "Citing Sema, he explicitly distinguishes a known future drop from one whose time has arrived. Once the decline begins, he directs prompt sale to save the owner’s money.",
+    "he": "בשם הסמ״ע הוא מבחין בפירוש בין ירידת מחיר עתידית ודאית לבין ירידה שהגיע זמנה. עם תחילתה הוא מורה להזדרז למכור להצלת ממון הבעלים.",
+    "sources": [
+      {
+        "ref": "cm-292-33",
+        "quote": "אבל כשהגיע זמן הזול או האונס ימהר למכור",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "f020b7e48a82b630c646620fcb791918f7ed9c60e402704460f775c3edd48a63",
+        "volume": "cm2",
+        "page": 265,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "bc914eb49985b810aca1f8f21de8e3396faa1582fc70f89c0ea680cb75059bb8"
+  },
+  "cm-300-1": {
+    "cat": "G",
+    "en": "On his account of Rambam each purse should bear a name. Marking one might identify both by elimination, yet the text does not endorse that shortcut. He reports a different test for deposits made together.",
+    "he": "לפי הסברו ברמב״ם יש לרשום שם על כל כיס. סימון אחד עשוי לזהות את שניהם בדרך השלילה, אך אין לכך אישור מפורש. הוא מביא מבחן אחר להפקדה זה בפני זה.",
+    "sources": [
+      {
+        "ref": "cm-300-3",
+        "quote": "שהיה לו לכתוב שם כל אחד על כיס שלו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "6ebb63bd988db219f71dd3c47af4bf045dd790c9e695f5dcd6513958f50b8ed2",
+        "volume": "cm2",
+        "page": 275,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "4d7211e9c00ae794d9b37b2ce96961a573d11a210e2458840cc290f988d47207"
+  },
+  "cm-308-4": {
+    "cat": "G",
+    "en": "He also applies the bulk rule to straw substituted for grain at an unspecified weight. That supports comparing bulk at 180 litrin under the same conditions of carriage.",
+    "he": "הוא מחיל את דין הנפח גם בתבן שהוחלף בתבואה במשקל בלתי מסוים. מכאן יש יסוד להשוואת הנפח גם במאה ושמונים ליטרין באותם תנאי הובלה.",
+    "sources": [
+      {
+        "ref": "cm-308-11",
+        "quote": "והביא תבן במשקל זה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "1c3a623e6a85a0de89f54fa9425c8d21adf31ade14bcf977496faab58c63a763",
+        "volume": "cm2",
+        "page": 291,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "4321baae422f425869e61e34a7713cd11445238acfee9995b53feec03bf8c4bb"
+  },
+  "cm-311-6": {
+    "cat": "G",
+    "en": "The grievance concerns adjusting to an unfamiliar person. If the shipowner already knows the buyer’s habits, that burden may disappear while the division of freight charges remains.",
+    "he": "התרעומת היא על הצורך להסתגל למי שלא הורגל בו. אם בעל הספינה מכיר את מנהגי הקונה, טורח זה עשוי להיעלם גם כשחלוקת השכר בעינה.",
+    "sources": [
+      {
+        "ref": "cm-311-9",
+        "quote": "על שינוי דעת שלא הורגל עמו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "acdc0d6680ec661d16d7231e54880b9d0d18cbcb411f5441489d26d8d1702067",
+        "volume": "cm2",
+        "page": 297,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "054ae01111534abc5c64abd7d0379d2cf7fa90dc3a2c6f4a9b55974c72d2a434"
+  },
+  "cm-312-7": {
+    "cat": "G",
+    "en": "A comparable tenant answers the vacancy concern. This passage does not require a refund of prepaid rent, and a replacement hostile to the landlord fails his test.",
+    "he": "שוכר חלופי דומה עונה לחשש שהבית יישאר פנוי. מכאן אין חיוב להשיב דמי שכירות ששולמו מראש, ומחליף השונא את המשכיר אינו עומד בתנאי.",
+    "sources": [
+      {
+        "ref": "cm-312-17",
+        "quote": "או שיעמוד אחר במקומו שיהיה כמותו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "393c647d793e1e8223acde59ef035fd54826c08144fdc902c13490832479a704",
+        "volume": "cm2",
+        "page": 300,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "2fc130c0f15dc82c1f60f5ef664d32d3babb818bed4d1f919e4f4ea9dd35a9da"
+  },
+  "cm-321-1": {
+    "cat": "G",
+    "en": "In explaining Rema he asks whether extra work can repair the loss. A canal that can reach the rest with effort differs from one permanently limited to a single tract. He gives no acreage threshold.",
+    "he": "בביאור הרמ״א הוא בוחן אם אפשר לתקן את ההפסד בטרחה. תעלה שאפשר להוביל ממנה מים לשאר השדה במאמץ שונה מתעלה המוגבלת לחלקה אחת. אין כאן שיעור שטח.",
+    "sources": [
+      {
+        "ref": "cm-321-8",
+        "quote": "ואם אפשר לתקנו ע\"י טורח ותחבולות אינו מנכה לו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "e49b64f218beeef27156b29982bed31344c017367eb8c1972738a79d8f783abe",
+        "volume": "cm2",
+        "page": 310,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "05f45ff1ff2b231be0566ddaedab6bf90b6873df6e9e796017fce253f8e820ac"
+  },
+  "cm-333-4": {
+    "cat": "G",
+    "en": "He quotes Rambam tying the cap to half the work. Extending that proportion to a uniform quarter of an eight-dinar job gives two. The quotation itself calculates only half.",
+    "he": "הוא מצטט את הרמב״ם התולה את התקרה בחצי המלאכה. החלת אותו יחס על רבע אחיד מעבודה של שמונה דינרים נותנת שניים. הציטוט מחשב רק מחצית.",
+    "sources": [
+      {
+        "ref": "cm-333-17",
+        "quote": "שהרי לא עשו אלא חצי מלאכה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "c46a28ff5d536fd7a775d15ab622734e8a0bf2c8031c9942806c75fc9ca9a675",
+        "volume": "cm2",
+        "page": 326,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "5cbb492891e8b0e813abdc27bc35db8e9eacd96b4f775cb69f19185842ae5f21"
+  },
+  "cm-334-4": {
+    "cat": "D",
+    "en": "He expressly considers a teacher known to prefer leisure. If the teacher actually rests or studies more lightly, he awards the reduced idle-worker rate. Preference alone leaves actual use of the time to check.",
+    "he": "הוא דן במפורש במלמד שידוע שנוח לו יותר בבטלה. אם בטל בפועל או למד לימוד קל יותר, שכרו כפועל בטל. מלבד ההעדפה יש לברר מה עשה בזמן שהתפנה.",
+    "sources": [
+      {
+        "ref": "cm-334-8",
+        "quote": "אם ידוע שנוח לו יותר לילך בטל מללמוד",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "fbd32f83db2867ab32c19c2d8138fdc2ca86f3d167e50cb1bfedac34d402cb2c",
+        "volume": "cm2",
+        "page": 330,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "f9359e40eecd3bb665b9de5a3df360a62587274bd736bee8b5ed1e7fb335cb36"
+  },
+  "cm-346-12": {
+    "cat": "D",
+    "en": "He reports a view comparing the town worker to one employee serving two people for the whole term. On that view both have the benefit of the rule during duty hours, even when their worker is idle.",
+    "he": "הוא מביא דעה המדמה את בעל המלאכה העירוני לשכיר של שניים המשועבד לשניהם לכל התקופה. לפי זה שניהם נהנים מדין שאילה בבעלים בשעות העבודה גם בשעת בטלה.",
+    "sources": [
+      {
+        "ref": "cm-346-14",
+        "quote": "הוי שאילה בבעלים לכל אחד מהם",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "da784f0944d50d4c35b1d0b8eed413bad16e01ec67e997be02630824932cd422",
+        "volume": "cm2",
+        "page": 353,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "d73b5db8927ebd1bb78767a9080c622563b1d52c45b16eb33c60bf69f1941c1b"
+  },
+  "cm-348-1": {
+    "cat": "D",
+    "en": "He explicitly includes secretly retrieving one’s own property, lest one appear to be a thief. The exception turns on having no other means of recovery. Urgency alone is not his test.",
+    "he": "הוא כולל בפירוש נטילת רכושו שלו בסתר מהגנב, שמא ייראה כגנב. החריג תלוי בהיעדר דרך אחרת להציל. הדחיפות לבדה אינה המבחן שלו.",
+    "sources": [
+      {
+        "ref": "cm-348-3",
+        "quote": "אסור ליטול אפילו את שלו מהגנב כשנוטלן דרך גניבה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "40d57e03525e74e8fab64d1a463f08e206e19054dcdc14fb474e8f4bebf511dd",
+        "volume": "cm2",
+        "page": 357,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "4b953fea0fcbb3c18311f7c237a890d13c9ef121b8a230a5cabbe4d7e62725ba"
+  },
+  "cm-360-5": {
+    "cat": "G",
+    "en": "The unchanged beam in a permanent building may still be repaid in money to avoid demolition loss. If stones come out unchanged and without damage, the analogy to his removable beam after Sukkot strengthens.",
+    "he": "גם בקורה שלא השתנתה בבניין קבע אפשר להסתפק בדמים כדי למנוע הפסד בהריסה. אם האבנים יוצאות ללא שינוי וללא נזק מתחזק הדמיון לקורה הניתנת לפירוק לאחר סוכות.",
+    "sources": [
+      {
+        "ref": "cm-360-3",
+        "quote": "ואין לו הפסד אם יסתור הבנין מחזיר הקורה עצמה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "6a21867702a9af9f05e4fc6c01d68d204df38b497cbab51b841a21cf1b7d1d33",
+        "volume": "cm2",
+        "page": 378,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "f98b80a3db4dcf10cc3bbaaed2a2e90569f42c0a15842df648235af7615161c0"
+  },
+  "cm-363-6": {
+    "cat": "G",
+    "en": "He follows present rental practice even when the past differed. A shared kitchen and family-only offers can evidence current unavailability, but neither fact is conclusive on its own.",
+    "he": "הוא הולך אחר נוהג ההשכרה הנוכחי גם אם העבר היה שונה. מטבח משותף והצעות לקרובים בלבד עשויים להעיד שהדירה אינה עומדת כעת להשכרה, אך כל פרט לבדו אינו מכריע.",
+    "sources": [
+      {
+        "ref": "cm-363-15",
+        "quote": "רק שעתה אין דרכו להשכיר הולכין אחר עת ההוה",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "bdb88444073a3a9bf58afd49c56291f5b610e72c72472b8f81c59049d1f7b4e7",
+        "volume": "cm2",
+        "page": 387,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "d7460f6dedc5e7ebeff83eb9f0b4adb9592dc7540e0503c53f26a6695cfefefd"
+  },
+  "cm-363-7": {
+    "cat": "G",
+    "en": "The first view ties full payment to customary renting and actual benefit. A free room may separate those tests. He reports a further view imposing full payment even on someone who does not normally rent.",
+    "he": "הדעה הראשונה קושרת חיוב מלא להרגל לשכור ולהנאה בפועל. חדר חינם עשוי להפריד בין המבחנים. הוא מביא גם דעה המחייבת בכל אף את מי שאינו רגיל לשכור.",
+    "sources": [
+      {
+        "ref": "cm-363-18",
+        "quote": "כפי מה שנהנה אם זה דרכו לשכור",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "b138da45deb1e8389fe89ac01063a2f7a169e40d42ff364dde1b584c559b4f8a",
+        "volume": "cm2",
+        "page": 387,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "ba666da871cd9f09942d4ef259f51add04b799c7fd9cdca530a255597b4d7903"
+  },
+  "cm-381-1": {
+    "cat": "D",
+    "en": "He explicitly describes four seated first and a fifth who hastens the break. Under the view reported here the fifth bears the entire loss if he prevented the four from standing.",
+    "he": "הוא מתאר במפורש ארבעה שישבו וחמישי שהקדים את השבירה. לדעה המובאת כאן החמישי נושא בכל ההפסד אם מנע מהארבעה לעמוד.",
+    "sources": [
+      {
+        "ref": "cm-381-2",
+        "quote": "ואם לא הניחם לעמוד חייב בכולו",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "7dd4ae8045a4a19d332d72a87bbe1d3850bdf990964f6dc0ae8b8d3eeafa84de",
+        "volume": "cm2",
+        "page": 415,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "115b301867788629c00c8ea9516cff181ae4bd138abd8d6df9a3eaf40506a976"
+  },
+  "eh-1-9": {
+    "cat": "G",
+    "en": "He explains the historical advice by a scholar’s weekly interval. Twice weekly would allow five monthly turns in four weeks but does not revise the stated advice or the later ban.",
+    "he": "הוא מסביר את העצה ההיסטורית בעונת תלמיד חכם אחת לשבוע. פעמיים בשבוע מאפשרות חמש עונות בארבעה שבועות, אך החישוב אינו משנה את העצה הכתובה או את החרם המאוחר.",
+    "sources": [
+      {
+        "ref": "eh-1-22",
+        "quote": "כדי שיגיע לכל אחת עונתה פעם אחת בחדש",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "934536c211f0a39018f068e5448b75fc2ae09d5f0dbeaad13a4d108116d39e03",
+        "volume": "eh1",
+        "page": 7,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "c0a224aef8ef7b721efef8d25b5ecc2d5d25e3118ea0d013587b102a4fa9f3a2"
+  },
+  "eh-2-11": {
+    "cat": "G",
+    "en": "He suggests that regular correspondence keeps siblings aware of one another even across an ocean. A difficult crossing matters less on that account if family news still travels reliably.",
+    "he": "הוא מציע שתכתובת קבועה מגלה את הקרבה בין האחים גם מעבר לים. לפי הסברו קשיי המעבר חשובים פחות כשמידע משפחתי עדיין עובר בקביעות.",
+    "sources": [
+      {
+        "ref": "eh-1-24",
+        "quote": "דהאידנא הבי דואר ממהרת לרוץ בכל יום בכל העולם",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "cee361e4047082e818358b050c0d02b0c4d607c40853055a2f02654381e8e93a",
+        "volume": "eh1",
+        "page": 8,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "ad6aee7a7212754e612eb6f82f86722637dc6e1fd64bd6c56a366d38321b3888"
+  },
+  "eh-12-2": {
+    "cat": "G",
+    "en": "He contrasts a lone expert with a court and says two generally escape suspicion. Genuine joint examination supports that rationale without making two experts a court of three.",
+    "he": "הוא מבחין בין מומחה יחיד לבית דין ומסביר ששניים אינם חשודים. בירור משותף ממש תומך בטעם הזה בלי להפוך שני מומחים לבית דין של שלושה.",
+    "sources": [
+      {
+        "ref": "eh-12-3",
+        "quote": "דשנים לא חשידי וכ\"ש בי\"ד",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "9e70d5ca4e296dcc09ec511b5afc46c189e273ecc88673b11f7c37936bde180a",
+        "volume": "eh1",
+        "page": 71,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "05ced33f0a3f5badf44976ec62f28c75095fe87abcf201fa66f63e2d63d206c1"
+  },
+  "eh-17-26": {
+    "cat": "D",
+    "en": "He reports actual reliance on prolonged freezing in northern winters beyond three days. The stated premise is preservation like stone. Cold weather alone does not establish that condition.",
+    "he": "הוא מביא הסתמכות למעשה על קיפאון ממושך בחורף הצפוני מעבר לשלושה ימים. ההנחה היא שימור עד שהגוף כאבן. מזג אוויר קר כשלעצמו אינו מוכיח זאת.",
+    "sources": [
+      {
+        "ref": "eh-17-191",
+        "quote": "שהקור מקפיא ומצמית לזמן מרובה והגוף נעשה כאבן",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "5943d9b41faff183bd5234a75cd80a2fd8ef2c9b06231629fda08e078e910a94",
+        "volume": "eh1",
+        "page": 129,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "f63014420a173d23d8a25254f3c871f0a33e3d83848e25668d6693c9302d26aa"
+  },
+  "eh-22-8": {
+    "cat": "R",
+    "en": "He gives the deterrence rationale, reports a stricter initial practice and excludes an especially familiar man. He does not specify whether the husband must know which house she is visiting.",
+    "he": "הוא מביא את טעם אימת הבעל, דעה מחמירה לכתחילה וחריג למי שגס בה. אין כאן פירוט אם הבעל צריך לדעת באיזה בית היא מבקרת.",
+    "sources": [
+      {
+        "ref": "eh-22-6",
+        "quote": "אין חוששין להתייחד עמה מפני שאימת בעלה עליה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "80871af4ca2e175abfe3c03aa0fd2c5aa84ea90cd297c090b357d1e6868abdc0",
+        "volume": "eh1",
+        "page": 156,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "9e4737fc18ba3db7899fced419de3ebc1bbf3cc98cb6ef030def8dddf4aa8d98"
+  },
+  "eh-31-3": {
+    "cat": "G",
+    "en": "In Rambam’s explanation the produce spoils before arrival. If it reaches a market intact, that reason to dismiss possible value there falls away. Arrival alone does not prove the price.",
+    "he": "בהסבר הרמב״ם הירק נפסד לפני הגעתו. אם יגיע לשוק בשלמותו נשמט הטעם להתעלם מערכו האפשרי שם. עצם ההגעה אינה מוכיחה את המחיר.",
+    "sources": [
+      {
+        "ref": "eh-31-11",
+        "quote": "אינו מגיע למקום אחר עד שיפסד ויאבד",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "1b5fbbc16b7892b04f1ec04c8dff5ae7ae57a5b68ae327de82a9e5121e45ddf9",
+        "volume": "eh1",
+        "page": 217,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "8f5882cb97d199cd5281e82a7626a43ba5bb190597ce4642a416bf608fc6f5c3"
+  },
+  "eh-38-10": {
+    "cat": "G",
+    "en": "He asks when the father learned the details of the condition. The son’s presence may enable full notice, but standing nearby does not prove what was explained.",
+    "he": "הוא בוחן מתי נודעו לאב פרטי התנאי. נוכחות הבן עשויה לאפשר הודעה מלאה, אך הקרבה הפיזית אינה מוכיחה מה הוסבר.",
+    "sources": [
+      {
+        "ref": "eh-38-66",
+        "quote": "דכשלא ידע הפרטים למה ימחה או ישתוק ויסכים",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "2964860a3f600635289bf1fff3f353c0448b0aa087776172cce59efe25dbffcc",
+        "volume": "eh1",
+        "page": 273,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "0dc42dc6737246fae801f3534d02f8d9b4a7be5e961382bc62579af38ed423e5"
+  },
+  "eh-50-3": {
+    "cat": "G",
+    "en": "He quotes Rambam on customary expenditure and records objections to recovery. Even on Rambam’s view, proving an unusually large bill would not itself show the excess was customary.",
+    "he": "הוא מצטט את הרמב״ם בהוצאה כמנהג ומביא חולקים על עצם הגבייה. גם לרמב״ם הוכחת חשבון גבוה במיוחד אינה מוכיחה שהתוספת מקובלת.",
+    "sources": [
+      {
+        "ref": "eh-50-15",
+        "quote": "ועשה כדרך שעושין כל העם וחזרה בה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "4f2f2be1e386d252ab81084ae9881f913224d87c9e6bd7ff5f4d4c7e0c325688",
+        "volume": "eh1",
+        "page": 328,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "7e247368c06975e84abe67e44ee7bbc99e238ad5cbde5bb0faf92529c39e08ee"
+  },
+  "eh-62-2": {
+    "cat": "G",
+    "en": "He connects rivalry to praising brides together, separately from the question of shared blessings. Public comparisons at a single banquet could still trigger that concern after separate ceremonies.",
+    "he": "הוא קושר איבה לקילוס כלות יחד ומבחין בין עניין זה לברכה משותפת. השוואה פומבית בסעודה אחת עשויה לעורר את החשש גם לאחר חופות נפרדות.",
+    "sources": [
+      {
+        "ref": "eh-62-16",
+        "quote": "וכן אם מכבדין האחת יותר מחבירתה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "af621f10a888d768dffae2c30402a0dc2cdf27d9637f979bf57bc22bb24e103b",
+        "volume": "eh1",
+        "page": 361,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "054654ee9f0827c7f46958391af926453e9945855877dcf4175614e7b427c8c2"
+  },
+  "eh-64-3": {
+    "cat": "G",
+    "en": "He explains the permissive view of Tur and Rosh by presumed advance preparation. Actual completion supports that premise but does not establish a Sunday custom where only Friday is accepted.",
+    "he": "הוא מסביר את היתר הטור והרא״ש בהנחה שהכינו מראש. הכנה גמורה מחזקת הנחה זו אך אינה מוכיחה מנהג של יום ראשון במקום שנהגו רק ביום שישי.",
+    "sources": [
+      {
+        "ref": "eh-64-11",
+        "quote": "דמסתמא מכינין מקודם כל מה שנצרך להסעודה",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "466956b46318b9c64dcedb4d78523ddb7981733c84797711dbb520487138f840",
+        "volume": "eh1",
+        "page": 372,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "0466ddb7dec986e17db4793f8fef63f031f30e39a43216787c940eae14e511be"
+  },
+  "eh-71-2": {
+    "cat": "G",
+    "en": "The printed EH sequence omits this chapter. In YD he contrasts feeding children over six with collecting tuition from assets. Prior nonpayment of food alone need not defeat the teaching obligation.",
+    "he": "הסימן חסר ברצף הנדפס של אבן העזר. ביורה דעה הוא מבחין בין מזונות מעל גיל שש לגביית שכר לימוד מנכסים. הימנעות קודמת ממזונות אינה שוללת כשלעצמה את חיוב הלימוד.",
+    "sources": [
+      {
+        "ref": "yd-248-6",
+        "quote": "שיורדים לנכסיו, ומשלמים שכר לימוד בעד בנו",
+        "edition": "Arukh HaShulchan, Yoreh De'ah -- Wikisource",
+        "license": "CC-BY-SA",
+        "sha256": "456979e74a9be1cd5046965c93fd1d9e7bc7b680be34f0e118251bb0945c7807",
+        "volume": "yd2",
+        "page": 236,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "fd2fd731a373efa50ca4781308c916efba1fa43ed79082b8e35b2814bbf843b6"
+  },
+  "eh-88-3": {
+    "cat": "R",
+    "en": "This EH chapter is absent from the printed sequence. On orphans’ property he cites Rashi on preserving family honor. That parallel gives no right to buy a third vessel at the new value.",
+    "he": "סימן זה חסר ברצף הנדפס באבן העזר. בנכסי יתומים הוא מביא את רש״י על שמירת כבוד המשפחה. ההקבלה אינה מבססת זכות לרכוש כלי שלישי בערכו החדש.",
+    "sources": [
+      {
+        "ref": "cm-290-27",
+        "quote": "יש בזה שבח בית אביהם ונוי וכבוד הוא להם",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "8997214fc13db74bf6ec7505f8cc07f1dc6ba7d963ca9b68036f7b6fe408fadf",
+        "volume": "cm2",
+        "page": 245,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "8c602956efa63f7290bbbd712fb40a9e88c7903d84447938bd07ced35b93a678"
+  },
+  "eh-101-2": {
+    "cat": "R",
+    "en": "This EH chapter is absent from the printed sequence. He distinguishes ketubah concessions from ordinary debt, so a creditor’s prolonged silence does not settle how the widow received support.",
+    "he": "סימן זה חסר ברצף הנדפס באבן העזר. הוא מבדיל בין קולי כתובה לחוב רגיל, ולכן משתיקתו הממושכת של נושה אין להכריע מה משמעות דרך מתן המזונות לאלמנה.",
+    "sources": [
+      {
+        "ref": "cm-98-1",
+        "quote": "זהו מקולי כתובה ולא בבע\"ח",
+        "edition": "Aruch HaShulchan, Choshen Mishpat. Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "0fa6310d3117d7230cdcc2d0079e7772db76d9a24cd938cc6863e5167db81ca9",
+        "volume": "cm1",
+        "page": 304,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "aca6fc744a11c95bba9868ba49ec7b52999dc673ccde9a3c5c641b0213b2ced2"
+  },
+  "eh-119-7": {
+    "cat": "G",
+    "en": "He emphasizes the visibility of crossing a public street. Separate entrances could serve that purpose only if private access between the homes is also excluded and the passage is conspicuous.",
+    "he": "הוא מדגיש את ההיכר שבחציית רשות הרבים. פתחים נפרדים עשויים לשרת טעם זה רק אם אין גם מעבר פרטי בין הבתים והמעבר גלוי לעין.",
+    "sources": [
+      {
+        "ref": "eh-119-28",
+        "quote": "אם ירצו להתייחד בהכרח שאחד מהם יעבור דרך רוחב רה\"ר",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "1e019f2864e8dccf1c61b7b1a62bb4ef4e8f722785d569c6c89bdf351fc2f1a0",
+        "volume": "eh1",
+        "page": 380,
+        "column": "r"
+      }
+    ],
+    "evidenceSha256": "63e2250cf62ec043ee889aa586a2af022c244f94b8394b5c69fadd1cad71dce6"
+  },
+  "eh-120-3": {
+    "cat": "G",
+    "en": "The concern is delivery of a document usable for the other couple. Different pronunciation may help oral identification without distinguishing the written get. He does not define sameness of names by pronunciation here.",
+    "he": "החשש הוא מסירת מסמך המתאים גם לזוג האחר. הגייה שונה עשויה לסייע בזיהוי בעל פה בלי להבחין בין הגיטין הכתובים. אין כאן הגדרת שוויון השמות לפי הגייה.",
+    "sources": [
+      {
+        "ref": "eh-120-42",
+        "quote": "דחיישינן שמא יכתוב גט ויוליכנו לאשת חבירו",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "9f606d3ed8c72ad8de9afad9ca35c502cc0a5c6473495fa4d9cd46da51962d4d",
+        "volume": "eh1",
+        "page": 388,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "2f1cd9abb63b606104381ba6b343d551ef2fe8eb876a2ca697da1363cd412862"
+  },
+  "eh-139-10": {
+    "cat": "G",
+    "en": "He treats height and tolerating the bed’s feet as separate premises. Ten handbreadths preserve the first, while a solid base needs a further inference about consent to occupying floor space.",
+    "he": "הוא מבחין בין הגובה לבין היעדר הקפדה על מקום הרגליים. עשרה טפחים מקיימים את התנאי הראשון, אך בסיס מלא מצריך הסקה נוספת בדבר הרשות לתפוס את השטח.",
+    "sources": [
+      {
+        "ref": "eh-139-31",
+        "quote": "דאמקום כרעי המטה לא קפדי אינשי לכל הפחות באשתו",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "ce916b23079ad117d781af0e5a69d07962ea80579da2ef4bee8a91319f074d49",
+        "volume": "eh1",
+        "page": 537,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "859d7975fe61821336957f542642bae72ba39698ab2628eda2b68da3ae06fc2b"
+  },
+  "eh-145-9": {
+    "cat": "G",
+    "en": "He also cites Rema on uncertainty in medical assessment itself. Two independent opinions may reduce the risk of manipulation without resolving that separate objection.",
+    "he": "הוא מביא גם את הסתייגות הרמ״א מעצם מהימנות האומדנה הרפואית. שתי חוות דעת עצמאיות עשויות להחליש חשש להטיה בלי לפתור קושי נפרד זה.",
+    "sources": [
+      {
+        "ref": "eh-145-28",
+        "quote": "שאין לסמוך על אומדנות הרופאים בזמה\"ז",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "c635ad7268d48e96e9124bcad0fc186712c2a9a32fb89011a473f1492bfdd570",
+        "volume": "eh1",
+        "page": 616,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "8d13e74cf72916b77f7be8e402e6844769cc6143779e27795e1358df48560d5f"
+  },
+  "eh-169-12": {
+    "cat": "D",
+    "en": "He explicitly provides a staff for someone weak or elderly, then permits sitting for illness preventing standing. His sequence distinguishes supported standing from inability to stand.",
+    "he": "הוא מורה בפירוש לתת מקל לחלש או לזקן, ואחר כך מתיר ישיבה לחולה שאינו יכול לעמוד. סדר דבריו מבחין בין עמידה בתמיכה לחוסר יכולת לעמוד.",
+    "sources": [
+      {
+        "ref": "eh-169-19",
+        "quote": "ואם הוא חלוש או זקן נותנין לו מקל לסמוך עליו",
+        "edition": "Aruch HaShulchan, Vilna 1923-29",
+        "license": "Public Domain",
+        "sha256": "4411c940d4a93b07ee02a0b80996d026f2d6d32df2fa0815103ad2942fed6e42",
+        "volume": "eh1",
+        "page": 722,
+        "column": "l"
+      }
+    ],
+    "evidenceSha256": "66a19315b491743ab5db7505a9580b6a4987efdad40979c0c1bcaafae689652b"
+  }
+}

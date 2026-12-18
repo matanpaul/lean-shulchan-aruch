@@ -1,5 +1,10 @@
 'use strict'
 // Predictions stay on this page. Commentary never changes the Lean result.
+function ahsAddress(s,language){
+ const [part,chapter,paragraph]=s.ref.split('-')
+ return language==='he'?'ערוך השולחן, '+books[part].he+' '+heb(+chapter)+' '+heb(+paragraph):
+  'Arukh HaShulchan, '+part.toUpperCase()+' '+chapter+':'+paragraph
+}
 const beyondReview=(()=>{
  const predictions=new Map()
  const choices=()=>[t('Yes','כן'),t('No','לא'),t('Unsure','לא בטוח')]
@@ -141,18 +146,66 @@ const beyondReview=(()=>{
    </div>
   </section>`
  }
+ function ladder(extra){
+  if(!extra)return ''
+  const sheet=extra.secondary
+  return `<section class="bx-compare bx-other">
+   <div><div class="micro">${t('Later discussion · tentative','דיון מאוחר · מסקנה מסופקת')}</div>
+    <h3>${t('Does a ladder count as a separate domain?','האם סולם נחשב רשות אחרת?')}</h3>
+    <p>${esc(t(extra.en,extra.he))}</p>
+    <small>${esc(t(sheet.en,sheet.he))} ${external(sheet.url,t('Study sheet, source 9','דף המקורות, מקור ט'))}</small></div>
+   <div class="bx-excerpts"><div class="micro">${t('Printed question and replies','השאלה והתגובות בדפוס')}</div>
+    ${extra.sources.map(s=>`<div><span class="bx-cite">${external(s.url,t(s.en,s.he)+t(' · p. ',' · עמ׳ ')+s.page)}${icon('open',15)}</span>
+     <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
+   </div>
+  </section>`
+ }
+ function arukh(d){
+  const a=d.review.ahs
+  const [title,limit]=classification(a.cat)
+  const label=d.id==='yd-331-89'?t('Referral to a separate work','הפניה לחיבור אחר'):
+   a.parallel?t('Parallel passage','מקור מקביל'):t('Same siman','באותו סימן')
+  return `<section class="bx-compare bx-ahs">
+   <div>
+    <div class="micro">${label} · ${title}</div>
+    <h3>${t('Arukh HaShulchan','ערוך השולחן')}</h3>
+    <p>${esc(t(a.en,a.he))}</p>
+    ${a.cat===d.review.cat?'':`<small>${limit}</small>`}
+    ${a.parallel?`<small>${t('This passage comes from a different siman.','מובאה זו נלקחה מסימן אחר.')}</small>`:''}
+   </div>
+   <div class="bx-excerpts">
+    <div class="micro">${t('Text and printed page','נוסח ועמוד סרוק')}</div>
+    ${a.sources.map(s=>{
+     const col=s.column==='r'?t('right column','טור ימני'):s.column==='l'?t('left column','טור שמאלי'):t('both columns','שני הטורים')
+     const loc=t('PDF page '+s.page,'עמוד '+s.page+' בקובץ')+' · '+col
+     return `<div>
+      <span class="bx-cite">${external(s.url,ahsAddress(s,lang))}${icon('open',15)}</span>
+      <blockquote lang="he" dir="rtl">${esc(s.excerpt||s.quote)}</blockquote>
+      <span class="bx-cite">${external(s.scan,loc)}${icon('open',15)}</span>
+      <small>${t('Scan','סריקה')} · <bdi>HebrewBooks ${esc(s.bookId)}</bdi><br>
+       ${t('Text','נוסח')} · <bdi>${esc(s.edition)}</bdi> · ${esc(s.license)}</small>
+     </div>`
+    }).join('')}
+   </div>
+  </section>`
+ }
  function reading(d,answer){
   if(answer===undefined)return ''
   const r=d.review,[title,note]=classification(r.cat)
   const prior=r.previous
   const courtyard=d.id==='oc-55-16'
   return `<section class="bx-review" data-kind="${r.cat}" aria-labelledby="bx-verdict">
-    <div class="bx-compare">
-     <div>
-      <div class="micro">${t('Your prediction','ההשערה שלך')} · ${choices()[answer]}</div>
+    <header class="bx-assessment">
+      <div class="micro">${t('Your prediction','ההשערה שלך')} · ${choices()[answer]} · ${t('All sources','כל המקורות')}</div>
       <h2 tabindex="-1" id="bx-verdict">${title}</h2>
-      <p>${esc(t(r.en,r.he))}</p>
       <small>${note}</small>
+    </header>
+    ${ladder(r.ladder)}
+    ${arukh(d)}
+    <div class="bx-compare bx-other">
+     <div>
+      <div class="micro">${t('Earlier review','העיון הקודם')} · ${classification(r.beforeAhs)[0]}</div>
+      <p>${esc(t(r.en,r.he))}</p>
       ${courtyard?`<a class="bx-link" href="${href('play/courts/5/readings')}">${t('Compare the two courtyard readings','השוואת שתי הקריאות בחצרות')}${icon('arrow',18)}</a><small>${t('The one-person limit is a hypothesis about the wording.','ההגבלה ליחיד היא השערה על משמעות הנוסח.')}</small><small>${t('Question raised by ','השאלה הועלתה בידי ')}${external(projectRepo+'/issues/1',t('Ohav Ben Yanai','אוהב בן ינאי')+' (@ohavben)')}</small>`:''}
      </div>
      ${excerpts(r.sources.slice(prior?.sourceCount),prior?t('Additional sources','מקורות נוספים'):t('Commentary excerpts','מובאות מהמקורות'))}

@@ -150,7 +150,7 @@ body[data-view=beyond] main{max-width:1250px}
 .bx-compare,.bx-positions>div,.bx-contribute,.bx-queue{display:grid;gap:clamp(1.4rem,4vw,4rem)}
 .bx-compare,.bx-contribute{grid-template-columns:1fr 1fr;padding:clamp(1.5rem,3.5vw,3rem) 0}
 .bx-compare h2,.bx-review h3,.bx-queue h2{font:normal clamp(1.7rem,2.6vw,2.5rem)/1.14 var(--serif);margin:0 0 .65rem;text-wrap:balance}
-.bx-compare h2{font-size:clamp(2rem,3.4vw,3.3rem);margin-top:.85rem;outline:none}
+.bx-assessment h2{font-family:var(--serif);font-weight:normal;font-size:clamp(2rem,3.4vw,3.3rem);margin-top:.85rem;outline:none}
 .bx-review p,.bx-queue p{color:#c1d1cd;line-height:1.6;max-width:76ch}
 .bx-compare p{font:normal 1.36rem/1.48 var(--serif);color:inherit}
 .bx-review small,.bx-queue small,#bx-hint{display:block;font-size:.9rem;line-height:1.5;color:var(--muted)}
@@ -230,3 +230,10 @@ body[data-view=beyond] main{max-width:1250px}
  #bx-research .bx-legend button{font-size:.91rem;line-height:1.35;padding-block:.32rem}
  #bx-research .bx-legend bdi{font-size:.86rem}
 }
+
+.bx-assessment{padding-top:2rem}
+.bx-assessment h2{margin-bottom:.5rem}
+.bx-other{border-top:1px solid var(--hair)}
+.bx-ahs .micro+h3{margin-top:.6rem}
+.bx-ahs .bx-cite{overflow-wrap:anywhere}
+#bx-ahs .bx-link{color:var(--brass)}

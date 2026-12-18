@@ -4,7 +4,9 @@
 
 [Build the four-book playground](site/README.md) to explore the Hebrew text, 10,515 interactive Rule Lab passages and the linked [Even HaEzer](results/consistency/eh/refinements.md) and [Choshen Mishpat](results/consistency/cm/competition.md) reviews locally.
 
-[Beyond the Example](site/README.md#beyond-the-example--מעבר-לדוגמה) invites predictions on 213 illustrated questions before revealing the sources. The latest review adds 165 citations and a printed page for each of 33 [Orach Chayim](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/prints/oc) and 39 [Yoreh De’ah](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/prints/yd) questions. It supports 67 conditional inferences. [Five questions](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/open) still need closer sources. The earlier [Choshen Mishpat print comparisons](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/prints/cm) remain available.
+[Beyond the Example](site/README.md#beyond-the-example--מעבר-לדוגמה) invites predictions on 213 illustrated questions before revealing the sources. The [Arukh HaShulchan review](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/ahs) covers every question, with Hebrew excerpts and links to the scanned pages. We found 17 explicit discussions in this work, drew 184 inferences and identified 12 related discussions. [Five questions revisited](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/focus) shows four conditional applications and a separate, tentative discussion of the ladder in *Ohalei Zeraim*. All five retain focused requests for evidence.
+
+[ערוך השולחן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/ahs) נבדק בנפרד בכל 213 השאלות. לכל שאלה מצורפים מובאה וקישור לסריקה. מצאנו 17 דיונים מפורשים, 184 מקרים שבהם היישום הוא הסקה שלנו ו־12 דיונים קרובים בלבד. ב[חמש השאלות שחזרנו לעיין בהן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/focus) מוצגים גם הספקות שנותרו.
 
 ## What can a formal model tell us about a text?
 

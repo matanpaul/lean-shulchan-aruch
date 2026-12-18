@@ -1,0 +1,38 @@
+{
+  "id": "yd-331-89",
+  "cat": "D",
+  "en": "R. Yechiel Itamar asks whether a person on a movable ladder may gather a lapful of figs as at the top of the tree. R. Moshe Yisrael Schmidt tentatively reads the exemption as requiring a separate domain. He doubts an ordinary ladder provides one and leaves a fixed ladder open. This exchange addresses the proposed change directly.",
+  "he": "ר׳ יחיאל איתמר שואל אם גם העומד על סולם מיטלטל יכול למלא את חיקו בתאנים כמי שעלה לראש התאנה. בתשובתו מציע ר׳ משה ישראל שמידט שהפטור תלוי ברשות נפרדת. לדעתו לכאורה סולם רגיל אינו רשות אחרת, והוא משאיר בספק אם סולם קבוע שונה. זהו דיון מפורש בשינוי המוצע.",
+  "sources": [
+    {
+      "en": "R. Yechiel Itamar · Ohalei Zeraim 146, “Eating at the top of a ladder”",
+      "he": "ר׳ יחיאל איתמר · אהלי זרעים קמו, אוכל בראש הסולם",
+      "quote": "יש להסתפק אם העומד בסולם נמי יכול למלא חיקו ולאכול",
+      "page": 28,
+      "url": "https://drive.google.com/file/d/1NMpJifCCTfreMH5wu-aqt-4znfDjudMx/view",
+      "sha256": "7a260d8544382115240dd70f45874d335187159e066e82f2f8b79566842430df"
+    },
+    {
+      "en": "R. Moshe Yisrael Schmidt · Ohalei Zeraim 148, reply §2",
+      "he": "ר׳ משה ישראל שמידט · אהלי זרעים קמח, בענין א׳ בידו וא׳ בפיו, אות ב",
+      "quote": "ויל״ע האם חלוק היכא שהסולם קבוע או לא",
+      "page": 30,
+      "url": "https://drive.google.com/file/d/1YHJJh53N25am8lzdkSr3ommUkkLjPuBM/view",
+      "sha256": "cc9dbd4c10772e63380274dff7110feab3876beb1f2426b455808cbebff9aea7"
+    },
+    {
+      "en": "Ohalei Zeraim 156, §5 · citing Derekh Emunah, Maaser 4:113",
+      "he": "אהלי זרעים קנו, אות ה · בשם דרך אמונה, מעשר ד, קיג",
+      "quote": "דוקא בראשה של אילן שהוא רשות אחרת אבל באויר החצר סתמא ודאי קובע",
+      "page": 20,
+      "url": "https://drive.google.com/file/d/1UIeVP9-_YbwN2cF5k9d3foE8q68F1Amc/view",
+      "sha256": "72f1a873a2f0da5dc74e0091a61ccd303e9f9c51f7ce7c83358d1611a848d3f8"
+    }
+  ],
+  "secondary": {
+    "en": "An Elon Moreh study sheet cites Arukh HaShulchan HeAtid, Zeraim 101:15 on fruit grown in the courtyard. The excerpt does not mention a ladder. We could not verify the original volume.",
+    "he": "דף מקורות מאלון מורה מביא את ערוך השולחן העתיד, זרעים קא טו, על פירות שגדלו בחצר. במובאה אין דיון בסולם. לא עלה בידינו לאמתה בכרך המקורי.",
+    "url": "https://www.yelonmoreh.co.il/lessonsFiles/2332_pdf.pdf#page=1",
+    "sha256": "dcc154813c3ecdb8f5e00fc82414fca952afccfa3be2262550ad74a188543c52"
+  }
+}

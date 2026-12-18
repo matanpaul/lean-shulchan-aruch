@@ -27,7 +27,7 @@ In round three we reviewed **all 871 passages with annotated reasons** in Even H
 | Collection | Reviewed | Questions | Explicit discussion | Inference | Related evidence only |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [Even HaEzer](http://127.0.0.1:8741/#en/beyond/illustrated/eh) | 232 | 18 | 8 | 10 | 0 |
-| [Choshen Mishpat](http://127.0.0.1:8741/#en/beyond/illustrated/cm) | 628 | 52 | 17 | 35 | 0 |
+| [Choshen Mishpat](http://127.0.0.1:8741/#en/beyond/illustrated/cm) | 628 | 52 | 19 | 33 | 0 |
 | [Seder HaGet](http://127.0.0.1:8741/#en/beyond/all/get) | 8 | 0 | 0 | 0 | 0 |
 | [Seder Halitzah](http://127.0.0.1:8741/#en/beyond/all/halitzah) | 3 | 0 | 0 | 0 | 0 |
 
@@ -46,20 +46,50 @@ The first follow-up covered three questions in [Even HaEzer](https://matanpaul.g
 
 The next review covered all 72 remaining related readings. Each question links to the printed se’if, quotes a short phrase and explains its role in the comparison. The earlier reading remains available after a prediction. The new citations include commentary and a responsum for each question. A responsum may supply a premise from a different case. No source was classified as directly deciding the new variation in this round.
 
-| Printed sources | Questions revisited | Conditional inferences | Still seeking a closer source |
+| Printed sources | Questions revisited | Conditional inferences | Open after that review |
 | --- | ---: | ---: | ---: |
 | [Orach Chayim](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/prints/oc) | 33 | 32 | [339:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/oc-339-2/1) |
 | [Yoreh De’ah](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/prints/yd) | 39 | 35 | [190:28, 201:71, 286:6, 331:89](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/open/yd) |
 
 בעיון הבא נבדקו 33 שאלות ב[אורח חיים](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/prints/oc) ו־39 ב[יורה דעה](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/prints/yd). בכל שאלה נוספו פירוש ותשובה, קישור לסריקת הסעיף ומובאה קצרה מהדפוס. ב־67 שאלות הסקנו מסקנה מותנית. ב[חמש שאלות](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/open) נדרש עדיין מקור קרוב יותר. העיון הקודם נשמר לצד הבירור החדש.
 
+#### Arukh HaShulchan · ערוך השולחן
+
+[All 213 questions](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/ahs) · [כל השאלות](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/ahs) · [Five questions revisited](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/focus) · [עיון חוזר בחמש השאלות](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/focus)
+
+The table shows how closely **Arukh HaShulchan alone** addresses each proposed change. An explicit discussion can include a range that expressly covers the new number. Applying a broader principle to new facts is our inference. Each reveal also shows the earlier assessment and the strongest evidence across all sources.
+
+| Book | Questions | Explicit discussion | Our inference | Related only |
+| --- | ---: | ---: | ---: | ---: |
+| Orach Chayim | 77 | 4 | 72 | 1 |
+| Yoreh De’ah | 66 | 2 | 57 | 7 |
+| Even HaEzer | 18 | 2 | 13 | 3 |
+| Choshen Mishpat | 52 | 9 | 42 | 1 |
+| Total | 213 | 17 | 184 | 12 |
+
+The [individual readings](beyond-ahs.json) include 220 citations across 175 chapters. We checked the Hebrew passages visually in [eight scanned volumes](beyond-ahs-volumes.json). Links give the one-based PDF page and the physical column. The quoted text follows the named digital edition. Spelling, punctuation and abbreviations can differ in print. These scans document the printings consulted, without claiming first editions. For 21 questions the first citation comes from a different siman. Among the gaps in the copies checked are YD 123–182 and 203–239 and EH 66–118. A parallel passage cannot establish the wording of a missing chapter.
+
+Before this review the combined counts were 42 explicit discussions, 166 inferences and five related discussions. OC 534:1, CM 232:1 and CM 381:1 now have explicit coverage in Arukh HaShulchan. The following five still have specific research requests.
+
+| Question | What remains open |
+| --- | --- |
+| [OC 339:2](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/oc-339-2) | Does a continuous slope that keeps water inside the basin count as a rim? |
+| [YD 190:28](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/yd-190-28) | Can finding two lice establish that they were crushed together and support attributing the remaining gris? |
+| [YD 201:71](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/yd-201-71) | Does the rule for fixed locations apply to the three pools? |
+| [YD 286:6](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/yd-286-6) | When do support posts already constitute an entrance for passage? |
+| [YD 331:89](https://matanpaul.github.io/lean-shulchan-aruch/#en/beyond/yd-331-89) | Does a fixed ladder count as a separate domain? |
+
+For the first four we offer conditional inferences. In YD 331 Arukh HaShulchan refers readers elsewhere. The [later discussion](beyond-ladder.json) is independent. R. Yechiel Itamar poses the movable ladder question in [Ohalei Zeraim 146, p. 28](https://drive.google.com/file/d/1NMpJifCCTfreMH5wu-aqt-4znfDjudMx/view). R. Moshe Yisrael Schmidt [replies in 148, p. 30](https://drive.google.com/file/d/1YHJJh53N25am8lzdkSr3ommUkkLjPuBM/view) tentatively and leaves the fixed ladder open. We could verify *HeAtid*, Zeraim 101:15 only through a [secondary quotation, source 9](https://www.yelonmoreh.co.il/lessonsFiles/2332_pdf.pdf#page=1), which does not mention the ladder.
+
+הטבלה מתייחסת לערוך השולחן לבדו. בדקנו 220 מובאות ב־175 סימנים מול סריקות של שמונה כרכים. בכל שאלה מוצג מספר העמוד בקובץ והטור בדפוס. ב־21 שאלות המקור הראשון הוא מסימן אחר. בארבע מחמש השאלות שנותרו פתוחות בסבב הקודם הצענו הסקה מותנית. בשאלת הסולם ערוך השולחן מפנה לחיבור אחר. הדיון המפורש בסולם מיטלטל נמצא באהלי זרעים. המשיב כתב בלשון ספק והשאיר את שאלת הסולם הקבוע פתוחה. את דברי ערוך השולחן העתיד, זרעים קא טו, ראינו רק בציטוט משני.
+
 #### Predictions and source requests · השערות וחיפוש מקורות
 
 [Help find sources](http://127.0.0.1:8741/#en/beyond/open) · [עזרה בחיפוש מקורות](http://127.0.0.1:8741/#he/beyond/open)
 
-All 213 questions reveal commentary after a prediction, including “Unsure”. The choice stays in page memory across language changes and disappears on reset or reload. The review covers selected sources. We found 42 explicit discussions, 166 cases where the editors apply a broader rule and 5 cases where the cited material only addresses a related point. Explicit discussions can be tentative. The last group has a specific research request for each case. In 88 cases we identify differing views, sometimes about the premise or an adjacent example. The 186 positions distinguish an author's own words from views they report. The summaries are bilingual. Brief quotations retain their original Hebrew and link to the work and location on Sefaria or the cited edition. The evidence is for study and does not determine a practical ruling.
+All 213 questions reveal commentary after a prediction, including “Unsure”. The choice stays in page memory across language changes and disappears on reset or reload. The review covers selected sources. Across all sources we found 46 explicit discussions and 167 applications of broader rules. Explicit discussions can be tentative. The five specific research requests remain open independently of these labels. In 88 cases we identify differing views, sometimes about the premise or an adjacent example. The 186 positions distinguish an author's own words from views they report. The summaries are bilingual. Brief quotations retain their original Hebrew and link to the work and location on Sefaria or the cited edition. The evidence is for study and does not determine a practical ruling.
 
-בכל 213 השאלות אפשר לעיין במפרשים אחרי בחירת השערה, גם אם בוחרים ״לא בטוח״. הבחירה נשמרת בזיכרון הדף בעת החלפת שפה ונמחקת באיפוס או בטעינה מחדש. במקורות שנבדקו מצאנו 42 דיונים מפורשים, 166 מקרים שבהם החלת כלל רחב היא הסקה שלנו ו־5 מקרים שבהם מצאנו רק דיון קרוב. גם דיון מפורש יכול להסתיים בספק. לכל שאלה בקבוצה האחרונה ניסחנו בקשה ממוקדת למקור. ב־88 מקרים מוצגות דעות שונות, לעיתים בנוגע להנחה או לדוגמה סמוכה. ב־186 העמדות המוצגות הבחַנו בין דעת המחבר לדעות שהוא מביא. התמציות מופיעות בשתי השפות, והמובאות הקצרות בעברית מקושרות למראה המקום בספריא או במהדורה המצוטטת. העיון נועד ללימוד ואין בו פסיקה למעשה.
+בכל 213 השאלות אפשר לעיין במפרשים אחרי בחירת השערה, גם אם בוחרים ״לא בטוח״. הבחירה נשמרת בזיכרון הדף בעת החלפת שפה ונמחקת באיפוס או בטעינה מחדש. במקורות שנבדקו מצאנו 46 דיונים מפורשים ו־167 מקרים שבהם החלת כלל רחב היא הסקה שלנו. גם דיון מפורש יכול להסתיים בספק. חמש הבקשות הממוקדות למקור נשארו פתוחות. ב־88 מקרים מוצגות דעות שונות, לעיתים בנוגע להנחה או לדוגמה סמוכה. ב־186 העמדות המוצגות הבחַנו בין דעת המחבר לדעות שהוא מביא. התמציות מופיעות בשתי השפות, והמובאות הקצרות בעברית מקושרות למראה המקום בספריא או במהדורה המצוטטת. העיון נועד ללימוד ואין בו פסיקה למעשה.
 
 Use one GitHub issue per question. Search by the shared title key (for example `BTE-YD-87-3`) before opening a draft. The courtyard links to the original issue. Only the reader submits a post. Include an exact location, a short quote and the fact that connects it to the proposed variation. A reviewer should check the source in context, identify direct or reported views, explain what changed in both languages and credit the contribution in the issue. Retain competing views and record any remaining gap. An issue can close after the reviewed update or a documented decision. Closing a thread alone never changes the classification.
 
@@ -69,9 +99,11 @@ The first two rounds use [the original evidence](beyond-commentary.json) and the
 
 The [print review](beyond-print-review.json) has nine additional digital citations in a [separate ledger](beyond-print-sources.tsv) and nine links to scanned pages. These include the Wilhermsdorf 1670–71 and Jerusalem 5720 printings, two Lemberg volumes and the Vienna Chatam Sofer volume. The images establish what these editions print. No priority among editions is assumed. The Kessef HaKodashim heading at CM 97 and the Chatam Sofer title page explain the differences in digital labels.
 
+For YD 300:4 the earlier Taz 300:10 transcription has מודה רבי חליא דילבש. Both Sefaria endpoints now read מודה רבי אליא דילבש. The name falls outside our excerpt. The checker preserves the original fingerprint and accepts this one documented difference only at that reference. It leaves the printed name undecided.
+
 The [OC and YD review](beyond-oc-yd-review.json) adds [165 digital citations](beyond-oc-yd-sources.tsv), including 77 citations to responsa, and 18 attributed positions. Its 72 visual checks concern the underlying se’if. The new commentaries and responsa are verified against the digital texts. OC uses the Jerusalem 5721 volumes. YD volumes I and II show Jerusalem 5718. For [YD III](https://commons.wikimedia.org/wiki/File:שולחן_ערוך_יורה_דעה_חלק_שלישי.pdf) the Jerusalem identification comes from the file catalog. YD 216:7 onward uses the [Amsterdam 1746 volume](https://iiif.nli.org.il/IIIFv21/990011951030205171/manifest). Scan links use one-based PDF or library image numbers. The test compares the excerpt with its own se’if, ignoring punctuation and expanding the abbreviations recorded for YD 240:9, 251:12 and 280:2. These witnesses are separate from the pinned Lemberg transcriptions.
 
-Run `python3 -B site/check_beyond_sources.py --online` from the repository root to replay 94 original, 42 follow-up, seven CM print-review and 133 OC and YD Sefaria lookups and check the source and viewpoint extracts. The check also verifies the file digest of the [Mishpetei HaTorah scan](https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-final-PART3.pdf#page=11). Check the transcription manually on PDF pages 11–12, printed pages 178–179, note 2. Add `--scans` to download and verify the additional print files (over 1.5 GB). SHA-256 identifies the exact file. Verify the Hebrew manually at the cited page, allowing for normalized punctuation and marked omissions. The normal local build checks addresses, fingerprints and ledger bindings offline. Keep [source requests](src/beyond-requests.js) aligned with the related-only cases.
+Run `python3 -B site/check_beyond_sources.py --online` from the repository root to replay 94 original, 42 follow-up, seven CM print-review and 133 OC and YD Sefaria lookups, plus 175 chapters of Arukh HaShulchan, and check the source and viewpoint extracts. The check also verifies the file digest of the [Mishpetei HaTorah scan](https://baishavaad.org/wp-content/uploads/2021/10/MM-Loans-Bankruptcy-final-PART3.pdf#page=11). Check the transcription manually on PDF pages 11–12, printed pages 178–179, note 2. Add `--scans` to download and verify the additional print files (over 1.9 GB, including the Arukh HaShulchan volumes and ladder discussion). SHA-256 identifies the exact file. Verify the Hebrew manually at the cited page, allowing for normalized punctuation and marked omissions. The normal local build checks addresses, fingerprints and ledger bindings offline. Keep [source requests](src/beyond-requests.js) aligned with the five focus questions.
 
 #### Research findings · ממצאי המחקר
 
@@ -83,9 +115,9 @@ Each question belongs to one of three groups. A gold diamond marks a question wi
 
 | Findings | ממצאים | Questions · שאלות | Differing views · דעות חלוקות |
 | --- | --- | ---: | ---: |
-| [Explicit discussion](http://127.0.0.1:8741/#en/beyond/research-explicit) | [דיון מפורש](http://127.0.0.1:8741/#he/beyond/research-explicit) | 42 | 18 |
-| [Our inference](http://127.0.0.1:8741/#en/beyond/research-inferred) | [הסקה שלנו](http://127.0.0.1:8741/#he/beyond/research-inferred) | 166 | 67 |
-| [Seeking a closer source](http://127.0.0.1:8741/#en/beyond/research-related) | [מחפשים מקור ישיר](http://127.0.0.1:8741/#he/beyond/research-related) | 5 | 3 |
+| [Explicit discussion](http://127.0.0.1:8741/#en/beyond/research-explicit) | [דיון מפורש](http://127.0.0.1:8741/#he/beyond/research-explicit) | 46 | 19 |
+| [Our inference](http://127.0.0.1:8741/#en/beyond/research-inferred) | [הסקה שלנו](http://127.0.0.1:8741/#he/beyond/research-inferred) | 167 | 69 |
+| [Related evidence only](http://127.0.0.1:8741/#en/beyond/research-related) | [מקורות קרובים בלבד](http://127.0.0.1:8741/#he/beyond/research-related) | 0 | 0 |
 
 #### Community activity · פעילות הקהילה
 

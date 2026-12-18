@@ -7,7 +7,7 @@ const research=(()=>{
  const titles={
   explicit:['Explicit discussion','דיון מפורש'],
   inferred:['Our inference','הסקה שלנו'],
-  related:['Seeking a closer source','מחפשים מקור ישיר'],
+  related:['Related evidence only','מקורות קרובים בלבד'],
   disagreements:['Differing views','דעות חלוקות']
  }
  const details={

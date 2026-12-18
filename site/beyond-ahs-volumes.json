@@ -1,0 +1,50 @@
+{
+  "oc1": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/AHS-OH-A-HB7705.pdf",
+    "pages": 442,
+    "sha256": "e6a06e23aec88e23e79a1c0dcf35d232b559c5962b43729f5bc04aa177b58de4",
+    "id": "7705"
+  },
+  "oc2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/AHS-OH-B-HB9101.pdf",
+    "pages": 540,
+    "sha256": "c87379e192575e25b89a8e3bd610b4625aa44caf0aed721b27fd7427ef9220ee",
+    "id": "9101"
+  },
+  "oc3": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/AHS-OH-C-HB9102.pdf",
+    "pages": 478,
+    "sha256": "3839937a82be23bb7e9c7f9cd28a601deb7088b901778b64ce152ed5a689ff02",
+    "id": "9102"
+  },
+  "yd1": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/AHS-YD-A-HB14242-9106.pdf",
+    "pages": 626,
+    "sha256": "11a5125150eef15ef3333920d6d79f9b4fdbbf6b9ab5e5dba209da9b0c1875b0",
+    "id": "14242-9106"
+  },
+  "yd2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/AHS-YD-B-HB14244.pdf",
+    "pages": 613,
+    "sha256": "77cd27561c7e535c0b084e3760c817966c69f34ffcfb7a7c681c313b383b97e3",
+    "id": "14244"
+  },
+  "eh1": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/AHS-EE-HB14243-9105.pdf",
+    "pages": 780,
+    "sha256": "aa302336f970fe0fd46663e5cd79a89c89101ce4af95c9d8d6ff8ed8424605b3",
+    "id": "14243-9105"
+  },
+  "cm1": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/AHS-HM-A-HB9103.pdf",
+    "pages": 546,
+    "sha256": "b88b3fa036680881c7fb82b76187f75e07cfcd97f880a645f978e4edebb79166",
+    "id": "9103"
+  },
+  "cm2": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/AHS-HM-B-HB14241-9104.pdf",
+    "pages": 528,
+    "sha256": "6a9916afe2e8ac09f38a634a456d33984c83900c63144f4cf85d71b33e808905",
+    "id": "14241-9104"
+  }
+}

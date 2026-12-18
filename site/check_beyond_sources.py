@@ -34,7 +34,7 @@ def check_scans(scans, online=False):
                 and re.search('[A-Za-z]', scan['en']) and re.search('[א-ת]', scan['he'])
                 and re.search('[א-ת]', scan['quote']) and re.fullmatch('[0-9a-f]{64}', scan['sha256'])
                 and (re.fullmatch(r'https://iiif\.nli\.org\.il/IIIFv21/FL[0-9]+/full/max/0/default\.jpg', url)
-                     or re.fullmatch(r'https://upload\.wikimedia\.org/wikipedia/commons/[a-f0-9]/[a-f0-9]{2}/[A-Za-z0-9_%]+\.pdf#page=[1-9][0-9]*', url)),
+                     or re.fullmatch(r'https://upload\.wikimedia\.org/wikipedia/commons/[a-f0-9]/[a-f0-9]{2}/[A-Za-z0-9_%-]+\.pdf#page=[1-9][0-9]*', url)),
                 f"Invalid printed witness {url}")
         path = url.split('#')[0]
         require(files.setdefault(path, scan['sha256']) == scan['sha256'], f"Digest mismatch at {url}")
@@ -47,6 +47,18 @@ def check_scans(scans, online=False):
                 for block in iter(lambda: response.read(1024 * 1024), b''):
                     digest.update(block)
             require(digest.hexdigest() == expected, f"Recheck the printed reference at {path}")
+
+
+def matches_paragraph(row, hebrew):
+    text = clean(hebrew)
+    if sha(text) == row["sha256"]:
+        return True
+    # The linked and direct Sefaria texts now spell the name in the
+    # Yerushalmi citation אליא. Keep the reviewed fingerprint and require
+    # an exact match to the rest of the paragraph, including our excerpt.
+    return (row["id"] == "yd-300-4"
+            and row["ref"] == "Turei Zahav on Shulchan Arukh, Yoreh De'ah 300:10"
+            and sha(text.replace("מודה רבי אליא דילבש", "מודה רבי חליא דילבש", 1)) == row["sha256"])
 
 
 def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
@@ -92,7 +104,7 @@ def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
             require(any(t.get("ref") == row["ref"] and t.get("category") == row["category"]
                         and (t.get("heVersionTitle") or "").strip() == row["edition"]
                         and (t.get("heLicense") or "-") == row["license"] and t.get("he")
-                        and sha(clean(t["he"])) == row["sha256"]
+                        and matches_paragraph(row, t["he"])
                         and all(normalize(q) in normalize(t["he"]) for q in quotes)
                         for t in texts), f"Verify {row['id']} {row['ref']} at {lookup}")
 
@@ -106,7 +118,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--online", action="store_true")
     parser.add_argument("--scans", action="store_true",
-                        help="download and hash the additional print files (over 1.5 GB)")
+                        help="download and hash the additional print files (over 1.9 GB)")
     args = parser.parse_args()
 
     def load(name):
@@ -127,3 +139,9 @@ if __name__ == "__main__":
         count = verify(entries, voices, args.online, ledger)
         print(len(entries), "questions,", sum(len(r["sources"]) for r in entries.values()),
               "citations,", count, "lookups,", "sources checked" if args.online else "ledger checked")
+
+    import beyond_ahs
+    ahs = load("ahs")
+    chapters = beyond_ahs.check(ahs, load("ahs-volumes"), args.online, args.scans)
+    print(len(ahs), "Arukh HaShulchan reviews,", chapters, "chapters")
+    beyond_ahs.check_ladder(load("ladder"), args.scans)

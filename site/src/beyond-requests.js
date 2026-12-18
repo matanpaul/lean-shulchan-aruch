@@ -1,13 +1,13 @@
 'use strict'
-// Only related readings enter the open queue.
+// These five focused questions retain a narrower point for source review.
 const beyondRequests={
  "oc-339-2": [
   "Does any source count a sloped bank that returns all displaced water as a rim even without a raised wall?",
   "האם יש מקור המחשיב גדה משופעת המחזירה את כל המים לשפה גם בלי דופן מוגבהת?"
  ],
  "yd-190-28": [
-  "Does a source allow two separate deductions for two identifiable crushed lice in one continuous stain?",
-  "האם מקור מתיר להפחית שני גריסים כנגד שתי כינים מעוכות הניכרות בנפרד בכתם רצוף אחד?"
+  "What establishes that two visible lice were crushed together in one continuous stain?",
+  "מה מוכיח ששתי כינים הניכרות בכתם רצוף אחד נמעכו יחד?"
  ],
  "yd-201-71": [
   "Does the rule for fixed locations apply when someone forgets which of three known pools they entered, two full and one deficient?",
@@ -18,8 +18,8 @@ const beyondRequests={
   "האם עמודים שנועדו מתחילה לתמוך בגג ולשמש בעתיד מסגרת לשער נחשבים מזוזות פתח עוד לפני התקנתו?"
  ],
  "yd-331-89": [
-  "Does standing on an independent ladder at canopy height count as bringing the figs down into the courtyard?",
-  "האם עמידה על סולם עצמאי בגובה הצמרת נחשבת הורדת התאנים לחצר?"
+  "Does a fixed ladder in the courtyard have a different status from a movable ladder for the fig-picker?",
+  "האם לעניין קטיף התאנים יש הבדל בין סולם קבוע בחצר לסולם מיטלטל?"
  ]
 }
 

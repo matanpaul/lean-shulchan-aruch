@@ -6,6 +6,7 @@ import re
 from urllib.parse import urlsplit
 
 import check_beyond_sources
+import beyond_ahs
 
 HERE = Path(__file__).resolve().parent
 
@@ -126,3 +127,5 @@ def attach(notes, questions):
     if set(revisited) != expected or len(expected) != 72:
         raise ValueError("Check all 72 related-only OC and YD readings")
     extend(revisited, 'beyond-oc-yd-sources.tsv', min_scans=1)
+
+    beyond_ahs.attach(notes, questions, load, bilingual)

@@ -26,7 +26,7 @@ for(const d of all){
 }
 for(lang of ['en','he']){
  const find=(mode,q='',volume='',stage='')=>beyond.find(all,{mode,q,volume,stage})
- for(const [cat,total] of Object.entries({N:80,A:133,P:277,R:1457,E:265,illustrated:213,questions:213,new:70,followup:92,prints:74,all:2212})){
+ for(const [cat,total] of Object.entries({N:80,A:133,P:277,R:1457,E:265,illustrated:213,questions:213,new:70,followup:92,prints:74,ahs:213,focus:5,all:2212})){
   assert.equal(find(cat).length,total)
  }
  assert.equal(find('questions','','oc',2).length,39)
@@ -42,6 +42,14 @@ for(lang of ['en','he']){
  assert.equal(citations.length,609)
  assert.equal(new Set(citations.map(s=>s.url)).size,605)
  for(const [cat,n] of Object.entries({D:42,G:166,R:5}))
+  assert.equal(questions.filter(d=>d.review.beforeAhs===cat).length,n)
+ for(const [cat,n] of Object.entries({D:17,G:184,R:12}))
+  assert.equal(questions.filter(d=>d.review.ahs.cat===cat).length,n)
+ assert.deepEqual(find('focus').map(d=>d.id).sort(),Object.keys(beyondRequests).sort())
+ assert.equal(find('ahs','ערוך השולחן').length,213)
+ assert.equal(find('ahs').flatMap(d=>d.review.ahs.sources).length,220)
+ assert.equal(find('ahs').filter(d=>d.review.ahs.parallel).length,21)
+ for(const [cat,n] of Object.entries({D:46,G:167,R:0}))
   assert.equal(questions.filter(d=>d.review.cat===cat).length,n)
  assert.deepEqual(Object.keys(beyondRequests).sort(),find('open').map(d=>d.id).sort())
  assert.equal(find('open').length,5)
@@ -66,7 +74,7 @@ for(lang of ['en','he']){
    assert.ok(letters(passage).includes(letters(printed)),d.id)
   }
  }
- assert.deepEqual(Object.keys(printQuestions).sort(),find('prints').filter(d=>d.review.cat==='G').map(d=>d.id).sort())
+ assert.deepEqual(Object.keys(printQuestions).sort(),find('prints').filter(d=>d.review.beforeAhs==='G').map(d=>d.id).sort())
  assert.equal(find('prints').flatMap(d=>d.review.scans).length,81)
  for(const d of find('prints')){
   const r=d.review,html=beyondReview.reading(d,2),earliest=r.previous.previous
@@ -96,7 +104,7 @@ for(lang of ['en','he']){
   const html=beyondReview.reading(d,2)
   assert.ok(html.includes('bx-prior')&&html.includes(esc(t(prior.en,prior.he))))
   assert.ok(html.indexOf(esc(extra[0].url))<html.indexOf('bx-prior'))
-  assert.ok(html.indexOf(esc(r.sources[0].url))>html.indexOf('bx-prior'))
+  assert.ok(html.lastIndexOf(esc(r.sources[0].url))>html.indexOf('bx-prior'))
   assert.ok(!beyondReview.reading(d,undefined).includes('bx-prior'))
  }
  for(const [part,count] of [['eh',18],['cm',52]]){
@@ -118,7 +126,7 @@ for(lang of ['en','he']){
  assert.ok(!/undefined|NaN/.test(findings+activity))
  assert.deepEqual(research.keys,['explicit','inferred','related','disagreements'])
  const categories={explicit:'D',inferred:'G',related:'R'}
- const overlap={explicit:18,inferred:67,related:3}
+ const overlap={explicit:19,inferred:69,related:0}
  const idsOf=rows=>rows.map(d=>d.id).sort()
  for(const key of research.keys){
   const mode='research-'+key
@@ -127,6 +135,13 @@ for(lang of ['en','he']){
   assert.match(research.label(key),words)
   assert.match(research.description(key),words)
   const card=findings.split('href="'+href('beyond/'+mode)+'"')[1]?.split('</a>')[0]
+  if(!expected.length){
+   assert.equal(research.counts[key],0)
+   assert.equal(research.overlap[key],0)
+   assert.ok(!card&&findings.includes(href('beyond/focus')))
+   assert.equal(find(mode).length,0)
+   continue
+  }
   assert.ok(card,mode)
   assert.ok(card.includes(esc(research.label(key)))&&card.includes(esc(research.description(key))),mode)
   assert.ok(card.includes('<bdi>'+expected.length+'</bdi>'),mode)
@@ -196,7 +211,22 @@ for(lang of ['en','he']){
    assert.ok(text.includes('#'+lang+'/beyond/'+d.id+'/1')&&text.includes(t(d.en,d.he)))
    assert.ok(text.includes(beyondReview.request(d)))
   }
-  if(review.cat==='R'){
+  const a=review.ahs
+  assert.ok(html.includes(esc(t(a.en,a.he)))&&!prompt.includes(esc(t(a.en,a.he))))
+  for(const s of a.sources){
+   assert.ok(s.scan.endsWith('#page='+s.page))
+   assert.ok(html.includes(esc(s.scan))&&html.includes(esc(s.url)))
+   assert.ok(html.includes(esc(s.excerpt||s.quote))&&html.includes(s.bookId))
+   assert.ok(!prompt.includes(s.scan)&&!prompt.includes(s.url))
+  }
+  if(d.id==='yd-331-89'){
+   assert.equal(a.cat,'R')
+   assert.equal(review.cat,'D')
+   for(const s of review.ladder.sources)
+    assert.ok(html.includes(esc(s.url))&&html.includes(esc(s.quote)))
+   assert.ok(html.includes(esc(review.ladder.secondary.url)))
+  }else assert.ok(!review.ladder)
+  if(a.focus){
    const q=beyondReview.request(d)
    assert.match(q,lang==='he'?/[א-ת]/:/[A-Za-z]/)
    assert.ok(find('open',q).includes(d))
