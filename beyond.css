@@ -237,3 +237,12 @@ body[data-view=beyond] main{max-width:1250px}
 .bx-ahs .micro+h3{margin-top:.6rem}
 .bx-ahs .bx-cite{overflow-wrap:anywhere}
 #bx-ahs .bx-link{color:var(--brass)}
+
+.bx-focus h3,.bx-heatid h3{margin:.6rem 0 1rem;line-height:1.35}
+.bx-focus-sources{grid-column:auto;margin:0;align-self:start;min-width:0}
+.bx-focus-sources .bx-excerpts{margin-top:1rem}
+.bx-heatid{margin-top:1.5rem;padding-top:1rem;border-top:1px solid var(--hair)}
+.bx-heatid .bx-excerpts{border:none;padding:1rem 0 0}
+.bx-heatid small{margin:.5rem 0 1rem}
+.bx-heatid a{color:var(--brass);display:inline-flex;align-items:center;gap:.35rem}
+.bx-heatid a svg{flex:none}

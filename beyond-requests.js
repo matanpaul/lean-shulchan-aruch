@@ -2,24 +2,24 @@
 // These five focused questions retain a narrower point for source review.
 const beyondRequests={
  "oc-339-2": [
-  "Does any source count a sloped bank that returns all displaced water as a rim even without a raised wall?",
-  "האם יש מקור המחשיב גדה משופעת המחזירה את כל המים לשפה גם בלי דופן מוגבהת?"
+  "Can a slope that keeps water inside the pool count as the required rim (gidudei) without a raised border?",
+  "אם שיפוע עוצר את המים ואין שפה מוגבהת נפרדת, האם השיפוע עצמו נחשב גידודי?"
  ],
  "yd-190-28": [
-  "What establishes that two visible lice were crushed together in one continuous stain?",
-  "מה מוכיח ששתי כינים הניכרות בכתם רצוף אחד נמעכו יחד?"
+  "In one continuous stain, what evidence allows a full gris for each of two visible crushed lice without double-counting the same blood?",
+  "בכתם רצוף אחד, מה מאפשר לייחס גריס שלם לכל אחת משתי כינים מעוכות בלי לחשב אותו דם פעמיים?"
  ],
  "yd-201-71": [
-  "Does the rule for fixed locations apply when someone forgets which of three known pools they entered, two full and one deficient?",
-  "האם חל דין קבוע כששכח באיזה משלושה מקוואות ידועים טבל, שניים מלאים ואחד חסר?"
+  "Does the rule for contact in place apply to identified pools, or does the exception proposed for immovable places apply even when the deficient pool is known?",
+  "האם מגע במקום הקביעות קובע גם במקוואות מזוהים, או שהסברה שהוצעה במקומות שאינם ניידים חלה גם כשידוע איזה מקווה חסר?"
  ],
  "yd-286-6": [
-  "Do posts intended from the outset to support a roof and later frame a gate count as doorposts before any gate is installed?",
-  "האם עמודים שנועדו מתחילה לתמוך בגג ולשמש בעתיד מסגרת לשער נחשבים מזוזות פתח עוד לפני התקנתו?"
+  "If the posts support the roof now and are intended to narrow the entrance only when a gate is installed, does that original design already count as partial closure?",
+  "אם העמודים תומכים כעת בתקרה ונועדו לצמצם את הפתח רק כשיותקן שער, האם תכנון זה מתחילה כבר נחשב לסתימה הרצויה?"
  ],
  "yd-331-89": [
-  "Does a fixed ladder in the courtyard have a different status from a movable ladder for the fig-picker?",
-  "האם לעניין קטיף התאנים יש הבדל בין סולם קבוע בחצר לסולם מיטלטל?"
+  "Does a person standing on a fixed rung share the status of a courtyard landing or that of the tree itself for tithes?",
+  "לעניין מעשר, האם העומד על שלב בסולם קבוע דינו כעומד במרפסת החצר או כעומד על האילן עצמו?"
  ]
 }
 
