@@ -61,7 +61,7 @@ def matches_paragraph(row, hebrew):
             and sha(text.replace("מודה רבי אליא דילבש", "מודה רבי חליא דילבש", 1)) == row["sha256"])
 
 
-def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
+def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv", print_types=None):
     ledger = {}
     for row in table(HERE / ledger_name, FIELDS):
         key = row["id"], int(row["position"])
@@ -70,7 +70,7 @@ def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
         ledger[key] = row
     assigned = defaultdict(list)
     for key, item in reviews.items():
-        types = set()
+        types = set((print_types or {}).get(key, []))
         for i, source in enumerate(item["sources"]):
             row = ledger.pop((key, i))
             require(row["ref"] == source["ref"], f"Reference changed at {key} source {i}")
@@ -80,7 +80,11 @@ def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
             types.add(row["category"])
             source.update(category=row["category"], edition=row["edition"], license=row["license"])
             assigned[row["lookup"]].append((row, quotes))
-        require("Responsa" in types and types.intersection({"Commentary", "Quoting Commentary"}),
+        # The v3 category for Rashash and Shita Mekubetzet is Talmud.
+        commentary = {"Commentary", "Quoting Commentary"}
+        if print_types is not None:
+            commentary.add("Talmud")
+        require("Responsa" in types and types.intersection(commentary),
                 f"Missing commentary or responsum at {key}")
     require(not ledger, f"Unassigned sources {list(ledger)}")
 
@@ -114,11 +118,41 @@ def verify(reviews, voices, online=False, ledger_name="beyond-sources.tsv"):
     return len(assigned)
 
 
+def verify_focus(entries, online=False, scans=False, pool_pdf=None):
+    """The short print extracts supplement, but never replace, the digital ledger."""
+    types = {}
+    for key, entry in entries.items():
+        types[key] = set()
+        for witness in entry["prints"]:
+            url = witness["url"]
+            require(re.fullmatch(r"https://(?:drive\.google\.com|beinenu\.com|din\.org\.il|firebasestorage\.googleapis\.com)/.+", url)
+                    and re.fullmatch("[0-9a-f]{64}", witness["sha256"])
+                    and witness["category"] in ("Commentary", "Responsa")
+                    and re.search("[א-ת]", witness["quote"]), f"Check print source at {key}")
+            types[key].add(witness["category"])
+            if scans:
+                drive = re.fullmatch(r"https://drive\.google\.com/file/d/([A-Za-z0-9_-]+)/view", url)
+                if drive:
+                    url = "https://drive.google.com/uc?id=" + drive[1] + "&export=download"
+                if url.startswith("https://beinenu.com/") and pool_pdf:
+                    contents = pool_pdf.read_bytes()
+                else:
+                    request = Request(url.split("#")[0], headers={
+                        "User-Agent": "LeanShulchanAruchResearch/1.0 (https://github.com/matanpaul/lean-shulchan-aruch)"})
+                    with urlopen(request, timeout=60) as stream:
+                        contents = stream.read()
+                require(hashlib.sha256(contents).hexdigest() == witness["sha256"],
+                        f"Check printed source at {url}")
+    return verify(entries, {}, online, "beyond-focus-sources.tsv", types)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--online", action="store_true")
     parser.add_argument("--scans", action="store_true",
                         help="download and hash the additional print files (over 1.9 GB)")
+    parser.add_argument("--pool-pdf", type=Path, help="Downloaded Beinenu 68396 for --scans")
+    parser.add_argument("--heatid-pdf", type=Path, help="Complete 160-page HebrewBooks 38169 scan")
     args = parser.parse_args()
 
     def load(name):
@@ -144,4 +178,12 @@ if __name__ == "__main__":
     ahs = load("ahs")
     chapters = beyond_ahs.check(ahs, load("ahs-volumes"), args.online, args.scans)
     print(len(ahs), "Arukh HaShulchan reviews,", chapters, "chapters")
-    beyond_ahs.check_ladder(load("ladder"), args.scans)
+    ladder = load("ladder")
+    beyond_ahs.check_ladder(ladder, args.scans)
+    if args.heatid_pdf:
+        require(hashlib.sha256(args.heatid_pdf.read_bytes()).hexdigest() == ladder["heatid"]["volumeSha256"],
+                "Recheck the full Zeraim III scan")
+        print("HeAtid Zeraim III, complete scan verified")
+    focused = load("focus")
+    count = verify_focus(focused, args.online, args.scans, args.pool_pdf)
+    print(len(focused), "focused readings,", count, "lookups")

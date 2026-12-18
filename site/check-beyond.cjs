@@ -36,11 +36,11 @@ for(lang of ['en','he']){
  assert.ok(find('questions','חצר').some(d=>d.id==='oc-55-16'))
  const questions=find('questions')
  assert.equal(all.filter(d=>d.review).length,213)
- assert.equal(questions.filter(d=>d.review.views.length).length,88)
- assert.equal(questions.flatMap(d=>d.review.views).length,186)
+ assert.equal(questions.filter(d=>d.review.views.length).length,90)
+ assert.equal(questions.flatMap(d=>d.review.views).length,190)
  const citations=questions.flatMap(d=>d.review.sources)
- assert.equal(citations.length,609)
- assert.equal(new Set(citations.map(s=>s.url)).size,605)
+ assert.equal(citations.length,640)
+ assert.equal(new Set(citations.map(s=>s.url)).size,636)
  for(const [cat,n] of Object.entries({D:42,G:166,R:5}))
   assert.equal(questions.filter(d=>d.review.beforeAhs===cat).length,n)
  for(const [cat,n] of Object.entries({D:17,G:184,R:12}))
@@ -53,6 +53,29 @@ for(lang of ['en','he']){
   assert.equal(questions.filter(d=>d.review.cat===cat).length,n)
  assert.deepEqual(Object.keys(beyondRequests).sort(),find('open').map(d=>d.id).sort())
  assert.equal(find('open').length,5)
+ assert.deepEqual(find('focus','38169').map(d=>d.id),['yd-331-89'])
+ assert.equal(find('questions').filter(d=>d.review.focus).length,5)
+ for(const d of find('focus')){
+  const r=d.review, f=r.focus, added=r.sources.slice(f.start)
+  assert.deepEqual(f.request,beyondRequests[d.id])
+  assert.ok(added.some(s=>s.category==='Responsa'))
+  assert.ok(added.some(s=>['Talmud','Commentary'].includes(s.category)))
+  const html=beyondReview.reading(d,2),prompt=beyondReview.prompt(d)
+  assert.ok(html.includes(esc(t(f.en,f.he)))&&!prompt.includes(esc(t(f.en,f.he))))
+  assert.ok(html.includes('bx-focus-sources'))
+  for(const s of added){
+   assert.ok(find('focus',s.ref).includes(d))
+   assert.ok(!prompt.includes(s.url))
+   if(s.printUrl)assert.ok(html.includes(esc(s.printUrl)))
+  }
+  if(r.ladder){
+   assert.ok(!prompt.includes('heatid-zeraim-iii.pdf'))
+   for(const s of r.ladder.heatid.leaves){
+    assert.ok(html.includes('heatid-zeraim-iii.pdf#page='+s.page))
+    assert.ok(html.includes(esc(s.quote))&&html.includes(esc(t(s.en,s.he))))
+   }
+  }
+ }
  assert.equal(find('followup','','eh').length,3)
  assert.equal(find('followup','','cm').length,17)
  assert.equal(find('open','','cm').length,0)
@@ -126,7 +149,7 @@ for(lang of ['en','he']){
  assert.ok(!/undefined|NaN/.test(findings+activity))
  assert.deepEqual(research.keys,['explicit','inferred','related','disagreements'])
  const categories={explicit:'D',inferred:'G',related:'R'}
- const overlap={explicit:19,inferred:69,related:0}
+ const overlap={explicit:20,inferred:70,related:0}
  const idsOf=rows=>rows.map(d=>d.id).sort()
  for(const key of research.keys){
   const mode='research-'+key

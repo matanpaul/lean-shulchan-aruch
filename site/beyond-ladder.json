@@ -30,9 +30,41 @@
     }
   ],
   "secondary": {
-    "en": "An Elon Moreh study sheet cites Arukh HaShulchan HeAtid, Zeraim 101:15 on fruit grown in the courtyard. The excerpt does not mention a ladder. We could not verify the original volume.",
-    "he": "דף מקורות מאלון מורה מביא את ערוך השולחן העתיד, זרעים קא טו, על פירות שגדלו בחצר. במובאה אין דיון בסולם. לא עלה בידינו לאמתה בכרך המקורי.",
+    "en": "The earlier Elon Moreh study sheet quotes 101:15. The original print also gives the tree case in 101:17 and the contrast with entering the courtyard in 101:19.",
+    "he": "דף המקורות מאלון מורה מצטט את סעיף טו. בדפוס מצאנו גם את דין האילן בסעיף יז ואת ההשוואה לכניסה לחצר בסעיף יט.",
     "url": "https://www.yelonmoreh.co.il/lessonsFiles/2332_pdf.pdf#page=1",
     "sha256": "dcc154813c3ecdb8f5e00fc82414fca952afccfa3be2262550ad74a188543c52"
+  },
+  "heatid": {
+    "en": "In the Jerusalem 5706 printing, a landing follows the courtyard for tithes (96:15). Fruit grown inside the courtyard was never brought in from outside (101:15). Epstein quotes Rambam explaining that the courtyard’s airspace does not establish liability for figs eaten in the tree (101:17). He then distinguishes a person entering from the garden with grapes (101:19). The text leaves the fixed rung unclassified. Its height alone cannot tell us whether it functions as part of the courtyard.",
+    "he": "בדפוס ירושלים תש״ו דין המרפסת כדין החצר לעניין מעשר (צו, טו). פירות שגדלו בחצר לא הובאו אליה מבחוץ (קא, טו). המחבר מביא את דברי הרמב״ם שאין אוויר החצר קובע למעשר בראש התאנה (קא, יז) ומבחין בין מקרה זה לנכנס מן הגינה עם אשכול (קא, יט). הוא אינו מסווג שלב בסולם קבוע. אין להסיק מן הגובה לבדו אם הוא חלק מן החצר.",
+    "volumeSha256": "e526cb535db900857e73dadebef7381885de7c2406ee7c21ad89a9fa4766a6ef",
+    "sha256": "68c439972cd7f8826f4d67186f75e8783e77d78d5c97035e4bfb685a503e727d",
+    "leaves": [
+      {
+        "en": "96:15 · p. 14, right column",
+        "he": "צו, טו · עמ׳ יד, טור ימני",
+        "page": 2,
+        "quote": "בית שער של חצר ואכסדרה ומרפסת הרי הן כחצר"
+      },
+      {
+        "en": "101:15 · p. 26, left column",
+        "he": "קא, טו · עמ׳ כו, טור שמאלי",
+        "page": 3,
+        "quote": "כיון שלא הביא הפירות לתוך החצר"
+      },
+      {
+        "en": "101:17 · p. 26, left column",
+        "he": "קא, יז · עמ׳ כו, טור שמאלי",
+        "page": 3,
+        "quote": "אבל אם עלה לראש התאנה ממלא חיקו ואוכל שם שאין אויר חצר קובע למעשר"
+      },
+      {
+        "en": "101:19 · p. 27, left column",
+        "he": "קא, יט · עמ׳ כז, טור שמאלי",
+        "page": 4,
+        "quote": "לא התירו רק בעומד באילן בחצר ולא הכניס מחוצה לה"
+      }
+    ]
   }
 }

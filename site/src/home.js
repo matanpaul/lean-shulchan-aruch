@@ -141,7 +141,7 @@ function homeResearch(){
    <a href="${href('beyond/focus')}">
     <span class="home-figures"><bdi>5</bdi>${icon('arrow',19)}</span>
     <h3>${t('Five questions revisited','חמש שאלות בעיון חוזר')}</h3>
-    <p>${t('Read the printed sources for the pool, stains, mikvaot, doorway and ladder. See what remains open.','עיינו בדפוס בסוגיות הבריכה, הכתמים, המקוואות, הפתח והסולם ובדקו מה נותר פתוח.')}</p>
+    <p>${t('Explore the pool, stain, mikvaot, doorway and ladder with additional responsa and scans of HeAtid.','עיינו בתשובות נוספות בסוגיות הבריכה, הכתם, המקוואות, הפתח והסולם ובסריקות ערוך השולחן העתיד.')}</p>
     <small>${t('Included in the findings','כלולות בממצאים')}</small>
    </a>
   </div>

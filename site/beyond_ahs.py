@@ -1,5 +1,6 @@
 """Independent Arukh HaShulchan readings and links to their printed witnesses."""
 from collections import defaultdict
+from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
@@ -75,6 +76,12 @@ def check_ladder(record, scans=False):
         match = re.fullmatch(r'https://drive.google.com/file/d/([A-Za-z0-9_-]+)/view', src['url'])
         require(match and src['page'] > 0 and re.search('[א-ת]', src['quote']), 'Bad ladder citation')
         docs['https://drive.google.com/uc?id='+match[1]+'&export=download'] = src['sha256']
+    volume = record['heatid']
+    excerpt = Path(__file__).parent / 'src' / 'heatid-zeraim-iii.pdf'
+    require(hashlib.sha256(excerpt.read_bytes()).hexdigest() == volume['sha256']
+            and [leaf['page'] for leaf in volume['leaves']] == [2, 3, 3, 4]
+            and all(re.search('[א-ת]', leaf['quote']) for leaf in volume['leaves']),
+            'Recheck the HeAtid facsimile and its page references')
     sheet = record['secondary']
     require(sheet['url'] == 'https://www.yelonmoreh.co.il/lessonsFiles/2332_pdf.pdf#page=1',
             'Check the secondhand HeAtid reference')
@@ -116,7 +123,8 @@ def attach(notes, questions, load, bilingual):
 
     ladder = load('beyond-ladder.json')
     check_ladder(ladder)
-    require(all(bilingual(v) for v in [ladder, ladder['secondary'], *ladder['sources']]),
+    require(all(bilingual(v) for v in [ladder, ladder['secondary'], *ladder['sources'],
+                                       ladder['heatid'], *ladder['heatid']['leaves']]),
             'Missing bilingual ladder evidence')
     review = notes[ladder['id']]['review']
     review['ladder'] = ladder

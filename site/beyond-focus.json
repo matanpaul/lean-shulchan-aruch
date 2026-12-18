@@ -1,0 +1,296 @@
+{
+  "oc-339-2": {
+    "en": "Ramban defends Rif by pointing to water flowing across the courtyard. Baal HaMaor instead asks whether the swimmer lifts their feet. Maggid Mishneh defines the boundary as high banks. R. Netanel Edri explicitly mentions a slope as a common way to return water. He reads “return” as preventing free outward flow, allowing for a little displacement on entry. The Din reply is concerned even about slight escape while swimming when the rim is low. A slope containing all the water meets the flow test by inference. Neither reply establishes that the slope itself supplies the required rim.",
+    "he": "הרמב״ן מגן על הרי״ף ומדגיש את המשך זרימת המים בחצר. בעל המאור מפרש את העקירה על רגלי השוחה. המגיד משנה מפרש גידודי כשפתות גבוהות. ר׳ נתנאל אדרי מזכיר שיפוע כדרך מקובלת להחזרת המים. הוא מפרש את החזרה כמניעת זרימה חופשית החוצה, אף אם יוצאים מעט מים בעת הכניסה. בתשובת דין חוששים אף ליציאת מעט מים בשחייה כשהשפה נמוכה. לפי הסקתנו שיפוע העוצר את כל המים עונה על מבחן הזרימה. לא הוכח בתשובות אלו שהשיפוע עצמו נחשב לשפה הדרושה.",
+    "request": [
+      "Can a slope that keeps water inside the pool count as the required rim (gidudei) without a raised border?",
+      "אם שיפוע עוצר את המים ואין שפה מוגבהת נפרדת, האם השיפוע עצמו נחשב גידודי?"
+    ],
+    "sources": [
+      {
+        "ref": "Milchemet Hashem on Shabbat 18b:1",
+        "he": "מלחמת השם על שבת י״ח ב:א׳",
+        "quote": "ויוצאין חוץ לבריכה הם נמשכין בחצר דדמי לנהר",
+        "url": "https://www.sefaria.org/Milchemet_Hashem_on_Shabbat.18b.1"
+      },
+      {
+        "ref": "HaMaor HaKatan on Shabbat 18b:1",
+        "he": "המאור הקטן על שבת י״ח ב:א׳",
+        "quote": "עקר הוא עקירת הרגלים מן הקרקע",
+        "url": "https://www.sefaria.org/HaMaor_HaKatan_on_Shabbat.18b.1"
+      },
+      {
+        "ref": "Maggid Mishneh on Mishneh Torah, Sabbath 23:5:3",
+        "he": "מגיד משנה על משנה תורה, הלכות שבת כ״ג:ה׳:ג׳",
+        "quote": "ופירוש גידודי שפתות גבוהות",
+        "url": "https://www.sefaria.org/Maggid_Mishneh_on_Mishneh_Torah%2C_Sabbath.23.5.3"
+      }
+    ],
+    "prints": [
+      {
+        "ref": "R. Netanel Edri, Gam Ani Odech XI, §2, p. 8 · PDF p. 14",
+        "he": "ר׳ נתנאל אדרי, גם אני אודך יא, סימן ב, עמ׳ ח · עמ׳ 14 בקובץ",
+        "quote": "המציאות של שפה אינה יוצרת חזרה של המים אלא עושים על פי רוב שיפוע",
+        "url": "https://beinenu.com/alonim/download/alon-68396.pdf#page=14",
+        "category": "Responsa",
+        "sha256": "53d15862c4acc98e51e9233d267e23291c940d1005ca24a34584c88cedcdf79f"
+      },
+      {
+        "ref": "Din, “Swimming in a private pool on Shabbat”, newsletter 89, p. 5",
+        "he": "דין, שחיה בבריכה פרטית בשבת, גיליון 89, עמ׳ 5",
+        "quote": "המים יוצאים חוץ לבריכה, אפילו רק מעט",
+        "url": "https://din.org.il/wp-content/uploads/newsletter/he_89.pdf#page=5",
+        "category": "Responsa",
+        "sha256": "1266ef373f3aacc8d06d6fbb33c1d3f1204e9ee08a8be0a588c38c0e0756d2e4"
+      }
+    ],
+    "views": [
+      {
+        "ref": "Milchemet Hashem on Shabbat 18b:1",
+        "quote": "ויוצאין חוץ לבריכה הם נמשכין בחצר דדמי לנהר",
+        "kind": "direct",
+        "en": "Ramban explains the comparison to a river through water flowing out into the courtyard.",
+        "he": "הרמב״ן תולה את הדמיון לנהר במים היוצאים ונמשכים בחצר."
+      },
+      {
+        "ref": "HaMaor HaKatan on Shabbat 18b:1",
+        "quote": "עקר הוא עקירת הרגלים מן הקרקע",
+        "kind": "direct",
+        "en": "Baal HaMaor understands the disputed movement as the swimmer lifting their feet off the bottom.",
+        "he": "בעל המאור מפרש שהעקירה שבסוגיה היא עקירת רגלי השוחה מן הקרקע."
+      }
+    ],
+    "evidenceSha256": "c158ccf3912d95eb51046d5eafeadfe0f46147e96ecbbe52082efe68ca4b9d40"
+  },
+  "yd-190-28": {
+    "en": "Rashash distinguishes proof that a crushed louse contributed blood from guessing that another louse was present. For R. Yannai the remaining gris can fall below the threshold even without that guess. Shulchan Arukh HaRav limits a mere count of dead lice to one gris, but separately considers how far their blood visibly could spread. Teshuva MeAhava reports Meil Tzedakah’s refusal to assume two lice for one continuous mark spanning two white areas. Arukh HaShulchan allows a joined mark to have two causes when bedbug and louse blood are separately recognizable. If two proven contributions account for two grisin, one remains. Two bodies alone do not establish those amounts in these sources.",
+    "he": "הרש״ש מבחין בין ראיה שכינה מעוכה תרמה דם לבין השערה שהייתה שם כינה נוספת. לשיטתו בדעת רבי ינאי, הגריס הנותר עשוי להיות פחות משיעור טומאה גם בלי השערה זו. שולחן ערוך הרב מגביל את התלייה על סמך מספר הכינים שנהרגו לגריס אחד, אך דן בנפרד באפשרות התפשטות הדם לפי ראות העיניים. בתשובה מאהבה מובאת דעת המעיל צדקה שאין מניחים שתי כינים בכתם רצוף המחבר שני שטחים לבנים. ערוך השולחן מצרף דם פשפש ודם כינה המחוברים כשכל אחד ניכר בפני עצמו. אם הוכח ששתי הכינים מסבירות שני גריסים, יישאר גריס אחד. אין במקורות אלו הוכחה שעצם מציאת שתי הכינים קובעת את הכמות.",
+    "request": [
+      "In one continuous stain, what evidence allows a full gris for each of two visible crushed lice without double-counting the same blood?",
+      "בכתם רצוף אחד, מה מאפשר לייחס גריס שלם לכל אחת משתי כינים מעוכות בלי לחשב אותו דם פעמיים?"
+    ],
+    "sources": [
+      {
+        "ref": "Rashash on Niddah 58b:3",
+        "he": "רש\"ש על נדה נ״ח ב:ג׳",
+        "quote": "דרצופה מוכחא דהאי ועוד ממנה הוא",
+        "url": "https://www.sefaria.org/Rashash_on_Niddah.58b.3"
+      },
+      {
+        "ref": "Rashash on Niddah 52b:11",
+        "he": "רש\"ש על נדה נ״ב ב:י״א",
+        "quote": "שהרי לא תלינן בתרי מאכולות",
+        "url": "https://www.sefaria.org/Rashash_on_Niddah.52b.11"
+      },
+      {
+        "ref": "Shulchan Arukh HaRav, Yoreh Deah 190:55",
+        "he": "שולחן ערוך הרב, יורה דעה ק״צ:נ״ה",
+        "quote": "עד שלפי ראות עינים יוכל הדם להתפשט הרבה יותר",
+        "url": "https://www.sefaria.org/Shulchan_Arukh_HaRav%2C_Yoreh_Deah.190.55"
+      },
+      {
+        "ref": "Teshuva MeAhava Part I 163:10",
+        "he": "תשובה מאהבה חלק א קס״ג:י׳",
+        "quote": "אף שחלק הצבע מפסיק ביניהו ולא תלינן בשתי מאכולות",
+        "url": "https://www.sefaria.org/Teshuva_MeAhava_Part_I.163.10"
+      },
+      {
+        "ref": "Arukh HaShulchan, Yoreh De'ah 190:35",
+        "he": "ערוך השולחן, יורה דעה ק״צ:ל״ה",
+        "quote": "אם ניכר דם פשפש בפ\"ע ודם מאכולת בפ\"ע אף שמחוברים יחד",
+        "url": "https://www.sefaria.org/Arukh_HaShulchan%2C_Yoreh_De%27ah.190.35"
+      }
+    ],
+    "views": [],
+    "prints": [],
+    "evidenceSha256": "47a58a1371ecdde23b8bb02f4b10ffededb0268374fc38d8f579026fe7a96693"
+  },
+  "yd-201-71": {
+    "en": "Eliyah Rabbah quotes Derekh Tamim distinguishing a forgotten choice among known shops from doubt about a shop’s own status. Shita Yeshana emphasizes contact at the original site. Kereti and Haflaah explain how forgetting later can leave a choice legally fixed. Shoel uMeshiv allows for a fixed doubt even about land in one response, yet considers an objection elsewhere. If immovable sites always count as fixed, when could majority ever apply? Here the deficient pool is known. If the contact analogy controls, the two full pools do not displace prior Torah-level impurity. The argument does not settle lighter cases or directly decide these three pools.",
+    "he": "אליה רבה מביא בשם דרך תמים חילוק בין ספק מאיזו חנות ידועה לקחו לבין חנות שאין יודעים מה היא מוכרת. בשיטה ישנה דנים במגע במקום הקביעות. הכרתי וההפלאה מסבירים כיצד שכחה מאוחרת אינה מבטלת דין קבוע. בתשובה אחת בשואל ומשיב יש מקום לדין קבוע אף בקרקע, ובאחרת עולה קושי. אם כל מקום שאינו נייד נחשב קבוע, מתי נלך אחר הרוב? כאן ידוע איזה מקווה חסר. אם דנים זאת כמגע במקום הקביעות, שני המקוואות המלאים לא יוציאו מחזקת טומאה מן התורה. אין מכאן הכרעה בטומאה קלה או בשלושת המקוואות עצמם.",
+    "request": [
+      "Does the rule for contact in place apply to identified pools, or does the exception proposed for immovable places apply even when the deficient pool is known?",
+      "האם מגע במקום הקביעות קובע גם במקוואות מזוהים, או שהסברה שהוצעה במקומות שאינם ניידים חלה גם כשידוע איזה מקווה חסר?"
+    ],
+    "sources": [
+      {
+        "ref": "Shita Mekubetzet on Ketubot 15a:13",
+        "he": "שיטה מקובצת על כתובות ט״ו א:י״ג",
+        "quote": "הכא הוא אצלם ונוגע בהם אבל התם הם באו אל העיסה",
+        "url": "https://www.sefaria.org/Shita_Mekubetzet_on_Ketubot.15a.13"
+      },
+      {
+        "ref": "Kereti on Shulchan Arukh, Yoreh De'ah 110:10",
+        "he": "כרתי על שולחן ערוך יורה דעה ק״י:י׳",
+        "quote": "והוא שכח אח\"כ אם לקח מהך חנות כלל",
+        "url": "https://www.sefaria.org/Kereti_on_Shulchan_Arukh%2C_Yoreh_De%27ah.110.10"
+      },
+      {
+        "ref": "Haflaah on Ketubot 15a:2",
+        "he": "הפלאה על כתובות ט״ו א:ב׳",
+        "quote": "דהפיקח שכח עתה אפ\"ה אסור דה\"ל כנולד הספק במקום הקביעות",
+        "url": "https://www.sefaria.org/Haflaah_on_Ketubot.15a.2"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura II 4:160:6",
+        "he": "שואל ומשיב מהדורא תנינא ד׳:ק״ס:ו׳",
+        "quote": "כמו בעיירות דתמיד הן קבועות ולא משכחת לה רוב כלל",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_II.4.160.6"
+      },
+      {
+        "ref": "Teshuva MeAhava Part I 210:5",
+        "he": "תשובה מאהבה חלק א ר״י:ה׳",
+        "quote": "י\"ל גם בזה פליגי הרמב\"ם והגאונים",
+        "url": "https://www.sefaria.org/Teshuva_MeAhava_Part_I.210.5"
+      },
+      {
+        "ref": "Teshuvot Rabbi Akiva Eiger 60:2",
+        "he": "תשובות רבי עקיבא איגר ס׳:ב׳",
+        "quote": "דבטומאה קלה ספק טבל טהור",
+        "url": "https://www.sefaria.org/Teshuvot_Rabbi_Akiva_Eiger.60.2"
+      },
+      {
+        "ref": "Eliyah Rabbah on Shulchan Arukh, Orach Chayim 688:5",
+        "he": "אליה רבה על שלחן ערוך אורח חיים תרפ״ח:ה׳",
+        "quote": "שלקח מאחד מהם ואינו יודע מאיזה מהם לקח",
+        "url": "https://www.sefaria.org/Eliyah_Rabbah_on_Shulchan_Arukh%2C_Orach_Chayim.688.5"
+      },
+      {
+        "ref": "Shoel uMeshiv Mahadura I 3:2:7",
+        "he": "שואל ומשיב מהדורא קמא ג׳:ב׳:ז׳",
+        "quote": "בנחל איתן שייך לאסור עכ\"פ מספק",
+        "url": "https://www.sefaria.org/Shoel_uMeshiv_Mahadura_I.3.2.7"
+      }
+    ],
+    "views": [],
+    "prints": [],
+    "evidenceSha256": "f32c5f333ff70503cf8ac1a7616bcc79dd7c96ce42165f9d0687912adc877d70"
+  },
+  "yd-286-6": {
+    "en": "Rambam’s responsum considers an actual doorway whose posts already stand and whose doors will be hung later. For him the obligation waits for the doors. Maaseh Rokeach adds that attaching doors to mere roof supports still leaves the portico exempt. B’Mareh HaBazak likewise identifies a middle support by its structural role. Shakh addresses a real doorway still awaiting doors and accommodates both views. The institute rabbis in Aspaklaria distinguish an accidental gap from an entrance planned from the outset using walls that also serve other rooms. They cite Chazon Ish on whether the partial closure itself is wanted. If the columns already define the intended entrance, that analogy favors treating them as doorposts. A future gate plan alone leaves that fact open.",
+    "he": "בתשובת הרמב״ם נידון פתח שכבר הועמדו מזוזותיו ומתכננים לתלות בו דלתות. לדעתו החיוב ממתין לתלייתן. מעשה רקח מוסיף שבאכסדרה אף דלתות התלויות על עמודי תמיכה בלבד אינן מחייבות. גם במראה הבזק מבחינים בעמוד אמצעי העשוי לייצוב בלבד. הש״ך דן בפתח ממש שטרם נתלו בו דלתות ומציע דרך לצאת ידי שתי הדעות. רבני המכון באספקלריה מבחינים בין רווח שנוצר מאליו לבין כניסה שתוכננה מראש בעזרת כותלי חדרים אחרים. הם מביאים מהחזון איש שהשאלה היא אם יש עניין גם בסתימה החלקית. אם כבר כעת העמודים תוחמים את הכניסה הרצויה, יש מכאן צד לראותם כמזוזות פתח. התכנון לתלות שער בעתיד לבדו אינו מברר זאת.",
+    "request": [
+      "If the posts support the roof now and are intended to narrow the entrance only when a gate is installed, does that original design already count as partial closure?",
+      "אם העמודים תומכים כעת בתקרה ונועדו לצמצם את הפתח רק כשיותקן שער, האם תכנון זה מתחילה כבר נחשב לסתימה הרצויה?"
+    ],
+    "sources": [
+      {
+        "ref": "Teshuvot HaRambam 27:2",
+        "he": "תשובות הרמב\"ם כ״ז:ב׳",
+        "quote": "אין מניחין אותה עד שמעמידין הדלתות",
+        "url": "https://www.sefaria.org/Teshuvot_HaRambam.27.2"
+      },
+      {
+        "ref": "Maaseh Rokeach on Tefillin, Mezuzah and the Torah Scroll 6:3:1",
+        "he": "מעשה רקח על הלכות תפילין ומזוזה וספר תורה ו׳:ג׳:א׳",
+        "quote": "דאפילו אם יש לה דלתות ברוח רביעית קבועים בפצימין",
+        "url": "https://www.sefaria.org/Maaseh_Rokeach_on_Tefillin%2C_Mezuzah_and_the_Torah_Scroll.6.3.1"
+      },
+      {
+        "ref": "Siftei Kohen on Shulchan Arukh, Yoreh De'ah 286:25:1",
+        "he": "שפתי כהן על שולחן ערוך יורה דעה רפ״ו:כ״ה:א׳",
+        "quote": "ואם אי אפשר לתלותה מיד יקבענה בלא ברכה",
+        "url": "https://www.sefaria.org/Siftei_Kohen_on_Shulchan_Arukh%2C_Yoreh_De%27ah.286.25.1"
+      },
+      {
+        "ref": "B'Mareh HaBazak Volume III 135:7",
+        "he": "שו\"ת במראה הבזק חלק שלישי קל״ה:ז׳",
+        "quote": "העמוד האמצעי (העומד באמצע רוחב הכניסה) אינו עשוי אלא ליצב",
+        "url": "https://www.sefaria.org/B%27Mareh_HaBazak_Volume_III.135.7"
+      }
+    ],
+    "prints": [
+      {
+        "he": "אספקלריה כה, אדר תשפ״א, עמ׳ 15 · תשובת רבני המכון, חיוב מזוזה במבואה שלפני הבית",
+        "quote": "ובפרט כאשר מעיקרא תוכנן הבניין והפתח בצורה שכזו",
+        "url": "https://firebasestorage.googleapis.com/v0/b/machonhalacha-site.firebasestorage.app/o/media%2F1783585650932%2F1783585656765-25_____.pdf?alt=media#page=15",
+        "sha256": "e745894d2d84b582320d2f7bdafc30ff9a3849bacbe89fa0cc89283632cf9f9b",
+        "ref": "Aspaklaria 25, Adar 5781, p. 15 · Institute rabbis on a vestibule in front of a house",
+        "category": "Responsa"
+      }
+    ],
+    "views": [],
+    "evidenceSha256": "aa0be5b5f076e77b2454a36aca06557675387def0bb1323b715b1a8904df5af1"
+  },
+  "yd-331-89": {
+    "en": "Lechem Shamayim offers a reading in which the treetop is a separate domain. Maaseh Rokeach suggests that Rambam is referring to the condition that the figs must not be brought down to the ground. Does bolting down a ladder suffice? Rambam describes a raised landing with a fixed ladder, yet the landing follows the courtyard for tithes. Rash distinguishes climbing the ladder from reaching the landing. R. Schreiber asks about a chair and cites Derekh Emunah on why the height of the walls need not matter on the tree. Fixed access and elevation alone therefore do not establish the tree’s exemption. Chakham Tzvi discusses when the courtyard itself fixes produce for tithes. His separate remark on a fixed ladder concerns carrying on Shabbat. The status of someone picking from a fixed rung remains open.",
+    "he": "הלחם שמים מציע שראש האילן הוא רשות אחרת. מעשה רוקח מציע לקשור את לשון הרמב״ם לתנאי שלא יוריד את התאנים לארץ. האם די בקיבוע הסולם? הרמב״ם מתאר מרפסת מוגבהת שסולם קבוע בה, ואף על פי כן דינה כחצר למעשר. הר״ש מבחין בין העלייה בסולם ובין המרפסת שאליה עולים. ר׳ דוד שרייבר שואל על כיסא ומביא בשם דרך אמונה שאין גובה הכתלים קובע לעומד באילן. מכאן לדעתנו שאין בעצם הגובה והגישה בסולם קבוע כדי להוכיח את הפטור של ראש האילן. החכם צבי דן בתנאים שבהם החצר עצמה קובעת למעשר. דבריו על סולם קבוע נאמרו בעניין טלטול בשבת. דינו של הקוטף בעומדו על שלב בסולם קבוע עדיין טעון בירור.",
+    "sources": [
+      {
+        "ref": "Lechem Shamayim on Mishnah Maasrot 3:8:1",
+        "he": "לחם שמים על משנה מעשרות ג׳:ח׳:א׳",
+        "quote": "דראשו של אילן רשות אחרת היא",
+        "url": "https://www.sefaria.org/Lechem_Shamayim_on_Mishnah_Maasrot.3.8.1"
+      },
+      {
+        "ref": "Rambam on Mishnah Maasrot 3:6:4",
+        "he": "רמב\"ם על משנה מעשרות ג׳:ו׳:ד׳",
+        "quote": "מקום גבוה על קרקע החצר שבו הסולם קבוע",
+        "url": "https://www.sefaria.org/Rambam_on_Mishnah_Maasrot.3.6.4"
+      },
+      {
+        "ref": "Rash MiShantz on Mishnah Maasrot 3:6:4",
+        "he": "ר\"ש משאנץ על משנה מעשרות ג׳:ו׳:ד׳",
+        "quote": "ומחצר עולין בסולם למרפסת",
+        "url": "https://www.sefaria.org/Rash_MiShantz_on_Mishnah_Maasrot.3.6.4"
+      },
+      {
+        "ref": "Mishneh Torah, Tithes 4:9",
+        "he": "משנה תורה, הלכות מעשרות ד׳:ט׳",
+        "quote": "וְהַמִּרְפֶּסֶת הֲרֵי הֵן כְּחָצֵר אִם הָיְתָה קוֹבַעַת קוֹבְעִין",
+        "url": "https://www.sefaria.org/Mishneh_Torah%2C_Tithes.4.9"
+      },
+      {
+        "ref": "Chakham Tzvi 5:4",
+        "he": "חכם צבי ה׳:ד׳",
+        "quote": "לענין קביעות המעשרות כל שהוא יותר מיוחדת ליחיד היא קובעת למעשר",
+        "url": "https://www.sefaria.org/Chakham_Tzvi.5.4"
+      },
+      {
+        "ref": "Maaseh Rokeach on Tithes 4:15:2",
+        "he": "מעשה רקח על הלכות מעשר ד׳:ט״ו:ב׳",
+        "quote": "ובלבד שלא יורידם לארץ",
+        "url": "https://www.sefaria.org/Maaseh_Rokeach_on_Tithes.4.15.2"
+      }
+    ],
+    "request": [
+      "Does a person standing on a fixed rung share the status of a courtyard landing or that of the tree itself for tithes?",
+      "לעניין מעשר, האם העומד על שלב בסולם קבוע דינו כעומד במרפסת החצר או כעומד על האילן עצמו?"
+    ],
+    "prints": [
+      {
+        "category": "Commentary",
+        "ref": "R. Reuven Schwartz, Ohalei Zeraim 154, p. 19, §3 · citing Rash",
+        "he": "ר׳ ראובן שוורץ, אהלי זרעים קנד, עמ׳ 19, אות ג · בשם הר״ש",
+        "quote": "ומחצר עולין בסולם למרפסת",
+        "url": "https://drive.google.com/file/d/1nYZpUnl7OygrOsNiFvzGVUz-RVwAGTpw/view",
+        "sha256": "ec45e16724ed861192b7b4285dc1f533e43d9b20040bdaf67e5db9b9a5a4aafc"
+      },
+      {
+        "category": "Commentary",
+        "ref": "R. David Schreiber, Ohalei Zeraim 158, p. 14, §3 · citing Derekh Emunah",
+        "he": "ר׳ דוד שרייבר, אהלי זרעים קנח, עמ׳ 14, אות ג · בשם דרך אמונה",
+        "quote": "ואפילו אם כותלי החצר עולים עד כנגד ראש העץ",
+        "url": "https://drive.google.com/file/d/1YLIYUNAxuvNIqPfq90RvzNr1dkY7kvVT/view",
+        "sha256": "25f42fdff444c999c21e5c5de98fe35bf3c0352362246349d5ac9d2304afa0c1"
+      }
+    ],
+    "views": [
+      {
+        "ref": "Melekhet Shelomoh on Mishnah Maasrot 3:8:4",
+        "quote": "ומיירי שאין גובה כותלי החצר עולה עד כנגד נופה של תאנה",
+        "kind": "reported",
+        "en": "Melekhet Shelomoh reports Sirilio’s qualification that the courtyard walls fall short of the canopy.",
+        "he": "מלאכת שלמה מביא בשם ר״ש שיריליו שכותלי החצר אינם מגיעים לגובה נוף התאנה."
+      },
+      {
+        "ref": "R. David Schreiber, Ohalei Zeraim 158, p. 14, §3 · citing Derekh Emunah",
+        "quote": "ואפילו אם כותלי החצר עולים עד כנגד ראש העץ",
+        "kind": "reported",
+        "en": "R. Schreiber cites Derekh Emunah allowing the treetop case even where the courtyard walls reach the top.",
+        "he": "ר׳ שרייבר מביא בשם דרך אמונה שהדין בראש האילן חל אף כשכותלי החצר מגיעים לראשו."
+      }
+    ],
+    "evidenceSha256": "be49be07bae78e44cb97777d4cf41d7b5c5d11152b6397cd3d5bcdf17632220f"
+  }
+}

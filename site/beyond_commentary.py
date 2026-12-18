@@ -129,3 +129,42 @@ def attach(notes, questions):
     extend(revisited, 'beyond-oc-yd-sources.tsv', min_scans=1)
 
     beyond_ahs.attach(notes, questions, load, bilingual)
+
+    # A closer comparison can leave a narrower question open even when
+    # the original variation has already received an explicit reply.
+    focus = load('beyond-focus.json')
+    if set(focus) != beyond_ahs.FOCUS:
+        raise ValueError("Check the five focused research questions")
+    for key, entry in focus.items():
+        note = notes[key]
+        items = entry['sources'] + entry['prints']
+        digest = fingerprint(key, note['en'], note['he'], note['reason'],
+                             note['paraphrase'], items + entry['views'])
+        if not bilingual(entry) or digest != entry['evidenceSha256']:
+            raise ValueError(f"Review the focused evidence at {key}")
+        for src in items:
+            if not bilingual(src, 'ref') or not re.search('[א-ת]', src['quote']):
+                raise ValueError(f"Check the focused citation at {key}")
+        if any(not s['url'].startswith('https://www.sefaria.org/') for s in entry['sources']):
+            raise ValueError(f"Check the text link at {key}")
+
+    check_beyond_sources.verify_focus(focus)
+    for key, entry in focus.items():
+        review = notes[key]['review']
+        sources = review['sources']
+        review['focus'] = dict(en=entry['en'], he=entry['he'], request=entry['request'],
+                               start=len(sources))
+        sources.extend(entry['prints'] + entry['sources'])
+        if key == 'yd-190-28':
+            witness = load('beyond-ahs-volumes.json')['yd2']
+            source = next(s for s in entry['sources'] if s['ref'] == "Arukh HaShulchan, Yoreh De'ah 190:35")
+            source['printUrl'] = witness['url'] + '#page=82'
+        indices = {s['ref']: i for i, s in enumerate(sources)}
+        if len(indices) != len(sources):
+            raise ValueError(f"Repeated source at {key}")
+        for view in entry['views']:
+            index = indices[view.pop('ref')]
+            if (view['kind'] not in ('direct', 'reported') or not bilingual(view)
+                    or view['quote'] != sources[index]['quote']):
+                raise ValueError(f"Verify the attribution at {key}")
+            review['views'].append(dict(view, source=index))

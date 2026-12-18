@@ -99,7 +99,7 @@ const beyondReview=(()=>{
  function citation(s){
   const via=s.url.startsWith('https://www.sefaria.org/')?t(' · Sefaria',' · ספריא'):''
   const type=s.category==='Halakhah'?t('Halakhah','הלכה'):s.category==='Responsa'?t('Responsum','תשובה'):t('Commentary','פירוש')
-  const edition=s.edition?`<small>${type} · <bdi dir="auto">${esc(s.edition)}</bdi>${['unknown','-'].includes(s.license)?'':' · '+esc(s.license)}</small>`:''
+  const edition=s.edition?`<small>${type} · <bdi dir="auto">${esc(s.edition)}</bdi>${['unknown','-'].includes(s.license)?'':' · '+esc(s.license)}</small>`:s.sha256?`<small>${type} · ${t('Printed page','עמוד בדפוס')}</small>`:''
   return `${edition}<span class="bx-cite">${external(s.url,t(s.ref,s.he)+via)}${icon('open',15)}</span>`
  }
  function differences({views,sources}){
@@ -117,7 +117,8 @@ const beyondReview=(()=>{
  function excerpts(sources,label){
   return `<div class="bx-excerpts">
    <div class="micro">${label}</div>
-   ${sources.map(s=>`<div>${citation(s)}<blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
+   ${sources.map(s=>`<div>${citation(s)}<blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote>
+    ${s.printUrl?external(s.printUrl,t('HebrewBooks 14244 · PDF page 82, right column','היברובוקס 14244 · עמ׳ 82 בקובץ, טור ימני')):''}</div>`).join('')}
   </div>`
  }
  function earlierReadings(r){
@@ -144,6 +145,35 @@ const beyondReview=(()=>{
     ${r.scans.map(s=>`<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
      <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
    </div>
+  </section>`
+ }
+ function focused(r){
+  if(!r.focus)return ''
+  const f=r.focus
+  return `<section class="bx-compare bx-focus">
+   <div>
+    <div class="micro">${t('Further study · conditional reading','עיון נוסף · הסקה מותנית')}</div>
+    <h3>${esc(t(...f.request))}</h3>
+    <p>${esc(t(f.en,f.he))}</p>
+    ${r.ladder?heatid(r.ladder.heatid):''}
+   </div>
+   <details open class="bx-guidelines bx-focus-sources">
+    <summary>${t('Read the additional sources','עיון במקורות הנוספים')} <bdi>(${r.sources.length-f.start})</bdi></summary>
+    ${excerpts(r.sources.slice(f.start),t('Commentaries and responsa','מפרשים ותשובות'))}
+   </details>
+  </section>`
+ }
+ function heatid(h){
+  const scan=(page,label)=>`<a href="heatid-zeraim-iii.pdf#page=${page}" target="_blank" rel="noopener noreferrer">${esc(label)} ${icon('open',15)}</a>`
+  return `<section class="bx-heatid">
+    <h3>${t('Arukh HaShulchan HeAtid · Zeraim III','ערוך השולחן העתיד · זרעים ג')}</h3>
+    <p>${esc(t(h.en,h.he))}</p>
+    ${scan(1,t('Open the four scanned pages','פתיחת ארבעת העמודים הסרוקים'))}
+    <small>${t('Mossad Harav Kook, Jerusalem 5706 · HebrewBooks 38169 · Original printed pagination','מוסד הרב קוק, ירושלים תש״ו · היברובוקס 38169 · לפי מספור הדפוס')}</small>
+    <div class="bx-excerpts">${h.leaves.map(s=>`<div>
+     ${scan(s.page,t(s.en,s.he))}
+     <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote>
+    </div>`).join('')}</div>
   </section>`
  }
  function ladder(extra){
@@ -200,6 +230,7 @@ const beyondReview=(()=>{
       <h2 tabindex="-1" id="bx-verdict">${title}</h2>
       <small>${note}</small>
     </header>
+    ${focused(r)}
     ${ladder(r.ladder)}
     ${arukh(d)}
     <div class="bx-compare bx-other">
@@ -208,7 +239,7 @@ const beyondReview=(()=>{
       <p>${esc(t(r.en,r.he))}</p>
       ${courtyard?`<a class="bx-link" href="${href('play/courts/5/readings')}">${t('Compare the two courtyard readings','השוואת שתי הקריאות בחצרות')}${icon('arrow',18)}</a><small>${t('The one-person limit is a hypothesis about the wording.','ההגבלה ליחיד היא השערה על משמעות הנוסח.')}</small><small>${t('Question raised by ','השאלה הועלתה בידי ')}${external(projectRepo+'/issues/1',t('Ohav Ben Yanai','אוהב בן ינאי')+' (@ohavben)')}</small>`:''}
      </div>
-     ${excerpts(r.sources.slice(prior?.sourceCount),prior?t('Additional sources','מקורות נוספים'):t('Commentary excerpts','מובאות מהמקורות'))}
+     ${excerpts(r.sources.slice(prior?.sourceCount,r.focus?.start),prior?t('Additional sources','מקורות נוספים'):t('Commentary excerpts','מובאות מהמקורות'))}
     </div>
     ${printComparison(r)}
     ${earlierReadings(r)}
