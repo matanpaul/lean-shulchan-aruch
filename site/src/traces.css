@@ -1,0 +1,91 @@
+/* A spread pairs the ordered texts with an independent Lean experiment. */
+body[data-view=trace] main{max-width:1210px}
+.collection-tabs{gap:clamp(.5rem,2.8vw,3rem)}
+.trace-invite{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(1rem,4vw,4rem);align-items:center;border-block:1px solid var(--rule);padding:2rem 1.2rem;margin-bottom:1.5rem;background:linear-gradient(110deg,#1f403a59,transparent)}
+.home .trace-invite h2{font-size:clamp(1.8rem,3vw,2.6rem)}
+.home .trace-invite p{margin-top:.5rem;max-width:76ch}
+.trace-invite .icon,.tr-original,.tr-counts a,.tr-source h3 span,.tr-proof a,.tr-change{color:var(--brass)}
+[dir=rtl] :is(.trace-invite,.tr-counts a,.tr-original) .icon{transform:scaleX(-1)}
+.tr-index h1{margin:.6rem 0 1.6rem;font-size:clamp(2.4rem,4.3vw,4rem)}
+.tr-feature,.tr-heading,.tr-study,.tr-outcomes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.8rem,5vw,5rem)}
+.tr-feature{padding:clamp(1.2rem,2.6vw,2.2rem);background:linear-gradient(120deg,#183633aa,#101e2277);border-block:1px solid var(--rule);align-items:center}
+.tr-feature label,.tr-counts>div,.tr-counts a,.tr-proof summary,.tr-original,.tr-change,.tr-intro{display:flex;gap:.6rem;align-items:center}
+.tr-index :is(.tr-intro,.tr-feature) h2,.tr-study h2{font:normal clamp(1.8rem,2.5vw,2.5rem)/1.14 var(--serif)}
+.tr-feature label{margin-top:1rem;cursor:pointer;min-height:44px;color:var(--brass)}
+.tr-feature input{width:1.25rem;height:1.25rem;min-height:0;accent-color:var(--brass);flex:none;margin:0}
+.tr-counts>div{justify-content:space-between;border-bottom:1px solid var(--rule);min-height:48px}
+.tr-counts bdi{font:1.22rem var(--mono);white-space:nowrap}
+.tr-index p,.tr-case p{line-height:1.6;margin-top:.65rem;color:#c4d4d1}
+.tr-intro{justify-content:space-between;flex-wrap:wrap;margin:2.2rem 0 1.3rem}
+.tr-intro p{margin:0;max-width:62ch}
+.tr-index .plate-art{padding-top:1.6rem}
+.tr-index .plate-caption h2{font-size:clamp(1.3rem,1.85vw,1.7rem)}
+.tr-case .bx-bar{gap:.3rem}
+.tr-heading{align-items:center;padding:2.3rem 0 2rem}
+.tr-heading h1{font:normal clamp(2.25rem,4vw,3.7rem)/1.06 var(--serif);margin-top:.8rem}
+.tr-heading p{font-size:1.1rem}
+.tr-art{overflow:hidden;pointer-events:none}
+.tr-art .engraving{max-height:280px;width:100%;margin:0}
+.tr-original,.tr-change{min-height:44px;width:fit-content;margin-top:.55rem;font-size:.95rem}
+.tr-change:hover,.tr-source a:hover,.tr-proof a:hover,.tr-original:hover,.tr-counts a:hover{text-decoration:underline}
+.tr-study{align-items:start;border-top:1px solid var(--rule);padding-top:1.8rem;margin-bottom:2.2rem}
+.tr-study ol{padding:0;list-style:none;position:relative;margin:1.5rem 0 .5rem;border-inline-start:1px solid var(--rule);margin-inline-start:.45rem}
+.tr-source{padding-inline-start:1.6rem;position:relative}
+.tr-source+.tr-source{margin-top:1.8rem}
+.tr-source:before{content:'';position:absolute;inset-inline-start:-.33rem;top:.42rem;width:.55rem;height:.55rem;background:var(--panel);border:1px solid var(--brass);transform:rotate(45deg)}
+.tr-study h3{font:normal 1.45rem/1.22 var(--serif);margin-top:.45rem}
+.tr-source h3 span{font:1rem var(--sans)}
+.tr-source blockquote{font:1.32rem/1.52 var(--he);margin-top:.7rem;color:var(--brass);text-wrap:pretty}
+.tr-source p,.tr-check p{margin-top:.5rem}
+.tr-check{padding:clamp(1rem,2.2vw,2rem);background:#08171aa1;border:1px solid var(--hair);overflow-wrap:anywhere}
+.tr-heading figcaption a{margin:.3rem auto 0}
+.tr-heading .tr-jump{color:var(--brass);padding:0}
+.tr-check{scroll-margin-top:.8rem}
+#tr-choice{border:none;min-width:0;margin-top:1rem}
+#tr-choice legend{padding:0 0 .35rem;font-size:.91rem;color:var(--muted)}
+#tr-choice label{display:flex;align-items:center;gap:.75rem;min-height:44px;cursor:pointer;padding:.48rem .75rem;border-top:1px solid var(--hair);font-size:.96rem}
+#tr-choice label:last-child{border-bottom:1px solid var(--hair)}
+#tr-choice input{accent-color:var(--brass);margin:0;width:1rem;height:1rem;min-height:0;flex:none}
+#tr-choice label:has(:checked){color:var(--brass);background:var(--tint)}
+#tr-choice label:hover,.tr-note a{color:var(--brass)}
+.tr-outcomes{gap:0;margin-top:1.3rem}
+.tr-outcomes>div{display:flex;flex-direction:column;justify-content:space-between;padding-inline-end:1rem}
+.tr-outcomes>div+div{border-inline-start:1px solid var(--rule);padding-inline:1rem 0}
+.tr-outcomes strong{font:normal 2.25rem/1.2 var(--serif);color:var(--brass);margin-top:.5rem}
+.tr-status{font-size:.91rem}
+.tr-change{margin:.25rem 0 1rem}
+.tr-finding{border-block:1px solid var(--rule);margin-bottom:1.25rem;padding:1.1rem 0 1.45rem}
+.tr-finding p{color:var(--ink)}
+.tr-finding h3{color:var(--brass)}
+.tr-proof{margin-top:1.1rem;min-width:0;grid-column:1/-1;border-top:1px solid var(--hair)}
+.tr-proof summary{min-height:44px;margin-top:.3rem}
+.tr-proof summary:after{content:'+';margin-inline-start:auto;font-size:1.4rem}
+.tr-proof[open] summary:after{content:'−'}
+.tr-proof pre{font-size:.82rem;unicode-bidi:isolate}
+.tr-proof a{font-size:.92rem;display:inline-block;padding:.4rem 0}
+.tr-case .tr-note,.tr-index .tr-note{font-size:.91rem;color:var(--muted);border-top:1px solid var(--rule);padding:1.2rem 0}
+@media(max-width:1050px){
+ .collection-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 .5rem}
+ .collection-tabs a{justify-content:center;min-height:44px;text-align:center}
+}
+@media(max-width:820px){
+ .tr-feature,.tr-study{grid-template-columns:minmax(0,1fr);row-gap:1rem}
+ .tr-heading{grid-template-columns:1.4fr 1fr;gap:.6rem}
+ .tr-check{margin-top:1rem}
+ .trace-invite{grid-template-columns:1fr auto;gap:.7rem;padding:1rem}
+ .trace-invite .micro{grid-column:1/-1}
+ .tr-index .plate-caption h2{font-size:1.48rem}
+ .tr-proof{margin-top:.25rem}
+}
+@media(max-width:610px){
+ .collection-tabs a{font-size:.8rem;min-height:54px;line-height:1.15;padding:.35rem 0}
+ .collection-tabs bdi{margin-top:0}
+ .tr-heading{grid-template-columns:minmax(0,1fr);padding:1.4rem 0}
+ .tr-art .engraving{max-height:180px}
+ .tr-heading p{font-size:1rem}
+ .tr-source{padding-inline-start:1.15rem}
+ .tr-counts bdi{font-size:1rem}
+ .tr-counts a{font-size:.93rem;min-height:44px}
+ .bx-detail .bx-bar{flex-wrap:wrap}
+ .tr-case .bx-bar a{font-size:.85rem}
+}

@@ -32,7 +32,7 @@ function chrome(){
  const repoLabel=t('View the project on GitHub','למאגר הפרויקט ב־GitHub')
  const play=view!=='read'&&view!=='home'
  document.body.dataset.view=view
- $('#collections').innerHTML=['gallery','comparisons','studies','beyond'].includes(view)||route==='lab'?playgroundNav():''
+ $('#collections').innerHTML=['gallery','comparisons','studies','beyond','trace'].includes(view)||route==='lab'?playgroundNav():''
  document.documentElement.lang=lang
  document.documentElement.dir=t('ltr','rtl')
  $('header').innerHTML=`<div class="bar">
@@ -102,6 +102,7 @@ function render(scroll=true){
  const comparison=parts[0]==='compare'&&comparisons.find(c=>c.id===parts[1])
  const study=parts[0]==='study'&&studyById(parts[1])
  view=parts[0]==='beyond'?'beyond':!parts[0]||parts[0]==='home'?'home':parts[0]==='study'?(study?'study':'studies'):parts[0]==='read'?'read':parts[0]==='lab'?'lab':parts[0]==='compare'?(comparison?'compare':'comparisons'):id?'play':'gallery'
+ if(parts[0]==='trace')view='trace'
  const turn=++token
  if(scroll)window.scrollTo(0,0)
  if(view==='home'){
@@ -114,6 +115,11 @@ function render(scroll=true){
   watchCommunity()
   if(section)document.fonts.ready.then(()=>{
    if(turn===token&&route==='home/'+section)$('.home-'+section).scrollIntoView({block:'start'})
+  })
+ }else if(view==='trace'){
+  sourceTraces.open(parts,turn).catch(e=>{
+   if(turn===token)app.textContent=t('Could not load the studies. Reload the page.','טעינת העיונים נכשלה. נסו לרענן את העמוד.')
+   console.error(e)
   })
  }else if(view==='beyond'){
   beyond.open(parts,turn).catch(e=>{

@@ -1,0 +1,126 @@
+{
+  "id": "oc-55-16",
+  "title": [
+    "How many can stand in the smaller courtyard?",
+    "כמה יכולים לעמוד בחצר הקטנה?"
+  ],
+  "question": [
+    "Ten people occupy two courtyards. The smaller opens fully into the larger, which keeps wall strips on either side. Nine in the larger and one in the smaller count together for a minyan. What about six and four?",
+    "עשרה אנשים בשתי חצרות. הקטנה פתוחה במלואה לגדולה ובגדולה נשארו פסי קיר משני הצדדים. תשעה בגדולה ואחד בקטנה מצטרפים למניין. מה בדבר שישה וארבעה?"
+  ],
+  "discovery": [
+    "Suppose there is a minimum number needed in the larger court. Lean finds exactly four thresholds consistent with the three examples alone — 6, 7, 8 or 9. The two extremes disagree at 6, 7 and 8. Add Arukh HaShulchan’s explicit six and four and only 6 survives.",
+    "נניח שנדרש מספר מזערי בחצר הגדולה. לפי בדיקת Lean יש בדיוק ארבעה ספים שמתיישבים עם שלוש הדוגמאות לבדן — 6, 7, 8 או 9. שני הקצוות נבדלים ב־6, ב־7 וב־8. כשמוסיפים את הצירוף המפורש של שישה וארבעה בערוך השולחן, נשאר רק הסף 6."
+  ],
+  "limit": [
+    "Ohav Ben Yanai proposed the two readings. Treating “one” as an exact limit is a hypothesis. The intermediate thresholds test what the examples imply and carry no attribution. Both courts must be occupied.",
+    "אוהב בן ינאי הציע את שתי הקריאות. פירוש ״יחיד״ כהגבלה מספרית הוא השערה. ספי הביניים בודקים מה נובע מהדוגמאות ואין אנו מייחסים אותם למפרשים. הבדיקה מניחה שבשתי החצרות יש אנשים."
+  ],
+  "models": [
+    [
+      "Majority in the larger court",
+      "רוב בחצר הגדולה"
+    ],
+    [
+      "Only one in the smaller court",
+      "יחיד בלבד בחצר הקטנה"
+    ]
+  ],
+  "predicate": [
+    "Do the ten count together?",
+    "האם העשרה מצטרפים למניין?"
+  ],
+  "scenarios": [
+    [
+      "9 in the larger, 1 in the smaller",
+      "9 בגדולה, 1 בקטנה"
+    ],
+    [
+      "8 in the larger, 2 in the smaller",
+      "8 בגדולה, 2 בקטנה"
+    ],
+    [
+      "7 in the larger, 3 in the smaller",
+      "7 בגדולה, 3 בקטנה"
+    ],
+    [
+      "6 in the larger, 4 in the smaller",
+      "6 בגדולה, 4 בקטנה"
+    ],
+    [
+      "5 in the larger, 5 in the smaller",
+      "5 בגדולה, 5 בקטנה"
+    ],
+    [
+      "1 in the larger, 9 in the smaller",
+      "1 בגדולה, 9 בקטנה"
+    ]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Eruvin 92b",
+        "עירובין צב ע״ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/עירובין_צב_ב",
+      "quote": "תשעה בגדולה ויחיד בקטנה מצטרפין",
+      "note": [
+        "The Gemara joins nine in the larger court with one in the smaller. Reversing the courts changes the result.",
+        "הגמרא מצרפת תשעה בגדולה ויחיד בקטנה. כשמחליפים בין החצרות התוצאה משתנה."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Tosafot on Eruvin 92b, s.v. Tish‘ah",
+        "תוספות עירובין צב ע״ב, ד״ה תשעה בגדולה"
+      ],
+      "url": "https://he.wikisource.org/wiki/עירובין_צב_ב",
+      "quote": "דוקא ביחיד בקטנה אבל חמשה בקטנה וחמשה בגדולה אין מצטרפין",
+      "note": [
+        "Tosafot stress “one” and explicitly exclude an even split. Their example leaves the reader to weigh the force of “one” for intermediate splits.",
+        "תוספות מדגישים ״דוקא ביחיד״ ושוללים במפורש חלוקה שווה. בחלוקות הביניים צריך לברר מה משקל המילה ״יחיד״."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Tur, Orach Chayim 55",
+        "טור אורח חיים נה"
+      ],
+      "url": "https://he.wikisource.org/wiki/טור_אורח_חיים_נה",
+      "quote": "כיון שהרוב בגדולה",
+      "note": [
+        "The Tur explains the nine-to-one case by a majority in the larger court. Extending that reason yields the first model.",
+        "הטור מנמק את צירוף התשעה והאחד בכך שהרוב בגדולה. הכללת הטעם נותנת את המודל הראשון."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch, OC 55:16",
+        "שולחן ערוך, או״ח נה, טז"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.55.16",
+      "quote": "או חמשה בזו וחמשה בזו אין מצטרפין",
+      "note": [
+        "The se’if gives three examples and repeats the majority rationale. Lean first tests only the examples, holding that rationale aside.",
+        "הסעיף מביא שלוש דוגמאות וחוזר על טעם הרוב. תחילה נבדקות ב־Lean רק הדוגמאות, בלי להכליל את הטעם."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Arukh HaShulchan, OC 55:22",
+        "ערוך השולחן, או״ח נה, כב"
+      ],
+      "url": "https://he.wikisource.org/wiki/ערוך_השולחן_אורח_חיים_נה",
+      "quote": "דאם ארבעה בקטנה וששה בגדולה – מצטרפין",
+      "note": [
+        "Arukh HaShulchan explicitly includes up to four people in the smaller court. We add this separately to test the remaining thresholds.",
+        "ערוך השולחן מצרף במפורש עד ארבעה בקטנה. את הנתון הזה מוסיפים בנפרד כדי לבדוק אילו ספים נשארים."
+      ]
+    }
+  ]
+}

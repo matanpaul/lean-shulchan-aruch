@@ -4,6 +4,7 @@ function playgroundNav(){
  const sections=[
   ['gallery','play',t('Guided cases','ניסויים מודרכים'),Object.keys(cases).length],
   ['beyond','beyond',t('Beyond the Example','מעבר לדוגמה'),library.meta.beyond.length],
+  ['trace','trace',t('Discoveries','תגליות'),library.meta.traces.length],
   ['studies','study',t('Commentators','מפרשים'),studyList().length],
   ['comparisons','compare',t('Compare readings','השוואת קריאות'),comparisons.length+Object.values(books).reduce((n,b)=>n+(b.pairs||0),0)],
   ['lab','lab',t('Rule lab','מעבדת הכללים'),total]

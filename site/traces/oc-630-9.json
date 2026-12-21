@@ -1,0 +1,122 @@
+{
+  "id": "oc-630-9",
+  "title": [
+    "Must the wall be centered?",
+    "האם הדופן חייבת לעמוד בדיוק באמצע?"
+  ],
+  "question": [
+    "In a sukkah ten handbreadths high, suspend a panel 5½ high. Can lavud treat the openings as closed if the lower gap is 2 and the upper one 2½?",
+    "בסוכה שגובהה עשרה טפחים תולים דופן בגובה חמישה טפחים וחצי. האם לבוד סוגר את שני הרווחים כשיש שני טפחים מתחתיה ושניים וחצי מעליה?"
+  ],
+  "discovery": [
+    "On a quarter-handbreadth grid, this panel passes both gap tests in five positions. Only one is centered. Moving the panel by ¼ from the center still works. Moving it by ¾ makes one gap exactly three, even though the total open space stays the same.",
+    "במדידה ברבעי טפח, בחמישה מיקומים של הדופן שני הרווחים קטנים משלושה טפחים. רק אחד מהם סימטרי. הזזה ברבע טפח מהמרכז עדיין מתאימה לתנאי. הזזה בשלושת רבעי טפח יוצרת רווח של שלושה בדיוק, אף שסך הרווחים לא השתנה."
+  ],
+  "limit": [
+    "Exact centering is our test of a possible reading of “in the middle”. We found no demand for symmetry in the cited gap tests. Only vertical gaps are modeled.",
+    "הדרישה לסימטריה היא השערה שלנו בקריאת המילה ״באמצע״. לא מצאנו אותה בתנאי הרווחים שבמקורות המצוטטים. המודל בודק רק את הרווחים לגובה."
+  ],
+  "models": [
+    [
+      "Each gap under three",
+      "כל רווח קטן משלושה"
+    ],
+    [
+      "Also require equal gaps",
+      "נדרש גם שוויון בין הרווחים"
+    ]
+  ],
+  "predicate": [
+    "Does the panel pass the double-lavud test?",
+    "האם הדופן עומדת במבחן של שני לבודים?"
+  ],
+  "scenarios": [
+    [
+      "2¼ below · 2¼ above",
+      "למטה 2¼ · למעלה 2¼"
+    ],
+    [
+      "2 below · 2½ above",
+      "למטה 2 · למעלה 2½"
+    ],
+    [
+      "1¾ below · 2¾ above",
+      "למטה 1¾ · למעלה 2¾"
+    ],
+    [
+      "1½ below · 3 above",
+      "למטה 1½ · למעלה 3"
+    ],
+    [
+      "3 below · 1½ above",
+      "למטה 3 · למעלה 1½"
+    ]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Sukkah 16b · Rav Ḥisda citing Avimi",
+        "סוכה טז ע״ב · רב חסדא בשם אבימי"
+      ],
+      "url": "https://he.wikisource.org/wiki/סוכה_טז_ב",
+      "quote": "פחות משלשה למטה ופחות משלשה למעלה",
+      "note": [
+        "The Gemara allows two uses of lavud. Each gap below three handbreadths counts as closed.",
+        "הגמרא מסיקה שאומרים לבוד פעמיים. כל רווח קטן משלושה טפחים נחשב סתום."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rashi on Sukkah 16b · materet basukkah",
+        "רש״י סוכה טז ע״ב · ד״ה מתרת בסוכה"
+      ],
+      "url": "https://he.wikisource.org/wiki/סוכה_טז_ב#רש\"י",
+      "quote": "וכגון שאין הסוכה גבוהה אלא עשרה מצומצמין",
+      "note": [
+        "Rashi fixes this example at exactly ten handbreadths. Holding that height constant lets us vary only the position.",
+        "רש״י מעמיד את המקרה בסוכה של עשרה טפחים בדיוק. קיבענו את הגובה כדי לבודד את השינוי במיקום."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Tur, Orach Chayim 630",
+        "טור אורח חיים תר״ל"
+      ],
+      "url": "https://he.wikisource.org/wiki/טור_אורח_חיים_תרל",
+      "quote": "שמעמידה באמצע ואמרינן לבוד למעלה ולמטה",
+      "note": [
+        "The Tur pairs the word “middle” with both applications of lavud. Does that word add another constraint?",
+        "הטור מצמיד את המילה ״באמצע״ לשני הלבודים. האם המילה מוסיפה תנאי?"
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch, Orach Chayim 630:9",
+        "שולחן ערוך אורח חיים תר״ל ט׳"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.630.9",
+      "quote": "שמעמידה באמצע ואמרינן לבוד למעלה ולמטה וחשוב כסתום",
+      "note": [
+        "The se’if repeats the formulation. The unequal pair is our test case.",
+        "הלשון חוזרת בסעיף. שני הרווחים השונים הם מקרה שהצענו לבדיקה."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Machatzit HaShekel, Orach Chayim 630:1:6",
+        "מחצית השקל אורח חיים תר״ל א׳ ו׳"
+      ],
+      "url": "https://www.sefaria.org/Machatzit_HaShekel_on_Orach_Chayim.630.1.6",
+      "quote": "פחות מג' טפחים למט' סמוך לקרקע ופחות מג' למעל' סמוך לסכך",
+      "note": [
+        "The commentary specifies a separate limit at each end. This motivates the first model.",
+        "מחצית השקל מציין גבול נפרד לכל צד. מכאן הבסיס למודל הראשון."
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@ function loadBook(key){
  if(library[key])return Promise.resolve(library[key])
  if(!loading.has(key))loading.set(key,new Promise((resolve,reject)=>{
   const script=document.createElement('script')
-  script.src='data/'+key+'.js?v=heatid5v1'
+  script.src='data/'+key+'.js?v=traces1'
   script.onload=()=>resolve(library[key])
   script.onerror=()=>{loading.delete(key);reject(new Error(key))}
   document.head.appendChild(script)
@@ -218,6 +218,7 @@ async function explorer(parts,turn){
  ${p!=='oc'?`<p class="warning">${t('Provisional readings, edited with AI assistance.','קריאות ראשוניות שנערכו בסיוע בינה מלאכותית.')}</p>`:''}
  ${labLink||hasQuestion||page.beyondReview||pairs.length||page.reviews?`<div class="reader-labs">
  ${reviewLinks(p,page)}
+ ${library.meta.traces.includes(question)?`<a href="${href('trace/'+question)}">${icon('book',17)}${t('Trace to the Gemara','מהגמרא לסעיף')}</a>`:''}
  ${page.beyondReview&&!hasQuestion?`<a href="${href('beyond/'+page.beyondReview)}">${t('Reason review','סקירת הטעם')}</a>`:''}
  ${hasQuestion?`<a href="${href('beyond/'+question)}">${icon('arrow',17)}${t('Beyond the Example','מעבר לדוגמה')}</a>`:''}
  ${labLink?`<a id="to-lab" href="${href('lab/'+p+'/'+s+'/'+k)}">${icon('play',17)}${t('Test these rules','בדיקת הכללים')}</a>`:''}

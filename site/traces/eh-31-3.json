@@ -1,0 +1,52 @@
+{
+  "id": "eh-31-3",
+  "title": ["Which market can the vegetable reach?", "לאיזה שוק יגיע הירק?"],
+  "question": ["A vegetable offered for betrothal is worth less than a perutah locally. One market is two hours away and another five. If the vegetable spoils after four hours, which market’s price matters?", "ירק שניתן לקידושין שווה במקומו פחות מפרוטה. שוק אחד נמצא במרחק שעתיים ושוק אחר במרחק חמש שעות. אם הירק מתקלקל כעבור ארבע שעות, המחיר באיזה שוק משנה?"],
+  "discovery": ["A shortcut fails. The vegetable can reach a market and might be worth a perutah somewhere, yet the transport test can still fail. Both facts must hold for the same market. If only the distant market might pay a perutah, Lean shows the tests diverge exactly when the vegetable spoils by arrival there.", "מצאנו דוגמה נגדית לקיצור דרך. הירק יכול להגיע לשוק כלשהו ואולי הוא שווה פרוטה במקום כלשהו, ובכל זאת מבחן ההובלה עלול להיכשל. שני התנאים צריכים להתקיים באותו שוק. אם רק בשוק הרחוק ייתכן שווי פרוטה, הבדיקות נבדלות בדיוק כשהירק מתקלקל עד ההגעה לשם."],
+  "limit": ["We assume two possible markets, a possible visitor from either, and no preservation. The hours are illustrative. Arrival must precede spoilage. The test tracks one reason for doubt and establishes neither price nor personal status.", "הנחנו שני שווקים אפשריים, אפשרות של אורח מכל אחד מהם וללא שימור הירק. השעות הן להמחשה. נדרשת הגעה לפני הקלקול. הבדיקה עוסקת בטעם אחד לחשש ואין בה קביעה של שווי או מעמד אישי."],
+  "models": [["Transport · Rambam reading", "הובלה לפי קריאת הרמב״ם"], ["Visitor · Beit Shmuel on Tosafot", "אורח לפי בית שמואל בתוספות"]],
+  "predicate": ["Could value elsewhere still raise concern under this reading?", "האם לפי קריאה זו עדיין יש מקום לחשוש לשווי במקום אחר?"],
+  "scenarios": [
+    ["Possible perutah only nearby · keeps 4 hours", "אולי שווה פרוטה רק בשוק הקרוב · נשמר 4 שעות"],
+    ["Possible perutah only far away · keeps 4 hours", "אולי שווה פרוטה רק בשוק הרחוק · נשמר 4 שעות"],
+    ["Possible perutah only far away · keeps 6 hours", "אולי שווה פרוטה רק בשוק הרחוק · נשמר 6 שעות"],
+    ["Below a perutah in both · keeps 4 hours", "פחות מפרוטה בשניהם · נשמר 4 שעות"]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Kiddushin 12a · Shmuel and the Gemara’s qualification", "קידושין יב ע״א · שמואל וביאור הגמרא"],
+      "url": "https://www.sefaria.org/Kiddushin.12a.12-13?vhe=Wikisource_Talmud_Bavli",
+      "quote": "חיישינן שמא שוה פרוטה במדי",
+      "note": ["Shmuel raises the possibility that a date is worth a perutah in Media. The Gemara distinguishes doubt from certainty. No journey time is specified.", "שמואל חושש שתמרה שווה פרוטה במדי. הגמרא מבחינה בין קידושי ספק לקידושי ודאי. לא נקבע כאן זמן נסיעה."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rambam, Marriage 4:19", "רמב״ם, הלכות אישות ד, יט"],
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Marriage.4.19?vhe=Wikisource_Mishneh_Torah",
+      "quote": "יראה לי שאם קידש בתבשיל או בירק שאינו מתקיים",
+      "note": ["Rambam introduces his own qualification. If the food spoils before it can arrive elsewhere, the possibility of value elsewhere loses its force.", "הרמב״ם מציג סייג משלו במילים ״יראה לי״. אם המאכל יתקלקל לפני שיוכל להגיע למקום אחר, החשש לשווי במקום אחר נשמט."]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Tur, Even HaEzer 31", "טור, אבן העזר לא"],
+      "url": "https://www.sefaria.org/Tur,_Even_HaEzer.31",
+      "quote": "וכתב הרמב״ם ז״ל אם קדשה בתבשיל או בירק",
+      "note": ["The Tur transmits the perishable-food qualification in Rambam’s name after explaining why a different place matters.", "לאחר הסבר החשש לשווי במקום אחר, הטור מביא את הסייג בעניין מאכל שאינו מתקיים בשם הרמב״ם."]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch, Even HaEzer 31:3", "שולחן ערוך, אבן העזר לא, ג"],
+      "url": "https://www.sefaria.org/Shulchan_Arukh,_Even_HaEzer.31.3",
+      "quote": "שהרי דבר זה אינו מגיע למקום אחר עד שיפסיד ויאבד",
+      "note": ["The passage introduces this exception with “some say.” The two-market comparison tests that rationale while leaving the opening statement distinct.", "הסעיף מביא את החריג בלשון ״ויש אומרים״. השוואת שני השווקים בוחנת את טעמו בנפרד מן האמירה שבראש הסעיף."]
+    },
+    {
+      "kind": "later",
+      "ref": ["Beit Shmuel 31:6", "בית שמואל לא, ו"],
+      "url": "https://www.sefaria.org/Beit_Shmuel.31.6",
+      "quote": "כי חיישינן שמא יש א׳ מאותו מקום כאן",
+      "note": ["Beit Shmuel attributes a visitor concern to Tosafot. Someone from that market might misunderstand what happens here. On his reading of Rambam the item itself must survive the journey.", "בית שמואל מייחס לתוספות חשש שאורח מאותו מקום יטעה בהבנת מה שיראה כאן. לפי ביאורו ברמב״ם החפץ עצמו צריך להתקיים עד שיגיע לשם."]
+    }
+  ]
+}

@@ -14,6 +14,20 @@ The sixteen illustrated cases use the inputs defined in `build.py`. Each engravi
 
 [Compare the two courtyard readings](https://matanpaul.github.io/lean-shulchan-aruch/#en/play/courts/5/readings) · [השוואת הקריאות בשתי החצרות](https://matanpaul.github.io/lean-shulchan-aruch/#he/play/courts/5/readings). אוהב בן ינאי ([@ohavben](https://github.com/matanpaul/lean-shulchan-aruch/issues/1)) proposed the comparison and supplied the first Lean checks. The [bounded Lean model](../ShulchanAruch/External/Courtyards.lean) checks all nine positive splits of ten in the given layout. Arukh HaShulchan 55:22 addresses six and four directly. Reading “individual” as a strict numerical limit in Mishnah Berurah 55:55 and Levushei Serad 55:17 is a hypothesis. Compare is opt-in and never changes the score or the three printed examples.
 
+### Discoveries · תגליות
+
+[From the Gemara to the Shulchan Aruch](http://127.0.0.1:8741/#en/trace) · [מהגמרא לשולחן ערוך](http://127.0.0.1:8741/#he/trace)
+
+The local bundle also opens directly from `dist/discoveries-en.html` or `dist/discoveries-he.html`. With Playwright and Chromium available, run `node site/check-traces-browser.cjs` to test both local entry points, every scenario, language switching, proof downloads and navigation at four viewport sizes.
+
+Ten illustrated questions have a second, independent experiment. The original question and the Explorer link back to it. Follow the cited excerpts in order, then choose a scenario or jump to a difference. Switching languages preserves the selected facts. The gallery compares the numerical examples at OC 55:16 and 197:2. Toggle the extra premise from Arukh HaShulchan to test whether the same cutoff can describe both. This is a test of a simplifying assumption. The two passages concern different questions.
+
+בעשרה ניסויים אפשר לעבור מהשאלה המקורית ומהסעיף אל המקורות ואל ההשוואה ב־Lean. הבחירה נשמרת במעבר בין עברית לאנגלית. בגלריה אפשר להוסיף ולהסיר את דברי ערוך השולחן ולראות כיצד הם משנים את ההשוואה בין שתי החצרות לזימון. כל מסקנה תלויה בהנחות המוצגות לצד הבדיקה.
+
+The [study files](traces/) pair bilingual notes with independent Lean 4 programs. Run `lean site/traces/eh-31-3.lean` from the repository root to reproduce the market case. The [exporter](source_traces.py) validates question IDs, checks the Hebrew of each codified excerpt against the local edition ignoring punctuation and space, runs every proof, and parses the paired Boolean results in scenario order. For the joint proof it places the courtyard and meal programs in separate namespaces and appends [thresholds.lean](traces/thresholds.lean). Download the complete runnable file from the gallery. These experiments have no effect on the baseline corpus, other commentary results or prediction scores.
+
+The source links identify the texts consulted, including Hebrew Wikisource and the Wikisource Talmud Bavli and Mishneh Torah editions via Sefaria ([CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)). The short Hebrew excerpts and their linked editions are distinct from our AI-assisted notes and proposed applications. The chain presents selected evidence and does not assert that each author drew directly on the preceding work.
+
 ### Beyond the Example · מעבר לדוגמה
 
 [Illustrated gallery](http://127.0.0.1:8741/#en/beyond) · [גלריית האיורים](http://127.0.0.1:8741/#he/beyond) · [New questions](http://127.0.0.1:8741/#en/beyond/new) · [שאלות חדשות](http://127.0.0.1:8741/#he/beyond/new)
@@ -197,6 +211,7 @@ python3 site/build.py
 node site/check.cjs
 node site/check-preview.cjs
 node site/check-beyond.cjs
+node site/check-traces.cjs
 node site/check-community.cjs
 node site/check-studies.cjs
 node site/check-rules.cjs --lean

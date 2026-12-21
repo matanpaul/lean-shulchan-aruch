@@ -1,0 +1,148 @@
+{
+  "id": "cm-363-7",
+  "title": [
+    "The room next door was free",
+    "בחדר הסמוך אפשר היה ללון בחינם"
+  ],
+  "question": [
+    "Someone who usually rents stayed in a home that was off the rental market and slightly darkened its walls. Does access to a free room change the claim for the full benefit?",
+    "מי שרגיל לשכור דירה גר בבית שאינו עומד להשכרה והשחיר מעט את הכתלים. האם חדר חינם שעמד לרשותו משנה את החיוב במלוא ההנאה?"
+  ],
+  "discovery": [
+    "For a regular renter who would otherwise pay, Lean shows exactly when the two tests split after a slight loss. The room must be available and the renter must actually be willing to use it. The reverse split is possible too. Someone who rarely rents may have saved rent this time.",
+    "כשנגרם חסרון מועט והדייר רגיל לשכור והיה משלם אלמלא החלופה, שני המבחנים נפרדים בדיוק כשהחדר זמין והדייר אכן היה משתמש בו. ב־Lean מתקבלת גם תוצאה הפוכה. מי שאינו רגיל לשכור עשוי לחסוך דמי שכירות דווקא הפעם."
+  ],
+  "limit": [
+    "These are our two tests for benefit within the first view. The sources do not settle the one-off offer. Unless stated otherwise there is slight loss. A negative result leaves compensation for the actual damage open. No demand to leave is assumed.",
+    "אלה שני מבחנים שהצענו להנאה במסגרת הדעה הראשונה. המקורות אינם מכריעים בהצעה חד־פעמית. אלא אם צוין אחרת נגרם חסרון מועט. תשובה שלילית משאירה פתוחה את שאלת התשלום על הנזק עצמו. הנחנו שלא הייתה דרישה לצאת."
+  ],
+  "models": [
+    [
+      "Usual renting",
+      "הרגל לשכור"
+    ],
+    [
+      "Rent actually saved",
+      "חיסכון בפועל"
+    ]
+  ],
+  "predicate": [
+    "Does the slight-loss rule support charging the full benefit?",
+    "האם מכוח החסרון המועט יש לחייב במלוא ההנאה?"
+  ],
+  "scenarios": [
+    [
+      "Usually rents · would pay",
+      "רגיל לשכור · היה משלם"
+    ],
+    [
+      "Usually rents · would use free room",
+      "רגיל לשכור · היה לן בחינם"
+    ],
+    [
+      "Usually rents · would decline free room and pay",
+      "רגיל לשכור · היה מסרב לחדר חינם ומשלם"
+    ],
+    [
+      "Rarely rents · would pay this time",
+      "אינו רגיל לשכור · הפעם היה משלם"
+    ],
+    [
+      "No loss · usually rents and would pay",
+      "אין חסרון · רגיל לשכור והיה משלם"
+    ]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Kamma 20a · Occupying another’s courtyard",
+        "בבא קמא כ ע״א · הדר בחצר חברו"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%A7%D7%9E%D7%90_%D7%9B_%D7%90",
+      "quote": "בחצר דלא קיימא לאגרא וגברא דעביד למיגר",
+      "note": [
+        "The Gemara varies two facts independently. Would the owner rent the courtyard out? Would the occupant have rented elsewhere?",
+        "הגמרא מפרידה בין שני נתונים. האם החצר עומדת להשכרה? האם הדר בה עשוי לשכור מקום אחר?"
+      ]
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Kamma 20b · The house and upper storey",
+        "בבא קמא כ ע״ב · הבית והעלייה"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%A7%D7%9E%D7%90_%D7%9B_%D7%91",
+      "quote": "שאני התם משום שחרוריתא דאשייתא",
+      "note": [
+        "The Gemara rejects a proposed comparison. Darkened walls introduce a loss for the owner, so this example cannot settle the case of benefit without loss.",
+        "הגמרא דוחה ראיה מוצעת. השחרת הכתלים יוצרת חסרון לבעל הבית ולכן אין מכאן הכרעה במקרה של הנאה ללא חסרון."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rashi · Bava Kamma 20a, on a non-renter",
+        "רש״י · בבא קמא כ ע״א, ד״ה ה״ג אי נימא"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%A7%D7%9E%D7%90_%D7%9B_%D7%90",
+      "quote": "לפי שמצויין לו בתים להשאיל או יש לו בית אחר",
+      "note": [
+        "Rashi mentions borrowed homes or another home of one’s own. This motivates asking what the occupant would have done on this occasion.",
+        "רש״י מזכיר בתים המצויים בהשאלה או בית אחר של הדייר. מכאן שאלתנו מה היה הדייר עושה בהזדמנות המסוימת הזאת."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rashba · Bava Kamma 20b, on darkened walls",
+        "רשב״א · בבא קמא כ ע״ב, ד״ה שאני התם"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%A7%D7%9E%D7%90_%D7%9B_%D7%91",
+      "quote": "מגלגלין עליו כל השכר כפי מה שנהנה",
+      "note": [
+        "Rashba infers that even slight darkening of new white walls can bring the entire benefit into account. Its size still depends on the benefit received.",
+        "הרשב״א מסיק שאפילו השחרה קלה של כתלים חדשים ולבנים עשויה לחייב במלוא השכר לפי ההנאה שהתקבלה."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Beit Yosef · CM 363, on slight loss",
+        "בית יוסף · חו״מ שסג, ד״ה לפיכך אם חסרו"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%98%D7%95%D7%A8_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%A9%D7%A1%D7%92",
+      "quote": "וכתב הרשב\"א שהבנין זה חדש ולבן וזה משחירו",
+      "note": [
+        "Beit Yosef cites Rashba for the full-benefit argument and reports disagreement via Rabbenu Yeruḥam about a person who does not normally rent.",
+        "הבית יוסף מביא את הרשב״א לעניין מלוא ההנאה ומביא בשם רבנו ירוחם מחלוקת במי שאינו עשוי לשכור."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch · CM 363:7, reported view",
+        "שולחן ערוך · חו״מ שסג, ז, בשם יש אומרים"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.363.7",
+      "quote": "מגלגלין עליו כל השכר כפי מה שנהנה",
+      "note": [
+        "The paragraph introduces this position as one opinion. The owner’s small loss triggers the inquiry into how much the occupant benefited.",
+        "הסעיף פותח ב״יש אומרים״. לפי דעה זו החסרון המועט של הבעלים מצריך בירור כמה נהנה הדייר."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Rema · Gloss to CM 363:7",
+        "רמ״א · הגהה לחו״מ שסג, ז"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.363.7",
+      "quote": "אם אין דרך זה לשכור פטור דהא לא נהנה ויש חולקין",
+      "note": [
+        "The gloss links the exemption of someone who does not usually rent to lack of benefit, and records dissent. Our two tests unpack that connection. They do not identify the dissenters’ reasoning.",
+        "ההגהה מנמקת את הפטור של מי שאין דרכו לשכור בהיעדר הנאה ומציינת שיש חולקים. שני המבחנים בוחנים את הקשר בין ההרגל להנאה. טעם החולקים אינו מזוהה כאן."
+      ]
+    }
+  ]
+}

@@ -24,6 +24,7 @@ import yd_studies
 import external_studies
 import study_translations
 import beyond
+import source_traces
 
 OUT = HERE / "dist"
 TRI = [True, False, None]
@@ -199,11 +200,21 @@ def export():
     editions, english_index = parallel_texts(books, info)
     cases = scenarios(books)
     shutil.copytree(HERE/"src", OUT, dirs_exist_ok=True)
+    # Give the offline bundle direct entry points even in file browsers
+    # that discard URL fragments when opening local HTML.
+    for language, title in (("en", "Discoveries"), ("he", "תגליות")):
+        destination = f"index.html#{language}/trace"
+        (OUT / f"discoveries-{language}.html").write_text(
+            f'<!doctype html><html lang="{language}"><meta charset="utf-8">'
+            f'<meta http-equiv="refresh" content="0;url={destination}">'
+            f'<title>{title}</title><a href="{destination}">{title}</a></html>\n',
+            encoding="utf8")
     (OUT/"data").mkdir(exist_ok=True)
     def emit(name, obj):
         payload = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
         (OUT/"data"/(name+".js")).write_text(f"window.library.{name}={payload};\n", encoding="utf8")
     survey, questions = beyond.export(books)
+    emit("traces", source_traces.export(books, questions))
     emit("beyond", survey)
     # Only aggregates travel with the homepage. Load citations on demand.
     research = {cat: dict(total=0, differing=0) for cat in ("D", "G", "R")}
@@ -215,7 +226,7 @@ def export():
                 group["differing"] += 1
     rules = generate_rules.catalog(books)
     emit("reviews", pair_reviews.export(books, info))
-    emit("meta", dict(beyond=questions, research=research, books=info, roles=details.ROLES, cases=cases, editions=editions,
+    emit("meta", dict(beyond=questions, traces=source_traces.ORDER, research=research, books=info, roles=details.ROLES, cases=cases, editions=editions,
                       rules=rules, comparisons=compare_data.export(books),
                       ocStudies=oc_studies.export(), externalStudies=external_studies.export(),
                       ydStudies=yd_studies.export()))

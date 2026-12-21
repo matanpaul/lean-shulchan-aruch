@@ -1,0 +1,109 @@
+{
+  "id": "oc-197-2",
+  "title": [
+    "When does a majority stand out?",
+    "מתי הרוב ניכר?"
+  ],
+  "question": [
+    "Ten diners want to recite zimmun with God’s name. Seven grain eaters and three vegetable eaters qualify together. What if eight ate grain and two ate vegetables?",
+    "עשרה סועדים מבקשים לזמן בהזכרת השם. שבעה שאכלו דגן ושלושה שאכלו ירק מצטרפים. מה אם שמונה אכלו דגן ושניים אכלו ירק?"
+  ],
+  "discovery": [
+    "The Gemara already asks about eight. Lean shows why that case cannot distinguish the two tests. Both accept eight, and six is the only count where they differ. Among minimum-count rules, accepting seven and rejecting six fixes the cutoff uniquely.",
+    "הגמרא כבר שואלת על שמונה. בדיקת Lean מראה מדוע המקרה הזה אינו מבחין בין הקריאות. שתיהן מקבלות שמונה ונחלקות רק בשישה. אם מניחים שנדרש מספר מזערי, צירוף שבעה ודחיית שישה משאירים רק סף אפשרי אחד."
+  ],
+  "limit": [
+    "We count ten diners and assume all other conditions are met, including a leader who ate bread. The threshold is local to this case. Simple majority comes from the debate. The se’if requires a recognizable majority.",
+    "הבדיקה עוסקת בעשרה סועדים ומניחה ששאר התנאים מתקיימים, ובכלל זה שהמברך אכל פת. הסף נוגע למקרה הזה בלבד. רוב רגיל הוא אפשרות להשוואה שמקורה בדיון בגמרא. הסעיף דורש רוב ניכר."
+  ],
+  "models": [
+    [
+      "Simple majority",
+      "רוב רגיל"
+    ],
+    [
+      "Recognizable majority",
+      "רוב ניכר"
+    ]
+  ],
+  "predicate": [
+    "Does the group meet the grain count for zimmun with God’s name?",
+    "האם יש די אוכלי דגן לזימון בהזכרת השם?"
+  ],
+  "scenarios": [
+    [
+      "9 ate grain, 1 ate vegetables",
+      "9 אכלו דגן, אחד אכל ירק"
+    ],
+    [
+      "8 ate grain, 2 ate vegetables",
+      "8 אכלו דגן, 2 אכלו ירק"
+    ],
+    [
+      "7 ate grain, 3 ate vegetables",
+      "7 אכלו דגן, 3 אכלו ירק"
+    ],
+    [
+      "6 ate grain, 4 ate vegetables",
+      "6 אכלו דגן, 4 אכלו ירק"
+    ],
+    [
+      "5 ate grain, 5 ate vegetables",
+      "5 אכלו דגן, 5 אכלו ירק"
+    ]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Berakhot 48a",
+        "ברכות מח ע״א"
+      ],
+      "url": "https://he.wikisource.org/wiki/ברכות_מח_א",
+      "quote": "שמנה מהו שבעה מהו",
+      "note": [
+        "Rav Yehuda gives the same answer for eight and seven as for nine. R. Yirmeya argues that six is also a majority. The Gemara contrasts this with a recognizable majority.",
+        "רב יהודה משיב שאין הבדל בין שמונה ושבעה לתשעה. ר׳ ירמיה טוען שגם שישה הם רוב. מנגד מופיעה הדרישה לרוב ניכר."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rashba on Berakhot 48a, s.v. Tish‘ah",
+        "חידושי הרשב״א ברכות מח ע״א, ד״ה תשעה שאכלו"
+      ],
+      "url": "https://he.wikisource.org/wiki/ברכות_מח_א",
+      "quote": "אבל ששה לא דרובא דמינכר בעינן",
+      "note": [
+        "Rashba draws the line between seven and six. He considers joining the group separately from discharging another diner’s obligation.",
+        "הרשב״א מציב את הגבול בין שבעה לשישה. הוא מבחין בין הצטרפות לזימון לבין הוצאת אחרים ידי חובה."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Tur, Orach Chayim 197",
+        "טור אורח חיים קצז"
+      ],
+      "url": "https://he.wikisource.org/wiki/טור_אורח_חיים_קצז",
+      "quote": "ואפילו אכלו ז' דגן וג' ירק מצטרפין",
+      "note": [
+        "The Tur moves from nine to seven, then rules out six. Eight drops out of the examples on the way from the Gemara to the code.",
+        "הטור עובר מתשעה לשבעה ואז שולל שישה. הדוגמה של שמונה נעלמת בדרך מהגמרא לסעיף."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch, OC 197:2",
+        "שולחן ערוך, או״ח קצז, ב"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.197.2",
+      "quote": "אבל ו' לא דרובא דמינכר בעינן",
+      "note": [
+        "The se’if specifies nine and seven as sufficient, six as insufficient. These are the three inputs to the cutoff proof.",
+        "הסעיף מצרף בתשעה ובשבעה ושולל צירוף בשישה. שלוש הדוגמאות האלה הן הנתונים להוכחת הסף."
+      ]
+    }
+  ]
+}

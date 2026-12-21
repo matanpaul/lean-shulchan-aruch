@@ -1,0 +1,53 @@
+{
+  "id": "yd-286-6",
+  "title": ["Roof supports or doorposts?", "עמודי תמיכה או מזוזות הפתח?"],
+  "question": ["A portico has three walls and two posts holding up its roof on the open side. They were also designed to frame a future gate. When does the reason for the mezuzah exemption cease to fit?", "לאכסדרה שלושה כתלים ושני עמודים בצד הפתוח שתומכים בתקרה. העמודים תוכננו מראש גם לשמש מזוזות לשער עתידי. מתי מפסיק טעם הפטור ממזוזה להתאים?"],
+  "discovery": ["There are two ways to separate the tests while the fourth side stays open. A planned gate that does not yet frame an entrance gives one split. Turning supports into an entrance that was never planned reverses both answers. A fourth partition removes this particular argument under either test.", "כל עוד הצד הרביעי פתוח, יש שתי דרכים להבחין בין הבדיקות. שער שתוכנן אך עדיין אינו תוחם כניסה יוצר פער בכיוון אחד. הפיכת עמודי תמיכה לפתח שלא תוכנן מראש הופכת את שתי התשובות. מחיצה רביעית מוציאה את המקרה מגדר הטעם הזה לפי שתי הבדיקות."],
+  "limit": ["These are our two tests for the meaning of “made for.” Losing one reason for exemption does not establish an obligation. Whether a passage already forms a doorway, and whether doors are needed, remain separate questions.", "אלו שתי הצעות שלנו להבנת המילה ״עשויים״. שלילת טעם אחד לפטור אינה מוכיחה חיוב. האם המעבר כבר נחשב פתח והאם יש צורך בדלתות הן שאלות נפרדות."],
+  "models": [["Original design", "לפי התכנון המקורי"], ["Present function", "לפי התפקיד כעת"]],
+  "predicate": ["Does the roof-support exemption still fit?", "האם טעם הפטור משום תמיכה בתקרה עדיין מתאים?"],
+  "scenarios": [
+    ["Supports only, as designed", "תמיכה בלבד, כפי שתוכנן"],
+    ["Future gate planned · no entrance yet", "שער מתוכנן · עדיין אין פתח"],
+    ["Planned entrance already in place", "הפתח המתוכנן כבר קיים"],
+    ["Unplanned entrance now in use", "פתח שלא תוכנן וכעת משמש לכניסה"],
+    ["Future gate · low fourth partition added", "שער מתוכנן · נוספה מחיצה רביעית נמוכה"]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Menachot 33b · Rav Ḥisda as explained by the Gemara", "מנחות לג ע״ב · דברי רב חסדא בביאור הגמרא"],
+      "url": "https://www.sefaria.org/Menachot.33b.9-11?vhe=Wikisource_Talmud_Bavli",
+      "quote": "שאין עשויין אלא לחיזוק לתקרה",
+      "note": ["The Gemara revises the initial account of the portico. Posts can be present and still serve only to hold up the roof.", "הגמרא מנסחת מחדש את דברי רב חסדא. גם כשיש פצימין הם עשויים לשמש רק לחיזוק התקרה."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rashi on Menachot 33b · ha yesh lah", "רש״י על מנחות לג ע״ב · ד״ה הא יש לה"],
+      "url": "https://www.sefaria.org/Rashi_on_Menachot.33b.9.4",
+      "quote": "חיזוק לתקרה הוא דעבידי הפצימין ולא לשום פתח",
+      "note": ["Rashi makes the missing function explicit. These posts were not made for an entrance. He does not address a planned double use here.", "רש״י מבהיר מה חסר. הפצימין לא נעשו לשם פתח. הוא אינו דן כאן בתכנון מראש לשני תפקידים."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rambam, Tefillin, Mezuzah and Torah Scroll 6:3", "רמב״ם, הלכות תפילין ומזוזה וספר תורה ו, ג"],
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Tefillin,_Mezuzah_and_the_Torah_Scroll.6.3?vhe=Wikisource_Mishneh_Torah",
+      "quote": "להעמיד התקרה הם עשויים ולא משום מזוזות נעשו",
+      "note": ["Rambam specifies three walls and two posts on the fourth side. The model holds their structural role constant.", "הרמב״ם מתאר שלושה כתלים ושני פצימין ברוח הרביעית. בכל המקרים במודל העמודים ממשיכים לתמוך בתקרה."]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Tur, Yoreh De’ah 286", "טור, יורה דעה רפו"],
+      "url": "https://www.sefaria.org/Tur,_Yoreh_De%27ah.286",
+      "quote": "אבל אם יש לה מחיצה גם ברוח הד׳",
+      "note": ["The Tur contrasts posts that resemble a doorway with a fourth partition, even a low one. The last row checks this boundary.", "הטור מבחין בין פצימין הנראים כצורת הפתח למחיצה בצד הרביעי, אפילו נמוכה. השורה האחרונה בודקת את הגבול הזה."]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch, Yoreh De’ah 286:6", "שולחן ערוך, יורה דעה רפו, ו"],
+      "url": "https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De%27ah.286.6",
+      "quote": "מפני שהפצימין להעמיד התקרה הם עשויים ולא משום מזוזות",
+      "note": ["The passage combines the purpose of the posts with the contrast involving a fourth partition. It leaves the future gate unstated.", "הסעיף מביא את טעם ייעוד הפצימין ומבחין בין האכסדרה הפתוחה לזו שיש בה מחיצה רביעית. שער עתידי אינו נזכר."]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "cm-227-12",
+  "title": [
+    "Five, six, then seven",
+    "מחמש לשש ולשבע"
+  ],
+  "question": [
+    "A buyer pays six coins for goods worth five. Before inspection the value rises to seven instead of eight. Does the buyer still get one back? What if the buyer wants to undo the sale?",
+    "הקונה שילם שש על חפץ ששוויו חמש. לפני הבדיקה עלה שוויו לשבע במקום לשמונה. האם הקונה עדיין מקבל אחת בחזרה? ומה אם הוא מבקש לבטל את המקח?"
+  ],
+  "discovery": [
+    "Seven is the only later price at which a new sale for six would cost the seller exactly one sixth of the payment, the same fraction the buyer originally lost. Yet the two models agree on the original refund if the buyer keeps the goods. For every later value of at least five, only asking to unwind separates them.",
+    "לו נמכר החפץ מחדש בשש, רק בשווי שבע היה המוכר מפסיד בדיוק שתות מן המעות, כשם שהפסיד הקונה בתחילה. בשני המודלים הקונה שמחזיק בחפץ מקבל אחת בחזרה. בכל שווי מאוחר של חמש ומעלה רק בקשה לבטל את המקח מפרידה ביניהם."
+  ],
+  "limit": [
+    "The buyer acts in time, acquisition is complete, and the only issue is price. We extend the two remedies to the seven case for comparison. Rashbam explains Rav Ḥisda’s option but endorses Rava. Under Rava even a request to cancel leaves sale and refund in place.",
+    "הנחנו שהקניין הושלם, שהתביעה בזמן ושהטעות במחיר בלבד. לצורך ההשוואה החלנו את שתי השיטות גם על שווי שבע. הרשב״ם מסביר את שיטת רב חסדא ופוסק כרבא. לפי רבא, גם כשהקונה מבקש לבטל, המקח קיים והוא מקבל את דמי האונאה."
+  ],
+  "models": [
+    [
+      "Rav Ḥisda · buyer’s choice",
+      "רב חסדא · בחירת הקונה"
+    ],
+    [
+      "Rava · sale stands",
+      "רבא · המקח קיים"
+    ]
+  ],
+  "predicate": [
+    "Does the buyer keep the goods and get exactly one back?",
+    "האם הקונה נשאר עם החפץ ומקבל אחת בחזרה?"
+  ],
+  "scenarios": [
+    [
+      "Now 8 · asks for one back",
+      "שווי 8 · מבקש החזר של יחידה"
+    ],
+    [
+      "Now 7 · asks for one back",
+      "שווי 7 · מבקש החזר של יחידה"
+    ],
+    [
+      "Now 7 · asks to cancel",
+      "שווי 7 · מבקש לבטל"
+    ],
+    [
+      "Now 8 · asks to cancel",
+      "שווי 8 · מבקש לבטל"
+    ]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Batra 83b · Rav Ḥisda",
+        "בבא בתרא פג ע״ב · רב חסדא"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%91%D7%AA%D7%A8%D7%90_%D7%A4%D7%92_%D7%91",
+      "quote": "מכר לו שוה חמש בשש והוקר ועמד על שמנה מי נתאנה לוקח לוקח יכול לחזור בו ולא מוכר",
+      "note": [
+        "At eight, Rav Ḥisda gives the option to withdraw to the buyer who originally overpaid. He denies that option to the seller.",
+        "בשווי שמונה רב חסדא נותן לקונה שהתאנה בשעת המכר אפשרות לחזור בו, ושולל אותה מהמוכר."
+      ]
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Metzia 50b · Rava",
+        "בבא מציעא נ ע״ב · רבא"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%9E%D7%A6%D7%99%D7%A2%D7%90_%D7%A0_%D7%91",
+      "quote": "שתות קנה ומחזיר אונאה",
+      "note": [
+        "For an overcharge of exactly a sixth, Rava keeps the sale in place and returns the overcharge. This creates a question about Rav Ḥisda’s language of withdrawal.",
+        "באונאה של שתות בדיוק רבא מקיים את המקח ומחייב בהחזר האונאה. כיצד מתיישב הדבר עם לשון החזרה של רב חסדא?"
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rashbam · Bava Batra 83b, on Rav Ḥisda",
+        "רשב״ם · בבא בתרא פג ע״ב, ד״ה אמר רב חסדא"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%91%D7%91%D7%90_%D7%91%D7%AA%D7%A8%D7%90_%D7%A4%D7%92_%D7%91",
+      "quote": "ומיהו לית הלכתא כרב חסדא אלא כרבא",
+      "note": [
+        "Rashbam counts one out of six coins paid. He explains Rav Ḥisda using the injured party’s choice between remedies, then explicitly prefers Rava’s rule.",
+        "הרשב״ם מונה אחת משש המעות ששולמו. הוא מסביר את רב חסדא לפי השיטה שהבחירה בידי המתאנה ומכריע במפורש כרבא."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rambam · Laws of Sale 12:2, 15",
+        "רמב״ם · הלכות מכירה יב, ב וטו"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%A8%D7%9E%D7%91%22%D7%9D_%D7%94%D7%9C%D7%9B%D7%95%D7%AA_%D7%9E%D7%9B%D7%99%D7%A8%D7%94_%D7%99%D7%91",
+      "quote": "וכשהוקיר ברשות לוקח הוקיר",
+      "note": [
+        "Rambam lists both five sold for six and seven sold for six as cases of a sixth. In the original sale he assigns the subsequent rise to the buyer and retains the refund.",
+        "הרמב״ם מונה גם שווה חמש בשש וגם שווה שבע בשש בין מקרי השתות. במכר המקורי ההתייקרות ברשות הקונה וחיוב ההחזר נשאר."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Tur · CM 227",
+        "טור · חו״מ רכז"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%98%D7%95%D7%A8_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%A8%D7%9B%D7%96",
+      "quote": "ולא עוד אלא שחייב ליתן ללוקח האחד",
+      "note": [
+        "The Tur separates two questions. The seller cannot withdraw after the rise to eight and still owes the original unit.",
+        "הטור מפריד בין שני עניינים. המוכר אינו יכול לחזור בו בעקבות העלייה לשמונה ועדיין חייב להחזיר אחת לקונה."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch · CM 227:12",
+        "שולחן ערוך · חו״מ רכז, יב"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.227.12",
+      "quote": "הרי המוכר חייב להחזיר האחת של אונאה",
+      "note": [
+        "The example reaches eight before inspection. The sale has already taken effect, so the buyer retains the increase.",
+        "בדוגמה שבסעיף התייקר החפץ לשמונה לפני הבדיקה. המקח כבר חל ולכן העלייה בשווי שייכת לקונה."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Sema · CM 227:22–23",
+        "סמ״ע · חו״מ רכז, ס״ק כב–כג"
+      ],
+      "url": "https://www.sefaria.org/Me%27irat_Einayim_on_Shulchan_Arukh%2C_Choshen_Mishpat.227.22",
+      "quote": "אבל עמד בשבע אין לו דין ביטול מקח",
+      "note": [
+        "Sema explicitly discusses seven when explaining why eight illustrates possible cancellation by magnitude. His next comment preserves the original refund after appreciation.",
+        "הסמ״ע מזכיר שבע במפורש כשהוא מסביר מדוע דווקא שמונה מדגים פער בשיעור ביטול מקח. בהערה הבאה הוא משאיר את ההחזר המקורי לאחר ההתייקרות."
+      ]
+    }
+  ]
+}

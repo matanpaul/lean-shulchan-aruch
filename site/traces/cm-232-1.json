@@ -1,0 +1,122 @@
+{
+  "id": "cm-232-1",
+  "title": [
+    "Two missing nuts",
+    "שני אגוזים חסרים"
+  ],
+  "question": [
+    "A dinar bought a hundred nuts. If only 98 arrive, can the seller keep the sale in force by supplying the rest? What if the buyer specifically chose this sack?",
+    "מאה אגוזים בדינר, ובפועל הגיעו רק 98. האם המוכר יכול לקיים את המקח בהשלמת החסר? ומה אם הקונה בחר דווקא בשק הזה?"
+  ],
+  "discovery": [
+    "Lean isolates the missing fact. At any positive shortfall, changing one missing nut to two never separates the models. Change the terms to “this sack” and the same two missing nuts do. A count alone cannot distinguish the contracts.",
+    "לפי הבדיקה ב־Lean, כל עוד יש חוסר, מעבר מאגוז חסר אחד לשניים לעולם אינו מפריד בין המודלים. שינוי תנאי המכר ל״שק זה״ מפריד ביניהם באותו מניין של 98. מהמספר לבדו אי אפשר לדעת מה נמכר."
+  ],
+  "limit": [
+    "The first model tests whether a count alone suffices. The second extends Raavad’s reported distinction from volume to count. We assume interchangeable nuts and a seller able to supply the difference. A negative answer can also mean delivery was complete.",
+    "המודל הראשון בוחן אם די במניין. בשני החלנו על מניין את ההבחנה שמביא הטור בשם הראב״ד לגבי מידה. הנחנו שאפשר להחליף את האגוזים זה בזה ולהשלים את החסר. תשובה שלילית יכולה גם להעיד שכל הכמות נמסרה."
+  ],
+  "models": [
+    [
+      "Count alone",
+      "מניין בלבד"
+    ],
+    [
+      "Terms of sale",
+      "תנאי המכר"
+    ]
+  ],
+  "predicate": [
+    "Is a top-up required and sufficient to preserve this sale?",
+    "האם דרושה השלמה ודי בה לקיום המקח?"
+  ],
+  "scenarios": [
+    [
+      "By count · 99",
+      "לפי מניין · 99"
+    ],
+    [
+      "By count · 98",
+      "לפי מניין · 98"
+    ],
+    [
+      "This sack · 98",
+      "שק זה · 98"
+    ],
+    [
+      "This sack · 99",
+      "שק זה · 99"
+    ],
+    [
+      "By count · 100",
+      "לפי מניין · 100"
+    ]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Kiddushin 42b · Division among heirs",
+        "קידושין מב ע״ב · חלוקת אחים"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%A7%D7%99%D7%93%D7%95%D7%A9%D7%99%D7%9F_%D7%9E%D7%91_%D7%91",
+      "quote": "כל דבר שבמדה ושבמשקל ושבמנין אפילו פחות מכדי אונאה נמי חוזר",
+      "note": [
+        "In discussing a division by measurement, the Gemara distinguishes a counting error from a valuation error. Even a small discrepancy matters. The word חוזר leaves the remedy to interpret.",
+        "בסוגיית חלוקת אחים מבחינה הגמרא בין טעות במדידה או במניין לבין טעות בשומה. אפילו טעות קטנה טעונה התייחסות. מה בדיוק ״חוזר״?"
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rambam · Laws of Sale 15:1–2",
+        "רמב״ם · הלכות מכירה טו, א–ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%A8%D7%9E%D7%91%22%D7%9D_%D7%94%D7%9C%D7%9B%D7%95%D7%AA_%D7%9E%D7%9B%D7%99%D7%A8%D7%94_%D7%98%D7%95",
+      "quote": "נקנה המקח ומחזיר את הטעות",
+      "note": [
+        "Rambam gives the hundred-nut example. With 99 or 101, the sale stands and the numerical error is corrected, even years later.",
+        "הרמב״ם מדגים במאה אגוזים. אם נמצאו 99 או 101 המקח קיים ומתקנים את הטעות במניין, אפילו כעבור שנים."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Tur CM 232 · Reporting Raavad",
+        "טור חו״מ רלב · בשם הראב״ד"
+      ],
+      "url": "https://he.wikisource.org/wiki/%D7%98%D7%95%D7%A8_%D7%97%D7%95%D7%A9%D7%9F_%D7%9E%D7%A9%D7%A4%D7%98_%D7%A8%D7%9C%D7%91",
+      "quote": "הילך שק זה בדינר ויש בו סאה של אגוזים",
+      "note": [
+        "The Tur reports that if the seller specifies this sack as containing a se’ah, the buyer can withdraw despite an offer to complete it. The contrast is a purchase made expecting completion.",
+        "הטור מביא שבמכירת שק זה שתואר כמכיל סאה, הקונה יכול לחזור בו גם כשהמוכר מציע להשלים. המקרה הנגדי הוא קנייה על דעת שהמוכר ישלים."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch · CM 232:1",
+        "שולחן ערוך · חו״מ רלב, א"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.232.1",
+      "quote": "כיצד מכר לו מאה אגוזים בדינר ונמצא ק\"א או צ\"ט",
+      "note": [
+        "The wording gives a count and a price. It does not identify a particular sack.",
+        "הסעיף מציין מניין ומחיר. אין בו זיהוי של שק מסוים."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Arukh HaShulchan · CM 232:1",
+        "ערוך השולחן · חו״מ רלב, א"
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/AHS-HM-B-HB14241-9104.pdf#page=110",
+      "quote": "וכן הרבה פחות או הרבה יתר נקנה המקח ומחזיר הטעות",
+      "note": [
+        "He expressly includes larger discrepancies. That covers 98 by count. The size of the error is a different issue from the identity of the goods.",
+        "הוא כולל במפורש גם חוסר גדול יותר, ומכאן גם 98 במכר לפי מניין. גודל הטעות וזהות הממכר הן שאלות נפרדות."
+      ]
+    }
+  ]
+}

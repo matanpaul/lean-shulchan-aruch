@@ -1,0 +1,144 @@
+{
+  "id": "oc-671-2",
+  "title": [
+    "Can six lights tell you the night?",
+    "איזה לילה מציינים שישה נרות?"
+  ],
+  "question": [
+    "Each person lights one group of Hanukkah lights on a shared stand. Can a divider between adjacent groups make the night as clear as a wide gap?",
+    "כל אחד מבני הבית מדליק קבוצת נרות חנוכה על מעמד משותף. האם מחיצה בין קבוצות סמוכות יכולה להבהיר באיזה לילה מדובר כמו רווח גדול ביניהן?"
+  ],
+  "discovery": [
+    "Six lights fit nights 1, 2, 3 and 6. Eleven fit only night 1. Lean proves that any display after the first night has the same total as some larger household on night 1. If a divider reliably marks each person’s group, its size reveals the night.",
+    "שישה נרות מתאימים ללילה הראשון, השני, השלישי והשישי. אחד עשר מתאימים רק לראשון. ב־Lean הוכחנו שלכל מספר נרות מהלילה השני ואילך יש אותו סך בבית גדול יותר בלילה הראשון. אם המחיצה מבליטה כל קבוצה, מספר הנרות בקבוצה מגלה את הלילה."
+  ],
+  "limit": [
+    "The observer knows the practice but not the household size. Everyone lights the night’s number, excluding helper lights. Whether a divider actually makes groups visible is an assumption to investigate. This is a test of what an observer can infer.",
+    "הצופה מכיר את המנהג אך אינו יודע כמה מדליקים. כל אחד מדליק כמניין הלילה, בלי למנות את השמש. השאלה אם מחיצה אכן מבליטה את הקבוצות טעונה בירור. הבדיקה עוסקת במה שהצופה יכול להסיק."
+  ],
+  "models": [
+    [
+      "Only wide gaps mark groups",
+      "רק רווח גדול מבליט קבוצות"
+    ],
+    [
+      "Dividers also mark groups",
+      "גם מחיצות מבליטות קבוצות"
+    ]
+  ],
+  "predicate": [
+    "Can the observer identify the night uniquely?",
+    "האם הצופה יכול לזהות את הלילה בוודאות?"
+  ],
+  "scenarios": [
+    [
+      "6 lights together",
+      "6 נרות ברצף"
+    ],
+    [
+      "6 lights, wide gap after 3",
+      "6 נרות, רווח גדול אחרי 3"
+    ],
+    [
+      "6 lights, divider after 3",
+      "6 נרות, מחיצה אחרי 3"
+    ],
+    [
+      "11 lights together",
+      "11 נרות ברצף"
+    ]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Shabbat 21b",
+        "שבת כא ע״ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/שבת_כא_ב",
+      "quote": "נר איש וביתו והמהדרין נר לכל אחד ואחד",
+      "note": [
+        "The baraita lists a household light and one light per person. Beit Hillel describe adding a light each night. Which starting practice does that build on?",
+        "הברייתא מזכירה נר לכל הבית ונר לכל אחד. בית הלל מתארים הוספה בכל לילה. על איזו משתי הדרכים מבוססת ההוספה?"
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Tosafot on Shabbat 21b, s.v. VehaMehadrin",
+        "תוספות שבת כא ע״ב, ד״ה והמהדרין מן המהדרין"
+      ],
+      "url": "https://he.wikisource.org/wiki/שבת_כא_ב",
+      "quote": "ליכא היכרא שיסברו שכך יש בני אדם בבית",
+      "note": [
+        "Ri favors adding to the household light. If everyone is counted, a viewer might mistake the total for the number of people.",
+        "ר״י מפרש שמוסיפים על הנר של הבית. אם מונים גם את בני הבית, צופה עלול לחשוב שמספר הנרות מציין את מספר האנשים."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rambam, Megillah and Hanukkah 4:2",
+        "רמב״ם הלכות מגילה וחנוכה ד, ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/רמב%22ם_הלכות_מגילה_וחנוכה_ד",
+      "quote": "בלילה הראשון מדליק עשרה נרות ובליל שני עשרים",
+      "note": [
+        "For ten people, Rambam gives totals of ten, twenty and so on. This supplies the multiplication rule. Who lights is a separate question.",
+        "לעשרה בני בית הרמב״ם מונה עשרה נרות, עשרים וכן הלאה. מכאן נלקח חישוב המכפלה. זהות המדליק היא שאלה נפרדת."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Beit Yosef, OC 671, s.v. Vekhamah",
+        "בית יוסף או״ח תרעא, ד״ה וכמה נרות"
+      ],
+      "url": "https://he.wikisource.org/wiki/טור_אורח_חיים_תרעא",
+      "quote": "ומדברי הרמב\"ם נראה דמהדרין מן המהדרין עבדי נמי הידור ראשון",
+      "note": [
+        "Beit Yosef contrasts Rambam’s combined count with Tosafot’s account of how the increase is recognized.",
+        "הבית יוסף משווה את צירוף שני ההידורים ברמב״ם להסבר התוספות כיצד ניכרת התוספת."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch, OC 671:2, main text",
+        "שולחן ערוך, או״ח תרעא, ב, גוף הסעיף"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.671.2",
+      "quote": "ואפי' אם רבים בני הבית לא ידליקו יותר",
+      "note": [
+        "The main text keeps one nightly count for the household, so the total alone identifies the night.",
+        "בגוף הסעיף מדליקים לכל הבית כמניין הלילה. בדרך זו הסכום לבדו מגלה את הלילה."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Rema, gloss to OC 671:2",
+        "הגהת הרמ״א, או״ח תרעא, ב"
+      ],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.671.2",
+      "quote": "במקום מיוחד כדי שיהיה היכר כמה נרות מדליקין",
+      "note": [
+        "The gloss records individual lighting and asks for distinct places. Both tests explore this arrangement.",
+        "ההגהה מתארת הדלקה של כל אחד ומבקשת מקום מיוחד לנרותיו. שני המודלים בוחנים את המנהג שבהגהה."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Arukh HaShulchan, OC 671:11",
+        "ערוך השולחן, או״ח תרעא, יא"
+      ],
+      "url": "https://he.wikisource.org/wiki/ערוך_השולחן_אורח_חיים_תרעא",
+      "quote": "באופן שיהיה הפסק רב בין זה לזה – הרי יש היכר",
+      "note": [
+        "He suggests opposite ends of one large lamp with a wide gap. Substituting a divider is our experiment.",
+        "הוא מציע שני קצוות של נר גדול אחד עם רווח ניכר. בניסוי שלנו מחליפים את הרווח במחיצה."
+      ]
+    }
+  ]
+}

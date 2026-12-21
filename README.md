@@ -8,6 +8,14 @@
 
 [ערוך השולחן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/ahs) נבדק בנפרד בכל 213 השאלות. לכל שאלה מצורפים מובאה וקישור לסריקה. מצאנו 17 דיונים מפורשים, 184 מקרים שבהם היישום הוא הסקה שלנו ו־12 דיונים קרובים בלבד. ב[חמש השאלות שחזרנו לעיין בהן](https://matanpaul.github.io/lean-shulchan-aruch/#he/beyond/focus) מוצגים מקורות נוספים, [סריקות ערוך השולחן העתיד, זרעים ג](site/src/heatid-zeraim-iii.pdf) והספקות שנותרו.
 
+## Discoveries · תגליות
+
+[Open Discoveries](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace) · [למדור תגליות](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace)
+
+Ten questions across the four volumes trace a passage from the Bavli through the Rishonim to the Shulchan Aruch. Check the Hebrew excerpts, compare 48 scenarios and download the Lean proofs. The opening comparison asks whether one minimum count can fit both courtyards and zimmun. Adding Arukh HaShulchan’s explicit six-and-four case changes the answer.
+
+באתר בחרו **ניסויים ← תגליות**. עשרה עיונים בארבעת החלקים עוקבים אחר הסוגיה מהגמרא דרך הראשונים ועד לשולחן ערוך. אפשר לקרוא את המקורות, לשנות את פרטי המקרה ולעיין בהוכחות ב־Lean. בעיון הפותח בודקים אם אפשר לקבוע סף משותף לצירוף בשתי חצרות ולזימון בעשרה, ומה משתנה כשמוסיפים את דברי ערוך השולחן.
+
 ## What can a formal model tell us about a text?
 
 [Orach Chayim 55:16](https://www.sefaria.org/Shulchan_Arukh%2C_Orach_Chayim.55.16?lang=bi) describes two adjoining courtyards. Nine people in the larger courtyard and one in the smaller count together for a minyan. Five in each do not. What about six and four? The passage mentions a majority, but applying that reason to another division of the ten is an interpretive step.

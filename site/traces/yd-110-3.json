@@ -1,0 +1,46 @@
+{
+  "id": "yd-110-3",
+  "title": ["Seven shops against three", "שבע חנויות מול שלוש"],
+  "question": ["Ten shops sell meat. The kosher shops are known, but the origin of this piece is uncertain. If seven sell kosher meat instead of nine, does it still matter where the doubt arose?", "בעשר חנויות מוכרים בשר. ידוע אילו מהן מוכרות בשר כשר, אבל מקור החתיכה שבידינו אינו ידוע. אם שבע מוכרות בשר כשר במקום תשע, האם עדיין משנה היכן נולד הספק?"],
+  "discovery": ["For any mix of the two kinds of shops, the tests differ exactly when more than half sell kosher meat. Start at seven. Switching one kosher shop to nonkosher preserves the difference. Switching two erases it. At five each, the purchase still invokes the fixed-source rule, while the find simply lacks a majority.", "בכל הרכב שיש בו חנויות משני הסוגים, הבדיקות נבדלות בדיוק כשיותר ממחצית החנויות מוכרות בשר כשר. אם מתחילים בשבע ואחת עוברת למכור נבלות, ההבדל נשמר. אם שתיים עוברות, הוא נעלם. בחמש מול חמש התוצאה זהה מסיבות שונות. בלקיחה חל דין קבוע ובמציאה אין רוב."],
+  "limit": ["The columns compare two situations under the same baseline rule. A yes concerns the majority argument alone. The separate rabbinic restriction on found meat remains outside this test. A separation seen as it happens is excluded from the find column.", "שתי העמודות משוות מצבים לפי אותו דין בסיסי. ״כן״ מציין רק שיש טיעון מכוח הרוב. האיסור הנפרד מדרבנן על בשר שנמצא אינו נבדק כאן. עמודת המציאה אינה כוללת פרישה בפנינו."],
+  "models": [["Bought at an unknown shop", "קנייה באחת החנויות"], ["Found after unseen separation", "מציאה לאחר פרישה שלא בפנינו"]],
+  "predicate": ["Does a majority count in favor of the piece at the Torah-law stage?", "האם בשלב דין התורה יש רוב שמועיל להתיר את החתיכה?"],
+  "scenarios": [
+    ["9 kosher · 1 nonkosher", "9 כשרות · 1 מוכרת נבלות"],
+    ["7 kosher · 3 nonkosher", "7 כשרות · 3 מוכרות נבלות"],
+    ["6 kosher · 4 nonkosher", "6 כשרות · 4 מוכרות נבלות"],
+    ["5 kosher · 5 nonkosher", "5 כשרות · 5 מוכרות נבלות"],
+    ["4 kosher · 6 nonkosher", "4 כשרות · 6 מוכרות נבלות"]
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Ketubot 15a · baraita on the ten shops", "כתובות טו ע״א · ברייתת תשע חנויות"],
+      "url": "https://www.sefaria.org/Ketubot.15a.7?vhe=Wikisource_Talmud_Bavli",
+      "quote": "ספיקו אסור ובנמצא הלך אחר הרוב",
+      "note": ["Nine shops sell permitted meat and one sells forbidden meat. The baraita contrasts an uncertain purchase with a find. Only the latter follows the majority.", "תשע חנויות מוכרות בשר שחוטה ואחת מוכרת נבלה. הברייתא מבחינה בין לקיחה שיש בה ספק לבין מציאה. רק במציאה הולכים אחר הרוב."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rambam, Forbidden Foods 8:11–12", "רמב״ם, הלכות מאכלות אסורות ח, יא–יב"],
+      "url": "https://www.sefaria.org/Mishneh_Torah,_Forbidden_Foods.8.11-12?vhe=Wikisource_Mishneh_Torah",
+      "quote": "שכל קבוע כמחצה על מחצה דמי",
+      "note": ["Rambam explains why a fixed source counts as evenly balanced. He treats the later restriction on found meat separately in law 12.", "הרמב״ם מנמק את דין הלקיחה בכלל שלפיו קבוע נחשב כמחצה על מחצה. בהלכה יב הוא דן בנפרד באיסור חכמים על בשר שנמצא."]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Tur, Yoreh De’ah 110", "טור, יורה דעה קי"],
+      "url": "https://www.sefaria.org/Tur,_Yoreh_De%27ah.110",
+      "quote": "דכיון שלא פירש בפנינו לא נולד הספק במקום הקביעות",
+      "note": ["The Tur asks when the uncertainty began. Seeing the piece leave the shop changes the analysis even if it now lies outside.", "הטור מבחין לפי רגע לידת הספק. אם ראינו את החתיכה פורשת, הדיון משתנה גם כשהיא כבר בחוץ."]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch, Yoreh De’ah 110:3", "שולחן ערוך, יורה דעה קי, ג"],
+      "url": "https://www.sefaria.org/Shulchan_Arukh,_Yoreh_De%27ah.110.3",
+      "quote": "דכל דפריש מרובא פריש זהו דין תורה אבל חכמים אסרוהו",
+      "note": ["The text explicitly marks the transition to the rabbinic restriction. The Rema’s gloss separately distinguishes separation in our sight. Seven against three is our application of the majority language.", "הסעיף מסמן במפורש את המעבר לאיסור מדרבנן. הרמ״א בהגהה מבחין בנפרד בפרישה בפנינו. שבע מול שלוש הוא יישום שלנו ללשון הרוב."]
+    }
+  ]
+}
