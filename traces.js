@@ -90,7 +90,9 @@ const sourceTraces=(()=>{
    <section class="tr-heading"><div>
     <a class="micro" href="${href(readPath(part,s,k))}">${icon('book',18)}${cite({part,s,k})}</a>
     <h1>${text(d.title)}</h1><p>${text(d.question)}</p>
-    <button class="tr-jump tr-original">${icon('play',17)}${t('Jump to the Lean comparison','לבדיקה ב־Lean')}</button>
+    <div class="tr-actions">
+    <button class="tr-graph tr-original" aria-controls="tt-pan">${icon('gallery',17)}${t('Explore the flow graph','לתרשים הזרימה')}</button>
+    <button class="tr-jump tr-original">${icon('play',17)}${t('Jump to the Lean comparison','לבדיקה ב־Lean')}</button></div>
    </div><figure><div class="tr-art" dir="ltr" aria-hidden="true">${art(d)}</div>
     <figcaption><a class="tr-original" href="${href('beyond/'+d.id+'/1')}">${t('Try the illustrated question','לניסוי המאויר')} ${icon('arrow',16)}</a></figcaption></figure></section>
    <section class="tt tt-one" aria-label="${t('Source timeline','ציר הזמן של המקורות')}"></section>
@@ -114,7 +116,7 @@ const sourceTraces=(()=>{
     </section>
    </div>${note()}</article>`
   function sync(){share(panel?'trace/'+d.id+'/'+i+'/'+j+panel:link(d.id,i,j))}
-  traceTime.mount(studies,d,j,(_,n,p)=>{j=n;panel=p;sync()},true,panel)
+  const showGraph=traceTime.mount(studies,d,j,(_,n,p)=>{j=n;panel=p;sync()},true,panel)
   const select=$('#tr-choice'),button=$('.tr-change')
   function prompt(){
    const [a,b]=d.results[i]
@@ -135,6 +137,7 @@ const sourceTraces=(()=>{
    select.elements[a===b?nextDiff:(i+1)%d.scenarios.length].click()
   }
   prompt()
+  return showGraph
  }
  async function open(parts,turn){
   route=parts[1]==='six'?'trace/six':'trace'
@@ -160,7 +163,8 @@ const sourceTraces=(()=>{
   const {part,s,k}=locationOf(d.id)
   lastRead=readPath(part,s,k)
   chrome()
-  detail(data.studies,d,i,j,panel)
+  const showGraph=detail(data.studies,d,i,j,panel)
+  if(parts[4]==='flow')showGraph()
   if(parts[4]==='lean')$('.tr-jump').click()
  }
  return {open,proof}
