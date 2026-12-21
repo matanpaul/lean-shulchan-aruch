@@ -10,8 +10,8 @@ const sourceTraces=(()=>{
   const [part,s,k]=id.split('-')
   return {id,part,s:+s,k:+k}
  }
- const link=(id,i=0)=>'trace/'+id+(i?'/'+i:'')
- const proof=(code,name)=>`<details class="tr-proof"><summary>${icon('code',18)} ${t('Inspect the Lean proof','עיון בהוכחה ב־Lean')}</summary>
+ const link=(id,i=0,j=0)=>'trace/'+id+(i||j?'/'+i:'')+(j?'/'+j:'')
+ const proof=(code,name,style='tr-proof')=>`<details class="${style}"><summary>${icon('code',18)} ${t('Inspect the Lean proof','עיון בהוכחה ב־Lean')}</summary>
   <a download="${name}.lean" href="data:text/plain;charset=utf-8,${encodeURIComponent(code)}">${t('Download','הורדה')} · <bdi>${name}.lean</bdi></a>
   <pre dir="ltr" lang="en">${esc(code)}</pre></details>`
  const art=d=>beyondArt(locationOf(d.id),d.id==='oc-55-16'?6:d.id==='oc-197-2'?8:1)
@@ -33,11 +33,15 @@ const sourceTraces=(()=>{
    </div><p>${common.length?t('Seven fits both sets of examples. The courtyard examples alone also allow 6, 8 or 9.','שבעה מתאימים לשתי קבוצות הדוגמאות. דוגמאות החצרות לבדן מתיישבות גם עם 6, 8 או 9.'):
     t('No single cutoff fits both. Arukh HaShulchan explicitly counts six in the larger courtyard with four in the smaller. Six grain eaters fall short for zimmun with God’s name.','אין סף משותף. ערוך השולחן מצרף במפורש שישה בגדולה וארבעה בקטנה. בסעודה שישה אוכלי דגן אינם מספיקים לזימון בהזכרת השם.')}</p>`
  }
- function gallery({studies,comparison},addSix){
+ function gallery({studies,comparison},addSix,d,j,panel){
   document.title=title()+' · '+t('Discoveries','תגליות')
   app.innerHTML=`<section class="tr-index gallery">
    <div class="micro">${t('Discoveries · Ten studies','תגליות · עשרה עיונים')}</div>
    <h1>${title()}</h1>
+   <p class="tt-guide">${t('Follow one question through the centuries or explore all ten paths. Gold follows the selected question. Lines cross freely. Select a named point to explore its connections.','עקבו אחרי שאלה אחת לאורך הדורות או עברו בין עשרת המסלולים. הזהב מסמן את השאלה שנבחרה. חצייה של קווים לבדה אינה מעידה על קשר. בחרו נקודה עם שם כדי לחקור את הקשרים.')}</p>
+   <section class="tt tt-all" aria-label="${t('Timeline of ten questions','ציר הזמן של עשר השאלות')}"></section>
+   <p class="tt-key">${t('The lines follow our reading order. A connection need not imply direct influence. Periods are approximate and spacing is schematic.','הקווים מציינים את סדר הקריאה שהצענו. חיבור בין מקורות אינו מעיד בהכרח על השפעה ישירה. התקופות משוערות והמרווחים אינם לפי קנה מידה.')}</p>
+   ${traceTime.census(studies)}
    <section class="tr-feature">
     <div><h2>${t('Is six out of ten enough?','האם די בשישה מתוך עשרה?')}</h2>
      <p>${t('How many of ten people must stand in the larger courtyard for a minyan? How many of ten diners must eat grain for zimmun? Test whether the same minimum fits the numerical examples in both passages.','כמה מעשרה אנשים צריכים לעמוד בחצר הגדולה כדי להצטרף למניין? כמה מעשרה סועדים צריכים לאכול דגן כדי לזמן בשם? בדקו אם אותו מספר מזערי מתאים לדוגמאות בשני הסעיפים.')}</p>
@@ -53,8 +57,12 @@ const sourceTraces=(()=>{
     <span class="plate-art" dir="ltr" aria-hidden="true">${art(d)}</span>
     <div class="plate-caption"><div><h2>${text(d.title)}</h2><span>${text(d.sources[0].ref)} ${t('→','←')} ${label(d)}</span></div>${icon('arrow',20)}</div>
    </a>`).join('')}</div>${note()}</section>`
+  function sync(){
+   share(traceTime.url(d.id,j)+($('#tr-six').checked?'/six':'')+panel)
+  }
+  traceTime.mount(studies,d,j,(q,n,p)=>{d=q;j=n;panel=p;sync()},false,panel)
   $('#tr-six').onchange=e=>{
-   share(e.target.checked?'trace/six':'trace')
+   sync()
    $('#tr-joint').innerHTML=spotlight(comparison,e.target.checked)
   }
  }
@@ -70,7 +78,7 @@ const sourceTraces=(()=>{
   return `<div class="tr-outcomes">${d.models.map((model,j)=>`<div><span>${text(model)}</span><strong>${d.results[i][j]?t('Yes','כן'):t('No','לא')}</strong></div>`).join('')}</div>
   <p class="tr-status">${a===b?t('The tests agree here','כאן התוצאות זהות'):t('This case separates the tests','כאן התוצאות שונות')}</p>`
  }
- function detail(studies,d,i){
+ function detail(studies,d,i,j,panel){
   const ix=studies.indexOf(d),next=studies[(ix+1)%studies.length]
   const {part,s,k}=locationOf(d.id)
   const nextDiff=d.results.findIndex(([a,b])=>a!==b)
@@ -85,6 +93,7 @@ const sourceTraces=(()=>{
     <button class="tr-jump tr-original">${icon('play',17)}${t('Jump to the Lean comparison','לבדיקה ב־Lean')}</button>
    </div><figure><div class="tr-art" dir="ltr" aria-hidden="true">${art(d)}</div>
     <figcaption><a class="tr-original" href="${href('beyond/'+d.id+'/1')}">${t('Try the illustrated question','לניסוי המאויר')} ${icon('arrow',16)}</a></figcaption></figure></section>
+   <section class="tt tt-one" aria-label="${t('Source timeline','ציר הזמן של המקורות')}"></section>
    <div class="tr-study">
     <section><h2>${t('Follow the sources','בעקבות המקורות')}</h2>
      <ol>${d.sources.map(source).join('')}</ol>
@@ -104,6 +113,8 @@ const sourceTraces=(()=>{
      ${proof(d.lean,d.id)}
     </section>
    </div>${note()}</article>`
+  function sync(){share(panel?'trace/'+d.id+'/'+i+'/'+j+panel:link(d.id,i,j))}
+  traceTime.mount(studies,d,j,(_,n,p)=>{j=n;panel=p;sync()},true,panel)
   const select=$('#tr-choice'),button=$('.tr-change')
   function prompt(){
    const [a,b]=d.results[i]
@@ -115,7 +126,7 @@ const sourceTraces=(()=>{
   }
   select.onchange=e=>{
    i=+e.target.value
-   share(link(d.id,i))
+   sync()
    $('#tr-verdict').innerHTML=verdict(d,i)
    prompt()
   }
@@ -132,13 +143,25 @@ const sourceTraces=(()=>{
   const data=await loadBook('traces')
   if(turn!==token)return
   const d=data.studies.find(x=>x.id===parts[1])
-  if(!d)return gallery(data,parts[1]==='six')
+  const position=q=>/^\d+$/.test(parts[3])&&+parts[3]<q.sources.length?+parts[3]:0
+  const panel=['shared','citation','principle'].includes(parts.at(-1))?'/'+parts.at(-1):''
+  if(!d){
+   const q=parts[1]==='map'&&data.studies.find(x=>x.id===parts[2])
+   const addSix=parts[1]==='six'||(q&&parts[4]==='six')
+   if(q){
+    route=traceTime.url(q.id,position(q))+(addSix?'/six':'')+panel
+    chrome()
+   }
+   return gallery(data,addSix,q||data.studies.find(x=>x.id==='oc-671-2'),q?position(q):2,panel)
+  }
+  const j=position(d)
   const i=/^\d+$/.test(parts[2])&&+parts[2]<d.scenarios.length?+parts[2]:0
-  route=link(d.id,i)
+  route=panel?'trace/'+d.id+'/'+i+'/'+j+panel:link(d.id,i,j)
   const {part,s,k}=locationOf(d.id)
   lastRead=readPath(part,s,k)
   chrome()
-  detail(data.studies,d,i)
+  detail(data.studies,d,i,j,panel)
+  if(parts[4]==='lean')$('.tr-jump').click()
  }
- return {open}
+ return {open,proof}
 })()

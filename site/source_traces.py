@@ -62,18 +62,42 @@ def compile_case(key, passage):
     return dict(case, results=results, lean=code)
 
 
-def combined(studies):
-    # Reuse the two checked predicates verbatim. The generated file can
-    # also be run by itself after downloading it from the gallery.
+GROUPS = {
+    "majority": {"Court": "oc-55-16", "Table": "oc-197-2", "Shops": "yd-110-3"},
+    "context": {"Lodging": "cm-363-7", "Posts": "yd-286-6"},
+    "remedy": {"Count": "cm-232-1", "Price": "cm-227-12"},
+    "information": {"Lights": "oc-671-2", "Wall": "oc-630-9", "Markets": "eh-31-3"},
+}
+
+
+def compose(studies, inputs, path):
+    # Each downloaded file contains the very predicates used in the studies.
     modules = []
-    for name, key in (("Court", "oc-55-16"), ("Table", "oc-197-2")):
+    for name, key in inputs.items():
         code = next(s["lean"] for s in studies if s["id"] == key)
         modules.append(f"namespace {name}\n{code.split('#eval results')[0]}end {name}\n")
-    modules.append((TRACES / "thresholds.lean").read_text(encoding="utf8"))
+    proof = path.read_text(encoding="utf8")
+    if ("theorem " not in proof or re.search(r"\b(sorry|admit|axiom)\b", proof)
+            or proof.count("#eval") != 1):
+        raise ValueError(f"Check proof in {path}")
+    modules.append(proof)
     code = "\n".join(modules)
     run = subprocess.run(["lean", "--stdin"], cwd=HERE.parent, input=code,
                          text=True, stdout=subprocess.PIPE, check=True)
-    choices = json.loads(run.stdout)
+    return code, json.loads(run.stdout)
+
+
+def compile_principle(studies, name):
+    inputs = GROUPS[name]
+    code, rows = compose(studies, inputs, TRACES / "principles" / (name + ".lean"))
+    if not rows or not all(row and all(type(value) is bool for value in row) for row in rows):
+        raise ValueError(f"Invalid examples in {name}")
+    return dict(ids=list(inputs.values()), lean=code, rows=rows)
+
+
+def combined(studies):
+    code, choices = compose(studies, {"Court": "oc-55-16", "Table": "oc-197-2"},
+                            TRACES / "thresholds.lean")
     if choices != [[6, 7, 8, 9], [6], [7]]:
         raise ValueError("Recheck the joint threshold comparison")
     return dict(lean=code, choices=choices)
@@ -88,4 +112,14 @@ def export(books, questions):
         page = books[part][int(s)-1][int(k)-1]
         studies.append(compile_case(key, page["text"]))
     print(f"{len(studies)} source traces, {sum(len(c['results']) for c in studies)} Lean comparisons")
-    return dict(studies=studies, comparison=combined(studies))
+    principles = {name: compile_principle(studies, name) for name in GROUPS}
+    if {k for entry in principles.values() for k in entry["ids"]} != set(ORDER):
+        raise ValueError("Check cross-study coverage")
+    aliases = {key: alias for group in GROUPS.values() for alias, key in group.items()}
+    code, rows = compose(studies, {aliases[k]: k for k in ORDER},
+                         TRACES / "principles/directions.lean")
+    expected = [[[True, False] in d["results"], [False, True] in d["results"]] for d in studies]
+    if rows != expected:
+        raise ValueError("Check direction order against the study results")
+    return dict(studies=studies, comparison=combined(studies), principles=principles,
+                directions=dict(rows=rows, lean=code))

@@ -38,3 +38,73 @@ assert.equal(before.filter(k=>meal.includes(k)).join(','),'7')
 assert.equal(after.some(k=>meal.includes(k)),false)
 assert.ok(comparison.lean.endsWith(read('traces/thresholds.lean')))
 console.log('Verified ten bilingual source chains, all 48 result pairs and both shared-threshold tests.')
+
+// Check each stop against its citation and each shared hub against the ten studies.
+const timeline=vm.runInContext(read('dist/trace-time.js')+'\ntraceTime',ctx)
+const graph=timeline.network(studies)
+for(const d of studies){
+ const prompts=timeline.changes[d.id]
+ assert.equal(prompts.length,d.sources.length)
+ for(const [i,pair] of prompts.entries()){
+  assert.match(pair[0],/[a-z]/i)
+  assert.match(pair[1],/[א-ת]/)
+  const source=d.sources[i]
+  assert.ok(graph.columns.flat().some(n=>n.studies.includes(d)&&
+    (source.kind==='gemara'?d.id===n.k:source.ref[0].startsWith(n.k))))
+ }
+}
+assert.deepEqual(Array.from(graph.columns,c=>c.length),[10,5,2,2,4])
+const references={
+ 'oc-671-2':['רמבם'],'cm-363-7':['רשבא'],'eh-31-3':['רמבם'],'cm-227-12':['רבחסדא','רבא']
+}
+const letters=text=>text.replace(/[^א-ת]/g,'')
+assert.deepEqual(Object.keys(timeline.citations).sort(),Object.keys(references).sort())
+for(const [id,{later,targets}] of Object.entries(timeline.citations)){
+ const chain=studies.find(d=>d.id===id).sources
+ assert.equal(targets.length,references[id].length)
+ for(const [i,k] of targets.entries()){
+  assert.ok(k>=0&&k<later)
+  assert.ok(letters(chain[k].ref[1]).includes(references[id][i]))
+  assert.ok(letters(chain[later].quote).includes(references[id][i]))
+ }
+}
+assert.equal(graph.columns[1].find(n=>n.k==='Rambam').studies.length,6)
+assert.equal(graph.columns[3].find(n=>n.k==='Shulchan Aruch').studies.length,10)
+console.log('Verified 54 bilingual timeline stops, ten paths and shared source groupings.')
+
+ctx.library=library
+const models=vm.runInContext(read('dist/trace-principles.js')+'\ntracePrinciples',ctx)
+const {principles,directions}=library.traces
+const cases={
+ majority:['0000','1100','1110','1110'],
+ context:['10','10','00','00'],
+ remedy:['11','11','10','10','00'],
+ information:['10','10','10']
+}
+function checkModule(name,data,ids){
+ for(const id of ids){
+  const code=read('traces/'+id+'.lean').split('#eval results')[0]
+  assert.ok(data.lean.includes(code),name+' reuses '+id)
+ }
+ assert.ok(data.lean.endsWith(read('traces/principles/'+name+'.lean')))
+}
+assert.deepEqual(Object.keys(principles).sort(),Object.keys(cases).sort())
+for(const [name,data] of Object.entries(principles)){
+ checkModule(name,data,data.ids)
+ const c=models.copy[name]
+ assert.deepEqual(Array.from(data.rows,r=>r.map(Number).join('')),cases[name])
+ assert.equal(data.rows.length,c.cases.length)
+ for(const row of data.rows)assert.equal(row.length+1,c.columns.length)
+ for(const pair of [c.title,c.result,c.scope,c.question,...c.columns]){
+  assert.match(pair[0],/[a-z]/i)
+  assert.match(pair[1],/[א-ת]/)
+ }
+ for(const id of data.ids)assert.equal(models.group(id),name)
+}
+checkModule('directions',directions,Object.keys(expected))
+for(const [i,d] of studies.entries()){
+ assert.ok(models.group(d.id))
+ assert.deepEqual(Array.from(directions.rows[i]),[expected[d.id].includes('10'),expected[d.id].includes('01')])
+}
+assert.deepEqual(Array.from(studies).filter((d,i)=>directions.rows[i].every(Boolean)).map(d=>d.id),['yd-286-6','cm-363-7'])
+console.log('Verified 5 named references, 4 shared comparisons and the all-study disagreement table.')

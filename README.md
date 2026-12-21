@@ -12,9 +12,10 @@
 
 [Open Discoveries](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace) · [למדור תגליות](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace)
 
-Ten questions across the four volumes trace a passage from the Bavli through the Rishonim to the Shulchan Aruch. Check the Hebrew excerpts, compare 48 scenarios and download the Lean proofs. The opening comparison asks whether one minimum count can fit both courtyards and zimmun. Adding Arukh HaShulchan’s explicit six-and-four case changes the answer.
+Follow ten questions through 54 passages on a bilingual timeline, from the Bavli through the Rishonim to the Shulchan Aruch and later commentaries. [Start with Beit Yosef](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace/map/cm-363-7/4/shared) and see where two studies share a work, where one writer names another, and where our models share a logical pattern. Compare 48 cases and download the Lean proofs. [Free lodging and Doorposts](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace/map/cm-363-7/4/principle) are the only two studies in which each test can say yes while the other says no.
 
-באתר בחרו **ניסויים ← תגליות**. עשרה עיונים בארבעת החלקים עוקבים אחר הסוגיה מהגמרא דרך הראשונים ועד לשולחן ערוך. אפשר לקרוא את המקורות, לשנות את פרטי המקרה ולעיין בהוכחות ב־Lean. בעיון הפותח בודקים אם אפשר לקבוע סף משותף לצירוף בשתי חצרות ולזימון בעשרה, ומה משתנה כשמוסיפים את דברי ערוך השולחן.
+באתר בחרו **ניסויים ← תגליות**. ציר הזמן מחבר עשר שאלות ו־54 מובאות מהגמרא דרך הראשונים ועד לשולחן ערוך ולאחרונים. [התחילו בבית יוסף](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace/map/cm-363-7/4/shared) וגלו היכן שני עיונים חולקים מקור, מי מזכיר את מי ואיזה דפוס לוגי משותף למודלים שלנו. אפשר להשוות 48 מקרים ולהוריד את ההוכחות ב־Lean. רק בשני עיונים, [מגורים בחינם ומזוזה](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace/map/cm-363-7/4/principle), כל אחת משתי הבדיקות יכולה לענות כן כשהאחרת עונה לא.
+
 
 ## What can a formal model tell us about a text?
 

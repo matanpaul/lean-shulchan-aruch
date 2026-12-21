@@ -203,12 +203,13 @@ def export():
     # Give the offline bundle direct entry points even in file browsers
     # that discard URL fragments when opening local HTML.
     for language, title in (("en", "Discoveries"), ("he", "תגליות")):
-        destination = f"index.html#{language}/trace"
-        (OUT / f"discoveries-{language}.html").write_text(
-            f'<!doctype html><html lang="{language}"><meta charset="utf-8">'
-            f'<meta http-equiv="refresh" content="0;url={destination}">'
-            f'<title>{title}</title><a href="{destination}">{title}</a></html>\n',
-            encoding="utf8")
+        for slug, route in (("discoveries", "trace"), ("connections", "trace/map/cm-363-7/4/shared")):
+            destination = f"index.html#{language}/{route}"
+            (OUT / f"{slug}-{language}.html").write_text(
+                f'<!doctype html><html lang="{language}"><meta charset="utf-8">'
+                f'<meta http-equiv="refresh" content="0;url={destination}">'
+                f'<title>{title}</title><a href="{destination}">{title}</a></html>\n',
+                encoding="utf8")
     (OUT/"data").mkdir(exist_ok=True)
     def emit(name, obj):
         payload = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
