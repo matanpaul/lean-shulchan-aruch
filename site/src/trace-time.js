@@ -237,13 +237,13 @@ const traceTime=(()=>{
   const nodes=new Map(net.columns.flat().map(n=>[n.k,n]))
   let panel=initial.slice(1)
   const save=()=>share(d,index,panel?'/'+panel:'')
-  let full=!detail&&matchMedia('(min-width:941px)').matches
+  let full=true
   function toggle(){
    root.classList.toggle('tt-expanded',full)
    const button=root.querySelector('.tt-toggle')
-   if(!button)return
    button.setAttribute('aria-expanded',full)
-   button.textContent=full?t('One question','לשאלה אחת'):t('All ten paths','לכל עשרת המסלולים')
+   button.textContent=full?t('Show one path','למסלול יחיד'):t('Show flow graph','הצגת תרשים הזרימה')
+   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · Ten questions','תרשים זרימה · עשר שאלות'):t('Source timeline','ציר הזמן של המקורות')
   }
   function render(focus){
    const x=root.querySelector('.tt-pan')?.scrollLeft||0
@@ -265,13 +265,14 @@ const traceTime=(()=>{
     <button data-dir="1" aria-label="${t('Next source','המקור הבא')}" ${index===d.sources.length-1?'disabled':''}>${icon('arrow',18)}</button>
    </div>`
    root.innerHTML=`<div class="tt-top">
-    ${detail?`<a class="micro" href="${href(url(d.id,index))}">${t('Map of all ten questions','מפת כל עשר השאלות')} ${icon('arrow',16)}</a>`:
+    ${detail?`<a class="micro" href="${href(url(d.id,index))}">${t('Discoveries overview','לכל התגליות')} ${icon('arrow',16)}</a>`:
       `<select aria-label="${t('Follow a question','בעקבות שאלה')}">${studies.map(q=>`<option value="${q.id}" ${q===d?'selected':''}>${esc(tr(q.title))}</option>`).join('')}</select>`}
     <div class="tt-voice" aria-live="polite" aria-atomic="true"><b>${s.kind==='gemara'?esc(tr(s.ref).split(' ·')[0]):tr(names[current])}</b>${esc(tr(changes[d.id][index]))}</div>
     ${controls}</div>
     <div class="ti-legend"><button class="ti-shared" data-panel="shared">${t('Studies per source','מספר עיונים למקור')}</button><button class="ti-citation" data-panel="citation">${t('Earlier voice → later writer','דעה מוקדמת ← כותב מאוחר')}</button><button class="ti-principle" data-panel="principle">${t('Questions compared in Lean','שאלות שהשווינו ב־Lean')}</button></div>
-    ${detail?'':`<div class="tt-mode"><span>${t('Timeline','ציר הזמן')}</span><button class="tt-toggle" aria-controls="tt-pan"></button></div>
-      <div class="tt-pan" id="tt-pan">${diagram(net,d,s)}</div>`}
+    <div class="tt-mode"><span class="tt-mode-title"></span><button class="tt-toggle" aria-controls="tt-pan"></button></div>
+    <div class="tt-pan" id="tt-pan">${diagram(net,d,s)}</div>
+    <small class="tt-swipe">${t('Scroll sideways to follow the paths','גללו לצדדים כדי לעקוב אחר המסלולים')}</small>
     <div class="tt-line">${stages.map((kind,i)=>{
       const group=d.sources.map((source,j)=>({source,j})).filter(x=>x.source.kind===kind)
       if(!group.length)return ''
@@ -301,7 +302,17 @@ const traceTime=(()=>{
      </aside>
     </div>`
    toggle()
-   if(full)root.querySelector('.tt-pan').scrollLeft=x
+   if(full){
+    const pan=root.querySelector('.tt-pan')
+    pan.scrollLeft=x
+    // Keep the current source in view when stepping through a narrow graph.
+    if(focus?.includes('data-dir')||focus==='select'){
+     const box=pan.getBoundingClientRect()
+     const point=pan.querySelector('[aria-pressed=true]').getBoundingClientRect()
+     if(point.left<box.left||point.right>box.right)
+      pan.scrollLeft+=(point.left+point.right-box.left-box.right)/2
+    }
+   }
    if(focus){
     const target=root.querySelector(focus)
     const fallback=root.querySelector('[data-source][aria-pressed=true]')
@@ -364,7 +375,13 @@ const traceTime=(()=>{
     const q=choices.includes(d)?d:choices[0]
     if(choices.length>1)panel='shared'
     else if(panel==='shared')panel=''
-    move(q,q.sources.findIndex(a=>key(q,a)===hub),'[data-hub="'+hub+'"]')
+    const j=q.sources.findIndex(a=>key(q,a)===hub)
+    // A different question needs its own heading, sources and Lean controls.
+    if(detail&&q!==d){
+     location.hash=href('trace/'+q.id+'/0/'+j+'/flow'+(panel?'/'+panel:''))
+     return
+    }
+    move(q,j,'[data-hub="'+hub+'"]')
    }
    if(other&&(!detail||other===d.id)){
     if(el.closest('.ti-excerpt'))panel=''
@@ -384,6 +401,16 @@ const traceTime=(()=>{
    }
   }
   render()
+  if(detail){
+   const showGraph=()=>{
+    full=true
+    toggle()
+    root.scrollIntoView({block:'start'})
+    root.querySelector('.tt-toggle').focus({preventScroll:true})
+   }
+   $('.tr-graph').onclick=showGraph
+   return showGraph
+  }
  }
  return {mount,url,network,changes,citations,census:studies=>tracePrinciples.directions(studies,topic)}
 })()

@@ -160,7 +160,7 @@ body[data-view=trace] main{max-width:1210px}
 .tt-toggle,.tt-citation{min-height:44px;text-align:start}
 .tt-toggle:hover{text-decoration:underline}
 .tt-citation{margin-top:.25rem}
-.tt-all.tt-expanded .tt-line{display:none}
+.tt-expanded .tt-line{display:none}
 @media(max-width:940px){
  .tt-network{margin-inline:1.25rem}
  .tt-top{padding:.6rem .85rem}
@@ -314,4 +314,15 @@ body[data-view=trace] main{max-width:1210px}
  .ti-census .micro{width:100%}
  .ti-census>summary span+span{max-width:85%}
  .ti-table small{font-size:.76rem}
+}
+
+.tr-actions{display:flex;flex-wrap:wrap;gap:0 1.35rem}
+.tr-actions .tr-graph{font-weight:500;text-decoration:underline;text-underline-offset:.28em}
+.tt-mode-title{font-weight:500}
+.tt-toggle{text-decoration:underline;text-underline-offset:.23em}
+.tt-swipe{display:none}
+@media(max-width:940px){
+ .tt-expanded .tt-swipe{display:block;text-align:center;margin:.4rem 0 .8rem}
+ .tt-mode{padding-inline:.85rem;gap:.6rem;font-size:.86rem}
+ .tt-mode .tt-toggle{text-align:end}
 }

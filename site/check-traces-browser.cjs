@@ -2,7 +2,7 @@
 const {chromium}=require('playwright')
 const assert=require('node:assert/strict')
 const path=require('node:path')
-const base=require('node:url').pathToFileURL(path.join(__dirname,'dist/index.html')).href+'#'
+const base=process.env.TRACE_BASE||require('node:url').pathToFileURL(path.join(__dirname,'dist/index.html')).href+'#'
 ;(async()=>{
  const browser=await chromium.launch({headless:true})
  try {
@@ -31,9 +31,7 @@ const base=require('node:url').pathToFileURL(path.join(__dirname,'dist/index.htm
    assert.equal(await page.locator('.tr-index .plate-art svg').count(),10)
    if(process.env.TRACE_SCREENSHOTS)await page.screenshot({path:process.env.TRACE_SCREENSHOTS+'/trace'+width+'.png'})
    // Follow an explicit reference, then change studies at the same commentator.
-   const large=width>940
-   assert.equal(await page.locator('.tt-network').isVisible(),large)
-   if(!large)await page.click('.tt-toggle')
+   assert.ok(await page.locator('.tt-network').isVisible())
    await page.click('[data-hub="Beit Yosef"]')
    await page.click('.tt-citation')
    assert.equal(await page.locator('.tt-voice b').innerText(),language==='he'?'רמב״ם':'Rambam')
@@ -55,7 +53,7 @@ const base=require('node:url').pathToFileURL(path.join(__dirname,'dist/index.htm
    assert.equal(await page.inputValue('.tt select'),'yd-110-3')
    assert.ok(page.url().endsWith('trace/map/yd-110-3/1/six'))
    await page.click('a.tt-lean')
-   await page.waitForSelector('.tt-one .tt-line [data-source="1"][aria-pressed=true]')
+   await page.waitForSelector('.tt-one .tt-network [data-hub="Rambam"][aria-pressed=true]')
    assert.ok(page.url().endsWith('trace/yd-110-3/0/1'))
    await page.click('.tt-one .tt-top a')
    await page.click('.tt-step [data-dir="1"]')
@@ -69,6 +67,13 @@ const base=require('node:url').pathToFileURL(path.join(__dirname,'dist/index.htm
     assert.equal(await page.locator('h1').textContent(),d.title[language==='he'?1:0])
     assert.equal(await page.locator('.tr-source').count(),d.sources.length)
     await wide()
+    // A direct study URL must show its own graph before any interaction.
+    assert.ok(await page.locator('.tt-one .tt-network').isVisible(),d.id)
+    assert.equal(await page.locator('.tt-root').count(),10)
+    assert.equal(await page.locator('.tt-root[aria-pressed=true]').getAttribute('data-hub'),d.id)
+    await page.click('.tr-graph')
+    await page.click('.tt-toggle')
+    await page.waitForSelector('.tt-line')
     for(const [j,source] of d.sources.entries()){
      await page.click('.tt-line [data-source="'+j+'"]')
      assert.equal(await page.locator('.tt-read h3 a').getAttribute('href'),source.url)
@@ -106,6 +111,13 @@ const base=require('node:url').pathToFileURL(path.join(__dirname,'dist/index.htm
      await page.waitForSelector('.reader-labs a[href*="/trace/"]')
     }
    }
+   await go('trace/oc-197-2','.tt-one [data-hub="oc-197-2"][aria-pressed=true]')
+   await page.click('[data-hub="Rashba"]')
+   await page.waitForSelector('.ti-excerpts')
+   await page.click('[data-hub="oc-55-16"]')
+   await page.waitForSelector('.tt-one [data-hub="oc-55-16"][aria-pressed=true]')
+   assert.equal(await page.locator('h1').textContent(),data.studies[0].title[Number(language==='he')])
+   assert.equal(await page.locator('.tr-proof a[download]').getAttribute('download'),'oc-55-16.lean')
    await go('trace','.ti-census')
    await page.click('.ti-census summary')
    assert.equal(await page.locator('.ti-census tbody tr').count(),10)
