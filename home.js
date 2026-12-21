@@ -44,7 +44,7 @@ function homePage(start,compare=false){
  <a class="trace-invite" href="${href('trace')}">
   <span class="micro">${t('Discoveries','תגליות')} · ${library.meta.traces.length}</span>
   <div><h2>${t('From the Gemara to the Shulchan Aruch','מהגמרא לשולחן ערוך')}</h2>
-  <p>${t('Four different thresholds fit the courtyard examples. Which source narrows them to one? Follow the texts and test the assumptions in Lean.','ארבעה ספים שונים מתאימים לדוגמאות החצרות. איזה מקור משאיר רק אחד מהם? עקבו אחר המקורות ובדקו את ההנחות בעזרת Lean.')}</p></div>
+  <p>${t('Follow ten questions through the centuries. Where do their paths cross? Explore the timeline, read the sources and test the assumptions in Lean.','איפה נפגשות עשר שאלות לאורך הדורות? עברו בציר הזמן בין הסוגיות והפרשנים, קראו את המקורות ובדקו את ההנחות בעזרת Lean.')}</p></div>
   ${icon('arrow',26)}
  </a>
  <section class="book-shelf" aria-label="${t('Explore by book','עיון לפי חלק')}">
