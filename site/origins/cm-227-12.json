@@ -1,0 +1,67 @@
+{
+  "id": "cm-227-12",
+  "summary": [
+    "The Torah prohibits exploitation in trade. The Mishnah specifies a sixth. A sixth of what? The Gemara weighs the value of the goods against the sum actually paid.",
+    "התורה אוסרת אונאה במסחר. המשנה נוקבת בשתות. שישית ממה? הגמרא בוחנת את שווי המקח מול הסכום ששולם בפועל."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "ref": [
+        "Leviticus 25:14",
+        "ויקרא כה, יד"
+      ],
+      "url": "https://he.wikisource.org/wiki/ויקרא_כה_יד",
+      "quote": "אל תונו איש את אחיו",
+      "note": [
+        "The verse addresses both selling and buying. It gives neither a numerical threshold nor a remedy for a subsequent rise in price.",
+        "הפסוק פונה למוכר ולקונה. הוא אינו קובע שיעור מספרי או דרך לתקן את האונאה אם המחיר עלה לאחר המכירה."
+      ],
+      "relation": "foundation",
+      "book": "Leviticus",
+      "chapter": 25
+    },
+    {
+      "kind": "early",
+      "ref": [
+        "Mishnah Bava Metzia 4:3",
+        "משנה בבא מציעא ד, ג"
+      ],
+      "url": "https://he.wikisource.org/wiki/משנה_בבא_מציעא_ד_ג",
+      "quote": "שתות למקח",
+      "note": [
+        "Four units out of twenty-four give the Mishnah’s example of a sixth. In our case the disputed coin is one in six paid, but one in five of the goods’ original value.",
+        "המשנה מדגימה שתות בארבעה מתוך עשרים וארבעה. במקרה שלנו המטבע שבמחלוקת הוא שישית מהתשלום, אבל חמישית משוויו המקורי של החפץ."
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Metzia 58b · Baraita on exploitation",
+        "בבא מציעא נח ע״ב · ברייתא על אונאה"
+      ],
+      "url": "https://he.wikisource.org/wiki/בבא_מציעא_נח_ב",
+      "quote": "הרי אונאת ממון אמור",
+      "note": [
+        "The baraita identifies the prohibition in verse 14 with monetary exploitation. It treats hurtful speech separately when reading verse 17.",
+        "הברייתא מזהה את האיסור בפסוק יד עם אונאת ממון. היא דנה בנפרד באונאת דברים בדרשת פסוק יז."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Metzia 49b · Rav and Shmuel",
+        "בבא מציעא מט ע״ב · רב ושמואל"
+      ],
+      "url": "https://he.wikisource.org/wiki/בבא_מציעא_מט_ב",
+      "quote": "שתות מעות נמי שנינו",
+      "note": [
+        "Rav calculates a sixth of the goods’ value. Shmuel also counts a sixth of the money paid. The Gemara tests five sold for six and seven sold for six as two separate sales. Our question follows one sale as the price changes.",
+        "רב מחשב שתות משווי המקח. שמואל מכיר גם בשתות מן המעות ששולמו. הגמרא בוחנת שווה חמש בשש ושווה שבע בשש כשתי מכירות נפרדות. העיון שלנו עוקב אחרי מכירה אחת כשהמחיר משתנה."
+      ],
+      "relation": "discussion"
+    }
+  ]
+}

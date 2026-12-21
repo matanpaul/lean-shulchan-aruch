@@ -1,0 +1,57 @@
+{
+  "id": "oc-630-9",
+  "summary": [
+    "The Bavli reads the Torah’s repeated word for booths when counting walls. How far a wall may stop short is a separate question about lavud, the treatment of narrow gaps as closed.",
+    "הבבלי דורש את החזרות על המילה ״בסוכות״ לעניין מספר הדפנות. גודל הרווח שמותר להשאיר נידון בנפרד בדין לבוד, שלפיו רווח צר נחשב סתום."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "book": "Leviticus",
+      "chapter": 23,
+      "ref": ["Leviticus 23:42", "ויקרא כג, מב"],
+      "url": "https://he.wikisource.org/wiki/ויקרא_כג_מב",
+      "quote": "בסכת תשבו שבעת ימים כל האזרח בישראל ישבו בסכת",
+      "note": [
+        "The command to dwell in booths uses the same spelling twice, בסכת. The Bavli asks what the written and spoken forms imply about the walls.",
+        "במצוות הישיבה בסוכה מופיע פעמיים הכתיב החסר ״בסכת״. הבבלי שואל מה אפשר ללמוד על הדפנות מן הכתיב ומן הקריאה."
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "torah",
+      "book": "Leviticus",
+      "chapter": 23,
+      "ref": ["Leviticus 23:43", "ויקרא כג, מג"],
+      "url": "https://he.wikisource.org/wiki/ויקרא_כג_מג",
+      "quote": "כי בסכות הושבתי את בני ישראל",
+      "note": [
+        "The next verse recalls the Exodus. Here the word includes a vav, בסכות. This is the third occurrence counted in Sukkah 6b.",
+        "הפסוק הבא מזכיר את יציאת מצרים. הפעם ״בסכות״ נכתב בווי״ו. זו ההופעה השלישית הנמנית בסוכה ו ע״ב."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "early",
+      "ref": ["Mishnah Sukkah 1:9", "משנה סוכה א, ט"],
+      "url": "https://he.wikisource.org/wiki/משנה_סוכה_א_ט",
+      "quote": "אם גבוהה מן הארץ שלשה טפחים, פסולה",
+      "note": [
+        "For a wall hanging from above, the opening opinion rejects a gap of three handbreadths at the ground. R. Yose offers a different test based on the height of the wall.",
+        "בדופן המשתלשלת מלמעלה, תנא קמא פוסל ברווח של שלושה טפחים מעל הקרקע. רבי יוסי מציע מבחן אחר לפי גובה הדופן."
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "gemara",
+      "ref": ["Sukkah 6b", "סוכה ו ע״ב"],
+      "url": "https://he.wikisource.org/wiki/סוכה_ו_ב",
+      "quote": "כי אתאי הלכתא לגוד ולבוד ודופן עקומה",
+      "note": [
+        "One explanation counts the three occurrences to discuss how many walls are needed. The same page places lavud among received rules for partitions. The double application comes later in Sukkah 16b.",
+        "לפי אחד ההסברים שלוש ההופעות משמשות בדיון על מניין הדפנות. באותו עמוד לבוד נמנה עם הלכות המחיצות שנמסרו במסורת. השימוש הכפול בלבוד מופיע בסוכה טז ע״ב."
+      ],
+      "relation": "discussion"
+    }
+  ]
+}

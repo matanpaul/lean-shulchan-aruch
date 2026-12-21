@@ -1,0 +1,57 @@
+{
+  "id": "oc-671-2",
+  "summary": [
+    "How can the blessing say “who commanded us” about a rabbinic practice? The Bavli finds two answers in Deuteronomy. Neither verse specifies the number or arrangement of Hanukkah lights.",
+    "כיצד אומרים ״וציוונו״ על מצווה מדברי חכמים? הבבלי מציע שתי תשובות בספר דברים. אף אחד מן הפסוקים אינו קובע כמה נרות חנוכה מדליקים או כיצד מסדרים אותם."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "ref": ["Deuteronomy 17:11", "דברים יז, יא"],
+      "url": "https://he.wikisource.org/wiki/דברים_יז_יא",
+      "quote": "לא תסור מן הדבר אשר יגידו לך",
+      "note": [
+        "The verse requires following a judicial instruction. Rav Avya invokes “do not turn aside” to explain the wording of the Hanukkah blessing.",
+        "הפסוק מחייב להישמע להוראת בית הדין. רב אויא נעזר ב״לא תסור״ כדי להסביר את נוסח הברכה על נר חנוכה."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "torah",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "ref": ["Deuteronomy 32:7", "דברים לב, ז"],
+      "url": "https://he.wikisource.org/wiki/דברים_לב_ז",
+      "quote": "שאל אביך ויגדך זקניך ויאמרו לך",
+      "note": [
+        "Rav Neḥemya turns to the elders in Haazinu. Four verses earlier in that song, a call to praise supplies a different argument in the study of zimmun.",
+        "רב נחמיה פונה אל הזקנים שבשירת האזינו. ארבעה פסוקים קודם לכן באותה שירה מופיעה קריאה לשבח, המשמשת לדרשה אחרת בעיון על זימון."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "early",
+      "ref": ["Mishnah Bava Kamma 6:6", "משנה בבא קמא ו, ו"],
+      "url": "https://he.wikisource.org/wiki/משנה_בבא_קמא_ו_ו",
+      "quote": "רבי יהודה אומר: בנר חנוכה פטור",
+      "note": [
+        "A shopkeeper’s lamp ignites a camel’s load of flax. R. Yehuda proposes an exemption for a Hanukkah lamp. The Mishnah attests to the practice while debating liability for fire.",
+        "נרו של חנווני מצית פשתן שעל גבי גמל. רבי יהודה מציע לפטור את החנווני במקרה של נר חנוכה. המשנה מעידה על ההדלקה אגב דיון באחריות לנזקי אש."
+      ],
+      "relation": "context"
+    },
+    {
+      "kind": "gemara",
+      "ref": ["Shabbat 23a", "שבת כג ע״א"],
+      "url": "https://he.wikisource.org/wiki/שבת_כג_א",
+      "quote": "והיכן צונו",
+      "note": [
+        "The two Torah readings explain the authority behind the blessing. For how a household counts the lights, turn back to the baraita on Shabbat 21b.",
+        "שתי הדרשות עוסקות בסמכות שמאחורי לשון הברכה. כדי לברר את מניין הנרות בבית חוזרים לברייתא בשבת כא ע״ב."
+      ],
+      "relation": "discussion"
+    }
+  ]
+}

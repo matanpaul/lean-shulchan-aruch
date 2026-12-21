@@ -1,0 +1,69 @@
+{
+  "id": "eh-31-3",
+  "summary": [
+    "What connects Abraham’s purchase of a field to betrothal? The Gemara links two uses of the verb “take.” How to value a perishable gift in a distant market is a later question.",
+    "מה הקשר בין קניית השדה בידי אברהם לקידושין? הגמרא מחברת בין שתי הופעות של לשון לקיחה. שאלת שוויו של מאכל מתכלה בשוק רחוק עולה בהמשך."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "ref": [
+        "Genesis 23:13",
+        "בראשית כג, יג"
+      ],
+      "url": "https://he.wikisource.org/wiki/בראשית_כג_יג",
+      "quote": "נתתי כסף השדה קח ממני",
+      "note": [
+        "Abraham asks Ephron to take the money for the field. This gives the Gemara a case where the verb “take” accompanies payment.",
+        "אברהם מבקש מעפרון לקחת את כסף השדה. הגמרא מוצאת כאן לשון לקיחה לצד תשלום בכסף."
+      ],
+      "relation": "derivation",
+      "book": "Genesis",
+      "chapter": 23
+    },
+    {
+      "kind": "torah",
+      "ref": [
+        "Deuteronomy 24:1",
+        "דברים כד, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/דברים_כד_א",
+      "quote": "כי יקח איש אשה",
+      "note": [
+        "The verse introduces a case of marriage and divorce with the same verb. The opening phrase itself names no sum.",
+        "הפסוק פותח תיאור של נישואין וגירושין באותו פועל. במילים הפותחות לא נקוב סכום."
+      ],
+      "relation": "derivation",
+      "book": "Deuteronomy",
+      "chapter": 24
+    },
+    {
+      "kind": "early",
+      "ref": [
+        "Mishnah Kiddushin 1:1",
+        "משנה קידושין א, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/משנה_קידושין_א_א",
+      "quote": "ובית הלל אומרים, בפרוטה ובשוה פרוטה",
+      "note": [
+        "Beit Hillel allow a perutah or an object of equivalent value. That raises a new question for produce. Which market sets its value?",
+        "לדעת בית הלל אפשר לקדש בפרוטה או בשווה פרוטה. כשמדובר בפרי עולה שאלה חדשה. לפי איזה שוק מחשבים את שוויו?"
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Kiddushin 2a",
+        "קידושין ב ע״א"
+      ],
+      "url": "https://he.wikisource.org/wiki/קידושין_ב_א",
+      "quote": "גמר קיחה קיחה משדה עפרון",
+      "note": [
+        "The Gemara uses the shared word to derive betrothal by money. The rule about a distant market and the time it takes to reach it do not follow from this word alone.",
+        "הגמרא לומדת קידושי כסף בגזרה שווה של קיחה קיחה. מלימוד זה לבדו אי אפשר להכריע בשאלת השוק הרחוק או משך הנסיעה אליו."
+      ],
+      "relation": "derivation"
+    }
+  ]
+}

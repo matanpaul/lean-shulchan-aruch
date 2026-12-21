@@ -1,0 +1,56 @@
+{
+  "id": "cm-190-7",
+  "title": ["Four hundred shekels and no deed?", "ארבע מאות שקל בלי שטר?"],
+  "question": ["Abraham weighed out four hundred shekels for Ephron. Consider a different field sold much later in a town where buyers expect a deed. If the full price has changed hands, what difference can a missing document make?", "אברהם שקל לעפרון ארבע מאות שקל. כעת נעבור לעסקה אחרת, דורות אחר כך, במקום שבו נהוג לכתוב שטר. מלוא המחיר שולם. מה משנה חסרונו של מסמך?"],
+  "predicate": ["Has the buyer acquired the field through the payment route?", "האם השדה נקנה לקונה בדרך של קניין כסף?"],
+  "models": [
+    ["Payment alone", "תשלום בלבד"],
+    ["Payment with local custom", "תשלום לפי מנהג המקום"]
+  ],
+  "scenarios": [
+    ["Paid 1 · deeds unusual · no deed", "שולם שקל · אין נוהגים לכתוב שטר · אין שטר"],
+    ["Paid 1 · deed customary · missing", "שולם שקל · נהוג לכתוב שטר · השטר חסר"],
+    ["Paid 400 · deed customary · missing", "שולמו 400 שקל · נהוג לכתוב שטר · השטר חסר"],
+    ["Paid 1 · customary deed completed", "שולם שקל · השטר הושלם כמקובל"],
+    ["Unpaid · deeds unusual · no deed", "טרם שולם · אין נוהגים לכתוב שטר · אין שטר"]
+  ],
+  "discovery": ["Lean finds exactly one setting in which the result reveals the local custom. The price has been paid and the deed is missing. With a completed deed, both customs give the same answer. Before payment they also agree. Increasing the full price from one to four hundred, or to any larger amount, cannot make up for a required deed.", "ב־Lean מצאנו מצב יחיד שבו אפשר להסיק מהתוצאה מהו מנהג המקום. המחיר שולם והשטר חסר. כשהשטר הושלם שני המנהגים נותנים אותה תשובה, וכך גם לפני התשלום. העלאת המחיר המלא משקל לארבע מאות או לכל סכום גבוה יותר אינה יכולה להשלים את חסרונו של שטר נדרש."],
+  "limit": ["Payment alone is a shortcut we test against the qualification in this se’if. Each positive amount is the full agreed price of a separate sale. We assume an ordinary sale with no special stipulation. Other forms of acquisition and partial payments are outside the model. We do not apply this later rule to Abraham’s transaction.", "תשלום בלבד הוא קיצור דרך שאנו בודקים מול הסייג שבסעיף. כל סכום חיובי הוא מלוא המחיר המוסכם בעסקה נפרדת. הנחנו מכירה רגילה ללא תנאי מיוחד. דרכי קניין אחרות ותשלומים חלקיים מחוץ למודל. איננו מחילים את הדין המאוחר על עסקת אברהם."],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Kiddushin 26a · Ḥizkiya and Rav", "קידושין כו ע״א · חזקיה ורב"],
+      "url": "https://he.wikisource.org/wiki/קידושין_כו_א",
+      "quote": "אבל במקום שכותבין את השטר לא קנה",
+      "note": ["Ḥizkiya cites Jeremiah on acquiring fields for money. The Gemara reads the writing in that verse as evidence of the purchase. Rav then asks what people normally do in this place. An express stipulation can change the result.", "חזקיה מביא את פסוקו של ירמיהו על קניית שדות בכסף. הגמרא מבינה את הכתיבה שבפסוק כראיה לקנייה. רב מוסיף את מנהג המקום לשיקול, ותנאי מפורש עשוי לשנות את התוצאה."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rashi on Kiddushin 26a · Why wait?", "רש״י קידושין כו ע״א · ד״ה לא קנה"],
+      "url": "https://he.wikisource.org/wiki/קידושין_כו_א#רש%22י",
+      "quote": "לא סמכא דעתיה דלוקח עד דנקיט שטרא",
+      "note": ["Rashi explains why a local practice matters. A buyer accustomed to a deed does not rely on the sale until the deed is in hand.", "רש״י מסביר כיצד המנהג משפיע. כשהקונה רגיל בשטר, אין דעתו סומכת על העסקה עד שהשטר בידו."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rambam · Laws of Sale 1:4", "רמב״ם · הלכות מכירה א, ד"],
+      "url": "https://he.wikisource.org/wiki/רמב%22ם_הלכות_מכירה_א",
+      "quote": "אבל במקום שדרכן לכתוב שטר מכר, לא קנה עד שיכתוב את השטר",
+      "note": ["Rambam places the local writing requirement alongside a minimum payment of one perutah. A sufficiently valuable payment can still leave a step unfinished.", "הרמב״ם מביא את דרישת השטר לפי המנהג לצד שיעור מזערי של שווה פרוטה. גם כשהתשלום מגיע לשיעור הדרוש, ייתכן שעדיין חסר שלב."]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Tur · Choshen Mishpat 190", "טור · חושן משפט קצ"],
+      "url": "https://he.wikisource.org/wiki/טור_חושן_משפט_קצ",
+      "quote": "במקום שכותבין שטר אינו קונה בכסף עד שיכתוב גם השטר",
+      "note": ["The Tur follows the default rule with a buyer who explicitly reserves a choice between money and a deed. Our experiment holds that extra condition aside.", "אחרי הכלל מתאר הטור קונה ששמר לעצמו במפורש את הבחירה בין כסף לשטר. בניסוי איננו מוסיפים את התנאי הזה."]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch · CM 190:7", "שולחן ערוך · חו״מ קצ, ז"],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.190.7",
+      "quote": "אבל במקום שדרכן לכתוב שטר לא קנה עד שיכתוב את השטר",
+      "note": ["The se’if contrasts two places. Keep payment the same, leave the deed unwritten and change only the town’s practice.", "הסעיף משווה בין שני מקומות. השאירו את התשלום קבוע ואת השטר לא כתוב, ושנו רק את מנהג המקום."]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "yd-110-3",
+  "summary": [
+    "Why can a find follow the majority while a purchase cannot? The Bavli brings two different Torah passages to bear on counting and on a fixed source.",
+    "מדוע הולכים אחר הרוב במציאה ולא בלקיחה? הבבלי דן ברוב ובדין קבוע בעזרת שני פסוקים שונים בתורה."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "ref": [
+        "Exodus 23:2",
+        "שמות כג, ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/שמות_כג_ב",
+      "quote": "אחרי רבים להטת",
+      "note": [
+        "The verse speaks about judgment. Chullin reads its closing words as a basis for following a majority that can be counted.",
+        "הפסוק עוסק במשפט. בסוגיה בחולין סוף הפסוק משמש בסיס להליכה אחר רוב שאפשר למנות."
+      ],
+      "relation": "derivation",
+      "book": "Exodus",
+      "chapter": 23
+    },
+    {
+      "kind": "torah",
+      "ref": [
+        "Deuteronomy 19:11",
+        "דברים יט, יא"
+      ],
+      "url": "https://he.wikisource.org/wiki/דברים_יט_יא",
+      "quote": "וארב לו וקם עליו",
+      "note": [
+        "The original case is an ambush. Ketubot asks what this language implies when someone throws a stone into a group without singling out a victim.",
+        "הפסוק עוסק במארב. בכתובות דנים במשמעות הלשון הזאת כשאדם זורק אבן לתוך קבוצה בלי לכוון לאדם מסוים."
+      ],
+      "relation": "derivation",
+      "book": "Deuteronomy",
+      "chapter": 19
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Chullin 11a",
+        "חולין יא ע״א"
+      ],
+      "url": "https://he.wikisource.org/wiki/חולין_יא_א",
+      "quote": "רובא דאיתא קמן כגון ט' חנויות וסנהדרין",
+      "note": [
+        "The Gemara puts the shops alongside the judges of a court. Both are examples of a majority whose members are present and countable.",
+        "הגמרא מציבה את החנויות לצד דייני הסנהדרין. בשני המקרים מדובר ברוב שחבריו לפנינו ואפשר לספור אותם."
+      ],
+      "relation": "discussion"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Ketubot 15a · Fixed sources",
+        "כתובות טו ע״א · דין קבוע"
+      ],
+      "url": "https://he.wikisource.org/wiki/כתובות_טו_א",
+      "quote": "וכל קבוע כמחצה על מחצה דמי",
+      "note": [
+        "In the Sages’ reading of the ambush verse, one fixed member of the group defeats the majority argument. The Gemara uses this case to explain the fixed-source rule. The shops are a separate application.",
+        "לפי דרשת חכמים בפסוק על המארב, יחיד הקבוע בתוך הקבוצה מונע הכרעה על פי הרוב. כך הגמרא מבארת את המקור לדין קבוע. החנויות הן יישום נוסף שלו."
+      ],
+      "relation": "discussion"
+    }
+  ]
+}

@@ -56,8 +56,29 @@ theorem lodgingCoverage (s : Lodging.Stay) :
   unfold Lodging.compareStay Lodging.byHabit Lodging.bySavings
   cases s.loss <;> cases s.habitual <;> cases Lodging.savedRent s <;> decide
 
+theorem benchCoverage (n : Nat) :
+    covered Bench.results (Bench.compareBench n) := by
+  simp [covered, Bench.results, Bench.compareBench, Bench.two, Bench.every]
+  omega
+
+theorem quorumCoverage (both a b : Nat) :
+    covered Quorum.results (Quorum.quorum both a b) := by
+  simp [covered, Quorum.results, Quorum.quorum, Quorum.separate, Quorum.together]
+  omega
+
+theorem heirsCoverage (n : Nat) :
+    covered Heirs.results (Heirs.compareHeirs n) := by
+  simp [covered, Heirs.results, Heirs.compareHeirs, Heirs.daughterByProximity, Heirs.daughterByLine]
+  omega
+
+theorem fieldCoverage (n : Nat) (w d : Bool) :
+    covered Field.results (Field.compareField n w d) := by
+  unfold Field.compareField Field.paymentWithCustom
+  cases Field.paymentOnly n <;> cases w <;> cases d <;> decide
+
 def directions (xs : List Answers) := [xs.contains (true,false), xs.contains (false,true)]
 def census := [Court.results, Table.results, Lights.results, Wall.results, Shops.results,
-  Posts.results, Markets.results, Count.results, Price.results, Lodging.results].map directions
+  Posts.results, Markets.results, Count.results, Price.results, Lodging.results,
+  Bench.results, Quorum.results, Heirs.results, Field.results].map directions
 theorem reversible : (census.filter (· == [true,true])).length = 2 := by decide
 #eval census

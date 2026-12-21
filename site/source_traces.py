@@ -1,4 +1,4 @@
-"""Compile independent, opt-in Lean comparisons for ten existing questions."""
+"""Compile independent, opt-in Lean comparisons and biblical sources for the timeline."""
 import json
 from pathlib import Path
 import re
@@ -8,8 +8,9 @@ from urllib.parse import urlsplit
 
 HERE = Path(__file__).resolve().parent
 TRACES = HERE / "traces"
-ORDER = ("oc-55-16", "oc-197-2", "oc-671-2", "oc-630-9", "yd-110-3",
+ORIGINAL = ("oc-55-16", "oc-197-2", "oc-671-2", "oc-630-9", "yd-110-3",
          "yd-286-6", "eh-31-3", "cm-232-1", "cm-227-12", "cm-363-7")
+ORDER = ORIGINAL + ("cm-7-11", "oc-55-1", "cm-276-2", "cm-190-7")
 KINDS = ("gemara", "rishon", "bridge", "code", "later")
 
 
@@ -21,6 +22,26 @@ def check_text(pair, key):
     if not (isinstance(pair, list) and len(pair) == 2 and
             all(isinstance(t, str) and t.strip() for t in pair)):
         raise ValueError(f"{key} needs English and Hebrew")
+
+
+def origin(key):
+    data = json.loads((HERE / "origins" / (key + ".json")).read_text(encoding="utf8"))
+    check_text(data["summary"], key)
+    if data["id"] != key or not any(s["kind"] == "torah" for s in data["sources"]):
+        raise ValueError(f"No biblical starting point for {key}")
+    for s in data["sources"]:
+        for field in ("ref", "note"):
+            check_text(s[field], key)
+        if s["kind"] not in ("torah", "tanakh", "early", "gemara") or s["relation"] not in (
+                "foundation", "derivation", "discussion", "context"):
+            raise ValueError(f"Check origin type for {key}")
+        if s["kind"] in ("torah", "tanakh") and not (s["book"] and isinstance(s["chapter"], int)
+                                                       and s["chapter"] > 0):
+            raise ValueError(f"Check chapter for {key}")
+        url = urlsplit(s["url"])
+        if url.scheme != "https" or not url.hostname or not re.search("[א-ת]", s["quote"]):
+            raise ValueError(f"Check biblical or early source for {key}")
+    return data
 
 
 def compile_case(key, passage):
@@ -59,14 +80,16 @@ def compile_case(key, passage):
     results = [[a == "true", b == "true"] for a, b in re.findall(pair, output)]
     if len(results) != len(case["scenarios"]) or not any(a != b for a, b in results):
         raise ValueError(f"Missing comparison or separating case for {key}")
-    return dict(case, results=results, lean=code)
+    return dict(case, results=results, lean=code, origin=origin(key))
 
 
 GROUPS = {
+    "priority": {"Heirs": "cm-276-2", "Field": "cm-190-7"},
     "majority": {"Court": "oc-55-16", "Table": "oc-197-2", "Shops": "yd-110-3"},
     "context": {"Lodging": "cm-363-7", "Posts": "yd-286-6"},
     "remedy": {"Count": "cm-232-1", "Price": "cm-227-12"},
     "information": {"Lights": "oc-671-2", "Wall": "oc-630-9", "Markets": "eh-31-3"},
+    "overlap": {"Bench": "cm-7-11", "Quorum": "oc-55-1", "Markets": "eh-31-3"},
 }
 
 
@@ -104,8 +127,8 @@ def combined(studies):
 
 
 def export(books, questions):
-    if set(ORDER) - set(questions):
-        raise ValueError("Every trace must have an existing Beyond the Example question")
+    if set(ORIGINAL) - set(questions):
+        raise ValueError("Every original trace needs its Beyond the Example question")
     studies = []
     for key in ORDER:
         part, s, k = key.split("-")

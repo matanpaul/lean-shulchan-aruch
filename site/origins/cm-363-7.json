@@ -1,0 +1,111 @@
+{
+  "id": "cm-363-7",
+  "summary": [
+    "The Torah connection runs through a disputed analogy to grazing. Rav separately cites Isaiah on an unused property. Neither passage settles the case of an alternative free room.",
+    "הקשר לתורה עובר דרך השוואה שנויה במחלוקת לנזקי אכילה של בהמה. רב מביא בנפרד פסוק מישעיהו על נכס שומם. שאלת החדר החלופי בחינם נשארת פתוחה."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "ref": [
+        "Exodus 22:4",
+        "שמות כב, ד"
+      ],
+      "url": "https://he.wikisource.org/wiki/שמות_כב_ד",
+      "quote": "ובער בשדה אחר",
+      "note": [
+        "An animal feeds in someone else’s field. The Torah connection is indirect. A later comparison asks whether the benefit from eating someone else’s fruit can illuminate the case of lodging.",
+        "בהמה אוכלת בשדה של אחר. הקשר לתורה עקיף. בהמשך הסוגיה נבחנת השאלה אם אפשר ללמוד מהנאת הבהמה מאכילת פירות הזולת על הנאה ממגורים."
+      ],
+      "relation": "context",
+      "book": "Exodus",
+      "chapter": 22
+    },
+    {
+      "kind": "tanakh",
+      "ref": [
+        "Isaiah 24:12",
+        "ישעיהו כד, יב"
+      ],
+      "url": "https://he.wikisource.org/wiki/ישעיהו_כד_יב",
+      "quote": "נשאר בעיר שמה ושאיה יכת שער",
+      "note": [
+        "The prophet depicts a desolate city and a ruined gate. Rav invokes this image in Bava Kamma 21a when discussing the effect of leaving property empty.",
+        "הנביא מתאר עיר שוממה ושער שנהרס. רב נעזר בתמונה הזאת בבבא קמא כא ע״א בדיון על השפעת השממה על הנכס."
+      ],
+      "relation": "context",
+      "book": "Isaiah",
+      "chapter": 24
+    },
+    {
+      "kind": "early",
+      "ref": [
+        "Mishnah Bava Kamma 2:2",
+        "משנה בבא קמא ב, ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/משנה_בבא_קמא_ב_ב",
+      "quote": "אכלה מתוך הרחבה, משלם מה שנהנית",
+      "note": [
+        "When an animal eats in the public square, its owner pays for the benefit it received. This is the Mishnah Rami bar Ḥama invokes in the courtyard discussion.",
+        "כשבהמה אוכלת ברחבה, בעליה משלם לפי ההנאה שהפיקה. רמי בר חמא מביא את המשנה הזאת בדיון על המגורים בחצר."
+      ],
+      "relation": "discussion"
+    },
+    {
+      "kind": "early",
+      "ref": [
+        "Mishnah Bava Metzia 10:3",
+        "משנה בבא מציעא י, ג"
+      ],
+      "url": "https://he.wikisource.org/wiki/משנה_בבא_מציעא_י_ג",
+      "quote": "רבי יהודה אומר, אף זה דר בתוך של חבירו צריך להעלות לו שכר",
+      "note": [
+        "After a collapse, the upper-storey owner rebuilds the ground floor and lives there pending reimbursement. Rabbi Yehuda objects that staying there would incur rent. Bava Kamma examines the loss to the owner in this comparison.",
+        "אחרי קריסה בעל העלייה בונה את הבית התחתון וגר בו עד שיקבל את הוצאותיו. רבי יהודה מקשה שמגורים כאלה יחייבו אותו בשכר. בבבא קמא בוחנים מה הפסיד בעל הבית במקרה הזה."
+      ],
+      "relation": "discussion"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Kamma 3a · Damage by eating",
+        "בבא קמא ג ע״א · נזקי שן"
+      ],
+      "url": "https://he.wikisource.org/wiki/בבא_קמא_ג_א",
+      "quote": "ובער זו השן",
+      "note": [
+        "A baraita reads the word for consuming in Exodus as the category of damage by eating. This is the step from the verse to the law of an animal’s feeding.",
+        "הברייתא מפרשת את המילה ״ובער״ בספר שמות כנזקי שן. כאן עובר הדיון מן הפסוק לדין הנזק שגורמת בהמה באכילתה."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Kamma 20b · Rava’s objection",
+        "בבא קמא כ ע״ב · השגת רבא"
+      ],
+      "url": "https://he.wikisource.org/wiki/בבא_קמא_כ_ב",
+      "quote": "האי זה נהנה וזה חסר והאי זה נהנה וזה לא חסר הוא",
+      "note": [
+        "Rava objects that the fruit owner loses something, whereas lodging in an otherwise unused courtyard might cause no loss. The Gemara replies that Rami bar Ḥama treats fruit left in the street as abandoned.",
+        "רבא מקשה שבעל הפירות מפסיד, ואילו מגורים בחצר שאינה עומדת להשכרה עשויים שלא לגרום הפסד. הגמרא משיבה שלדעת רמי בר חמא בעל הפירות שברשות הרבים מפקיר אותם."
+      ],
+      "relation": "discussion"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Kamma 21a · Rav on an empty property",
+        "בבא קמא כא ע״א · רב על נכס שומם"
+      ],
+      "url": "https://he.wikisource.org/wiki/בבא_קמא_כא_א",
+      "quote": "ושאיה יוכת שער",
+      "note": [
+        "Rav Seḥora reports in the name of Rav Huna quoting Rav that occupation may avert the harm of vacancy. Rav cites Isaiah to explain an exemption from rent. The discussion of darkened walls introduces a separate loss.",
+        "רב סחורה מוסר בשם רב הונא בשם רב שמגורים עשויים למנוע את נזקי השממה. רב מביא את ישעיהו כדי לנמק פטור משכר. השחרת הכתלים בסוגיה מוסיפה חיסרון מסוג אחר."
+      ],
+      "relation": "discussion"
+    }
+  ]
+}

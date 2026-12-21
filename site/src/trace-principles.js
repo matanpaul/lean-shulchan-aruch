@@ -3,6 +3,26 @@
 // build that combines the actual study definitions in separate Lean namespaces.
 const tracePrinciples=(()=>{
  const copy={
+  overlap:{
+   title:['Do the conditions meet in one place?','האם התנאים מתקיימים יחד?'],
+   result:['Each quality can appear in two of three judges while no judge has all seven. With eleven people, two counts of ten can overlap in only nine. Lean proves that eleven is the smallest group in which the separate counts can mislead us.',
+    'כל מידה יכולה להימצא אצל שניים משלושה דיינים, גם כשלאיש אין את כל השבע. בקרב אחד עשר נוכחים, שתי קבוצות של עשרה יכולות לחלוק רק תשעה אנשים. Lean מוכיח שאחד עשר הוא המספר הקטן ביותר שבו הספירות הנפרדות עלולות להטעות.'],
+   scope:['Now consider two markets. One may offer a perutah while only the other is reachable in time. Start with nine qualified people and give two more the same yes/no answers as the markets. Lean proves the two tests match for every such assignment. We compare the shortcut with transport, leaving the visitor interpretation aside.',
+    'חשבו על שני שווקים. ייתכן שרק באחד יש שווי פרוטה ורק לשני אפשר להגיע בזמן. מתחילים בתשעה שעומדים בשני התנאים ונותנים לעוד שני אנשים את אותן תשובות כן ולא כמו בשווקים. Lean מוכיח התאמה מלאה לכל צירוף כזה. כאן משווים את קיצור הדרך להובלת הפרי. הקריאה בעניין האורח נשארת מחוץ להשוואה.'],
+   question:['What do separate counts miss? The shortcuts are our experiments.','מה מפספסות ספירות נפרדות? קיצורי הדרך הם ניסויים שלנו.'],
+   columns:[['Case','מקרה'],['Separate counts','ספירות נפרדות'],['Joint test','בדיקה משותפת']],
+   cases:[['Three judges with all seven','שלושה דיינים בעלי כל השבע'],['A different judge falls short each time','בכל פעם חסרה מידה לדיין אחר'],['The same ten meet both conditions','אותם עשרה עומדים בשני התנאים'],['Ten in each group, nine in both','עשרה בכל קבוצה, תשעה בשתיהן'],['Reachable market offers a perutah','שווי פרוטה בשוק הנגיש'],['Only the distant market offers it','שווי פרוטה רק בשוק שאינו נגיש']]
+  },
+  priority:{
+   title:['Can a larger number settle the question?','האם מספר גדול יותר מכריע את השאלה?'],
+   result:['Choose any generation limit and any price. Lean constructs two cases beyond those limits. A surviving descendant in the son’s line still precedes the daughter. A higher payment still leaves the customary deed missing.',
+    'בחרו גבול כלשהו למספר הדורות ולמחיר. Lean בונה שני מקרים מעבר לגבולות שבחרתם. צאצא חי בענף הבן עדיין קודם לבת. גם אחרי תשלום גבוה יותר עדיין חסר השטר במקום שנוהגים לכתוב אותו.'],
+   scope:['We assume the son has died, and in the sale the full positive price was paid where a deed is customary, without a special agreement. This is a comparison of two models. Each rule has its own sources.',
+    'הנחנו שהבן נפטר. במכירה הנחנו שמלוא המחיר החיובי שולם במקום שנהוג לכתוב שטר, בלי תנאי מיוחד. זו השוואה בין שני מודלים. לכל דין מקורות משלו.'],
+   question:['Does the daughter inherit? Has the buyer acquired the field?','האם הבת יורשת? האם הקונה קנה את השדה?'],
+   columns:[['Case','מקרה'],['Shortcut','קיצור דרך'],['Full test','בדיקה מלאה']],
+   cases:[['Granddaughter through son','בת הבן'],['8th generation through son','דור שמיני דרך הבן'],['Paid 1 · deed pending','שולם 1 · השטר חסר'],['Paid 400 · deed pending','שולמו 400 · השטר חסר'],['Son’s line empty','לא נותר זרע לבן'],['Paid 400 · deed complete','שולמו 400 · השטר הושלם']]
+  },
   majority:{
    title:['When does six count?','מתי שישה מספיקים?'],
    result:['With both groups present, the courtyard and found-meat tests agree at every split of ten. Zimmun with God’s name differs from them at exactly six. When the meat was bought at an unknown fixed shop, no count alone can settle both versions of the case.',
@@ -46,7 +66,10 @@ const tracePrinciples=(()=>{
   }
  }
  const tr=pair=>esc(t(...pair))
- const group=id=>Object.keys(library.traces.principles).find(name=>library.traces.principles[name].ids.includes(id))
+ // A question can participate in more than one comparison. Keep its
+ // original comparison as the default when opening a pre-existing link.
+ const groups=id=>Object.keys(library.traces.principles).filter(name=>library.traces.principles[name].ids.includes(id))
+ const group=(id,preferred)=>groups(id).includes(preferred)?preferred:groups(id)[0]
  function render(name,links){
   const data=library.traces.principles[name], c=copy[name]
   return `<div class="ti-finding">
@@ -70,11 +93,11 @@ const tracePrinciples=(()=>{
    return `<a href="${url}">${tr(d.scenarios[i])} ${icon('arrow',13)}</a>`
   }
   return `<details class="ti-census"><summary>
-   <span class="micro">${t('Across all ten · Lean','כל עשרת העיונים · Lean')}</span>
+   <span class="micro">${t('Across all 14 · Lean','כל 14 העיונים · Lean')}</span>
    <span>${t('Only '+both+' questions can reverse the direction of disagreement','רק ב־'+both+' שאלות המחלוקת יכולה להתהפך')}</span>
    </summary>
-   <p>${t('In Free lodging and Doorposts, each test can say yes while the other says no. In the other eight studies, one test always implies the other. Lean checks every input to these models. Each link opens a case that witnesses the difference.',
-   'במגורים בחינם ובמזוזה כל אחת מהבדיקות יכולה לענות כן כשהאחרת עונה לא. בשמונת העיונים האחרים תשובה חיובית בבדיקה אחת גוררת תמיד תשובה חיובית בשנייה. Lean בודק את כל הקלטים במודלים. כל קישור פותח מקרה שמדגים את הפער.')}</p>
+   <p>${t('In Free lodging and Doorposts, each test can say yes while the other says no. In the other twelve studies, one test always implies the other. Lean checks every input to these models. Each link opens a case that witnesses the difference.',
+   'במגורים בחינם ובמזוזה כל אחת מהבדיקות יכולה לענות כן כשהאחרת עונה לא. ב־12 העיונים האחרים תשובה חיובית בבדיקה אחת גוררת תמיד תשובה חיובית בשנייה. Lean בודק את כל הקלטים במודלים. כל קישור פותח מקרה שמדגים את הפער.')}</p>
    <div class="ti-grid"><table class="ti-table">
     <thead><tr><th scope="col">${t('Study','עיון')}</th><th scope="col">${t('Only the first says yes','רק הראשונה עונה כן')}</th><th scope="col">${t('Only the second says yes','רק השנייה עונה כן')}</th></tr></thead>
     <tbody>${studies.map((d,i)=>`<tr class="${rows[i].every(Boolean)?'ti-both':''}"><th scope="row">${topic(d)}<small>${d.models.map(tr).join(' / ')}</small></th>${rows[i].map((yes,j)=>`<td>${yes?witness(d,j):t('Impossible','בלתי אפשרי')}</td>`).join('')}</tr>`).join('')}</tbody>
@@ -83,5 +106,5 @@ const tracePrinciples=(()=>{
     'הסדר נקבע לפי הטורים בעיון המקורי. הכיוון מתאר גרירה לוגית במודלים בלבד. אין בו דירוג של סמכות או חומרה.')}</p>
    ${sourceTraces.proof(lean,'directions','ti-proof')}</details>`
  }
- return {copy,group,render,directions}
+ return {copy,group,groups,render,directions}
 })()

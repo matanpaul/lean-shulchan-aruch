@@ -1,0 +1,34 @@
+{
+  "id": "cm-276-2",
+  "summary": ["The daughters of Zelophehad turn a family’s question into a general rule. What counts as having no son? The Mishnah follows his descendants, and Abaye brings that reading back to the daughters themselves.", "שאלתן המשפחתית של בנות צלפחד מובילה לכלל בירושה. מה פירוש ״ובן אין לו״? המשנה בודקת גם את צאצאי הבן, ואביי חוזר עם הקריאה הזאת אל הבנות עצמן."],
+  "sources": [
+    {
+      "kind": "torah", "book": "Numbers", "chapter": 27, "relation": "foundation",
+      "ref": ["Numbers 27:4 · The daughters speak", "במדבר כז, ד · בקשת הבנות"],
+      "url": "https://www.sefaria.org/Numbers.27.4",
+      "quote": "למה יגרע שם אבינו מתוך משפחתו כי אין לו בן",
+      "note": ["The daughters ask for a holding among their father’s brothers. They frame the absence of a son as a threat to their father’s name.", "הבנות מבקשות אחוזה בתוך אחי אביהן. הן מתארות את היעדר הבן כסכנה להמשך שמו של אביהן."]
+    },
+    {
+      "kind": "torah", "book": "Numbers", "chapter": 27, "relation": "foundation",
+      "ref": ["Numbers 27:7 · The answer", "במדבר כז, ז · התשובה"],
+      "url": "https://www.sefaria.org/Numbers.27.7",
+      "quote": "והעברת את נחלת אביהן להן",
+      "note": ["God affirms their claim and instructs Moses to transfer their father’s inheritance to them. The next verse addresses Israel as a whole.", "ה׳ מאשר את טענתן ומורה למשה להעביר להן את נחלת אביהן. הפסוק הבא פונה לכל ישראל."]
+    },
+    {
+      "kind": "torah", "book": "Numbers", "chapter": 27, "relation": "derivation",
+      "ref": ["Numbers 27:8 · From petition to rule", "במדבר כז, ח · מבקשה לכלל"],
+      "url": "https://www.sefaria.org/Numbers.27.8",
+      "quote": "איש כי ימות ובן אין לו והעברתם את נחלתו לבתו",
+      "note": ["The general rule speaks of a man who dies without a son. What if a son died before him and left children? Bava Batra 115a focuses on the words “he has none.”", "הכלל מדבר על איש שמת ואין לו בן. מה אם בן נפטר לפניו והותיר ילדים? הסוגיה בבבא בתרא קטו ע״א מתמקדת במילים ״אין לו״."]
+    },
+    {
+      "kind": "early", "relation": "discussion",
+      "ref": ["Mishnah Bava Batra 8:2", "משנה בבא בתרא ח, ב"],
+      "url": "https://he.wikisource.org/wiki/משנה_בבא_בתרא_ח_ב",
+      "quote": "וכל יוצאי יריכו של בן קודמין לבת",
+      "note": ["The Mishnah quotes the verse and gives all descendants of the son priority over the daughter. How does it reach beyond the generation named in the verse?", "המשנה מצטטת את הפסוק ומקדימה לבת את כל צאצאי הבן. כיצד היא מגיעה אל מעבר לדור שנזכר בפסוק?"]
+    }
+  ]
+}

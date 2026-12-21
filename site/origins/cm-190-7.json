@@ -1,0 +1,41 @@
+{
+  "id": "cm-190-7",
+  "summary": ["Abraham’s purchase supplies the story. Jeremiah supplies the proof text for acquiring land with money in Kiddushin 26a. The question of local custom enters with Rav.", "אברהם ועפרון מספקים את סיפור הקנייה. בקידושין כו ע״א המקור המובא לקניית קרקע בכסף הוא ירמיהו. שאלת מנהג המקום נכנסת לדיון בדברי רב."],
+  "sources": [
+    {
+      "kind": "torah", "book": "Genesis", "chapter": 23, "relation": "context",
+      "ref": ["Genesis 23:13 · The offer", "בראשית כג, יג · ההצעה"],
+      "url": "https://www.sefaria.org/Genesis.23.13",
+      "quote": "נתתי כסף השדה קח ממני",
+      "note": ["Abraham asks Ephron to take money for the field. The wording also figures in the study of betrothal. Here our question concerns the sale of land itself.", "אברהם מבקש מעפרון לקחת את כסף השדה. לשון הלקיחה משמשת גם בעיון בקידושין. כאן השאלה נוגעת למכירת הקרקע עצמה."]
+    },
+    {
+      "kind": "torah", "book": "Genesis", "chapter": 23, "relation": "context",
+      "ref": ["Genesis 23:16 · Payment", "בראשית כג, טז · התשלום"],
+      "url": "https://www.sefaria.org/Genesis.23.16",
+      "quote": "ארבע מאות שקל כסף עבר לסחר",
+      "note": ["Abraham weighs out the silver at the price announced in public. We borrow the number four hundred to test whether the size of a payment can compensate for an omitted step.", "אברהם שוקל את הכסף לפי המחיר שננקב בפומבי. לקחנו מהסיפור את המספר ארבע מאות כדי לבדוק אם גובה התשלום יכול לפצות על שלב חסר."]
+    },
+    {
+      "kind": "torah", "book": "Genesis", "chapter": 23, "relation": "context",
+      "ref": ["Genesis 23:18 · Acquisition", "בראשית כג, יח · המקנה"],
+      "url": "https://www.sefaria.org/Genesis.23.18",
+      "quote": "לאברהם למקנה לעיני בני חת",
+      "note": ["The narrative records the acquisition before the people of Heth. It leaves open our question about what happens when a deed is customary.", "הכתוב מתאר את המקנה לעיני בני חת. שאלתנו על מקום שנהוג בו לכתוב שטר נשארת פתוחה."]
+    },
+    {
+      "kind": "tanakh", "book": "Jeremiah", "chapter": 32, "relation": "derivation",
+      "ref": ["Jeremiah 32:44 · Money and writing", "ירמיהו לב, מד · כסף וכתיבה"],
+      "url": "https://www.sefaria.org/Jeremiah.32.44",
+      "quote": "שדות בכסף יקנו וכתוב בספר וחתום",
+      "note": ["The verb for acquiring comes before writing and sealing. Kiddushin 26a uses that order to ask whether the purchase already takes effect through money.", "הפועל ״יקנו״ בא לפני הכתיבה והחתימה. בקידושין כו ע״א הסוגיה נעזרת בסדר הזה כדי לברר אם הכסף כבר פועל את הקניין."]
+    },
+    {
+      "kind": "early", "relation": "discussion",
+      "ref": ["Mishnah Kiddushin 1:5", "משנה קידושין א, ה"],
+      "url": "https://he.wikisource.org/wiki/משנה_קידושין_א_ה",
+      "quote": "נכסים שיש להם אחריות, נקנין בכסף ובשטר ובחזקה",
+      "note": ["The Mishnah lists money, a deed and taking possession as ways to acquire land. The Gemara tests when payment can work on its own.", "המשנה מונה כסף, שטר וחזקה כדרכים לקניית קרקע. הגמרא מבררת מתי התשלום פועל לבדו."]
+    }
+  ]
+}

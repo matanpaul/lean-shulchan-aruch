@@ -1,0 +1,69 @@
+{
+  "id": "yd-286-6",
+  "summary": [
+    "The Torah names the house and its gates. Two questions follow. Is the space meant for dwelling? Were the posts meant to frame an entrance?",
+    "התורה מזכירה את הבית ואת שעריו. מכאן עולות שתי שאלות. האם המקום מיועד למגורים? האם העמודים נועדו לתחום פתח?"
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "ref": [
+        "Deuteronomy 6:9",
+        "דברים ו, ט"
+      ],
+      "url": "https://he.wikisource.org/wiki/דברים_ו_ט",
+      "quote": "וכתבתם על מזזות ביתך ובשעריך",
+      "note": [
+        "The command names the doorposts of a house and its gates. A portico with roof supports tests how to identify a doorway.",
+        "הציווי מזכיר את מזוזות הבית ואת השערים. אכסדרה שעמודיה תומכים בגג מעוררת את שאלת זיהוי הפתח."
+      ],
+      "relation": "foundation",
+      "book": "Deuteronomy",
+      "chapter": 6
+    },
+    {
+      "kind": "torah",
+      "ref": [
+        "Deuteronomy 11:20",
+        "דברים יא, כ"
+      ],
+      "url": "https://he.wikisource.org/wiki/דברים_יא_כ",
+      "quote": "וכתבתם על מזוזות ביתך ובשעריך",
+      "note": [
+        "The second passage repeats the command. Neither verse specifies how to treat a post intended for two uses.",
+        "הפרשה השנייה חוזרת על הציווי. בשני הפסוקים לא מפורש כיצד לדון בעמוד שנועד לשני שימושים."
+      ],
+      "relation": "foundation",
+      "book": "Deuteronomy",
+      "chapter": 11
+    },
+    {
+      "kind": "early",
+      "ref": [
+        "Mishnah Menachot 3:7",
+        "משנה מנחות ג, ז"
+      ],
+      "url": "https://he.wikisource.org/wiki/משנה_מנחות_ג_ז",
+      "quote": "שתי פרשיות שבמזוזה מעכבות זו את זו",
+      "note": [
+        "Both passages are required in the scroll. This Mishnah concerns what is written. The question of where to affix it remains open.",
+        "שתי הפרשיות נחוצות לקלף המזוזה. המשנה דנה במה שכותבים ומשאירה פתוחה את השאלה היכן לקבוע את המזוזה."
+      ],
+      "relation": "context"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Yoma 11b · Baraita on a portico",
+        "יומא יא ע״ב · ברייתא על אכסדרה"
+      ],
+      "url": "https://he.wikisource.org/wiki/יומא_יא_ב",
+      "quote": "מה בית מיוחד לדירה",
+      "note": [
+        "A baraita reads “house” as a place designated for habitation and excludes a portico on that ground. Menachot examines a different feature of the portico, the purpose of its posts.",
+        "הברייתא דורשת מן המילה ״בית״ שהמקום מיועד לדירה ומוציאה את האכסדרה מטעם זה. במנחות בוחנים פרט אחר באכסדרה, את תפקידם של העמודים."
+      ],
+      "relation": "derivation"
+    }
+  ]
+}

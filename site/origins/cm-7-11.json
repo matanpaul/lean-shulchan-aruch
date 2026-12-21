@@ -1,0 +1,71 @@
+{
+  "id": "cm-7-11",
+  "summary": [
+    "Jethro asks Moses to share the work of judging. Whom should he trust? Later readers put two biblical portraits of a judge side by side.",
+    "יתרו מציע למשה לחלוק את נטל השיפוט. על מי יוכל לסמוך? בדברי חז״ל נפגשים שני תיאורים מקראיים של דמות הדיין."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "ref": [
+        "Exodus 18:18",
+        "שמות יח, יח"
+      ],
+      "url": "https://he.wikisource.org/wiki/שמות_יח_יח",
+      "quote": "כי כבד ממך הדבר לא תוכל עשהו לבדך",
+      "note": [
+        "Jethro warns that the burden will wear down both Moses and those waiting for him.",
+        "יתרו מזהיר שעומס השיפוט ישחק גם את משה וגם את העם הממתין לו."
+      ],
+      "relation": "context",
+      "book": "Exodus",
+      "chapter": 18
+    },
+    {
+      "kind": "torah",
+      "ref": [
+        "Exodus 18:21",
+        "שמות יח, כא"
+      ],
+      "url": "https://he.wikisource.org/wiki/שמות_יח_כא",
+      "quote": "אנשי חיל יראי אלהים אנשי אמת שנאי בצע",
+      "note": [
+        "Jethro names four characteristics as he proposes sharing responsibility. He does not describe a three-judge bench here.",
+        "יתרו מונה ארבע תכונות כשהוא מציע לחלק את האחריות. כאן אין תיאור של הרכב בן שלושה דיינים."
+      ],
+      "relation": "foundation",
+      "book": "Exodus",
+      "chapter": 18
+    },
+    {
+      "kind": "torah",
+      "ref": [
+        "Deuteronomy 1:13",
+        "דברים א, יג"
+      ],
+      "url": "https://he.wikisource.org/wiki/דברים_א_יג",
+      "quote": "אנשים חכמים ונבנים וידעים לשבטיכם",
+      "note": [
+        "Moses asks the tribes for people who are wise, discerning and known to them. These three descriptions enter a later count.",
+        "משה מבקש מן השבטים אנשים חכמים, נבונים ומוכרים להם. שלושת התיאורים נכנסים למניין שבמדרש."
+      ],
+      "relation": "foundation",
+      "book": "Deuteronomy",
+      "chapter": 1
+    },
+    {
+      "kind": "early",
+      "ref": [
+        "Devarim Rabbah 1:10",
+        "דברים רבה א, י"
+      ],
+      "url": "https://he.wikisource.org/wiki/דברים_רבה_א_י",
+      "quote": "צריכין הדיינין שיהא בהן שבע מדות",
+      "note": [
+        "The midrash counts three descriptions in Deuteronomy and four in Exodus. If candidates are scarce, it allows four, three or even one quality. It does not pool traits across judges. Rambam’s seven differ from this list.",
+        "המדרש מונה שלושה תיאורים בדברים וארבעה בשמות. כשאין בנמצא מי שניחן בכל השבע, המדרש מסתפק בארבע, בשלוש ואף באחת. הוא אינו מצרף מידות של דיינים שונים. רשימת הרמב״ם שונה."
+      ],
+      "relation": "discussion"
+    }
+  ]
+}

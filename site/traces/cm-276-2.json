@@ -1,0 +1,56 @@
+{
+  "id": "cm-276-2",
+  "title": ["A daughter or a granddaughter?", "בת או נכדה?"],
+  "question": ["The daughters of Zelophehad asked to inherit because their father had no son. Change one fact. Suppose a son had died before him, leaving a daughter of his own. Does the closer generation still inherit?", "בנות צלפחד ביקשו נחלה משום שלאביהן לא היה בן. נשנה פרט אחד. נניח שהיה לו בן שמת לפניו והותיר אחריו בת. האם בתו של המוריש קודמת לנכדתו מפני שהיא קרובה יותר?"],
+  "predicate": ["Does the deceased’s own daughter inherit?", "האם בתו של המוריש יורשת?"],
+  "models": [
+    ["Nearest generation, son first in a tie", "הדור הקרוב, ובאותו דור הבן קודם"],
+    ["Son’s entire line first", "קודם בודקים את כל ענף הבן"]
+  ],
+  "scenarios": [
+    ["No surviving heir through a son", "לא נותר יורש דרך בן"],
+    ["Son alive", "הבן בחיים"],
+    ["Son deceased · his daughter survives", "הבן נפטר · בתו בחיים"],
+    ["First survivor through son · generation 3", "היורש הקרוב דרך הבן · דור שלישי"],
+    ["First survivor through son · generation 8", "היורש הקרוב דרך הבן · דור שמיני"]
+  ],
+  "discovery": ["The tests disagree exactly when a son has died and his line still has an heir. Lean proves why a fixed search depth cannot settle the question. Stop after any number of generations and an empty branch looks identical to one whose first survivor is just beyond that limit. Once a survivor is found below the son, the precise generation no longer affects this pair of answers.", "הבדיקות חלוקות בדיוק כשבן נפטר ונותר לו זרע. ב־Lean הוכחנו מדוע בדיקה עד דור קבוע אינה מספיקה. בכל דור שנבחר לעצור בו, ענף ריק נראה כמו ענף שהיורש הראשון בו נמצא דור אחד מעבר לגבול. מרגע שנמצא יורש מצאצאי הבן, מספר הדורות המדויק כבר אינו משנה את שתי התשובות."],
+  "limit": ["The proximity rule is our proposed shortcut. We assume one surviving daughter and at most one son’s branch. Children are generation one. The model tests entitlement alone, leaving shares, estate obligations and the special land allotment outside the comparison.", "העדפת הדור הקרוב היא קיצור דרך שהצענו לבדיקה. הנחנו שנותרה בת אחת ולכל היותר ענף של בן אחד. הילדים הם הדור הראשון. בדקנו רק את עצם הזכאות. שיעור החלק, חיובי העיזבון וחלוקת הארץ אינם נכללים במודל."],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Bava Batra 115a · A search for descendants", "בבא בתרא קטו ע״א · חיפוש צאצאים"],
+      "url": "https://he.wikisource.org/wiki/בבא_בתרא_קטו_א",
+      "quote": "תלמוד לומר אין לו עיין עליו",
+      "note": ["The baraita reads “he has none” as an instruction to look further. It asks explicitly about a son’s daughter and even her son.", "הברייתא דורשת את המילים ״אין לו״ כהוראה להמשיך ולבדוק. היא שואלת במפורש על בת הבן ואף על בנה."]
+    },
+    {
+      "kind": "gemara",
+      "ref": ["Bava Batra 119b · Abaye on the daughters’ claim", "בבא בתרא קיט ע״ב · אביי על טענת בנות צלפחד"],
+      "url": "https://he.wikisource.org/wiki/בבא_בתרא_קיט_ב",
+      "quote": "אביי אמר אפילו היה בת לבן לא דברנו",
+      "note": ["Abaye attributes a striking hypothetical to the daughters. They would have stayed silent even had a son left only a daughter. This is his reading of their reasoning, beyond the words of their biblical petition.", "אביי מייחס לבנות טענה על מקרה שלא אירע. גם אילו הותיר בן אחריו רק בת, הן לא היו תובעות נחלה. זהו פירושו להיגיון שבדבריהן, מעבר למפורש בבקשתן בתורה."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rambam · Laws of Inheritance 1:3–4", "רמב״ם · הלכות נחלות א, ג–ד"],
+      "url": "https://he.wikisource.org/wiki/רמב%22ם_הלכות_נחלות_א",
+      "quote": "לא נמצא לו בן לעולם מעיינין בזרעו של בן",
+      "note": ["Rambam directs the search down the son’s branch before turning to the daughter. He spells out a chain of daughters descended from that son.", "הרמב״ם מורה לבדוק את זרע הבן לפני שפונים לבת. הוא מדגים זאת בשרשרת של בנות המשתלשלת מאותו בן."]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Tur · Choshen Mishpat 276", "טור · חושן משפט רעו"],
+      "url": "https://he.wikisource.org/wiki/טור_חושן_משפט_רעו",
+      "quote": "לא נמצא זרע לבן אם יש לו בת תירשנו",
+      "note": ["The Tur makes the stopping condition explicit. Only when the son has no descendants does the inquiry turn to the deceased’s own daughter.", "הטור מנסח את תנאי המעבר. רק כשלא נמצא זרע לבן פונים לבתו של המוריש."]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch · CM 276:2", "שולחן ערוך · חו״מ רעו, ב"],
+      "url": "https://www.sefaria.org/Shulchan_Arukh%2C_Choshen_Mishpat.276.2",
+      "quote": "מי שמת והניח בת ובת הבן אפי' בת בת בת הבן עד סוף כמה דורות היא קודמת",
+      "note": ["Start with two female relatives. The son’s daughter takes precedence over the deceased’s daughter. The se’if extends the example across generations. How far would a search have to go?", "הסעיף פותח בשתי קרובות משפחה. בת הבן קודמת לבתו של המוריש. הדוגמה נמשכת לאורך דורות. עד היכן צריך לבדוק?"]
+    }
+  ]
+}

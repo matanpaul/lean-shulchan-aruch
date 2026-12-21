@@ -1,0 +1,53 @@
+{
+  "id": "cm-232-1",
+  "summary": [
+    "The Torah addresses dishonest measures. The Mishnah asks what a promise of precision changes. We compare those sources with a counting error, whose remedy the verse does not specify.",
+    "התורה אוסרת עוול במדידה. המשנה בוחנת מה משתנה כשמבטיחים מידה מדויקת. אנו משווים זאת לטעות במניין, שדרך תיקונה אינה מפורשת בפסוק."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "ref": [
+        "Leviticus 19:35",
+        "ויקרא יט, לה"
+      ],
+      "url": "https://he.wikisource.org/wiki/ויקרא_יט_לה",
+      "quote": "לא תעשו עול במשפט במדה במשקל ובמשורה",
+      "note": [
+        "The prohibition concerns dishonest measures of length, weight and capacity. It provides background for fair dealing. The verse does not say whether a buyer may cancel a sale after a miscount.",
+        "הפסוק אוסר עוול במידה, במשקל ובמשורה. הוא משמש כאן רקע לחובת ההגינות במסחר. הוא אינו קובע אם טעות בספירה מקנה לקונה זכות לבטל את המקח."
+      ],
+      "relation": "context",
+      "book": "Leviticus",
+      "chapter": 19
+    },
+    {
+      "kind": "early",
+      "ref": [
+        "Mishnah Bava Batra 7:2",
+        "משנה בבא בתרא ז, ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/משנה_בבא_בתרא_ז_ב",
+      "quote": "פחת כל שהוא, ינכה",
+      "note": [
+        "A field sold by precise rope measurement calls for a deduction even for a tiny shortfall. The Mishnah allows some variation if the seller says “more or less.” We compare this difference in terms with the sack of nuts.",
+        "בשדה הנמכר לפי מדידה מדויקת בחבל מנכים אפילו על חֶסֶר זעיר. אם נאמר ״הן חסר הן יתר״ המשנה מאפשרת סטייה מסוימת. אנו משווים את השינוי בתנאי המכר למקרה של שק האגוזים."
+      ],
+      "relation": "context"
+    },
+    {
+      "kind": "gemara",
+      "ref": [
+        "Bava Metzia 61b · Baraita on measures",
+        "בבא מציעא סא ע״ב · ברייתא על מידות"
+      ],
+      "url": "https://he.wikisource.org/wiki/בבא_מציעא_סא_ב",
+      "quote": "במדה זו מדידת קרקע",
+      "note": [
+        "A baraita interprets “measure” in Leviticus as land measurement and warns against using different seasons to measure for different people. The discussion of an error in counting comes from a separate passage.",
+        "הברייתא מפרשת ״במדה״ כמדידת קרקע ומזהירה מפני מדידה לאחד בימות החמה ולאחר בימות הגשמים. הדיון בטעות במניין בא מסוגיה נפרדת."
+      ],
+      "relation": "derivation"
+    }
+  ]
+}

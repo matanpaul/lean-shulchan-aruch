@@ -1,0 +1,81 @@
+{
+  "id": "oc-55-16",
+  "summary": [
+    "Why ten, and when do two courtyards count as one place? The Bavli reads three Torah verses together to answer the first question. The second begins with a breach between courtyards in the laws of Shabbat.",
+    "למה דווקא עשרה, ומתי שתי חצרות נחשבות למקום אחד? לשאלה הראשונה הבבלי מצרף שלושה פסוקים. השאלה השנייה מתחילה בדיני שבת, בחצר שנפרצה לחברתה."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "book": "Leviticus",
+      "chapter": 22,
+      "ref": ["Leviticus 22:32", "ויקרא כב, לב"],
+      "url": "https://he.wikisource.org/wiki/ויקרא_כב_לב",
+      "quote": "ונקדשתי בתוך בני ישראל",
+      "note": [
+        "What does “among the children of Israel” mean for public sanctification? The verse gives no number. Megillah 23b follows the word תוך, “among,” to a second verse.",
+        "כמה אנשים נדרשים לקידוש השם ״בתוך בני ישראל״? הפסוק אינו נוקב במספר. במגילה כג ע״ב המילה ״תוך״ מובילה לפסוק נוסף."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "torah",
+      "book": "Numbers",
+      "chapter": 16,
+      "ref": ["Numbers 16:21", "במדבר טז, כא"],
+      "url": "https://he.wikisource.org/wiki/במדבר_טז_כא",
+      "quote": "הבדלו מתוך העדה הזאת",
+      "note": [
+        "During Korah’s rebellion, Moses and Aaron are told to separate from the congregation. The phrase “from among the congregation” gives the Bavli its second link, עדה, “congregation.”",
+        "במחלוקת קורח נצטוו משה ואהרן להיבדל מן העדה. המילים ״מתוך העדה״ מספקות לבבלי את החוליה השנייה בדרשה, המילה ״עדה״."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "torah",
+      "book": "Numbers",
+      "chapter": 14,
+      "ref": ["Numbers 14:27", "במדבר יד, כז"],
+      "url": "https://he.wikisource.org/wiki/במדבר_יד_כז",
+      "quote": "עד מתי לעדה הרעה הזאת",
+      "note": [
+        "Here the rabbinic reading counts the scouts who spoke against the land. Excluding Joshua and Caleb leaves ten of the twelve. The number comes from identifying the group.",
+        "כאן חז״ל מונים את המרגלים שהוציאו את דיבת הארץ. לאחר שמוציאים את יהושע וכלב מן השנים עשר נשארים עשרה. המספר מתקבל מזיהוי העדה."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "early",
+      "ref": ["Mishnah Megillah 4:3", "משנה מגילה ד, ג"],
+      "url": "https://he.wikisource.org/wiki/משנה_מגילה_ד_ג",
+      "quote": "ואין מזמנין בשם, פחות מעשרה",
+      "note": [
+        "The same list requires ten for leading the public service and for zimmun with God’s name. Whether people in different spaces can join remains open.",
+        "אותה רשימה דורשת עשרה גם למעבר לפני התיבה וגם לזימון בשם. עדיין יש לשאול אם אנשים במקומות שונים מצטרפים."
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "early",
+      "ref": ["Mishnah Eruvin 9:2", "משנה עירובין ט, ב"],
+      "url": "https://he.wikisource.org/wiki/משנה_עירובין_ט_ב",
+      "quote": "חצר גדולה שנפרצה לקטנה",
+      "note": [
+        "The Mishnah treats the smaller court as an opening of the larger for carrying on Shabbat. Eruvin 92b applies this directional distinction to joining a minyan.",
+        "בדיני טלטול בשבת המשנה רואה את הקטנה כפתחה של הגדולה. בעירובין צב ע״ב מופיעה ההבחנה בין הכיוונים גם בצירוף למניין."
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "gemara",
+      "ref": ["Megillah 23b", "מגילה כג ע״ב"],
+      "url": "https://he.wikisource.org/wiki/מגילה_כג_ב",
+      "quote": "מה להלן עשרה אף כאן עשרה",
+      "note": [
+        "The Bavli connects תוך to תוך and עדה to עדה. This gives ten for matters of sanctity. It leaves the distribution of those ten between courtyards to a separate discussion.",
+        "הבבלי קושר ״תוך״ ל״תוך״ ו״עדה״ ל״עדה״. כך נלמד דין עשרה לדבר שבקדושה. חלוקת העשרה בין החצרות נידונה בסוגיה אחרת."
+      ],
+      "relation": "derivation"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "oc-55-1",
+  "summary": [
+    "Why does public prayer require ten? A pair of verbal links leads the Bavli from sanctification to the scouts. The next question is which ten people count together.",
+    "מדוע נדרשים עשרה לתפילה בציבור? שתי זיקות לשוניות מובילות את הבבלי מקידוש השם אל המרגלים. מכאן עולה השאלה אילו עשרה מצטרפים."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "book": "Leviticus",
+      "chapter": 22,
+      "ref": [
+        "Leviticus 22:32",
+        "ויקרא כב, לב"
+      ],
+      "url": "https://he.wikisource.org/wiki/ויקרא_כב_לב",
+      "quote": "ונקדשתי בתוך בני ישראל",
+      "note": [
+        "What does “among the children of Israel” mean for public sanctification? The verse gives no number. Megillah 23b follows the word תוך, “among,” to a second verse.",
+        "כמה אנשים נדרשים לקידוש השם ״בתוך בני ישראל״? הפסוק אינו נוקב במספר. במגילה כג ע״ב המילה ״תוך״ מובילה לפסוק נוסף."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "torah",
+      "book": "Numbers",
+      "chapter": 16,
+      "ref": [
+        "Numbers 16:21",
+        "במדבר טז, כא"
+      ],
+      "url": "https://he.wikisource.org/wiki/במדבר_טז_כא",
+      "quote": "הבדלו מתוך העדה הזאת",
+      "note": [
+        "During Korah’s rebellion, Moses and Aaron are told to separate from the congregation. The phrase “from among the congregation” gives the Bavli its second link, עדה, “congregation.”",
+        "במחלוקת קורח נצטוו משה ואהרן להיבדל מן העדה. המילים ״מתוך העדה״ מספקות לבבלי את החוליה השנייה בדרשה, המילה ״עדה״."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "torah",
+      "book": "Numbers",
+      "chapter": 14,
+      "ref": [
+        "Numbers 14:27",
+        "במדבר יד, כז"
+      ],
+      "url": "https://he.wikisource.org/wiki/במדבר_יד_כז",
+      "quote": "עד מתי לעדה הרעה הזאת",
+      "note": [
+        "Here the rabbinic reading counts the scouts who spoke against the land. Excluding Joshua and Caleb leaves ten of the twelve. The number comes from identifying the group.",
+        "כאן חז״ל מונים את המרגלים שהוציאו את דיבת הארץ. לאחר שמוציאים את יהושע וכלב מן השנים עשר נשארים עשרה. המספר מתקבל מזיהוי העדה."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "early",
+      "ref": [
+        "Mishnah Megillah 4:3",
+        "משנה מגילה ד, ג"
+      ],
+      "url": "https://he.wikisource.org/wiki/משנה_מגילה_ד_ג",
+      "quote": "ואין מזמנין בשם, פחות מעשרה",
+      "note": [
+        "The same list requires ten for leading the public service and for zimmun with God’s name. Whether people in different spaces can join remains open.",
+        "אותה רשימה דורשת עשרה גם למעבר לפני התיבה וגם לזימון בשם. עדיין יש לשאול אם אנשים במקומות שונים מצטרפים."
+      ],
+      "relation": "foundation"
+    }
+  ]
+}

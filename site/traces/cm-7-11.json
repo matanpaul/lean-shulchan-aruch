@@ -1,0 +1,105 @@
+{
+  "id": "cm-7-11",
+  "title": [
+    "Can three judges share seven qualities?",
+    "האם שלושה דיינים יכולים לחלוק שבע מידות?"
+  ],
+  "question": [
+    "Jethro advises Moses to appoint judges. Suppose two out of three judges possess each required quality. Could every judge still be missing something?",
+    "יתרו מציע למשה למנות שופטים. אם כל מידה נדרשת מצויה אצל שניים מתוך שלושה דיינים, האם ייתכן שלכל דיין חסרה מידה?"
+  ],
+  "predicate": [
+    "Does this panel meet the stated test for the seven qualities?",
+    "האם ההרכב עומד במבחן לשבע המידות?"
+  ],
+  "models": [
+    [
+      "At least two judges per quality",
+      "לפחות שני דיינים לכל מידה"
+    ],
+    [
+      "All seven in each judge",
+      "כל השבע בכל דיין"
+    ]
+  ],
+  "scenarios": [
+    [
+      "All three have all seven",
+      "לשלושתם כל השבע"
+    ],
+    [
+      "A different judge lacks each quality in turn",
+      "בכל מידה חסר דיין אחר, בסבב"
+    ],
+    [
+      "Only one judge has all seven, the others have none",
+      "לאחד כל השבע, לאחרים אין אף אחת"
+    ],
+    [
+      "One quality is absent from all three",
+      "מידה אחת חסרה אצל שלושתם"
+    ]
+  ],
+  "discovery": [
+    "With 18 of 21 boxes checked, each quality can have a majority while every judge still lacks one. Try “18 of 21” and check any empty box. Lean proves that any 19 checks guarantee at least one judge has all seven. For all three to have all seven takes 21.",
+    "גם עם 18 סימונים מתוך 21 ייתכן רוב בכל מידה, אף שלכל דיין חסרה מידה אחת. בחרו ״18 מתוך 21״ וסמנו משבצת ריקה כלשהי. Lean מוכיח שבכל סידור של 19 סימונים לפחות דיין אחד ניחן בכל השבע. כדי שלשלושתם יהיו כל השבע נדרשים 21 סימונים."
+  ],
+  "limit": [
+    "The majority test is our experiment. The text says “in each of them”. We treat qualities as independent yes-or-no inputs. This exercise neither measures character nor rules on the validity of a court.",
+    "מבחן הרוב הוא ניסוי שלנו. לשון הסעיף היא ״בכל אחד מהם״. המידות מיוצגות כתכונות נפרדות של כן או לא. אין כאן הערכת אופי או הכרעה בתוקף של בית דין."
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Sanhedrin 88b",
+        "סנהדרין פח ע״ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/סנהדרין_פח_ב",
+      "quote": "כל מי שהוא חכם ושפל ברך ודעת הבריות נוחה הימנו יהא דיין בעירו",
+      "note": [
+        "The Bavli describes wisdom, humility and the regard of others in a candidate for local office. This passage gives no seven-part checklist.",
+        "הבבלי מתאר חכמה, שפלות רוח ויחס הבריות למועמד לדיינות בעירו. הסוגיה כאן אינה מונה שבע מידות."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rambam, Sanhedrin 2:7",
+        "רמב״ם, הלכות סנהדרין ב, ז"
+      ],
+      "url": "https://he.wikisource.org/wiki/רמב\"ם_הלכות_סנהדרין_והעונשין_המסורין_להם_ב_ז",
+      "quote": "צריך שיהא בכל אחד מהן שבעה דברים",
+      "note": [
+        "Rambam reads the two biblical passages together. For a court of three he assigns the seven qualities to each judge, including humility and a good name.",
+        "הרמב״ם קורא יחד את שני המקורות המקראיים. בבית דין של שלושה הוא מייחס לכל דיין שבע מידות, ובהן ענווה ושם טוב."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Tur, Choshen Mishpat 7",
+        "טור חושן משפט ז"
+      ],
+      "url": "https://he.wikisource.org/wiki/טור_חושן_משפט_ז",
+      "quote": "צריך שיהיה בהם ז' דברים אלו",
+      "note": [
+        "The Tur explains the qualities, including the attitude toward money. Its plural wording alone cannot establish a rule of collective coverage.",
+        "הטור מפרש את התכונות, ובהן היחס לממון. לשון הרבים לבדה אינה מוכיחה שאפשר לחלק את המידות בין הדיינים."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch, CM 7:11",
+        "שולחן ערוך, חו״מ ז, יא"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_ז_יא",
+      "quote": "צריך שיהיה בכל אחד מהם ז' דברים",
+      "note": [
+        "The words “in each of them” identify the unit to check. Change a single attribute below to see what a majority count would miss.",
+        "המילים ״בכל אחד מהם״ קובעות את יחידת הבדיקה. שנו מידה אחת כדי לראות מה בדיקה לפי רוב עלולה להחמיץ."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "oc-197-2",
+  "summary": [
+    "Three separate questions lie behind the meal. Why bless after eating? Who invites others to bless? When may ten invoke God’s name? Only then does the number of grain eaters come into play.",
+    "למה מברכים אחרי האכילה? מי מזמן את חבריו לברך? מתי מזכירים את השם בזימון בעשרה? רק בשלב הזה עולה השאלה כמה מהעשרה אכלו דגן."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "book": "Deuteronomy",
+      "chapter": 8,
+      "ref": ["Deuteronomy 8:10", "דברים ח, י"],
+      "url": "https://he.wikisource.org/wiki/דברים_ח_י",
+      "quote": "ואכלת ושבעת וברכת",
+      "note": [
+        "Eating, satisfaction and blessing appear in sequence. The verse supplies the setting for Grace after Meals. How diners invite each other to bless is a further question.",
+        "אכילה, שובע וברכה באים בזה אחר זה. מכאן היסוד לברכת המזון. כיצד מזמינים הסועדים זה את זה לברך?"
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "torah",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "ref": ["Deuteronomy 32:3", "דברים לב, ג"],
+      "url": "https://he.wikisource.org/wiki/דברים_לב_ג",
+      "quote": "הבו גדל לאלהינו",
+      "note": [
+        "In Haazinu, Moses calls out in the singular and addresses others in the plural. R. Abbahu uses that pattern in the discussion of three diners in Berakhot 45a.",
+        "בשירת האזינו משה אומר ״אקרא״ ביחיד ופונה לאחרים בלשון רבים, ״הבו״. רבי אבהו מביא זאת בדיון על שלושה סועדים בברכות מה ע״א."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "tanakh",
+      "book": "Psalms",
+      "chapter": 34,
+      "ref": ["Psalms 34:4", "תהלים לד, ד"],
+      "url": "https://he.wikisource.org/wiki/תהלים_לד_ד",
+      "quote": "ונרוממה שמו יחדו",
+      "note": [
+        "Rav Asi offers a second source. One voice invites others to praise together. This reading and R. Abbahu’s are alternatives.",
+        "רב אסי מביא מקור אחר. יחיד מזמין אחרים לרומם את השם יחד. דרשה זו ודרשת רבי אבהו הן שתי הצעות נפרדות."
+      ],
+      "relation": "derivation"
+    },
+    {
+      "kind": "early",
+      "ref": ["Mishnah Berakhot 7:1", "משנה ברכות ז, א"],
+      "url": "https://he.wikisource.org/wiki/משנה_ברכות_ז_א",
+      "quote": "שלשה שאכלו כאחת",
+      "note": [
+        "Three who ate together must form a zimmun. Why, then, do we need ten in this study?",
+        "שלושה שאכלו כאחת חייבים לזמן. מדוע אם כן דרושים עשרה בעיון שלנו?"
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "early",
+      "ref": ["Mishnah Megillah 4:3", "משנה מגילה ד, ג"],
+      "url": "https://he.wikisource.org/wiki/משנה_מגילה_ד_ג",
+      "quote": "ואין מזמנין בשם, פחות מעשרה",
+      "note": [
+        "Invoking God’s name in the invitation requires ten. The same list includes leading public prayer. A shared total still leaves the membership rules of each group to examine.",
+        "להזכרת השם בזימון נדרשים עשרה. באותה רשימה מופיע גם המעבר לפני התיבה. גם כשהמספר הכולל זהה, יש לברר בנפרד מי מצטרף בכל קבוצה."
+      ],
+      "relation": "foundation"
+    },
+    {
+      "kind": "gemara",
+      "ref": ["Berakhot 45a", "ברכות מה ע״א"],
+      "url": "https://he.wikisource.org/wiki/ברכות_מה_א",
+      "quote": "הבו גודל לאלהינו",
+      "note": [
+        "The Gemara cites Psalms and Deuteronomy as alternative readings for the invitation among three. The question of seven grain eaters among ten belongs to Berakhot 48a.",
+        "הגמרא מציעה את הפסוק מתהלים ואת הפסוק מדברים כמקורות חלופיים לזימון בשלושה. השאלה על שבעה אוכלי דגן מתוך עשרה תידון בברכות מח ע״א."
+      ],
+      "relation": "derivation"
+    }
+  ]
+}

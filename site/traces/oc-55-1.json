@@ -1,0 +1,109 @@
+{
+  "id": "oc-55-1",
+  "title": [
+    "Do two counts of ten make a minyan?",
+    "האם שתי ספירות של עשרה יוצרות מניין?"
+  ],
+  "question": [
+    "Start with eleven people. If ten meet each requirement, must the same ten meet both?",
+    "נתחיל באחד עשר נוכחים. אם עשרה עומדים בכל תנאי בנפרד, האם בהכרח אותם עשרה עומדים בשניהם?"
+  ],
+  "predicate": [
+    "In this historical text, consider adulthood and free status, holding all other conditions fixed. Do the counts suffice?",
+    "בנוסח ההיסטורי נבדקים גדלות ומעמד של בני חורין. שאר התנאים קבועים. האם הספירות מספיקות?"
+  ],
+  "models": [
+    [
+      "Count each condition separately",
+      "ספירת כל תנאי בנפרד"
+    ],
+    [
+      "Count people meeting both",
+      "ספירת העומדים בשני התנאים"
+    ]
+  ],
+  "scenarios": [
+    [
+      "Ten meet both · one meets neither",
+      "עשרה עומדים בשני התנאים ואחד אינו עומד באף אחד מהם"
+    ],
+    [
+      "Nine meet both · one meets only each condition",
+      "תשעה עומדים בשניהם ועוד אחד בכל תנאי בנפרד"
+    ],
+    [
+      "Nine meet both · one meets only the first",
+      "תשעה עומדים בשניהם ואחד רק בראשון"
+    ],
+    [
+      "Eight meet both · two meet only each condition",
+      "שמונה עומדים בשניהם ועוד שניים בכל תנאי בנפרד"
+    ],
+    [
+      "Ten meet both · one meets only each condition",
+      "עשרה עומדים בשניהם ועוד אחד בכל תנאי בנפרד"
+    ]
+  ],
+  "discovery": [
+    "Eleven is the smallest group that can fool the separate counts. Even knowing the headcount and both subtotals cannot settle the question. With eleven people and two counts of ten, either nine or ten may meet both.",
+    "אחד עשר הוא גודל הקבוצה הקטן ביותר שבו הספירות הנפרדות עלולות להטעות. גם מספר הנוכחים ושני הסכומים יחד אינם מספיקים. מתוך אחד עשר ושתי ספירות של עשרה, תשעה או עשרה יכולים לעמוד בשניהם."
+  ],
+  "limit": [
+    "The separate counts are our shortcut. The exercise isolates two conditions in the printed passage. It does not decide anyone’s status or address exceptions, location or contemporary practice.",
+    "הספירות הנפרדות הן קיצור דרך שהצענו. הניסוי מבודד שני תנאים בלשון הסעיף. אין כאן הכרעה במעמד אדם, בחריגים, במקום התפילה או במנהג היום."
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": [
+        "Megillah 23b",
+        "מגילה כג ע״ב"
+      ],
+      "url": "https://he.wikisource.org/wiki/מגילה_כג_ב",
+      "quote": "מה להלן עשרה אף כאן עשרה",
+      "note": [
+        "The Bavli links “among” to “among”, then “congregation” to “congregation”. The group of ten scouts supplies a number. The passage does not settle the qualifications of each participant.",
+        "הבבלי מקשר ״תוך״ ל״תוך״ ו״עדה״ ל״עדה״. עשרת המרגלים מספקים את המספר. הדרשה אינה קובעת כאן את תנאי הצירוף של כל משתתף."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": [
+        "Rambam, Prayer 8:4",
+        "רמב״ם, הלכות תפילה ח, ד"
+      ],
+      "url": "https://he.wikisource.org/wiki/רמב\"ם_הלכות_תפילה_וברכת_כהנים_ח_ד",
+      "quote": "ואין עושין כן בפחות מעשרה גדולים ובני חורין",
+      "note": [
+        "Rambam describes ten people with both qualifications. Those who already prayed may complete the ten if a majority have yet to pray.",
+        "הרמב״ם מתאר עשרה בעלי שתי התכונות. מי שכבר התפללו יכולים להשלים לעשרה אם רובם טרם התפללו."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": [
+        "Tur, Orach Chayim 55",
+        "טור אורח חיים נה"
+      ],
+      "url": "https://he.wikisource.org/wiki/טור_אורח_חיים_נה",
+      "quote": "ואלו העשרה צריך שיהו כולם בני חורין וגדולים",
+      "note": [
+        "“All of them” ties the qualifications to the same people. The Tur then discusses a minor separately.",
+        "המילה ״כולם״ קושרת את התנאים לאותם אנשים. הטור דן בנפרד בצירוף קטן."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch, OC 55:1",
+        "שולחן ערוך, או״ח נה, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_נה_א",
+      "quote": "בני חורין גדולים שהביאו ב' שערות",
+      "note": [
+        "The passage names the participants for Kaddish and applies the minimum to Kedushah and Barekhu too. The courtyard study asks a different question about their location.",
+        "הסעיף מפרט מי מצטרפים לקדיש ומחיל את המספר גם על קדושה וברכו. העיון בחצרות שואל שאלה אחרת על מקומם."
+      ]
+    }
+  ]
+}
