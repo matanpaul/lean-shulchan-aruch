@@ -3,12 +3,16 @@
 // It does not assert that one author read, endorsed or cited another.
 const traceTime=(()=>{
  const topics={
-  'oc-55-16':['Minyan','מניין'],
+  'cm-190-7':['Abraham’s field','שדה אברהם'],
+  'eh-31-3':['Kiddushin','קידושין'],
+  'cm-7-11':['Jethro’s judges','דייני יתרו'],
+  'oc-55-1':['Ten scouts','עשרת המרגלים'],
+  'oc-55-16':['Two courtyards','שתי חצרות'],
+  'cm-276-2':['Five daughters','בנות צלפחד'],
   'oc-671-2':['Hanukkah lights','נרות חנוכה'],
   'oc-630-9':['Sukkah wall','דופן הסוכה'],
   'yd-286-6':['Doorposts','מזוזה'],
   'yd-110-3':['Ten shops','עשר חנויות'],
-  'eh-31-3':['Kiddushin','קידושין'],
   'cm-232-1':['Missing nuts','אגוזים חסרים'],
   'cm-227-12':['Overcharging','אונאה'],
   'cm-363-7':['Free lodging','מגורים בחינם'],
@@ -16,6 +20,28 @@ const traceTime=(()=>{
  }
  // Short editorial prompts for the cited notes, in the same order as the excerpts.
  const changes={
+  'cm-7-11':[
+   ['Who should judge in the community?','מי ראוי לדון בעירו?'],
+   ['Seven qualities in each of three judges.','שבע מידות בכל אחד משלושה דיינים.'],
+   ['How should a judge relate to money?','מה צריך להיות יחסו של דיין לממון?'],
+   ['What turns on the words “in each of them”?','מה נלמד מהמילים ״בכל אחד מהם״?']],
+  'oc-55-1':[
+   ['Two verbal links lead to a group of ten.','שני קשרים לשוניים מובילים לעשרה.'],
+   ['Who can be counted among the ten?','מי נכלל בעשרה?'],
+   ['All ten must meet the conditions together.','התנאים נדרשים באותם עשרה.'],
+   ['What do two separate counts miss?','מה נעלם כשסופרים בנפרד?']],
+  'cm-276-2':[
+   ['How far down a family line do we look?','עד היכן מחפשים צאצאים?'],
+   ['What if Zelophehad had a granddaughter through a son?','מה אילו הייתה לצלפחד בת בן?'],
+   ['A descendant can stand in for a deceased parent.','צאצא יכול לעמוד במקום הורה שנפטר.'],
+   ['Follow the branch before moving to the next.','בודקים את הענף לפני שעוברים לבא אחריו.'],
+   ['Does distance alone ever end the search?','האם מרחק הדורות לבדו מסיים את החיפוש?']],
+  'cm-190-7':[
+   ['A verse in Jeremiah brings money and writing together.','פסוק בירמיהו מצרף כסף וכתיבה.'],
+   ['Why might the buyer wait for a deed?','מדוע ימתין הקונה לשטר?'],
+   ['Local practice changes the effect of payment.','מנהג המקום משנה את תוצאת התשלום.'],
+   ['Where are deeds customary?','היכן נהוג לכתוב שטר?'],
+   ['Can a higher price replace a missing deed?','האם מחיר גבוה יותר מחליף שטר חסר?']],
   'oc-55-16':[
    ['Nine here and one there. Does the direction matter?','תשעה כאן ואחד שם. האם משנה באיזו חצר?'],
    ['An even split is excluded. What about eight and two?','חמישה וחמישה אינם מצטרפים. ומה עם שמונה ושניים?'],
@@ -135,13 +161,13 @@ const traceTime=(()=>{
     previous=here
    }
   }
-  return {columns:columns.map((c,i)=>{
+  return {bible:traceOrigins.books(studies),columns:columns.map((c,i)=>{
    const nodes=[...c.values()]
    // Arrange simultaneous voices vertically, in topic order.
    nodes.sort((a,b)=>i===0?0:Object.keys(names).indexOf(a.k)-Object.keys(names).indexOf(b.k))
    nodes.forEach((n,j)=>{
     n.x=[155,352,558,755,918][i]
-    n.y= i===0?20+j*40 : 42+j*296/Math.max(1,nodes.length-1)
+    n.y= i===0?(j+.5)*400/nodes.length : 42+j*296/Math.max(1,nodes.length-1)
     if(i===2||i===3)n.y=j===0?120:260
    })
    return nodes
@@ -151,11 +177,10 @@ const traceTime=(()=>{
   const ref=citations[d.id]
   return ref?[ref.later,...ref.targets].map(i=>key(d,d.sources[i])):[]
  }
- function connectionInfo(studies,nodes,d,index,jump){
+ function connectionInfo(studies,nodes,d,index,jump,principle){
   const current=key(d,d.sources[index]), node=nodes.get(current)
   const hubs=[...nodes.values()].filter(n=>n.studies.length>1&&n.studies.includes(d))
   const shared=node.studies.length>1?node:hubs[0]
-  const principle=tracePrinciples.group(d.id)
   const ids=library.traces.principles[principle].ids
   const citation=citations[d.id]
   const count=n=>t(n+' studies',n+' עיונים')
@@ -189,7 +214,7 @@ const traceTime=(()=>{
   function modelPanel(){
    const links=ids.map(id=>studies.find(q=>q.id===id)).map(q=>q===d?`<strong>${topic(d)}</strong>`:jump(q,0)).join('')
    return tracePrinciples.render(principle,links)+
-    `<div class="tt-links ti-more">${Object.entries(library.traces.principles).filter(([k])=>k!==principle).map(([k,p])=>jump(studies.find(q=>q.id===p.ids[0]),0,tr(tracePrinciples.copy[k].title))).join('')}</div>`
+    `<div class="tt-links ti-more">${Object.entries(library.traces.principles).filter(([k])=>k!==principle).map(([k,p])=>jump(studies.find(q=>q.id===p.ids[0]),0,tr(tracePrinciples.copy[k].title),k)).join('')}</div>`
   }
   const options=[
    ['shared',t('Shared author or work','מחבר או חיבור משותף'),tr(names[shared.k])+' · '+count(shared.studies.length),sharedPanel],
@@ -213,13 +238,14 @@ const traceTime=(()=>{
    return `<path d="${path}" data-paths="${studies.map(q=>q.id).join(' ')}" class="${active?'tt-lit':''}" stroke-width="${active?2.3:1+Math.sqrt(studies.length)*.8}" pathLength="1"/>${arrow}`
   }).join('')
  }
- function diagram(net,d,s){
+ function diagram(net,d,s,origin,principle){
   const current=key(d,s)
-  const ids=library.traces.principles[tracePrinciples.group(d.id)].ids
+  const ids=library.traces.principles[principle].ids
   const ys=net.columns[0].filter(n=>ids.includes(n.k)).map(n=>n.y)
   const spine=`<path class="ti-spine" d="M10 ${ys[0]} V${ys.at(-1)}"/>${ys.map(y=>`<path class="ti-diamond" data-panel="principle" d="M10 ${y-5} l5 5 -5 5 -5 -5 Z"/>`).join('')}`
   return `<div class="tt-network">
-   <svg aria-hidden="true" viewBox="0 0 1000 400" preserveAspectRatio="none">${branches(net.edges,d)}${spine}</svg>
+   <svg aria-hidden="true" viewBox="0 0 1190 400" preserveAspectRatio="none">${traceOrigins.lines(net.bible,net.columns[0],d,origin)}<g transform="translate(190 0)">${branches(net.edges,d)}${spine}</g></svg>
+   ${traceOrigins.buttons(net.bible,d,origin)}<div class="or-later">
    ${net.columns.map((nodes,i)=>`<div class="tt-era" style="inset-inline-start:${i?nodes[0].x/10:8}%"><b>${tr(headings[i])}</b><small>${period(i)}</small></div>`+
     nodes.map(n=>{
      const selected=n.k===current,inside=n.studies.includes(d)
@@ -229,24 +255,32 @@ const traceTime=(()=>{
      return `<button type="button" title="${hint}" class="tt-node ${i?'':'tt-root'} ${inside?'tt-in':''} ${ids.includes(n.k)?'ti-related':''}" style="inset-inline-start:${n.x/10}%;top:${n.y/4}%" data-hub="${n.k}" aria-pressed="${selected}" aria-label="${hint}">
       <i></i><span>${name}${n.studies.length>1?` <bdi>${n.studies.length}</bdi>`:''}</span></button>`
     }).join('')).join('')}
-   </div>`
+   </div></div>`
  }
  const url=(id,index)=>'trace/map/'+id+'/'+index
  function mount(studies,d,index,share,detail=false,initial=''){
   const root=$('.tt'), net=network(studies)
   const nodes=new Map(net.columns.flat().map(n=>[n.k,n]))
-  let panel=initial.slice(1)
-  const save=()=>share(d,index,panel?'/'+panel:'')
+  let [panel,preferred]=initial.slice(1).split('-')
+  const suffix=(q,choice)=>{
+   if(!panel)return ''
+   const extra=panel==='principle'&&tracePrinciples.group(q.id,choice)!==tracePrinciples.group(q.id)
+   return '/'+panel+(extra?'-'+choice:'')
+  }
+  const save=()=>share(d,index,suffix(d,preferred))
   let full=true
   function toggle(){
    root.classList.toggle('tt-expanded',full)
    const button=root.querySelector('.tt-toggle')
    button.setAttribute('aria-expanded',full)
    button.textContent=full?t('Show one path','למסלול יחיד'):t('Show flow graph','הצגת תרשים הזרימה')
-   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · Ten questions','תרשים זרימה · עשר שאלות'):t('Source timeline','ציר הזמן של המקורות')
+   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · 14 questions','תרשים זרימה · 14 שאלות'):t('Source timeline','ציר הזמן של המקורות')
   }
   function render(focus){
    const x=root.querySelector('.tt-pan')?.scrollLeft||0
+   const n=traceOrigins.sourceKey(d,panel)
+   if(n<0&&panel.startsWith('root'))panel=''
+   const origin=d.origin.sources[n]
    const s=d.sources[index], current=key(d,s)
    const ref=citations[d.id]
    const otherIndex=ref&&(index===ref.later?ref.targets[0]:ref.targets.includes(index)?ref.later:null)
@@ -254,32 +288,34 @@ const traceTime=(()=>{
    const last=index===d.sources.length-1
    const example=d.results.findIndex(([a,b])=>a!==b)
    const peers=nodes.get(current).studies.filter(x=>x!==d)
-   const info=connectionInfo(studies,nodes,d,index,jump)
-   function jump(other,i,label=topic(other)){
-    const target=(detail?'trace/'+other.id+'/0/'+i:url(other.id,i))+(panel?'/'+panel:'')
-    return `<a href="${href(target)}" data-other="${other.id}" data-index="${i}">${label} ${icon('arrow',13)}</a>`
+   const principle=tracePrinciples.group(d.id,preferred)
+   const info=connectionInfo(studies,nodes,d,index,jump,principle)
+   function jump(other,i,label=topic(other),choice=principle){
+    const target=(detail?'trace/'+other.id+'/0/'+i:url(other.id,i))+(origin?'':suffix(other,choice))
+    return `<a href="${href(target)}" data-other="${other.id}" data-group="${choice}" data-index="${i}">${label} ${icon('arrow',13)}</a>`
    }
    const controls=`<div class="tt-step">
-    <button data-dir="-1" aria-label="${t('Previous source','המקור הקודם')}" ${index?'':'disabled'}>${icon('arrow',18)}</button>
-    <bdi>${index+1} / ${d.sources.length}</bdi>
-    <button data-dir="1" aria-label="${t('Next source','המקור הבא')}" ${index===d.sources.length-1?'disabled':''}>${icon('arrow',18)}</button>
+    <button data-dir="-1" aria-label="${t('Previous source','המקור הקודם')}" ${n===0?'disabled':''}>${icon('arrow',18)}</button>
+    <bdi>${(n<0?d.origin.sources.length+index:n)+1} / ${d.origin.sources.length+d.sources.length}</bdi>
+    <button data-dir="1" aria-label="${t('Next source','המקור הבא')}" ${n<0&&index===d.sources.length-1?'disabled':''}>${icon('arrow',18)}</button>
    </div>`
    root.innerHTML=`<div class="tt-top">
     ${detail?`<a class="micro" href="${href(url(d.id,index))}">${t('Discoveries overview','לכל התגליות')} ${icon('arrow',16)}</a>`:
       `<select aria-label="${t('Follow a question','בעקבות שאלה')}">${studies.map(q=>`<option value="${q.id}" ${q===d?'selected':''}>${esc(tr(q.title))}</option>`).join('')}</select>`}
-    <div class="tt-voice" aria-live="polite" aria-atomic="true"><b>${s.kind==='gemara'?esc(tr(s.ref).split(' ·')[0]):tr(names[current])}</b>${esc(tr(changes[d.id][index]))}</div>
+    <div class="tt-voice" aria-live="polite" aria-atomic="true"><b>${origin?esc(tr(origin.ref)):s.kind==='gemara'?esc(tr(s.ref).split(' ·')[0]):tr(names[current])}</b>${origin?'<bdi dir="rtl" lang="he">'+esc(origin.quote)+'</bdi>':esc(tr(changes[d.id][index]))}</div>
     ${controls}</div>
     <div class="ti-legend"><button class="ti-shared" data-panel="shared">${t('Studies per source','מספר עיונים למקור')}</button><button class="ti-citation" data-panel="citation">${t('Earlier voice → later writer','דעה מוקדמת ← כותב מאוחר')}</button><button class="ti-principle" data-panel="principle">${t('Questions compared in Lean','שאלות שהשווינו ב־Lean')}</button></div>
     <div class="tt-mode"><span class="tt-mode-title"></span><button class="tt-toggle" aria-controls="tt-pan"></button></div>
-    <div class="tt-pan" id="tt-pan">${diagram(net,d,s)}</div>
+    <div class="tt-pan" id="tt-pan">${diagram(net,d,s,origin,principle)}</div>
     <small class="tt-swipe">${t('Scroll sideways to follow the paths','גללו לצדדים כדי לעקוב אחר המסלולים')}</small>
+    ${traceOrigins.sources(studies,d,n,topic)}
     <div class="tt-line">${stages.map((kind,i)=>{
       const group=d.sources.map((source,j)=>({source,j})).filter(x=>x.source.kind===kind)
       if(!group.length)return ''
       return `<div><small>${period(i)}</small><div>${group.map(({source,j})=>
-       `<button data-source="${j}" aria-pressed="${index===j}">${source.kind==='gemara'?esc(tr(source.ref).split(' ·')[0]):tr(names[key(d,source)])}${nodes.get(key(d,source)).studies.length>1?` <bdi>${nodes.get(key(d,source)).studies.length}</bdi>`:''}${ref?.later===j?` <i class="ti-symbol">${t('→','←')}</i>`:''}</button>`).join('')}</div></div>`
+       `<button data-source="${j}" aria-pressed="${!origin&&index===j}">${source.kind==='gemara'?esc(tr(source.ref).split(' ·')[0]):tr(names[key(d,source)])}${nodes.get(key(d,source)).studies.length>1?` <bdi>${nodes.get(key(d,source)).studies.length}</bdi>`:''}${ref?.later===j?` <i class="ti-symbol">${t('→','←')}</i>`:''}</button>`).join('')}</div></div>`
     }).join('')}</div>
-    <div class="ti-bar">${ribbon(info,panel)}</div>
+    <div class="ti-bar">${ribbon(info,origin?'':panel)}</div>
     <div class="tt-read">
      <div aria-live="polite" aria-atomic="true"><h3>${external(s.url,tr(s.ref))} ↗</h3>
       <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote><p>${esc(tr(s.note))}</p>${citation}
@@ -308,7 +344,7 @@ const traceTime=(()=>{
     // Keep the current source in view when stepping through a narrow graph.
     if(focus?.includes('data-dir')||focus==='select'){
      const box=pan.getBoundingClientRect()
-     const point=pan.querySelector('[aria-pressed=true]').getBoundingClientRect()
+     const point=pan.querySelector(origin?.book?'.or-book[aria-pressed=true]':'[data-hub][aria-pressed=true]').getBoundingClientRect()
      if(point.left<box.left||point.right>box.right)
       pan.scrollLeft+=(point.left+point.right-box.left-box.right)/2
     }
@@ -328,9 +364,13 @@ const traceTime=(()=>{
    render(focus)
   }
   function highlight(hub){
-   const matches=nodes.get(hub)?.studies||[]
+   const matches=nodes.get(hub)?.studies||net.bible.find(b=>b.book===hub)?.paths||[]
    for(const el of root.querySelectorAll('[data-paths]')){
     el.classList.toggle('tt-near',matches.some(q=>el.dataset.paths.split(' ').includes(q.id)))
+   }
+   for(const el of root.querySelectorAll('[data-book]')){
+    const b=net.bible.find(item=>item.book===el.dataset.book)
+    el.classList.toggle('tt-near',matches.some(q=>b.paths.includes(q)))
    }
    for(const el of root.querySelectorAll('[data-hub]')){
     const n=nodes.get(el.dataset.hub)
@@ -338,11 +378,11 @@ const traceTime=(()=>{
    }
   }
   root.onpointerover=e=>{
-   if(full&&e.pointerType==='mouse')highlight(e.target.closest('[data-hub]')?.dataset.hub)
+   if(full&&e.pointerType==='mouse')highlight(e.target.closest('[data-hub]')?.dataset.hub||e.target.closest('[data-book]')?.dataset.book)
   }
   root.onpointerleave=()=>highlight()
   root.onchange=e=>{
-   if(e.target.matches('select')){panel='';move(studies.find(q=>q.id===e.target.value),0,'select')}
+   if(e.target.matches('select')){preferred=undefined;panel='root0';move(studies.find(q=>q.id===e.target.value),0,'select')}
   }
   root.onclick=e=>{
    const el=e.target.closest('a,button,[data-panel]')
@@ -350,6 +390,21 @@ const traceTime=(()=>{
    if(el.matches('.tt-toggle')){
     full=!full
     toggle()
+    return
+   }
+   if(el.dataset.book||el.dataset.origin!==undefined){
+    preferred=undefined
+    const b=net.bible.find(item=>item.book===el.dataset.book)
+    const q=b?(b.paths.includes(d)?d:b.paths[0]):studies.find(q=>q.id===el.dataset.originStudy)||d
+    const n=b?q.origin.sources.findIndex(s=>s.book===b.book):Number(el.dataset.origin)
+    if(detail&&q!==d){
+     location.hash=href('trace/'+q.id+(q.id==='cm-7-11'?'/1':'/0')+'/0/root'+n)
+     return
+    }
+    e.preventDefault()
+    panel='root'+n
+    move(q,0,'.or-stops button[data-origin="'+n+'"]')
+    root.querySelector('.or-roots').scrollIntoView({block:'start'})
     return
    }
    if(el.dataset.panel){
@@ -362,19 +417,21 @@ const traceTime=(()=>{
    }
    const {dir,source,hub,other}=el.dataset
    if(dir){
-    panel=''
-    move(d,index+Number(dir),'[data-dir="'+dir+'"]')
+    const n=traceOrigins.sourceKey(d,panel)
+    const k=(n<0?index:n-d.origin.sources.length)+Number(dir)
+    panel=k<0?'root'+(d.origin.sources.length+k):''
+    move(d,Math.max(0,k),'[data-dir="'+dir+'"]')
    }
    if(source){
     if(!el.matches('.ti-link'))panel=''
     move(d,Number(source),'.tt-line [data-source="'+source+'"]')
-    if(el.matches('.tt-citation'))root.querySelector('.tt-read').scrollIntoView({block:'nearest'})
+    if(el.matches('.tt-citation,.or-continue'))root.querySelector('.tt-read').scrollIntoView({block:'nearest'})
    }
    if(hub){
     const choices=nodes.get(hub).studies
     const q=choices.includes(d)?d:choices[0]
     if(choices.length>1)panel='shared'
-    else if(panel==='shared')panel=''
+    else if(panel==='shared'||panel.startsWith('root'))panel=''
     const j=q.sources.findIndex(a=>key(q,a)===hub)
     // A different question needs its own heading, sources and Lean controls.
     if(detail&&q!==d){
@@ -384,7 +441,8 @@ const traceTime=(()=>{
     move(q,j,'[data-hub="'+hub+'"]')
    }
    if(other&&(!detail||other===d.id)){
-    if(el.closest('.ti-excerpt'))panel=''
+    preferred=tracePrinciples.group(other,el.dataset.group)
+    if(el.closest('.ti-excerpt')||panel.startsWith('root'))panel=''
     if(detail&&other===d.id){
      e.preventDefault()
      move(d,Number(el.dataset.index),'.tt-line [data-source="'+el.dataset.index+'"]')

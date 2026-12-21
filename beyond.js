@@ -354,7 +354,7 @@ const beyond=(()=>{
   document.title=name+' · '+title()
   app.innerHTML=`<article class="bx bx-detail">
    <div class="bx-bar"><a id="bx-back" href="${href(galleryPath())}">${icon('gallery',18)}${finding?research.label(finding):title()}</a>
-   ${library.meta.traces.includes(d.id)?`<a href="${href('trace/'+d.id)}">${icon('book',17)}${t('Trace to the Gemara','מהגמרא לסעיף')}</a>`:''}
+   ${library.meta.traces.includes(d.id)?`<a href="${href('trace/'+d.id)}">${icon('book',17)}${t('Biblical roots & sources','שורשים במקרא ומקורות')}</a>`:''}
    ${next!==d?`<a href="${href(path(next))}">${t('Next','הבא')} · ${cite(next,true)}${icon('arrow',17)}</a>`:''}</div>
    <div class="bx-spread">
     <div class="bx-intro">

@@ -4,7 +4,7 @@ function loadBook(key){
  if(library[key])return Promise.resolve(library[key])
  if(!loading.has(key))loading.set(key,new Promise((resolve,reject)=>{
   const script=document.createElement('script')
-  script.src='data/'+key+'.js?v='+(key==='traces'?'links1':'traces1')
+  script.src='data/'+key+'.js?v='+(key==='traces'?'origins1':'traces1')
   script.onload=()=>resolve(library[key])
   script.onerror=()=>{loading.delete(key);reject(new Error(key))}
   document.head.appendChild(script)
@@ -216,9 +216,9 @@ async function explorer(parts,turn){
  <div id="lean-margin"><h2 class="micro">${icon('list',19)}${t('Lean readings','קריאות ב־Lean')} ${page.rows?'· '+page.rows.length:''}</h2>
  <p>${t('Select a reading to see its conditions and the corresponding Hebrew words.','בחרו קריאה כדי לראות את התנאים ואת מילות המקור שלה.')}</p>
  ${p!=='oc'?`<p class="warning">${t('Provisional readings, edited with AI assistance.','קריאות ראשוניות שנערכו בסיוע בינה מלאכותית.')}</p>`:''}
- ${labLink||hasQuestion||page.beyondReview||pairs.length||page.reviews?`<div class="reader-labs">
+ ${labLink||hasQuestion||library.meta.traces.includes(question)||page.beyondReview||pairs.length||page.reviews?`<div class="reader-labs">
  ${reviewLinks(p,page)}
- ${library.meta.traces.includes(question)?`<a href="${href('trace/'+question)}">${icon('book',17)}${t('Trace to the Gemara','מהגמרא לסעיף')}</a>`:''}
+ ${library.meta.traces.includes(question)?`<a href="${href('trace/'+question)}">${icon('book',17)}${t('Biblical roots & sources','שורשים במקרא ומקורות')}</a>`:''}
  ${page.beyondReview&&!hasQuestion?`<a href="${href('beyond/'+page.beyondReview)}">${t('Reason review','סקירת הטעם')}</a>`:''}
  ${hasQuestion?`<a href="${href('beyond/'+question)}">${icon('arrow',17)}${t('Beyond the Example','מעבר לדוגמה')}</a>`:''}
  ${labLink?`<a id="to-lab" href="${href('lab/'+p+'/'+s+'/'+k)}">${icon('play',17)}${t('Test these rules','בדיקת הכללים')}</a>`:''}

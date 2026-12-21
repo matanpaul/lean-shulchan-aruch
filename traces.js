@@ -1,6 +1,6 @@
 'use strict'
 const sourceTraces=(()=>{
- const title=()=>t('From the Gemara to the Shulchan Aruch','מהגמרא לשולחן ערוך')
+ const title=()=>t('From the Tanakh to the Shulchan Aruch','מהתנ״ך לשולחן ערוך')
  const text=pair=>esc(t(...pair))
  const kinds={
   gemara:['Gemara','גמרא'],rishon:['Rishonim','ראשונים'],bridge:['Codification','בדרך לפסיקה'],
@@ -10,11 +10,11 @@ const sourceTraces=(()=>{
   const [part,s,k]=id.split('-')
   return {id,part,s:+s,k:+k}
  }
- const link=(id,i=0,j=0)=>'trace/'+id+(i||j?'/'+i:'')+(j?'/'+j:'')
+ const link=(id,i,j)=>'trace/'+id+(i===undefined?'':'/'+i+'/'+j)
  const proof=(code,name,style='tr-proof')=>`<details class="${style}"><summary>${icon('code',18)} ${t('Inspect the Lean proof','עיון בהוכחה ב־Lean')}</summary>
   <a download="${name}.lean" href="data:text/plain;charset=utf-8,${encodeURIComponent(code)}">${t('Download','הורדה')} · <bdi>${name}.lean</bdi></a>
   <pre dir="ltr" lang="en">${esc(code)}</pre></details>`
- const art=d=>beyondArt(locationOf(d.id),d.id==='oc-55-16'?6:d.id==='oc-197-2'?8:1)
+ const art=d=>originArt(d.id)||beyondArt(locationOf(d.id),d.id==='oc-55-16'?6:d.id==='oc-197-2'?8:1)
  const label=d=>cite(locationOf(d.id),true)
  const note=()=>`<p class="tr-note">${t('These AI-assisted studies are open for review. Lean checks deductions from our assumptions. Follow the links to check those assumptions against the texts.','העיונים הוכנו בסיוע בינה מלאכותית ופתוחים לביקורת. Lean בודק מה נובע מן ההנחות שלנו. בקישורים תוכלו לבדוק את ההנחות מול המקורות.')}
   ${t('Wikisource excerpts, including the Bavli and Mishneh Torah via Sefaria','מובאות מוויקיטקסט, לרבות הבבלי ומשנה תורה דרך ספריא')} · ${external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA')}</p>`
@@ -36,10 +36,11 @@ const sourceTraces=(()=>{
  function gallery({studies,comparison},addSix,d,j,panel){
   document.title=title()+' · '+t('Discoveries','תגליות')
   app.innerHTML=`<section class="tr-index gallery">
-   <div class="micro">${t('Discoveries · Ten studies','תגליות · עשרה עיונים')}</div>
+   <div class="micro">${t('Discoveries · Fourteen studies','תגליות · ארבעה עשר עיונים')}</div>
    <h1>${title()}</h1>
-   <p class="tt-guide">${t('Follow one question through the centuries or explore all ten paths. Gold follows the selected question. Lines cross freely. Select a named point to explore its connections.','עקבו אחרי שאלה אחת לאורך הדורות או עברו בין עשרת המסלולים. הזהב מסמן את השאלה שנבחרה. חצייה של קווים לבדה אינה מעידה על קשר. בחרו נקודה עם שם כדי לחקור את הקשרים.')}</p>
-   <section class="tt tt-all" aria-label="${t('Timeline of ten questions','ציר הזמן של עשר השאלות')}"></section>
+   <p class="tt-guide">${t('Start with a story, a book or a question. Follow the gold path. Open each passage to see what it contributes and what later readers added.','התחילו בסיפור, בספר או בשאלה. עקבו אחרי הקו הזהוב ופתחו את המקורות כדי לראות מה נלמד מכל אחד ומה הוסיפו הדורות הבאים.')}</p>
+   ${traceOrigins.features()}
+   <section class="tt tt-all" aria-label="${t('Timeline of fourteen questions','ציר הזמן של ארבע עשרה השאלות')}"></section>
    <p class="tt-key">${t('The lines follow our reading order. A connection need not imply direct influence. Periods are approximate and spacing is schematic.','הקווים מציינים את סדר הקריאה שהצענו. חיבור בין מקורות אינו מעיד בהכרח על השפעה ישירה. התקופות משוערות והמרווחים אינם לפי קנה מידה.')}</p>
    ${traceTime.census(studies)}
    <section class="tr-feature">
@@ -52,10 +53,10 @@ const sourceTraces=(()=>{
    </section>
    <div class="tr-intro"><h2>${t('Follow a question','בעקבות שאלה')}</h2>
    <p>${t('Read the sources in order, then change the facts to see where the two tests diverge.','קראו את המקורות לפי הסדר ושנו את פרטי המקרה כדי לגלות מתי שתי הבדיקות מובילות לתוצאות שונות.')}</p></div>
-   <div class="plates">${studies.map((d,i)=>`<a class="plate" href="${href(link(d.id))}">
+   <div class="plates">${studies.map((d,i)=>`<a class="plate" href="${href('trace/'+d.id)}">
     <span class="plate-no">${String(i+1).padStart(2,'0')}</span>
     <span class="plate-art" dir="ltr" aria-hidden="true">${art(d)}</span>
-    <div class="plate-caption"><div><h2>${text(d.title)}</h2><span>${text(d.sources[0].ref)} ${t('→','←')} ${label(d)}</span></div>${icon('arrow',20)}</div>
+    <div class="plate-caption"><div><h2>${text(d.title)}</h2><span>${text(d.origin.sources[0].ref).split(' ·')[0]} ${t('→','←')} ${label(d)}</span></div>${icon('arrow',20)}</div>
    </a>`).join('')}</div>${note()}</section>`
   function sync(){
    share(traceTime.url(d.id,j)+($('#tr-six').checked?'/six':'')+panel)
@@ -78,7 +79,7 @@ const sourceTraces=(()=>{
   return `<div class="tr-outcomes">${d.models.map((model,j)=>`<div><span>${text(model)}</span><strong>${d.results[i][j]?t('Yes','כן'):t('No','לא')}</strong></div>`).join('')}</div>
   <p class="tr-status">${a===b?t('The tests agree here','כאן התוצאות זהות'):t('This case separates the tests','כאן התוצאות שונות')}</p>`
  }
- function detail(studies,d,i,j,panel){
+ function detail(studies,d,i,j,panel,custom){
   const ix=studies.indexOf(d),next=studies[(ix+1)%studies.length]
   const {part,s,k}=locationOf(d.id)
   const nextDiff=d.results.findIndex(([a,b])=>a!==b)
@@ -86,7 +87,7 @@ const sourceTraces=(()=>{
   app.innerHTML=`<article class="tr-case">
    <div class="bx-bar"><a href="${href('trace')}">${icon('gallery',17)}${t('All studies','כל העיונים')}</a>
     <bdi>${ix+1} / ${studies.length}</bdi>
-    <a href="${href(link(next.id))}">${t('Next','הבא')} · ${label(next)}${icon('arrow',16)}</a></div>
+    <a href="${href('trace/'+next.id)}">${t('Next','הבא')} · ${label(next)}${icon('arrow',16)}</a></div>
    <section class="tr-heading"><div>
     <a class="micro" href="${href(readPath(part,s,k))}">${icon('book',18)}${cite({part,s,k})}</a>
     <h1>${text(d.title)}</h1><p>${text(d.question)}</p>
@@ -94,7 +95,7 @@ const sourceTraces=(()=>{
     <button class="tr-graph tr-original" aria-controls="tt-pan">${icon('gallery',17)}${t('Explore the flow graph','לתרשים הזרימה')}</button>
     <button class="tr-jump tr-original">${icon('play',17)}${t('Jump to the Lean comparison','לבדיקה ב־Lean')}</button></div>
    </div><figure><div class="tr-art" dir="ltr" aria-hidden="true">${art(d)}</div>
-    <figcaption><a class="tr-original" href="${href('beyond/'+d.id+'/1')}">${t('Try the illustrated question','לניסוי המאויר')} ${icon('arrow',16)}</a></figcaption></figure></section>
+    <figcaption>${library.meta.beyond.includes(d.id)?`<a class="tr-original" href="${href('beyond/'+d.id+'/1')}">${t('Try the illustrated question','לניסוי המאויר')} ${icon('arrow',16)}</a>`:`<a class="tr-original" href="${href(readPath(part,s,k))}">${t('Read the complete text','לקריאת הסעיף')} ${icon('book',16)}</a>`}</figcaption></figure></section>
    <section class="tt tt-one" aria-label="${t('Source timeline','ציר הזמן של המקורות')}"></section>
    <div class="tr-study">
     <section><h2>${t('Follow the sources','בעקבות המקורות')}</h2>
@@ -102,6 +103,7 @@ const sourceTraces=(()=>{
      <a class="tr-original" href="${href(readPath(part,s,k))}">${icon('book',17)}${t('Read the complete se’if','לסעיף המלא')}</a>
     </section>
     <section class="tr-check"><h2>${t('Test the assumptions','בדיקת ההנחות')}</h2>
+     ${d.id==='cm-7-11'?traceOrigins.bench():''}
      <p>${text(d.predicate)}</p>
      <fieldset id="tr-choice"><legend>${t('Choose a case','בחירת מקרה')}</legend>
       ${d.scenarios.map((scenario,j)=>`<label><input type="radio" name="scenario" value="${j}" ${i===j?'checked':''}><span>${text(scenario)}</span></label>`).join('')}
@@ -115,7 +117,10 @@ const sourceTraces=(()=>{
      ${proof(d.lean,d.id)}
     </section>
    </div>${note()}</article>`
-  function sync(){share(panel?'trace/'+d.id+'/'+i+'/'+j+panel:link(d.id,i,j))}
+  function sync(){
+   const board=custom?'/p'+custom:''
+   share(panel||board?'trace/'+d.id+'/'+i+'/'+j+board+panel:link(d.id,i,j))
+  }
   const showGraph=traceTime.mount(studies,d,j,(_,n,p)=>{j=n;panel=p;sync()},true,panel)
   const select=$('#tr-choice'),button=$('.tr-change')
   function prompt(){
@@ -126,11 +131,20 @@ const sourceTraces=(()=>{
    select.elements[i].focus({preventScroll:true})
    $('.tr-check').scrollIntoView({block:'start'})
   }
-  select.onchange=e=>{
-   i=+e.target.value
+  function choose(index,bits){
+   i=index
+   custom=bits
+   select.elements[i].checked=!bits
+   if(bits)for(const radio of select.elements)radio.checked=false
    sync()
    $('#tr-verdict').innerHTML=verdict(d,i)
    prompt()
+  }
+  const setBench=d.id==='cm-7-11'?traceOrigins.wireBench(d,i,custom,choose):null
+  select.onchange=e=>{
+   const index=+e.target.value
+   if(setBench)setBench(index)
+   choose(index,'')
   }
   button.onclick=()=>{
    const [a,b]=d.results[i]
@@ -147,7 +161,7 @@ const sourceTraces=(()=>{
   if(turn!==token)return
   const d=data.studies.find(x=>x.id===parts[1])
   const position=q=>/^\d+$/.test(parts[3])&&+parts[3]<q.sources.length?+parts[3]:0
-  const panel=['shared','citation','principle'].includes(parts.at(-1))?'/'+parts.at(-1):''
+  const panel=/^(?:shared|citation|principle(?:-[a-z]+)?|root[0-9]{1,2})$/.test(parts.at(-1))?'/'+parts.at(-1):''
   if(!d){
    const q=parts[1]==='map'&&data.studies.find(x=>x.id===parts[2])
    const addSix=parts[1]==='six'||(q&&parts[4]==='six')
@@ -155,17 +169,25 @@ const sourceTraces=(()=>{
     route=traceTime.url(q.id,position(q))+(addSix?'/six':'')+panel
     chrome()
    }
-   return gallery(data,addSix,q||data.studies.find(x=>x.id==='oc-671-2'),q?position(q):2,panel)
+   return gallery(data,addSix,q||data.studies.find(x=>x.id==='cm-7-11'),q?position(q):0,q?panel:'/root1')
   }
   const j=position(d)
-  const i=/^\d+$/.test(parts[2])&&+parts[2]<d.scenarios.length?+parts[2]:0
-  route=panel?'trace/'+d.id+'/'+i+'/'+j+panel:link(d.id,i,j)
+  const intro=parts.length===2
+  const i=intro&&d.id==='cm-7-11'?1:/^\d+$/.test(parts[2])&&+parts[2]<d.scenarios.length?+parts[2]:0
+  const custom=d.id==='cm-7-11'&&/^p[01]{21}$/.test(parts[4])?parts[4].slice(1):''
+  const entry=intro?'/root'+(d.id==='cm-7-11'?1:d.id==='oc-55-1'?2:0):panel
+  route=intro?'trace/'+d.id:panel?'trace/'+d.id+'/'+i+'/'+j+panel:link(d.id,i,j)
   const {part,s,k}=locationOf(d.id)
   lastRead=readPath(part,s,k)
   chrome()
-  const showGraph=detail(data.studies,d,i,j,panel)
+  const showGraph=detail(data.studies,d,i,j,entry,custom)
   if(parts[4]==='flow')showGraph()
-  if(parts[4]==='lean')$('.tr-jump').click()
+  if(panel.startsWith('/root')&&traceOrigins.sourceKey(d,panel.slice(1))>=0)
+   $('.or-roots').scrollIntoView({block:'start'})
+  if(parts[4]==='limit'&&d.id==='cm-7-11'){
+   $('[data-matrix="limit"]').click()
+   $('.tr-jump').click()
+  }else if(parts[4]==='lean')$('.tr-jump').click()
  }
  return {open,proof}
 })()

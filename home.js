@@ -43,8 +43,8 @@ function homePage(start,compare=false){
  </section>
  <a class="trace-invite" href="${href('trace')}">
   <span class="micro">${t('Discoveries','תגליות')} · ${library.meta.traces.length}</span>
-  <div><h2>${t('From the Gemara to the Shulchan Aruch','מהגמרא לשולחן ערוך')}</h2>
-  <p>${t('Follow ten questions through the centuries. Where do their paths cross? Explore the timeline, read the sources and test the assumptions in Lean.','איפה נפגשות עשר שאלות לאורך הדורות? עברו בציר הזמן בין הסוגיות והפרשנים, קראו את המקורות ובדקו את ההנחות בעזרת Lean.')}</p></div>
+  <div><h2>${t('From the Tanakh to the Shulchan Aruch','מהתנ״ך לשולחן ערוך')}</h2>
+  <p>${t('What connects Jethro’s judges to the ten scouts? Follow fourteen questions through the sources and test the connections in Lean.','מה הקשר בין דייני יתרו לעשרת המרגלים? עקבו אחרי ארבע עשרה שאלות במקורות ובדקו את הקשרים בעזרת Lean.')}</p></div>
   ${icon('arrow',26)}
  </a>
  <section class="book-shelf" aria-label="${t('Explore by book','עיון לפי חלק')}">
