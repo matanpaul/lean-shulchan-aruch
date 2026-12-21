@@ -41,6 +41,12 @@ function homePage(start,compare=false){
    <div id="home-readings" hidden></div>
   </figure>
  </section>
+ <a class="trace-invite" href="${href('trace')}">
+  <span class="micro">${t('Discoveries','תגליות')} · ${library.meta.traces.length}</span>
+  <div><h2>${t('From the Gemara to the Shulchan Aruch','מהגמרא לשולחן ערוך')}</h2>
+  <p>${t('Four different thresholds fit the courtyard examples. Which source narrows them to one? Follow the texts and test the assumptions in Lean.','ארבעה ספים שונים מתאימים לדוגמאות החצרות. איזה מקור משאיר רק אחד מהם? עקבו אחר המקורות ובדקו את ההנחות בעזרת Lean.')}</p></div>
+  ${icon('arrow',26)}
+ </a>
  <section class="book-shelf" aria-label="${t('Explore by book','עיון לפי חלק')}">
   ${['oc','yd','eh','cm'].map(p=>`<article>
    <a href="${href(readPath(p,1,1))}"><h2>${book(p)}</h2><small>${books[p].count.toLocaleString('en')} ${t('passages','סעיפים')}</small></a>
