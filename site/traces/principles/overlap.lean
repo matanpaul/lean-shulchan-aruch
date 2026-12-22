@@ -1,6 +1,5 @@
--- With a panel of three, knowing that the least-supported quality has
--- three supporters is sufficient. With a quorum, separate counts of ten
--- only guarantee ten joint witnesses if the population cannot exceed ten.
+-- Separate counts of ten only guarantee ten joint witnesses
+-- if the population cannot exceed ten.
 theorem sameTestAtCapacity (both a b : Nat) (size : both + a + b ≤ 10) :
     Quorum.separate both a b = Quorum.together both := by
   apply Classical.byContradiction
@@ -17,11 +16,10 @@ theorem sharp (k : Nat) (hk : k ≤ 10) :
   simp [Quorum.separate, Quorum.together]
   omega
 
--- In these two examples, if one missing person is allowed on each check,
--- the two counts can look good while the joint set has shrunk.
-theorem oneMissing :
-    Bench.compareBench 2 = Quorum.quorum 9 1 1 ∧
-    Bench.compareBench 3 = Quorum.quorum 10 0 0 := by decide
+-- Sema on CM 8:1 checks both qualities in the SAME candidate.
+-- The first component is a deliberately weak experiment, never a ruling.
+def candidates (a b c d : Bool) :=
+  ((a || c) && (b || d), Bench.passesSma a b || Bench.passesSma c d)
 
 -- Give nine fixed participants both qualifications. For two more,
 -- use the two markets' flags for possible value and timely arrival.
@@ -43,8 +41,15 @@ theorem twoDestinations (a b : Markets.Market) (life : Nat) :
   cases a.possibleValue <;> cases b.possibleValue <;>
     cases Markets.reachable a life <;> cases Markets.reachable b life <;> decide
 
+-- Two candidates with conduct and learning substituted for the
+-- corresponding flags at two markets reproduce both tests exactly.
+theorem sameWitness (a b : Markets.Market) (life : Nat) :
+    candidates a.possibleValue (Markets.reachable a life)
+      b.possibleValue (Markets.reachable b life) = compareDestinations a b life := by
+  rfl
+
 def cells (p : Bool × Bool) := [p.1,p.2]
-#eval [cells (Bench.compareBench 3), cells (Bench.compareBench 2),
+#eval [cells (candidates true true false false), cells (candidates true false false true),
   cells (Quorum.quorum 10 0 0), cells (Quorum.quorum 9 1 1),
   cells (compareDestinations ⟨true,2⟩ ⟨false,5⟩ 4),
   cells (compareDestinations ⟨false,2⟩ ⟨true,5⟩ 4)]

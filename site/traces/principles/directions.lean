@@ -56,10 +56,9 @@ theorem lodgingCoverage (s : Lodging.Stay) :
   unfold Lodging.compareStay Lodging.byHabit Lodging.bySavings
   cases s.loss <;> cases s.habitual <;> cases Lodging.savedRent s <;> decide
 
-theorem benchCoverage (n : Nat) :
-    covered Bench.results (Bench.compareBench n) := by
-  simp [covered, Bench.results, Bench.compareBench, Bench.two, Bench.every]
-  omega
+theorem benchCoverage (p k f : Bool) :
+    covered Bench.results (Bench.comparison p k f) := by
+  cases p <;> cases k <;> cases f <;> decide
 
 theorem quorumCoverage (both a b : Nat) :
     covered Quorum.results (Quorum.quorum both a b) := by

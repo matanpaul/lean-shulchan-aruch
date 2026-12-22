@@ -1,52 +1,52 @@
 {
   "id": "cm-7-11",
   "title": [
-    "Can three judges share seven qualities?",
-    "האם שלושה דיינים יכולים לחלוק שבע מידות?"
+    "Who can judge when no one qualifies?",
+    "מי ידון כשאין דיין מתאים?"
   ],
   "question": [
-    "Jethro advises Moses to appoint judges. Suppose two out of three judges possess each required quality. Could every judge still be missing something?",
-    "יתרו מציע למשה למנות שופטים. אם כל מידה נדרשת מצויה אצל שניים מתוך שלושה דיינים, האם ייתכן שלכל דיין חסרה מידה?"
+    "A town needs judges. Who may it appoint if no local scholar qualifies? In a separate case, a litigant accepts a disqualified judge. Can that litigant change course after hearing the verdict?",
+    "עיר זקוקה לדיינים. את מי תמנה אם אין בה חכם הראוי לדון? ובמקרה נפרד, בעל דין קיבל עליו דיין פסול. האם יוכל לחזור בו אחרי ששמע את פסק הדין?"
   ],
   "predicate": [
-    "Does this panel meet the stated test for the seven qualities?",
-    "האם ההרכב עומד במבחן לשבע המידות?"
+    "Is the litigant now barred from withdrawing that acceptance?",
+    "האם בשלב זה בעל הדין מנוע מלחזור בו מהסכמתו?"
   ],
   "models": [
     [
-      "At least two judges per quality",
-      "לפחות שני דיינים לכל מידה"
+      "Shulchan Aruch",
+      "שולחן ערוך"
     ],
     [
-      "All seven in each judge",
-      "כל השבע בכל דיין"
+      "Dissent cited by Rema",
+      "הדעה החולקת שמביא הרמ״א"
     ]
   ],
   "scenarios": [
     [
-      "All three have all seven",
-      "לשלושתם כל השבע"
+      "One seat, after judgment, no kinyan",
+      "דיין אחד בהרכב, אחרי גמר הדין, בלי קניין"
     ],
     [
-      "A different judge lacks each quality in turn",
-      "בכל מידה חסר דיין אחר, בסבב"
+      "In place of three, after judgment, no kinyan",
+      "במקום שלושה, אחרי גמר הדין, בלי קניין"
     ],
     [
-      "Only one judge has all seven, the others have none",
-      "לאחד כל השבע, לאחרים אין אף אחת"
+      "In place of three, after judgment, with a kinyan",
+      "במקום שלושה, אחרי גמר הדין, עם קניין"
     ],
     [
-      "One quality is absent from all three",
-      "מידה אחת חסרה אצל שלושתם"
+      "In place of three, before judgment, no kinyan",
+      "במקום שלושה, לפני גמר הדין, בלי קניין"
     ]
   ],
   "discovery": [
-    "With 18 of 21 boxes checked, each quality can have a majority while every judge still lacks one. Try “18 of 21” and check any empty box. Lean proves that any 19 checks guarantee at least one judge has all seven. For all three to have all seven takes 21.",
-    "גם עם 18 סימונים מתוך 21 ייתכן רוב בכל מידה, אף שלכל דיין חסרה מידה אחת. בחרו ״18 מתוך 21״ וסמנו משבצת ריקה כלשהי. Lean מוכיח שבכל סידור של 19 סימונים לפחות דיין אחד ניחן בכל השבע. כדי שלשלושתם יהיו כל השבע נדרשים 21 סימונים."
+    "Of the 16 cases we tested, 14 give the same answer under all three models. Only two can distinguish them. Both require one person in place of three, a completed judgment and no kinyan. Change only the person’s eligibility to reveal a different disagreement.",
+    "ב־14 מתוך 16 המקרים שבדקנו שלושת המודלים נותנים אותה תשובה. רק שני מקרים מבחינים ביניהם. בשניהם אדם אחד במקום שלושה, אחרי גמר הדין ובלי קניין. שינוי בכשרות הדיין בלבד חושף מחלוקת אחרת."
   ],
   "limit": [
-    "The majority test is our experiment. The text says “in each of them”. We treat qualities as independent yes-or-no inputs. This exercise neither measures character nor rules on the validity of a court.",
-    "מבחן הרוב הוא ניסוי שלנו. לשון הסעיף היא ״בכל אחד מהם״. המידות מיוצגות כתכונות נפרדות של כן או לא. אין כאן הערכת אופי או הכרעה בתוקף של בית דין."
+    "These models test whether a litigant can withdraw consent on this ground alone. They assume explicit acceptance in court, no independent authority to judge alone, no known error and no overriding local practice or public appointment. They do not decide the validity of a judgment.",
+    "המודלים בודקים רק אם בעל הדין יכול לחזור בו מקבלתו מטעם זה. מניחים קבלה מפורשת בבית דין, בלי סמכות עצמאית לדון ביחיד, בלי טעות ידועה ובלי מנהג מקומי או מינוי ציבורי שמשנים את הדין. אין כאן הכרעה בתוקף הפסק."
   ],
   "sources": [
     {
@@ -69,23 +69,23 @@
         "רמב״ם, הלכות סנהדרין ב, ז"
       ],
       "url": "https://he.wikisource.org/wiki/רמב\"ם_הלכות_סנהדרין_והעונשין_המסורין_להם_ב_ז",
-      "quote": "צריך שיהא בכל אחד מהן שבעה דברים",
+      "quote": "שיהיה להן לב אמיץ להציל עשוק מיד עושקו, כענין שנאמר ... ויקם משה ויושיען",
       "note": [
-        "Rambam reads the two biblical passages together. For a court of three he assigns the seven qualities to each judge, including humility and a good name.",
-        "הרמב״ם קורא יחד את שני המקורות המקראיים. בבית דין של שלושה הוא מייחס לכל דיין שבע מידות, ובהן ענווה ושם טוב."
+        "Rambam requires seven qualities in each judge. He groups wisdom and discernment together and learns humility from Moses. For Jethro’s “people of courage” he cites Moses defending the daughters of the priest of Midian at the well (Exodus 2:17).",
+        "הרמב״ם דורש שבע מידות בכל דיין. הוא מונה חכמה ובינה יחד ולומד ענווה ממשה. את ״אנשי חיל״ שבדברי יתרו הוא מדגים במשה שקם להגן על בנות כהן מדין ליד הבאר (שמות ב, יז)."
       ]
     },
     {
       "kind": "bridge",
       "ref": [
-        "Tur, Choshen Mishpat 7",
-        "טור חושן משפט ז"
+        "Beit Yosef, CM 8 · Rashba",
+        "בית יוסף, חו״מ ח · הרשב״א"
       ],
-      "url": "https://he.wikisource.org/wiki/טור_חושן_משפט_ז",
-      "quote": "צריך שיהיה בהם ז' דברים אלו",
+      "url": "https://he.wikisource.org/wiki/טור_חושן_משפט_ח#בית_יוסף",
+      "quote": "צריך לבדוק אחר אנשים כשרים יראי אלהים שונאי בצע ואנשים מביני מדע",
       "note": [
-        "The Tur explains the qualities, including the attitude toward money. Its plural wording alone cannot establish a rule of collective coverage.",
-        "הטור מפרש את התכונות, ובהן היחס לממון. לשון הרבים לבדה אינה מוכיחה שאפשר לחלק את המידות בין הדיינים."
+        "Beit Yosef quotes two replies by Rashba. In the first, a town without experts needs local consent and must still seek honest, discerning candidates. The words echo Jethro. The second allows a community to appoint a court that falls short of Torah qualifications, without repeating the scarcity condition.",
+        "בית יוסף מביא שתי תשובות של הרשב״א. בראשונה, כשאין מומחים, נדרשת הסכמת בני העיר ועדיין צריך לחפש אנשים ראויים, בלשון המזכירה את יתרו. בשנייה הציבור רשאי למנות בית דין שאינו ראוי מדין תורה, בלי אזכור חוזר של המחסור."
       ]
     },
     {
@@ -97,8 +97,116 @@
       "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_ז_יא",
       "quote": "צריך שיהיה בכל אחד מהם ז' דברים",
       "note": [
-        "The words “in each of them” identify the unit to check. Change a single attribute below to see what a majority count would miss.",
-        "המילים ״בכל אחד מהם״ קובעות את יחידת הבדיקה. שנו מידה אחת כדי לראות מה בדיקה לפי רוב עלולה להחמיץ."
+        "Each of the three judges should possess all seven qualities. The printed cross-reference points to CM 8:1, where the focus shifts to the person making the appointment.",
+        "בכל אחד משלושת הדיינים צריכות להיות כל שבע המידות. ההפניה הנדפסת כאן מובילה לסימן ח סעיף א, שם הדיון עובר לאחריות של מי שממנה דיין."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch, CM 8:1",
+        "שולחן ערוך, חו״מ ח, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_ח_א",
+      "quote": "כל המעמיד דיין שאינו הגון ואינו חכם בחכמת התורה",
+      "note": [
+        "The prohibition falls on the person who appoints an unfit judge, even one with other virtues. Does the wording require both poor conduct and insufficient learning? See Sema below.",
+        "האיסור חל על מי שממנה דיין שאינו ראוי, גם אם יש לדיין מעלות אחרות. האם האיסור חל רק אם יש פגם גם במעשים וגם בידע? ראו את פירוש הסמ״ע בהמשך."
+      ],
+      "passage": "cm-8-1"
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Rema, CM 8:1",
+        "רמ״א, חו״מ ח, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_ח_א",
+      "quote": "וכיון שקבלו עליהם בני העיר אין אחר יכול לפוסלן",
+      "note": [
+        "To avoid resort to outside courts, a town without qualified scholars appoints its best and wisest with local consent. Once accepted, they cannot be disqualified on that ground. The gloss then speaks of “any community”. Does the same condition still apply?",
+        "כדי למנוע פנייה לערכאות, בעיר שאין בה חכמים הראויים לדון ממנים את הטובים והחכמים שבה בהסכמת בני העיר. משקיבלו אותם, אין לפוסלם מטעם זה. ההגהה ממשיכה במילים ״וכן כל צבור״. האם תנאי המחסור עדיין חל?"
+      ],
+      "passage": "cm-8-1"
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Shulchan Aruch, CM 22:1",
+        "שולחן ערוך, חו״מ כב, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_כב_א",
+      "quote": "נגמר הדין אינו יכול לחזור בו",
+      "note": [
+        "Here a litigant accepts a judge for one case, even a disqualified person in place of three. A formal act of commitment (kinyan) bars withdrawal. Without it, withdrawal is possible until judgment. We assume no known error.",
+        "כאן בעל דין מקבל עליו דיין לתיק מסוים, אפילו אדם פסול במקום שלושה. אם נעשה קניין אין לחזור מההסכמה. בלי קניין אפשר לחזור עד גמר הדין. ההשוואה מניחה שלא נודעה טעות."
+      ],
+      "passage": "cm-22-1"
+    },
+    {
+      "kind": "code",
+      "ref": [
+        "Rema, CM 22:1",
+        "רמ״א, חו״מ כב, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_כב_א",
+      "quote": "אפי' אחר גמר דין יכול לחזור בו",
+      "note": [
+        "Rema reports a dissent he attributes to most authorities. When two defects coincide, withdrawal remains possible even after judgment unless there was a kinyan. Count a disqualified person as several judges and both the person and the number are at issue.",
+        "הרמ״א מביא דעה חולקת ומייחס אותה לרוב הפוסקים. כשיש שני פגמים אפשר לחזור גם אחרי גמר הדין, אם לא נעשה קניין. כשמקבלים דיין פסול במקום כמה דיינים יש פגם בכשירותו ופגם במספר הדיינים."
+      ],
+      "passage": "cm-22-1"
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Sema, CM 8:1",
+        "סמ״ע, חו״מ ח, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_ח_א#סמ%22ע_-_מאירת_עיניים",
+      "quote": "שאינו הגון במעשים אף שהוא ת״ח",
+      "note": [
+        "Sema reads the connecting “and” as “or”. Either improper conduct in a scholar or lack of learning in an upright person suffices for the ordinary prohibition on appointment. The scarcity case raises a further question.",
+        "הסמ״ע מפרש את הווי״ו כלשון ״או״. בדרך הרגילה אסור למנות גם תלמיד חכם שמעשיו אינם הגונים וגם אדם הגון שחסרה לו ידיעה בתורה. מצב של מחסור דורש דיון נוסף."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Sema, CM 22:1",
+        "סמ״ע, חו״מ כב, א"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_כב_א#סמ%22ע_-_מאירת_עיניים",
+      "quote": "כשר א' במקום ג' דיינים",
+      "note": [
+        "Suppose the lone judge is qualified. Sema counts a single defect, the size of the panel. On this reading the litigant cannot withdraw after judgment. A disqualified person replacing several judges poses two different problems.",
+        "ומה אם הדיין היחיד כשר? לדעת הסמ״ע יש כאן פגם אחד, מספר הדיינים. לפי קריאה זו אי אפשר לחזור אחרי גמר הדין. קבלת דיין פסול במקום כמה דיינים מעוררת שתי בעיות שונות."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Shakh, CM 22:1, comments 2–3",
+        "ש״ך, חו״מ כב, א, ס״ק ב–ג"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_כב_א#ש%22ך_-_שפתי_כהן",
+      "quote": "כתב הסמ״ע ... ואין נ״ל כן ... ולא כתבו במקום שלשה משמע דוקא שנים",
+      "note": [
+        "Shakh quotes Sema and objects. The authorities he cites allow one qualified judge to stand for two. He questions extending that to three. In the next comment he leaves the practical ruling on two defects open.",
+        "הש״ך מצטט את הסמ״ע וחולק עליו. במקורות שהוא מביא מדובר בכשר אחד במקום שניים. הוא מערער על ההרחבה לשלושה. בס״ק הבא הוא משאיר בצריך עיון את ההכרעה למעשה כשיש שני פגמים."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": [
+        "Shakh, CM 3:1, comment 3",
+        "ש״ך, חו״מ ג, א, ס״ק ג"
+      ],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_חושן_משפט_ג_א#ש%22ך_-_שפתי_כהן",
+      "quote": "אם המחום רבים עליהם אפי' ג' יושבי קרנות כשרים כדלקמן ריש סי' ח' וסי' כ\"ב סוף סעיף א'",
+      "note": [
+        "Shakh links CM 8:1 to the end of CM 22:1. Even three judges without legal training can serve when the public authorizes them. Here the community chooses a court. In the withdrawal dispute an individual accepts a judge for one case.",
+        "הש״ך מפנה לסימן ח סעיף א ולסוף סימן כב סעיף א. אפילו שלושה חסרי הכשרה בדין יכולים לדון כשהציבור הסמיך אותם. כאן הציבור בוחר בית דין. במחלוקת על חזרה מהסכמה, בעל דין מקבל עליו דיין למקרה מסוים."
       ]
     }
   ]

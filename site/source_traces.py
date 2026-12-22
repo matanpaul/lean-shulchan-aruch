@@ -45,7 +45,14 @@ def origin(key):
     return data
 
 
-def compile_case(key, passage):
+def passage_text(books, address):
+    part, s, k = address.split("-")
+    if int(s) < 1 or int(k) < 1:
+        raise ValueError(f"Bad address: {address}")
+    return books[part][int(s)-1][int(k)-1]["text"]
+
+
+def compile_case(key, books):
     case = json.loads((TRACES / (key + ".json")).read_text(encoding="utf8"))
     if case["id"] != key or len(case["models"]) != 2 or len(case["scenarios"]) < 3:
         raise ValueError(f"Check models and scenarios for {key}")
@@ -64,24 +71,39 @@ def compile_case(key, passage):
         excerpt = letters(source["quote"])
         if link.scheme != "https" or not link.hostname or not excerpt:
             raise ValueError(f"Missing primary text or link in {key}")
-        if source["kind"] == "code" and excerpt not in letters(passage):
+        if source["kind"] == "code" and excerpt not in letters(passage_text(books, source.get("passage", key))):
             raise ValueError(f"Check edition wording in {key}: {source['quote']}")
     path = TRACES / (key + ".lean")
     code = path.read_text(encoding="utf8")
     if (not re.search(r"(?m)^theorem ", code) or re.search(r"\b(sorry|admit|axiom)\b", code)
-            or not code.strip().endswith("#eval results")):
+            or not code.strip().endswith("#eval results" + ("\n#eval choices\n#eval variants\n#eval trials" if key == "cm-7-11" else ""))):
         raise ValueError(f"Check proof in {key}")
     run = subprocess.run(["lean", str(path)], cwd=HERE.parent, check=True,
                          text=True, stdout=subprocess.PIPE)
     # Parse only Lean's printed List (Bool × Bool), never evaluate arbitrary text.
     output = re.sub(r"\s+", "", run.stdout)
+    extra = {}
+    if key == "cm-7-11":
+        # The named examples are followed by three exhaustive Boolean tables.
+        output, tables = output.split("]", 1)
+        output += "]"
+        for name, inputs, width in [("choices", 8, 15), ("variants", 2, 4), ("trials", 4, 7)]:
+            rows, end = json.JSONDecoder().raw_decode(tables)
+            if (len(rows) != 2**inputs or
+                    any(len(r) != width or any(type(v) is not bool for v in r) for r in rows) or
+                    len({tuple(r[:inputs]) for r in rows}) != len(rows)):
+                raise ValueError(f"Invalid {key} {name}")
+            extra[name] = rows
+            tables = tables[end:]
+        if tables:
+            raise ValueError(f"Unexpected output for {key}")
     pair = r"\((true|false),(true|false)\)"
     if not re.fullmatch(r"\[" + pair + r"(," + pair + r")*\]", output):
         raise ValueError(f"Unexpected Lean output for {key}: {run.stdout}")
     results = [[a == "true", b == "true"] for a, b in re.findall(pair, output)]
     if len(results) != len(case["scenarios"]) or not any(a != b for a, b in results):
         raise ValueError(f"Missing comparison or separating case for {key}")
-    return dict(case, results=results, lean=code, origin=origin(key))
+    return dict(case, results=results, lean=code, origin=origin(key), **extra)
 
 
 GROUPS = {
@@ -138,11 +160,7 @@ def combined(studies):
 def export(books, questions):
     if set(ORIGINAL) - set(questions):
         raise ValueError("Every original trace needs its Beyond the Example question")
-    studies = []
-    for key in ORDER:
-        part, s, k = key.split("-")
-        page = books[part][int(s)-1][int(k)-1]
-        studies.append(compile_case(key, page["text"]))
+    studies = [compile_case(key, books) for key in ORDER]
     print(f"{len(studies)} source traces, {sum(len(c['results']) for c in studies)} Lean comparisons")
     principles = {name: compile_principle(studies, name) for name in GROUPS}
     if {k for entry in principles.values() for k in entry["ids"]} != set(ORDER):

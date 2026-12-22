@@ -1,25 +1,25 @@
 {
   "id": "cm-7-11",
   "summary": [
-    "Jethro asks Moses to share the work of judging. Whom should he trust? Later readers put two biblical portraits of a judge side by side.",
-    "יתרו מציע למשה לחלוק את נטל השיפוט. על מי יוכל לסמוך? בדברי חז״ל נפגשים שני תיאורים מקראיים של דמות הדיין."
+    "At a well in Midian, Moses stands up for a family. Years later Jethro tells him how to choose judges. Rambam explains what Jethro meant by taking us back to that well.",
+    "ליד באר במדין משה קם להגן על בנות כהן מדין. כעבור שנים יתרו מייעץ לו איך לבחור דיינים. כדי להסביר את דברי יתרו, הרמב״ם מחזיר אותנו אל הבאר."
   ],
   "sources": [
     {
       "kind": "torah",
       "ref": [
-        "Exodus 18:18",
-        "שמות יח, יח"
+        "Exodus 2:16–17",
+        "שמות ב, טז–יז"
       ],
-      "url": "https://he.wikisource.org/wiki/שמות_יח_יח",
-      "quote": "כי כבד ממך הדבר לא תוכל עשהו לבדך",
+      "url": "https://he.wikisource.org/wiki/שמות_ב_יז",
+      "quote": "ויקם משה ויושען וישק את צאנם",
       "note": [
-        "Jethro warns that the burden will wear down both Moses and those waiting for him.",
-        "יתרו מזהיר שעומס השיפוט ישחק גם את משה וגם את העם הממתין לו."
+        "Shepherds drive the seven daughters of the priest of Midian away from the well. Moses stands up for them and waters their flock. Rambam cites this very act when explaining what makes a judge courageous.",
+        "הרועים מגרשים מן הבאר את שבע בנותיו של כהן מדין. משה קם לעזרתן ומשקה את צאנן. הרמב״ם מביא דווקא את המעשה הזה כדי להמחיש את אומץ הלב הנדרש מדיין."
       ],
       "relation": "context",
       "book": "Exodus",
-      "chapter": 18
+      "chapter": 2
     },
     {
       "kind": "torah",
@@ -30,8 +30,8 @@
       "url": "https://he.wikisource.org/wiki/שמות_יח_כא",
       "quote": "אנשי חיל יראי אלהים אנשי אמת שנאי בצע",
       "note": [
-        "Jethro names four characteristics as he proposes sharing responsibility. He does not describe a three-judge bench here.",
-        "יתרו מונה ארבע תכונות כשהוא מציע לחלק את האחריות. כאן אין תיאור של הרכב בן שלושה דיינים."
+        "Jethro warns Moses that judging alone will wear him and the people out (v. 18). He calls for people of courage who fear God, value truth and hate dishonest gain. What if no one meets the description?",
+        "יתרו מזהיר את משה שאם ידון לבדו יישחקו גם הוא וגם העם (פסוק יח). הוא מונה ארבע תכונות. ומה עושים כשלא מוצאים אדם שניחן בכולן?"
       ],
       "relation": "foundation",
       "book": "Exodus",
@@ -60,10 +60,10 @@
         "דברים רבה א, י"
       ],
       "url": "https://he.wikisource.org/wiki/דברים_רבה_א_י",
-      "quote": "צריכין הדיינין שיהא בהן שבע מדות",
+      "quote": "שאם לא נמצאו משבע מביא מארבע",
       "note": [
-        "The midrash counts three descriptions in Deuteronomy and four in Exodus. If candidates are scarce, it allows four, three or even one quality. It does not pool traits across judges. Rambam’s seven differ from this list.",
-        "המדרש מונה שלושה תיאורים בדברים וארבעה בשמות. כשאין בנמצא מי שניחן בכל השבע, המדרש מסתפק בארבע, בשלוש ואף באחת. הוא אינו מצרף מידות של דיינים שונים. רשימת הרמב״ם שונה."
+        "Why do the seven descriptions appear in two places? The midrash reads the split as a way to cope with scarcity. Seek all seven, then four, then three, even one. It does not say which court decisions bind the parties.",
+        "למה שבע המידות מופיעות בשני מקומות? המדרש לומד מהפיצול כיצד לנהוג בשעת מחסור. מחפשים שבע, ואם אין מוצאים מסתפקים בארבע, בשלוש ואפילו באחת. שאלת תוקפו של פסק הדין אינה נידונה כאן."
       ],
       "relation": "discussion"
     }

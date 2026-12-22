@@ -16,7 +16,7 @@ const expected={
  'cm-232-1':'11 11 10 10 00',
  'cm-227-12':'11 11 01 01',
  'cm-363-7':'11 10 11 01 00',
- 'cm-7-11':'11 10 00 00',
+ 'cm-7-11':'11 10 11 00',
  'oc-55-1':'11 10 00 10 11',
  'cm-276-2':'11 00 10 10 10',
  'cm-190-7':'11 10 10 11 00',
@@ -27,7 +27,7 @@ const expected={
 assert.deepEqual(Array.from(library.meta.traces),Object.keys(expected))
 assert.deepEqual(Array.from(studies,d=>d.id),Object.keys(expected))
 for(const d of studies){
- const {id,results,lean,origin,...editorial}=JSON.parse(JSON.stringify(d))
+ const {id,results,lean,origin,choices,variants,trials,...editorial}=JSON.parse(JSON.stringify(d))
  assert.deepEqual({id,...editorial},JSON.parse(read('traces/'+id+'.json')))
  assert.equal(lean,read('traces/'+id+'.lean'))
  assert.deepEqual(origin,JSON.parse(read('origins/'+id+'.json')))
@@ -41,6 +41,20 @@ for(const d of studies){
   assert.match(pair[1],/[א-ת]/)
  }
 }
+const judicial=JSON.parse(JSON.stringify(studies.find(d=>d.id==='cm-7-11')))
+const {choices,variants,trials}=judicial
+for(const [rows,n] of [[choices,8],[variants,2],[trials,4]]){
+ assert.equal(new Set(rows.map(r=>r.slice(0,n).join())).size,2**n)
+}
+for(const r of choices){
+ const [g,l,s,b,a,p,k,f]=r
+ assert.deepEqual(r.slice(8),[g&&l,s&&b,a,s&&b&&a,k||f,k||f&&!p,a&&!(s&&b)])
+}
+for(const [d,p,x,y] of variants)assert.deepEqual([x,y],[d&&p,p])
+for(const [d,p,k,f,x,y,z] of trials)assert.deepEqual([x,y,z],[k||f,k||f&&!(d&&p),k||f&&!p])
+assert.deepEqual(trials.filter(r=>new Set(r.slice(4)).size>1).map(r=>r.map(Number).join('')),['0101110','1101100'])
+assert.equal(judicial.sources.length,12)
+console.log('Verified all 256 profiles, four defect classifications and 16 trials, including both separating cases.')
 const [before,after,meal]=comparison.choices
 assert.equal(before.filter(k=>meal.includes(k)).join(','),'7')
 assert.equal(after.some(k=>meal.includes(k)),false)
@@ -69,8 +83,9 @@ for(const d of studies){
  const refs=d.origin.sources.filter(s=>s.kind==='torah'||s.kind==='tanakh')
  for(const s of refs)assert.ok(graph.bible.find(b=>b.book===s.book)?.paths.includes(d))
 }
-assert.deepEqual(Array.from(graph.columns,c=>c.length),[17,5,2,2,7])
+assert.deepEqual(Array.from(graph.columns,c=>c.length),[17,5,2,2,8])
 const references={
+ 'cm-7-11':['סמע'],
  'oc-640-4':['טור'],
  'oc-671-2':['רמבם'],'cm-363-7':['רשבא'],'eh-31-3':['רמבם'],'cm-227-12':['רבחסדא','רבא']
 }
@@ -87,7 +102,7 @@ for(const [id,{later,targets}] of Object.entries(timeline.citations)){
 }
 assert.equal(graph.columns[1].find(n=>n.k==='Rambam').studies.length,10)
 assert.equal(graph.columns[3].find(n=>n.k==='Shulchan Aruch').studies.length,17)
-console.log('Verified 91 later timeline stops, 17 paths and shared source groupings.')
+console.log('Verified 99 later timeline stops, 17 paths and shared source groupings.')
 
 ctx.library=library
 const models=vm.runInContext(read('dist/trace-principles.js')+'\ntracePrinciples',ctx)
@@ -128,9 +143,9 @@ for(const [i,d] of studies.entries()){
  assert.deepEqual(Array.from(directions.rows[i]),[expected[d.id].includes('10'),expected[d.id].includes('01')])
 }
 assert.deepEqual(Array.from(studies).filter((d,i)=>directions.rows[i].every(Boolean)).map(d=>d.id),['yd-286-6','cm-363-7'])
-console.log('Verified 6 named references, 8 shared comparisons and the all-study disagreement table.')
+console.log('Verified 7 named references, 8 shared comparisons and the all-study disagreement table.')
 
-assert.equal(graph.columns[2].find(n=>n.k==='Beit Yosef').studies.length,3)
+assert.equal(graph.columns[2].find(n=>n.k==='Beit Yosef').studies.length,4)
 assert.equal(principles.silence.choices.length,9)
 for(const [i,r] of principles.silence.choices.entries()){
  const n=i+1
