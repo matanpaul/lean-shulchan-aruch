@@ -1,0 +1,105 @@
+{
+  "id": "oc-640-4",
+  "title": ["Whose discomfort counts in a sukkah?", "לפי מי מודדים צער בסוכה?"],
+  "question": [
+    "Wind scatters bits of the sukkah roof into a diner’s food. Diners would generally keep eating, but everyone with this diner’s sensitivity would be distressed. Whose experience matters?",
+    "הרוח מפילה פיסות סכך לתוך האוכל. בדרך כלל הסועדים ימשיכו לאכול, אבל כל מי שרגיש לכך כמו הסועד הזה היה מצטער. לפי מי בוחנים את הצער שלו?"
+  ],
+  "predicate": [
+    "Does the distress exemption apply in the model? Start with a sensitive diner in genuine distress. The problem arose unexpectedly after construction. Leaving helps. Only the sensitive group shares the reaction. Each variation changes one fact.",
+    "האם לפי המודל חל הפטור מחמת צער? במקרה הבסיס סועד אנין דעת מצטער בפועל. הבעיה הופיעה במפתיע אחרי בניית הסוכה, והיציאה תסיר את הצער. רק אניני הדעת שותפים לתגובה. בכל חלופה משתנה פרט אחד."
+  ],
+  "models": [
+    ["Usual distress among people generally", "צער שדרך בני אדם להצטער בו"],
+    ["Also count distress shared by all sensitive peers", "גם צער המשותף לכל אניני הדעת"]
+  ],
+  "scenarios": [
+    ["People generally would suffer too", "גם בני אדם בדרך כלל היו מצטערים"],
+    ["Base case · all sensitive peers would suffer", "מקרה הבסיס · כל אניני הדעת היו מצטערים"],
+    ["Some sensitive peers would be comfortable", "יש אניני דעת שלא היו מצטערים"],
+    ["The diner is outside the sensitive group", "הסועד אינו מאניני הדעת"],
+    ["Leaving would bring no relief", "היציאה לא תסיר את הצער"],
+    ["The problem was known when building", "הבעיה הייתה ידועה בעת הבנייה"],
+    ["The diner personally feels fine", "הסועד עצמו אינו מצטער"]
+  ],
+  "discovery": [
+    "Of 64 possible combinations of six yes-or-no answers, only the base case separates the tests. Lean also proves that the other five answers, including the diner’s own sensitivity, can never fully replace the question about peers. If leaving brings no relief, both tests fail.",
+    "מתוך 64 צירופים אפשריים של שש תשובות כן או לא, רק מקרה הבסיס מפריד בין המבחנים. Lean מוכיח שגם חמש התשובות האחרות יחד, כולל רגישות הסועד עצמו, אינן מספיקות תמיד בלי לדעת כיצד היו מגיבים שאר אניני הדעת. אם היציאה לא תועיל, שני המבחנים נכשלים."
+  ],
+  "limit": [
+    "Inspired by @cohenaba770 in GitHub issue #2. The first test reads the Rema’s phrase broadly across the public, with no numerical cutoff. The second follows the Taz and Mishnah Berurah. We assume an otherwise obligated diner outside the first night. The model tests one exemption and leaves the sukkah’s validity and other grounds for leaving open.",
+    "בעקבות הצעת @cohenaba770 בדיון מס׳ 2 ב־GitHub. במבחן הראשון קוראים את לשון הרמ״א ביחס לכלל הציבור, בלי לקבוע סף מספרי. השני הולך בעקבות הט״ז והמשנה ברורה. מניחים שהסועד חייב בסוכה ושאין זה הלילה הראשון. נבדק פטור אחד בלבד. שאלת כשרות הסוכה ועילות אחרות ליציאה נשארות פתוחות."
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Sukkah 29a · Rav Yosef and Abaye", "סוכה כט ע״א · רב יוסף ואביי"],
+      "url": "https://he.wikisource.org/wiki/סוכה_כט_א",
+      "quote": "לדידי כיון דאנינא דעתאי כמי שתסרח המקפה דמי לי",
+      "note": [
+        "When wind blows debris into the sukkah, Rav Yosef asks for his things to be moved. Abaye recalls the Mishnah’s spoiled dish. Rav Yosef replies that, given his sensitivity, this is just as bad for him.",
+        "כשהרוח מביאה פסולת לסוכה, רב יוסף מבקש לפנות את כליו. אביי מזכיר את שיעור קלקול התבשיל שבמשנה. רב יוסף משיב שבגלל אנינות דעתו, הדבר שקול בעיניו לקלקול התבשיל."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rashi on Sukkah 29a · Tzivuta", "רש״י סוכה כט ע״א · ד״ה ציבותא"],
+      "url": "https://he.wikisource.org/wiki/סוכה_כט_א#רש\"י",
+      "quote": "קסמין של סכך היה משיר על המאכל",
+      "note": [
+        "Rashi identifies the debris as bits of roofing falling onto the food. He also recalls another passage describing Rav Yosef’s sensitivity.",
+        "רש״י מסביר שמדובר בקסמי סכך שנשרו על האוכל. הוא גם מזכיר סוגיה אחרת המתארת את אנינות דעתו של רב יוסף."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Tur, Orach Chayim 640", "טור אורח חיים תר״מ"],
+      "url": "https://he.wikisource.org/wiki/טור_אורח_חיים_תרמ",
+      "quote": "ונראה שאין כל אדם יכול לומר מצטער אני ליפטר, אלא בדבר שדרך בני אדם להצטער בו",
+      "note": [
+        "The Tur asks what usually causes people distress. How should we understand Rav Yosef’s case under that standard?",
+        "הטור מבקש לבדוק מה דרכם של בני אדם להצטער בו. כיצד מתיישב המקרה של רב יוסף עם המבחן הזה?"
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch, OC 640:4", "שולחן ערוך, או״ח תר״מ ד"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תרמ_ד",
+      "quote": "מצטער פטור מן הסוכה הוא ולא משמשיו",
+      "note": [
+        "The main text limits this exemption to distress that arose incidentally after construction. It warns against deliberately building in a foul-smelling or windy spot and then claiming distress.",
+        "גוף הסעיף מגביל את הפטור לצער שבא במקרה אחרי בניית הסוכה. הוא מזהיר מפני בנייה מראש במקום של ריח או רוח ואחר כך טענה של צער."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": ["Rema, OC 640:4 · Citing the Tur", "רמ״א, או״ח תר״מ ד · בשם הטור"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תרמ_ד",
+      "quote": "אלא בדבר שדרך בני אדם להצטער בו [טור] ואין המצטער פטור אלא אם ינצל עצמו מן הצער",
+      "note": [
+        "The gloss cites the Tur for the usual standard. It then requires that leaving relieve the distress. A separate gloss preserves the obligation to eat an olive-sized portion on the first night.",
+        "ההגהה מביאה את מבחן דרך בני האדם בשם הטור. אחריו נדרש שהיציאה תסיר את הצער. הגהה נפרדת משאירה את החיוב לאכול כזית בלילה הראשון."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": ["Taz on OC 640:4 · Usual distress", "ט״ז על או״ח תר״מ ד · ד״ה אלא בדבר"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תרמ_ד#ט\"ז_-_טורי_זהב",
+      "quote": "דכל אניני הדעת שוין בזה ולגבי דידהו מקרי רבים",
+      "note": [
+        "The Taz asks how Rav Yosef’s personal reaction fits the Tur’s standard. He proposes that all people with this sensitivity share that reaction and form a group for this purpose.",
+        "הט״ז שואל איך תגובתו האישית של רב יוסף מתיישבת עם מבחן הטור. הוא מציע שכל אניני הדעת שווים בזה, ולעניין זה הם נחשבים רבים."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": ["Mishnah Berurah 640:29", "משנה ברורה תר״מ, כט"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_תרמ_ד#משנה_ברורה",
+      "quote": "אם לא שהוא מאניני הדעת וכל אניני הדעת מצטערין בזה",
+      "note": [
+        "For the extra route, the diner must belong to the sensitive group and everyone in that group must share the distress. Try changing these two facts separately.",
+        "במסלול הנוסף נדרשים שני דברים. הסועד נמנה עם אניני הדעת, וכולם מצטערים בזה. נסו לשנות כל אחד משני הנתונים בנפרד."
+      ]
+    }
+  ]
+}

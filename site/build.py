@@ -204,6 +204,9 @@ def export():
     # that discard URL fragments when opening local HTML.
     for language, title in (("en", "Discoveries"), ("he", "תגליות")):
         for slug, route in (("discoveries", "trace"), ("connections", "trace/map/cm-363-7/4/shared"),
+                            ("silent", "trace/oc-55-6/2/6/principle"),
+                            ("distress", "trace/oc-640-4/1/6/principle"),
+                            ("mourning", "trace/yd-381-3/1/4/principle"),
                             ("jethro", "trace/cm-7-11/1/0/root1"),
                             ("judges", "trace/cm-7-11/1/0/limit"),
                             ("scouts", "trace/oc-55-1/0/0/root2"),

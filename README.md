@@ -12,10 +12,18 @@
 
 [Open Discoveries](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace) · [למדור תגליות](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace)
 
-Follow 14 questions through 135 stops on a bilingual timeline. Begin with Jethro’s judges, the ten scouts, Zelophehad’s daughters or Abraham’s field. Each study distinguishes biblical context from the texts a later writer uses to derive a rule. [Start with Beit Yosef](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace/map/cm-363-7/4/shared) and see where two studies share a work, where one writer names another, and where our models share a logical pattern. Compare 67 cases and download the Lean proofs. [Free lodging and Doorposts](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace/map/cm-363-7/4/principle) are the only two studies in which each test can say yes while the other says no.
+Follow 17 questions through 166 stops on a bilingual timeline. Begin with Jethro’s judges, the ten scouts, Zelophehad’s daughters or Abraham’s field. Each study distinguishes biblical context from the texts a later writer uses to derive a rule. [Start with Beit Yosef](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace/map/cm-363-7/4/shared) and see where studies share a work, where one writer names another, and where our models share a logical pattern. Compare 90 cases and download the Lean proofs. [Free lodging and Doorposts](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace/map/cm-363-7/4/principle) are the only two studies in which each test can say yes while the other says no.
 
-באתר בחרו **ניסויים ← תגליות**. בציר הזמן 14 שאלות ו־135 תחנות. אפשר להתחיל בדייני יתרו, בעשרת המרגלים, בבנות צלפחד או בשדה אברהם. בכל עיון מבחינים בין הרקע המקראי ובין המקורות שמהם נלמד הדין. [התחילו בבית יוסף](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace/map/cm-363-7/4/shared) וגלו היכן שני עיונים חולקים מקור, מי מזכיר את מי ואיזה דפוס לוגי משותף למודלים שלנו. אפשר להשוות 67 מקרים ולהוריד את ההוכחות ב־Lean. רק בשני עיונים, [מגורים בחינם ומזוזה](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace/map/cm-363-7/4/principle), כל אחת משתי הבדיקות יכולה לענות כן כשהאחרת עונה לא.
+באתר בחרו **ניסויים ← תגליות**. בציר הזמן 17 שאלות ו־166 תחנות. אפשר להתחיל בדייני יתרו, בעשרת המרגלים, בבנות צלפחד או בשדה אברהם. בכל עיון מבחינים בין הרקע המקראי ובין המקורות שמהם נלמד הדין. [התחילו בבית יוסף](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace/map/cm-363-7/4/shared) וגלו היכן שני עיונים חולקים מקור, מי מזכיר את מי ואיזה דפוס לוגי משותף למודלים שלנו. אפשר להשוות 90 מקרים ולהוריד את ההוכחות ב־Lean. רק בשני עיונים, [מגורים בחינם ומזוזה](https://matanpaul.github.io/lean-shulchan-aruch/#he/trace/map/cm-363-7/4/principle), כל אחת משתי הבדיקות יכולה לענות כן כשהאחרת עונה לא.
 
+
+### Community questions · שאלות מהקהילה
+
+[Ohav Ben Yanai (@ohavben)](https://github.com/matanpaul/lean-shulchan-aruch/issues/1#issuecomment-7786982048) proposed testing whether the number of people who cannot answer matters differently in sleep and prayer. [Try two cases](https://matanpaul.github.io/lean-shulchan-aruch/silent-en.html) · [נסו שני מקרים](https://matanpaul.github.io/lean-shulchan-aruch/silent-he.html).
+
+[@cohenaba770](https://github.com/matanpaul/lean-shulchan-aruch/issues/2) proposed comparing evidence of distress in the sukkah with evidence of sensitivity during mourning. [Change the evidence](https://matanpaul.github.io/lean-shulchan-aruch/distress-en.html) · [שנו את הנתונים](https://matanpaul.github.io/lean-shulchan-aruch/distress-he.html).
+
+Both contributors supplied initial Lean checks. The additional proofs and interactive tests are research comparisons.
 
 ## What can a formal model tell us about a text?
 

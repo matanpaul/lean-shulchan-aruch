@@ -1,0 +1,81 @@
+{
+  "id": "oc-55-6",
+  "title": ["Does it matter why two people cannot answer?", "האם משנה מדוע שניים אינם עונים?"],
+  "question": ["Ten are present for Kaddish. Eight can respond. If the other two are still praying the Amidah, would you count them? What if they are asleep?", "עשרה נוכחים לקדיש ושמונה יכולים לענות. האם תצרפו את השניים האחרים אם הם עדיין בתפילת העמידה? ומה אם שניהם ישנים?"],
+  "predicate": ["Would these ten count together under this test? Everyone unable to answer has the same reason. All other conditions are held fixed.", "האם לפי מבחן זה העשרה מצטרפים? לכל מי שאינם יכולים לענות יש אותה סיבה. שאר התנאים קבועים."],
+  "models": [
+    ["Any minority may be silent", "כל מיעוט יכול שלא לענות"],
+    ["By reason · one asleep or up to four praying", "לפי הסיבה · ישן אחד או עד ארבעה מתפללים"]
+  ],
+  "scenarios": [
+    ["One asleep", "אחד ישן"],
+    ["One still praying", "אחד עדיין מתפלל"],
+    ["Two asleep", "שניים ישנים"],
+    ["Two still praying", "שניים עדיין מתפללים"],
+    ["Three asleep", "שלושה ישנים"],
+    ["Three still praying", "שלושה עדיין מתפללים"],
+    ["Four asleep", "ארבעה ישנים"],
+    ["Four still praying", "ארבעה עדיין מתפללים"],
+    ["Five asleep", "חמישה ישנים"],
+    ["Five still praying", "חמישה עדיין מתפללים"]
+  ],
+  "discovery": [
+    "Try two asleep, then two still praying. The minority test says yes twice. The reason matters in the second test, which says no, then yes. A third test, exactly one in either case, says no twice. Lean proves that no single case separates all three. Two cases work exactly when one involves sleep and the other prayer, with two to four unable to answer in each.",
+    "נסו שניים ישנים ואז שניים שעדיין מתפללים. מבחן המיעוט משיב פעמיים כן. המבחן לפי הסיבה משיב לא ואז כן. מבחן שלישי, אחד בלבד בשני המצבים, משיב פעמיים לא. Lean מוכיח שמקרה אחד לעולם אינו מבחין בין שלושתם. שני מקרים מבחינים ביניהם בדיוק כשאחד עוסק בשינה והשני בתפילה, ובכל אחד מהם שניים עד ארבעה אינם יכולים לענות."
+  ],
+  "limit": [
+    "Ohav Ben Yanai (@ohavben) proposed the three readings and the first Lean checks. They extend the printed example of one. The Taz challenges counting even one sleeper. Our tests set that objection aside and exclude mixed groups, the cantor’s repetition and questions of whether to wait or wake someone.",
+    "אוהב בן ינאי (@ohavben) הציע את שלוש הקריאות ואת הבדיקות הראשונות ב־Lean. אלו ניסיונות להרחיב את הדוגמה של אחד בסעיף. הט״ז מערער אף על צירופו של ישן אחד. השגתו, קבוצות מעורבות, חזרת הש״ץ והשאלה אם להמתין למתפלל או להעיר את הישן נשארות מחוץ למבחנים."
+  ],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Berakhot 47b", "ברכות מז ע״ב"],
+      "url": "https://he.wikisource.org/wiki/ברכות_מז_ב",
+      "quote": "קטן המוטל בעריסה אין מזמנין עליו אבל עושין אותו סניף לעשרה",
+      "note": ["In a discussion of zimmun, R. Yehoshua ben Levi allows an infant to help complete ten. Later writers ask how far this example extends. The passage itself says nothing about sleepers.", "בדיון על זימון מתיר ר׳ יהושע בן לוי לצרף תינוק להשלמת עשרה. בהמשך נשאל עד היכן אפשר להרחיב את הדוגמה. הסוגיה עצמה אינה דנה בישן."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Tosafot, Berakhot 48a · Velet hilkheta", "תוספות, ברכות מח ע״א · ד״ה ולית הלכתא"],
+      "url": "https://he.wikisource.org/wiki/ברכות_מח_א#תוספות",
+      "quote": "ולפי׳ ר״ת חומש אינו מועיל כלל ביד קטן אבל קטן לחוד הוי סניף אבל תרי לא",
+      "note": ["Tosafot discuss extending the example to prayer. On Rabbenu Tam’s reading, one child can complete ten, but two cannot. They also report that he did not put this into practice.", "תוספות דנים בהרחבת הדוגמה לתפילה. לפי פירוש רבנו תם קטן אחד משלים לעשרה ושניים אינם משלימים. הם גם מוסרים שרבנו תם לא נהג כך למעשה."]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Beit Yosef, OC 55", "בית יוסף, או״ח נה"],
+      "url": "https://he.wikisource.org/wiki/טור_אורח_חיים_נה#בית_יוסף",
+      "quote": "שאם התחיל אחד להתפלל לבדו ואינו יכול לענות עמהם",
+      "note": ["Beit Yosef quotes Hagahot Maimoniyot on one person praying while nine can answer. The argument invokes Leviticus and the infant analogy. His teacher R. Yaakov Beirav extends the case to one sleeper for Kaddish and Kedushah.", "בית יוסף מצטט את הגהות מיימוניות בעניין מתפלל אחד כשתשעה יכולים לענות. הנימוק מביא את הפסוק מוויקרא ואת ההשוואה לתינוק. רבו ר׳ יעקב בי רב לומד מכאן על צירוף ישן אחד לקדיש ולקדושה."]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch, OC 55:6", "שולחן ערוך, או״ח נה, ו"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_נה_ו",
+      "quote": "להתפלל לבדו ואינו יכול לענות",
+      "note": ["The text counts one person in either situation. When two cannot answer, is the word “one” a limit or an example?", "הסעיף מצרף אדם אחד בשני המצבים. כששניים אינם יכולים לענות, האם המילה ״אחד״ היא גבול או דוגמה?"]
+    },
+    {
+      "kind": "later",
+      "ref": ["Taz, OC 55, comment 4", "ט״ז, או״ח נה, ס״ק ד"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_נה_ו#ט%22ז_-_טורי_זהב",
+      "quote": "יכול לשתוק ושומע כעונ׳ כמש״ל סי׳ ק״ד ס״ז משא״כ בישן",
+      "note": ["Someone still praying can listen in silence. A sleeper cannot. The Taz objects to relying on even one sleeper from the outset and asks why the person cannot be awakened.", "המתפלל יכול לשתוק ולהקשיב. הישן אינו יכול. הט״ז מתנגד להסתמכות לכתחילה אפילו על ישן אחד ושואל מדוע לא להעירו."]
+    },
+    {
+      "kind": "later",
+      "ref": ["Magen Avraham, OC 55, comment 8", "מגן אברהם, או״ח נה, ס״ק ח"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_נה_ו#מגן_אברהם",
+      "quote": "ואולי לפ״ז ה״ה ג׳ או ד׳ ונשאר הרוב",
+      "note": ["Magen Avraham quotes R. Levi ibn Habib’s tentative suggestion that three or four might count if a majority remains. He himself limits the analogy to one sleeper. Our first test generalizes the suggestion to either reason.", "מגן אברהם מביא את השערת ר׳ לוי בן חביב שאולי גם שלושה או ארבעה מצטרפים כשנותר רוב. הוא עצמו מגביל את ההשוואה לישן אחד. המבחן הראשון שלנו מכליל את ההשערה לשתי הסיבות."]
+    },
+    {
+      "kind": "later",
+      "ref": ["Arukh HaShulchan, OC 55:13", "ערוך השולחן, או״ח נה, יג"],
+      "url": "https://he.wikisource.org/wiki/ערוך_השולחן_אורח_חיים_נה#סימן_נה_סעיף_יג",
+      "quote": "אבל העומדים בתפילה – יוכלו לצרף עד ארבעה",
+      "note": ["Arukh HaShulchan explicitly distinguishes at most one sleeper from up to four still praying. He also says to wake the sleeper in the first instance. We isolate the numerical distinction.", "ערוך השולחן מבחין במפורש בין ישן אחד לכל היותר ובין עד ארבעה שעוד עומדים בתפילה. הוא גם מורה להעיר את הישן לכתחילה. כאן בודדנו את ההבדל המספרי."]
+    }
+  ]
+}

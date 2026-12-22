@@ -1,0 +1,27 @@
+{
+  "id": "yd-381-3",
+  "summary": ["A mourner describes his own sensitivity. How much does that tell us? Rashi and the Bavli bring verses into the discussion of when mourning begins and how long it lasts. The later question is what evidence supports this particular claim.", "אבל מתאר את רגישותו. מה אפשר ללמוד מדבריו? רש״י והגמרא מביאים פסוקים בדיון על זמנה של האנינות. בהמשך נשאל מה מבסס את טענתו של אדם מסוים."],
+  "sources": [
+    {
+      "kind": "torah", "book": "Deuteronomy", "chapter": 26, "relation": "context",
+      "ref": ["Deuteronomy 26:14", "דברים כו, יד"],
+      "url": "https://he.wikisource.org/wiki/דברים_כו_יד",
+      "quote": "לא אכלתי באני ממנו",
+      "note": ["The speaker declares that he did not eat from the tithe while mourning. Rashi cites these words on Berakhot 16b when discussing the biblical basis for aninut, the initial state of mourning. The verse says nothing about bathing.", "בווידוי המעשר האדם מעיד שלא אכל מן המעשר באנינות. רש״י בברכות טז ע״ב מצטט את הדברים בדיון על מקור האנינות בתורה. הפסוק אינו עוסק ברחיצה."]
+    },
+    {
+      "kind": "tanakh", "book": "Amos", "chapter": 8, "relation": "derivation",
+      "ref": ["Amos 8:10", "עמוס ח, י"],
+      "url": "https://he.wikisource.org/wiki/עמוס_ח_י",
+      "quote": "ואחריתה כיום מר",
+      "note": ["Amos describes a day of grief. In explaining Rabban Gamliel’s view, the Bavli cites the word “day” to distinguish the following night. The verse supplies no test of sensitivity.", "עמוס מתאר יום של אבל. בהסבר דעתו של רבן גמליאל הגמרא נסמכת על המילה ״יום״ כדי להבחין בין היום ללילה שאחריו. בפסוק אין מבחן לרגישות."]
+    },
+    {
+      "kind": "early", "relation": "discussion",
+      "ref": ["Mishnah Berakhot 2:6", "משנה ברכות ב, ו"],
+      "url": "https://he.wikisource.org/wiki/משנה_ברכות_ב_ו",
+      "quote": "איני כשאר כל אדם, אסטניס אני",
+      "note": ["Rabban Gamliel bathed on the first night after his wife died. When his students asked how this fit his own teaching, he explained that he was unusually sensitive. What would another mourner need to show?", "רבן גמליאל רחץ בלילה הראשון לאחר מות אשתו. תלמידיו שאלו כיצד הדבר מתיישב עם מה שלימד אותם, והוא השיב שהוא אסטניס. מה יידרש מאבל אחר שיטען כך?"]
+    }
+  ]
+}

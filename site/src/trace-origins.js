@@ -2,7 +2,7 @@
 // Biblical and rabbinic starting points retain their own addresses. Existing
 // URLs for Gemara, Rishonim, code, and Lean examples keep their old indices.
 const traceOrigins=(()=>{
- const names={Genesis:'בראשית',Exodus:'שמות',Leviticus:'ויקרא',Numbers:'במדבר',Deuteronomy:'דברים',Isaiah:'ישעיהו',Jeremiah:'ירמיהו',Psalms:'תהלים'}
+ const names={Genesis:'בראשית',Exodus:'שמות',Leviticus:'ויקרא',Numbers:'במדבר',Deuteronomy:'דברים',Isaiah:'ישעיהו',Jeremiah:'ירמיהו',Amos:'עמוס',Psalms:'תהלים'}
  const relation={
   derivation:['Text used in a derivation','מקור לדרשה'],
   foundation:['Foundation','יסוד הדין'],
@@ -43,7 +43,7 @@ const traceOrigins=(()=>{
  }
  function buttons(bible,d,selected){
   return `<div class="tt-era or-era"><b>${t('Tanakh','תנ״ך')}</b><small>${t('Biblical sources','מקרא')}</small></div>`+bible.map(({book,paths,y})=>
-   `<button data-book="${book}" class="tt-node or-book ${paths.includes(d)?'tt-in':''}" style="top:${y/4}%" aria-pressed="${selected?.book===book}" title="${name(book)} · ${paths.length} ${t('of 14 studies','מתוך 14 עיונים')}"><i></i><span>${name(book)} <bdi>${paths.length}</bdi></span></button>`).join('')
+   `<button data-book="${book}" class="tt-node or-book ${paths.includes(d)?'tt-in':''}" style="top:${y/4}%" aria-pressed="${selected?.book===book}" title="${name(book)} · ${paths.length} ${t('of 17 studies','מתוך 17 עיונים')}"><i></i><span>${name(book)} <bdi>${paths.length}</bdi></span></button>`).join('')
  }
  function sourceKey(d,k){return /^root\d+$/.test(k)&&d.origin.sources[+k.slice(4)]?+k.slice(4):-1}
  function sources(studies,d,n,topic){

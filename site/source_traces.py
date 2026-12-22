@@ -10,7 +10,8 @@ HERE = Path(__file__).resolve().parent
 TRACES = HERE / "traces"
 ORIGINAL = ("oc-55-16", "oc-197-2", "oc-671-2", "oc-630-9", "yd-110-3",
          "yd-286-6", "eh-31-3", "cm-232-1", "cm-227-12", "cm-363-7")
-ORDER = ORIGINAL + ("cm-7-11", "oc-55-1", "cm-276-2", "cm-190-7")
+ORDER = ORIGINAL + ("cm-7-11", "oc-55-1", "cm-276-2", "cm-190-7",
+                    "oc-55-6", "oc-640-4", "yd-381-3")
 KINDS = ("gemara", "rishon", "bridge", "code", "later")
 
 
@@ -89,6 +90,8 @@ GROUPS = {
     "context": {"Lodging": "cm-363-7", "Posts": "yd-286-6"},
     "remedy": {"Count": "cm-232-1", "Price": "cm-227-12"},
     "information": {"Lights": "oc-671-2", "Wall": "oc-630-9", "Markets": "eh-31-3"},
+    "silence": {"SilentCase": "oc-55-6", "Court": "oc-55-16"},
+    "distress": {"Hut": "oc-640-4", "Mourner": "yd-381-3"},
     "overlap": {"Bench": "cm-7-11", "Quorum": "oc-55-1", "Markets": "eh-31-3"},
 }
 
@@ -115,7 +118,13 @@ def compile_principle(studies, name):
     code, rows = compose(studies, inputs, TRACES / "principles" / (name + ".lean"))
     if not rows or not all(row and all(type(value) is bool for value in row) for row in rows):
         raise ValueError(f"Invalid examples in {name}")
-    return dict(ids=list(inputs.values()), lean=code, rows=rows)
+    data = dict(ids=list(inputs.values()), lean=code, rows=rows)
+    if name in ("silence", "distress"):
+        n, count, width = (5, 9, 4) if name == "silence" else (6, 256, 11)
+        data["rows"], data["choices"] = rows[:n], rows[n:]
+        if len(data["choices"]) != count or any(len(r) != width for r in data["choices"]):
+            raise ValueError(f"Invalid comparison controls for {name}")
+    return data
 
 
 def combined(studies):

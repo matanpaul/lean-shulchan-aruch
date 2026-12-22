@@ -1,0 +1,44 @@
+{
+  "id": "oc-55-6",
+  "summary": [
+    "Ten people are present. Does every one of them have to answer? The Bavli derives the number ten from three verses. A later analogy raises a separate question about someone who cannot respond.",
+    "עשרה נוכחים. האם כולם צריכים לענות? הבבלי לומד את המספר עשרה משלושה פסוקים. בהמשך עולה בדרך ההשוואה שאלה נוספת על מי שאינו יכול לענות."
+  ],
+  "sources": [
+    {
+      "kind": "torah", "book": "Leviticus", "chapter": 22, "relation": "derivation",
+      "ref": ["Leviticus 22:32", "ויקרא כב, לב"],
+      "url": "https://he.wikisource.org/wiki/ויקרא_כב_לב",
+      "quote": "ונקדשתי בתוך בני ישראל",
+      "note": ["“Among” opens the question of how many people make an act of sanctification public. Beit Yosef returns to this verse when discussing a person still praying.", "המילה ״בתוך״ פותחת את הדיון במספר הנדרש לדבר שבקדושה. בית יוסף חוזר אל הפסוק בדיון על מי שעודנו מתפלל."]
+    },
+    {
+      "kind": "torah", "book": "Numbers", "chapter": 16, "relation": "derivation",
+      "ref": ["Numbers 16:21", "במדבר טז, כא"],
+      "url": "https://he.wikisource.org/wiki/במדבר_טז_כא",
+      "quote": "הבדלו מתוך העדה הזאת",
+      "note": ["In the story of Korah, the words “from among” and “congregation” appear together. The Bavli uses them to link the first verse to the next.", "בפרשת קורח ״מתוך״ ו״העדה״ מופיעות זו לצד זו. באמצעותן קושר הבבלי את הפסוק הראשון לפסוק הבא."]
+    },
+    {
+      "kind": "torah", "book": "Numbers", "chapter": 14, "relation": "derivation",
+      "ref": ["Numbers 14:27", "במדבר יד, כז"],
+      "url": "https://he.wikisource.org/wiki/במדבר_יד_כז",
+      "quote": "עד מתי לעדה הרעה הזאת",
+      "note": ["Here the rabbinic reading identifies the congregation with the ten scouts who spoke against the land. Joshua and Caleb are excluded from the twelve.", "בדרשת חז״ל העדה היא עשרת המרגלים שהוציאו את דיבת הארץ. ממניין השנים עשר יוצאים יהושע וכלב."]
+    },
+    {
+      "kind": "early", "relation": "foundation",
+      "ref": ["Mishnah Megillah 4:3", "משנה מגילה ד, ג"],
+      "url": "https://he.wikisource.org/wiki/משנה_מגילה_ד_ג",
+      "quote": "ואין עוברין לפני התיבה",
+      "note": ["The Mishnah lists leading the congregation among acts requiring ten. The list leaves open how to count someone unable to answer.", "המשנה מונה את המעבר לפני התיבה בין הדברים הטעונים עשרה. שאלת צירופו של מי שאינו יכול לענות נשארת פתוחה."]
+    },
+    {
+      "kind": "gemara", "relation": "derivation",
+      "ref": ["Megillah 23b", "מגילה כג ע״ב"],
+      "url": "https://he.wikisource.org/wiki/מגילה_כג_ב",
+      "quote": "מה להלן עשרה אף כאן עשרה",
+      "note": ["The two verbal links establish ten. We now turn to a different discussion that later writers use to ask what participation requires.", "שתי הזיקות הלשוניות מובילות למספר עשרה. כעת נעבור לסוגיה אחרת שממנה למדו פוסקים על טיב ההשתתפות הנדרשת."]
+    }
+  ]
+}

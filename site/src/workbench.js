@@ -148,6 +148,7 @@ const ruleLab=(()=>{
    <div class="wb-line">${link('lab',heading(),'list')}${link(readPath(c.part,c.s,c.k),t('Open in Explorer','פתיחה בעיון'),'book')}</div>
    <h1>${cite(c)}</h1>
    ${reviewLinks(c.part,c.page)}
+   ${traceCommunity.lab(c)}
    <p class="wb-intro">${t('Change a fact or load an example to replace all facts. Matching readings appear in gold.','שנו נתון או טענו דוגמה להחלפת כל הנתונים. קריאות מתאימות מסומנות בזהב.')}</p>
    <details class="wb-source"><summary>${t('Read the passage','קריאת הסעיף')}${c.page.translation?' · עברית / English':''}</summary>
    <div class="parallel" data-mode="both">
@@ -202,6 +203,7 @@ const ruleLab=(()=>{
   }
   document.title=cite(c)+' · '+heading()
   app.innerHTML=caseMarkup(c,model)
+  traceCommunity.wireLab()
   if(comparison)$('.wb-intro').insertAdjacentHTML('afterend',`<p class="wb-info">${t('Shared facts from the comparison are filled in. This page tests the original conditions only.','הנתונים המשותפים הועברו מההשוואה. כאן נבדקים רק התנאים המקוריים.')}</p>`)
   const fields=Array.from(app.querySelectorAll('[data-field]'))
   const results=Array.from(app.querySelectorAll('[data-rule]'))

@@ -1,0 +1,49 @@
+{
+  "id": "oc-640-4",
+  "summary": [
+    "What does it mean to live in a sukkah as you live at home? The Mishnah gives a test for rain. Rav Yosef faces a gust of wind and asks for his things to be moved.",
+    "מה פירוש לגור בסוכה כמו בבית? המשנה קובעת שיעור לגשם. אצל רב יוסף נושבת רוח, והוא מבקש לפנות את כליו."
+  ],
+  "sources": [
+    {
+      "kind": "torah", "book": "Leviticus", "chapter": 23, "relation": "foundation",
+      "ref": ["Leviticus 23:42", "ויקרא כג, מב"],
+      "url": "https://he.wikisource.org/wiki/ויקרא_כג_מב",
+      "quote": "בסכת תשבו שבעת ימים",
+      "note": [
+        "The Torah commands dwelling in booths for seven days. How much discomfort must a person endure there? The verse gives no threshold.",
+        "התורה מצווה לשבת בסוכות שבעה ימים. כמה צער אדם צריך לשאת בסוכה? בפסוק אין לכך שיעור."
+      ]
+    },
+    {
+      "kind": "early", "relation": "discussion",
+      "ref": ["Mishnah Sukkah 2:9", "משנה סוכה ב, ט"],
+      "url": "https://he.wikisource.org/wiki/משנה_סוכה_ב_ט",
+      "quote": "ירדו גשמים, מאימתי מותר לפנות? משתסרח המקפה",
+      "note": [
+        "The Mishnah uses a familiar measure for rain during a meal. Would it spoil the cooked dish? This is the test Abaye will invoke.",
+        "המשנה מציעה מדד מוכר לגשם בשעת הסעודה. האם הגשם יקלקל את התבשיל? לשיעור הזה יחזור אביי."
+      ]
+    },
+    {
+      "kind": "gemara", "relation": "derivation",
+      "ref": ["Sukkah 28b", "סוכה כח ע״ב"],
+      "url": "https://he.wikisource.org/wiki/סוכה_כח_ב",
+      "quote": "תשבו כעין תדורו",
+      "note": [
+        "A baraita reads “dwell” in light of ordinary life at home. It describes bringing fine utensils and bedding into the sukkah. Whose habits set the standard?",
+        "הברייתא דורשת את המילה ״תשבו״ לפי דרך המגורים בבית. היא מתארת העברת כלים נאים ומצעים נאים לסוכה. לפי הרגליו של מי קובעים מהי דרך המגורים?"
+      ]
+    },
+    {
+      "kind": "gemara", "relation": "discussion",
+      "ref": ["Sukkah 26a · Rava", "סוכה כו ע״א · רבא"],
+      "url": "https://he.wikisource.org/wiki/סוכה_כו_א",
+      "quote": "מצטער פטור מן הסוכה",
+      "note": [
+        "Rava allows someone troubled by a bad smell to sleep outside the sukkah. The Gemara distinguishes that person from the attendants, who remain obligated.",
+        "רבא מתיר למי שהריח הרע מצער אותו לישון מחוץ לסוכה. הגמרא מבחינה בין המצטער לבין משמשיו, שנשארים חייבים."
+      ]
+    }
+  ]
+}

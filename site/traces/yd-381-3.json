@@ -1,0 +1,57 @@
+{
+  "id": "yd-381-3",
+  "title": ["When does a mourner’s sensitivity matter?", "מתי מתחשבים ברגישותו של אבל?"],
+  "question": ["A mourner says that going without a bath will cause distress. What would distinguish a preference for cleanliness from the sensitivity described in this passage?", "אבל אומר שאם לא ירחץ יצטער. מה מבדיל בין העדפה לניקיון ובין רגישותו של האסטניס המתואר בסעיף?"],
+  "predicate": ["Does the claim meet this test? Check whether sensitivity is known, cleanliness is habitual, and going without a bath would cause both severe distress and physical symptoms.", "האם הטענה עומדת במבחן? בודקים אם רגישותו של האדם ידועה, אם הוא נוהג בניקיון ואם הימנעות מרחיצה תגרום לו גם צער רב וגם מיחוש גופני."],
+  "models": [
+    ["Accept the claim alone", "די בטענה עצמה"],
+    ["Require all four facts", "נדרשים כל ארבעת הנתונים"]
+  ],
+  "scenarios": [
+    ["Claim with all four facts confirmed", "טענה שכל ארבעת הנתונים תומכים בה"],
+    ["Claim · only established sensitivity is absent", "טענה · רק התנאי של רגישות מוכרת אינו מתקיים"],
+    ["Claim · only habitual cleanliness is absent", "טענה · רק התנאי של הרגלי ניקיון אינו מתקיים"],
+    ["Claim · only severe distress is absent", "טענה · רק התנאי של צער רב אינו מתקיים"],
+    ["Claim · only physical symptoms are absent", "טענה · רק התנאי של מיחוש גופני אינו מתקיים"],
+    ["No claim to assess and none of the four facts", "אין טענה לבדיקה ואף תנאי אינו מתקיים"]
+  ],
+  "discovery": ["An unanswered question differs from a negative answer. With three facts confirmed, leaving the fourth open allows both outcomes. Lean proves exactly when more information could change the answer. At least one fact must be unknown and none can already be false.", "יש הבדל בין שאלה פתוחה לתשובה שלילית. כששלושה תנאים מתקיימים והרביעי אינו ידוע, שתי התוצאות אפשריות. Lean מוכיח שמידע נוסף עשוי לשנות את התוצאה בדיוק כשחסר לפחות נתון אחד ואין תנאי שכבר ידוע שאינו מתקיים."],
+  "limit": ["The first test is a shortcut. Following @cohenaba770’s proposal in issue #2, we model four conditions separately. The examples use definite answers. The proof also handles missing information. A claim defines what we assess. We infer no duty to declare it and draw no conclusion about other grounds for bathing.", "המבחן הראשון הוא קיצור דרך. בעקבות ההצעה של @cohenaba770 בדיון מס׳ 2 בדקנו ארבעה תנאים בנפרד. בדוגמאות כל הנתונים ידועים ובהוכחה נבדק גם מידע חסר. הטענה מגדירה מה אנו בודקים. אין מכאן חובה להצהיר על הרגישות או מסקנה לגבי היתרים אחרים לרחיצה."],
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Berakhot 16b", "ברכות טז ע״ב"],
+      "url": "https://he.wikisource.org/wiki/ברכות_טז_ב",
+      "quote": "ובמקום אסטניס לא גזרו ביה רבנן",
+      "note": ["The Bavli explains Rabban Gamliel’s conduct through his view that aninut at night is rabbinic and that the sages made an exception for an unusually sensitive person. How is that sensitivity recognized?", "הגמרא מסבירה שלדעת רבן גמליאל אנינות לילה היא מדרבנן וחכמים לא גזרו על האסטניס. כיצד מזהים אדם כזה?"]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rashi on Berakhot 16b", "רש״י, ברכות טז ע״ב"],
+      "url": "https://he.wikisource.org/wiki/ברכות_טז_ב#רש\"י",
+      "quote": "וכתיבא אנינות באורייתא דכתיב לא אכלתי באוני ממנו",
+      "note": ["Rashi brings Deuteronomy into the discussion. He explains why Rabban Gamliel distinguishes the day of death from the night that follows and notes that the status of the night is disputed.", "רש״י מביא את הפסוק מדברים. הוא מסביר את ההבחנה של רבן גמליאל בין יום המיתה ללילה שאחריו ומציין שמעמד הלילה שנוי במחלוקת."]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Tosafot on Berakhot 16b", "תוספות, ברכות טז ע״ב"],
+      "url": "https://he.wikisource.org/wiki/ברכות_טז_ב#תוספות",
+      "quote": "ואיכא צער אם לא היה רוחץ",
+      "note": ["Tosafot ask what bathing accomplishes. They distinguish relieving distress from bathing for pleasure and discuss other instances of need.", "תוספות בוחנים את מטרת הרחיצה. הם מבחינים בין מניעת צער ובין רחיצה לתענוג ומביאים דוגמאות נוספות לרחיצה לצורך."]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Tur, Yoreh De’ah 381", "טור יורה דעה שפא"],
+      "url": "https://he.wikisource.org/wiki/טור_יורה_דעה_שפא",
+      "quote": "לאו סכנה ממש אלא מצטער הרבה ובא לידי מיחוש בכך",
+      "note": ["The Tur reports Rav Hai’s warning that a claim alone is insufficient. He then quotes Ramban interpreting Rav Hai’s language of danger as severe distress leading to physical symptoms, even short of actual danger.", "הטור מביא בשם רב האי שלא די בטענה. אחר כך הוא מצטט את הרמב״ן, המפרש את לשון הסכנה של רב האי כצער רב המביא לידי מיחוש, גם בלי סכנה ממש."]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch, YD 381:3", "שולחן ערוך, יו״ד שפא, ג"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_יורה_דעה_שפא_ג",
+      "quote": "שהוא ידוע שהוא אסטניס ומתנהג בנקיות ואם לא ירחץ יצטער הרבה ויבא לידי מיחוש",
+      "note": ["The body of the passage qualifies the permission to wash the whole body. It specifies both what is known of this person’s habits and what would happen without a bath. Our four-part test is one way to read that sentence.", "גוף הסעיף מסייג את ההיתר לרחוץ את כל הגוף. הוא מתאר גם מה ידוע על האדם והרגליו וגם מה יקרה אם יימנע מרחיצה. חלוקת המשפט לארבעה תנאים היא הצעת קריאה שלנו."]
+    }
+  ]
+}

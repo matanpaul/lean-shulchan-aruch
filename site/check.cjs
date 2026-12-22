@@ -11,8 +11,10 @@ function requireScript(file){
  const src=fs.readFileSync(path.join(root,file),'utf8')
  vm.runInContext(file==='app.js'?src.replace(/\nrender\(\)\s*$/, ''):src,ctx,{filename:file})
 }
-for (const file of ['art.js','courtyard.js','plates.js','cases.js','editions.js','explorer.js','rule-engine.js','workbench.js','object-preview.js','affordances.js','compare-art.js','scenes-early.js','scenes-light.js','scenes-land.js','scenes-study.js','scene-hints.js','compare.js','court-readings.js','play.js','gallery.js','study-lamp.js','study-sukkah.js','study-wash.js','oc-studies.js','oc-supplements.js','yd-scenes.js','yd-studies.js','external-scenes.js','external-studies.js','study-catalog.js','studies.js','study-margin.js','home.js','app.js'])requireScript(file)
+for (const file of ['art.js','courtyard.js','plates.js','cases.js','editions.js','explorer.js','rule-engine.js','workbench.js','object-preview.js','affordances.js','compare-art.js','scenes-early.js','scenes-light.js','scenes-land.js','scenes-study.js','scene-hints.js','compare.js','court-readings.js','play.js','gallery.js','study-lamp.js','study-sukkah.js','study-wash.js','oc-studies.js','oc-supplements.js','yd-scenes.js','yd-studies.js','external-scenes.js','external-studies.js','study-catalog.js','studies.js','study-margin.js','home.js','trace-community.js','app.js'])requireScript(file)
 vm.runInContext(`(async()=>{
+assert.equal(normal('איסטניס'),normal('אסטניס'))
+assert.notEqual(normal('אסטניס'),normal('אסטניס בערב פסח'))
 const credits=new Map()
 let translated=0,partial=0,combined=0,count=0,readings=0,refs=0,unresolved=0,states=0
 for(const [p,info] of Object.entries(books)){

@@ -76,9 +76,23 @@ theorem fieldCoverage (n : Nat) (w d : Bool) :
   unfold Field.compareField Field.paymentWithCustom
   cases Field.paymentOnly n <;> cases w <;> cases d <;> decide
 
+theorem silenceCoverage (s : Bool) (n : Nat) :
+    covered SilentCase.results (SilentCase.comparison s n) := by
+  cases s <;> simp [covered, SilentCase.results, SilentCase.comparison, SilentCase.byReason,
+    SilentCase.minority, SilentCase.exactOne] <;> omega
+
+theorem hutCoverage (d o s p i r : Bool) :
+    covered Hut.results (Hut.comparison d o s p i r) := by
+  cases d <;> cases o <;> cases s <;> cases p <;> cases i <;> cases r <;> decide
+
+theorem mournerCoverage (c k l s h : Bool) :
+    covered Mourner.results (Mourner.comparison c k l s h) := by
+  cases c <;> cases k <;> cases l <;> cases s <;> cases h <;> decide
+
 def directions (xs : List Answers) := [xs.contains (true,false), xs.contains (false,true)]
 def census := [Court.results, Table.results, Lights.results, Wall.results, Shops.results,
   Posts.results, Markets.results, Count.results, Price.results, Lodging.results,
-  Bench.results, Quorum.results, Heirs.results, Field.results].map directions
+  Bench.results, Quorum.results, Heirs.results, Field.results,
+  SilentCase.results, Hut.results, Mourner.results].map directions
 theorem reversible : (census.filter (· == [true,true])).length = 2 := by decide
 #eval census

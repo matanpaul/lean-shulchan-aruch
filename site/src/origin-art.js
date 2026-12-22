@@ -88,7 +88,83 @@ function originArt(id,variant=''){
    p('M398 147Q415 90 371 43L389 28Q422 82 409 147Z',metal,light)+
    many(4,j=>many(4-j,i=>g(400+(i-(3-j)/2)*74,138+j*65,berry)))
  }
- const draw={'cm-7-11':bench,'cm-276-2':sisters,'cm-190-7':field,'oc-55-1':cluster}
+ // Nine stars and one crescent above an open prayer book.
+ function siddur(){
+  const emblem=(i,x)=>g(x,50+72*((i-4.5)/4.5)**2,
+   oval(0,0,25,25,shade,gold,2.5)+oval(0,0,21,21,ink,mint,1.4)+
+   (i===9?p('M6 -16A17 17 0 1 0 16 6A16 16 0 0 1 6 -16Z',metal,light,2):
+    p('M0 -16L5 -5L16 0L5 5L0 16L-5 5L-16 0L-5 -5Z',jade,light,2.3)+oval(0,0,4,4,gold)))
+  const page=p('M400 162Q303 113 163 150L91 318Q252 280 400 348Z',jade,light,3.2)+
+   p('M400 156Q289 107 169 141L106 305Q263 274 400 340Z',metal)+
+   many(3,i=>p(`M${119+i*3} ${299-i*6}Q263 ${268-i*5} 400 ${334-i*6}`,'none','#715133',1.8))+
+   p('M400 142Q308 85 182 128L120 282Q273 250 400 315Z','#e6cc98',light,3)+
+   p('M400 142Q386 130 356 124L353 296Q384 305 400 315Z','#b6996b','none')+
+   p('M380 144Q291 102 193 137L142 270Q279 245 379 295Z','none','#775337',2.3)+
+   p('M218 150Q271 137 317 149M217 155Q271 142 317 154','none','#825637',2)+
+   many(8,i=>{
+    const y=171+11*i
+    return p(`M${202-4*i+(i===3||i===7?49:0)} ${y}Q281 ${y-17} 355 ${y+4+i*1.8}`,'none','#654330',3.3)
+   })+medallion(290,144,13)
+  return p('M94 142Q400 -39 706 142','none',mint,2)+many(10,i=>emblem(i,108+i*65))+
+   pair(page)+p('M400 146V340','none','#85633d',3)+
+   p('M309 264L342 272L327 372L312 353L293 363Z',jade,light,2.4)+
+   p('M315 272L303 346L313 341L322 354L335 278','none',gold,2)+medallion(319,299,10)
+ }
+ // Wind loosens pieces of the roof over Rav Yosef’s meal.
+ function shelter(){
+  const beam=(x,y,h)=>g(x,y,p(`M0 0H19V${h}H0Z`,shade,light,2.5)+
+   p(`M5 0V${h}M13 0V${h}`,'none',gold,1.4)+
+   many(2,i=>g(0,i?h-22:20,p('M-3 0H22V10H-3Z',metal))))
+  const frond=p('M-50 1Q-22 -9 42 2L-25 -26L-22 -12L-50 -19Z',jade,mint,1.6)+
+   p('M-50 1L-9 22L-12 12L18 20L42 2Q-12 -7 -50 1Z','#214b45',mint,1.8)+
+   p('M-54 2Q-7 -5 47 4M-24 0L-35 -13M-4 -1L-16 -16M-20 1L-7 11M3 1L17 12','none',gold,1.6)
+  const roof=p('M152 93L277 43H676L614 93Z',jade,mint,3)+
+   many(10,i=>p(`M${163+49*i} 93L${279+43*i} 43`,'none',gold,3))+
+   p('M145 90H611L683 42V60L611 110H145Z',shade,light,3)+
+   many(3,j=>many(7,i=>g(294+60*i-43*j,44+j*24,
+    `<g transform="rotate(${i%2?9:-7})">${frond}</g>`)))
+  const wind=p('M57 168C170 126 212 199 298 172C363 151 288 111 279 147','none',mint,4)+
+   p('M36 193C146 145 236 255 388 174M96 211C199 201 252 253 319 224C356 208 379 220 370 244C364 259 337 253 348 239','none','#c2e4d9',3)
+  const meal=p('M266 295H533L564 325H225ZM225 325H564V342H225Z',shade,light,2.5)+
+   p('M257 342V361H277V342M512 342V361H532V342',metal)+
+   oval(408,303,70,10,ink,gold)+p('M314 261Q407 298 502 261Q480 325 366 299Q332 293 314 261Z',jade,light,3)+
+   oval(408,261,94,17,ink,light,2.5)+oval(408,265,78,11,'#b57845',gold,2)+
+   p('M332 282Q408 309 484 282','none',gold,3)+medallion(408,292,13)
+  const bits=[[351,124,-18],[391,152,20],[433,179,41],[405,205,76],[453,230,-23],[396,254,22],[429,263,-13],[374,266,8]]
+  return p('M179 349L273 272H665L591 349Z','#193333',mint)+
+   p('M274 67H666V272H274Z',hatch,jade,2)+
+   p('M600 88L664 56V274L600 349Z',jade,mint,2)+
+   many(10,i=>p(`M602 ${113+i*23}L670 ${69+i*22}`,'none',mint,1.6))+
+   beam(259,58,214)+beam(656,42,235)+beam(171,89,270)+beam(584,91,268)+
+   roof+wind+meal+bits.map(([x,y,a])=>g(x,y,`<g transform="rotate(${a})">${p('M-13 -4L16 -2L6 4L-15 2Z',metal,light,1.8)}</g>`)).join('')
+ }
+ // A chased copper jug pouring into a low basin.
+ function basin(){
+  const water='#b9e7dc'
+  const jug=p('M37 -84C146 -131 187 -18 84 50L71 31C151 -37 114 -90 38 -60Z',metal,light,3)+
+   p('M40 -71C134 -113 158 -15 79 41','none','#755239',2)+
+   p('M-151 -111Q-128 -118 -102 -94Q-77 -76 -53 -88H47Q28 -41 67 -20C143 28 90 102 41 123H-46C-131 73 -115 3 -68 -27Q-51 -42 -63 -62C-111 -42 -114 -100 -151 -111Z',shade,light,3.2)+
+   p('M-140 -108Q-101 -79 -106 -73Q-92 -60 -61 -76M-50 -71H36M-48 -55H36M-58 -34H48','none',gold,2)+
+   p('M-60 -91H53V-79H-60ZM-53 -50H41V-40H-53ZM-45 118H42L61 132V141H-64V132Z',metal,light,2.4)+
+   oval(-4,-92,56,9,ink,light)+
+   p('M-80 -15Q-8 7 78 -13Q105 4 104 44Q-5 84 -104 44Q-104 10 -80 -15Z',jade,gold,2.4)+
+   p('M-96 4Q-10 30 90 6M-100 33Q-8 72 101 33M-90 73Q-7 103 89 73M-79 88Q-8 113 72 88','none',light,2)+
+   medallion(-72,25,15)+medallion(66,25,15)+medallion(-3,34,40)+
+   p('M-72 5Q-32 27 -59 45M67 4Q32 26 52 46','none',gold,2.5)
+  const stream=p('M338 151C286 157 306 224 279 279Q296 289 317 275C301 225 322 159 361 161Z','#579e98',water,2.4)+
+   p('M341 154C299 159 309 234 290 275M346 159C297 195 317 245 303 278','none',water,3)+
+   many(4,i=>g(i%2?337:274,203+16*i,p('M0 -8Q-10 6 0 8Q10 6 0 -8Z',mint,water,1.5)))
+  return oval(310,357,205,16,ink,mint,1.5)+
+   p('M95 277Q112 341 235 353V363H382V353Q508 344 522 277Z',shade,light,3)+
+   p('M117 306Q310 361 499 306L471 329Q304 373 148 329Z',hatch,gold,2)+
+   oval(309,277,213,33,metal,light,3)+oval(309,277,198,25,ink,light)+
+   oval(309,281,185,20,jade,water,1.5)+oval(296,281,124,13,'none',mint,2)+oval(296,281,70,8,'none',water,2)+
+   medallion(309,331,22)+medallion(189,320,13)+medallion(429,320,13)+
+   stream+g(529,160,`<g transform="rotate(-34)">${jug}</g>`)+
+   p('M256 281Q298 294 337 280M235 273Q208 279 226 284M364 274Q392 281 368 285','none',water,2.5)
+ }
+ const draw={'cm-7-11':bench,'cm-276-2':sisters,'cm-190-7':field,'oc-55-1':cluster,
+  'oc-55-6':siddur,'oc-640-4':shelter,'yd-381-3':basin}
  if(!Object.hasOwn(draw,id))return ''
  const defs=`<linearGradient id="metal"><stop stop-color="#795c31"/><stop offset=".37" stop-color="#ffe4ac"/><stop offset=".82" stop-color="#8d6a38"/><stop offset="1" stop-color="#deba7e"/></linearGradient>
  <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#57533e"/><stop offset="1" stop-color="#17292a"/></linearGradient>

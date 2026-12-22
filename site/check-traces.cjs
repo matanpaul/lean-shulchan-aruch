@@ -19,7 +19,10 @@ const expected={
  'cm-7-11':'11 10 00 00',
  'oc-55-1':'11 10 00 10 11',
  'cm-276-2':'11 00 10 10 10',
- 'cm-190-7':'11 10 10 11 00'
+ 'cm-190-7':'11 10 10 11 00',
+ 'oc-55-6':'11 11 10 11 10 11 10 11 00 00',
+ 'oc-640-4':'11 01 00 00 00 00 00',
+ 'yd-381-3':'11 10 10 10 10 00'
 }
 assert.deepEqual(Array.from(library.meta.traces),Object.keys(expected))
 assert.deepEqual(Array.from(studies,d=>d.id),Object.keys(expected))
@@ -42,7 +45,7 @@ const [before,after,meal]=comparison.choices
 assert.equal(before.filter(k=>meal.includes(k)).join(','),'7')
 assert.equal(after.some(k=>meal.includes(k)),false)
 assert.ok(comparison.lean.endsWith(read('traces/thresholds.lean')))
-console.log('Verified 14 bilingual source chains, all 67 result pairs and both shared-threshold tests.')
+console.log('Verified 17 bilingual source chains, all 90 result pairs and both shared-threshold tests.')
 
 // Check each stop against its citation and each shared hub against the studies.
 ctx.library=library
@@ -60,14 +63,15 @@ for(const d of studies){
     (source.kind==='gemara'?d.id===n.k:source.ref[0].startsWith(n.k))))
  }
 }
-assert.equal(graph.bible.length,8)
-assert.equal(studies.flatMap(d=>d.origin.sources).length,63)
+assert.equal(graph.bible.length,9)
+assert.equal(studies.flatMap(d=>d.origin.sources).length,75)
 for(const d of studies){
  const refs=d.origin.sources.filter(s=>s.kind==='torah'||s.kind==='tanakh')
  for(const s of refs)assert.ok(graph.bible.find(b=>b.book===s.book)?.paths.includes(d))
 }
-assert.deepEqual(Array.from(graph.columns,c=>c.length),[14,5,2,2,4])
+assert.deepEqual(Array.from(graph.columns,c=>c.length),[17,5,2,2,7])
 const references={
+ 'oc-640-4':['טור'],
  'oc-671-2':['רמבם'],'cm-363-7':['רשבא'],'eh-31-3':['רמבם'],'cm-227-12':['רבחסדא','רבא']
 }
 const letters=text=>text.replace(/[^א-ת]/g,'')
@@ -82,13 +86,15 @@ for(const [id,{later,targets}] of Object.entries(timeline.citations)){
  }
 }
 assert.equal(graph.columns[1].find(n=>n.k==='Rambam').studies.length,10)
-assert.equal(graph.columns[3].find(n=>n.k==='Shulchan Aruch').studies.length,14)
-console.log('Verified 72 later timeline stops, 14 paths and shared source groupings.')
+assert.equal(graph.columns[3].find(n=>n.k==='Shulchan Aruch').studies.length,17)
+console.log('Verified 91 later timeline stops, 17 paths and shared source groupings.')
 
 ctx.library=library
 const models=vm.runInContext(read('dist/trace-principles.js')+'\ntracePrinciples',ctx)
 const {principles,directions}=library.traces
 const cases={
+ silence:['1111','1010','1010','1010','0000'],
+ distress:['111','110','011','010','001','000'],
  overlap:['11','10','11','10','11','10'],
  priority:['10','10','10','10','11','11'],
  majority:['0000','1100','1110','1110'],
@@ -122,4 +128,19 @@ for(const [i,d] of studies.entries()){
  assert.deepEqual(Array.from(directions.rows[i]),[expected[d.id].includes('10'),expected[d.id].includes('01')])
 }
 assert.deepEqual(Array.from(studies).filter((d,i)=>directions.rows[i].every(Boolean)).map(d=>d.id),['yd-286-6','cm-363-7'])
-console.log('Verified 5 named references, 6 shared comparisons and the all-study disagreement table.')
+console.log('Verified 6 named references, 8 shared comparisons and the all-study disagreement table.')
+
+assert.equal(graph.columns[2].find(n=>n.k==='Beit Yosef').studies.length,3)
+assert.equal(principles.silence.choices.length,9)
+for(const [i,r] of principles.silence.choices.entries()){
+ const n=i+1
+ assert.deepEqual(Array.from(r),[n<=4,n===1,n<=4,n===1])
+}
+const evidence=principles.distress.choices
+assert.equal(new Set(evidence.map(row=>row.slice(0,8).join())).size,256)
+for(const row of evidence){
+ const [ordinary,sensitive,peers,relief,known,clean,severe,harm]=row
+ assert.deepEqual(Array.from(row.slice(8)),[ordinary&&relief,(ordinary||sensitive&&peers)&&relief,known&&clean&&severe&&harm])
+}
+assert.equal(new Set(evidence.map(row=>row.slice(8).join())).size,6)
+console.log('Verified all nine counts and 256 evidence combinations from Lean.')

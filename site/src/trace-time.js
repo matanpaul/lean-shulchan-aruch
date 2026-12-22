@@ -7,9 +7,12 @@ const traceTime=(()=>{
   'eh-31-3':['Kiddushin','קידושין'],
   'cm-7-11':['Jethro’s judges','דייני יתרו'],
   'oc-55-1':['Ten scouts','עשרת המרגלים'],
+  'oc-55-6':['Silent in prayer','מי שאינם עונים'],
   'oc-55-16':['Two courtyards','שתי חצרות'],
   'cm-276-2':['Five daughters','בנות צלפחד'],
   'oc-671-2':['Hanukkah lights','נרות חנוכה'],
+  'oc-640-4':['Sukkah distress','צער בסוכה'],
+  'yd-381-3':['Mourning','רחיצה באבלות'],
   'oc-630-9':['Sukkah wall','דופן הסוכה'],
   'yd-286-6':['Doorposts','מזוזה'],
   'yd-110-3':['Ten shops','עשר חנויות'],
@@ -20,6 +23,28 @@ const traceTime=(()=>{
  }
  // Short editorial prompts for the cited notes, in the same order as the excerpts.
  const changes={
+  'oc-55-6':[
+   ['Can someone who cannot answer complete ten?','האם מי שאינו עונה משלים לעשרה?'],
+   ['How far does the analogy to a child go?','עד היכן מגיעה ההשוואה לקטן?'],
+   ['Does sleep resemble silent prayer?','האם שינה דומה לתפילה בלחש?'],
+   ['The text describes one person. Is one the limit?','בסעיף נזכר אחד. האם זה הגבול?'],
+   ['Can someone asleep still listen?','האם הישן יכול להקשיב?'],
+   ['What if three or four cannot answer?','מה אם שלושה או ארבעה אינם עונים?'],
+   ['One sleeper or up to four still praying.','ישן אחד או עד ארבעה שעוד מתפללים.']],
+  'oc-640-4':[
+   ['What spoiled Rav Yosef’s meal?','מה קלקל לרב יוסף את הסעודה?'],
+   ['Bits of roofing fell into the food.','פיסות סכך נפלו לתוך האוכל.'],
+   ['What usually causes distress?','ממה רגילים להצטער?'],
+   ['Did the problem arise unexpectedly?','האם הצער בא במקרה?'],
+   ['Would leaving help?','האם היציאה תועיל?'],
+   ['Which group counts?','לפי איזו קבוצה בודקים?'],
+   ['Would all sensitive peers share the reaction?','האם כל אניני הדעת מצטערים בזה?']],
+  'yd-381-3':[
+   ['Why does the first night matter?','מדוע הלילה הראשון חשוב?'],
+   ['Which verse concerns mourning by day?','על איזה פסוק נסמך הדיון באנינות ביום?'],
+   ['Does washing relieve distress or give pleasure?','האם הרחיצה מפיגה צער או גורמת הנאה?'],
+   ['Does illness have to mean danger?','האם צריך חשש לסכנה ממש?'],
+   ['What evidence supports a claim of sensitivity?','מה מבסס את טענת האסטניס?']],
   'cm-7-11':[
    ['Who should judge in the community?','מי ראוי לדון בעירו?'],
    ['Seven qualities in each of three judges.','שבע מידות בכל אחד משלושה דיינים.'],
@@ -110,6 +135,7 @@ const traceTime=(()=>{
  // 'later' is the index of the excerpt in which these names appear.
  // Each target links to the actual passage, even for two Bavli texts at one node.
  const citations={
+  'oc-640-4':{later:4,targets:[2],label:['Rema cites the Tur','הרמ״א מביא את הטור']},
   'oc-671-2':{later:3,targets:[2],label:['Beit Yosef reads Rambam','בית יוסף מפרש את הרמב״ם']},
   'eh-31-3':{later:2,targets:[1],label:['Tur cites Rambam','הטור מביא את הרמב״ם']},
   'cm-363-7':{later:4,targets:[3],label:['Beit Yosef cites Rashba','בית יוסף מביא את הרשב״א']},
@@ -120,6 +146,8 @@ const traceTime=(()=>{
   Rashbam:['Rashbam','רשב״ם'], Rashba:['Rashba','רשב״א'],
   Tur:['Tur','טור'], 'Beit Yosef':['Beit Yosef','בית יוסף'],
   'Shulchan Aruch':['Shulchan Aruch','שולחן ערוך'], Rema:['Rema','רמ״א'],
+  Taz:['Taz','ט״ז'], 'Magen Avraham':['Magen Avraham','מגן אברהם'],
+  'Mishnah Berurah':['Mishnah Berurah','משנה ברורה'],
   'Arukh HaShulchan':['Arukh HaShulchan','ערוך השולחן'],
   'Machatzit HaShekel':['Machatzit HaShekel','מחצית השקל'],
   'Beit Shmuel':['Beit Shmuel','בית שמואל'], Sema:['Sema','סמ״ע']
@@ -261,11 +289,12 @@ const traceTime=(()=>{
  function mount(studies,d,index,share,detail=false,initial=''){
   const root=$('.tt'), net=network(studies)
   const nodes=new Map(net.columns.flat().map(n=>[n.k,n]))
-  let [panel,preferred]=initial.slice(1).split('-')
+  let [panel,preferred,settings]=initial.slice(1).split('-')
   const suffix=(q,choice)=>{
    if(!panel)return ''
    const extra=panel==='principle'&&tracePrinciples.group(q.id,choice)!==tracePrinciples.group(q.id)
-   return '/'+panel+(extra?'-'+choice:'')
+   const state=panel==='principle'&&settings&&choice===preferred&&tracePrinciples.groups(q.id).includes(choice)
+   return '/'+panel+(state?'-'+choice+'-'+settings:extra?'-'+choice:'')
   }
   const save=()=>share(d,index,suffix(d,preferred))
   let full=true
@@ -274,7 +303,7 @@ const traceTime=(()=>{
    const button=root.querySelector('.tt-toggle')
    button.setAttribute('aria-expanded',full)
    button.textContent=full?t('Show one path','למסלול יחיד'):t('Show flow graph','הצגת תרשים הזרימה')
-   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · 14 questions','תרשים זרימה · 14 שאלות'):t('Source timeline','ציר הזמן של המקורות')
+   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · 17 questions','תרשים זרימה · 17 שאלות'):t('Source timeline','ציר הזמן של המקורות')
   }
   function render(focus){
    const x=root.querySelector('.tt-pan')?.scrollLeft||0
@@ -337,6 +366,11 @@ const traceTime=(()=>{
       <button class="ti-see" data-panel="principle">${t('See the proof and its limits','להוכחה ולגבולות ההשוואה')} ${icon('arrow',14)}</button>
      </aside>
     </div>`
+   traceCommunity.wire(root,preferred===principle?settings:'',bits=>{
+    preferred=principle
+    settings=bits
+    save()
+   })
    toggle()
    if(full){
     const pan=root.querySelector('.tt-pan')
@@ -382,7 +416,7 @@ const traceTime=(()=>{
   }
   root.onpointerleave=()=>highlight()
   root.onchange=e=>{
-   if(e.target.matches('select')){preferred=undefined;panel='root0';move(studies.find(q=>q.id===e.target.value),0,'select')}
+   if(e.target.matches('.tt-top select')){preferred=undefined;panel='root0';move(studies.find(q=>q.id===e.target.value),0,'select')}
   }
   root.onclick=e=>{
    const el=e.target.closest('a,button,[data-panel]')
@@ -428,6 +462,7 @@ const traceTime=(()=>{
     if(el.matches('.tt-citation,.or-continue'))root.querySelector('.tt-read').scrollIntoView({block:'nearest'})
    }
    if(hub){
+    settings=''
     const choices=nodes.get(hub).studies
     const q=choices.includes(d)?d:choices[0]
     if(choices.length>1)panel='shared'
@@ -441,6 +476,7 @@ const traceTime=(()=>{
     move(q,j,'[data-hub="'+hub+'"]')
    }
    if(other&&(!detail||other===d.id)){
+    if(preferred!==el.dataset.group)settings=''
     preferred=tracePrinciples.group(other,el.dataset.group)
     if(el.closest('.ti-excerpt')||panel.startsWith('root'))panel=''
     if(detail&&other===d.id){
