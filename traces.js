@@ -36,11 +36,12 @@ const sourceTraces=(()=>{
  function gallery({studies,comparison},addSix,d,j,panel){
   document.title=title()+' · '+t('Discoveries','תגליות')
   app.innerHTML=`<section class="tr-index gallery">
-   <div class="micro">${t('Discoveries · Fourteen studies','תגליות · ארבעה עשר עיונים')}</div>
+   <div class="micro">${t('Discoveries · Seventeen studies','תגליות · שבעה עשר עיונים')}</div>
    <h1>${title()}</h1>
    <p class="tt-guide">${t('Start with a story, a book or a question. Follow the gold path. Open each passage to see what it contributes and what later readers added.','התחילו בסיפור, בספר או בשאלה. עקבו אחרי הקו הזהוב ופתחו את המקורות כדי לראות מה נלמד מכל אחד ומה הוסיפו הדורות הבאים.')}</p>
+   ${traceCommunity.invites()}
    ${traceOrigins.features()}
-   <section class="tt tt-all" aria-label="${t('Timeline of fourteen questions','ציר הזמן של ארבע עשרה השאלות')}"></section>
+   <section class="tt tt-all" aria-label="${t('Timeline of seventeen questions','ציר הזמן של שבע עשרה השאלות')}"></section>
    <p class="tt-key">${t('The lines follow our reading order. A connection need not imply direct influence. Periods are approximate and spacing is schematic.','הקווים מציינים את סדר הקריאה שהצענו. חיבור בין מקורות אינו מעיד בהכרח על השפעה ישירה. התקופות משוערות והמרווחים אינם לפי קנה מידה.')}</p>
    ${traceTime.census(studies)}
    <section class="tr-feature">
@@ -91,6 +92,7 @@ const sourceTraces=(()=>{
    <section class="tr-heading"><div>
     <a class="micro" href="${href(readPath(part,s,k))}">${icon('book',18)}${cite({part,s,k})}</a>
     <h1>${text(d.title)}</h1><p>${text(d.question)}</p>
+    ${traceCommunity.study(d.id)}
     <div class="tr-actions">
     <button class="tr-graph tr-original" aria-controls="tt-pan">${icon('gallery',17)}${t('Explore the flow graph','לתרשים הזרימה')}</button>
     <button class="tr-jump tr-original">${icon('play',17)}${t('Jump to the Lean comparison','לבדיקה ב־Lean')}</button></div>
@@ -161,7 +163,7 @@ const sourceTraces=(()=>{
   if(turn!==token)return
   const d=data.studies.find(x=>x.id===parts[1])
   const position=q=>/^\d+$/.test(parts[3])&&+parts[3]<q.sources.length?+parts[3]:0
-  const panel=/^(?:shared|citation|principle(?:-[a-z]+)?|root[0-9]{1,2})$/.test(parts.at(-1))?'/'+parts.at(-1):''
+  const panel=/^(?:shared|citation|principle(?:-[a-z]+(?:-[01x]{8}|-[1-9]{2})?)?|root[0-9]{1,2})$/.test(parts.at(-1))?'/'+parts.at(-1):''
   if(!d){
    const q=parts[1]==='map'&&data.studies.find(x=>x.id===parts[2])
    const addSix=parts[1]==='six'||(q&&parts[4]==='six')
@@ -182,6 +184,8 @@ const sourceTraces=(()=>{
   chrome()
   const showGraph=detail(data.studies,d,i,j,entry,custom)
   if(parts[4]==='flow')showGraph()
+  else if(panel.startsWith('/principle')&&$('.ci-experiment'))
+   $('.ti-finding').scrollIntoView({block:'start'})
   if(panel.startsWith('/root')&&traceOrigins.sourceKey(d,panel.slice(1))>=0)
    $('.or-roots').scrollIntoView({block:'start'})
   if(parts[4]==='limit'&&d.id==='cm-7-11'){

@@ -3,6 +3,26 @@
 // build that combines the actual study definitions in separate Lean namespaces.
 const tracePrinciples=(()=>{
  const copy={
+  silence:{
+   title:['Is one the limit?','האם אחד הוא הגבול?'],
+   result:['Compare two people asleep with two still praying. The broad test accepts both cases. The strict test accepts neither. The third accepts only those praying. Lean proves which pairs separate all three tests. The reason must change, and each count must be two, three or four.',
+    'השוו שניים ישנים לשניים שעדיין מתפללים. מבחן המיעוט מקבל את שני המקרים. מבחן היחיד דוחה את שניהם. המבחן השלישי מצרף רק את המתפללים. Lean מוכיח אילו זוגות מבחינים בין שלוש הקריאות. הסיבה חייבת להשתנות ובכל מקרה המספר חייב להיות שניים, שלושה או ארבעה.'],
+   scope:['For every split with people on both sides, the courtyard majority test agrees with counting any silent minority. The last two columns follow Arukh HaShulchan 55:13. The Taz challenges even one sleeper. We keep mixed groups and the cantor’s repetition outside this experiment.',
+    'בכל חלוקה שבה שתי החצרות מאוכלסות, מבחן הרוב בחצרות שקול לצירוף כל מיעוט שאינו עונה. שני הטורים האחרונים לפי ערוך השולחן נה, יג. הט״ז מערער אף על ישן אחד. קבוצות מעורבות וחזרת הש״ץ מחוץ לניסוי.'],
+   question:['Of ten, how many are in the small court or unable to answer?','מתוך עשרה, כמה בקטנה או כמה אינם עונים?'],
+   columns:[['Count','מספר'],['Any minority','כל מיעוט'],['Only one','רק אחד'],['Praying','בתפילה'],['Asleep','בשינה']],
+   cases:['1','2','3','4','5'].map(n=>[n,n])
+  },
+  distress:{
+   title:['Whose discomfort counts?','לפי מי מודדים צער?'],
+   result:['Lean finds six possible patterns out of eight. If the ordinary test passes, the broader sukkah test always passes. For each possible pair, the separate mourning test can still go either way.',
+    'Lean מצא שש תוצאות אפשריות מתוך שמונה. כשמבחן הצער הרגיל מתקיים, גם המבחן המורחב בסוכה מתקיים. בכל אחד מהצירופים האפשריים, התוצאה באבלות יכולה להיות כן או לא.'],
+   scope:['In the sukkah we assume actual, unexpected distress after construction, outside the first-night question. The Rema speaks of usual discomfort. The Taz and Mishnah Berurah also consider sensitive peers. In mourning, the text examines personal evidence before permitting washing. These are separate situations.',
+    'בסוכה הנחנו צער ממשי שבא במפתיע אחרי בנייתה, מחוץ לדיון בלילה הראשון. הרמ״א מדבר על צער רגיל. הט״ז והמשנה ברורה דנים גם באניני הדעת. באבלות נבדקות ראיות אישיות להיתר רחיצה. אלו מצבים נפרדים.'],
+   question:['Six examples. In each, leaving helps and the mourner meets the first three conditions. Only the risk of illness varies within a pair.','שש דוגמאות. בכולן היציאה מקילה והאבל עומד בשלושת התנאים הראשונים. בכל זוג משתנה רק החשש למיחוש.'],
+   columns:[['Who suffers · illness','מי מצטער · מיחוש'],['Usual','רגיל'],['Including peers','כולל אניני דעת'],['Washing','רחיצה']],
+   cases:[['Generally · yes','הכלל · כן'],['Generally · no','הכלל · לא'],['Sensitive group · yes','אניני דעת · כן'],['Sensitive group · no','אניני דעת · לא'],['Individual only · yes','היחיד · כן'],['Individual only · no','היחיד · לא']]
+  },
   overlap:{
    title:['Do the conditions meet in one place?','האם התנאים מתקיימים יחד?'],
    result:['Each quality can appear in two of three judges while no judge has all seven. With eleven people, two counts of ten can overlap in only nine. Lean proves that eleven is the smallest group in which the separate counts can mislead us.',
@@ -81,6 +101,7 @@ const tracePrinciples=(()=>{
     <thead><tr>${c.columns.map(h=>`<th scope="col">${tr(h)}</th>`).join('')}</tr></thead>
     <tbody>${data.rows.map((row,i)=>`<tr><th scope="row">${tr(c.cases[i])}</th>${row.map((value,j)=>`<td>${c.notes?`<small>${tr(c.notes[i][j])}</small>`:''}<b class="${value?'ti-yes':''}">${value?t('Yes','כן'):t('No','לא')}</b></td>`).join('')}</tr>`).join('')}</tbody>
    </table></div>
+   ${traceCommunity.experiment(name)}
    ${sourceTraces.proof(data.lean,'shared-'+name,'ti-proof')}
    </div>`
  }
@@ -93,11 +114,11 @@ const tracePrinciples=(()=>{
    return `<a href="${url}">${tr(d.scenarios[i])} ${icon('arrow',13)}</a>`
   }
   return `<details class="ti-census"><summary>
-   <span class="micro">${t('Across all 14 · Lean','כל 14 העיונים · Lean')}</span>
+   <span class="micro">${t('Across all 17 · Lean','כל 17 העיונים · Lean')}</span>
    <span>${t('Only '+both+' questions can reverse the direction of disagreement','רק ב־'+both+' שאלות המחלוקת יכולה להתהפך')}</span>
    </summary>
-   <p>${t('In Free lodging and Doorposts, each test can say yes while the other says no. In the other twelve studies, one test always implies the other. Lean checks every input to these models. Each link opens a case that witnesses the difference.',
-   'במגורים בחינם ובמזוזה כל אחת מהבדיקות יכולה לענות כן כשהאחרת עונה לא. ב־12 העיונים האחרים תשובה חיובית בבדיקה אחת גוררת תמיד תשובה חיובית בשנייה. Lean בודק את כל הקלטים במודלים. כל קישור פותח מקרה שמדגים את הפער.')}</p>
+   <p>${t('In Free lodging and Doorposts, each test can say yes while the other says no. In the other fifteen studies, one test always implies the other. Lean checks every input to these models. Each link opens a case that witnesses the difference.',
+   'במגורים בחינם ובמזוזה כל אחת מהבדיקות יכולה לענות כן כשהאחרת עונה לא. ב־15 העיונים האחרים תשובה חיובית בבדיקה אחת גוררת תמיד תשובה חיובית בשנייה. Lean בודק את כל הקלטים במודלים. כל קישור פותח מקרה שמדגים את הפער.')}</p>
    <div class="ti-grid"><table class="ti-table">
     <thead><tr><th scope="col">${t('Study','עיון')}</th><th scope="col">${t('Only the first says yes','רק הראשונה עונה כן')}</th><th scope="col">${t('Only the second says yes','רק השנייה עונה כן')}</th></tr></thead>
     <tbody>${studies.map((d,i)=>`<tr class="${rows[i].every(Boolean)?'ti-both':''}"><th scope="row">${topic(d)}<small>${d.models.map(tr).join(' / ')}</small></th>${rows[i].map((yes,j)=>`<td>${yes?witness(d,j):t('Impossible','בלתי אפשרי')}</td>`).join('')}</tr>`).join('')}</tbody>

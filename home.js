@@ -44,7 +44,7 @@ function homePage(start,compare=false){
  <a class="trace-invite" href="${href('trace')}">
   <span class="micro">${t('Discoveries','תגליות')} · ${library.meta.traces.length}</span>
   <div><h2>${t('From the Tanakh to the Shulchan Aruch','מהתנ״ך לשולחן ערוך')}</h2>
-  <p>${t('What connects Jethro’s judges to the ten scouts? Follow fourteen questions through the sources and test the connections in Lean.','מה הקשר בין דייני יתרו לעשרת המרגלים? עקבו אחרי ארבע עשרה שאלות במקורות ובדקו את הקשרים בעזרת Lean.')}</p></div>
+  <p>${t('What connects Jethro’s judges to the ten scouts? Follow seventeen questions through the sources and test the connections in Lean.','מה הקשר בין דייני יתרו לעשרת המרגלים? עקבו אחרי שבע עשרה שאלות במקורות ובדקו את הקשרים בעזרת Lean.')}</p></div>
   ${icon('arrow',26)}
  </a>
  <section class="book-shelf" aria-label="${t('Explore by book','עיון לפי חלק')}">
