@@ -163,7 +163,25 @@ function originArt(id,variant=''){
    stream+g(529,160,`<g transform="rotate(-34)">${jug}</g>`)+
    p('M256 281Q298 294 337 280M235 273Q208 279 226 284M364 274Q392 281 368 285','none',water,2.5)
  }
- const draw={'cm-7-11':bench,'cm-276-2':sisters,'cm-190-7':field,'oc-55-1':cluster,
+ // Midian. A stone well, wooden windlass, suspended bucket and trough.
+ function well(){
+  const course=(y,offset)=>g(400,y,p('M-159 0q159 52 318 0v28q-159 58 -318 0Z',shade,light,2)+
+    many(6,j=>{const x=-147+j*53+offset;return p(`M${x} ${26-(x/159)**2*26}v28`,'none',gold,1.8)}))
+  return sun(603,101,43)+hills()+p('M53 306Q356 245 748 300Q608 398 68 344Z',ink,mint)+
+   pair(p('M264 239V72Q272 54 280 72V239Z',shade,light,3)+p('M270 90V239','none',gold))+
+   p('M239 83H561V98H239Z',metal,light)+pair(oval(271,90,13,13,ink)+oval(271,90,6,6,gold))+
+   many(9,j=>oval(379+5*j,91,5,16,shade,light))+
+   course(298,17)+course(270,0)+course(242,17)+
+   oval(400,239,172,35,metal,light,3)+oval(400,239,143,25,ink,light,2)+
+   oval(400,245,122,16,jade,mint)+oval(400,245,70,8,'none',mint)+
+   p('M400 101V138M370 182Q400 100 430 182','none',light,4)+
+   p('M366 181H434L426 226Q400 237 374 226Z',shade,light,3)+
+   oval(400,181,34,7,ink,light)+p('M371 202Q400 214 429 202M400 230v11','none',light,3)+
+   p('M514 323L575 302L734 317L685 348L521 337Z',shade,light)+
+   p('M514 323L685 337L734 317L725 353L681 373L523 358Z',jade,light,3)+
+   p('M681 373L685 337M539 318L680 330L709 318Z',mint,light)
+ }
+ const draw={well,'cm-7-11':bench,'cm-276-2':sisters,'cm-190-7':field,'oc-55-1':cluster,
   'oc-55-6':siddur,'oc-640-4':shelter,'yd-381-3':basin}
  if(!Object.hasOwn(draw,id))return ''
  const defs=`<linearGradient id="metal"><stop stop-color="#795c31"/><stop offset=".37" stop-color="#ffe4ac"/><stop offset=".82" stop-color="#8d6a38"/><stop offset="1" stop-color="#deba7e"/></linearGradient>

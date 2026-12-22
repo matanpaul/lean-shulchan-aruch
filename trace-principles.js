@@ -25,13 +25,13 @@ const tracePrinciples=(()=>{
   },
   overlap:{
    title:['Do the conditions meet in one place?','האם התנאים מתקיימים יחד?'],
-   result:['Each quality can appear in two of three judges while no judge has all seven. With eleven people, two counts of ten can overlap in only nine. Lean proves that eleven is the smallest group in which the separate counts can mislead us.',
-    'כל מידה יכולה להימצא אצל שניים משלושה דיינים, גם כשלאיש אין את כל השבע. בקרב אחד עשר נוכחים, שתי קבוצות של עשרה יכולות לחלוק רק תשעה אנשים. Lean מוכיח שאחד עשר הוא המספר הקטן ביותר שבו הספירות הנפרדות עלולות להטעות.'],
+   result:['One candidate may be upright and the other learned. Neither passes both of Sema’s checks in CM 8:1. With eleven people, two counts of ten can overlap in only nine. Lean proves that eleven is the smallest group in which the separate counts can mislead us.',
+    'מועמד אחד יכול להיות הגון והשני תלמיד חכם, בלי שאחד מהם יעמוד בשני התנאים של הסמ״ע בחו״מ ח, א. בקרב אחד עשר נוכחים, שתי קבוצות של עשרה יכולות לחלוק רק תשעה אנשים. Lean מוכיח שאחד עשר הוא המספר הקטן ביותר שבו הספירות הנפרדות עלולות להטעות.'],
    scope:['Now consider two markets. One may offer a perutah while only the other is reachable in time. Start with nine qualified people and give two more the same yes/no answers as the markets. Lean proves the two tests match for every such assignment. We compare the shortcut with transport, leaving the visitor interpretation aside.',
     'חשבו על שני שווקים. ייתכן שרק באחד יש שווי פרוטה ורק לשני אפשר להגיע בזמן. מתחילים בתשעה שעומדים בשני התנאים ונותנים לעוד שני אנשים את אותן תשובות כן ולא כמו בשווקים. Lean מוכיח התאמה מלאה לכל צירוף כזה. כאן משווים את קיצור הדרך להובלת הפרי. הקריאה בעניין האורח נשארת מחוץ להשוואה.'],
    question:['What do separate counts miss? The shortcuts are our experiments.','מה מפספסות ספירות נפרדות? קיצורי הדרך הם ניסויים שלנו.'],
    columns:[['Case','מקרה'],['Separate counts','ספירות נפרדות'],['Joint test','בדיקה משותפת']],
-   cases:[['Three judges with all seven','שלושה דיינים בעלי כל השבע'],['A different judge falls short each time','בכל פעם חסרה מידה לדיין אחר'],['The same ten meet both conditions','אותם עשרה עומדים בשני התנאים'],['Ten in each group, nine in both','עשרה בכל קבוצה, תשעה בשתיהן'],['Reachable market offers a perutah','שווי פרוטה בשוק הנגיש'],['Only the distant market offers it','שווי פרוטה רק בשוק שאינו נגיש']]
+   cases:[['One candidate passes both checks','מועמד אחד עומד בשני התנאים'],['Upright and learned are different people','האדם ההגון ותלמיד החכם הם שני אנשים שונים'],['The same ten meet both conditions','אותם עשרה עומדים בשני התנאים'],['Ten in each group, nine in both','עשרה בכל קבוצה, תשעה בשתיהן'],['Reachable market offers a perutah','שווי פרוטה בשוק הנגיש'],['Only the distant market offers it','שווי פרוטה רק בשוק שאינו נגיש']]
   },
   priority:{
    title:['Can a larger number settle the question?','האם מספר גדול יותר מכריע את השאלה?'],

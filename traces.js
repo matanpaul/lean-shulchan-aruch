@@ -77,10 +77,12 @@ const sourceTraces=(()=>{
  }
  function verdict(d,i){
   const [a,b]=d.results[i]
-  return `<div class="tr-outcomes">${d.models.map((model,j)=>`<div><span>${text(model)}</span><strong>${d.results[i][j]?t('Yes','כן'):t('No','לא')}</strong></div>`).join('')}</div>
+  const answer=v=>d.id==='cm-7-11'?(v?t('Barred','מנוע מלחזור'):t('May withdraw','רשאי לחזור')):(v?t('Yes','כן'):t('No','לא'))
+  return `<div class="tr-outcomes">${d.models.map((model,j)=>`<div><span>${text(model)}</span><strong>${answer(d.results[i][j])}</strong></div>`).join('')}</div>
   <p class="tr-status">${a===b?t('The tests agree here','כאן התוצאות זהות'):t('This case separates the tests','כאן התוצאות שונות')}</p>`
  }
  function detail(studies,d,i,j,panel,custom){
+  const jethro=d.id==='cm-7-11'
   const ix=studies.indexOf(d),next=studies[(ix+1)%studies.length]
   const {part,s,k}=locationOf(d.id)
   const nextDiff=d.results.findIndex(([a,b])=>a!==b)
@@ -94,28 +96,37 @@ const sourceTraces=(()=>{
     <h1>${text(d.title)}</h1><p>${text(d.question)}</p>
     ${traceCommunity.study(d.id)}
     <div class="tr-actions">
+    ${jethro?`<a class="tr-original js-enter" href="${href('jethro/well')}">${icon('book',17)}${t('Jethro · Start the interactive story','יתרו · לסיפור האינטראקטיבי')}</a>`:''}
     <button class="tr-graph tr-original" aria-controls="tt-pan">${icon('gallery',17)}${t('Explore the flow graph','לתרשים הזרימה')}</button>
-    <button class="tr-jump tr-original">${icon('play',17)}${t('Jump to the Lean comparison','לבדיקה ב־Lean')}</button></div>
+    ${jethro?`<button class="jt-town-link tr-original">${icon('book',17)}${t('Explore public appointments','למינוי דיינים בקהילה')}</button>`:''}
+    <button class="tr-jump tr-original" >${icon('play',17)}${t('Jump to the Lean comparison','לבדיקה ב־Lean')}</button></div>
    </div><figure><div class="tr-art" dir="ltr" aria-hidden="true">${art(d)}</div>
     <figcaption>${library.meta.beyond.includes(d.id)?`<a class="tr-original" href="${href('beyond/'+d.id+'/1')}">${t('Try the illustrated question','לניסוי המאויר')} ${icon('arrow',16)}</a>`:`<a class="tr-original" href="${href(readPath(part,s,k))}">${t('Read the complete text','לקריאת הסעיף')} ${icon('book',16)}</a>`}</figcaption></figure></section>
    <section class="tt tt-one" aria-label="${t('Source timeline','ציר הזמן של המקורות')}"></section>
-   <div class="tr-study">
-    <section><h2>${t('Follow the sources','בעקבות המקורות')}</h2>
+   ${jethro?traceJethro.experiment(d):''}
+   <div class="tr-study${jethro?' jt-study':''}">
+    ${jethro?traceJethro.town():''}
+    <section class="tr-chain"><h2>${t('Follow the sources','בעקבות המקורות')}</h2>
      <ol>${d.sources.map(source).join('')}</ol>
      <a class="tr-original" href="${href(readPath(part,s,k))}">${icon('book',17)}${t('Read the complete se’if','לסעיף המלא')}</a>
     </section>
-    <section class="tr-check"><h2>${t('Test the assumptions','בדיקת ההנחות')}</h2>
-     ${d.id==='cm-7-11'?traceOrigins.bench():''}
+    <section class="tr-check tr-private">
+     ${jethro?`<div class="micro">${t('Private consent · CM 22:1','קבלת בעל דין · חו״מ כב, א')}</div>
+      <h2>${t('A litigant accepts a disqualified judge','בעל דין מקבל עליו דיין פסול')}</h2>
+      <p>${t('Keep the person fixed. Change the number of seats, the timing or the kinyan. A kinyan is a formal act of commitment.','כאן הדיין נשאר פסול. שנו את מספר המושבים שהוא ממלא, את מועד החזרה או את קיומו של קניין, מעשה רשמי של התחייבות.')}</p>`:`<h2>${t('Test the assumptions','בדיקת ההנחות')}</h2>`}
+
      <p>${text(d.predicate)}</p>
      <fieldset id="tr-choice"><legend>${t('Choose a case','בחירת מקרה')}</legend>
       ${d.scenarios.map((scenario,j)=>`<label><input type="radio" name="scenario" value="${j}" ${i===j?'checked':''}><span>${text(scenario)}</span></label>`).join('')}
      </fieldset>
      <div id="tr-verdict" aria-live="polite" aria-atomic="true">${verdict(d,i)}</div>
      <button class="tr-change">${icon('play',16)}<span></span></button>
-     <div class="tr-finding"><h3>${t('What Lean shows','מה מצאנו בעזרת Lean')}</h3>
+     ${jethro?`<div class="tr-finding"><h3>${t('What changes the answer?','מה משנה את התשובה?')}</h3>
+      <p>${t('Of eight possible combinations, only one separates the two readings. A disqualified judge stands in for three, judgment is complete and there was no kinyan. Change any one fact and the two readings agree.','מתוך שמונה צירופים רק אחד מבחין בין שתי הקריאות. דיין פסול בא במקום שלושה, הדין נגמר ולא נעשה קניין. משנים פרט אחד והקריאות מסכימות.')}</p></div>
+      <button class="tr-original jt-back">${t('Compare both judges above','להשוואת שני הדיינים למעלה')} ${icon('arrow',14)}</button>`:`<div class="tr-finding"><h3>${t('What Lean shows','מה מצאנו בעזרת Lean')}</h3>
       <p>${text(d.discovery)}</p></div>
      <h3>${t('Limits of the comparison','גבולות ההשוואה')}</h3>
-     <p>${text(d.limit)}</p>
+     <p>${text(d.limit)}</p>`}
      ${proof(d.lean,d.id)}
     </section>
    </div>${note()}</article>`
@@ -129,24 +140,36 @@ const sourceTraces=(()=>{
    const [a,b]=d.results[i]
    button.querySelector('span').textContent=a===b?t('Show a difference','למקרה שבו התוצאות שונות'):t('Try another case','למקרה אחר')
   }
-  $('.tr-jump').onclick=()=>{
+  if(jethro){
+   $('.jt-town-link').onclick=()=>{
+    panel='/town'
+    sync()
+    $('.jt-town').scrollIntoView({block:'start'})
+   }
+   $('.jt-back').onclick=()=>$('.tr-jump').click()
+   $('.tr-jump').onclick=()=>{
+    panel='/test'
+    sync()
+    $('.jt-controls input').focus({preventScroll:true})
+    $('.jt-lab').scrollIntoView({block:'start'})
+   }
+  }else $('.tr-jump').onclick=()=>{
    select.elements[i].focus({preventScroll:true})
    $('.tr-check').scrollIntoView({block:'start'})
   }
-  function choose(index,bits){
-   i=index
+  function choose(index,bits,target,answers){
+   if(target)panel=target
+   if(index>=0)i=index
    custom=bits
-   select.elements[i].checked=!bits
-   if(bits)for(const radio of select.elements)radio.checked=false
+   for(const radio of select.elements)radio.checked=+radio.value===index
    sync()
-   $('#tr-verdict').innerHTML=verdict(d,i)
+   $('#tr-verdict').innerHTML=index<0?`<p>${t('Using the switches above.','לפי המתגים למעלה.')}</p>`+verdict({...d,results:[answers]},0):verdict(d,i)
    prompt()
   }
-  const setBench=d.id==='cm-7-11'?traceOrigins.wireBench(d,i,custom,choose):null
+  const setCase=jethro?traceJethro.wire(d,i,custom,choose):null
   select.onchange=e=>{
    const index=+e.target.value
-   if(setBench)setBench(index)
-   choose(index,'')
+   choose(index,setCase?setCase(index):'',setCase?'/private':'')
   }
   button.onclick=()=>{
    const [a,b]=d.results[i]
@@ -176,7 +199,7 @@ const sourceTraces=(()=>{
   const j=position(d)
   const intro=parts.length===2
   const i=intro&&d.id==='cm-7-11'?1:/^\d+$/.test(parts[2])&&+parts[2]<d.scenarios.length?+parts[2]:0
-  const custom=d.id==='cm-7-11'&&/^p[01]{21}$/.test(parts[4])?parts[4].slice(1):''
+  const custom=d.id==='cm-7-11'&&/^p[01]{8}$/.test(parts[4])?parts[4].slice(1):''
   const entry=intro?'/root'+(d.id==='cm-7-11'?1:d.id==='oc-55-1'?2:0):panel
   route=intro?'trace/'+d.id:panel?'trace/'+d.id+'/'+i+'/'+j+panel:link(d.id,i,j)
   const {part,s,k}=locationOf(d.id)
@@ -188,10 +211,12 @@ const sourceTraces=(()=>{
    $('.ti-finding').scrollIntoView({block:'start'})
   if(panel.startsWith('/root')&&traceOrigins.sourceKey(d,panel.slice(1))>=0)
    $('.or-roots').scrollIntoView({block:'start'})
-  if(parts[4]==='limit'&&d.id==='cm-7-11'){
-   $('[data-matrix="limit"]').click()
-   $('.tr-jump').click()
-  }else if(parts[4]==='lean')$('.tr-jump').click()
+  if(parts[4]==='lean'||(d.id==='cm-7-11'&&['limit','test'].includes(parts.at(-1))))$('.tr-jump').click()
+  if(d.id==='cm-7-11'&&['town','private'].includes(parts.at(-1))){
+   const target=parts.at(-1)
+   share('trace/'+d.id+'/'+i+'/'+j+(custom?'/p'+custom:'')+'/'+target)
+   $(target==='town'?'.jt-town':'.tr-private').scrollIntoView({block:'start'})
+  }
  }
  return {open,proof}
 })()

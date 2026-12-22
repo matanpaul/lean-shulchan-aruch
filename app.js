@@ -102,7 +102,7 @@ function render(scroll=true){
  const comparison=parts[0]==='compare'&&comparisons.find(c=>c.id===parts[1])
  const study=parts[0]==='study'&&studyById(parts[1])
  view=parts[0]==='beyond'?'beyond':!parts[0]||parts[0]==='home'?'home':parts[0]==='study'?(study?'study':'studies'):parts[0]==='read'?'read':parts[0]==='lab'?'lab':parts[0]==='compare'?(comparison?'compare':'comparisons'):id?'play':'gallery'
- if(parts[0]==='trace')view='trace'
+ if(parts[0]==='trace'||parts[0]==='jethro')view=parts[0]
  const turn=++token
  if(scroll)window.scrollTo(0,0)
  if(view==='home'){
@@ -116,8 +116,9 @@ function render(scroll=true){
   if(section)document.fonts.ready.then(()=>{
    if(turn===token&&route==='home/'+section)$('.home-'+section).scrollIntoView({block:'start'})
   })
- }else if(view==='trace'){
-  sourceTraces.open(parts,turn).catch(e=>{
+ }else if(view==='trace'||view==='jethro'){
+  const reader=view==='jethro'?jethroStudy:sourceTraces
+  reader.open(parts,turn).catch(e=>{
    if(turn===token)app.textContent=t('Could not load the studies. Reload the page.','טעינת העיונים נכשלה. נסו לרענן את העמוד.')
    console.error(e)
   })

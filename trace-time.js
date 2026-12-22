@@ -47,9 +47,17 @@ const traceTime=(()=>{
    ['What evidence supports a claim of sensitivity?','מה מבסס את טענת האסטניס?']],
   'cm-7-11':[
    ['Who should judge in the community?','מי ראוי לדון בעירו?'],
-   ['Seven qualities in each of three judges.','שבע מידות בכל אחד משלושה דיינים.'],
-   ['How should a judge relate to money?','מה צריך להיות יחסו של דיין לממון?'],
-   ['What turns on the words “in each of them”?','מה נלמד מהמילים ״בכל אחד מהם״?']],
+   ['Why does Rambam take us back to the well?','למה הרמב״ם מחזיר אותנו לבאר?'],
+   ['When scholars are scarce, whom must the town still seek?','כשאין חכמים, את מי עדיין צריך לחפש?'],
+   ['Seven qualities in each judge. Where does the cross-reference lead?','שבע מידות בכל דיין. לאן מפנה הסעיף?'],
+   ['Who bears responsibility for an unfit appointment?','מי נושא באחריות למינוי פסול?'],
+   ['Does public consent require a shortage?','האם קבלת הציבור תלויה במחסור?'],
+   ['Can a litigant withdraw after judgment?','האם אפשר לחזור מההסכמה אחרי גמר הדין?'],
+   ['What if one disqualified judge takes the place of three?','מה אם דיין פסול אחד בא במקום שלושה?'],
+   ['Can good conduct compensate for missing knowledge?','האם הגינות יכולה לפצות על חוסר ידע?'],
+   ['How many kinds of defect are there?','כמה סוגי פגם יש כאן?'],
+   ['Can two missing judges count as two defects?','האם חסרונם של שני דיינים נחשב לשני פגמים?'],
+   ['Shakh links public authority to both chapters.','הש״ך קושר את סמכות הציבור לשני הסימנים.']],
   'oc-55-1':[
    ['Two verbal links lead to a group of ten.','שני קשרים לשוניים מובילים לעשרה.'],
    ['Who can be counted among the ten?','מי נכלל בעשרה?'],
@@ -135,6 +143,7 @@ const traceTime=(()=>{
  // 'later' is the index of the excerpt in which these names appear.
  // Each target links to the actual passage, even for two Bavli texts at one node.
  const citations={
+  'cm-7-11':{later:10,targets:[9],label:['Shakh challenges Sema','הש״ך חולק על הסמ״ע']},
   'oc-640-4':{later:4,targets:[2],label:['Rema cites the Tur','הרמ״א מביא את הטור']},
   'oc-671-2':{later:3,targets:[2],label:['Beit Yosef reads Rambam','בית יוסף מפרש את הרמב״ם']},
   'eh-31-3':{later:2,targets:[1],label:['Tur cites Rambam','הטור מביא את הרמב״ם']},
@@ -150,7 +159,7 @@ const traceTime=(()=>{
   'Mishnah Berurah':['Mishnah Berurah','משנה ברורה'],
   'Arukh HaShulchan':['Arukh HaShulchan','ערוך השולחן'],
   'Machatzit HaShekel':['Machatzit HaShekel','מחצית השקל'],
-  'Beit Shmuel':['Beit Shmuel','בית שמואל'], Sema:['Sema','סמ״ע']
+  'Beit Shmuel':['Beit Shmuel','בית שמואל'], Sema:['Sema','סמ״ע'], Shakh:['Shakh','ש״ך']
  }
  const stages=['gemara','rishon','bridge','code','later']
  const periods=[
@@ -205,6 +214,12 @@ const traceTime=(()=>{
   const ref=citations[d.id]
   return ref?[ref.later,...ref.targets].map(i=>key(d,d.sources[i])):[]
  }
+ function passages(d,k,index){
+  const group=d.sources.map((s,j)=>({s,j})).filter(({s})=>key(d,s)===k)
+  if(group.length<2)return ''
+  return `<div class="tt-passages">${group.map(({s,j})=>
+   `<button data-source="${j}" aria-pressed="${j===index}">${esc(tr(s.ref).split(t(', comments',', ס״ק'))[0])}</button>`).join('')}</div>`
+ }
  function connectionInfo(studies,nodes,d,index,jump,principle){
   const current=key(d,d.sources[index]), node=nodes.get(current)
   const hubs=[...nodes.values()].filter(n=>n.studies.length>1&&n.studies.includes(d))
@@ -218,7 +233,7 @@ const traceTime=(()=>{
     <p>${esc(tr(q.sources[i].note))}</p></div>`
   function sharedPanel(){
    const name=tr(names[shared.k])
-   const excerpts=shared.studies.length>3?
+   const excerpts=shared.studies.length>4?
     `<div class="tt-links">${shared.studies.map(q=>jump(q,q.sources.findIndex(s=>key(q,s)===shared.k))).join('')}</div>`:
     `<div class="ti-excerpts">${shared.studies.map(q=>evidence(q,q.sources.findIndex(s=>key(q,s)===shared.k))).join('')}</div>`
    const karo=shared.k==='Beit Yosef'?'Shulchan Aruch':shared.k==='Shulchan Aruch'?'Beit Yosef':null
@@ -229,6 +244,7 @@ const traceTime=(()=>{
     ${karo?`<p>${t('R. Yosef Karo wrote both Beit Yosef and the Shulchan Aruch. Each work has its own count. Glosses by Rema are separate.',
      'רבי יוסף קארו חיבר גם את בית יוסף וגם את השולחן ערוך. כל חיבור נספר בנפרד, והגהות הרמ״א מוצגות בנפרד.')}
      ${other?`<button class="ti-link" data-source="${d.sources.findIndex(s=>key(d,s)===other)}">${tr(names[other])} ${icon('arrow',14)}</button>`:''}</p>`:''}
+    ${passages(d,shared.k,index)}
     ${excerpts}
     <div class="tt-links">${hubs.filter(n=>n!==shared).map(n=>`<button class="ti-link" data-source="${d.sources.findIndex(s=>key(d,s)===n.k)}">${tr(names[n.k])} · ${count(n.studies.length)}</button>`).join('')}</div>`
   }
@@ -257,6 +273,12 @@ const traceTime=(()=>{
  }
  function branches(edges,d){
   const [later,...prior]=citeKeys(d)
+  // Two later commentators can cite each other within one column.
+  const peers=later&&[...new Set(edges.flatMap(e=>[e.from,e.to]))].filter(n=>n.k===later||prior.includes(n.k))
+  const sameEra=peers?.length===2&&peers[0].i===peers[1].i
+  const arc=sameEra?(()=>{const b=peers.find(n=>n.k===later),a=peers.find(n=>n!==b)
+   return `<path class="ti-arrow" data-panel="citation" d="M${a.x} ${a.y} c-42 0 -42 ${b.y-a.y} 0 ${b.y-a.y}"/><path class="ti-head" data-panel="citation" transform="translate(${a.x-31.5} ${(a.y+b.y)/2}) rotate(${b.y>a.y?90:-90})" d="M-6 -5 L6 0 L-6 5 Z"/>`
+  })():''
   return edges.slice().sort((a,b)=>Number(a.studies.includes(d))-Number(b.studies.includes(d))).map(({from:a,to:b,studies})=>{
    const active=studies.includes(d)
    const dx=(b.x-a.x)*.5
@@ -264,7 +286,7 @@ const traceTime=(()=>{
    const named=active&&b.k===later&&prior.includes(a.k)
    const arrow=named?`<path class="ti-arrow" data-panel="citation" d="${path}"/><path class="ti-head" data-panel="citation" transform="translate(${(a.x+b.x)/2},${(a.y+b.y)/2}) rotate(${Math.atan2(b.y-a.y,dx)*180/Math.PI})" d="M-7 -6 L7 0 L-7 6 Z"/>`:''
    return `<path d="${path}" data-paths="${studies.map(q=>q.id).join(' ')}" class="${active?'tt-lit':''}" stroke-width="${active?2.3:1+Math.sqrt(studies.length)*.8}" pathLength="1"/>${arrow}`
-  }).join('')
+  }).join('')+arc
  }
  function diagram(net,d,s,origin,principle){
   const current=key(d,s)
@@ -334,6 +356,7 @@ const traceTime=(()=>{
     <div class="tt-voice" aria-live="polite" aria-atomic="true"><b>${origin?esc(tr(origin.ref)):s.kind==='gemara'?esc(tr(s.ref).split(' ·')[0]):tr(names[current])}</b>${origin?'<bdi dir="rtl" lang="he">'+esc(origin.quote)+'</bdi>':esc(tr(changes[d.id][index]))}</div>
     ${controls}</div>
     <div class="ti-legend"><button class="ti-shared" data-panel="shared">${t('Studies per source','מספר עיונים למקור')}</button><button class="ti-citation" data-panel="citation">${t('Earlier voice → later writer','דעה מוקדמת ← כותב מאוחר')}</button><button class="ti-principle" data-panel="principle">${t('Questions compared in Lean','שאלות שהשווינו ב־Lean')}</button></div>
+    ${d.id==='cm-7-11'?jethroStudy.invite():''}
     <div class="tt-mode"><span class="tt-mode-title"></span><button class="tt-toggle" aria-controls="tt-pan"></button></div>
     <div class="tt-pan" id="tt-pan">${diagram(net,d,s,origin,principle)}</div>
     <small class="tt-swipe">${t('Scroll sideways to follow the paths','גללו לצדדים כדי לעקוב אחר המסלולים')}</small>
@@ -342,11 +365,11 @@ const traceTime=(()=>{
       const group=d.sources.map((source,j)=>({source,j})).filter(x=>x.source.kind===kind)
       if(!group.length)return ''
       return `<div><small>${period(i)}</small><div>${group.map(({source,j})=>
-       `<button data-source="${j}" aria-pressed="${!origin&&index===j}">${source.kind==='gemara'?esc(tr(source.ref).split(' ·')[0]):tr(names[key(d,source)])}${nodes.get(key(d,source)).studies.length>1?` <bdi>${nodes.get(key(d,source)).studies.length}</bdi>`:''}${ref?.later===j?` <i class="ti-symbol">${t('→','←')}</i>`:''}</button>`).join('')}</div></div>`
+       `<button data-source="${j}" aria-pressed="${!origin&&index===j}">${source.kind==='gemara'?esc(tr(source.ref).split(' ·')[0]):d.id==='cm-7-11'&&j>=3?esc(tr(source.ref).split(t(', comments',', ס״ק'))[0]):tr(names[key(d,source)])}${nodes.get(key(d,source)).studies.length>1?` <bdi>${nodes.get(key(d,source)).studies.length}</bdi>`:''}${ref?.later===j?` <i class="ti-symbol">${t('→','←')}</i>`:''}</button>`).join('')}</div></div>`
     }).join('')}</div>
     <div class="ti-bar">${ribbon(info,origin?'':panel)}</div>
     <div class="tt-read">
-     <div aria-live="polite" aria-atomic="true"><h3>${external(s.url,tr(s.ref))} ↗</h3>
+     <div aria-live="polite" aria-atomic="true">${passages(d,current,index)}<h3>${external(s.url,tr(s.ref))} ↗</h3>
       <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote><p>${esc(tr(s.note))}</p>${citation}
       ${last?`<div class="tt-today">
        <div class="micro">${t('Today · Our experiment','היום · הניסוי שלנו')}</div>
@@ -457,9 +480,14 @@ const traceTime=(()=>{
     move(d,Math.max(0,k),'[data-dir="'+dir+'"]')
    }
    if(source){
+    const jumpToReading=el.matches('.tt-citation,.or-continue,.jt-step,.tt-passages button')
     if(!el.matches('.ti-link'))panel=''
     move(d,Number(source),'.tt-line [data-source="'+source+'"]')
-    if(el.matches('.tt-citation,.or-continue'))root.querySelector('.tt-read').scrollIntoView({block:'nearest'})
+    if(jumpToReading){
+     const read=root.querySelector('.tt-read')
+     read.scrollIntoView({block:'nearest'})
+     read.querySelector('h3 a').focus({preventScroll:true})
+    }
    }
    if(hub){
     settings=''

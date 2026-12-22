@@ -81,60 +81,11 @@ const traceOrigins=(()=>{
     <div class="micro">${tr(relation[s.relation])}</div><h3>${external(s.url,tr(s.ref))} ↗</h3>
     <blockquote dir="rtl" lang="he">${esc(s.quote)}</blockquote>
     <p>${tr(s.note)}</p>${heritage}
+    ${d.id==='cm-7-11'?`<div class="jt-steps"><a class="js-enter" href="${href('jethro/well')}">${t('Open the Jethro study','לעיון המלא על יתרו')} ${icon('arrow',16)}</a><a href="${href('trace/cm-7-11/1/7/test')}">${t('Try the two cases in Lean','לשני המקרים ב־Lean')} ${icon('arrow',14)}</a><a href="${href('trace/cm-7-11/1/5/town')}">${t('Test a town’s choice','לבדיקת בחירת הציבור')} ${icon('arrow',14)}</a></div>`:''}
     <button class="or-continue" ${next?'data-origin="'+(n+1)+'"':'data-source="0"'}>${t('Continue to','להמשך')} ${tr((next||d.sources[0]).ref).split(' ·')[0]} ${icon('arrow',14)}</button>
-   </div><aside>${related.length?`<div class="micro">${t('Related passages','מקורות קשורים')}</div>${related.sort(([a],[b])=>a-b).map(x=>x[1]).join('')}`:
+   </div><aside>${d.id==='cm-7-11'?traceJethro.bridge(n):related.length?`<div class="micro">${t('Related passages','מקורות קשורים')}</div>${related.sort(([a],[b])=>a-b).map(x=>x[1]).join('')}`:
     `<div class="micro">${t('Follow this question','בעקבות השאלה')}</div><p>${tr(d.question)}</p><a href="${href('trace/'+d.id+'/0/0/lean')}">${t('Try the Lean comparison','לבדיקה ב־Lean')} ${icon('arrow',14)}</a>`}</aside></div>`:''}
   </section>`
  }
- function bench(){
-  const traits=[['Wisdom','חכמה'],['Humility','ענווה'],['Fear of God','יראה'],['Aversion to gain','שנאת ממון'],['Love of truth','אהבת האמת'],['Public esteem','אהבת הבריות להם'],['Good name','שם טוב']]
-  return `<section class="or-bench"><h3>${t('Build a panel of three','הרכיבו בית דין של שלושה')}</h3>
-   <p>${t('Toggle a quality for a judge. How many boxes can you check while leaving every judge one short?','שנו מידה אצל אחד הדיינים. כמה משבצות אפשר לסמן כך שלכל דיין עדיין תחסר מידה?')}</p>
-   <table class="ti-table"><thead><tr><th>${t('Quality','מידה')}</th>${[1,2,3].map(j=>`<th scope="col">${t('Judge','דיין')} ${j}</th>`).join('')}</tr></thead>
-   <tbody>${traits.map((p,i)=>`<tr><th scope="row">${tr(p)}</th>${[0,1,2].map(j=>`<td><label><input type="checkbox" aria-label="${tr(p)} · ${t('Judge','דיין')} ${j+1}" ${i%3!==j?'checked':''}></label></td>`).join('')}</tr>`).join('')}</tbody></table>
-   <div class="or-presets"><button data-matrix="rotate">${t('Rotate omissions','החסרה בסבב')}</button><button data-matrix="limit">${t('18 of 21','18 מתוך 21')}</button><button data-matrix="all">${t('Check all','סימון הכול')}</button></div>
-   <p class="or-report" aria-live="polite"></p></section>`
- }
- function wireBench(d,initial,custom,changed){
-  const board=$('.or-bench')
-  const cells=[...board.querySelectorAll('input')]
-  const presets=[
-   i=>true,
-   i=>i%3!==Math.floor(i/3)%3,
-   i=>i%3===0,
-   i=>i>=3
-  ]
-  const update=()=>{
-   const min=Math.min(...Array.from({length:7},(_,r)=>cells.slice(r*3,r*3+3).filter(b=>b.checked).length))
-   const total=cells.filter(c=>c.checked).length
-   const complete=[0,1,2].filter(j=>cells.every((b,k)=>k%3!==j||b.checked)).length
-   const [majority,each]=d.results[3-min].map(b=>b?t('Yes','כן'):t('No','לא'))
-   board.querySelector('.or-report').textContent=t(`${total}/21 · All seven qualities in ${complete} of 3 judges. At least two per quality? ${majority}. All seven in each? ${each}.`,`${total}/21 · כל השבע אצל ${complete} מתוך 3 דיינים. לפחות שניים לכל מידה? ${majority}. כל השבע בכל דיין? ${each}.`)
-   return 3-min
-  }
-  const set=(preset,bits='')=>{
-   cells.forEach((c,i)=>c.checked=bits?bits[i]==='1':presets[preset](i))
-   return update()
-  }
-  const edit=()=>{
-   const result=update()
-   const exact=cells.every((c,i)=>c.checked===presets[result](i))
-   changed(result,exact?'':cells.map(c=>Number(c.checked)).join(''))
-  }
-  board.onchange=edit
-  for(const button of board.querySelectorAll('button'))button.onclick=()=>{
-   if(button.dataset.matrix==='limit'){
-    cells.forEach((c,i)=>c.checked=i%3!==Math.floor(i/3))
-    edit()
-    return
-   }
-   const i=button.dataset.matrix==='all'?0:1
-   set(i)
-   changed(i,'')
-  }
-  const result=set(initial,custom)
-  if(custom)changed(result,custom)
-  return set
- }
- return {features,books,lines,buttons,sourceKey,sources,bench,wireBench}
+ return {features,books,lines,buttons,sourceKey,sources}
 })()
