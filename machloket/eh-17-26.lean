@@ -127,13 +127,21 @@ theorem fourthReview :
 -- Fifth review. Checks use current answers. Inferences for study only.
 -- We read Beit Shmuel’s frost exception through the Mas’at Binyamin he cites. Beit Ephraim §14 applies that argument to a delay after recovery. Ice observed after transport cannot establish when freezing began. He treats uncertainty about ice at recovery as a doubtful delay. Beit Shmuel §82 treats doubtful delay strictly. Combining these readings, with no independent marks under §83, we infer that frost and ice seen the next morning alone do not suffice. Noda BiYehudah also distinguishes looking unchanged from proof of timing.
 -- אנו קוראים את חריג הקור של הבית שמואל על פי המשאת בנימין שהוא מביא. בית אפרים בסימן יד מחיל את הסברה על שהייה אחרי הוצאה מהמים. הקרח שנצפה לאחר ההעברה אינו מוכיח מתי החלה הקפיאה. הוא מדמה ספק קפיאה בשעת ההוצאה לספק שהייה. הבית שמואל מחמיר בספק שהייה בס״ק פב. בצירוף שתי הקריאות ובלי סימנים עצמאיים כבס״ק פג הסקנו שאין די בקור ובקרח שנראה למחרת בבוקר. גם הנודע ביהודה מבחין בין מראה שלא השתנה לראיית הזמן.
--- Beit Ephraim ultimately allows reliance with corroboration, including explicit testimony of no swelling. The hypothetical offers only cold and later ice. The timing extension is ours.
--- בית אפרים מצרף לבסוף ראיות נוספות, ובהן עדות מפורשת שלא הייתה נפיחות. כאן נתונים רק הקור והקרח שנראה למחרת. החלת מבחן הזמן היא הסקה שלנו.
+-- Lemberg 1818 · Title page and folios 39a–b (PDF)
+-- לבוב תקע״ח · השער ודף לט משני צדדיו (PDF)
+-- https://matanpaul.github.io/lean-shulchan-aruch/beit-ephraim-1818.pdf
+-- The Lemberg text confirms all three passages. The author permits reliance here with additional testimony and identifying signs. On 39b both copies also read אח״כ (“afterwards”) in the later comparison of doubts. The transcript omits that word. Uncertain freezing and uncertain delay are compared, but differ in weight. Our example lacks that corroboration.
+-- דפוס לבוב מאשר את שלוש המובאות. המחבר מתיר במקרה שלו בצירוף עדות נוספת וסימנים. בשני העותקים בדף לט ע״ב מופיעה גם המילה ״אח״כ״ בהמשך ההשוואה בין הספקות. המילה חסרה בתעתיק. המחבר מדמה ספק קפיאה לספק שהייה אך מבחין בין משקלם. בדוגמה שלנו חסרות הראיות המסייעות.
 -- Beit Shmuel 17:83
 -- Noda BiYehudah I, Even HaEzer 40:5
 -- Noda BiYehudah I, Even HaEzer 40:7
 -- Jerusalem 5720 · EH 17:26, Beit Shmuel §82, center of page width, above Be’er Hetev · PDF 88
 -- Jerusalem 5720 · Beit Shmuel EH 17:82, 42a, upper left, continuation · PDF 89
+-- Beit Ephraim · Lemberg 1818, title page · HebrewBooks 15099, PDF 1
+-- Beit Ephraim · Lemberg 1818, EH §14, 39a, left, ice after transport · HebrewBooks 15099, PDF 85
+-- Beit Ephraim · Lemberg 1818, EH §14, 39b, left, uncertain delay · HebrewBooks 15099, PDF 86
+-- Beit Ephraim · Lemberg 1818, EH §14, 39b, left, supporting testimony · HebrewBooks 15099, PDF 86
+-- Beit Ephraim · Lemberg 1818, EH §14, 39b, left, second copy, further comparison · HebrewBooks 19558, PDF 85
 -- Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 206
 -- Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 209
 -- Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 209

@@ -120,7 +120,7 @@
 .mk-reviewed h3.mk-history{color:var(--muted);font-size:1.18rem;margin-top:1.15rem}
 .mk-reviewed article{margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--hair)}
 .mk-reviewed h3:not([hidden])+div article:first-child{margin-top:0}
-.mk-reviewed :is(.mk-fifth,.mk-fourth,.mk-third,.mk-followup):not(.mk-history) article{border-inline-start:3px solid var(--brass);padding-inline:clamp(.7rem,2vw,1.25rem);background:#0b151980}
+.mk-reviewed :is(.mk-sixth,.mk-fifth,.mk-fourth,.mk-third,.mk-followup):not(.mk-history) article{border-inline-start:3px solid var(--brass);padding-inline:clamp(.7rem,2vw,1.25rem);background:#0b151980}
 .mk-check{padding:.75rem 1rem;margin-block:.7rem;background:var(--tint)}
 .mk-check strong{color:var(--brass);font-size:.93rem}
 .mk-check .mk-test{margin:.15rem 0 0;color:var(--ink)}

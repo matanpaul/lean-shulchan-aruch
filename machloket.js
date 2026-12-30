@@ -18,6 +18,7 @@ const machloket=(()=>{
  const link=(id,i)=>href(path(id,i))
  const filters={q:'',p:'',mode:''}
  const rounds=[
+  {mode:'sixth',key:'sixth',label:['Sixth review','עיון שישי'],panel:'mk-sixth',heading:'mk-sixth-title',marker:'sixth'},
   {mode:'fifth',key:'fifth',label:['Fifth review','עיון חמישי'],panel:'mk-fifth',heading:'mk-fifth-title',marker:'fifth'},
   {mode:'fourth',key:'fourth',label:['Fourth review','עיון רביעי'],panel:'mk-fourth',heading:'mk-fourth-title',marker:'fourth'},
   {mode:'third',key:'third',label:['Third review','עיון שלישי'],panel:'mk-third',heading:'mk-third-title',marker:'third'},
@@ -186,6 +187,7 @@ const machloket=(()=>{
     ${n.test?`<div class="mk-check"><strong>${t('Second test','בדיקה נוספת')}</strong>
      <p class="mk-test">${esc(tr(n.test))}</p></div>`:''}
     ${layer===m[rounds[0].key]&&!n.answer?openEffect(m,mask,n.cells[0][0]):''}
+    ${n.facsimile?`<p><a class="mk-facsimile" href="beit-ephraim-1818.pdf" target="_blank" rel="noopener noreferrer">${tr(n.facsimile)} ${icon('open',15)}</a></p>`:''}
     <details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length+(supplement?1:0)} + ${n.pages.length}</summary>
      <div class="bx-compare">
       ${beyondReview.excerpts(n.texts.map(j=>sources[j]).concat(supplement?[{...supplement,ref:supplement.en}]:[]),t('Digital texts','נוסחים דיגיטליים'))}

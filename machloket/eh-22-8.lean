@@ -37,14 +37,14 @@ end Machloket
 namespace Machloket.eh_22_8
 
 -- With her husband in town, is seclusion with this man permitted? / כשבעלה בעיר, האם מותר לה להתייחד עם איש זה?
--- The seif excludes special familiarity. Binat Adam challenges deterrence at an unknown address, a case left open here for Tosafot. Rashi’s exemption concerns lashes. / הסעיף מוציא מכלל ההיתר מי שגס בה. בינת אדם מקשה על ההרתעה בכתובת לא ידועה, מקרה שנותר פתוח כאן בדעת תוספות. הפטור ברש״י נוגע למלקות.
+-- The seif excludes special familiarity. We read Tosafot’s permission with Binat Adam’s qualification that her husband must know where to find her. Rashi’s exemption concerns lashes. / הסעיף מוציא מכלל ההיתר מי שגס בה. אנו קוראים את היתר התוספות לפי הסייג של בינת אדם שבעלה יודע היכן למצוא אותה. הפטור ברש״י נוגע למלקות.
 -- f0 = Her husband is unaware of her location / בעלה אינו יודע היכן היא
 -- f1 = She and the man grew up together / היא והאיש גדלו יחד
 
 -- Tosafot via Beit Shmuel / תוספות בבית שמואל (reported) · Beit Shmuel 22:12
 -- כשטו' תוס' דליכ' איסור
 def position0 (f0 f1 : Bool) : Answer :=
-  (if f0 then (if f1 then .no else .unknown) else (if f1 then .no else .yes))
+  (if f0 then .no else (if f1 then .no else .yes))
 
 -- Rashi via Ba’er Hetev / רש״י בבאר היטב (reported) · Ba'er Hetev on Shulchan Arukh, Even HaEzer 22:8
 -- ולרש"י אסור ואין לוקין
@@ -64,7 +64,7 @@ def run (mask : Nat) : List Answer :=
 -- Jerusalem 5720 · Pitchei Teshuva 22:7, center, opening lines · PDF 121
 -- Jerusalem 5720 · Beit Shmuel 22:12, upper left · PDF 121
 theorem reviewedAnswers :
-    (run 1)[0]? = some .unknown := by decide
+    (run 1)[0]? = some .no := by decide
 
 -- Further review. Checks use current answers. Inferences for study only.
 -- Chokhmat Adam expressly objects when the husband does not know where she is. Radbaz cites Tosafot for women working away from home with their husbands’ permission. B’Mareh HaBazak distinguishes fear of discovery from a restraint felt anywhere in town. The printed Chelkat Mechokek cites Bach, who follows Rashi’s stricter view. Tosafot never chooses between those two explanations.
@@ -76,7 +76,7 @@ theorem reviewedAnswers :
 -- Bach, Even HaEzer 22:10:1
 -- Jerusalem 5720 · Chelkat Mechokek EH 22:12, first line on right · PDF 121
 theorem furtherReview :
-    (run 1)[0]? = some .unknown := by decide
+    (run 1)[0]? = some .no := by decide
 
 -- Third review. Checks use current answers. Inferences for study only.
 -- Penei Yehoshua uses fear of discovery to defend Rashi. Pitchei Teshuva cites the sukkah case, where Tzafnat Paneach suggests a new bride may lack that fear. Binyan Tziyon suggests Deborah’s husband often left town. The printed Beit Shmuel extends the familiarity exception to an open door. None tells us whether Tosafot require a husband in town to know his wife’s location.
@@ -89,7 +89,7 @@ theorem furtherReview :
 -- Rashi on Sukkah 25b:8:1
 -- Jerusalem 5720 · Beit Shmuel EH 22:13, upper left · PDF 121
 theorem thirdReview :
-    (run 1)[0]? = some .unknown := by decide
+    (run 1)[0]? = some .no := by decide
 
 -- Fourth review. Checks use current answers. Inferences for study only.
 -- Tosafot Shantz and R. Akiva Eiger distinguish ordinary seclusion when the husband is in town from seclusion after a warning. The printed Be’er HaGolah records the stricter reading. Sefer Puah cites disagreement about an unknown location, but assigns neither result to Tosafot on Kiddushin.
@@ -103,7 +103,7 @@ theorem thirdReview :
 -- Sefer Puah, First Volume; Family and Purity, IV Laws of Medical Examination 21:21
 -- Jerusalem 5720 · Be’er HaGolah EH 22:15, upper right · PDF 120
 theorem fourthReview :
-    (run 1)[0]? = some .unknown := by decide
+    (run 1)[0]? = some .no := by decide
 
 -- Fifth review. Checks use current answers. Inferences for study only.
 -- The early Beit Shmuel prints the Tosafot reading in gloss 10, numbered 12 in later editions. Rashi fears an immediate return. In the school case Beit Shmuel allows for a wife’s unexpected visit, a mechanism B’Mareh HaBazak also uses for supervision. That argument depends on access to a known place.
@@ -116,17 +116,27 @@ theorem fourthReview :
 -- B'Mareh HaBazak Volume V 111:12
 -- Beit Shmuel · Dyhernfurth 1689, EH 22, gloss 10, right column · HebrewBooks 8454, p. 59
 theorem fifthReview :
-    (run 1)[0]? = some .unknown := by decide
+    (run 1)[0]? = some .no := by decide
 
--- Hypothetical completions only. Does this row contain opposing answers?
-theorem openEffect_0_1 :
-    (run 1)[0]? = some .unknown ∧
-    opposition ((run 1).set 0 .yes) = true ∧
-    opposition ((run 1).set 0 .no) = false := by decide
+-- Sixth review. Checks use current answers. Inferences for study only.
+-- No, on Binat Adam’s reading of the permission. In the same printed column he cites Yam Shel Shelomoh for Tosafot’s permission in advance, then limits it to her home. At another house her husband does not know where to find her. What deters her is the prospect of his discovering the seclusion and asking questions. His separate defense of Rashi follows. This applies Binat Adam’s qualification to the permissive view. Tosafot and Beit Shmuel do not address the unknown location expressly.
+-- לא, לפי הבנת בינת אדם בהיתר. באותו טור בדפוס הוא מביא בשם ים של שלמה את היתר התוספות לכתחילה ומיד מגבילו לביתה. בבית אחר בעלה אינו יודע היכן למצוא אותה. היא חוששת שיגלה את הייחוד ויחקור אותה. רק אחר כך בא יישוב שיטת רש״י. המודל מחיל את הסייג של בינת אדם על שיטת המתירים. תוספות ובית שמואל לא דנו במפורש במקום שאינו ידוע לבעל.
+-- Binat Adam himself hesitates about one man and one woman. Radbaz invokes Tosafot for women working away from home, but with groups and an open entrance, without saying their whereabouts were unknown. Terumat HaDeshen limits the permission after a warning, a different exception.
+-- בינת אדם עצמו חושש לשיטת רש״י באיש ואישה לבדם. הרדב״ז מביא את התוספות בנשים העובדות מחוץ לביתן, אך שם היו רבים ופתח פתוח ולא נאמר שמקומן נעלם מבעליהן. תרומת הדשן מסייג לאחר קינוי, חריג אחר.
+-- Binat Adam, Shaar Beit haNashim 27:2
+-- Binat Adam, Shaar Beit haNashim 27:3
+-- Yam shel Shelomoh on Kiddushin 4:22:2
+-- Terumat HaDeshen, Part I 244:2
+-- Teshuvot HaRadbaz Volume 3 919:1
+-- Beur HaGra on Shulchan Arukh, Even HaEzer 22:18
+-- Binat Adam · Vilna and Grodno 1828, Shaar Beit HaNashim §27, lower left · HebrewBooks 24603, p. 72
+-- Binat Adam · Vilna and Grodno 1828, end of §27 before §28, upper right · HebrewBooks 24603, p. 73
+theorem sixthReview :
+    (run 1)[0]? = some .no := by decide
 
 theorem checked : certificate 2 run
     [[.yes, .no],
-     [.unknown, .no],
+     [.no, .no],
      [.no, .no],
      [.no, .no]]
     true [0, 0, 0, 0] = true := by decide

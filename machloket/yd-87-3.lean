@@ -37,15 +37,15 @@ end Machloket
 namespace Machloket.yd_87_3
 
 -- For meat in almond milk, does this arrangement meet the reading’s standard for avoiding a misleading appearance? / בבשר בחלב שקדים, האם הסידור עומד בדרישת השיטה למניעת מראית עין?
--- No display means almonds are unavailable. We follow Maharshal’s own later reference to the rim for chicken. His view on beef remains uncertain for almonds inside alone. LaKelal VeLaPerat uses a tentative reading of Rema for beef. / בלי סימן מניחים שאין שקדים. בעוף אנו הולכים לפי ההפניה המאוחרת של המהרש״ל לשפת הקערה. בבשר בהמה לא התבררה דעתו כשיש שקדים בפנים בלבד. בכלל ופרט מובאת קריאה מסופקת ברמ״א לגבי בשר בהמה.
+-- No display means almonds are unavailable. Maharshal names the rim for poultry. We extend this to beef if Shakh’s comparison includes placement. LaKelal VeLaPerat uses a tentative reading of Rema for beef. / בלי סימן מניחים שאין שקדים. המהרש״ל מזכיר את שפת הקערה בעוף. אנו מחילים זאת על בהמה בהנחה שהשוואת הש״ך כוללת את מקום ההנחה. בכלל ופרט מובאת קריאה מסופקת ברמ״א לגבי בשר בהמה.
 -- f0 = Poultry instead of beef / עוף במקום בשר בהמה
 -- f1 = Visible almonds on the rim / שקדים גלויים על שפת הקערה
 -- f2 = Visible almonds in the milk / שקדים גלויים בתוך החלב
 
 -- Maharshal via Taz / מהרש״ל בט״ז (reported) · Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:4
 -- לאסור לאכול בשר עוף בחלב של שקדים אא"כ הניחו משקדים אצלו
-def position0 (f0 f1 f2 : Bool) : Answer :=
-  (if f0 then (if f1 then .yes else .no) else (if f1 then .yes else (if f2 then .unknown else .no)))
+def position0 (_f0 f1 _f2 : Bool) : Answer :=
+  (if f1 then .yes else .no)
 
 -- Rema / רמ״א (reported) · Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:4
 -- משא"כ בבשר עוף בחלב שהוא דרבנן
@@ -109,7 +109,7 @@ def run (mask : Nat) : List Answer :=
 -- Jerusalem 5718 · YD II, p. 378, Shakh 87:6, right · PDF 112
 -- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right · body
 theorem reviewedAnswers :
-    (run 4)[0]? = some .unknown ∧
+    (run 4)[0]? = some .no ∧
     (run 5)[0]? = some .no ∧
     (run 4)[1]? = some .yes ∧
     (run 4)[2]? = some .yes ∧
@@ -142,7 +142,7 @@ theorem reviewedAnswers :
 -- Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 87:10
 -- Jerusalem 5718 · YD II, p. 378, Taz 87:4, left, conclusion · PDF 112
 theorem furtherReview :
-    (run 4)[0]? = some .unknown ∧
+    (run 4)[0]? = some .no ∧
     (run 5)[0]? = some .no ∧
     (run 4)[1]? = some .yes ∧
     (run 4)[2]? = some .yes := by decide
@@ -168,7 +168,7 @@ theorem furtherReview :
 -- Jerusalem 5718 · YD II, p. 378, Taz 87:4, left, approval of Rema · PDF 112
 -- Jerusalem 5718 · YD II, p. 378, Taz 87:5, left, almond milk · PDF 112
 theorem thirdReview :
-    (run 4)[0]? = some .unknown ∧
+    (run 4)[0]? = some .no ∧
     (run 5)[0]? = some .no ∧
     (run 4)[2]? = some .yes := by decide
 
@@ -190,7 +190,7 @@ theorem thirdReview :
 -- Peri Megadim on Yoreh De'ah, Siftei Da'at 87:6:1
 -- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right, closing rationale
 theorem fourthReview :
-    (run 4)[0]? = some .unknown ∧
+    (run 4)[0]? = some .no ∧
     (run 5)[0]? = some .no := by decide
 
 -- Fifth review. Checks use current answers. Inferences for study only.
@@ -221,21 +221,28 @@ theorem fourthReview :
 -- Jerusalem 5718 · YD II, Shakh 87:6, right, Purim setting · PDF 112
 -- Yam Shel Shlomo, Fürth · Chullin 8:102, 84b, left, closing reference to §52
 theorem fifthReview :
-    (run 4)[0]? = some .unknown ∧
+    (run 4)[0]? = some .no ∧
     (run 5)[0]? = some .no := by decide
 
--- Hypothetical completions only. Does this row contain opposing answers?
-theorem openEffect_0_4 :
-    (run 4)[0]? = some .unknown ∧
-    opposition ((run 4).set 0 .yes) = true ∧
-    opposition ((run 4).set 0 .no) = true := by decide
+-- Sixth review. Checks use current answers. Inferences for study only.
+-- Shakh reports Maharshal’s display, then adds in print that Be’er Sheva ruled likewise. Be’er Sheva §17 argues separately for caution with poultry, yet as Mishneh LaMelech quotes him, the same rim requirement applies all the more to beef. Yad Ephraim describes the stricter practice as using the rim “even for poultry”. Reading Shakh’s comparison as covering placement, we apply Maharshal’s §102 rim rule to beef too. Visible almonds in the milk alone fall short.
+-- הש״ך מביא את תיאור ההיכר של המהרש״ל ומוסיף בדפוס שכך פסק גם באר שבע. באר שבע בסימן יז מנמק בנפרד את החשש בעוף, ובכל זאת, כפי שמצטטו המשנה למלך, אותה דרישה להניח בשפה חלה כל שכן בבהמה. יד אפרים מתאר את מנהג המחמירים להניח בשפה ״אפילו בבשר עוף״. בקריאה שלפיה השוואת הש״ך כוללת את מקום ההנחה, אנו מחילים את דין השפה של המהרש״ל בסימן קב גם על בהמה. שקדים גלויים בחלב לבדם אינם מספיקים.
+-- Shakh could mean only that both require a sign. Maharshal counts poultry too as a Torah prohibition in §100, yet §52 singles it out for special concern. He never expressly places almonds for beef.
+-- ייתכן שהש״ך משווה רק בעצם הצורך בהיכר. בסימן ק המהרש״ל רואה גם בעוף איסור תורה, אך בסימן נב הוא מייחד לעוף חשש נוסף. אין בדבריו הוראת מיקום מפורשת בבהמה.
+-- Yad Ephraim on Shulchan Arukh, Yoreh De'ah 87:23
+-- Mishneh LaMelech on Mishneh Torah, Forbidden Foods 6:1:1
+-- Be'er Sheva 17:4
+-- Jerusalem 5718 · YD II, Shakh 87:6, right, addendum after Maharshal · PDF 112
+-- Yam Shel Shlomo, Fürth · Chullin 8:100, 84a, lower left, heading
+theorem sixthReview :
+    (run 4)[0]? = some .no := by decide
 
 theorem checked : certificate 3 run
     [[.no, .no, .yes, .no, .no],
      [.no, .yes, .yes, .no, .no],
      [.yes, .yes, .yes, .yes, .no],
      [.yes, .yes, .yes, .yes, .no],
-     [.unknown, .yes, .yes, .no, .yes],
+     [.no, .yes, .yes, .no, .yes],
      [.no, .yes, .yes, .no, .no],
      [.yes, .yes, .yes, .yes, .yes],
      [.yes, .yes, .yes, .yes, .yes]]
@@ -262,7 +269,7 @@ theorem onePlacementSeparates (rim inside : Bool) :
   cases rim <;> cases inside <;> decide
 
 /-- In 8:102 Maharshal revisits the chicken example of 8:52 and names
-    the rim. We use that location for poultry only. With almonds only
+    the rim. That reference directly concerns poultry. With almonds only
     at the rim this reading also differs from requiring both places. -/
 theorem rimReading (rim inside : Bool) :
     position0 true rim inside = (if rim then .yes else .no) ∧
@@ -270,8 +277,14 @@ theorem rimReading (rim inside : Bool) :
     (position0 true rim inside ≠ conjunction rim inside ↔ rim = true ∧ inside = false) := by
   cases rim <;> cases inside <;> decide
 
+/-- Conditional on reading Shakh’s comparison to Be’er Sheva as including
+    placement, the rim determines the result for both meats. -/
+theorem sharedRim (poultry rim inside : Bool) :
+    position0 poultry rim inside = (if rim then .yes else .no) := by
+  cases poultry <;> cases rim <;> cases inside <;> decide
+
 theorem insideOnly :
-    position0 true false true = .no ∧ position0 false false true = .unknown ∧
+    position0 true false true = .no ∧ position0 false false true = .no ∧
     heading false true = .yes ∧ conjunction false true = .no := by decide
 
 end Machloket.yd_87_3

@@ -113,6 +113,22 @@ theorem fourthReview :
 theorem fifthReview :
     (run 3)[0]? = some .unknown := by decide
 
+-- Sixth review. Checks use current answers. Inferences for study only.
+-- The Venice text of §243 permits residence across a public road. Arukh HaShulchan explains Rema’s rule by the visibility of crossing it. In §222 Terumat HaDeshen discounts a rumor after marriage when deciding whether she may remain married. Yet because the public took the prohibition for granted, he withholds permission unless another authority expressly agrees. In §226 he rejects mere hearsay about betrothal. Neither sets the threshold for keeping former spouses apart.
+-- בדפוס ונציה בסימן רמג מותר לגור משני צדי רשות הרבים. ערוך השולחן מסביר את דברי הרמ״א בכך שהחצייה ניכרת לעוברים ושבים. בפסקים וכתבים רכב תרומת הדשן דוחה קול שלאחר הנישואין לעניין איסורה על בעלה. מאחר שבעיני הציבור כבר הוחזקה באיסור הוא מתנה את ההיתר בהסכמה מפורשת של חכם נוסף. ברכו אינו חושש לקול הברה על קידושין. אין בדבריו שיעור לחשד המחייב הרחקה בין גרושים.
+-- If the suspicion arose solely from permitted business visits to the new husband, Rema’s treatment of discredited testimony favors permission by analogy. The Gra reports a challenge to the proof for visits. If the report instead indicates frequent contact, distance may offer little protection. The Lean download tests both readings. They agree on every other setting.
+-- אם החשד נבע רק מביקורי מסחר מותרים אצל הבעל השני, יש מקום להקל בהיקש לדברי הרמ״א על קול שמקורו בעדויות חסרות תוקף. הגר״א מביא פקפוק אף בראיה להיתר הביקורים. אם החשד מעיד על קשר תכוף, ייתכן שאין די במרחק. בקובץ Lean נבדקות שתי הקריאות. הן מסכימות בכל שאר המצבים.
+-- Shulchan Arukh, Even HaEzer 119:7
+-- Arukh HaShulchan, Even HaEzer 119:28
+-- Beur HaGra on Shulchan Arukh, Even HaEzer 119:20
+-- Terumat HaDeshen, Part II 226:1
+-- Responsa of Rema 12:4
+-- Terumat HaDeshen · Venice 1519, §243, left column · HebrewBooks 11932, p. 272
+-- Pesakim u-Ketavim · Venice 1519, §222, right column · HebrewBooks 11932, p. 80
+-- Pesakim u-Ketavim · Venice 1519, §226, right column · HebrewBooks 11932, p. 83
+theorem sixthReview :
+    (run 3)[0]? = some .unknown := by decide
+
 -- Hypothetical completions only. Does this row contain opposing answers?
 theorem openEffect_0_3 :
     (run 3)[0]? = some .unknown ∧
@@ -125,5 +141,26 @@ theorem checked : certificate 2 run
      [.no, .no],
      [.unknown, .no]]
     true [1, 1, 1, 1] = true := by decide
+
+end Machloket.eh_119_7
+
+namespace Machloket.eh_119_7
+
+/- Two hypothetical ways to apply the visibility rationale of §243.
+   They test what the single suspicion flag leaves unspecified.
+   Neither completion is attributed to Terumat HaDeshen.
+   A negative answer means no clear permission in this test. -/
+def residenceTest (distant suspicion evidenceOfFrequentContact : Bool) : Answer :=
+  if distant && !(suspicion && evidenceOfFrequentContact) then .yes else .no
+
+theorem agreesWhereKnown (distant suspicion contact : Bool)
+    (known : position0 distant suspicion ≠ .unknown) :
+    residenceTest distant suspicion contact = position0 distant suspicion := by
+  cases distant <;> cases suspicion <;> cases contact <;> first | rfl | exact absurd rfl known
+
+theorem missingDistinction (distant suspicion : Bool) :
+    (residenceTest distant suspicion false ≠ residenceTest distant suspicion true ↔
+     position0 distant suspicion = .unknown) := by
+  cases distant <;> cases suspicion <;> decide
 
 end Machloket.eh_119_7

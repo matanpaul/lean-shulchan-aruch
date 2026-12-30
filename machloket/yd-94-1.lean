@@ -37,14 +37,14 @@ end Machloket
 namespace Machloket.yd_94_1
 
 -- After a brief dip of a metal spoon used hot within 24 hours, must the measure cover the entire spoon? / בתחיבה קצרה של כף מתכת בת יומה, האם יש לשער כנגד כולה?
--- Measuring the immersed part treats a dry handle alike on either construction. Radbaz reports stringency even at rivets. A moving hinge would need separate evidence about transfer. / בחישוב החלק שהוכנס, ידית יבשה נשארת בחוץ בשני המבנים. הרדב״ז מביא מנהג להחמיר אף במסמרים. מעבר בציר נע טעון ראיה אחרת.
+-- Assume a fixed metal handle and heat throughout. We count the riveted handle as part of one spoon for the strict view. Radbaz reports stringency even at rivets. A moving hinge would need separate evidence about transfer. / מניחים ידית מתכת קבועה וחום בכל הכף. לדעה המחמירה אנו מחשיבים גם ידית המחוברת במסמרים כחלק מכף אחת. הרדב״ז מביא מנהג להחמיר אף במסמרים. מעבר בציר נע טעון ראיה אחרת.
 -- f0 = Entire spoon immersed instead of just the bowl / כל הכף הוכנסה במקום חלקה הקעור בלבד
 -- f1 = Handle riveted instead of cast in one piece / הידית מחוברת במסמרים במקום יציקה אחת
 
 -- Strict view in Arukh HaShulchan / הדעה המחמירה בערוך השולחן (reported) · Arukh HaShulchan, Yoreh De'ah 94:6
 -- דבכף של מתכת משערים בכולו אף אם תחב מקצתה
-def position0 (f0 f1 : Bool) : Answer :=
-  (if f0 then .yes else (if f1 then .unknown else .yes))
+def position0 (_f0 _f1 : Bool) : Answer :=
+  .yes
 
 -- Arukh HaShulchan / ערוך השולחן (direct) · Arukh HaShulchan, Yoreh De'ah 94:6
 -- מ"מ אינו מוליך בליעתו בכולו
@@ -77,7 +77,7 @@ def run (mask : Nat) : List Answer :=
 -- Jerusalem 5718 · YD II, Pitchei Teshuva 94:3, left · PDF 149
 -- Jerusalem 5718 · YD II, p. 414, YD 94:1, center · PDF 148
 theorem reviewedAnswers :
-    (run 2)[0]? = some .unknown := by decide
+    (run 2)[0]? = some .yes := by decide
 
 -- Further review. Checks use current answers. Inferences for study only.
 -- Prisha reports R. Peretz’s rule for metal. In print Shakh quotes Maharshal excluding a knife handle when the depth of the cut is uncertain. Here the dip depth is known. Magen Avraham worries about residue at rivets, Radbaz asks about absorption and R. Akiva Eiger distinguishes a dip from fire heating. None tells us whether R. Peretz counts release through a dry riveted joint.
@@ -90,7 +90,7 @@ theorem reviewedAnswers :
 -- Jerusalem 5718 · YD II, Shakh 94:28, lower right, quoting Maharshal · PDF 153
 -- Jerusalem 5718 · YD II, Shakh 94:1, upper right · PDF 148
 theorem furtherReview :
-    (run 2)[0]? = some .unknown := by decide
+    (run 2)[0]? = some .yes := by decide
 
 -- Third review. Checks use current answers. Inferences for study only.
 -- Arukh HaShulchan explains that the strict view counts flavor released from above the dip line. Kereti disputes that very transfer. The knife ruling excludes the handle and Rav Pealim quotes a whole-spoon measure when the depth is uncertain. Neither settles whether the strict view carries flavor across a rivet at a known depth.
@@ -102,7 +102,7 @@ theorem furtherReview :
 -- Arukh HaShulchan · YD 98:52, I, p. 9, upper left · PDF 463
 -- Arukh HaShulchan · YD 94:29, I, lower left · PDF 442
 theorem thirdReview :
-    (run 2)[0]? = some .unknown := by decide
+    (run 2)[0]? = some .yes := by decide
 
 -- Fourth review. Checks use current answers. Inferences for study only.
 -- R. Akiva Eiger raises the precise objection that a pinned handle might count as a second utensil even when hot. Yad Avraham argues for release throughout one spoon under certain conditions. Meshiv Davar considers absorption throughout a long knife. Neither identifies the joint as continuous metal for the strict opinion.
@@ -116,7 +116,7 @@ theorem thirdReview :
 -- Arukh HaShulchan · YD 94:6, I, p. 88, left, distinction about release · PDF 438
 -- Arukh HaShulchan · YD 94:1, I, p. 88, upper right, whole-spoon view · PDF 438
 theorem fourthReview :
-    (run 2)[0]? = some .unknown := by decide
+    (run 2)[0]? = some .yes := by decide
 
 -- Fifth review. Checks use current answers. Inferences for study only.
 -- R. Akiva Eiger reads R. Peretz as counting the whole spoon if hot throughout. Yet even pots touching over a fire fall under the separate-vessel rule of the Gra and Arukh HaShulchan. Taking Eiger’s suggestion in the preceding gloss that a pinned handle is a second vessel would exclude it here despite heat. Maharshal quotes R. Peretz, then adopts the competing view. His exclusion of the handle concerns unknown immersion depth.
@@ -131,18 +131,28 @@ theorem fourthReview :
 -- Yam shel Shelomoh on Chullin 7:41:2
 -- Arukh HaShulchan · YD 92:54, I, p. 84, right, dry contact · PDF 434
 theorem fifthReview :
-    (run 2)[0]? = some .unknown := by decide
+    (run 2)[0]? = some .yes := by decide
 
--- Hypothetical completions only. Does this row contain opposing answers?
-theorem openEffect_0_2 :
-    (run 2)[0]? = some .unknown ∧
-    opposition ((run 2).set 0 .yes) = true ∧
-    opposition ((run 2).set 0 .no) = true := by decide
+-- Sixth review. Checks use current answers. Inferences for study only.
+-- We count a permanently riveted metal handle, assuming the whole spoon gets hot. Arukh HaShulchan calls riveted handles “handles of the utensils” in OC 451:26 and treats a fixed handle as part of the utensil for immersion. In §22 he asks what follows if taste travels to a handle. It returns by the same route, as Mishnah Berurah explains for purging. We apply that reasoning to the strict view he reports in YD 94:6. Chatam Sofer rejects counting steam exposure alone.
+-- אנו מצרפים יד מתכת הקבועה במסמרים, בהנחה שכל הכף מתחממת. ערוך השולחן מכנה גם ידות המחוברות במסמרים ״ידות הכלים״ באו״ח תנא כו, ולעניין טבילה דן ביד קבועה כחלק מהכלי. בסעיף כב הוא שואל מה הדין אם הבליעה עוברת ליד. היא חוזרת באותה דרך, כפי שמבאר המשנה ברורה לעניין הגעלה. אנו מיישמים נימוק זה בשיטה המחמירה שהוא מביא ביו״ד צד ו. החתם סופר דוחה צירוף מחמת ההבל בלבד.
+-- Even wood counts for immersion, and the rivet passage concerns cleaning crevices. Neither proves transfer. If the joint separates two utensils as R. Akiva Eiger suggests, heat alone cannot bridge it. R. Peretz does not address rivets expressly.
+-- גם יד עץ נחשבת לעניין טבילה והדיון במסמרים עוסק בניקוי גומות. אין בכך הוכחה למעבר טעם. אם החיבור מפריד בין שני כלים כהצעת רבי עקיבא איגר, אין די בחום. רבנו פרץ אינו מזכיר מסמרים במפורש.
+-- Arukh HaShulchan, Orach Chaim 451:22
+-- Arukh HaShulchan, Orach Chaim 451:26
+-- Arukh HaShulchan, Yoreh De'ah 120:16
+-- Mishnah Berurah 451:69
+-- Responsa Chatam Sofer, Yoreh De'ah 82:9
+-- Arukh HaShulchan · OC III, 451:22, p. 57, lower left · PDF 55
+-- Arukh HaShulchan · OC III, 451:26, p. 58, upper left · PDF 56
+-- Arukh HaShulchan · YD I, 120:16, p. 152, upper left · PDF 606
+theorem sixthReview :
+    (run 2)[0]? = some .yes := by decide
 
 theorem checked : certificate 2 run
     [[.yes, .no, .no, .yes],
      [.yes, .yes, .yes, .yes],
-     [.unknown, .no, .no, .yes],
+     [.yes, .no, .no, .yes],
      [.yes, .yes, .yes, .yes]]
     true [0, 0, 2, 2] = true := by decide
 
