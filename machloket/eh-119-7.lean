@@ -231,4 +231,144 @@ theorem alternative :
     opposition ((run 3).set 0 .yes) = true ∧
     opposition ((run 3).set 0 .no) = false := by decide
 
+/- Separate comparison of preventive distance rules. This does not supply
+   an answer in Terumat HaDeshen's name. "yes" concerns geography alone.
+   No inference about misconduct, permission to visit or authority to evict. -/
+inductive Grounds where
+  | indications | courtFindsSeclusion | specificPair
+
+inductive Area where
+  | roadOnly | sameNeighborhood | separateWithNoContact
+
+def distanceRule (g : Grounds) (a : Area) : Answer :=
+  match g, a with
+  | .indications, _ | _, .roadOnly => .unknown
+  | _, .sameNeighborhood => .no
+  | _, .separateWithNoContact => .yes
+
+def distances : List Answer :=
+  [Grounds.indications, .courtFindsSeclusion, .specificPair].flatMap fun g =>
+    [Area.roadOnly, .sameNeighborhood, .separateWithNoContact].map (distanceRule g)
+
+theorem roadInsufficient (g : Grounds) :
+    distanceRule g .roadOnly = .unknown ∧ homes true true .independentConcern = .unknown := by
+  cases g <;> decide
+
+theorem separateQuestions :
+    distanceRule .specificPair .separateWithNoContact = .yes ∧
+    homes true true .independentConcern = .unknown ∧
+    dealings .independentConcern = .unknown := by decide
+
+/-- In Nachalat Avot EH §31, assuming his corroborating circumstances
+    and denial, can the man be displaced from the shared neighborhood?
+    Bareli's reading permits earlier action when the court finds risk. -/
+inductive Tenancy where
+  | unexpired | renewal
+
+def displacement : Tenancy → Answer
+  | .unexpired => .no
+  | .renewal => .yes
+
+theorem leaseBoundary :
+    displacement .unexpired = .no ∧ displacement .renewal = .yes := by decide
+
+end Machloket.eh_119_7
+
+
+-- EH 119:7 · Additional grounds for separation. Research inferences only.
+-- Do the proposed homes meet the additional separation requirement?
+-- האם הבתים המוצעים עומדים בדרישת ההרחקה הנוספת?
+-- Independent clues only
+-- סימנים עצמאיים בלבד
+-- Court finds seclusion
+-- לבית הדין נראה שהם מתייחדים
+-- Rambam’s rule applies
+-- מתקיים דין הנטען ברמב״ם
+-- Boundaries unknown
+-- רשות הרבים, גבולות לא ידועים
+-- Same neighborhood
+-- אותה שכונה
+-- Separate areas, no contact
+-- שכונות ומבואות נפרדים ללא קשר
+-- Does a public road still suffice?
+-- האם די ברשות הרבים?
+-- Terumat HaDeshen §243 allows the two homes on its own facts. Arukh HaShulchan explains that crossing the road would attract attention. In EH 22:4, however, he calls for separation when a court concludes that the pair meet in private, even without witnesses. He names both a courtyard and a neighborhood.
+-- תרומת הדשן רמג מתיר את המגורים בנסיבות שנשאל עליהן. ערוך השולחן מסביר שחציית הרחוב ניכרת לעוברים ושבים. באה״ע כב, ד הוא דורש הרחקה כשהדיינים מתרשמים שבני הזוג מתייחדים, גם בלי עדים. הוא מזכיר גם חצר וגם שכונה.
+-- If a court finds that private meetings occur despite the crossing, the visibility argument loses its force. Applying that distinction here is our inference. A report with some independent support does not by itself establish that finding.
+-- אם נראה לבית הדין שהשניים מתייחדים למרות החצייה הגלויה, נחלש נימוק ההרתעה. החלת ההבחנה כאן היא הסקה שלנו. חיזוק מסוים לדיווח עדיין אינו קביעה כזאת.
+-- Shulchan Arukh, Even HaEzer 22:2 · במקום שנראה לבית דין דאיכא למיחש לאיסורא צריך להפרישן
+-- Beur HaGra on Shulchan Arukh, Even HaEzer 22:7 · בההיא דדיים אחמתיה ואע"ג שאין עדות
+-- Arukh HaShulchan, Even HaEzer 22:4 · מפרישין אותן שלא ידורו בחצר אחת ובשכונה אחת
+-- Rema · Kraków 1669, EH 22:2, right column · HebrewBooks 43206, p. 68 · ומ״מ במקום שנראה לבית דין דאיכא למיחש לאיסורא צריך להפרישן
+-- Arukh HaShulchan · EH 22:4, upper left · PDF 156 · מפרישין אותן שלא ידורו בחצר אחת ובשכונה אחת
+-- Arukh HaShulchan · EH 119:28, right, the visible crossing · PDF 380 · בהכרח שאחד מהם יעבור דרך רוחב רה״ר
+-- When the allegation concerns this pair
+-- כשהחשד נוגע לשניים האלה
+-- Rambam forbids sharing an alley and appearing in her neighborhood when the man is specifically implicated with her. Migdal Oz connects this to compromising conduct and a persistent report. Maggid Mishneh explains the extension to a whole alley. We test that reading only once its premise is met.
+-- הרמב״ם אוסר על מי שנטען על ערווה לדור עמה במבוי אחד ולהיראות בשכונתה. מגדל עוז מקשר את הדין לדבר מכוער ולקול שאינו פוסק. המגיד משנה מסביר את הרחבת האיסור לכל המבוי. כאן נבדקת הקריאה רק בהנחה שתנאיה מתקיימים.
+-- Raavad questions extending a case involving a mother-in-law to every woman. Former spouses have their own history of familiarity. Even when the homes are sufficiently separate, returning to her neighborhood for visits raises a distinct problem.
+-- הראב״ד מערער על הלימוד מחמותו לכל אישה. בין גרושים יש היכרות קודמת משלהם. גם אם הבתים רחוקים דיים, החזרה לשכונתה לשם ביקורים מעוררת שאלה נפרדת.
+-- Mishneh Torah, Forbidden Intercourse 2:12 · לא ידור עמה במבוי אחד ולא יראה באותה שכונה
+-- Migdal Oz on Mishneh Torah, Forbidden Intercourse 2:12:1 · דמכוער הדבר דאוקימנא בקלא דלא פסיק ולא ידור עמה במבוי
+-- Hasagot HaRa'avad on Mishneh Torah, Forbidden Intercourse 2:12:1 · אם אמרו בחמותו דגייסא ביה מחמת בתה יאמרו באשה אחרת
+-- Maggid Mishneh on Mishneh Torah, Forbidden Intercourse 2:12:1 · מי שנטען עליה דין הוא לאסרו בכל המבוי
+-- Chelkat Mechokek 21:1 · ואם חשוד על אשה פרטית שהי' ערוה לו מתרין בו שלא יעבור על פתח ביתה
+-- Maaseh Rokeach on Forbidden Intercourse 2:12:1 · או הכנסה באותה שכונה תאסר אבל העברה על פתח הבית שריא
+-- Arukh HaShulchan, Even HaEzer 22:3 · על פתח החשודה מלקין אותו
+-- Mishneh Torah · Venice 1550, Issurei Biah 2:12, center · HebrewBooks 11792, p. 179 · לא ידור עמה במבוי אחד ולא יראה באותה שכונה
+-- Chelkat Mechokek · Kraków 1669, EH 21:1, lower right · HebrewBooks 43206, p. 67 · מתרין בו שלא יעבור על פתח ביתה
+-- Arukh HaShulchan · EH 22:3, lower right, limit on punishment · PDF 156 · מיירי בפנויה
+-- What counts as corroboration?
+-- מה נחשב סיוע לטענה?
+-- In Rivash §265 a witness under oath knew only what the complainant told him. The reply rejects punishment on her statement alone yet recommends no communication and no shared neighborhood. In a separate clause the author considers a man already known for suspect conduct. Arukh HaShulchan says to remove him from her neighborhood in that stronger case.
+-- בריב״ש רסה העד נשבע אך ידע רק מה שסיפרה לו המתלוננת. הריב״ש שולל ענישה על סמך דבריה לבדם ובכל זאת ממליץ למנוע דיבור ומגורים בשכונה אחת. בנפרד הוא דן במי שכבר מוחזק כחשוד. במקרה החמור יותר ערוך השולחן כותב להרחיק אותו משכונתה.
+-- A second retelling supplies no independent observation. Be’er Mayim Chaim distinguishes an established reputation from ordinary hearsay. The case concerns pursuit of a married woman. It supplies a comparison for preventive action, without establishing guilt or excluding an entire town.
+-- עד נוסף החוזר על דבריה אינו עד ראייה. באר מים חיים מבחין בין מי שמוחזק כחשוד לבין שמועה בעלמא. התשובה עוסקת במי שנטען שהוא רודף אחרי אשת איש. אפשר ללמוד ממנה על מניעה בלי להסיק אשמה או הרחקה מכל העיר.
+-- Teshuvot HaRivash 265:2 · שלא ידע ולא ראה דבר בכל אלה רק שהיא אמרה לו
+-- Teshuvot HaRivash 265:3 · לבל ידבר עמה מטוב ועד רע וכן שלא ידורו בשכונה אחת
+-- Beit Yosef, Even HaEzer 22:3 · כתב הריב"ש בסי' רס"ה על אשת איש שטענה על איש אחד
+-- Shulchan Arukh, Even HaEzer 178:20 · שלא ידבר עמה כלל ושלא ידורו בשכונה אחת
+-- Beur HaGra on Shulchan Arukh, Even HaEzer 178:24 · ע"א בהכחשה לאו כלום
+-- Arukh HaShulchan, Even HaEzer 178:32 · ולאיים עליו ולהרחיקו משכונתה
+-- Be'er Mayim Chaim on Chafetz Chaim, Part One, The Prohibition Against Lashon Hara, Principle 7 4:1:1 · הרי שלא כתב בשו״ע ואם נשמע בעיר שהוא חשוד על העריות סתם אלא ואם הוא מוחזק בעיניהם
+-- Rivash · Constantinople 1546–47, §265, left column, witness · HebrewBooks 25011, p. 244 · שלא ידע ולא ראה דבר בכל אלה רק שהיא אמרה לו
+-- Rivash · Constantinople 1546–47, §265, lower left, reply · HebrewBooks 25011, p. 244 · לבל ידבר עמה מטוב ועד רע וכן שלא ידורו בשכונה אחת
+-- Arukh HaShulchan · EH 178:32, lower left · PDF 770 · ולאיים עליו ולהרחיקו משכונתה
+-- How the Rosh distinguishes the cases
+-- ההבחנה בתשובות הרא״ש
+-- The 1517 Constantinople printing numbers these replies 15 and 18 in part 32. Vilna numbers them 13 and 15. The first counsels distance even within an alley in a prohibited match. The second separates an earlier report of seclusion from personal knowledge of intercourse and invokes a remarried former wife.
+-- בדפוס קושטא רע״ז התשובות בכלל לב ממוספרות טו ויח. בדפוס וילנה מספריהן יג וטו. בראשונה הרא״ש מצריך זהירות אף במבוי אחד במקום שאמרו שלא יכנוס. בשנייה הוא מבחין בין שמועה על ייחוד לבין ידיעה אישית על ביאה ומדמה לגרושה שנישאה לאחר.
+-- The Gra explicitly connects EH 11:7 to EH 119:7. The Rosh’s examples concern proximity and service in the home. They do not define the reach of a neighborhood across a public road.
+-- הגר״א מפנה במפורש מאה״ע יא, ז לקיט, ז. דוגמאות הרא״ש עוסקות בקרבה ובשירות בבית. אין בהן הגדרה של גבול השכונה משני עברי רשות הרבים.
+-- Teshuvot HaRosh 32:13:2 · אפילו באותו מבוי ראוי שלא תדור כל שכן שלא תשמשנו בביתו
+-- Teshuvot HaRosh 32:15:2 · ואם הוא יודע שבא עליה אסור שתדור בביתו כמו אשה שנתגרשה ונשאת לאחר
+-- Beur HaGra on Shulchan Arukh, Even HaEzer 11:24 · וז"ש בסי' קי"ט ס"ז בהג"ה
+-- Shulchan Arukh, Even HaEzer 11:7 · באותו מבוי לא תדור וכ"ש שלא תשמשנו
+-- Beit Yosef, Even HaEzer 11:5:1 · אותם שאמרו חכמים לא יכנוס אפילו באותה מבוי ראוי שלא תדור
+-- Shulchan Arukh with Chelkat Mechokek · Kraków 1669, EH 11:7, upper left · HebrewBooks 43206, p. 25 · באותו מבוי לא תדור וכ״ש שלא תשמשנו
+-- Rosh · Constantinople 1517, kelal 32, printed §15, right (Vilna §13) · HebrewBooks 11615, p. 136 · מבוי ראוי שלא תדור כ״ש שלא תשמשנו בביתו
+-- Rosh · Constantinople 1517, kelal 32, printed §18, lower left (Vilna §15) · HebrewBooks 11615, p. 136 · נראה לי שמותרת להיות עמו בבית
+-- Rosh · Constantinople 1517, end of printed 32 §18, right (Vilna §15) · HebrewBooks 11615, p. 137 · כמו אשה שנתגרשה ונשאת לאחר
+-- Rosh · Constantinople 1517, colophon, middle · HebrewBooks 11615, p. 384 · נשלמו השאלות תשובות להרב רבינו אשר ז״ל היום שלשה ושלשים לעומר שנת עזרה
+-- Who moves, and when?
+-- מי עובר דירה ומתי?
+-- Nachalat Avot EH §31 considers a married woman’s complaint against a neighbor who denies it. A new neighbor may be barred from moving in. During an unexpired lease the author resists displacing him even with grounds for concern. At renewal, corroborating circumstances can place the burden on him.
+-- נחלת אבות אה״ע לא דן בתלונת אשת איש על שכן המכחיש את דבריה. אפשר למנוע כניסה חדשה לשכונה. בתוך זמן השכירות הוא מתנגד לדחיית האיש מדירתו גם כשיש רגליים לדבר. בתום השכירות, כשיש אומדנה וסיוע לדבריה, האיש הוא שנדחה.
+-- This differs from the ordinary allocation between former spouses in EH 119:11. A restriction on living near each other does not by itself decide who leaves during a lease. R. Ariel Bareli objects that the people in Rivash were already neighbors. He allows a court to require the man to leave when it sees a real risk.
+-- דין זה שונה מסדר הקדימה הרגיל בין גרושים באה״ע קיט, יא. עצם חובת ההרחקה אינה מכריעה מי יצא בתוך תקופת השכירות. הרב אריאל בראלי מקשה שבריב״ש כבר היו שכנים. לדעתו בית הדין רשאי לחייב את האיש לעזוב כשיש חשש עבירה.
+-- R. Ariel Bareli, Compelling a move, p. 128
+-- הרב אריאל בראלי, כפייה על מעבר דירה, עמ׳ 128
+-- https://asif.co.il/wp-content/uploads/2025/12/16.-125-129.pdf#page=4
+-- Chelkat Mechokek 119:27 · אם היו דרים בשכירות או בחצר של שניהם
+-- Beit Shmuel 119:18 · אלא היא והבעל השני נדחי' מפניו
+-- Shulchan Arukh, Even HaEzer 119:11 · מי נדחה מפני מי היא נדחית מפניו ואם היה החצר שלה הוא ידחה מפניה
+-- Arukh HaShulchan, Even HaEzer 119:33 · אם החצר שלה הוא נדחה מפניה
+-- Nachalat Avot · Pressburg 1866, title page · HebrewBooks 1693, p. 1 · שאלות ותשובות נחלת אבות … פרעסבורג
+-- Nachalat Avot · Pressburg 1866, EH §31, fol. 20a, right column, prospective rental · HebrewBooks 1693, p. 45 · אז אסור להשני לשכור ג״כ בשכונה זו
+-- Nachalat Avot · Pressburg 1866, EH §31, fol. 20a, right column, unexpired lease · HebrewBooks 1693, p. 45 · ועדיין לא נשלם זמן השכירות … דאין להאמינה לדחות אותו מדירתו … אף שרגלים לדבר שאומרת אמת
+-- Nachalat Avot · Pressburg 1866, EH §31, fol. 20a, right column, renewal with corroboration · HebrewBooks 1693, p. 45 · וכבר נשלם זמן השכירות … אם יש אומדנא ורגלים לדבר שהיא אומרת אמת … הוא נדחה מפניה
+-- Nachalat Avot · Pressburg 1866, EH §31, fol. 20a, right column, even on denial, in a new rental · HebrewBooks 1693, p. 45 · אף שהוא כופר … והוא נדחה מפניה לענין שכירות הבית בתחילתו
+namespace Machloket.eh_119_7
+theorem publishedDistance :
+    distances = [.unknown, .unknown, .unknown, .unknown, .no, .yes, .unknown, .no, .yes] := by decide
 end Machloket.eh_119_7

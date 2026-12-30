@@ -131,3 +131,15 @@
 .mk-reviewed .mk-head{margin:0}
 .mk-reviewed article>p{color:var(--ink);margin:.5rem 0 .75rem}
 .mk-reviewed summary{cursor:pointer;padding:.7rem 0}
+
+.mk-study-link a{display:inline-flex;align-items:center;gap:.65rem;padding:.7rem 1rem;border:1px solid var(--brass);color:var(--brass)}
+.mk-study-link a:hover{background:var(--panel)}
+.mk-homes .mk-desk fieldset,.mk-homes .mk-path{min-width:0}
+.mk-homes .mk-desk label{display:grid;gap:.3rem}
+.mk-homes select{width:100%;min-width:0;max-width:100%;min-height:46px;font-size:1rem}
+.mk-homes .mk-path p{margin:.5rem 0;line-height:1.5}
+.mk-homes .mk-reviewed article{line-height:1.55}
+.mk-homes .mk-reviewed article>p,.mk-homes .mk-check{max-width:84ch}
+.mk-homes .mk-reviewed h2{margin-top:.65rem;color:var(--brass)}
+.mk-homes .mk-proof{margin-top:1.1rem}
+.mk-homes .mk-check{color:var(--ink)}

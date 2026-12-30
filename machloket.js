@@ -73,7 +73,7 @@ const machloket=(()=>{
   chrome()
   const plates=beyond.plates(),openCount=all.filter(d=>hasOpen(models[d.id])).length
   const search=all.map(d=>normal([d.id,cite(d),cite(d,true),plates[d.id][0],...models[d.id].ask,...(d.review.recheck?.scans||[]).flatMap(s=>[s.en,s.he]),models[d.id].extra?.he,
-   ...rounds.flatMap(r=>reviewTerms(models[d.id][r.key])),
+   ...rounds.flatMap(r=>reviewTerms(models[d.id][r.key])),...reviewTerms(models[d.id].residence),
    ...models[d.id].rules.flatMap(r=>r.slice(0,2)),...d.review.sources.map(s=>s.ref+' '+s.he),models[d.id].extra?.ref].join(' ')))
   const prior=library.beyond.filter(d=>d.review?.views.length&&!models[d.id])
   app.innerHTML=`<div class="mk">
@@ -193,8 +193,19 @@ const machloket=(()=>{
    ${n.comparison.map(pair=>`<p>${tr(pair)}</p>`).join('')}
   </details>`
  }
+ function comparisonExcerpts(n,{sources,scans,supplement}){
+  return `<details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length+(supplement?1:0)} + ${n.pages.length}</summary>
+     <div class="bx-compare">
+      ${beyondReview.excerpts(n.texts.map(j=>sources[j]).concat(supplement?[{...supplement,ref:supplement.en}]:[]),t('Digital texts','נוסחים דיגיטליים'))}
+      <div class="bx-excerpts"><div class="micro">${scans.some(s=>s.en.includes('digital transcription'))?t('Print and transcription','דפוס ותעתיק'):t('Printed witnesses','עדי דפוס')}</div>
+       <small>${t('These scans cover the indicated passages. Other sources here were checked digitally.','הסריקות הן של הקטעים המצוינים. שאר המקורות נבדקו בנוסח דיגיטלי.')}</small>
+       ${n.pages.map(j=>{const s=scans[j];return `<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
+        <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`}).join('')}
+      </div></div>
+    </details>`
+ }
  function finding(m,mask,layer){
-  const {notes,sources,scans,supplement}=layer
+  const {notes}=layer
   return notes.filter(n=>n.cells.some(c=>c[1]===mask)).map(n=>{
    const names=n.cells.filter(c=>c[1]===mask).map(([j])=>tr(m.rules[j])).join(' · ')
    return `<article><div class="mk-head"><strong>${names}</strong>${badge(n.answer||'?')}</div>
@@ -204,16 +215,59 @@ const machloket=(()=>{
     ${layer===m[rounds[0].key]&&!n.answer?openEffect(m,mask,n.cells[0][0]):''}
     ${layer===m.seventh?residenceScope(n):''}
     ${n.facsimile?`<p><a class="mk-facsimile" href="${layer===m.seventh?'terumat-hadeshen-venice.pdf':'beit-ephraim-1818.pdf'}" target="_blank" rel="noopener noreferrer">${tr(n.facsimile)} ${icon('open',15)}</a></p>`:''}
-    <details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length+(supplement?1:0)} + ${n.pages.length}</summary>
-     <div class="bx-compare">
-      ${beyondReview.excerpts(n.texts.map(j=>sources[j]).concat(supplement?[{...supplement,ref:supplement.en}]:[]),t('Digital texts','נוסחים דיגיטליים'))}
-      <div class="bx-excerpts"><div class="micro">${scans.some(s=>s.en.includes('digital transcription'))?t('Print and transcription','דפוס ותעתיק'):t('Printed witnesses','עדי דפוס')}</div>
-       <small>${t('These scans cover the indicated passages. Other sources here were checked digitally.','הסריקות הן של הקטעים המצוינים. שאר המקורות נבדקו בנוסח דיגיטלי.')}</small>
-       ${n.pages.map(j=>{const s=scans[j];return `<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
-        <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`}).join('')}
-      </div></div>
-    </details></article>`
+    ${comparisonExcerpts(n,layer)}</article>`
   }).join('')
+ }
+ // A separate comparison keeps §243's attribution and earlier truth table intact.
+ function residenceStudy(d,study,index){
+  const selected=Number.isInteger(index)&&index>=0&&index<9?index:0
+  const base=path(d.id,3)+'/residence'
+  const options=items=>items.map((pair,i)=>`<option value="${i}">${tr(pair)}</option>`).join('')
+  const back=`<a href="${link(d.id,3)}">${t('Back to the business visits','חזרה לביקורי המסחר')}</a>`
+  route=base+'/'+selected
+  chrome()
+  app.innerHTML=`<div class="mk mk-homes">
+   <div class="mk-nav"><a href="${href(galleryRoute())}">${title()}</a>${back}</div>
+   <div class="micro">${cite(d)} · ${t('Evidence and residence','ראיות ומגורים')}</div>
+   <h1>${t('When suspicion has independent support','כשיש לחשד ביסוס נוסף')}</h1>
+   <p class="mk-limit">${t('She has remarried. The two homes are distant, across a public road. What if there is evidence beyond the business visits in Terumat HaDeshen §243?','היא נישאה לאחר. הבתים מרוחקים ורשות הרבים מפרידה ביניהם. מה משתנה כשיש ראיות מעבר לביקורי המסחר שבתרומת הדשן רמג?')}</p>
+   <div class="mk-desk">
+    <fieldset><legend>${t('Test the distance rule','בדיקת ההרחקה')}</legend>
+     <label>${t('What is established?','מה התברר?')}<select id="mk-grounds">${options(study.grounds)}</select></label>
+     <label>${t('Where are the homes?','היכן הבתים?')}<select id="mk-area">${options(study.areas)}</select></label>
+    </fieldset>
+    <div class="mk-path" aria-live="polite">
+     <strong>${tr(study.question)}</strong><div id="mk-distance"></div>
+    </div>
+   </div>
+   <p class="mk-note">${t('These are our applications of separate sources. Terumat HaDeshen leaves this variant open. A result about distance alone determines neither guilt nor who must move.','אלו הסקות שלנו ממקורות שונים. בדעת תרומת הדשן המקרה הזה נשאר פתוח. תשובה על המרחק לבדו אינה קובעת אשמה או מי חייב לעבור דירה.')}</p>
+   <div class="mk-proof"><a class="mk-facsimile" href="eh-119-witnesses.pdf" target="_blank" rel="noopener noreferrer">${tr(study.notes[0].facsimile)} ${icon('open',15)}</a>
+    <a download href="machloket/${d.id}.lean">${t('Download Lean checks','הורדת בדיקות Lean')} ↓</a></div>
+   <section class="mk-reviewed">${study.notes.map(n=>`<article>
+    <h2>${tr(n.title)}</h2><p>${tr([n.en,n.he])}</p><div class="mk-check">${tr(n.test)}</div>
+    ${n.reading?`<p>${external(n.reading.url,t(...n.reading.label))} ${icon('open',15)}</p>`:''}
+    ${comparisonExcerpts(n,study)}
+   </article>`).join('')}</section>
+   <div class="mk-proof">${back}<a href="${href(readPath(d.part,d.s,d.k))}">${t('Read the seif','עיון בסעיף')}</a></div>
+  </div>`
+  const grounds=$('#mk-grounds'),area=$('#mk-area')
+  grounds.value=String(Math.floor(selected/3))
+  area.value=String(selected%3)
+  function update(){
+   const g=Number(grounds.value),a=Number(area.value),i=3*g+a
+   const why=g===0?t('Suppose a neighbor saw the two enter a house together on another occasion. That adds a fact. It leaves open whether they were alone or Rambam’s rule applies.','נניח ששכן ראה את שניהם נכנסים יחד לבית בהזדמנות אחרת. זו עובדה נוספת. עדיין לא ידוע אם התייחדו או אם חל דין הנטען.'):
+    a===0?t('A visible crossing may deter contact. It does not tell us whether these homes share a neighborhood.','חציית הרחוב לעיני אחרים עשויה להרתיע. היא אינה מבררת אם שני הבתים באותה שכונה.'):
+    a===1?t('On this reading the two must live outside a common neighborhood, even with a road between them.','לפי קריאה זו דרושות שכונות נפרדות גם אם רחוב מפריד בין הבתים.'):
+    t('The named geographic restriction is met. This assumes separate neighborhoods and alleys, with no visits or private contact.','דרישת המרחק שנזכרה מתקיימת. ההנחה היא שהשכונות והמבואות נפרדים ואין ביקורים או קשר פרטי.')
+   const premise=g===2?t('Assume the allegation specifically implicates this pair under Rambam, as read by Migdal Oz. ','ההנחה היא שחל על שניהם דין הנטען שברמב״ם לפי קריאתנו במגדל עוז. '):''
+   const source=g===1?t('Arukh HaShulchan EH 22:4','ערוך השולחן אה״ע כב ד'):g===2?t('Rambam, Issurei Biah 2:12 · Migdal Oz','רמב״ם איסורי ביאה ב יב · מגדל עוז'):t('Rivash §265 · EH 178:20','ריב״ש רסה · אה״ע קעח כ')
+   $('#mk-distance').innerHTML=`<p>${badge(study.results[i])}</p><p>${premise}${why}</p><small>${source}</small>`
+   route=base+'/'+i
+   history.replaceState(null,'',href(route))
+   chrome()
+  }
+  grounds.onchange=area.onchange=update
+  update()
  }
  function detail(all,d,m,start){
   const id=d.id,index=all.indexOf(d),size=m.nearest.length
@@ -225,6 +279,7 @@ const machloket=(()=>{
     <div><a href="${step(-1)}">${t('Previous','הקודם')}</a> <bdi>${index+1} / ${all.length}</bdi> <a href="${step(1)}">${t('Next','הבא')}</a></div></div>
    <div class="micro"><a href="${href(readPath(d.part,d.s,d.k))}">${cite(d)}</a> · ${esc(beyond.plates()[id][0])}</div>
    <h1>${tr(m.ask)}</h1><p class="mk-limit">${tr(m.limit)}</p>
+   ${m.residence?`<p class="mk-study-link"><a href="${link(id,3)}/residence/0">${t('What if there is independent evidence?','מה הדין כשיש ראיות נוספות?')} ${icon('arrow',18)}</a></p>`:''}
    <div class="mk-desk"><fieldset><legend>${t('Set the facts','פרטי המקרה')}</legend>
     ${m.facts.map((f,j)=>`<label><input type="checkbox" data-fact="${j}"><span>${tr(f)}</span></label>`).join('')}
     <button id="mk-reset">${t('Clear all facts','איפוס הבחירה')}</button></fieldset>
@@ -345,6 +400,7 @@ const machloket=(()=>{
    return gallery(all,models)
   }
   const m=models[d.id],i=Number(parts[2])
+  if(m.residence&&i===3&&parts[3]==='residence')return residenceStudy(d,m.residence,Number(parts[4]))
   detail(all,d,m,Number.isInteger(i)&&i>=0&&i<m.nearest.length?i:0)
  }
  return {open}
