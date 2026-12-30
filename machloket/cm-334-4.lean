@@ -70,7 +70,7 @@ def position4 (_f0 f1 f2 : Bool) : Answer :=
 -- R. Yoel via Rosh / רבנו יואל ברא״ש (reported) · Rosh on Bava Metzia 6:3:1
 -- ויהיב ליה שכרו משלם ולא כפועל בטל
 def position5 (f0 f1 f2 : Bool) : Answer :=
-  (if f0 then (if f1 then .no else (if f2 then .unknown else .no)) else (if f1 then .no else (if f2 then .unknown else .yes)))
+  (if f0 then (if f1 then .no else (if f2 then .yes else .no)) else (if f1 then .no else .yes))
 
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2),
@@ -121,8 +121,8 @@ theorem reviewedAnswers :
     (run 5)[1]? = some .unknown ∧
     (run 4)[4]? = some .unknown ∧
     (run 5)[4]? = some .unknown ∧
-    (run 4)[5]? = some .unknown ∧
-    (run 5)[5]? = some .unknown := by decide
+    (run 4)[5]? = some .yes ∧
+    (run 5)[5]? = some .yes := by decide
 
 -- Further review. Checks use current answers. Inferences for study only.
 -- Rashba I §1042 distinguishes a departing pupil from an idle teacher. The teacher is still teaching. With the same effort and no replacement fee to offset, we infer no idle-worker deduction in either setting. Even a teacher who prefers rest got none. This combines §1042 with the individual test in §§643 and 1157. The printed Taz cites 1190. In Vienna the matching teacher passage is at 1157, while 1190 concerns another subject. The Tur’s rule on recurring illness explains why the parent bears the loss here.
@@ -166,21 +166,77 @@ theorem furtherReview :
     (run 4)[0]? = some .yes ∧
     (run 5)[0]? = some .yes ∧
     (run 1)[5]? = some .no ∧
-    (run 4)[5]? = some .unknown ∧
-    (run 5)[5]? = some .unknown ∧
+    (run 4)[5]? = some .yes ∧
+    (run 5)[5]? = some .yes ∧
     (run 4)[4]? = some .unknown ∧
     (run 5)[4]? = some .unknown ∧
     (run 1)[1]? = some .unknown ∧
     (run 4)[1]? = some .unknown ∧
     (run 5)[1]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Chatam Sofer §176 first tests deception even without financial loss, then deals with payment. In §164 he calls income forgone during working hours a demonstrable loss, while sacrificing private study time does not itself command a fee. Proof that this teacher enjoys rest says nothing about alternative income. Neither passage tells us whether that preference defeats the full-rate analogy in §176.
+-- החתם סופר בקעו בוחן תחילה אונאת דברים גם בלא הפסד ממון ורק אחר כך דן בתשלום. בקסד הפסד פרנסה בשעות העבודה הוא שכר בטלה דמוכח, ואילו הפסד לימודו הפרטי כשלעצמו אינו מזכה בשכר. העדפת מנוחה אינה מלמדת על פרנסה חלופית. לא הוכרע אם היא דוחה את הדימוי לשכר מלא בקעו.
+-- Responsa Chatam Sofer, Choshen Mishpat 176:3
+-- Responsa Chatam Sofer, Choshen Mishpat 164:3
+-- Vienna 5622 · Chatam Sofer CM §176, 66a, right column
+-- Chatam Sofer CM §164 · Vienna 5622, 62b, upper right
+-- The class still occupies the entire teaching hour. In §§164 and 166 a community supports a scholar for being available to all. That model would preserve compensation with one fewer pupil. Section 166 expressly distinguishes communal office from ordinary hiring, however. It leaves a single family’s share of this private lesson undetermined.
+-- השיעור עודנו תופס את כל שעת ההוראה. בקסד ובקסו הציבור מפרנס חכם כדי שיהיה פנוי לכל. לפי טעם זה חסרון תלמיד אחד לא יפחית משכרו. אולם בקסו החתם סופר מבחין בין משרת ציבור לשכירות פועל. חלקה של משפחה אחת בשיעור פרטי נשאר בספק.
+-- Responsa Chatam Sofer, Choshen Mishpat 164:3
+-- Responsa Chatam Sofer, Choshen Mishpat 164:4
+-- Responsa Chatam Sofer, Choshen Mishpat 166:2
+-- Chatam Sofer CM §164 · Vienna 5622, 62b, upper right
+-- The teacher wanted rest but received none. In §96 the travelers cannot add a claim for lost time where no business was interrupted. That concerns an extra claim. Here the question is a deduction from agreed pay. Section 164 can explain why the hour retains value, without deciding whether the absent pupil’s family must pay for it in full.
+-- המלמד רצה לנוח אך לא נח. בסימן צו הנוסעים אינם זכאים לתוספת שכר בטלה כשלא הפסידו עסק אחר. כאן מדובר בניכוי משכר מוסכם. סימן קסד עשוי להסביר מדוע לשעה נותר ערך אך אינו מכריע אם משפחת הנעדר חייבת בכל השכר.
+-- Responsa Chatam Sofer, Choshen Mishpat 96:13
+-- Responsa Chatam Sofer, Choshen Mishpat 164:3
+-- Chatam Sofer CM §164 · Vienna 5622, 62b, upper right
+-- The end of the Berlin answer tests the availability of other employment when the parent withdraws. The Prague responsum distinguishes a timed engagement from an undertaking to finish a book. An existing class is neither a new job nor proof that the service to this child was completed. Riva’s measure for a cancelled day cannot simply settle an uninterrupted hour.
+-- סוף התשובה בדפוס ברלין בוחן אפשרות להשתכר במקום אחר כשהאב חוזר בו. בתשובה מדפוס פראג מבחינים בין שכירות לזמן לקבלה לסיים ספר. כיתה קיימת אינה עבודה חדשה ואינה מוכיחה שהשירות לילד זה הושלם. מדין ריב״א ליום שבוטל אין הכרעה בשעה שנלמדה במלואה.
+-- Teshuvot Maharam, Prague Edition 477:1
+-- Teshuvot HaRivash 476:2
+-- Maharam · Berlin 1891, I §521, p. 70, middle · Riva
+-- Sema measures what the worker would surrender to rest. Here the teacher wanted a break but saved no effort. Riva’s assessment could therefore produce the full amount. Yet the Cremona answer treats the child as holding a claim to instruction even after a parental waiver. The text does not say whether to assess the particular service lost or the teacher’s total exertion. An assessment yielding full pay would still be an assessment.
+-- הסמ״ע שם כמה היה הפועל מוותר כדי לנוח. כאן המלמד רצה לנוח אך לא חסך מאמץ. שומת ריב״א עשויה אפוא להגיע למלוא הסכום. אולם בתשובה שבדפוס קרימונה הזכות ללימוד היא גם של הקטן אפילו לאחר מחילת האב. לא נתברר אם שמים את השירות האישי שחסר או את כלל הטורח. גם שומה המגיעה לשכר מלא עדיין שומה היא.
+-- Teshuvot Maharam, Cremona Edition 125:2
+-- Teshuvot Maharam, Prague Edition 477:1
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 333:7
+-- Maharam · Berlin 1891, I §521, p. 70, middle · Riva
+-- Rosh 6:2, like Sema §13, offsets wages earned in a replacement job. Here the other pupils were already paying and no fee replaces the absent pupil’s. Under R. Yoel’s reported rule in 6:3 the unfamiliar teacher would receive full pay even if idle. Following Tashbetz I §64’s explicit argument from nine pupils versus ten, we infer the same when all the work continues. The group extension is Tashbetz’s argument.
+-- הרא״ש ו ב, כמו הסמ״ע בס״ק יג, מקזז שכר שנמצא בעבודה חלופית. כאן שאר התלמידים כבר שילמו ואין שכר חדש במקום שכר הנעדר. לפי דברי ר׳ יואל ברא״ש ו ג המלמד שלא הכיר בחולי מקבל שכר מלא אפילו כשבטל. בעקבות הקל וחומר בתשב״ץ א סד מתשעה תלמידים ועשרה הסקנו כך גם כשכל העבודה נמשכת. טיעון הקבוצה הוא של התשב״ץ.
+-- Rosh on Bava Metzia 6:2:1
+-- Sefer Mitzvot Gadol, Positive Commandments 89
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 333:13
+-- Rosh · Bava Metzia 6:2, Nehardea edition, p. 55, right · PDF 308
+-- Rosh · Bava Metzia 6:3, Nehardea edition, p. 55, lower left · PDF 308
+-- Tashbetz I §64 · Lemberg 5651, right column, before the teacher’s illness · HebrewBooks 1381, PDF 54
+-- Prisha’s exception to the reported full rate raises the question of a teacher who prefers rest. We limit that exception to an actual break. The class still takes the same effort, and Rosh 6:2 supplies no replacement wage to deduct. On Tashbetz’s equal-effort rationale the amount stays full even here. This extends the reported rule under those assumptions. The Rosh does not discuss this preference in a continuing class.
+-- חריג הפרישה לשכר המלא מעורר את שאלת המלמד המעדיף בטלה. הגבלנו את החריג למנוחה בפועל. הטורח בשיעור נותר בעינו ואין שכר חלופי לקיזוז לפי הרא״ש ו ב. על פי נימוק הטורח השווה שבתשב״ץ הסקנו תשלום מלא גם כאן. זו הרחבה מותנית של הדין המובא ברא״ש. הרא״ש אינו דן בהעדפה זו בשיעור שנמשך.
+-- Rosh on Bava Metzia 6:2:1
+-- Teshuvot HaRivash 476:2
+-- Sefer Mitzvot Gadol, Positive Commandments 89
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 333:7
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 333:13
+-- Rosh · Bava Metzia 6:2, Nehardea edition, p. 55, right · PDF 308
+-- Rosh · Bava Metzia 6:3, Nehardea edition, p. 55, lower left · PDF 308
+-- Tashbetz I §64 · Lemberg 5651, right column, before the teacher’s illness · HebrewBooks 1381, PDF 54
+theorem thirdReview :
+    (run 1)[1]? = some .unknown ∧
+    (run 4)[1]? = some .unknown ∧
+    (run 5)[1]? = some .unknown ∧
+    (run 4)[4]? = some .unknown ∧
+    (run 5)[4]? = some .unknown ∧
+    (run 4)[5]? = some .yes ∧
+    (run 5)[5]? = some .yes := by decide
+
 theorem checked : certificate 3 run
     [[.yes, .yes, .yes, .yes, .no, .yes],
      [.no, .unknown, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no],
-     [.yes, .unknown, .yes, .yes, .unknown, .unknown],
-     [.yes, .unknown, .yes, .yes, .unknown, .unknown],
+     [.yes, .unknown, .yes, .yes, .unknown, .yes],
+     [.yes, .unknown, .yes, .yes, .unknown, .yes],
      [.no, .no, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no]]
     true [0, 0, 0, 0, 0, 0, 0, 0] = true := by decide
@@ -219,5 +275,14 @@ theorem preferenceUnderdetermined :
 theorem ordinaryRate :
     position4 false false false = .no ∧
     position5 false false false = .yes ∧ opposition (run 0) = true := by decide
+
+/-- Test our extension of R. Yoel via Tashbetz I §64. On a continuing
+    lesson of unchanged effort, only prior knowledge changes this rate.
+    The two unresolved comparisons stay open when the risk was unknown. -/
+theorem continuingClass (prefersRest knewRisk : Bool) :
+    position5 prefersRest knewRisk true = (if knewRisk then .no else .yes) ∧
+    position1 prefersRest false true = .unknown ∧
+    position4 prefersRest false true = .unknown := by
+  cases prefersRest <;> cases knewRisk <;> decide
 
 end Machloket.cm_334_4

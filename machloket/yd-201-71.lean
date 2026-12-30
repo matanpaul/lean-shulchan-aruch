@@ -102,6 +102,30 @@ theorem furtherReview :
     (run 3)[0]? = some .unknown ∧
     (run 2)[1]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Taz points to Mikvaot ch. 2. Yachin allows for complete bodily coverage even in the deficient pool. Maharsham distinguishes doubt about becoming pure from doubt about contracting impurity. Rashi and Sha’agat Aryeh discuss fixed contact in the latter setting. Extending that rule to three pools would preserve prior Torah impurity, but these passages leave that extension unconfirmed.
+-- הט״ז מפנה למקוואות פרק ב. היכין מעמיד גם כשהמים במקווה החסר מכסים את כל הגוף. המהרש״ם מבחין בין ספק טהרה לספק קבלת טומאה. רש״י ושאגת אריה דנים במגע בקבוע בספק מן הסוג השני. החלת דין זה על שלושה מקוואות תשאיר את חזקת הטומאה מן התורה בעינה, אך ההרחבה לא נתבררה כאן.
+-- Teshuvot Maharsham Volume II 3:3
+-- Yachin on Mishnah Mikvaot 2:3:1
+-- Rashi on Ketubot 15a:11:1
+-- Sha'agat Aryeh HaChadashot, Dinei Chadash 18:35
+-- Jerusalem reprint · YD III, Taz 201:86, lower right, citation to Mikvaot · PDF 361
+-- Jerusalem 5718 · YD II, p. 508, 110:3, center, fixed shops · PDF 242
+-- Taz distinguishes uncertainty about which house a mouse entered from certain entry with doubtful food. Here one person certainly immersed, yet the pool is unknown. His leniency for two houses after nullification cannot decide a bather’s prior rabbinic impurity. Maharsham records the dispute over that presumption without testing a majority of pools.
+-- הט״ז מבחין בין ספק לאיזה בית נכנס העכבר לבין כניסה ודאית כשיש ספק מה הכניס. כאן אדם אחד ודאי טבל אך לא ידוע באיזה מקווה. קולתו בשני בתים לאחר ביטול אינה מכריעה בחזקת טומאה קלה מדרבנן. המהרש״ם מביא את המחלוקת בחזקה זו בלי לבחון רוב מקוואות.
+-- Teshuvot Maharsham Volume II 3:3
+-- Turei Zahav on Shulchan Arukh, Orach Chayim 439:3
+-- Jerusalem reprint · YD III, Taz 201:86, lower right, citation to Mikvaot · PDF 361
+-- Mishneh LaMelekh quotes Tosafot excluding an indistinguishable mixture from the fixed-source rule. Here the deficient pool can be identified. That removes one objection to treating the pools as fixed, without establishing that entering a pool is like buying from a shop. The effect of the majority on prior Torah impurity remains open.
+-- המשנה למלך מביא מתוספות שאין דין קבוע בתערובת שאינה ניכרת. כאן המקווה החסר ניכר. בכך נופל טעם אחד לשלול קבוע, אך טרם הוכח שכניסה למקווה דומה ללקיחה מחנות. השפעת הרוב על חזקת הטומאה מן התורה עדיין טעונה בירור.
+-- Teshuvot Maharsham Volume II 3:3
+-- Mishneh LaMelech on Mishneh Torah, Marriage 9:6:1
+-- Jerusalem 5718 · YD II, p. 508, 110:3, center, fixed shops · PDF 242
+theorem thirdReview :
+    (run 2)[0]? = some .unknown ∧
+    (run 3)[0]? = some .unknown ∧
+    (run 2)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.yes, .no],

@@ -85,6 +85,19 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 2)[1]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Read §§10 and 16 together. In §10 those leaving together heard direct sound throughout. In §16 even a valid beginning fails if only echo reaches the listener at the end. A doubtful interval below the rim could call for repetition without a blessing by analogy to §§10 and 15. Peri Megadim’s argument from inevitable delay assumes the lenient direction of travel, as Kaf HaChayim explains. Tashbetz discusses two sounds from one blower, without fixing when echo begins. Following alone establishes neither a significant delay nor an invalid ending.
+-- בס״ק י היוצאים יחד שמעו קול שופר לאורך כל התקיעה. בס״ק טז גם התחלה כשרה אינה מועילה כשבסוף נשמעה רק הברה. שהייה למטה שיש בה ספק שמיעה עשויה לחייב חזרה בלא ברכה בהיקש לס״ק י וטו. ראיית הפרי מגדים מכך שאי אפשר לצמצם נסמכת על השיטה המקילה בקול מבחוץ פנימה כמבואר בכף החיים. התשב״ץ דן בשני קולות מתוקע אחד ואינו קובע מתי מתחילה הברה. עצם היציאה בעקבות התוקע אינה מוכיחה שהייה ניכרת או סוף פסול.
+-- Mishnah Berurah 587:16
+-- Mishnah Berurah 587:15
+-- Peri Megadim on Orach Chayim, Eshel Avraham 587:4:1
+-- Sefer HaTashbetz, Part III 306:2
+-- Kaf HaChayim on Shulchan Arukh, Orach Chayim 587:13:1
+-- Mishnah Berurah 587:10 · Shoneh Halakhot VI, p. 123, right · HebrewBooks 14166, PDF 125
+-- Mishnah Berurah 587:16 · Shoneh Halakhot VI, p. 124, left · HebrewBooks 14166, PDF 126
+theorem thirdReview :
+    (run 2)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no],
      [.no, .no],

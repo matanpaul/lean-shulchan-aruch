@@ -18,20 +18,22 @@ const machloket=(()=>{
  const link=(id,i)=>href(path(id,i))
  const filters={q:'',p:'',mode:''}
  const further=()=>t('Further review','עיון נוסף')
- const reviewMode=mode=>mode==='review'||mode==='deeper'
+ const third=()=>t('Third review','עיון שלישי')
+ const reviewMode=mode=>mode==='review'||mode==='deeper'||mode==='third'
  const galleryRoute=()=>reviewMode(filters.mode)?'machloket/'+filters.mode:'machloket'
  function matches(m){
   switch(filters.mode){
    case 'review':return m.audit
    case 'deeper':return m.deeper
+   case 'third':return m.third
    case 'open':return hasOpen(m)
    case 'complete':return !hasOpen(m)
    default:return true
   }
  }
  function firstSetting(m){
-  if(filters.mode==='deeper'){
-   const notes=m.deeper.notes
+  if(filters.mode==='deeper'||filters.mode==='third'){
+   const notes=m[filters.mode].notes
    return (notes.find(n=>n.answer)||notes[0]).cells[0][1]
   }
   if(filters.mode==='review')return m.audit.notes[0].cells[0][1]
@@ -42,12 +44,26 @@ const machloket=(()=>{
   return layer?[...layer.sources.flatMap(s=>[s.ref,s.he,s.quote]),
    ...layer.scans.flatMap(s=>[s.en,s.he,s.quote]),...layer.notes.flatMap(n=>[n.en,n.he])]:[]
  }
+ function thirdTally(items,models){
+  let total=0,inferred=0,remaining=0
+  for(const d of items){
+   const notes=models[d.id].third.notes
+   if(notes.some(n=>!n.answer))remaining++
+   for(const n of notes){
+    total+=n.cells.length
+    if(n.answer)inferred+=n.cells.length
+   }
+  }
+  return [[t('Answers reviewed','תשובות שנבדקו'),total],[t('New inferences','הסקות חדשות'),inferred],
+   [t('Still open','עדיין פתוחות'),total-inferred],[t('Cases with open answers','מקרים עם תשובות פתוחות'),remaining]]
+   .map(([label,n])=>`<span><b>${n}</b> ${label}</span>`).join('')
+ }
  function gallery(all,models){
   route=galleryRoute()
   chrome()
   const plates=beyond.plates(),openCount=all.filter(d=>hasOpen(models[d.id])).length
   const search=all.map(d=>normal([d.id,cite(d),cite(d,true),plates[d.id][0],...models[d.id].ask,...(d.review.recheck?.scans||[]).flatMap(s=>[s.en,s.he]),models[d.id].extra?.he,
-   ...reviewTerms(models[d.id].audit),...reviewTerms(models[d.id].deeper),
+   ...reviewTerms(models[d.id].audit),...reviewTerms(models[d.id].deeper),...reviewTerms(models[d.id].third),
    ...models[d.id].rules.flatMap(r=>r.slice(0,2)),...d.review.sources.map(s=>s.ref+' '+s.he),models[d.id].extra?.ref].join(' ')))
   const prior=library.beyond.filter(d=>d.review?.views.length&&!models[d.id])
   app.innerHTML=`<div class="mk">
@@ -62,11 +78,12 @@ const machloket=(()=>{
     <select id="mk-book" aria-label="${t('Book','חלק')}"><option value="">${t('All four books','כל החלקים')}</option>
      ${['oc','yd','eh','cm'].map(p=>`<option value="${p}">${book(p)} · ${all.filter(d=>d.part===p).length}</option>`).join('')}</select>
     <select id="mk-mode" aria-label="${t('Review and answer status','עיון ומצב התשובות')}"><option value="">${t('All cases','כל המקרים')}</option>
+     <option value="third">${third()} · ${all.filter(d=>models[d.id].third).length}</option>
      <option value="deeper">${further()} · ${all.filter(d=>models[d.id].deeper).length}</option>
      <option value="review">${t('Open answers revisited','עיון חוזר בתשובות פתוחות')} · ${all.filter(d=>models[d.id].audit).length}</option>
      <option value="open">${t('Includes open answers','יש תשובות פתוחות')} · ${openCount}</option><option value="complete">${t('No open answers','כל התשובות ידועות במודל')} · ${all.length-openCount}</option></select>
     <output id="mk-count" dir="ltr"></output>
-   </div><div class="mk-grid"></div>
+   </div><div class="mk-tally" aria-live="polite"></div><div class="mk-grid"></div>
     <details class="mk-prior"><summary>${t('Other questions with existing Lean experiments','שאלות נוספות עם ניסויי Lean קודמים')} · ${prior.length}</summary>
      <p>${t('These experiments test an earlier example or a source comparison. Each has its own scope.','ניסויים אלה בודקים דוגמה קודמת או משווים בין מקורות. לכל ניסוי גבולות משלו.')}</p>
      ${prior.map(d=>`<a href="${href((library.meta.traces.includes(d.id)?'trace/':'beyond/')+d.id)}">${cite(d,true)} · ${esc(plates[d.id][0])}</a>`).join('')}
@@ -81,6 +98,7 @@ const machloket=(()=>{
     sample.innerHTML=`${beyondArt(first,0)}<span>${t('Try a case','נסו מקרה')} · ${esc(plates[first.id][0])} ${icon('arrow',18)}</span>`
    }
    $('#mk-count').textContent=items.length+' / '+all.length
+   $('.mk-tally').innerHTML=filters.mode==='third'&&items.length?thirdTally(items,models):''
    $('.mk-grid').innerHTML=items.map(d=>{
     const m=models[d.id]
     return `<a href="${link(d.id,firstSetting(m))}"><div class="micro">${cite(d,true)} · ${tag(m)}</div><h2>${esc(plates[d.id][0])}</h2>
@@ -125,16 +143,19 @@ const machloket=(()=>{
   if(!m.audit)return ''
   const cells=m.audit.notes.flatMap(n=>n.cells)
   const masks=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>a-b)
-  const deeper=new Set(m.deeper?.notes.flatMap(n=>n.cells.map(c=>c[1])))
+  const settings=layer=>new Set(layer?.notes.flatMap(n=>n.cells.map(c=>c[1])))
+  const deeper=settings(m.deeper),latest=settings(m.third)
   const changed=cells.filter(([j,i])=>m.rules[j][2][i]!=='?').length
   return `<section class="mk-audit mk-reviewed">
    <h2>${t('Open answers revisited','עיון חוזר בתשובות פתוחות')}</h2>
    <div class="micro">${t('Reviewed','נבדקו')} · ${cells.length}　${t('New inferences','הסקות חדשות')} · ${changed}　${t('Still open','עדיין פתוחות')} · ${cells.length-changed}</div>
    <p>${t('Select a combination to see what the additional sources establish. Each yes or no below follows from our stated assumptions.','בחרו צירוף כדי לראות מה עולה מהמקורות הנוספים. תשובה חיובית או שלילית להלן היא הסקה לפי ההנחות שבמודל.')}</p>
-   <div class="mk-settings">${masks.map(i=>`<button data-setting="${i}"${deeper.has(i)?' data-further':''}>
-    ${deeper.has(i)?`<span>${further()}</span>`:''}
+   <div class="mk-settings">${masks.map(i=>`<button data-setting="${i}"${deeper.has(i)?' data-further':''}${latest.has(i)?` data-third="${i}"`:''}>
+    ${deeper.has(i)?`<span>${latest.has(i)?third():further()}</span>`:''}
     ${m.facts.filter((_,j)=>i&(1<<j)).map(tr).join(' · ')||t('All facts cleared','כל האפשרויות כבויות')}</button>`).join('')}</div>
-   ${m.deeper?`<h3 id="mk-latest">${further()}</h3>
+   ${m.third?`<h3 id="mk-third-title">${third()}</h3>
+    <div class="mk-third" aria-live="polite" aria-labelledby="mk-third-title"></div>`:''}
+   ${m.deeper?`<h3 id="mk-latest"></h3>
     <div class="mk-followup" aria-live="polite" aria-labelledby="mk-latest"></div>
     <h3 id="mk-earlier">${t('First review · answers at that stage','עיון ראשון · התשובות באותו שלב')}</h3>`:''}
    <div class="mk-findings" aria-live="polite"></div>
@@ -225,11 +246,18 @@ const machloket=(()=>{
    }
    if(m.audit){
     for(const b of app.querySelectorAll('[data-setting]'))b.setAttribute('aria-pressed',Number(b.dataset.setting)===mask)
+    const latest=m.third&&finding(m,mask,m.third)
+    if(m.third){
+     $('.mk-third').innerHTML=latest
+     $('#mk-third-title').hidden=!latest
+    }
     if(m.deeper){
-     const latest=finding(m,mask,m.deeper)
-     $('.mk-followup').innerHTML=latest
-     $('#mk-latest').hidden=!latest
-     $('#mk-earlier').hidden=!latest
+     const second=finding(m,mask,m.deeper)
+     $('.mk-followup').innerHTML=second
+     $('.mk-followup').classList.toggle('mk-history',!!latest)
+     $('#mk-latest').textContent=latest?t('Second review · answers at that stage','עיון שני · התשובות באותו שלב'):further()
+     $('#mk-latest').hidden=!second
+     $('#mk-earlier').hidden=!second&&!latest
     }
     $('.mk-findings').innerHTML=finding(m,mask,m.audit)
    }

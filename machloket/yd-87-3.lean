@@ -54,8 +54,8 @@ def position1 (f0 f1 f2 : Bool) : Answer :=
 
 -- Taz / ט״ז (direct) · Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:4
 -- במקום שאין לו שקדים אין לאסור בשביל זה האכילה
-def position2 (f0 f1 f2 : Bool) : Answer :=
-  (if f0 then .yes else (if f1 then .yes else (if f2 then .unknown else .yes)))
+def position2 (_f0 _f1 _f2 : Bool) : Answer :=
+  .yes
 
 -- Be’er Sheva / באר שבע (direct) · Be'er Sheva 17:2
 -- בשפת הקערה למעלה
@@ -112,7 +112,7 @@ theorem reviewedAnswers :
     (run 4)[0]? = some .unknown ∧
     (run 5)[0]? = some .unknown ∧
     (run 4)[1]? = some .yes ∧
-    (run 4)[2]? = some .unknown ∧
+    (run 4)[2]? = some .yes ∧
     (run 1)[4]? = some .no ∧
     (run 3)[4]? = some .no ∧
     (run 5)[4]? = some .no ∧
@@ -145,14 +145,39 @@ theorem furtherReview :
     (run 4)[0]? = some .unknown ∧
     (run 5)[0]? = some .unknown ∧
     (run 4)[1]? = some .yes ∧
-    (run 4)[2]? = some .unknown := by decide
+    (run 4)[2]? = some .yes := by decide
+
+-- Third review. Checks use current answers. Inferences for study only.
+-- In the fish example Maharshal explicitly allows scales inside or alongside. Be’er Sheva uses that example to justify a visible topping on bread. Neither passage attributes a rule about almonds inside beef dishes to Maharshal. His report in Taz concerns poultry.
+-- בדוגמת הדגים המהרש״ל מתיר במפורש קשקשים בפנים או בצד. באר שבע לומד ממנה על סימן גלוי מעל הפת. אין באלה ייחוס למהרש״ל של דין שקדים בפנים בבשר בהמה. הדיווח בט״ז מתייחס לעוף.
+-- Be'er Sheva 32:14
+-- Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 87:25:1
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right, fish scales
+-- Jerusalem 5718 · YD II, p. 378, Taz 87:5, left, poultry concern · PDF 112
+-- Taz §5 quotes Maharshal’s special fear that diners will think poultry with milk is permitted. Be’er Sheva likewise sees added risk with poultry. This could explain why the fish alternative becomes a conjunction in the chicken passage, but neither report says the added risk requires two placements.
+-- הט״ז בס״ק ה מביא מהמהרש״ל חשש מיוחד שיחשבו שעוף בחלב מותר. גם באר שבע מחמיר בחשש בעוף. ייתכן שבכך מוסבר המעבר מ״או״ בדגים לוי״ו החיבור בתרנגולת, אך אין כאן קביעה שהחשש הנוסף מצריך שני מקומות.
+-- Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:5
+-- Be'er Sheva 17:3
+-- Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 87:25:1
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right, fish scales
+-- Jerusalem 5718 · YD II, p. 378, Taz 87:5, left, poultry concern · PDF 112
+-- Taz endorses Rema in §4. In §5 he restates the preferred practice as putting almonds “there”. Taking this as the same recognizable sign already accepted for Rema, we infer that visible almonds in the milk suffice for beef. Peri Megadim proposes the rim to explain how one might mark the cooking pot. “There” alone leaves placement ambiguous.
+-- הט״ז מסכים לדברי הרמ״א בס״ק ד. בס״ק ה הוא חוזר על הדרישה לכתחילה בלשון ״להניח שם שקדים״. אם זה אותו היכר שקיבלנו בקריאת הרמ״א, אנו מסיקים שדי בבשר בהמה בשקדים גלויים בתוך החלב. הפרי מגדים מציע את השפה כדי להסביר כיצד יסמנו את סיר הבישול. המילה ״שם״ לבדה אינה קובעת היכן.
+-- Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:5
+-- Peri Megadim on Yoreh De'ah, Siftei Da'at 87:7:1
+-- Jerusalem 5718 · YD II, p. 378, Taz 87:4, left, approval of Rema · PDF 112
+-- Jerusalem 5718 · YD II, p. 378, Taz 87:5, left, almond milk · PDF 112
+theorem thirdReview :
+    (run 4)[0]? = some .unknown ∧
+    (run 5)[0]? = some .unknown ∧
+    (run 4)[2]? = some .yes := by decide
 
 theorem checked : certificate 3 run
     [[.no, .no, .yes, .no, .no],
      [.no, .yes, .yes, .no, .no],
      [.yes, .yes, .yes, .yes, .no],
      [.yes, .yes, .yes, .yes, .no],
-     [.unknown, .yes, .unknown, .no, .yes],
+     [.unknown, .yes, .yes, .no, .yes],
      [.unknown, .yes, .yes, .no, .no],
      [.yes, .yes, .yes, .yes, .yes],
      [.yes, .yes, .yes, .yes, .yes]]

@@ -48,8 +48,8 @@ def position0 (f0 f1 : Bool) : Answer :=
 
 -- Maharam · Cremona §259 / מהר״ם · קרימונה רנ״ט (direct) · Teshuvot Maharam, Cremona Edition 259:1
 -- יכול להשכירו לאדם אחר במקומו אם ירצה
-def position1 (f0 f1 : Bool) : Answer :=
-  (if f0 then (if f1 then .yes else .unknown) else .yes)
+def position1 (_f0 _f1 : Bool) : Answer :=
+  .yes
 
 -- Ketzot HaChoshen / קצות החושן (direct) · Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 316:2:2
 -- אפי' בהקדים שכרו יכול להשכירו לאחר א"כ כוותי' נקטינן
@@ -84,7 +84,7 @@ def run (mask : Nat) : List Answer :=
 theorem reviewedAnswers :
     (run 3)[0]? = some .yes ∧
     (run 3)[1]? = some .yes ∧
-    (run 1)[1]? = some .unknown := by decide
+    (run 1)[1]? = some .yes := by decide
 
 -- Further review. Checks use current answers. Inferences for study only.
 -- In print, Pitchei Teshuva reports Netivot applying the heirs’ precedent to prepaid rent in a separate home. Arukh HaShulchan offers a competing explanation. Death forced the heirs’ departure. Radbaz protects an equally sized household already in residence, without specifying prepayment. Cremona §259 allows ordinary substitution in general terms. These readings leave uncertain how Maharam would treat voluntary departure after full payment.
@@ -94,11 +94,24 @@ theorem reviewedAnswers :
 -- Teshuvot HaRadbaz Volume 1 139:2
 -- Jerusalem 5720 · CM III, Pitchei Teshuva 316:2, 14b, middle right, reporting Netivot · PDF 408
 theorem furtherReview :
-    (run 1)[1]? = some .unknown := by decide
+    (run 1)[1]? = some .yes := by decide
+
+-- Third review. Checks use current answers. Inferences for study only.
+-- In the fuller Prague parallel to Cremona §259 the questioner invokes Ra’avan’s objection, also found in §679. Maharam answers that the widow admits leasing to Levi. He extends his proof to ordinary leases. Once acquired, even by money, the term may be sublet. Sema distinguishes the separate home from refund issues when the owner re-lets. We infer yes if payment leaves the term intact. Maharam does not specify full prepayment.
+-- בנוסח המורחב בדפוס פראג המקביל לקרימונה רנ״ט השואל מביא את טענת ראב״ן שבסימן תרע״ט. מהר״ם משיב שהאלמנה מודה שהשכירה ללוי. ראיותיו חלות גם בשכירות סתם. משקנה השוכר את השכירות, אף בכסף, רשאי הוא להשכיר ליתרת הזמן. הסמ״ע דן בנפרד בבית שאין המשכיר דר בו עם השוכר ובהחזר כשהמשכיר עצמו משכיר לאחר. אנו מסיקים שמותר אם התשלום משאיר את זכות השכירות בתוקפה. מהר״ם אינו מזכיר הקדמת כל השכר.
+-- Teshuvot Maharam, Prague Edition 680:2
+-- Teshuvot Maharam, Prague Edition 680:1
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 316:1
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 316:3
+-- Maharam, Prague collection §680 · Budapest 5654, 92b, lower left · HebrewBooks 43090, p. 193
+-- Maharam §680 · Budapest 5654, 93a, left, acquisition and signature · HebrewBooks 43090, p. 194
+-- Jerusalem 5720 · CM III, Sema 316:1, 14a, below the main text · PDF 407
+theorem thirdReview :
+    (run 1)[1]? = some .yes := by decide
 
 theorem checked : certificate 2 run
     [[.yes, .yes, .yes],
-     [.no, .unknown, .yes],
+     [.no, .yes, .yes],
      [.yes, .yes, .yes],
      [.yes, .yes, .yes]]
     true [1, 1, 1, 1] = true := by decide

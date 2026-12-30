@@ -104,6 +104,29 @@ theorem furtherReview :
     (run 2)[1]? = some .unknown ∧
     (run 3)[1]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- For a tree leaning into a garden, Rash locates the picker in the garden. Mishnat Eretz Yisrael emphasizes the canopy. On a ladder above low walls these tests could diverge. Kehati describes climbing the tree itself. None attributes to Sirilio a ruling for someone level with the branches on a separate rung.
+-- בתאנה הנוטה לגינה הר״ש מתאר את העומד בגינה ומשנת ארץ ישראל מדגישה את הנוף. בסולם שמעל כתלים נמוכים המבחנים עשויים להיפרד. קהתי מתאר עלייה על האילן עצמו. אין כאן ייחוס לשיריליו של דין העומד בגובה הענפים על שלב נפרד.
+-- Kehati on Mishnah Maasrot 3:8:1
+-- Rash MiShantz on Mishnah Maasrot 3:10:3
+-- Mishnat Eretz Yisrael on Mishnah Maasrot 3:10:2
+-- Amsterdam 1746 · YD 331:90, lower center, overhanging fig tree, NLI image 508
+-- Chatam Sofer invokes ladders whose weight fixes them in place for Shabbat. Even granting permanence above low walls, the printed liability for combining figs still turns on where the picker gathers them. Permanence alone does not show that Derekh Emunah counts one rung as a separate domain.
+-- החתם סופר מזכיר סולמות שכובדם קובעם לעניין שבת. גם אם הסולם קבוע מעל כתלים נמוכים, החיוב שבדפוס בצירוף תאנים עדיין תלוי במקום האיסוף. מן הקביעות בלבד אין ראיה שדרך אמונה מחשיב שלב יחיד לרשות אחרת.
+-- Kehati on Mishnah Maasrot 3:8:1
+-- Responsa Chatam Sofer, Orach Chayim 89:8
+-- Amsterdam 1746 · YD 331:89, lower center, combining figs, NLI image 508
+-- Ritva reports a distinction between permission to use the wall top and joining the courtyards for an eruv. This cautions against assigning the rung every legal effect of a ladder. Kessef Mishneh traces the exception to climbing the fig tree. Neither source extends Derekh Emunah’s separate domain to a rung inside high walls.
+-- הריטב״א מביא חילוק בין היתר שימוש בראש הכותל לעירוב החצרות יחד. לפיכך יש להיזהר מייחוס כל דיני הסולם לשלב בודד. הכסף משנה מפנה למשנה על העלייה לראש התאנה. אין מכאן הרחבה של הרשות הנפרדת שבדרך אמונה לשלב שבין כתלים גבוהים.
+-- Ritva on Eruvin 77b:3
+-- Kessef Mishneh on Mishneh Torah, Tithes 4:15:2
+-- Amsterdam 1746 · YD 331:89, lower center, combining figs, NLI image 508
+-- Amsterdam 1746 · YD 331:90, lower center, overhanging fig tree, NLI image 508
+theorem thirdReview :
+    (run 2)[0]? = some .unknown ∧
+    (run 2)[1]? = some .unknown ∧
+    (run 3)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.no, .yes],

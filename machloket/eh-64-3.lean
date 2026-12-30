@@ -80,6 +80,18 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 3)[0]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- The printed Chelkat Mechokek allows the bride and family to waive three days of preparation. Ritva discounts the risk after a Friday feast. Chatam Sofer considers a forgotten item a minor distraction. Radbaz quotes Rivash on delaying seclusion. Hafla’ah connects the bar to a case with bread already baked, yet distinguishes the meal for first intercourse from the wedding feast. None records a Saturday-night exception for a fully prepared feast in the students’ name.
+-- חלקת מחוקק בדפוס מתיר לכלה ולקרוביה למחול על שלושת ימי הטורח. הריטב״א אינו חושש אחרי סעודה שנערכה ביום שישי. החתם סופר ממעיט בטרדת פריט שנשכח. הרדב״ז מביא בשם הריב״ש מנהג לדחות את הייחוד. ההפלאה קושר את האיסור למי שפתו אפויה ומבחין בין סעודת ביאה לסעודת נישואין. אין כאן היתר בשם תלמידי רבנו יונה לבעול במוצאי שבת כשהכול מוכן.
+-- Ritva on Ketubot 3a:6
+-- Chidushei Chatam Sofer on Ketubot, Mahadurah Tanina 5a:5
+-- Teshuvot HaRadbaz Volume 3 931:2
+-- Chelkat Mechokek 64:5
+-- Haflaah on Ketubot 5a:1
+-- Jerusalem 5720 · Chelkat Mechokek EH 64:5, upper right · PDF 215
+theorem thirdReview :
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.no, .yes],

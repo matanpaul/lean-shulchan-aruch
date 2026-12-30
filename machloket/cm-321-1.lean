@@ -37,7 +37,7 @@ end Machloket
 namespace Machloket.cm_321_1
 
 -- Does the field lease include the spring itself? / האם המעיין עצמו בכלל חכירת השדה?
--- Express terms are assumed binding. Netivot allows a regional-loss deduction even without leasing the spring. Neither sets a threshold for land served by a second canal. / מניחים שהתנאי המפורש מחייב. הנתיבות מאפשר ניכוי במכת מדינה אף כשהמעיין אינו מוחכר. אין כאן שיעור לשטח שמושקה מתעלה אחרת.
+-- Express terms are assumed binding. Netivot allows a regional-loss deduction even without leasing the spring. Ra’anach denies a deduction where a larger river still supplies water with extra effort. Whether the original spring was leased is a separate question. / מניחים שהתנאי המפורש מחייב. הנתיבות מאפשר ניכוי במכת מדינה אף כשהמעיין אינו מוחכר. הראנ״ח שולל ניכוי כשניתן להשקות מנהר גדול בטורח. השאלה אם המעיין עצמו היה בכלל החכירה עומדת בפני עצמה.
 -- f0 = The field needs the spring for irrigation / השדה זקוק למעיין להשקיה
 -- f1 = The lease expressly includes the spring / המעיין נכלל בחוזה במפורש
 
@@ -77,6 +77,20 @@ theorem reviewedAnswers :
 -- Jerusalem 5720 · CM III, Pitchei Teshuva 321:1, 19a, lower left, second reference · PDF 417
 -- Jerusalem 5720 · CM III, Pitchei Teshuva 321:1, 19a, lower left, shop comparison · PDF 417
 theorem furtherReview :
+    (run 0)[1]? = some .unknown := by decide
+
+-- Third review. Checks use current answers. Inferences for study only.
+-- The original print confirms §38 as cited by Shakh. In the right column Ra’anach includes the river because the field needs it and draws water from it. In the left he denies a rent deduction if the small spring fails but the larger river still permits irrigation with effort. Taz also discusses effort. Chatam Sofer and Maharsham examine control over tax rights. The remedy leaves open whether a silent lease includes a spring when another canal suffices.
+-- הדפוס הראשון מאשר את ההפניה של הש״ך לסימן ל״ח. בטור הימני הראנ״ח כולל את הנהר בחכירה מפני שהשדה זקוק לו וממנו משקים אותה. בטור השמאלי הוא שולל ניכוי כשיבש המעיין הקטן ועדיין אפשר להשקות מהנהר הגדול בטורח. גם הט״ז דן בטורח. החתם סופר והמהרש״ם דנים בשליטה בזכויות המס. מדין הניכוי לא הוכרע אם חכירה סתם כוללת את המעיין כשתעלה אחרת מספיקה.
+-- Siftei Kohen on Shulchan Arukh, Choshen Mishpat 321:1:1
+-- Turei Zahav on Shulchan Arukh, Choshen Mishpat 321:1
+-- Responsa Chatam Sofer, Choshen Mishpat 161:9
+-- Teshuvot Maharsham Volume II 199:4
+-- Ra’anach I §38 · Constantinople 5370, 68a, foot of right column · HebrewBooks 44359, p. 147
+-- Ra’anach I §38 · Constantinople 5370, 68a, middle left, alternative irrigation · HebrewBooks 44359, p. 147
+-- Jerusalem 5720 · CM III, Shakh 321:1, 17b, right of the main text above §321 · PDF 414
+-- Jerusalem 5720 · CM III, Taz 321:1, 17b, outer right column · PDF 414
+theorem thirdReview :
     (run 0)[1]? = some .unknown := by decide
 
 theorem checked : certificate 2 run

@@ -77,6 +77,18 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 0)[1]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Be’er Yitzchak’s opening question in §3 reports a local practice of using a collective description and asks about chametz after Passover. The original print closes §6 by excusing the omission after the fact. In print, Taz asks what possession settles when the buyer cannot tell straw from gold. Chatam Sofer includes an overlooked barrel under a broad clause while recommending care in pricing beforehand. His advice concerns price. Be’er Yitzchak’s own instructions for drafting the description remain unclear.
+-- בתחילת הדיון בסימן ג מובא מנהג המקום לכתוב את המינים דרך כלל, והשאלה היא בדין חמץ שעבר עליו הפסח. בדפוס הראשון מסתיים סימן ו בהיתר בדיעבד כשלא פירטו את המינים. הט״ז בדפוס שואל מה מועילה תפיסה כשאין הקונה יודע אם תבן אם זהב. החתם סופר כולל חבית שנשמטה בלשון רחבה וממליץ לדקדק מראש בדמים. עצתו עוסקת במחיר. לא התברר כיצד היה הבאר יצחק מורה לנסח מראש את תיאור המינים.
+-- Be'er Yitzchak, Orach Chayim 3:2
+-- Turei Zahav on Shulchan Arukh, Choshen Mishpat 209:2
+-- Responsa Chatam Sofer, Orach Chayim 108:9
+-- Be’er Yitzchak OC §3 · Königsberg 5619, 8a, upper right, question · HebrewBooks 1024, p. 21
+-- Be’er Yitzchak OC §6 · Königsberg 5619, 13b, foot of left column · HebrewBooks 1024, p. 32
+-- Jerusalem 5720 · CM III, Taz 209:2, 115a, first lines at right under Turei Zahav · PDF 133
+theorem thirdReview :
+    (run 0)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .unknown],
      [.yes, .yes],

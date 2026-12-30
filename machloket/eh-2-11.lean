@@ -75,6 +75,18 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 2)[1]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- The printed Beit Meir weighs Maharam of Padua’s argument that a betrothal produces no children to support. He leaves the reading of Rabbenu Gershom’s ban unsettled. Rivash and the printed Arukh HaShulchan require even an elderly woman to wait before remarriage. Arukh HaShulchan exempts a prepubescent girl in the rare case of a mistaken marriage. Neither analogy settles whether Beit Meir allows two ongoing marriages in different regions when the second wife can no longer conceive.
+-- בית מאיר בדפוס דן בסברת מהר״ם פדובה שאין חשש לתקנת הבנים בארוסה ומסיים בצריך עיון בפירוש חרם דרבנו גרשום. בגזרת ההבחנה הריב״ש וערוך השולחן בדפוס מחייבים גם זקנה להמתין. ערוך השולחן פוטר קטנה במקרה הנדיר שנישאה בטעות. משתי ההשוואות אין הכרעה אם בית מאיר מתיר לקיים שתי נשים בשתי מדינות כשהשנייה עברה את גיל הלידה.
+-- Beit Meir on Shulchan Arukh, Even HaEzer 1:4
+-- Responsa Maharam of Padua 14:8
+-- Teshuvot HaRivash 202:2
+-- Arukh HaShulchan, Even HaEzer 13:8
+-- Jerusalem 5720 · Beit Meir EH 1:4, 1a, lower left · PDF 343
+-- Arukh HaShulchan · EH 13:2, p. 73, left · PDF 72
+theorem thirdReview :
+    (run 2)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.yes, .no],

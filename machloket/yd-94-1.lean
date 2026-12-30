@@ -92,6 +92,18 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 2)[0]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Arukh HaShulchan explains that the strict view counts flavor released from above the dip line. Kereti disputes that very transfer. The knife ruling excludes the handle and Rav Pealim quotes a whole-spoon measure when the depth is uncertain. Neither settles whether the strict view carries flavor across a rivet at a known depth.
+-- ערוך השולחן מסביר שהמחמיר חושש לפליטה מלמעלה ממקום התחיבה. הכרתי חולק על עצם המעבר הזה. בדין הסכין הקת יוצאת מן החשבון ורב פעלים מצטט שיעור כנגד כל הכף בספק עד היכן נתחבה. עדיין לא נתברר אם למחמיר עוברת הפליטה דרך מסמר כשעומק התחיבה ידוע.
+-- Arukh HaShulchan, Yoreh De'ah 98:52
+-- Kereti on Shulchan Arukh, Yoreh De'ah 94:4
+-- Responsa Rav Pealim, Volume I, Yoreh Deah 13:2
+-- Arukh HaShulchan, Yoreh De'ah 94:29
+-- Arukh HaShulchan · YD 98:52, I, p. 9, upper left · PDF 463
+-- Arukh HaShulchan · YD 94:29, I, lower left · PDF 442
+theorem thirdReview :
+    (run 2)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .no, .no, .yes],
      [.yes, .yes, .yes, .yes],

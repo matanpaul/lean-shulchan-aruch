@@ -78,6 +78,19 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 1)[0]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Penei Yehoshua uses fear of discovery to defend Rashi. Pitchei Teshuva cites the sukkah case, where Tzafnat Paneach suggests a new bride may lack that fear. Binyan Tziyon suggests Deborah’s husband often left town. The printed Beit Shmuel extends the familiarity exception to an open door. None tells us whether Tosafot require a husband in town to know his wife’s location.
+-- פני יהושע מסביר את החשש מגילוי בשיטת רש״י. פתחי תשובה מפנה לסוגיה בסוכה, שם צפנת פענח מציע שעדיין אין אימת הבעל על הכלה. בנין ציון מציע שבעלה של דבורה נעדר תכופות מן העיר. בית שמואל בדפוס מחיל את דין גס בה גם בפתח פתוח. אין מכאן הכרעה אם תוספות מצריכים שהבעל שבעיר ידע היכן אשתו.
+-- Penei Yehoshua on Kiddushin 81a:3
+-- Binyan Tziyon 138:4
+-- Tzafnat Pa'neach on Mishneh Torah, Forbidden Intercourse 22:12:1
+-- Beit Shmuel 22:13
+-- Pitchei Teshuva on Shulchan Arukh, Even HaEzer 22:6
+-- Rashi on Sukkah 25b:8:1
+-- Jerusalem 5720 · Beit Shmuel EH 22:13, upper left · PDF 121
+theorem thirdReview :
+    (run 1)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .no],
      [.unknown, .no],

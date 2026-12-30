@@ -104,6 +104,33 @@ theorem furtherReview :
     (run 3)[0]? = some .unknown ∧
     (run 3)[1]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Maharam explains why a lost prozbul is plausible by pointing to easy access to ordinary judges. The printed Sema describes witnesses recording a transfer already made. Neither establishes that mailing a declaration to distant judges meets R. Yechiel’s requirement of addressing them directly.
+-- מהר״ם מסביר את הנאמנות בטענת אבדן פרוזבול בקלות המסירה גם לדיינים רגילים. הסמ״ע בדפוס מתאר עדים המתעדים מסירה שכבר נעשתה. אין מכאן ראיה שמשלוח הצהרה לדיינים רחוקים מקיים את דרישת הפנייה הישירה לדעת ר׳ יחיאל.
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 67:40
+-- Teshuvot Maharam, Lemberg Edition 198:1
+-- Wilhermsdorf 1670–71 · Sema on CM 67:21, 58b, last line
+-- The printed preference for judges’ signatures concerns the court’s document. Ketzot explains its force as a judicial act. Even with the judges present, a declaration signed only by the lender raises a different question. R. Yechiel’s reported formula does not say whether writing it silently suffices.
+-- העדפת חתימת הדיינים בדפוס עוסקת בשטר בית הדין. הקצות מבאר את כוחו כמעשה בית דין. גם בפני הדיינים נותר לדון בכתב המלוה בלי חתימתם. בנוסח המובא בשם ר׳ יחיאל לא נתבאר אם די לכתבו בשתיקה.
+-- Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 67:6:1
+-- Wilhermsdorf 1670–71 · CM 67:21, 59a, upper left
+-- The printed procedure before witnesses includes a spoken request. Gra explains why one view needs three witnesses when the court is absent. Urim tentatively connects that number to the status of their written evidence. Neither attributes the power to transfer by letter alone to Mordechai.
+-- בסדר המסירה בפני עדים שבדפוס נאמר שהמלוה מבקש מהם להעיד בפיו. הגר״א מסביר מדוע לדעה אחת צריך שלושה עדים בהיעדר בית הדין. האורים מציע לתלות מספר זה במעמד עדותם הכתובה. אין כאן ייחוס למרדכי של מסירה במכתב בלבד.
+-- Beur HaGra on Shulchan Arukh, Choshen Mishpat 67:36
+-- Urim VeTumim, Urim 67:41
+-- Wilhermsdorf 1670–71 · CM 67:21, 58b, bottom of the main text
+-- Sema reads the printed alternatives as records drawn up by judges or by witnesses. Maharam invokes the scholars’ easy procedure to explain credibility. Even if Mordechai dispenses with the judges’ presence, neither text addresses a scholar silently handing them his own writing.
+-- הסמ״ע מפרש את שתי החלופות שבדפוס כתיעוד בידי הדיינים או בידי העדים. מהר״ם מסתמך על קלות המסירה לתלמידי חכמים לעניין נאמנות. גם אם המרדכי מוותר על נוכחות הדיינים, לא נתבאר מה דינו של חכם המגיש להם את כתבו בשתיקה.
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 67:40
+-- Teshuvot Maharam, Lemberg Edition 198:1
+-- Wilhermsdorf 1670–71 · Sema on CM 67:21, 58b, last line
+-- Wilhermsdorf 1670–71 · CM 67:21, 59a, upper left
+theorem thirdReview :
+    (run 2)[0]? = some .unknown ∧
+    (run 3)[0]? = some .unknown ∧
+    (run 2)[1]? = some .unknown ∧
+    (run 3)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .yes],
      [.yes, .yes],

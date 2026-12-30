@@ -101,6 +101,16 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 3)[0]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Mas’at Binyamin prints Ra’avan’s warning against delay after removal from water alongside his discussion of freezing. Beit Shmuel §90 considers requiring even two witnesses to view the body immediately if physical change is the concern. Chelkat Mechokek draws the line at one hour and Chatam Sofer questions a delay of over eighteen hours. None establishes for Beit Shmuel that finding the body frozen next morning proves it froze in time.
+-- במשאת בנימין בדפוס מובאת אזהרת הראב״ן מפני שהייה לאחר העלייה מן המים לצד הדיון בקפיאה. בית שמואל בס״ק צ מציע שאם החשש הוא לשינוי הגוף גם שני עדים צריכים לראות לאלתר. חלקת מחוקק קובע גבול של שעה והחתם סופר מקשה על שהייה של יותר מי״ח שעות. עדיין אין ראיה שלבית שמואל מציאת הגוף קפוא למחרת מוכיחה שקפא בעוד מועד.
+-- Beit Shmuel 17:90
+-- Chelkat Mechokek 17:49
+-- Responsa Chatam Sofer, Even HaEzer 1:48:10
+-- Mas’at Binyamin §104 citing Ra’avan · Metz 1776, 80a, upper left · HebrewBooks 19553, p. 163
+theorem thirdReview :
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no, .no],
      [.yes, .yes, .no],

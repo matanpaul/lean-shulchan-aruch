@@ -77,6 +77,17 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 3)[0]? = some .unknown := by decide
 
+-- Third review. Checks use current answers. Inferences for study only.
+-- Yam shel Shelomoh quotes Terumat HaDeshen’s permission for distant homes without mentioning prior suspicion. Rashi explains the ordinary concern about familiar signals. Chatam Sofer distinguishes nearby homes, and the printed Arukh HaShulchan discusses how remarriage affects the required distance. Whether Terumat HaDeshen still permits these two Jewish households to stay far apart in town when the former spouses are already under suspicion remains open.
+-- ים של שלמה מביא את היתר תרומת הדשן לבתים רחוקים בלי להזכיר חשד קודם. רש״י מסביר את החשש הרגיל מהיכרות ברמזים. החתם סופר מבחין בקירוב בתים וערוך השולחן בדפוס דן בהשפעת נישואיה על המרחק הנדרש. לא הוכרע אם תרומת הדשן מתיר לשתי המשפחות היהודיות היחידות לדור במרחק בעיר גם כשכבר יש חשד בין הגרושים.
+-- Yam shel Shelomoh on Ketubot 2:53:1
+-- Responsa Chatam Sofer, Even HaEzer 2:124:8
+-- Rashi on Ketubot 27b:20:1
+-- Arukh HaShulchan, Even HaEzer 119:25
+-- Arukh HaShulchan · EH 119:26, p. 6, lower left · PDF 379
+theorem thirdReview :
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no],
      [.yes, .no],
