@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Tosafot argues from Rav Bibi’s visit to the couple’s home that the usual exemption reaches the prohibition itself. Taz discusses the same incident. In Rema’s responsum the husband was even in the house. The printed Pitchei Teshuva gives Binat Adam’s objection at an unknown address. Tosafot does not test that fact.
 -- תוספות מוכיחים ממעשה רב ביבי בבית בני הזוג שההיתר הרגיל נוגע גם לעצם האיסור. הט״ז דן באותו מעשה. בתשובת הרמ״א הבעל היה אף בבית. בפתחי תשובה הנדפס מובאת הסתייגות הבינת אדם כשהבעל אינו יודע היכן היא. תוספות אינם דנים בפרט זה.
 -- Tosafot on Kiddushin 81a:7:1
@@ -64,6 +64,18 @@ def run (mask : Nat) : List Answer :=
 -- Jerusalem 5720 · Pitchei Teshuva 22:7, center, opening lines · PDF 121
 -- Jerusalem 5720 · Beit Shmuel 22:12, upper left · PDF 121
 theorem reviewedAnswers :
+    (run 1)[0]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Chokhmat Adam expressly objects when the husband does not know where she is. Radbaz cites Tosafot for women working away from home with their husbands’ permission. B’Mareh HaBazak distinguishes fear of discovery from a restraint felt anywhere in town. The printed Chelkat Mechokek cites Bach, who follows Rashi’s stricter view. Tosafot never chooses between those two explanations.
+-- חכמת אדם אוסר במפורש כשאין הבעל יודע היכן היא. הרדב״ז מביא את התוספות בנשים היוצאות לעבוד ברשות בעליהן. במראה הבזק מבחינים בין חשש שהבעל יגיע לבין אימה המלווה אותה בכל העיר. חלקת מחוקק בדפוס מפנה לב״ח הפוסק לחומרא כרש״י. התוספות אינם בוחרים בין שני ההסברים.
+-- Chokhmat Adam 126:6
+-- Teshuvot HaRadbaz Volume 3 919:2
+-- B'Mareh HaBazak Volume V 111:13
+-- Chelkat Mechokek 22:12
+-- Bach, Even HaEzer 22:10:1
+-- Jerusalem 5720 · Chelkat Mechokek EH 22:12, first line on right · PDF 121
+theorem furtherReview :
     (run 1)[0]? = some .unknown := by decide
 
 theorem checked : certificate 2 run

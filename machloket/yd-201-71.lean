@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Mishneh LaMelekh himself limits leniency to derivative rabbinic impurity. Even treating the three pools as a fixed choice leaves an unresolved doubt of the kind he permits. Counting the two valid pools as a majority only strengthens that outcome. We infer that prior impurity does not control either way. Noda BiYehudah discusses why lighter doubts need separate analysis.
 -- המשנה למלך עצמו מגביל את הקולא לוולד הטומאה מדברי סופרים. אף אם שלושת המקוואות הם קבוע, נשאר ספק מן הסוג שהוא מטהר. אם הולכים אחר רוב הכשרים מתחזקת מסקנה זו. לפיכך אנו מסיקים שבשתי הדרכים אין חזקת הטומאה מכריעה. הנודע ביהודה דן בנפרד בספק בטומאה קלה.
 -- Mishneh LaMelech on Mishneh Torah, Immersion Pools 10:6:1
@@ -78,6 +78,29 @@ theorem reviewedAnswers :
     (run 2)[0]? = some .unknown ∧
     (run 2)[1]? = some .unknown ∧
     (run 3)[0]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Taz’s printed test is whether the forbidden source is recognizable in place. The deficient pool is identifiable. Rashash distinguishes touching one of ten creatures in place from one that moved away. Yaavetz likewise ties the rule to the site. If immersion counts as contact at a fixed source, the majority cannot defeat the presumption. Taz does not here classify permanently immovable pools.
+-- בדפוס הט״ז מדגיש שהאיסור ניכר במקומו. כאן המקווה החסר מזוהה. הרש״ש מבחין בין מגע באחד מעשרה בעלי חיים במקומם למגע באחד שפירש. גם היעב״ץ תולה את הדין במקום. אם הטבילה כמגע בקבוע, הרוב אינו דוחה את החזקה. אין כאן סיווג של מקוואות שאינם ניידים כלל בדברי הט״ז.
+-- Rashash on Ketubot 15a:3
+-- Sheilat Yaavetz, Volume I 60:5
+-- Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:5
+-- Jerusalem 5718 · YD II, p. 508, Taz 110:3, upper left · PDF 242
+-- Taz expressly includes rabbinic impurity. His discussion of nine piles explains why a rabbinic search for leaven can require stringency even in doubt. That reason belongs to the search obligation. Noda BiYehudah records the dispute over light impurity. Neither passage determines whether the two full pools count as a majority for Taz.
+-- הט״ז כולל במפורש טומאה דרבנן. בדיונו בתשעה ציבורים הוא מבאר מדוע מחמירים בספק בדיקת חמץ דרבנן מטעם המיוחד לתקנת הבדיקה. הנודע ביהודה מביא את המחלוקת בטומאה קלה. אין באלה הכרעה אם שני המקוואות המלאים נחשבים רוב לשיטת הט״ז.
+-- Turei Zahav on Shulchan Arukh, Orach Chayim 439:1
+-- Noda BiYehudah II, Orach Chaim 45:4
+-- Jerusalem reprint · YD III, Taz 201:86, lower right · PDF 361
+-- Mishneh LaMelekh distinguishes the bather’s presumption from the status of pure items handled afterward. He questions whether the printed comparison to a pool found deficient implies definite impurity. He applies the fixed-shop analogy to nine piles, and compares a different immersion problem with two paths. Radbaz calls the two-path doubt fixed because one path is certainly impure. Two paths give no majority to test. The three-pool case remains open.
+-- המשנה למלך מבחין בין חזקת הטובל לדין הטהרות שעשה. הוא מקשה אם ההשוואה שבדפוס למקווה שנמצא חסר משמעה טומאה ודאית. הוא מדמה תשעה ציבורים לחנויות קבועות ומקרה טבילה אחר לשני שבילים. הרדב״ז מכנה את הספק בשבילים קבוע משום שאחד מהם ודאי טמא. בשני שבילים אין רוב לבחון ולכן דין שלושת המקוואות נשאר פתוח.
+-- Mishneh LaMelech on Mishneh Torah, Immersion Pools 10:7:1
+-- Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 2:10:1
+-- Teshuvot HaRadbaz Volume 6 2171:2
+-- Jerusalem reprint · YD III, 201:71, center, closing words · PDF 361
+theorem furtherReview :
+    (run 2)[0]? = some .unknown ∧
+    (run 3)[0]? = some .unknown ∧
+    (run 2)[1]? = some .unknown := by decide
 
 theorem checked : certificate 2 run
     [[.yes, .yes],

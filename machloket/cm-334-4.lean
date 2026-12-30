@@ -45,7 +45,7 @@ namespace Machloket.cm_334_4
 -- Rashba via Taz / רשב״א בט״ז (reported) · Turei Zahav on Shulchan Arukh, Choshen Mishpat 334:4
 -- ואם לאו נותן לו שכרו כפועל בטל
 def position0 (f0 f1 f2 : Bool) : Answer :=
-  (if f0 then (if f1 then .no else (if f2 then .unknown else .no)) else (if f1 then .no else (if f2 then .unknown else .yes)))
+  (if f0 then (if f1 then .no else (if f2 then .yes else .no)) else (if f1 then .no else .yes))
 
 -- Chatam Sofer · CM 176 / חתם סופר · חו״מ קעו (direct) · Responsa Chatam Sofer, Choshen Mishpat 176:4
 -- דנותן לו שכרו משלם דיותר נח
@@ -70,7 +70,7 @@ def position4 (_f0 f1 f2 : Bool) : Answer :=
 -- R. Yoel via Rosh / רבנו יואל ברא״ש (reported) · Rosh on Bava Metzia 6:3:1
 -- ויהיב ליה שכרו משלם ולא כפועל בטל
 def position5 (f0 f1 f2 : Bool) : Answer :=
-  (if f0 then (if f1 then .no else .unknown) else (if f1 then .no else (if f2 then .unknown else .yes)))
+  (if f0 then (if f1 then .no else (if f2 then .unknown else .no)) else (if f1 then .no else (if f2 then .unknown else .yes)))
 
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2),
@@ -80,7 +80,7 @@ def run (mask : Nat) : List Answer :=
    position4 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2),
    position5 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- We apply Rema’s separate group rationale when the lesson takes exactly the same effort. Beit Yosef says one lesson reaches all. Shakh measures the saving from actual rest. Here there is no such saving, even if the teacher would have preferred it. This reading limits Rema’s later preference clause to an actual break. He does not explicitly combine the two facts.
 -- החלנו את טעם הרמ״א ללימוד בחבורה כשהמאמץ לא השתנה. בבית יוסף דיבור אחד מועיל לכולם, ובש״ך השומה היא על מנוחה בפועל. כאן לא נחסך עמל גם אם המלמד היה מעדיף לנוח. בקריאה זו סייג ההעדפה חל כשיש בטלה בפועל. הרמ״א לא צירף את שני הפרטים במפורש.
 -- Beit Yosef, Choshen Mishpat 334:5:1
@@ -114,9 +114,9 @@ theorem reviewedAnswers :
     (run 5)[2]? = some .yes ∧
     (run 1)[4]? = some .no ∧
     (run 1)[1]? = some .unknown ∧
-    (run 1)[5]? = some .unknown ∧
-    (run 4)[0]? = some .unknown ∧
-    (run 5)[0]? = some .unknown ∧
+    (run 1)[5]? = some .no ∧
+    (run 4)[0]? = some .yes ∧
+    (run 5)[0]? = some .yes ∧
     (run 4)[1]? = some .unknown ∧
     (run 5)[1]? = some .unknown ∧
     (run 4)[4]? = some .unknown ∧
@@ -124,13 +124,63 @@ theorem reviewedAnswers :
     (run 4)[5]? = some .unknown ∧
     (run 5)[5]? = some .unknown := by decide
 
+-- Further review. Checks use current answers. Inferences for study only.
+-- Rashba I §1042 distinguishes a departing pupil from an idle teacher. The teacher is still teaching. With the same effort and no replacement fee to offset, we infer no idle-worker deduction in either setting. Even a teacher who prefers rest got none. This combines §1042 with the individual test in §§643 and 1157. The printed Taz cites 1190. In Vienna the matching teacher passage is at 1157, while 1190 concerns another subject. The Tur’s rule on recurring illness explains why the parent bears the loss here.
+-- הרשב״א א אלף מב דן בתלמיד שעזב ומדגיש שהמלמד עדיין מלמד. כשאין חיסכון בעבודה ואין שכר מתלמיד חלופי לקיזוז, הסקנו שאין ניכוי כפועל בטל בשני המצבים. אף מי שמעדיף מנוחה לא נח. זו הרכבה עם המבחן האישי בתרמג ובאלף קנז. בדפוס הט״ז הציון אלף קצ. בדפוס וינה הדיון במלמד באלף קנז ואילו אלף קצ עוסק בנושא אחר. עצם החיוב במחלה נלקח בנפרד מן הטור.
+-- Tur, Choshen Mishpat 334:5
+-- Rashba I · Vienna 1812, §1042, lower right · PT98
+-- Rashba I · Vienna 1812, §1157, left · PT120
+-- Rashba I · Vienna 1812, §643, lower right · PT31
+-- Jerusalem 5720 · CM III, Taz 334:4, 27a, left margin · PDF 433
+-- Rashba I · Vienna 1812, §1190, left, between §§1189 and 1191 · PT134
+-- The Tur names R. Yoel on recurring illness and continues with full pay because idleness causes forgetting. Prisha expressly excepts a known preference for idleness. Reading the Rosh’s report through that gloss, we infer a reduced rate when the teacher actually rests. Maharam’s Lemberg text credits the weakness analogy to R. Shmuel and separately cites R. Yoel on risk. The qualification belongs to Prisha.
+-- הטור מביא את ר׳ יואל בדין חולי רגיל וממשיך בתשלום מלא משום שכחה. הפרישה מחריג במפורש מי שידוע שנוח לו יותר בבטלה. לפי פירוש זה בדברי הרא״ש הסקנו ניכוי כשהמלמד נח בפועל. במהדורת לבוב המהר״ם מביא את דימוי החולשה בשם ר׳ שמואל ואת חלוקת הסיכון בשם ר׳ יואל בנפרד. הסייג הוא של הפרישה.
+-- Tur, Choshen Mishpat 334:5
+-- Tur, Choshen Mishpat 334:6
+-- Prisha, Choshen Mishpat 334:6:1
+-- Teshuvot Maharam, Lemberg Edition 157:3
+-- Rashba I · Vienna 1812, §643, lower right · PT31
+-- Maharam in Cremona cites R. Yoel on who bears a recurring illness. Drisha’s teacher may choose other pupils to further his own study. Here the same class continues by contract. Neither source decides whether that alone earns the missing pupil’s full fee, with or without a preference for rest. Rashba’s express argument in §1042 is a parallel.
+-- המהר״ם בקרימונה מביא את ר׳ יואל בשאלת ההפסד בחולי רגיל. בדרישה המלמד יכול לבחור תלמידים אחרים לצורך לימודו. כאן אותו שיעור נמשך מכוח ההסכם. אין הכרעה אם די בכך לקבל את מלוא שכר התלמיד החסר בין שמעדיף בטלה ובין שלא. הנימוק המפורש באלף מב הוא של הרשב״א.
+-- Drisha, Choshen Mishpat 334:6:1
+-- Teshuvot Maharam, Lemberg Edition 157:3
+-- Teshuvot Maharam, Cremona Edition 2:1
+-- Rashba I · Vienna 1812, §1042, lower right · PT98
+-- Riva’s printed case ties the lost day to the father’s failure to warn. It measures an actual interruption. Maharam’s separate discussion of predictable illness helps assign the loss but supplies no rate for uninterrupted teaching. Whether rest would have been welcome or unwelcome, Riva does not say if the pupil’s absence alone counts as a lost day.
+-- בדפוס דברי ריב״א ביטול אותו יום נובע מהעדר הודעה מצד האב. הדיון הנפרד של המהר״ם בחולי צפוי מסייע בחלוקת ההפסד אך אינו קובע שכר להוראה רצופה. בין שנוח למלמד לנוח ובין שלא, אין בדברי ריב״א הכרעה אם די בהיעדר התלמיד כדי להחשיב את היום כבטל.
+-- Teshuvot Maharam, Cremona Edition 2:1
+-- Tur, Choshen Mishpat 334:5
+-- Maharam · Berlin 1891, I §521, p. 70, middle · Riva
+-- Chatam Sofer §161 distinguishes ordinary guarding from keeping a pupil attentive. This explains the value of hiring this teacher. It does not tell us how to price leisure he actually prefers in §176. Prisha supplies an explicit exception in a different commentary. Applying it here would require another premise.
+-- בחתם סופר קסא מובחן שומר רגיל ממי שדואג לקשב התלמיד. בכך מתבאר ערכה של שכירת מלמד זה. עדיין אין שיעור לניכוי על בטלה הרצויה לו בסימן קעו. החריג המפורש בפרישה טעון הנחה נוספת כדי להחילו כאן.
+-- Responsa Chatam Sofer, Choshen Mishpat 161:7
+-- Prisha, Choshen Mishpat 334:6:1
+-- Vienna 5622 · Chatam Sofer CM §161, 61b, right
+-- Under §161 supervision can be specific to one child. Teaching the others at full effort therefore need not preserve the entire service purchased for the absent child. Unlike Rashba §1042, §161 addresses a ban on teaching. Neither preference setting determines whether Chatam Sofer would deduct anything from this family’s fee.
+-- בסימן קסא השימור עשוי להיות אישי לכל ילד. לכן גם הוראה לאחרים במלוא המאמץ עשויה להחסיר מן השירות שנשכר לתלמיד הנעדר. בסימן קסא מדובר בגזירה על הלימוד ואילו הרשב״א באלף מב דן בתלמיד שעזב. בשתי אפשרויות ההעדפה לא הוכרע אם החתם סופר ינכה משכר המשפחה הזאת.
+-- Responsa Chatam Sofer, Choshen Mishpat 161:7
+-- Drisha, Choshen Mishpat 334:6:1
+-- Vienna 5622 · Chatam Sofer CM §161, 61b, right
+-- Rashba I · Vienna 1812, §1042, lower right · PT98
+theorem furtherReview :
+    (run 4)[0]? = some .yes ∧
+    (run 5)[0]? = some .yes ∧
+    (run 1)[5]? = some .no ∧
+    (run 4)[5]? = some .unknown ∧
+    (run 5)[5]? = some .unknown ∧
+    (run 4)[4]? = some .unknown ∧
+    (run 5)[4]? = some .unknown ∧
+    (run 1)[1]? = some .unknown ∧
+    (run 4)[1]? = some .unknown ∧
+    (run 5)[1]? = some .unknown := by decide
+
 theorem checked : certificate 3 run
     [[.yes, .yes, .yes, .yes, .no, .yes],
-     [.no, .unknown, .no, .no, .no, .unknown],
+     [.no, .unknown, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no],
-     [.unknown, .unknown, .yes, .yes, .unknown, .unknown],
-     [.unknown, .unknown, .yes, .yes, .unknown, .unknown],
+     [.yes, .unknown, .yes, .yes, .unknown, .unknown],
+     [.yes, .unknown, .yes, .yes, .unknown, .unknown],
      [.no, .no, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no]]
     true [0, 0, 0, 0, 0, 0, 0, 0] = true := by decide

@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Pitchei Teshuva quotes Be’er Yitzchak’s safeguard of three appraisers. His own closing line still says “after the fact”. In print, Kessef HaKodashim worries about unspecified kinds. Shoel uMeshiv questions relying on possession alone in a sealed-vinegar case. Neither supplies advance permission or a prohibition in Be’er Yitzchak’s name.
 -- פתחי תשובה מביא את נימוק באר יצחק ששמים את המחיר בשלושה. באר יצחק עצמו מסיים בלשון ״בדיעבד״. בדפוס כסף הקדשים חושש כשאין פירוט המינים. שואל ומשיב דן בחבית חומץ סגורה ומפקפק בהסתמכות על החזקה לבדה. אין מכאן היתר או איסור לכתחילה בשם באר יצחק.
 -- Be'er Yitzchak, Orach Chayim 6:2
@@ -65,6 +65,16 @@ def run (mask : Nat) : List Answer :=
 -- Jerusalem 5720 · CM III, 209:2, 114b, center · PDF 132
 -- Jerusalem 5720 · CM III, Kessef HaKodashim on 209:2, 115a, middle left · PDF 133
 theorem reviewedAnswers :
+    (run 0)[1]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Sema points to the buyer’s ignorance. The printed Pitchei Teshuva quotes Be’er Yitzchak’s answer about valuation. B’Mareh HaBazak expressly recommends three appraisers for future sales and, in note 2, dispenses with itemization on that basis. Whether to name the appraisers is a separate doubt in Pitchei Teshuva 12:9. The prospective permission is the later responsum’s. Be’er Yitzchak himself twice limits his conclusion to a completed sale.
+-- הסמ״ע מדגיש שהקונה אינו יודע מה קנה. פתחי תשובה בדפוס מביא את סברת באר יצחק בעניין השומה. במראה הבזק ממליץ להבא על שומת שלושה ובהערה ב פוטר על סמך זה מפירוט המינים. בפתחי תשובה י״ב ט נידון ספק נפרד אם יש לנקוב בשמות השמאים. ההיתר לכתחילה הוא של התשובה המאוחרת. באר יצחק עצמו נוקט פעמיים לשון בדיעבד.
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 209:2
+-- B'Mareh HaBazak Volume X 23:6
+-- Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 12:9
+-- Jerusalem 5720 · CM III, Pitchei Teshuva 209:1, 114b, right, below Be’er Hetev · PDF 132
+theorem furtherReview :
     (run 0)[1]? = some .unknown := by decide
 
 theorem checked : certificate 2 run

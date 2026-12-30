@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- The printed Shakh awards nothing when completion consumes all eight. Be’er HaGolah explains the budget, and Noda BiYehudah confirms that the withdrawing contractor bears the disadvantage. Applying this ceiling, six for completion leaves at most two. That rules out four at a quarter done without inferring an exact award.
 -- בדפוס הש״ך אין תשלום כשגמר המלאכה עולה את כל השמונה. באר הגולה מבאר את גבול ההוצאה, ונודע ביהודה מאשר שיד הקבלן החוזר בו על התחתונה. בהחלת תקרה זו, כשגמר המלאכה עולה שישה נותרו לכל היותר שניים. ארבעה אינם אפשריים גם ברבע מלאכה, בלי לקבוע סכום מדויק.
 -- Be'er HaGolah on Shulchan Arukh, Choshen Mishpat 333:16

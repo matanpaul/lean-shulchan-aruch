@@ -61,7 +61,7 @@ def run (mask : Nat) : List Answer :=
    position1 (mask.testBit 0) (mask.testBit 1),
    position2 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Beit Shmuel §78 assumes freezing prevented change. At §§80 and 82 he worries about delay after removal from water, even an uncertain delay. Ran and Rivash discuss the first hour. A body frozen the next morning leaves the onset unknown. Beit Shmuel does not say which premise governs that combination.
 -- בית שמואל בס״ק עח מניח שהקפיאה מנעה שינוי. בס״ק פ ופב הוא חושש לשיהוי אחרי העלייה מן המים, אף בספק. הר״ן והריב״ש דנים בשעה הראשונה. מציאת הגוף קפוא בבוקר אינה קובעת מתי קפא. בית שמואל אינו מכריע איזה שיקול קובע בצירוף הזה.
 -- Beit Shmuel 17:80
@@ -87,6 +87,19 @@ theorem reviewedAnswers :
     (run 3)[0]? = some .unknown ∧
     (run 1)[1]? = some .yes ∧
     (run 3)[2]? = some .no := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Arukh HaShulchan infers that even very cold air fails to protect after removal from water. Rivash explains the first-hour concern and Chatam Sofer tests when frost began in another case. The printed Beit Shmuel combines grounds where the first sighting may have been within an hour. He never says whether a body found frozen the next morning proves preservation from removal.
+-- ערוך השולחן מסיק שאף קור עז אינו מועיל לאחר ההוצאה מהמים. הריב״ש מסביר את חשש השיהוי מעבר לשעה והחתם סופר בוחן במקרה אחר מתי החל הכפור. בית שמואל בדפוס מצרף שיקולים כשייתכן שראוהו בתוך השעה הראשונה. לא נתברר בדבריו אם גוף שנמצא קפוא למחרת מעיד על שימור מרגע ההוצאה.
+-- Beit Shmuel 17:84
+-- Beit Shmuel 17:86
+-- Teshuvot HaRivash 377:5
+-- Responsa Chatam Sofer, Even HaEzer 1:73:17
+-- Arukh HaShulchan, Even HaEzer 17:197
+-- Arukh HaShulchan · EH 17:197, p. 131, upper left · PDF 130
+-- Jerusalem 5720 · Beit Shmuel EH 17:84, 42a, center, near the end of §84 · PDF 89
+theorem furtherReview :
+    (run 3)[0]? = some .unknown := by decide
 
 theorem checked : certificate 2 run
     [[.no, .no, .no],

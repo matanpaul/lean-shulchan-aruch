@@ -61,7 +61,7 @@ def run (mask : Nat) : List Answer :=
    position1 (mask.testBit 0) (mask.testBit 1),
    position2 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Assume the parties expressly agreed at inception that a substitute could enter even after prepayment. The gloss in Mishneh LaMelech reports Sasson’s objection as the owner’s refusal of others. CM 315 and Sema bind the owner to the agreed term. We infer consent here. This combination is absent from the report of Sasson.
 -- בהנחה שהתירו במפורש בשעת השכירות להכניס מחליף גם אחרי תשלום מראש, אנו מסיקים שההיתר מחייב. ההגהה במשנה למלך מביאה בשם מהר״א ששון טענה של סירוב להכניס אחרים. לפי סימן שט״ו והסמ״ע התנאי מחייב את המשכיר. אין כאן ציטוט מפורש ממהר״א ששון על צירוף זה.
 -- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 315:3
@@ -84,6 +84,16 @@ def run (mask : Nat) : List Answer :=
 theorem reviewedAnswers :
     (run 3)[0]? = some .yes ∧
     (run 3)[1]? = some .yes ∧
+    (run 1)[1]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- In print, Pitchei Teshuva reports Netivot applying the heirs’ precedent to prepaid rent in a separate home. Arukh HaShulchan offers a competing explanation. Death forced the heirs’ departure. Radbaz protects an equally sized household already in residence, without specifying prepayment. Cremona §259 allows ordinary substitution in general terms. These readings leave uncertain how Maharam would treat voluntary departure after full payment.
+-- בפתחי תשובה בדפוס מובא בשם הנתיבות שמדין היורשים יש ללמוד שגם בתשלום מראש אפשר להשכיר כשאין המשכיר דר עמו. ערוך השולחן מציע חילוק אחר, שהיורשים אנוסים מחמת המיתה. הרדב״ז מגן על מי שכבר נכנס בלי להרבות בדיורים, ואינו מזכיר תשלום מראש. מהר״ם בדפוס קרימונה רנ״ט מתיר החלפה בסתם. נותר ספק בדעתו בעזיבה מרצון אחרי תשלום מלא.
+-- Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 316:2
+-- Arukh HaShulchan, Choshen Mishpat 316:5
+-- Teshuvot HaRadbaz Volume 1 139:2
+-- Jerusalem 5720 · CM III, Pitchei Teshuva 316:2, 14b, middle right, reporting Netivot · PDF 408
+theorem furtherReview :
     (run 1)[1]? = some .unknown := by decide
 
 theorem checked : certificate 2 run

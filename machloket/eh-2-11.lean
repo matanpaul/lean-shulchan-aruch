@@ -55,13 +55,24 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Beit Meir’s printed reason for excluding divorce is that the children usually move with their father. Tosafot similarly discusses taking a pregnant wife home. Chatam Sofer explains the preventive aim in a waiting-period case. None says whether Beit Meir would exempt a concurrent marriage to a woman past childbearing age. Tashbetz’s explicit exception remains his own.
 -- בית מאיר מנמק את ההקלה לאחר גירושין בכך שלרוב הילדים עוברים עם האב. גם תוספות דנים בהולכת האישה ההרה לעירו. החתם סופר מסביר את מטרת המניעה בדין הבחנה. אין כאן תשובה לשאלה אם בית מאיר יקל בנישואין לאישה שפסקה מללדת כשעודנו נשוי לראשונה. ההיתר המפורש הוא של התשב״ץ.
 -- Tosafot on Yevamot 37b:9:1
 -- Responsa Chatam Sofer, Even HaEzer 1:5:13
 -- Jerusalem 5720 · Beit Meir EH 2:11, 2a, left, before §3 · PDF 345
 theorem reviewedAnswers :
+    (run 2)[1]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Meiri identifies the risk as children born to both wives. Rosh also fears abandonment of the first wife. Chiddushei Hilkhot Niddah tests a girl too young to conceive and suggests the decree may apply uniformly. The printed Beit Shmuel questions a different exception for well-known scholars. None establishes whether Beit Meir limits the decree to a second wife who can bear children.
+-- המאירי תולה את החשש בלידת ילדים משתי הנשים. הרא״ש חושש גם לעיגון הראשונה. חידושי הלכות נדה מעלה במקרה של קטנה שאינה ראויה ללדת את הסברה שלא חילקו בגזירה. בית שמואל בדפוס מפקפק בחריג אחר הנוגע לחכמים מפורסמים. לא התברר אם בית מאיר מגביל את הגזירה לאישה שנייה הראויה ללדת.
+-- Meiri on Yoma 18b:1
+-- Teshuvot HaRosh 43:7:2
+-- Chiddushei Hilkhot Niddah on Shulchan Arukh, Yoreh De'ah 192:1
+-- Beit Shmuel 2:23
+-- Jerusalem 5720 · Beit Shmuel EH 2:23, 7a, upper left · PDF 19
+theorem furtherReview :
     (run 2)[1]? = some .unknown := by decide
 
 theorem checked : certificate 2 run

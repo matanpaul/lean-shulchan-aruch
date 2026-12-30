@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Tosafot Yom Tov invokes apparent mixture and allows a furrow beside a field formed by paired rows. Rambam describes leaves mixing across two rows. If a cucumber row and a gourd row appear mixed, neither forms a field and we infer no permission under that reading. Only Arukh HaShulchan explicitly extends the rule to two species here. Rash of Sens instead describes two combining against a third. Halakhot Ketanot treats root uptake in a planting hole, a different concern.
 -- תוספות יום טוב תולה את האיסור במראה ערבוב ומתיר תלם ליד שדה הנוצר מצמד שורות. הרמב״ם מתאר עלים המתערבים בין שתי שורות. אם שורת קישואים ושורת דלועים נראות מעורבות, אין כאן שדה, ולקריאה זו אנו מסיקים שאין היתר. כאן רק ערוך השולחן מרחיב בפירוש לשני מינים. הר״ש מתאר צירוף של שתיים לאסור שלישית. הלכות קטנות דן בחשש אחר, יניקה בגומה.
 -- Tosafot Yom Tov on Mishnah Kilayim 3:4:2

@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Rashba himself discusses partners who bought an indivisible etrog for the mitzvah. Ritva reports that this shared purpose suffices for designation. We apply that reasoning to two purchasing families, so their number adds no reason to announce a gift. Chatam Sofer explains ownership in turns. Radbaz raises a separate issue for noncontributors. The printed precaution belongs to Arukh HaShulchan.
 -- הרשב״א עצמו דן בשותפים שקנו אתרוג שאינו ניתן לחלוקה לצורך המצווה. הריטב״א מביא שדי בכוונה זו לברירה. החלת הטעם על שתי משפחות שותפות אינה מוסיפה טעם להכרזה. החתם סופר מסביר את הבעלות לפי זמנים, והרדב״ז מעלה שאלה נפרדת על מי שלא השתתף בתשלום. ההמלצה להכריז בדפוס היא של ערוך השולחן.
 -- Rashba on Bava Batra 137b:2

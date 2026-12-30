@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- For a letter written at home, distinguish the place of writing from delivery. Gra reads Mordechai’s distant judges as a point about location. R. Yechiel requires presence, but the report leaves unclear whether delivery counts. In the Vienna print Chatam Sofer requires the court to act on this letter. His solution cannot settle either earlier view.
 -- במכתב שנכתב בבית יש להבחין בין מקום הכתיבה להגעת הכתב. הגר״א מפרש שבמרדכי הדיינים הם הרחוקים. רבי יחיאל מצריך מסירה בפניהם, אך לא מפורש אם הגעת הכתב נחשבת מסירה כזו. בדפוס וינה החתם סופר מצריך מעשה של בית הדין בעקבות המכתב. אין בכך הכרעה בשתי הדעות הקודמות.
 -- Beur HaGra on Shulchan Arukh, Choshen Mishpat 67:35
@@ -69,6 +69,36 @@ def run (mask : Nat) : List Answer :=
 -- Responsa Chatam Sofer, Choshen Mishpat 113:3
 -- Chatam Sofer CM §113 · Vienna 5622, 45b, right, before the court formula
 theorem reviewedAnswers :
+    (run 2)[0]? = some .unknown ∧
+    (run 2)[1]? = some .unknown ∧
+    (run 3)[0]? = some .unknown ∧
+    (run 3)[1]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Bedek HaBayit infers from R. Yechiel that the lender must address the judges themselves. Sirilio places the debt instruments in Rome and the lender before the judges. That reading helps explain the requirement. It does not tell us whether a letter reaching them counts as direct address for R. Yechiel.
+-- בדק הבית מדייק מדברי ר׳ יחיאל שיש לפנות לדיינים עצמם. ר׳ שלמה סיריליאו מפרש שהשטרות ברומי והמלוה מוסר בפניהם. זה מסייע להבין את הדרישה, אך אין מכאן ראיה אם מכתב המגיע לידיהם נחשב פנייה ישירה לדעת ר׳ יחיאל.
+-- Beit Yosef, Choshen Mishpat 67:22:1
+-- Sirilio on Jerusalem Talmud Sheviit 10:2:4:1
+-- Wilhermsdorf 1670–71 · CM 67:20, 58b, center right · transfer by scholars
+-- Penei Moshe expressly reads the Rome passage as transfer by writing to distant judges. Mareh HaPanim links the same passage to Mordechai. The printed gloss says the lender may speak, and Korban Netanel applies Mordechai to speech before witnesses. Written transfer is explicit in Penei Moshe alone among these readings.
+-- פני משה מפרש במפורש שבדין רומי מוסרים בכתב לדיינים רחוקים. מראה הפנים קושר את הסוגיה למרדכי. בהגהה בדפוס נאמר שהמלוה יכול לומר, וקרבן נתנאל מחיל את דברי המרדכי על אמירה בפני עדים. מבין הפירושים הללו רק פני משה מציין בפירוש מסירה בכתב.
+-- Penei Moshe on Jerusalem Talmud Sheviit 10:2:4:1
+-- Mareh HaPanim on Jerusalem Talmud Sheviit 10:2:4:1
+-- Korban Netanel on Gittin 72:3
+-- Wilhermsdorf 1670–71 · Rema on CM 67:20, 58b, right, with Mordechai in the margin
+-- R. Yechiel’s reported formula requires saying “I transfer to you”. Ran distinguishes the operative prozbul document from the scholars’ concession. Tosafot require speech for the recitation in chalitza. Applying that stricter category to this declaration would require a further premise absent from R. Yechiel’s report.
+-- בנוסח המובא בשם ר׳ יחיאל צריך לומר ״מוסרני לכם״. הר״ן מבחין בין שטר הפרוזבול הפועל את ההפקעה ובין ההקלה לתלמידי חכמים. בתוספות נדרשת אמירה בפה בחליצה. החלת דרישה זו על המסירה זקוקה להנחה נוספת שאינה מפורשת בדיווח על ר׳ יחיאל.
+-- Beit Yosef, Choshen Mishpat 67:22:1
+-- Teshuvot HaRan 77:4
+-- Tosafot on Gittin 71a:5:2
+-- Wilhermsdorf 1670–71 · CM 67:20, 58b, center right · transfer by scholars
+-- Mordechai’s reported permission concerns distance. Even writing in front of the judges raises a second question. In a divorce case Chatam Sofer distinguishes seeing someone write from receiving a letter. That analogy concerns evidence of intent. It cannot establish whether a silent writing performs Mordechai’s declaration.
+-- ההיתר המובא בשם המרדכי עוסק במרחק. גם כתיבה בפני הדיינים מעוררת שאלה נוספת. בעניין גט החתם סופר מבחין בין ראיית הכתיבה לקבלת מכתב. ההשוואה נוגעת לבירור הרצון ואינה מכריעה אם עצם הכתיבה בלי דיבור פועלת מסירה לדעת המרדכי.
+-- Mareh HaPanim on Jerusalem Talmud Sheviit 10:2:4:1
+-- Responsa Chatam Sofer, Even HaEzer 1:44:9
+-- Wilhermsdorf 1670–71 · CM 67:20, 58b, center right · transfer by scholars
+-- Wilhermsdorf 1670–71 · Rema on CM 67:20, 58b, right, with Mordechai in the margin
+theorem furtherReview :
     (run 2)[0]? = some .unknown ∧
     (run 2)[1]? = some .unknown ∧
     (run 3)[0]? = some .unknown ∧

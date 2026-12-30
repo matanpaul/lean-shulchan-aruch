@@ -67,7 +67,7 @@ def run (mask : Nat) : List Answer :=
    position2 (mask.testBit 0) (mask.testBit 1),
    position3 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Tur and Be’er HaGolah trace the whole-spoon rule to R. Peretz. Pitchei Teshuva quotes Panim Meirot distinguishing actual heat throughout. Meshiv Davar discusses absorption separately from release. A rivet tests both whether the handle counts as part of one utensil and whether flavor travels through the joint. Radbaz reports a custom on rivets. We found no such statement from R. Peretz for release during this dip.
 -- הטור ובאר הגולה מייחסים את השיעור כנגד הכף כולה לר׳ פרץ. פתחי תשובה מביא מפנים מאירות הבחנה לפי החום בפועל בכל הכלי. משיב דבר דן בבליעה בנפרד מפליטה. בחיבור במסמר נדרשת הכרעה אם הידית נחשבת חלק מכלי אחד ואם הטעם עובר בחיבור. הרדב״ז מעיד על מנהג במסמרים. לא מצאנו קביעה כזאת של ר׳ פרץ לעניין פליטה בתחיבה זו.
 -- Tur, Yoreh De'ah 94:1
@@ -77,6 +77,19 @@ def run (mask : Nat) : List Answer :=
 -- Jerusalem 5718 · YD II, Pitchei Teshuva 94:3, left · PDF 149
 -- Jerusalem 5718 · YD II, p. 414, YD 94:1, center · PDF 148
 theorem reviewedAnswers :
+    (run 2)[0]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Prisha reports R. Peretz’s rule for metal. In print Shakh quotes Maharshal excluding a knife handle when the depth of the cut is uncertain. Here the dip depth is known. Magen Avraham worries about residue at rivets, Radbaz asks about absorption and R. Akiva Eiger distinguishes a dip from fire heating. None tells us whether R. Peretz counts release through a dry riveted joint.
+-- הפרישה מביא את דין המתכת של ר׳ פרץ. הש״ך בדפוס מצטט את המהרש״ל המוציא את קת הסכין מן השיעור כשעומק החיתוך מסופק. כאן עומק התחיבה ידוע. המגן אברהם חושש לשאריות בגומות המסמרים, הרדב״ז נשאל על בליעה ורעק״א מבחין בין תחיבה לחימום באש. אין מכאן הכרעה אם ר׳ פרץ משער גם כנגד פליטה דרך חיבור יבש במסמר.
+-- Prisha, Yoreh De'ah 94:2:1
+-- Magen Avraham 451:5
+-- Siftei Kohen on Shulchan Arukh, Yoreh De'ah 94:28:1
+-- Teshuvot Rabbi Akiva Eiger 26:1
+-- Teshuvot HaRadbaz Volume 6 2308:1
+-- Jerusalem 5718 · YD II, Shakh 94:28, lower right, quoting Maharshal · PDF 153
+-- Jerusalem 5718 · YD II, Shakh 94:1, upper right · PDF 148
+theorem furtherReview :
     (run 2)[0]? = some .unknown := by decide
 
 theorem checked : certificate 2 run

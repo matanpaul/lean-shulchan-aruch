@@ -50,7 +50,7 @@ def position0 (_f0 f1 f2 : Bool) : Answer :=
 -- Rema / רמ״א (reported) · Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:4
 -- משא"כ בבשר עוף בחלב שהוא דרבנן
 def position1 (f0 f1 f2 : Bool) : Answer :=
-  (if f0 then .yes else (if f1 then .yes else (if f2 then .unknown else .no)))
+  (if f0 then .yes else (if f1 then .yes else (if f2 then .yes else .no)))
 
 -- Taz / ט״ז (direct) · Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:4
 -- במקום שאין לו שקדים אין לאסור בשביל זה האכילה
@@ -74,7 +74,7 @@ def run (mask : Nat) : List Answer :=
    position3 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2),
    position4 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Taz reports Maharshal’s requirement as “beside it”. Both the heading and the body in Yam Shel Shlomo refer specifically to chicken. We found no instruction here from Maharshal for beef with visible almonds inside alone.
 -- הט״ז כותב בשם המהרש״ל ״אצלו״. בים של שלמה הן הכותרת והן גוף הסימן עוסקים בתרנגולת. לא מצאנו כאן הוראה של המהרש״ל לבשר בהמה כשהשקדים נראים בפנים בלבד.
 -- Siftei Kohen on Shulchan Arukh, Yoreh De'ah 87:6:1
@@ -111,19 +111,48 @@ def run (mask : Nat) : List Answer :=
 theorem reviewedAnswers :
     (run 4)[0]? = some .unknown ∧
     (run 5)[0]? = some .unknown ∧
-    (run 4)[1]? = some .unknown ∧
+    (run 4)[1]? = some .yes ∧
     (run 4)[2]? = some .unknown ∧
     (run 1)[4]? = some .no ∧
     (run 3)[4]? = some .no ∧
     (run 5)[4]? = some .no ∧
     (run 7)[4]? = some .yes := by decide
 
+-- Further review. Checks use current answers. Inferences for study only.
+-- Darkhei Moshe identifies the report about Maharshal as something he heard about poultry. The printed Taz repeats that example. Extending the need for a sign to beef would still leave its precise location unstated.
+-- דרכי משה מוסר ששמע על שיטת המהרש״ל בעוף. הט״ז בדפוס חוזר על דוגמה זו. גם אם מחילים את הצורך בהיכר על בשר בהמה, אין כאן הוראה היכן בדיוק להניח את השקדים.
+-- Darkhei Moshe, Yoreh De'ah 66:9:1
+-- Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 87:6
+-- Jerusalem 5718 · YD II, p. 378, Taz 87:4, upper left · PDF 112
+-- For poultry, both Darkhei Moshe and Ba’er Hetev use the same “beside it” as Taz. Rashi places the scales in the blood in the parallel case. The short reports leave open whether Maharshal also requires almonds on the side.
+-- בעוף גם דרכי משה ובאר היטב נוקטים ״אצלו״ כמו הט״ז. במקרה המקביל רש״י מזכיר קשקשים בתוך הדם. הדיווחים המקוצרים משאירים פתוחה את השאלה אם המהרש״ל דורש שקדים גם בצד.
+-- Darkhei Moshe, Yoreh De'ah 66:9:1
+-- Rashi on Keritot 21b:17:1
+-- Ba'er Hetev on Shulchan Arukh, Yoreh De'ah 87:6
+-- Jerusalem 5718 · YD II, p. 378, Taz 87:4, upper left · PDF 112
+-- Jerusalem 5718 · YD II, 66:9, upper center · PDF 13
+-- Rema refers to the printed fish-blood rule, where scales in the liquid suffice. In discussing legumes R. Uziel expressly cites Rema on beef and takes any recognizable sign to suffice. On that reading, also supported by R. Nissim’s tentative explanation, visible almonds in the milk alone qualify. Rema does not expressly compare placements.
+-- הרמ״א מפנה לדין דם דגים שבדפוס, שבו די בקשקשים בתוך הנוזל. בדיונו בקטניות הרב עוזיאל מצטט במפורש את הרמ״א בבשר בהמה ומסיק שדי בכל סימן היכר. לפי קריאה זו, הנתמכת גם בהצעת ר׳ נסים, די בשקדים גלויים בחלב לבדם. הרמ״א אינו משווה במפורש בין מקומות ההנחה.
+-- Rashi on Keritot 21b:17:1
+-- Mishpetei Uziel, Volume I, Orach Chayim 17:7
+-- Jerusalem 5718 · YD II, 66:9, upper center · PDF 13
+-- Pitchei Teshuva reads Taz’s concession as covering beef too. In print the concession addresses an arrangement already made or inability to place almonds. It does not settle the preferred placement when both options are available. R. Uziel names Rema here.
+-- פתחי תשובה מבין שהקלת הט״ז חלה גם בבשר בהמה. בדפוס הט״ז מקל בדיעבד או כשאי אפשר להניח שקדים. אין בכך הכרעה היכן להניחם לכתחילה כששתי האפשרויות זמינות. הרב עוזיאל מזכיר כאן את הרמ״א.
+-- Mishpetei Uziel, Volume I, Orach Chayim 17:7
+-- Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 87:10
+-- Jerusalem 5718 · YD II, p. 378, Taz 87:4, left, conclusion · PDF 112
+theorem furtherReview :
+    (run 4)[0]? = some .unknown ∧
+    (run 5)[0]? = some .unknown ∧
+    (run 4)[1]? = some .yes ∧
+    (run 4)[2]? = some .unknown := by decide
+
 theorem checked : certificate 3 run
     [[.no, .no, .yes, .no, .no],
      [.no, .yes, .yes, .no, .no],
      [.yes, .yes, .yes, .yes, .no],
      [.yes, .yes, .yes, .yes, .no],
-     [.unknown, .unknown, .unknown, .no, .yes],
+     [.unknown, .yes, .unknown, .no, .yes],
      [.unknown, .yes, .yes, .no, .no],
      [.yes, .yes, .yes, .yes, .yes],
      [.yes, .yes, .yes, .yes, .yes]]

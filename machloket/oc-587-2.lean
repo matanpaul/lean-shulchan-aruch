@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- On the lenient reading, following means the listener’s ears never emerge ahead of the shofar. Bach allows sound to travel down into the pit. The printed Magen Avraham puts the shofar first. We infer no new echo concern from following in that order, even without independent confirmation. A listener who gets ahead is outside this inference.
 -- בקריאה המקילה אוזני השומע היוצא בעקבות התוקע אינן מקדימות את השופר. הב״ח מכשיר קול הבא מבחוץ לבור, ובדפוס המגן אברהם השופר יוצא תחילה. מכאן הסקנו שאין חשש הברה נוסף בסדר זה גם בלי אימות עצמאי. מי שהקדים לצאת אינו בכלל ההסקה.
 -- Bach, Orach Chayim 587:1:1
@@ -70,6 +70,19 @@ def run (mask : Nat) : List Answer :=
 -- Arukh HaShulchan OC 587:8 · HB 9102, PDF 294, left
 theorem reviewedAnswers :
     (run 2)[0]? = some .no ∧
+    (run 2)[1]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Sha’ar HaTziyun §13 questions an instantaneous switch to echo when the shofar leads by a hairbreadth. That gap alone gives no reason to repeat. Following also allows a longer interval below the rim. Taz §3 warns of distortion even on the way down. Losing part of the blast matters, whereas a distinct later echo in Biur Halacha and reproduced sound in Uziel are different events. Without the length of the gap or a clear hearing report, the precaution cannot be assigned to every follower.
+-- שער הציון יג תמה על שינוי מיידי לקול הברה כשהשופר מקדים כחוט השערה. מפער כזה בלבד אין להסיק חזרה. אך ההולך בעקבות התוקע עשוי להשתהות למטה זמן רב יותר. הט״ז בס״ק ג חושש לבלבול גם בירידה לבור. חסרון חלק מהתקיעה מעכב. הד נפרד מאוחר בביאור הלכה וקול משוחזר במשפטי עוזיאל הם עניינים אחרים. בלי משך הפער או בירור השמיעה אין לייחס חומרא לכל היוצאים בעקבותיו.
+-- Mishnah Berurah 587:7
+-- Mishnah Berurah 587:14
+-- Biur Halacha 587:1:2
+-- Turei Zahav on Shulchan Arukh, Orach Chayim 587:3
+-- Mishpetei Uziel, Volume IX, Orach Chayim 2:38
+-- Sha’ar HaTziyun 587:13 · Mishnah Berurah VI, Shoneh Halakhot, p. 123, foot · HebrewBooks 14166, PDF 125
+-- Taz 587:1 · Jerusalem 5721, OC III, PDF 265, upper right
+theorem furtherReview :
     (run 2)[1]? = some .unknown := by decide
 
 theorem checked : certificate 2 run

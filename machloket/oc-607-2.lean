@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Torah Temimah tests the formula argument against the fixed first-fruits declaration and offers permission to specify sins as a different explanation. We infer that merely swapping one common list for another does not supply that argument in his account. Gra distinguishes private detail from publication. Maharit addresses disclosure of a particular act. This comparison gives no permission to change the liturgy.
 -- התורה תמימה מקשה מנוסח מקרא ביכורים ומציע טעם אחר, הרשות לפרט את החטא. מכאן הסקנו שגם ברשימה אחידה אחרת אין די באחידות להסבר לשיטתו. הגר״א מבחין בין פירוט בלחש לפרסום, והמהרי״ט דן בגילוי מעשה מסוים. אין בהשוואה היתר לשנות את התפילה.
 -- Beur HaGra on Shulchan Arukh, Orach Chayim 607:2:3

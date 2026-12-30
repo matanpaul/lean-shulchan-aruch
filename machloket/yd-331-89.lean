@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- In Sirilio’s reading even the tree itself loses the exemption when the walls reach the canopy. We infer that standing at the same height on an ordinary fixed rung within those walls cannot supply the treetop exemption either. This assumes no separate platform. Melekhet Shelomoh considers where the picker stands in the adjacent case of an overhanging branch.
 -- לקריאת שיריליו גם בראש האילן אין פטור כשהכותלים מגיעים לנוף. אנו מסיקים שגם שלב רגיל של סולם קבוע באותו גובה בתוך הכתלים אינו מקנה את פטור ראש התאנה. ההנחה היא שאין משטח נפרד. מלאכת שלמה מתחשב במקום עמידת הקוטף במקרה הסמוך של ענף נוטה.
 -- Melekhet Shelomoh on Mishnah Maasrot 3:10:2
@@ -76,6 +76,30 @@ def run (mask : Nat) : List Answer :=
 -- Amsterdam 1746 · YD 331:89, lower center, NLI image 508
 theorem reviewedAnswers :
     (run 3)[0]? = some .no ∧
+    (run 2)[0]? = some .unknown ∧
+    (run 2)[1]? = some .unknown ∧
+    (run 3)[1]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- Rambam’s Mishnah commentary and the Amsterdam print contrast standing on the ground with climbing the tree. Yachin distinguishes a landing from the ladder leading to it. Above low walls Sirilio’s height condition is met, but a picker on a rung fits neither stated position. The rule about bringing fruit through a gate describes another route into the courtyard.
+-- פירוש המשנה לרמב״ם ודפוס אמשטרדם מבחינים בין עמידה בקרקע לעלייה באילן. יכין מבחין בין מרפסת לסולם הגישה. מעל כתלים נמוכים מתקיים תנאי הגובה של שיריליו, אך העומד על שלב אינו באחד משני המקומות המפורשים. דין הכנסת הפירות דרך השער עוסק בכניסה אחרת לחצר.
+-- Rambam on Mishnah Maasrot 3:8:1
+-- Yachin on Mishnah Maasrot 3:40:1
+-- Amsterdam 1746 · YD 331:89, lower center, qualification, NLI image 508
+-- Amsterdam 1746 · YD 331:83, upper center, NLI image 508
+-- For low walls, Derekh Emunah’s reported test still requires a separate domain. Rashi describes ordinary spaced rungs. Ri in Tosafot distinguishes a step wide enough to stand and linger on when assessing a wall for an eruv. The printed tithing rule gives no threshold for a rung. Applying Ri’s dimensions here would require an additional premise.
+-- גם בכתלים נמוכים נדרשת רשות נפרדת לפי המובא בשם דרך אמונה. רש״י מתאר שלבים רגילים שיש אוויר ביניהם. ר״י בתוספות מבחין במדרגה שאפשר לעמוד ולהתעכב עליה לעניין מיעוט כותל בעירוב. בדין המעשר שבדפוס לא נאמר שיעור לשלב, והחלת שיעורו של ר״י כאן דורשת הנחה נוספת.
+-- Tosafot on Eruvin 77b:8:1
+-- Rashi on Eruvin 77b:9:1
+-- Amsterdam 1746 · YD 331:89, lower center, qualification, NLI image 508
+-- Where the walls reach the canopy, Derekh Emunah’s reported exemption depends on the treetop’s separate status. Noda BiYehudah asks whether a tree serving as a ladder counts as a doorway between courtyards for an eruv. Access between courtyards does not establish that the rung itself constitutes a separate place for tithes.
+-- כשהכתלים מגיעים לנוף, הפטור המובא בשם דרך אמונה תלוי במעמד הנפרד של ראש האילן. הנודע ביהודה דן אם אילן המשמש סולם נחשב פתח בין חצרות לעניין עירוב. אין מדין מעבר בין חצרות ראיה שהשלב עצמו נחשב מקום נפרד לעניין מעשר.
+-- Rambam on Mishnah Maasrot 3:8:1
+-- Yachin on Mishnah Maasrot 3:40:1
+-- Noda BiYehudah II, Orach Chaim 40:6
+-- Amsterdam 1746 · YD 331:89, lower center, qualification, NLI image 508
+-- Amsterdam 1746 · YD 331:83, upper center, NLI image 508
+theorem furtherReview :
     (run 2)[0]? = some .unknown ∧
     (run 2)[1]? = some .unknown ∧
     (run 3)[1]? = some .unknown := by decide

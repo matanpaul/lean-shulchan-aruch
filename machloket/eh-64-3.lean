@@ -55,7 +55,7 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
--- Follow-up on previously open answers. Inferences for study only.
+-- First review. Checks use current answers. Inferences for study only.
 -- Rashba considers a feast already held. Rosh allows a feast on either night. Chatam Sofer distinguishes a feast on a different day from the chuppah, and Shoel uMeshiv discusses distraction. A feast fully prepared but still to be served is a separate test. The students’ reason for fearing delay weakens, yet they give no explicit waiver of the decree.
 -- הרשב״א דן גם בסעודה שכבר התקיימה. הרא״ש מתיר סעודה בשני הלילות. החתם סופר מבחין בין יום החופה ליום אחר, והשואל ומשיב דן בטרדה. סעודה שהוכנה במלואה ועדיין לא הוגשה היא מקרה נפרד. החשש לדחיית ההכנות נחלש אך תלמידי רבנו יונה לא קבעו חריג מפורש לגזירה.
 -- Rashba on Ketubot 7a:1
@@ -65,6 +65,19 @@ def run (mask : Nat) : List Answer :=
 -- Jerusalem 5720 · EH 64:3, 104b, center · PDF 214
 -- Jerusalem 5720 · Beit Shmuel 64:4, 104b, lower center · PDF 214
 theorem reviewedAnswers :
+    (run 3)[0]? = some .unknown := by decide
+
+-- Further review. Checks use current answers. Inferences for study only.
+-- On Ketubot 3a the students explicitly count a fully prepared feast toward the bride’s celebration. On 5a their separate Saturday-night decree has no such proviso. Shita Yeshana worries about guest numbers. Yam shel Shelomoh still bars Saturday-night weddings, while Penei Yehoshua proposes allowing planned ones. The printed Arukh HaShulchan §7 treats the preparation requirement separately. Uziel’s discussion of when enactments lapse cautions against inferring the students’ exception.
+-- בכתובות ג ע״א תלמידי רבנו יונה מקבלים הכנה מלאה מראש לעניין שמחת הכלה. בגזירת מוצאי שבת בדף ה ע״א לא הזכירו סייג כזה. שיטה ישנה חוששת לאומדן מספר הסועדים. ים של שלמה עדיין אוסר נישואין במוצאי שבת ופני יהושע מציע להתיר כשנקבעו מראש. ערוך השולחן בדפוס דן בסעיף ז בחובת ההכנה בנפרד. הדיון במשפטי עוזיאל בביטול תקנות מבהיר מדוע קשה להסיק שתלמידי רבנו יונה התירו כאן.
+-- Shita Mekubetzet on Ketubot 3a:19
+-- Yam shel Shelomoh on Ketubot 1:7:1
+-- Penei Yehoshua on Ketubot 5a:3
+-- Mishpetei Uziel, Volume IX, Yoreh De'ah 30:12
+-- Arukh HaShulchan, Even HaEzer 64:7
+-- Shita Mekubetzet on Ketubot 5a:4
+-- Arukh HaShulchan · EH 64:7, p. 208, center right · PDF 371
+theorem furtherReview :
     (run 3)[0]? = some .unknown := by decide
 
 theorem checked : certificate 2 run
