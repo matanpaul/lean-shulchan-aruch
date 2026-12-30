@@ -1,0 +1,65 @@
+/- Optional research layer. Positions are interpretations of the cited passages.
+   The kernel checks finite consequences only. An open answer is never a denial.
+   Bit 0 represents the first displayed fact. -/
+namespace Machloket
+
+inductive Answer where
+  | yes | no | unknown
+  deriving DecidableEq, BEq, Repr
+
+def opposition (row : List Answer) : Bool :=
+  row.contains .yes && row.contains .no
+
+def differs (row : List Answer) : Bool :=
+  row.any fun a => row.any fun b => a != b
+
+def changes (width a b : Nat) : Nat :=
+  ((List.range width).filter fun i => a.testBit i != b.testBit i).length
+
+/-- Check every row, the kind of difference, and a minimum-distance witness
+    from each starting assignment. In a tie the smallest mask wins. -/
+def certificate (width : Nat) (run : Nat → List Answer)
+    (rows : List (List Answer)) (hasOpposition : Bool) (nearest : List Nat) : Bool :=
+  let states := List.range (2 ^ width)
+  let targets := states.filter fun i =>
+    if hasOpposition then opposition (run i) else differs (run i)
+  states.map run == rows &&
+    states.any (fun i => opposition (run i)) == hasOpposition &&
+    nearest.length == states.length &&
+    (states.zip nearest).all fun (i, j) =>
+      targets.contains j && targets.all fun k =>
+        let x := changes width i j
+        let y := changes width i k
+        x < y || (x == y && j <= k)
+
+end Machloket
+
+namespace Machloket.cm_312_7
+
+-- May a tenant leaving without notice substitute a suitable tenant? / האם שוכר היוצא בלי הודעה רשאי להעמיד שוכר הגון במקומו?
+-- Maharam permits substitution even without a clause in his case. He leaves prepayment untested. The cited restriction does not discuss an express override. / המהר״ם מתיר במקרה שלו אף בלי תנאי. אין בו בירור של תשלום מראש. בהגבלה המצוטטת לא נתבררה התנאה מפורשת.
+-- f0 = Rent prepaid / השכר שולם מראש
+-- f1 = Express substitution clause instead of silence / היתר החלפה מפורש בחוזה במקום שתיקה
+
+-- Mahara Sasson / מהר״א ששון (reported) · Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 312:5
+-- שאם השוכר כבר הקדים השכר שא"י להעמיד אחר במקומו
+def position0 (f0 f1 : Bool) : Answer :=
+  (if f0 then (if f1 then .unknown else .no) else .yes)
+
+-- Maharam / מהר״ם (direct) · Teshuvot Maharam, Cremona Edition 259:1
+-- יכול להשכירו לאדם אחר במקומו אם ירצה
+def position1 (f0 _f1 : Bool) : Answer :=
+  (if f0 then .unknown else .yes)
+
+def run (mask : Nat) : List Answer :=
+  [position0 (mask.testBit 0) (mask.testBit 1),
+   position1 (mask.testBit 0) (mask.testBit 1)]
+
+theorem checked : certificate 2 run
+    [[.yes, .yes],
+     [.no, .unknown],
+     [.yes, .yes],
+     [.unknown, .unknown]]
+    false [1, 1, 1, 1] = true := by decide
+
+end Machloket.cm_312_7

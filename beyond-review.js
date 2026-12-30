@@ -229,6 +229,7 @@ const beyondReview=(()=>{
       <div class="micro">${t('Your prediction','ההשערה שלך')} · ${choices()[answer]} · ${t('All sources','כל המקורות')}</div>
       <h2 tabindex="-1" id="bx-verdict">${title}</h2>
       <small>${note}</small>
+      ${library.meta.machloket.includes(d.id)?`<a class="bx-link" href="${href('machloket/'+d.id)}">${t('Test the positions in the Machloket Engine','בדיקת הדעות במנוע המחלוקות')}${icon('arrow',18)}</a>`:''}
     </header>
     ${focused(r)}
     ${ladder(r.ladder)}
@@ -275,5 +276,5 @@ const beyondReview=(()=>{
   }
   refresh()
  }
- return {mount,request,queue,reading,prompt,thread,draft,updateDiscussion,communityNote,freshness}
+ return {arukh,citation,focused,excerpts,printComparison,mount,request,queue,reading,prompt,thread,draft,updateDiscussion,communityNote,freshness}
 })()

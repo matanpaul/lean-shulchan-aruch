@@ -47,6 +47,12 @@ function homePage(start,compare=false){
   <p>${t('What connects Jethro’s judges to the ten scouts? Follow seventeen questions through the sources and test the connections in Lean.','מה הקשר בין דייני יתרו לעשרת המרגלים? עקבו אחרי שבע עשרה שאלות במקורות ובדקו את הקשרים בעזרת Lean.')}</p></div>
   ${icon('arrow',26)}
  </a>
+ <a class="trace-invite mk-invite" href="${href('machloket')}">
+  <span class="micro">${t('Machloket Engine','מנוע המחלוקות')} · ${library.meta.machloket.length}</span>
+  <div><h2>${t('Which fact makes the readings diverge?','איזה פרט יוצר את המחלוקת?')}</h2>
+  <p>${t('Change one fact at a time. Compare the answers and read the passages behind them.','שנו פרט אחד בכל פעם. השוו בין התוצאות ועיינו במקורות לכל דעה.')}</p></div>
+  ${icon('arrow',26)}
+ </a>
  <section class="book-shelf" aria-label="${t('Explore by book','עיון לפי חלק')}">
   ${['oc','yd','eh','cm'].map(p=>`<article>
    <a href="${href(readPath(p,1,1))}"><h2>${book(p)}</h2><small>${books[p].count.toLocaleString('en')} ${t('passages','סעיפים')}</small></a>

@@ -4,7 +4,7 @@ function loadBook(key){
  if(library[key])return Promise.resolve(library[key])
  if(!loading.has(key))loading.set(key,new Promise((resolve,reject)=>{
   const script=document.createElement('script')
-  script.src='data/'+key+'.js?v='+(key==='traces'?'well1':'traces1')
+  script.src='data/'+key+'.js?v='+(key==='machloket'?'mach1':key==='traces'?'well1':'traces1')
   script.onload=()=>resolve(library[key])
   script.onerror=()=>{loading.delete(key);reject(new Error(key))}
   document.head.appendChild(script)
@@ -221,6 +221,7 @@ async function explorer(parts,turn){
  ${reviewLinks(p,page)}
  ${library.meta.traces.includes(question)?`<a href="${href('trace/'+question)}">${icon('book',17)}${t('Biblical roots & sources','שורשים במקרא ומקורות')}</a>`:''}
  ${page.beyondReview&&!hasQuestion?`<a href="${href('beyond/'+page.beyondReview)}">${t('Reason review','סקירת הטעם')}</a>`:''}
+ ${library.meta.machloket.includes(question)?`<a href="${href('machloket/'+question)}">${t('Machloket Engine','מנוע המחלוקות')}</a>`:''}
  ${hasQuestion?`<a href="${href('beyond/'+question)}">${icon('arrow',17)}${t('Beyond the Example','מעבר לדוגמה')}</a>`:''}
  ${labLink?`<a id="to-lab" href="${href('lab/'+p+'/'+s+'/'+k)}">${icon('play',17)}${t('Test these rules','בדיקת הכללים')}</a>`:''}
  ${pairs.map(c=>`<a href="${href('compare/'+c.id)}">${icon('book',17)}${t('Compare','השוואה')} · ${esc(c.title[lang])}</a>`).join('')}
