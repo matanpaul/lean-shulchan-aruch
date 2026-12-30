@@ -105,6 +105,25 @@ theorem thirdReview :
 theorem fourthReview :
     (run 1)[0]? = some .unknown := by decide
 
+-- Fifth review. Checks use current answers. Inferences for study only.
+-- The early Beit Shmuel prints the Tosafot reading in gloss 10, numbered 12 in later editions. Rashi fears an immediate return. In the school case Beit Shmuel allows for a wife’s unexpected visit, a mechanism B’Mareh HaBazak also uses for supervision. That argument depends on access to a known place.
+-- בבית שמואל בדפוס הראשון קריאת התוספות מופיעה בס״ק י, לעומת יב בדפוסים מאוחרים. רש״י חושש לבוא הבעל מיד. בבית הספר בית שמואל דן באפשרות שהאישה תבוא במפתיע. גם במראה הבזק משתמשים באפשרות זאת לשמירה. טעם זה תלוי בגישה למקום ידוע.
+-- The school example concerns a wife guarding her husband. Tosafot reject Rashi’s result, but the text does not say whether they also reject his explanation.
+-- דוגמת בית הספר עוסקת באישה המשמרת את בעלה. תוספות חולקים על מסקנת רש״י בלי להבהיר אם חלקו גם על טעמו.
+-- Rashi on Kiddushin 81a:7:1
+-- Beit Shmuel 22:22
+-- B'Mareh HaBazak Volume VII 93:21
+-- B'Mareh HaBazak Volume V 111:12
+-- Beit Shmuel · Dyhernfurth 1689, EH 22, gloss 10, right column · HebrewBooks 8454, p. 59
+theorem fifthReview :
+    (run 1)[0]? = some .unknown := by decide
+
+-- Hypothetical completions only. Does this row contain opposing answers?
+theorem openEffect_0_1 :
+    (run 1)[0]? = some .unknown ∧
+    opposition ((run 1).set 0 .yes) = true ∧
+    opposition ((run 1).set 0 .no) = false := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .no],
      [.unknown, .no],

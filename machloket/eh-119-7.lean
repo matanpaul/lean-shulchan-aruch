@@ -101,6 +101,24 @@ theorem thirdReview :
 theorem fourthReview :
     (run 3)[0]? = some .unknown := by decide
 
+-- Fifth review. Checks use current answers. Inferences for study only.
+-- The Venice index highlights two Jewish households and entry into the other home. Tosafot distinguish the distance standard from the small-village exception based on likely visits. Terumat HaDeshen’s separate ruling on witnesses to seclusion already presumes familiarity after marriage. Suspicion adds a fact beyond that ordinary familiarity.
+-- המפתח בדפוס ונציה מבליט את מיעוט היהודים ואת הכניסה לבית האחר. תוספות מבחינים בין שיעור המרחק לחריג בכפר קטן המבוסס על תדירות הביקורים. בפסקים וכתבים תרומת הדשן מניח לעניין עדי ייחוד שלבו גס בגרושתו מן הנישואין. חשד מוסיף פרט על הקִרבה הרגילה הזאת.
+-- If distance alone controlled, permission would persist. If suspicion indicated more frequent contact, the village rationale might apply. The index records no test for suspicion.
+-- אם המרחק לבדו קובע, ההיתר יעמוד בעינו. אם החשד מעיד על קשר תכוף יותר, ייתכן שיחול טעם הכפר. במפתח אין מבחן לחשד.
+-- Tosafot on Ketubot 28a:1:1
+-- Tosafot on Ketubot 28a:1:2
+-- Terumat HaDeshen, Part II 37:1
+-- Terumat HaDeshen · Venice 1519, index to §243, lower right · HebrewBooks 11932, p. 118
+theorem fifthReview :
+    (run 3)[0]? = some .unknown := by decide
+
+-- Hypothetical completions only. Does this row contain opposing answers?
+theorem openEffect_0_3 :
+    (run 3)[0]? = some .unknown ∧
+    opposition ((run 3).set 0 .yes) = true ∧
+    opposition ((run 3).set 0 .no) = false := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no],
      [.yes, .no],

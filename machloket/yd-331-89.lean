@@ -37,19 +37,19 @@ end Machloket
 namespace Machloket.yd_331_89
 
 -- Does the treetop exception cover gathering a lapful of figs and eating them where picked? / האם דין ראש התאנה חל על מילוי החיק בתאנים ואכילתן במקום הקטיף?
--- Assume a fixed rung at canopy height without a separate platform. The rules for a roof or landing need not apply to the rung. / מדובר בשלב קבוע בגובה הנוף ללא משטח עצמאי. אין הכרח להחיל עליו דין גג או משטח.
+-- A fixed ladder has an access rung at canopy height and no landing. We test whether the walls enclose the picker for Sirilio and whether the support forms a separate place for Derekh Emunah. Neither source expressly decides this ladder case. / בסולם הקבוע יש שלב לטיפוס בגובה הנוף בלי משטח נפרד. בסיריליאו אנו בוחנים אם הכתלים מקיפים את הלוקט ובדרך אמונה אם מקום העמידה הוא רשות נפרדת. בשני המקורות אין הכרעה מפורשת על סולם זה.
 -- f0 = Courtyard walls reach the canopy instead of ending below it / כותלי החצר מגיעים לגובה הנוף במקום להסתיים מתחתיו
 -- f1 = Picker stands on a fixed ladder beside the tree instead of in the tree / הקוטף עומד על סולם קבוע לצד העץ במקום על העץ עצמו
 
 -- Sirilio in Melekhet Shelomoh / ר״ש שיריליו במלאכת שלמה (reported) · Melekhet Shelomoh on Mishnah Maasrot 3:8:4
 -- ומיירי שאין גובה כותלי החצר עולה עד כנגד נופה של תאנה
-def position0 (f0 f1 : Bool) : Answer :=
-  (if f0 then .no else (if f1 then .unknown else .yes))
+def position0 (f0 _f1 : Bool) : Answer :=
+  (if f0 then .no else .yes)
 
 -- Derekh Emunah in Ohalei Zeraim / דרך אמונה באהלי זרעים (reported) · R. David Schreiber, Ohalei Zeraim 158, p. 14, §3 · citing Derekh Emunah
 -- ואפילו אם כותלי החצר עולים עד כנגד ראש העץ
 def position1 (_f0 f1 : Bool) : Answer :=
-  (if f1 then .unknown else .yes)
+  (if f1 then .no else .yes)
 
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
@@ -76,9 +76,9 @@ def run (mask : Nat) : List Answer :=
 -- Amsterdam 1746 · YD 331:89, lower center, NLI image 508
 theorem reviewedAnswers :
     (run 3)[0]? = some .no ∧
-    (run 2)[0]? = some .unknown ∧
-    (run 2)[1]? = some .unknown ∧
-    (run 3)[1]? = some .unknown := by decide
+    (run 2)[0]? = some .yes ∧
+    (run 2)[1]? = some .no ∧
+    (run 3)[1]? = some .no := by decide
 
 -- Further review. Checks use current answers. Inferences for study only.
 -- Rambam’s Mishnah commentary and the Amsterdam print contrast standing on the ground with climbing the tree. Yachin distinguishes a landing from the ladder leading to it. Above low walls Sirilio’s height condition is met, but a picker on a rung fits neither stated position. The rule about bringing fruit through a gate describes another route into the courtyard.
@@ -100,9 +100,9 @@ theorem reviewedAnswers :
 -- Amsterdam 1746 · YD 331:89, lower center, qualification, NLI image 508
 -- Amsterdam 1746 · YD 331:83, upper center, NLI image 508
 theorem furtherReview :
-    (run 2)[0]? = some .unknown ∧
-    (run 2)[1]? = some .unknown ∧
-    (run 3)[1]? = some .unknown := by decide
+    (run 2)[0]? = some .yes ∧
+    (run 2)[1]? = some .no ∧
+    (run 3)[1]? = some .no := by decide
 
 -- Third review. Checks use current answers. Inferences for study only.
 -- For a tree leaning into a garden, Rash locates the picker in the garden. Mishnat Eretz Yisrael emphasizes the canopy. On a ladder above low walls these tests could diverge. Kehati describes climbing the tree itself. None attributes to Sirilio a ruling for someone level with the branches on a separate rung.
@@ -123,9 +123,9 @@ theorem furtherReview :
 -- Amsterdam 1746 · YD 331:89, lower center, combining figs, NLI image 508
 -- Amsterdam 1746 · YD 331:90, lower center, overhanging fig tree, NLI image 508
 theorem thirdReview :
-    (run 2)[0]? = some .unknown ∧
-    (run 2)[1]? = some .unknown ∧
-    (run 3)[1]? = some .unknown := by decide
+    (run 2)[0]? = some .yes ∧
+    (run 2)[1]? = some .no ∧
+    (run 3)[1]? = some .no := by decide
 
 -- Fourth review. Checks use current answers. Inferences for study only.
 -- Ohalei Zeraim 156 reads Sirilio as putting the picker outside the courtyard when the canopy rises above the walls. That favors exemption on a height test. His example still has the picker in the tree. The printed cluster rule shows why combining fruit matters if the rung remains in the courtyard. R. Akiva Eiger’s comparison of tree and ladder for climbing does not settle their status for eating.
@@ -157,15 +157,48 @@ theorem thirdReview :
 -- Amsterdam 1746 · YD 331:87, center, gathering grain, NLI image 508
 -- Ohalei Zeraim 158 · p. 14, upper right, Schreiber’s chair question
 theorem fourthReview :
-    (run 2)[0]? = some .unknown ∧
-    (run 2)[1]? = some .unknown ∧
-    (run 3)[1]? = some .unknown := by decide
+    (run 2)[0]? = some .yes ∧
+    (run 2)[1]? = some .no ∧
+    (run 3)[1]? = some .no := by decide
+
+-- Fifth review. Checks use current answers. Inferences for study only.
+-- We read Sirilio’s low walls as marking the boundary of the protected courtyard. Rambam makes protection relevant to tithes. Tosafot distinguish acquisition within the walls from Shabbat jurisdiction above them. On the protected-space analogy the picker gathers and eats above the enclosure, even on a rung. We therefore infer exemption.
+-- אנו קוראים את תנאי הכתלים הנמוכים של שיריליו כמציין את גבול החצר המשתמרת. הרמב״ם מצריך שמירה לעניין מעשר. התוספות מבדילים בין קניין בתוך המחיצות לרשות שבת שמעליהן. לפי ההשוואה למקום המשתמר הקוטף מצרף ואוכל מעל לתחום המוקף גם בעומדו על שלב, ומכאן הסקנו פטור.
+-- Rav Pealim presumes a thrown object descended inside. The figs stay aloft. If low walls are only a prerequisite for exemption on the tree itself, Sirilio’s report leaves the rung undecided.
+-- רב פעלים מסתמך על חזקה שהחפץ שנזרק ירד פנימה. התאנים נשארו למעלה. אם כתלים נמוכים הם רק תנאי לפטור על האילן עצמו, אין בדברי שיריליו הכרעה בשלב.
+-- Rambam on Mishnah Maasrot 3:5:1
+-- Tosafot on Gittin 79a:4:1
+-- Responsa Rav Pealim, Volume I, Even HaEzer 11:22
+-- Ohalei Zeraim 156 · p. 17, upper left, height of walls in Sirilio
+-- Schreiber reports that standing on the tree counts even below its top. The support matters more than height. Rashba describes stick-like rungs. Maharsham discusses a tree as a means of access for an eruv. We treat this fixed rung without a landing as access only, still in ordinary courtyard air even above low walls. On this reading the exemption does not apply.
+-- שרייבר מביא שעמידה על האילן מועילה אף מתחת לראשו. מקום העמידה חשוב מהגובה. הרשב״א מתאר שלבים כמקלות והמהרש״ם דן באילן כאמצעי מעבר לעניין עירוב. אנו מחשיבים את השלב הקבוע ללא משטח כאמצעי עלייה בלבד, באוויר החצר הרגיל אף מעל לכתלים נמוכים. לפי קריאה זו אין פטור.
+-- Schmidt expressly leaves a fixed ladder in doubt. Our inference assumes that fastening an access rung does not create a separate place. Derekh Emunah gives no explicit ladder ruling here.
+-- שמידט מסתפק במפורש בסולם קבוע. ההסקה מניחה שקיבוע שלב לעלייה אינו יוצר מקום לעצמו. אין כאן הכרעה מפורשת בדרך אמונה בעניין הסולם.
+-- Rashba on Eruvin 77b:5
+-- Teshuvot Maharsham Volume III 97:2
+-- Ohalei Zeraim 158 · p. 14, right §3, where the picker stands
+-- Ohalei Zeraim 158 · p. 14, right §3, ordinary airspace
+-- Ohalei Zeraim 148 · p. 30, upper right §2, open qualification
+-- Within high walls, the report expressly distinguishes the tree from ordinary courtyard air. Mishnat Eretz Yisrael describes a projecting landing. The ladder here has none. Reading its rung as a means of access within that air, we infer no exemption despite the height.
+-- בתוך כתלים גבוהים הדיווח מבחין במפורש בין האילן לאוויר החצר הרגיל. משנת ארץ ישראל מתארת מרפסת הבולטת מן הקיר. לסולם הנדון אין משטח כזה. בקריאת השלב כאמצעי גישה בתוך אוויר החצר הסקנו שאין פטור למרות הגובה.
+-- Chatam Sofer considers a view treating rungs as the essential part of a ladder for utensil law. That need not give the rung independent space for tithes. Schmidt’s question about permanence still tests this assumption.
+-- החתם סופר דן בדעה הרואה בשלבים את עיקר הסולם בדיני כלים. מכאן אין הכרח שהשלב הוא רשות לעצמו למעשר. שאלת שמידט על קביעות עדיין מעמידה הנחה זו למבחן.
+-- Rashba on Eruvin 77b:5
+-- Responsa Chatam Sofer, Yoreh De'ah 206:9
+-- Mishnat Eretz Yisrael on Mishnah Maasrot 3:6:2
+-- Ohalei Zeraim 158 · p. 14, right §3, where the picker stands
+-- Ohalei Zeraim 158 · p. 14, right §3, ordinary airspace
+-- Ohalei Zeraim 148 · p. 30, upper right §2, open qualification
+theorem fifthReview :
+    (run 2)[0]? = some .yes ∧
+    (run 2)[1]? = some .no ∧
+    (run 3)[1]? = some .no := by decide
 
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.no, .yes],
-     [.unknown, .unknown],
-     [.no, .unknown]]
-    true [1, 1, 1, 1] = true := by decide
+     [.yes, .no],
+     [.no, .no]]
+    true [1, 1, 2, 1] = true := by decide
 
 end Machloket.yd_331_89

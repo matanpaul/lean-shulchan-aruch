@@ -37,7 +37,7 @@ end Machloket
 namespace Machloket.cm_334_4
 
 -- Must the parent pay the full teaching rate without an idle-worker assessment for the sick pupil’s absence? / האם על ההורה לשלם שכר לימוד מלא ללא שומת פועל בטל על היעדרות התלמיד החולה?
--- Teaching has begun. The parent knew about the recurring illness and could have warned the teacher. No special contract term applies. Shared knowledge follows CM 334:4. A “No” may mean assessing the value of rest or leaving the loss with the teacher. / הלימוד כבר התחיל. ההורה ידע על המחלה החוזרת ויכול היה להודיע למלמד. אין תנאי מיוחד. בידיעה משותפת הולכים לפי חו״מ של״ד ד. ״לא״ עשוי לציין שומת פועל בטל או הפסד למלמד.
+-- Teaching has begun. The parent knew the risk and could have warned the teacher. Shared knowledge follows CM 334:4. For Chatam Sofer the fee buys a place in the group lesson, with no time or effort saved if it continues. “No” can mean assessment or loss of pay. / הלימוד כבר התחיל. ההורה ידע על הסיכון ויכול היה להודיע למלמד. בידיעה משותפת הולכים לפי חו״מ של״ד ד. בקריאתנו בחתם סופר השכר הוא בעד מקום בשיעור הקבוצתי. בהמשך השיעור לא נחסך זמן או טורח. ״לא״ עשוי לציין שומה או הפסד שכר.
 -- f0 = This teacher demonstrably prefers leisure to teaching / ידוע שמלמד זה מעדיף בטלה על הוראה
 -- f1 = The teacher also knew the risk when hired / גם המלמד ידע על הסיכון בשעת השכירות
 -- f2 = The same group lesson continued at full effort instead of the teacher resting / אותו שיעור קבוצתי נמשך במלוא המאמץ במקום שהמלמד ישב בטל
@@ -50,7 +50,7 @@ def position0 (f0 f1 f2 : Bool) : Answer :=
 -- Chatam Sofer · CM 176 / חתם סופר · חו״מ קעו (direct) · Responsa Chatam Sofer, Choshen Mishpat 176:4
 -- דנותן לו שכרו משלם דיותר נח
 def position1 (f0 f1 f2 : Bool) : Answer :=
-  (if f0 then (if f1 then .no else (if f2 then .unknown else .no)) else (if f1 then .no else .yes))
+  (if f0 then (if f1 then .no else (if f2 then .yes else .no)) else (if f1 then .no else .yes))
 
 -- Rema · CM 335:1 / רמ״א · של״ה א (direct) · Shulchan Arukh, Choshen Mishpat 335:1
 -- שנוח לו בבטול אינו נותן לו אלא כשאר פועל בטל
@@ -118,7 +118,7 @@ theorem reviewedAnswers :
     (run 4)[0]? = some .yes ∧
     (run 5)[0]? = some .yes ∧
     (run 4)[1]? = some .yes ∧
-    (run 5)[1]? = some .unknown ∧
+    (run 5)[1]? = some .yes ∧
     (run 4)[4]? = some .no ∧
     (run 5)[4]? = some .no ∧
     (run 4)[5]? = some .yes ∧
@@ -172,7 +172,7 @@ theorem furtherReview :
     (run 5)[4]? = some .no ∧
     (run 1)[1]? = some .no ∧
     (run 4)[1]? = some .yes ∧
-    (run 5)[1]? = some .unknown := by decide
+    (run 5)[1]? = some .yes := by decide
 
 -- Third review. Checks use current answers. Inferences for study only.
 -- Chatam Sofer §176 first tests deception even without financial loss, then deals with payment. In §164 he calls income forgone during working hours a demonstrable loss, while sacrificing private study time does not itself command a fee. Proof that this teacher enjoys rest says nothing about alternative income. Neither passage tells us whether that preference defeats the full-rate analogy in §176.
@@ -224,7 +224,7 @@ theorem furtherReview :
 theorem thirdReview :
     (run 1)[1]? = some .no ∧
     (run 4)[1]? = some .yes ∧
-    (run 5)[1]? = some .unknown ∧
+    (run 5)[1]? = some .yes ∧
     (run 4)[4]? = some .no ∧
     (run 5)[4]? = some .no ∧
     (run 4)[5]? = some .yes ∧
@@ -288,9 +288,23 @@ theorem thirdReview :
 theorem fourthReview :
     (run 1)[1]? = some .no ∧
     (run 4)[1]? = some .yes ∧
-    (run 5)[1]? = some .unknown ∧
+    (run 5)[1]? = some .yes ∧
     (run 4)[4]? = some .no ∧
     (run 5)[4]? = some .no := by decide
+
+-- Fifth review. Checks use current answers. Inferences for study only.
+-- Assume the fee bought a place in this group hour and the teacher saved no time or effort, including supervision. In §176 the teacher analogy starts with work that was unavailable. In §1 Chatam Sofer denies that an unavoidable interruption itself counts as performance. Here the teacher actually gave the entire lesson. Sema distinguishes a completed errand from unworked hours. Netivot deducts for effort saved. Arukh HaShulchan requires actual idleness or easier work. On this reading of the service purchased, we infer full pay without valuing a break the teacher never got.
+-- נניח שהשכר נקבע בעד מקום בשיעור הקבוצתי הזה ולא נחסכו למלמד זמן או טורח, לרבות בהשגחה. בסימן קעו ההשוואה למלמד מתחילה כשאין מלאכה לפועל. בסימן א החתם סופר שולל את זיהוי האונס עצמו עם ביצוע המלאכה. כאן המלמד העביר את כל השיעור בפועל. הסמ״ע מבחין בין שליחות שהושלמה לשעות בטלה. הנתיבות מנכה את הטורח שנחסך. ערוך השולחן מצריך בטלה בפועל או הקלה בלימוד. לפי הגדרה זו של השירות הסקנו שכר מלא בלי לשום מנוחה שלא היתה.
+-- If the parent bought personal supervision (§161), teaching the others does not deliver it. Even equal effort could then produce full pay only after assessment. Chatam Sofer never decides this combination explicitly.
+-- אם ההורה שכר השגחה אישית (סימן קסא), הוראת האחרים אינה מספקת אותה. גם במאמץ שווה ייתכן שיוחלט על שכר מלא רק לאחר שומה. החתם סופר אינו מכריע בצירוף זה במפורש.
+-- Responsa Chatam Sofer, Choshen Mishpat 1:5
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 335:8
+-- Netivot HaMishpat, Beurim on Shulchan Arukh, Choshen Mishpat 335:2
+-- Arukh HaShulchan, Choshen Mishpat 334:8
+-- Chatam Sofer CM · Vienna 5622, §1, 1b, right, the shipowner
+-- Chatam Sofer CM · Vienna 5622, §176, 66a, right, the opening of the wage comparison
+theorem fifthReview :
+    (run 5)[1]? = some .yes := by decide
 
 theorem checked : certificate 3 run
     [[.yes, .yes, .yes, .yes, .no, .yes],
@@ -298,7 +312,7 @@ theorem checked : certificate 3 run
      [.no, .no, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no],
      [.yes, .yes, .yes, .yes, .no, .yes],
-     [.yes, .unknown, .yes, .yes, .no, .yes],
+     [.yes, .yes, .yes, .yes, .no, .yes],
      [.no, .no, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no]]
     true [0, 0, 0, 0, 4, 5, 4, 5] = true := by decide
@@ -314,8 +328,11 @@ namespace Machloket.cm_334_4
 
 def current (i : Nat) := position1 (i.testBit 0) (i.testBit 1) (i.testBit 2)
 
+/-- The fourth review left the combined setting open. -/
+def fourth (i : Nat) := if i = 5 then .unknown else current i
+
 /-- Prior to the Sema cross-reference, masks 1 and 4 were also open. -/
-def recorded (i : Nat) := if i = 1 ∨ i = 4 then .unknown else current i
+def recorded (i : Nat) := if i = 1 ∨ i = 4 then .unknown else fourth i
 
 def compatible (candidate : Nat → Answer) : Prop :=
   ∀ i, recorded i ≠ .unknown → candidate i = recorded i
@@ -344,27 +361,34 @@ theorem ordinaryRate :
 /-- Test our extension of R. Yoel via Tashbetz I §64. On a continuing
     lesson of unchanged effort, only prior knowledge changes this rate.
     We read Riva's assessment as following the individual pupil’s loss
-    of instruction. The amount deducted could be zero. Chatam Sofer’s
-    combined case remains open when work continues despite a wish to rest. -/
+    of instruction. The amount deducted could be zero. Our reading of
+    Chatam Sofer assumes the fee buys the entire shared lesson. -/
 theorem continuingClass (prefersRest knewRisk : Bool) :
     position5 prefersRest knewRisk true = (if knewRisk then .no else .yes) ∧
-    position1 prefersRest false true = (if prefersRest then .unknown else .yes) ∧
+    position1 prefersRest knewRisk true = (if knewRisk then .no else .yes) ∧
     position4 prefersRest false true = .no := by
   cases prefersRest <;> cases knewRisk <;> decide
 
-/-- The two conditional inferences leave the combined setting undecided.
+/-- The two fourth-review inferences left the combined setting undecided.
     These are possible completions, not additional attributed positions. -/
-def groupReading (a : Answer) (i : Nat) := if i = 5 then a else current i
+def groupReading (a : Answer) (i : Nat) := if i = 5 then a else fourth i
 
-theorem preservesCurrent (a : Answer) (i : Nat) (known : current i ≠ .unknown) :
-    groupReading a i = current i := by
+theorem preservesFourth (a : Answer) (i : Nat) (known : fourth i ≠ .unknown) :
+    groupReading a i = fourth i := by
   by_cases h : i = 5
   · subst i
     exact (known rfl).elim
   · simp [groupReading, h]
 
 theorem combinedPreference :
-    current 1 = .no ∧ current 4 = .yes ∧ current 5 = .unknown ∧
+    fourth 1 = .no ∧ fourth 4 = .yes ∧ fourth 5 = .unknown ∧ current 5 = .yes ∧
     groupReading .yes 5 ≠ groupReading .no 5 := by decide
+
+/-- Under the group-hour premise, a preference for rest changes our
+    reading only when the teacher actually rests and did not know the risk. -/
+theorem preferenceMatters (knewRisk continues : Bool) :
+    (position1 true knewRisk continues ≠ position1 false knewRisk continues ↔
+      knewRisk = false ∧ continues = false) := by
+  cases knewRisk <;> cases continues <;> decide
 
 end Machloket.cm_334_4

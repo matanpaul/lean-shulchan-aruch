@@ -37,14 +37,14 @@ end Machloket
 namespace Machloket.eh_17_26
 
 -- On day four, does the cold alone overcome the time limit for facial identification? / ביום הרביעי, האם הקור לבדו מתגבר על מגבלת הזמן לזיהוי הפנים?
--- On land assume continuous freezing from death when the frost box is checked. In the water case no one verified freezing at removal. Without frost there is no other preservation evidence. No independent identifying marks are modeled. / בסימון הקור מניחים ביבשה קיפאון רצוף משעת המיתה. במקרה המים איש לא בדק אם הייתה קפואה בשעת ההוצאה. בלי קור אין ראיה אחרת לשימור. במודל אין סימני זיהוי עצמאיים.
+-- On land, frost assumes freezing from death. After recovery from water, even severe frost and ice seen the next morning give no observation of freezing at removal. There is no testimony of unchanged features or independent identifying marks. / ביבשה מניחים בקור עז קפיאה משעת המיתה. בהוצאה מהמים, גם בקור עז וכשנמצא קפוא בבוקר, לא ראו קפיאה בשעת ההוצאה. אין עדות שלא השתנו פניו ואין סימני זיהוי עצמאיים.
 -- f0 = Severe frost persisted and the body was found frozen solid / שרר קור עז ברציפות והגופה נמצאה קפואה כאבן
 -- f1 = Recovered from water and first examined the next morning, instead of remaining on land / הגופה הוצאה מהמים ונבדקה לראשונה למחרת בבוקר, במקום שהייה ביבשה בלבד
 
 -- Beit Shmuel / בית שמואל (direct) · Beit Shmuel 17:78
 -- בימי הקור מעידין עליו אפילו אחר כמה ימים
 def position0 (f0 f1 : Bool) : Answer :=
-  (if f0 then (if f1 then .unknown else .yes) else .no)
+  (if f0 then (if f1 then .no else .yes) else .no)
 
 -- Pitchei Teshuva · possible explanation / פתחי תשובה · הסבר אפשרי (direct) · Pitchei Teshuva on Shulchan Arukh, Even HaEzer 17:113
 -- אולי בעת שהוציאוהו לא היה נקרש
@@ -84,7 +84,7 @@ def run (mask : Nat) : List Answer :=
 -- Teshuvot LaShoel §9 · Vilna 1929, 16b, right, Etzei Arazim reading · HebrewBooks 474, p. 38
 -- Teshuvot LaShoel §9 · Vilna 1929, 16b, right, alternative reading · HebrewBooks 474, p. 38
 theorem reviewedAnswers :
-    (run 3)[0]? = some .unknown ∧
+    (run 3)[0]? = some .no ∧
     (run 1)[1]? = some .yes ∧
     (run 3)[2]? = some .no := by decide
 
@@ -99,7 +99,7 @@ theorem reviewedAnswers :
 -- Arukh HaShulchan · EH 17:197, p. 131, upper left · PDF 130
 -- Jerusalem 5720 · Beit Shmuel EH 17:84, 42a, center, near the end of §84 · PDF 89
 theorem furtherReview :
-    (run 3)[0]? = some .unknown := by decide
+    (run 3)[0]? = some .no := by decide
 
 -- Third review. Checks use current answers. Inferences for study only.
 -- Mas’at Binyamin prints Ra’avan’s warning against delay after removal from water alongside his discussion of freezing. Beit Shmuel §90 considers requiring even two witnesses to view the body immediately if physical change is the concern. Chelkat Mechokek draws the line at one hour and Chatam Sofer questions a delay of over eighteen hours. None establishes for Beit Shmuel that finding the body frozen next morning proves it froze in time.
@@ -109,7 +109,7 @@ theorem furtherReview :
 -- Responsa Chatam Sofer, Even HaEzer 1:48:10
 -- Mas’at Binyamin §104 citing Ra’avan · Metz 1776, 80a, upper left · HebrewBooks 19553, p. 163
 theorem thirdReview :
-    (run 3)[0]? = some .unknown := by decide
+    (run 3)[0]? = some .no := by decide
 
 -- Fourth review. Checks use current answers. Inferences for study only.
 -- The printed Beit Shmuel §79 accepts an unchanged appearance after long immersion, citing Bach. Bach’s presumption holds while the body is in water. Tosafot Rid and Ramban address the separate danger of change upon removal. Beit Shmuel does not say that the next morning’s frozen state rules out a change during that interval.
@@ -122,13 +122,29 @@ theorem thirdReview :
 -- Chiddushei Ramban on Yevamot 121a:1
 -- Jerusalem 5720 · Beit Shmuel EH 17:79, 41a, upper left · PDF 87
 theorem fourthReview :
-    (run 3)[0]? = some .unknown := by decide
+    (run 3)[0]? = some .no := by decide
+
+-- Fifth review. Checks use current answers. Inferences for study only.
+-- We read Beit Shmuel’s frost exception through the Mas’at Binyamin he cites. Beit Ephraim §14 applies that argument to a delay after recovery. Ice observed after transport cannot establish when freezing began. He treats uncertainty about ice at recovery as a doubtful delay. Beit Shmuel §82 treats doubtful delay strictly. Combining these readings, with no independent marks under §83, we infer that frost and ice seen the next morning alone do not suffice. Noda BiYehudah also distinguishes looking unchanged from proof of timing.
+-- אנו קוראים את חריג הקור של הבית שמואל על פי המשאת בנימין שהוא מביא. בית אפרים בסימן יד מחיל את הסברה על שהייה אחרי הוצאה מהמים. הקרח שנצפה לאחר ההעברה אינו מוכיח מתי החלה הקפיאה. הוא מדמה ספק קפיאה בשעת ההוצאה לספק שהייה. הבית שמואל מחמיר בספק שהייה בס״ק פב. בצירוף שתי הקריאות ובלי סימנים עצמאיים כבס״ק פג הסקנו שאין די בקור ובקרח שנראה למחרת בבוקר. גם הנודע ביהודה מבחין בין מראה שלא השתנה לראיית הזמן.
+-- Beit Ephraim ultimately allows reliance with corroboration, including explicit testimony of no swelling. The hypothetical offers only cold and later ice. The timing extension is ours.
+-- בית אפרים מצרף לבסוף ראיות נוספות, ובהן עדות מפורשת שלא הייתה נפיחות. כאן נתונים רק הקור והקרח שנראה למחרת. החלת מבחן הזמן היא הסקה שלנו.
+-- Beit Shmuel 17:83
+-- Noda BiYehudah I, Even HaEzer 40:5
+-- Noda BiYehudah I, Even HaEzer 40:7
+-- Jerusalem 5720 · EH 17:26, Beit Shmuel §82, center of page width, above Be’er Hetev · PDF 88
+-- Jerusalem 5720 · Beit Shmuel EH 17:82, 42a, upper left, continuation · PDF 89
+-- Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 206
+-- Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 209
+-- Beit Ephraim EH I §14 · digital transcription, Or Breslev, PDF 209
+theorem fifthReview :
+    (run 3)[0]? = some .no := by decide
 
 theorem checked : certificate 2 run
     [[.no, .no, .no],
      [.yes, .yes, .no],
      [.no, .no, .no],
-     [.unknown, .no, .no]]
+     [.no, .no, .no]]
     true [1, 1, 1, 1] = true := by decide
 
 end Machloket.eh_17_26

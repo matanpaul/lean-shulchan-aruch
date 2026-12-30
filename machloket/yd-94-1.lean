@@ -118,6 +118,27 @@ theorem thirdReview :
 theorem fourthReview :
     (run 2)[0]? = some .unknown := by decide
 
+-- Fifth review. Checks use current answers. Inferences for study only.
+-- R. Akiva Eiger reads R. Peretz as counting the whole spoon if hot throughout. Yet even pots touching over a fire fall under the separate-vessel rule of the Gra and Arukh HaShulchan. Taking Eiger’s suggestion in the preceding gloss that a pinned handle is a second vessel would exclude it here despite heat. Maharshal quotes R. Peretz, then adopts the competing view. His exclusion of the handle concerns unknown immersion depth.
+-- רבי עקיבא איגר קורא את רבנו פרץ כמצריך שיעור כנגד כל הכף אם כולה חמה. אולם גם קדרות נוגעות אצל האש כפופות לדין כלים נפרדים שבגר״א ובערוך השולחן. אם נקבל את האפשרות שבהגהה הקודמת שיד המחוברת ביתדות נחשבת לכלי נפרד, לא נצרף אותה כאן אף שהיא חמה. המהרש״ל מביא את רבנו פרץ אך מכריע כדעה החולקת. הוא מוציא את היד מן החשבון כשהיקף התחיבה אינו ידוע.
+-- Maharam reports purging pans with riveted rims by the way they absorbed. This tests a composite utensil, but leaves dry transfer between parts unmeasured. R. Peretz’s classification of this joint remains decisive.
+-- המהר״ם מביא הגעלת מחבתות ששפתן מחוברת במסמרים לפי הכלל כבולעו כך פולטו. זהו כלי מורכב, אך לא נמדד מעבר יבש בין חלקיו. עדיין נחוץ סיווגו של החיבור לדעת רבנו פרץ.
+-- Rabbi Akiva Eiger on Shulchan Arukh, Orach Chayim 451:9
+-- Arukh HaShulchan, Yoreh De'ah 92:54
+-- Arukh HaShulchan, Yoreh De'ah 105:42
+-- Beur HaGra on Shulchan Arukh, Yoreh De'ah 92:41
+-- Teshuvot Maharam, Lemberg Edition 117:1
+-- Yam shel Shelomoh on Chullin 7:41:2
+-- Arukh HaShulchan · YD 92:54, I, p. 84, right, dry contact · PDF 434
+theorem fifthReview :
+    (run 2)[0]? = some .unknown := by decide
+
+-- Hypothetical completions only. Does this row contain opposing answers?
+theorem openEffect_0_2 :
+    (run 2)[0]? = some .unknown ∧
+    opposition ((run 2).set 0 .yes) = true ∧
+    opposition ((run 2).set 0 .no) = true := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .no, .no, .yes],
      [.yes, .yes, .yes, .yes],

@@ -37,7 +37,7 @@ end Machloket
 namespace Machloket.yd_201_71
 
 -- After definite immersion in an unidentified pool, does the presumption of prior impurity control? / לאחר טבילה ודאית במקווה שאין זוכרים את זהותו, האם חזקת הטומאה מכריעה?
--- For the two full pools, our reading of Taz assumes the deficient pool was identifiable at the time. Only the choice of pool is forgotten. For light impurity it also follows R. Yose. / כשיש שני מקוואות שלמים, קריאתנו בט״ז מניחה שהמקווה החסר היה ניכר בשעת הטבילה. נשכח רק באיזה מקווה טבל. בטומאה קלה קריאה זו הולכת גם כרבי יוסי.
+-- With two full pools, assume the deficient pool was identifiable at immersion. Only the choice of pool is forgotten. Taz on light impurity also follows R. Yose in this reading. / כשיש שני מקוואות שלמים מניחים שהמקווה החסר היה ניכר בשעת הטבילה. נשכח רק באיזה מקווה טבל. בטומאה קלה קריאתנו בט״ז הולכת גם כרבי יוסי.
 -- f0 = Light derivative rabbinic impurity instead of Torah-level impurity / ולד הטומאה מדרבנן במקום טומאה מן התורה
 -- f1 = Two full pools instead of one beside the single deficient pool / שני מקוואות שלמים במקום אחד לצד מקווה חסר אחד
 
@@ -48,8 +48,8 @@ def position0 (_f0 _f1 : Bool) : Answer :=
 
 -- Mishneh LaMelekh / משנה למלך (reported) · Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 201:44
 -- וגם המחבר שהעתיק לשונו מיירי דוקא בטומאה דאורייתא
-def position1 (f0 f1 : Bool) : Answer :=
-  (if f0 then .no else (if f1 then .unknown else .yes))
+def position1 (f0 _f1 : Bool) : Answer :=
+  (if f0 then .no else .yes)
 
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
@@ -76,7 +76,7 @@ def run (mask : Nat) : List Answer :=
 theorem reviewedAnswers :
     (run 3)[1]? = some .no ∧
     (run 2)[0]? = some .yes ∧
-    (run 2)[1]? = some .unknown ∧
+    (run 2)[1]? = some .yes ∧
     (run 3)[0]? = some .yes := by decide
 
 -- Further review. Checks use current answers. Inferences for study only.
@@ -100,7 +100,7 @@ theorem reviewedAnswers :
 theorem furtherReview :
     (run 2)[0]? = some .yes ∧
     (run 3)[0]? = some .yes ∧
-    (run 2)[1]? = some .unknown := by decide
+    (run 2)[1]? = some .yes := by decide
 
 -- Third review. Checks use current answers. Inferences for study only.
 -- Taz points to Mikvaot ch. 2. Yachin allows for complete bodily coverage even in the deficient pool. Maharsham distinguishes doubt about becoming pure from doubt about contracting impurity. Rashi and Sha’agat Aryeh discuss fixed contact in the latter setting. Extending that rule to three pools would preserve prior Torah impurity, but these passages leave that extension unconfirmed.
@@ -124,7 +124,7 @@ theorem furtherReview :
 theorem thirdReview :
     (run 2)[0]? = some .yes ∧
     (run 3)[0]? = some .yes ∧
-    (run 2)[1]? = some .unknown := by decide
+    (run 2)[1]? = some .yes := by decide
 
 -- Fourth review. Checks use current answers. Inferences for study only.
 -- Taz treats a person certainly going to the group as a fixed choice in Even HaEzer 6:15. Assume the deficient pool was already known and marked out at immersion. Applying his test to entry into one of the three pools neutralizes the majority. We infer that prior Torah impurity stands, though Taz says Torah doubt alone would suffice.
@@ -161,12 +161,27 @@ theorem thirdReview :
 theorem fourthReview :
     (run 2)[0]? = some .yes ∧
     (run 3)[0]? = some .yes ∧
-    (run 2)[1]? = some .unknown := by decide
+    (run 2)[1]? = some .yes := by decide
+
+-- Fifth review. Checks use current answers. Inferences for study only.
+-- Rash and Meiri discuss touching one of nine frogs and one impure creature. Chatam Sofer explains that the objects stay fixed and the person touches one in place. Shoel uMeshiv invokes the converse majority. We apply that contact test to immersion where the deficient pool was identifiable in advance. With the majority neutralized, Mishneh LaMelekh’s rule for prior Torah impurity leaves it in force.
+-- הר״ש והמאירי דנים בנגיעה באחד מתוך תשעה צפרדעים ושרץ טמא. החתם סופר מפרש שהפרטים נשארו קבועים והאדם נגע באחד במקומו. שואל ומשיב מביא את הרוב ההפוך. אנו מחילים מבחן מגע זה על טבילה כשהמקווה החסר היה ניכר מראש. משבטל יתרון הרוב נותרת חזקת הטומאה מן התורה לפי שיטת המשנה למלך.
+-- Mishneh LaMelekh discusses public space when someone may have contracted impurity. We transfer only the fixed-contact test. The outcome for purification comes from his immersion discussion. He does not expressly address three pools.
+-- המשנה למלך דן ברשות הרבים בספק אם נטמא. ההשוואה היא רק לדין מגע בקבוע. את התוצאה לעניין טהרה למדנו מדיונו בטבילה. הוא אינו דן במפורש בשלושה מקוואות.
+-- Meiri on Ketubot 15a:4
+-- Chidushei Chatam Sofer on Ketubot 15a:5
+-- Shoel uMeshiv Mahadura VI 61:5
+-- Rash MiShantz on Mishnah Tahorot 5:1:4
+-- Mishneh LaMelech on Mishneh Torah, Other Sources of Defilement 19:1:1
+-- Jerusalem reprint · YD III, 201:71, center, continuing presumption · PDF 361
+-- Jerusalem 5718 · YD II, 110:3, center, finding away from the source · PDF 242
+theorem fifthReview :
+    (run 2)[1]? = some .yes := by decide
 
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.yes, .no],
-     [.yes, .unknown],
+     [.yes, .yes],
      [.yes, .no]]
     true [1, 1, 3, 3] = true := by decide
 

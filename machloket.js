@@ -18,6 +18,7 @@ const machloket=(()=>{
  const link=(id,i)=>href(path(id,i))
  const filters={q:'',p:'',mode:''}
  const rounds=[
+  {mode:'fifth',key:'fifth',label:['Fifth review','עיון חמישי'],panel:'mk-fifth',heading:'mk-fifth-title',marker:'fifth'},
   {mode:'fourth',key:'fourth',label:['Fourth review','עיון רביעי'],panel:'mk-fourth',heading:'mk-fourth-title',marker:'fourth'},
   {mode:'third',key:'third',label:['Third review','עיון שלישי'],panel:'mk-third',heading:'mk-third-title',marker:'third'},
   {mode:'deeper',key:'deeper',label:['Further review','עיון נוסף'],past:['Second review','עיון שני'],panel:'mk-followup',heading:'mk-latest',marker:'further'},
@@ -45,7 +46,7 @@ const machloket=(()=>{
   return 0
  }
  function reviewTerms(layer){
-  return layer?[...layer.sources.flatMap(s=>[s.ref,s.he,s.quote]),
+  return layer?[...Object.values(layer.supplement||{}),...layer.sources.flatMap(s=>[s.ref,s.he,s.quote]),
    ...layer.scans.flatMap(s=>[s.en,s.he,s.quote]),...layer.notes.flatMap(n=>[n.en,n.he,...(n.test||[])])]:[]
  }
  function reviewTally(items,models,round){
@@ -167,17 +168,28 @@ const machloket=(()=>{
     <div class="${r.panel}" aria-live="polite" aria-labelledby="${r.heading}"></div>`).join('')}
   </section>`
  }
- function finding(m,mask,{notes,sources,scans}){
+ function openEffect(m,mask,j){
+  const others=verdict(m,mask).filter((_,k)=>k!==j)
+  const yes=others.includes('n'),no=others.includes('y')
+  const result=yes&&no?t('The other positions already disagree. Either answer preserves that split.','כבר יש מחלוקת בין שאר העמדות. שתי התשובות האפשריות משאירות אותה בעינה.'):
+   yes?t('A hypothetical Yes would produce a disagreement here. A No would leave none.','תשובת ״כן״ היפותטית תיצור כאן מחלוקת. בתשובת ״לא״ לא תהיה מחלוקת.'):
+   no?t('A hypothetical No would produce a disagreement here. A Yes would leave none.','תשובת ״לא״ היפותטית תיצור כאן מחלוקת. בתשובת ״כן״ לא תהיה מחלוקת.'):
+   t('Neither answer alone establishes disagreement.','אף תשובה לבדה אינה יוצרת מחלוקת.')
+  return `<p class="mk-effect"><strong>Lean · ${t('What would change?','מה ישתנה?')}</strong> ${result}</p>`
+ }
+ function finding(m,mask,layer){
+  const {notes,sources,scans,supplement}=layer
   return notes.filter(n=>n.cells.some(c=>c[1]===mask)).map(n=>{
    const names=n.cells.filter(c=>c[1]===mask).map(([j])=>tr(m.rules[j])).join(' · ')
    return `<article><div class="mk-head"><strong>${names}</strong>${badge(n.answer||'?')}</div>
     <p>${esc(t(n.en,n.he))}</p>
     ${n.test?`<div class="mk-check"><strong>${t('Second test','בדיקה נוספת')}</strong>
      <p class="mk-test">${esc(tr(n.test))}</p></div>`:''}
-    <details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length} + ${n.pages.length}</summary>
+    ${layer===m[rounds[0].key]&&!n.answer?openEffect(m,mask,n.cells[0][0]):''}
+    <details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length+(supplement?1:0)} + ${n.pages.length}</summary>
      <div class="bx-compare">
-      ${beyondReview.excerpts(n.texts.map(j=>sources[j]),t('Digital texts','נוסחים דיגיטליים'))}
-      <div class="bx-excerpts"><div class="micro">${t('Printed witnesses','עדי דפוס')}</div>
+      ${beyondReview.excerpts(n.texts.map(j=>sources[j]).concat(supplement?[{...supplement,ref:supplement.en}]:[]),t('Digital texts','נוסחים דיגיטליים'))}
+      <div class="bx-excerpts"><div class="micro">${scans.some(s=>s.en.includes('digital transcription'))?t('Print and transcription','דפוס ותעתיק'):t('Printed witnesses','עדי דפוס')}</div>
        <small>${t('These scans cover the indicated passages. Other sources here were checked digitally.','הסריקות הן של הקטעים המצוינים. שאר המקורות נבדקו בנוסח דיגיטלי.')}</small>
        ${n.pages.map(j=>{const s=scans[j];return `<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
         <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`}).join('')}
@@ -201,7 +213,7 @@ const machloket=(()=>{
     <div class="mk-path" aria-live="polite"></div></div>
    <p class="mk-note">${t('Answers are our inferences for the selected facts. “Open” means this model lacks a conclusion. Labels below identify who states or reports each view.','התשובות הן הסקות שלנו לפי הפרטים שנבחרו. ״לא הוכרע״ מציין שהמודל אינו מסיק מסקנה. הייחוס מציין מי כתב את הדברים ומי הביאם בשם אחרים.')}</p>
    ${id==='cm-334-4'?`<section class="mk-teacher">
-    <h2>${t('What remains open in Chatam Sofer?','מה נותר פתוח בדברי החתם סופר?')}</h2>
+    <h2>${t('What did the parent hire the teacher to do?','לאיזו מלאכה שכר ההורה את המלמד?')}</h2>
     <p>${t('His responsum concerns an eager mohel. In his Bava Metzia commentary he questions the analogy to laborers. Neither passage sets a rate for a teacher known to prefer rest.','בתשובה הוא דן במוהל הלהוט אחר המצווה. בחידושיו לבבא מציעא הוא מקשה על ההשוואה לפועלים. בשני המקומות אין קביעה של שיעור השכר למלמד שידוע כי הוא מעדיף בטלה.')}</p>
     <button data-teacher="0">${t('Usual preference','ההעדפה הרגילה')}</button>
     <button data-teacher="1">${t('Prefers rest','מעדיף בטלה')}</button>
@@ -253,7 +265,7 @@ const machloket=(()=>{
      t('R. Yoel awards full pay. Riva calls for an idle-worker assessment. They differ over how to calculate the wage, even if the sums coincide.','רבנו יואל מחייב בשכר מלא. ריב״א מצריך שומת פועל בטל. המחלוקת היא בדרך החישוב גם אם הסכומים שווים.'):
      mask===1?t('The teacher actually rests. Reading §176 through Sema 334:13 and Rema 335:1, we infer an assessment. Chatam Sofer gives no express ruling on this preference.','המלמד נח בפועל. בקריאת סימן קעו דרך הסמ״ע שלד יג והרמ״א שלה א הסקנו שומה. החתם סופר לא הכריע במפורש בהעדפה הזאת.'):
      mask===4?t('With the usual preference and the same shared lesson, the cross-reference supports full pay. Riva’s method still calls for assessment.','בהעדפה הרגילה וכשאותו שיעור משותף נמשך ההפניה תומכת בתשלום מלא. לפי קריאתנו בריב״א עדיין נדרשת שומה.'):
-     mask===5?t('The teacher prefers rest but continues working. Lean checks that either answer here preserves the other recorded outcomes for Chatam Sofer.','המלמד מעדיף בטלה אך ממשיך לעבוד. Lean בודק שכל אחת משתי האפשרויות כאן משמרת את שאר התוצאות במודל החתם סופר.'):
+     mask===5?t('We assume a place in a shared lesson. The teacher delivered that lesson without saving any effort. We infer full pay. Personal supervision could change the result.','מניחים שנקנה מקום בשיעור משותף. המלמד העביר את השיעור בלי שנחסך ממנו טורח. הסקנו שכר מלא. בהשגחה אישית ייתכן דין אחר.'):
      t('The examples isolate preference and the continuing class when only the parent knew of the risk.','הדוגמאות מבודדות את ההעדפה והמשך השיעור כשרק ההורה ידע על הסיכון.')
    }
    if(m.audit){

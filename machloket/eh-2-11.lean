@@ -100,6 +100,24 @@ theorem thirdReview :
 theorem fourthReview :
     (run 2)[1]? = some .unknown := by decide
 
+-- Fifth review. Checks use current answers. Inferences for study only.
+-- In the opening comment of EH 1, Beit Meir tests a reason for marriage by asking if it applies even in old age. Tosafot Yeshanim bring the women back with the travelers, avoiding separate households. Neither passage shows that Beit Meir tests the second wife’s fertility once the two households remain in different regions.
+-- בתחילת סימן א בית מאיר בוחן אם הטעם לנישואין שייך אף בזקנה. בתוספות ישנים הנשים חוזרות עם הנוסעים, כך שאין שני בתים נפרדים. אין מכאן ראיה שבית מאיר בודק אם השנייה יכולה ללדת כשהבתים נשארים בשתי מדינות.
+-- The sibling risk disappears. Yet B’Mareh HaBazak records a uniform-rule objection in another marriage safeguard involving an elderly woman. We need the scope of this particular decree.
+-- חשש נישואי אחים מתבטל. אולם במראה הבזק מביאים סברת לא פלוג בתקנה אחרת הקשורה לנישואי זקנה. דרוש בירור היקף הגזרה המסוימת הזאת.
+-- Beit Meir on Shulchan Arukh, Even HaEzer 1:1
+-- Tosafot Yeshanim on Yoma 18b:1
+-- B'Mareh HaBazak Volume IV 82:6
+-- Jerusalem 5720 · Beit Meir EH 1, first comment, upper right · PDF 343
+theorem fifthReview :
+    (run 2)[1]? = some .unknown := by decide
+
+-- Hypothetical completions only. Does this row contain opposing answers?
+theorem openEffect_1_2 :
+    (run 2)[1]? = some .unknown ∧
+    opposition ((run 2).set 1 .yes) = true ∧
+    opposition ((run 2).set 1 .no) = false := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.yes, .no],
