@@ -104,7 +104,7 @@ const beyond=(()=>{
    if(!q)return true
    const hebRef=heb(d.s)+' '+heb(d.k)
    const abbreviation=({oc:'או״ח',yd:'יו״ד',eh:'אה״ע',cm:'חו״מ'})[d.part]||books[d.part].he
-   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||'',...(d.review?.ahs?['Arukh HaShulchan','Aruch HaShulchan','ערוך השולחן','ערוך השלחן',...d.review.ahs.sources.flatMap(s=>[s.ref,ahsAddress(s,'en'),ahsAddress(s,'he')])]:[]),...(d.review?.focus?.request||[]),...(d.review?.ladder?['Arukh HaShulchan HeAtid','ערוך השולחן העתיד','38169']:[]),...(d.review?.sources||[]).flatMap(s=>[s.ref,s.he]),...(d.review?.scans||[]).flatMap(s=>[s.en,s.he])].join(' ')).includes(q)
+   return normal([...(f.mode==='open'?beyondRequests[d.id]:[]),...(bxScenes.get(d.id)?.labels.flat()||[]),abbreviation+' '+hebRef,books[d.part].he+' '+hebRef,namesById[d.id]?.[0]||'',d.id,cite(d),cite(d,true),names[d.part],books[d.part].he,d.en,d.he,d.reason,d.paraphrase||'',...(d.review?.ahs?['Arukh HaShulchan','Aruch HaShulchan','ערוך השולחן','ערוך השלחן',...d.review.ahs.sources.flatMap(s=>[s.ref,ahsAddress(s,'en'),ahsAddress(s,'he')])]:[]),...(d.review?.focus?.request||[]),...(d.review?.ladder?['Arukh HaShulchan HeAtid','ערוך השולחן העתיד','38169']:[]),...(d.review?.sources||[]).flatMap(s=>[s.ref,s.he]),...(d.review?.recheck?.scans||[]).flatMap(s=>[s.en,s.he]),...(d.review?.scans||[]).flatMap(s=>[s.en,s.he])].join(' ')).includes(q)
   })
  }
  function credit(){

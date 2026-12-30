@@ -36,30 +36,36 @@ end Machloket
 
 namespace Machloket.cm_312_7
 
--- May a tenant leaving without notice substitute a suitable tenant? / האם שוכר היוצא בלי הודעה רשאי להעמיד שוכר הגון במקומו?
--- Maharam permits substitution even without a clause in his case. He leaves prepayment untested. The cited restriction does not discuss an express override. / המהר״ם מתיר במקרה שלו אף בלי תנאי. אין בו בירור של תשלום מראש. בהגבלה המצוטטת לא נתבררה התנאה מפורשת.
--- f0 = Rent prepaid / השכר שולם מראש
--- f1 = Express substitution clause instead of silence / היתר החלפה מפורש בחוזה במקום שתיקה
+-- May a departing tenant who gave no notice sublet the remaining term to a suitable replacement? / האם שוכר העוזב ללא הודעה רשאי להשכיר את יתרת התקופה לשוכר חלופי הגון?
+-- Assume a separate home, a comparable household and no extra burden. The clause strengthens permission by inference. This tests subletting only. Refunds, release from liability and the landlord’s own re-letting raise separate questions. / מדובר בדירה נפרדת ובדייר הגון שבני ביתו אינם מרובים משל הראשון ואין בו הכבדה נוספת. חיזוק ההיתר על ידי תנאי הוא הסקה. נבדקת שכירות משנה בלבד. החזר כספי, פטור מחיובים והשכרה חוזרת בידי המשכיר הם שאלות נפרדות.
+-- f0 = The full rent was paid in advance / כל השכר שולם מראש
+-- f1 = An express substitution clause instead of silence / היתר החלפה מפורש בחוזה במקום שתיקה
 
--- Mahara Sasson / מהר״א ששון (reported) · Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 312:5
+-- Mahara Sasson via Pitchei Teshuva / מהר״א ששון בפתחי תשובה (reported) · Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 312:5
 -- שאם השוכר כבר הקדים השכר שא"י להעמיד אחר במקומו
 def position0 (f0 f1 : Bool) : Answer :=
   (if f0 then (if f1 then .unknown else .no) else .yes)
 
--- Maharam / מהר״ם (direct) · Teshuvot Maharam, Cremona Edition 259:1
+-- Maharam · Cremona §259 / מהר״ם · קרימונה רנ״ט (direct) · Teshuvot Maharam, Cremona Edition 259:1
 -- יכול להשכירו לאדם אחר במקומו אם ירצה
 def position1 (f0 _f1 : Bool) : Answer :=
   (if f0 then .unknown else .yes)
 
+-- Ketzot HaChoshen / קצות החושן (direct) · Ketzot HaChoshen on Shulchan Arukh, Choshen Mishpat 316:2:2
+-- אפי' בהקדים שכרו יכול להשכירו לאחר א"כ כוותי' נקטינן
+def position2 (_f0 _f1 : Bool) : Answer :=
+  .yes
+
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
-   position1 (mask.testBit 0) (mask.testBit 1)]
+   position1 (mask.testBit 0) (mask.testBit 1),
+   position2 (mask.testBit 0) (mask.testBit 1)]
 
 theorem checked : certificate 2 run
-    [[.yes, .yes],
-     [.no, .unknown],
-     [.yes, .yes],
-     [.unknown, .unknown]]
-    false [1, 1, 1, 1] = true := by decide
+    [[.yes, .yes, .yes],
+     [.no, .unknown, .yes],
+     [.yes, .yes, .yes],
+     [.unknown, .unknown, .yes]]
+    true [1, 1, 1, 1] = true := by decide
 
 end Machloket.cm_312_7

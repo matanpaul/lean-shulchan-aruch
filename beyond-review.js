@@ -135,6 +135,21 @@ const beyondReview=(()=>{
    ${rounds.join('')}
   </details>`:''
  }
+ function recheck(r){
+  const x=r.recheck
+  if(!x)return ''
+  return `<section class="bx-compare bx-print bx-recheck">
+   <div><div class="micro">${t('Further study','עיון נוסף')}</div>
+    <h3>${t('What the printed sources clarify','מה מתברר מן הדפוסים')}</h3>
+    <p>${esc(t(x.en,x.he))}</p>
+    <small>${t('Short transcriptions with normalized punctuation. Some links open a full volume.','מובאות קצרות בפיסוק אחיד. חלק מהקישורים פותחים כרך שלם.')}</small>
+   </div>
+   <div class="bx-excerpts"><div class="micro">${t('Scanned pages','עמודים סרוקים')}</div>
+    ${x.scans.map(s=>`<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
+     <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
+   </div>
+  </section>`
+ }
  function printComparison(r){
   if(!r.scans)return ''
   return `<section class="bx-compare bx-print">
@@ -231,6 +246,7 @@ const beyondReview=(()=>{
       <small>${note}</small>
       ${library.meta.machloket.includes(d.id)?`<a class="bx-link" href="${href('machloket/'+d.id)}">${t('Test the positions in the Machloket Engine','בדיקת הדעות במנוע המחלוקות')}${icon('arrow',18)}</a>`:''}
     </header>
+    ${recheck(r)}
     ${focused(r)}
     ${ladder(r.ladder)}
     ${arukh(d)}
@@ -276,5 +292,5 @@ const beyondReview=(()=>{
   }
   refresh()
  }
- return {arukh,citation,focused,excerpts,printComparison,mount,request,queue,reading,prompt,thread,draft,updateDiscussion,communityNote,freshness}
+ return {recheck,arukh,citation,focused,excerpts,printComparison,mount,request,queue,reading,prompt,thread,draft,updateDiscussion,communityNote,freshness}
 })()

@@ -20,7 +20,7 @@ const machloket=(()=>{
   route='machloket'
   chrome()
   const plates=beyond.plates(),first=all[0],opposed=all.filter(d=>models[d.id].split).length
-  const search=all.map(d=>normal([d.id,cite(d),cite(d,true),plates[d.id][0],...models[d.id].ask,models[d.id].extra?.he,
+  const search=all.map(d=>normal([d.id,cite(d),cite(d,true),plates[d.id][0],...models[d.id].ask,...(d.review.recheck?.scans||[]).flatMap(s=>[s.en,s.he]),models[d.id].extra?.he,
    ...models[d.id].rules.flatMap(r=>r.slice(0,2)),...d.review.sources.map(s=>s.ref+' '+s.he),models[d.id].extra?.ref].join(' ')))
   const prior=library.beyond.filter(d=>d.review?.views.length&&!models[d.id])
   app.innerHTML=`<div class="mk">
@@ -67,6 +67,7 @@ const machloket=(()=>{
   const extra=m.extra
   return `<details class="mk-evidence"><summary>${t('Commentaries, responsa and scans','מפרשים, תשובות וסריקות')}</summary>
    <div class="bx-review">
+    ${beyondReview.recheck(r)}
     <section class="bx-compare"><div><h3>${t('Responsa','תשובות')}</h3>
      <p>${t('A responsum may address a premise or an analogous case. Check the scope before applying it to a new combination.','תשובה עשויה לדון בהנחה אחת או במקרה דומה. יש לבדוק את גבולות הדיון לפני החלתו על צירוף חדש.')}</p>
      ${extra?`<p>${tr(extra.note)}</p>`:''}</div>
@@ -92,6 +93,8 @@ const machloket=(()=>{
     <button id="mk-reset">${t('Clear all facts','איפוס הבחירה')}</button></fieldset>
     <div class="mk-path" aria-live="polite"></div></div>
    <p class="mk-note">${t('Answers are our inferences for the selected facts. “Open” means this model lacks a conclusion. Labels below identify who states or reports each view.','התשובות הן הסקות שלנו לפי הפרטים שנבחרו. ״לא הוכרע״ מציין שהמודל אינו מסיק מסקנה. הייחוס מציין מי כתב את הדברים ומי הביאם בשם אחרים.')}</p>
+   ${d.review.recheck?`<div class="mk-study"><strong>${t('Further study','עיון נוסף')}</strong>
+    <button id="mk-sources">${t('Read the findings and inspect the scans','לממצאים ולעיון בסריקות')} ↓</button></div>`:''}
    <div class="mk-positions">${m.rules.map((rule,j)=>{
     const v=d.review.views[j]
     return `<article><div class="mk-head"><h2>${tr(rule)}</h2><span id="mk-answer-${j}"></span></div>
@@ -112,6 +115,12 @@ const machloket=(()=>{
     <a href="${href('beyond/'+id)}">${t('Beyond the Example','מעבר לדוגמה')}</a>
     <a href="${href(readPath(d.part,d.s,d.k))}">${t('Read the seif','עיון בסעיף')}</a></div>
   </div>`
+  if(d.review.recheck)$('#mk-sources').onclick=()=>{
+   const panel=$('.mk-evidence')
+   panel.open=true
+   panel.querySelector('summary').focus({preventScroll:true})
+   panel.scrollIntoView({block:'start'})
+  }
   let mask=start
   function change(next){
    mask=next

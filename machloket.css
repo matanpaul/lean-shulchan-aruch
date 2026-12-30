@@ -87,3 +87,6 @@
 .mk-effect{font-size:.94rem;line-height:1.55;background:#0b151980;color:var(--muted);padding:.85rem;margin:.8rem 0 1.1rem}
 .mk-effect ul{padding-inline-start:1.2rem;margin:.25rem 0 0}
 .mk-effect strong{color:var(--ink)}
+.mk-study{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:center;border-block:1px solid var(--rule);margin-bottom:1rem;padding:.55rem 0}
+.mk-study button{color:var(--brass);text-decoration:underline;text-underline-offset:.26em;min-height:44px;text-align:start}
+.mk-evidence{scroll-margin-top:1rem}
