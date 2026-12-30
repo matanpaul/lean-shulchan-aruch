@@ -131,6 +131,46 @@ theorem thirdReview :
     (run 2)[1]? = some .unknown ∧
     (run 3)[1]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- The printed Mordechai places R. Yechiel’s difficulty in a dispute about a lost prozbul. Distance casts doubt on the lender’s account. Rashi’s wording addresses the judges directly. Neither specifies whether an authenticated letter accomplishes that address.
+-- במרדכי בדפוס קושיית ר׳ יחיאל באה בתוך דיון בטענת אבדן פרוזבול. המרחק מקשה על נאמנות המלוה. בנוסח רש״י פונים ישירות לדיינים. לא נתבאר אם מכתב מזוהה מקיים את הפנייה.
+-- Chatam Sofer’s form identifies the handwriting and adds the judges’ certification, so the letter alone remains untested.
+-- בנוסח החתם סופר מזהים את כתב היד ומוסיפים אישור דיינים, כך שאין בו מבחן למכתב לבדו.
+-- Rashi on Gittin 37a:6:2
+-- Responsa Chatam Sofer, Choshen Mishpat 113:4
+-- Mordechai on Gittin · Amsterdam 5618, 148b, upper section, R. Yechiel · HebrewBooks 46559, p. 291
+-- Mordechai on Gittin · Amsterdam 5618, 148b, lower section, distant court · HebrewBooks 46559, p. 291
+-- R. Yechiel’s distance objection falls away in court. Rashba asks whether speaking suffices without writing. Yam shel Shelomoh describes speaking the formula before the judges as equivalent to a written prozbul.
+-- בפני הדיינים אין מקום לקושיית המרחק של ר׳ יחיאל. הרשב״א שואל אם די בדיבור בלי כתיבה. בים של שלמה מתוארת אמירת הנוסח בפניהם כשוות ערך לפרוזבול כתוב.
+-- Ran attributes legal force to the formal instrument. Equating the lender’s silent note with that instrument requires a separate premise.
+-- הר״ן מייחס את הפעולה לשטר עצמו. זיהוי פתק שכתב המלוה בשתיקה עם השטר טעון ראיה נוספת.
+-- Rashba on Gittin 37a:3
+-- Yam shel Shelomoh on Gittin 4:42:2
+-- Teshuvot HaRan 77:5
+-- Mordechai on Gittin · Amsterdam 5618, 148b, upper section, R. Yechiel · HebrewBooks 46559, p. 291
+-- Mordechai on Gittin · Amsterdam 5618, 148b, lower section, distant court · HebrewBooks 46559, p. 291
+-- After citing Rome, Mordechai expressly allows naming distant judges. Peninei Halakhah describes the lender writing a transfer to a distant court with two witnesses signing. That supplies a documented route beyond the model’s bare declaration. Rashi’s direct address to the court supplies a further contrast with a letter naming distant judges.
+-- לאחר שהביא את דין רומי המרדכי מתיר במפורש לנקוב בשמות דיינים רחוקים. בפניני הלכה המלוה כותב מסירה לבית דין רחוק ושני עדים חותמים. דרך זו מוסיפה תיעוד על ההצהרה שבשאלה. הפנייה הישירה לבית הדין ברש״י מחדדת את ההבדל ממכתב הנוקב בשמות דיינים רחוקים.
+-- Removing the two signatures also removes the safeguard in that procedure. Chatam Sofer instead adds judicial certification.
+-- בהשמטת שתי החתימות נשמט האישור שבאותו הליך. בנוסח החתם סופר נוסף אישור הדיינים.
+-- Responsa Chatam Sofer, Choshen Mishpat 113:4
+-- Peninei Halakhah, Shemitah and Yovel 6:6:5
+-- Rashi on Gittin 37a:6:2
+-- Mordechai on Gittin · Amsterdam 5618, 148b, lower section, formula following the Rome passage · HebrewBooks 46559, p. 291
+-- Mordechai’s printed formula tells us whom the lender may name. Rosh cites the scholars’ reciprocal declarations to show that debt remission applied in Babylonia. He gives no test for a silent writing handed over in court.
+-- הנוסח שבמרדכי מלמד בשמות מי רשאי המלוה לנקוב. הרא״ש מביא את מסירת החכמים זה לזה להוכיח ששמיטת כספים נהגה בבבל. אין בדבריו מבחן למסירת כתב בשתיקה בבית הדין.
+-- Speech can stand in for the formal document. The converse claim that any writing can stand in for speech does not follow.
+-- מכך שאמירה יכולה למלא את מקום השטר אין להסיק שכל כתב יכול למלא את מקום האמירה.
+-- Rashba on Gittin 37a:3
+-- Yam shel Shelomoh on Gittin 4:42:2
+-- Teshuvot HaRosh 77:2:1
+-- Mordechai on Gittin · Amsterdam 5618, 148b, lower section, formula following the Rome passage · HebrewBooks 46559, p. 291
+theorem fourthReview :
+    (run 2)[0]? = some .unknown ∧
+    (run 3)[0]? = some .unknown ∧
+    (run 2)[1]? = some .unknown ∧
+    (run 3)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .yes],
      [.yes, .yes],

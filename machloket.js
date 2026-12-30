@@ -17,45 +17,52 @@ const machloket=(()=>{
  const path=(id,i=0)=>'machloket/'+id+'/'+i
  const link=(id,i)=>href(path(id,i))
  const filters={q:'',p:'',mode:''}
- const further=()=>t('Further review','עיון נוסף')
- const third=()=>t('Third review','עיון שלישי')
- const reviewMode=mode=>mode==='review'||mode==='deeper'||mode==='third'
+ const rounds=[
+  {mode:'fourth',key:'fourth',label:['Fourth review','עיון רביעי'],panel:'mk-fourth',heading:'mk-fourth-title',marker:'fourth'},
+  {mode:'third',key:'third',label:['Third review','עיון שלישי'],panel:'mk-third',heading:'mk-third-title',marker:'third'},
+  {mode:'deeper',key:'deeper',label:['Further review','עיון נוסף'],past:['Second review','עיון שני'],panel:'mk-followup',heading:'mk-latest',marker:'further'},
+  {mode:'review',key:'audit',label:['Open answers revisited','עיון חוזר בתשובות פתוחות'],past:['First review','עיון ראשון'],panel:'mk-findings',heading:'mk-earlier'}
+ ]
+ const reviewMode=mode=>rounds.find(r=>r.mode===mode)
  const galleryRoute=()=>reviewMode(filters.mode)?'machloket/'+filters.mode:'machloket'
  function matches(m){
+  const round=reviewMode(filters.mode)
+  if(round)return m[round.key]
   switch(filters.mode){
-   case 'review':return m.audit
-   case 'deeper':return m.deeper
-   case 'third':return m.third
    case 'open':return hasOpen(m)
    case 'complete':return !hasOpen(m)
    default:return true
   }
  }
  function firstSetting(m){
-  if(filters.mode==='deeper'||filters.mode==='third'){
-   const notes=m[filters.mode].notes
-   return (notes.find(n=>n.answer)||notes[0]).cells[0][1]
+  const round=reviewMode(filters.mode)
+  if(round){
+   const notes=m[round.key].notes
+   const inferred=round.key!=='audit'&&notes.find(n=>n.answer)
+   return (inferred||notes[0]).cells[0][1]
   }
-  if(filters.mode==='review')return m.audit.notes[0].cells[0][1]
   if(filters.mode==='open')return m.nearest.findIndex((_,i)=>verdict(m,i).includes('?'))
   return 0
  }
  function reviewTerms(layer){
   return layer?[...layer.sources.flatMap(s=>[s.ref,s.he,s.quote]),
-   ...layer.scans.flatMap(s=>[s.en,s.he,s.quote]),...layer.notes.flatMap(n=>[n.en,n.he])]:[]
+   ...layer.scans.flatMap(s=>[s.en,s.he,s.quote]),...layer.notes.flatMap(n=>[n.en,n.he,...(n.test||[])])]:[]
  }
- function thirdTally(items,models){
+ function reviewTally(items,models,round){
   let total=0,inferred=0,remaining=0
   for(const d of items){
-   const notes=models[d.id].third.notes
+   const notes=models[d.id][round.key].notes
    if(notes.some(n=>!n.answer))remaining++
    for(const n of notes){
     total+=n.cells.length
     if(n.answer)inferred+=n.cells.length
    }
   }
-  return [[t('Answers reviewed','תשובות שנבדקו'),total],[t('New inferences','הסקות חדשות'),inferred],
-   [t('Still open','עדיין פתוחות'),total-inferred],[t('Cases with open answers','מקרים עם תשובות פתוחות'),remaining]]
+  const past=round!==rounds[0]
+  const period=past?tr(round.past||round.label)+' · '+t('Totals at that stage','סיכום באותו שלב'):tr(round.label)
+  return `<strong class="mk-period">${period}</strong>`+
+   [[t('Answers reviewed','תשובות שנבדקו'),total],[t('New inferences','הסקות חדשות'),inferred],
+   [past?t('Open then','פתוחות אז'):t('Still open','עדיין פתוחות'),total-inferred],[t('Cases with open answers','מקרים עם תשובות פתוחות'),remaining]]
    .map(([label,n])=>`<span><b>${n}</b> ${label}</span>`).join('')
  }
  function gallery(all,models){
@@ -63,7 +70,7 @@ const machloket=(()=>{
   chrome()
   const plates=beyond.plates(),openCount=all.filter(d=>hasOpen(models[d.id])).length
   const search=all.map(d=>normal([d.id,cite(d),cite(d,true),plates[d.id][0],...models[d.id].ask,...(d.review.recheck?.scans||[]).flatMap(s=>[s.en,s.he]),models[d.id].extra?.he,
-   ...reviewTerms(models[d.id].audit),...reviewTerms(models[d.id].deeper),...reviewTerms(models[d.id].third),
+   ...rounds.flatMap(r=>reviewTerms(models[d.id][r.key])),
    ...models[d.id].rules.flatMap(r=>r.slice(0,2)),...d.review.sources.map(s=>s.ref+' '+s.he),models[d.id].extra?.ref].join(' ')))
   const prior=library.beyond.filter(d=>d.review?.views.length&&!models[d.id])
   app.innerHTML=`<div class="mk">
@@ -78,9 +85,7 @@ const machloket=(()=>{
     <select id="mk-book" aria-label="${t('Book','חלק')}"><option value="">${t('All four books','כל החלקים')}</option>
      ${['oc','yd','eh','cm'].map(p=>`<option value="${p}">${book(p)} · ${all.filter(d=>d.part===p).length}</option>`).join('')}</select>
     <select id="mk-mode" aria-label="${t('Review and answer status','עיון ומצב התשובות')}"><option value="">${t('All cases','כל המקרים')}</option>
-     <option value="third">${third()} · ${all.filter(d=>models[d.id].third).length}</option>
-     <option value="deeper">${further()} · ${all.filter(d=>models[d.id].deeper).length}</option>
-     <option value="review">${t('Open answers revisited','עיון חוזר בתשובות פתוחות')} · ${all.filter(d=>models[d.id].audit).length}</option>
+     ${rounds.map(r=>`<option value="${r.mode}">${tr(r.label)} · ${all.filter(d=>models[d.id][r.key]).length}</option>`).join('')}
      <option value="open">${t('Includes open answers','יש תשובות פתוחות')} · ${openCount}</option><option value="complete">${t('No open answers','כל התשובות ידועות במודל')} · ${all.length-openCount}</option></select>
     <output id="mk-count" dir="ltr"></output>
    </div><div class="mk-tally" aria-live="polite"></div><div class="mk-grid"></div>
@@ -89,7 +94,7 @@ const machloket=(()=>{
      ${prior.map(d=>`<a href="${href((library.meta.traces.includes(d.id)?'trace/':'beyond/')+d.id)}">${cite(d,true)} · ${esc(plates[d.id][0])}</a>`).join('')}
     </details></div>`
   function draw(){
-   const q=normal(filters.q)
+   const q=normal(filters.q),round=reviewMode(filters.mode)
    const items=all.filter((d,i)=>(!filters.p||filters.p===d.part)&&search[i].includes(q)&&matches(models[d.id]))
    const first=items[0],sample=$('.mk-hero a')
    sample.hidden=!first
@@ -98,7 +103,7 @@ const machloket=(()=>{
     sample.innerHTML=`${beyondArt(first,0)}<span>${t('Try a case','נסו מקרה')} · ${esc(plates[first.id][0])} ${icon('arrow',18)}</span>`
    }
    $('#mk-count').textContent=items.length+' / '+all.length
-   $('.mk-tally').innerHTML=filters.mode==='third'&&items.length?thirdTally(items,models):''
+   $('.mk-tally').innerHTML=round&&items.length?reviewTally(items,models,round):''
    $('.mk-grid').innerHTML=items.map(d=>{
     const m=models[d.id]
     return `<a href="${link(d.id,firstSetting(m))}"><div class="micro">${cite(d,true)} · ${tag(m)}</div><h2>${esc(plates[d.id][0])}</h2>
@@ -143,22 +148,23 @@ const machloket=(()=>{
   if(!m.audit)return ''
   const cells=m.audit.notes.flatMap(n=>n.cells)
   const masks=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>a-b)
-  const settings=layer=>new Set(layer?.notes.flatMap(n=>n.cells.map(c=>c[1])))
-  const deeper=settings(m.deeper),latest=settings(m.third)
+  const layers=rounds.filter(r=>m[r.key])
+  function setting(i){
+   const reviews=layers.filter(r=>r.marker&&m[r.key].notes.some(n=>n.cells.some(c=>c[1]===i)))
+   const markers=reviews.map(r=>` data-${r.marker}="${i}"`).join('')
+   const facts=m.facts.filter((_,j)=>i&(1<<j)).map(tr)
+   return `<button data-setting="${i}"${markers}>
+    ${reviews.length?`<span>${tr(reviews[0].label)}</span>`:''}
+    ${facts.join(' · ')||t('All facts cleared','כל האפשרויות כבויות')}</button>`
+  }
   const changed=cells.filter(([j,i])=>m.rules[j][2][i]!=='?').length
   return `<section class="mk-audit mk-reviewed">
    <h2>${t('Open answers revisited','עיון חוזר בתשובות פתוחות')}</h2>
-   <div class="micro">${t('Reviewed','נבדקו')} · ${cells.length}　${t('New inferences','הסקות חדשות')} · ${changed}　${t('Still open','עדיין פתוחות')} · ${cells.length-changed}</div>
+   <div class="micro">${t('Reviewed','נבדקו')} · ${cells.length}　${t('Inferences to date','הסקות עד כה')} · ${changed}　${t('Still open','עדיין פתוחות')} · ${cells.length-changed}</div>
    <p>${t('Select a combination to see what the additional sources establish. Each yes or no below follows from our stated assumptions.','בחרו צירוף כדי לראות מה עולה מהמקורות הנוספים. תשובה חיובית או שלילית להלן היא הסקה לפי ההנחות שבמודל.')}</p>
-   <div class="mk-settings">${masks.map(i=>`<button data-setting="${i}"${deeper.has(i)?' data-further':''}${latest.has(i)?` data-third="${i}"`:''}>
-    ${deeper.has(i)?`<span>${latest.has(i)?third():further()}</span>`:''}
-    ${m.facts.filter((_,j)=>i&(1<<j)).map(tr).join(' · ')||t('All facts cleared','כל האפשרויות כבויות')}</button>`).join('')}</div>
-   ${m.third?`<h3 id="mk-third-title">${third()}</h3>
-    <div class="mk-third" aria-live="polite" aria-labelledby="mk-third-title"></div>`:''}
-   ${m.deeper?`<h3 id="mk-latest"></h3>
-    <div class="mk-followup" aria-live="polite" aria-labelledby="mk-latest"></div>
-    <h3 id="mk-earlier">${t('First review · answers at that stage','עיון ראשון · התשובות באותו שלב')}</h3>`:''}
-   <div class="mk-findings" aria-live="polite"></div>
+   <div class="mk-settings">${masks.map(setting).join('')}</div>
+   ${layers.map(r=>`<h3 id="${r.heading}"></h3>
+    <div class="${r.panel}" aria-live="polite" aria-labelledby="${r.heading}"></div>`).join('')}
   </section>`
  }
  function finding(m,mask,{notes,sources,scans}){
@@ -166,6 +172,8 @@ const machloket=(()=>{
    const names=n.cells.filter(c=>c[1]===mask).map(([j])=>tr(m.rules[j])).join(' · ')
    return `<article><div class="mk-head"><strong>${names}</strong>${badge(n.answer||'?')}</div>
     <p>${esc(t(n.en,n.he))}</p>
+    ${n.test?`<div class="mk-check"><strong>${t('Second test','בדיקה נוספת')}</strong>
+     <p class="mk-test">${esc(tr(n.test))}</p></div>`:''}
     <details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length} + ${n.pages.length}</summary>
      <div class="bx-compare">
       ${beyondReview.excerpts(n.texts.map(j=>sources[j]),t('Digital texts','נוסחים דיגיטליים'))}
@@ -197,6 +205,8 @@ const machloket=(()=>{
     <p>${t('His responsum concerns an eager mohel. In his Bava Metzia commentary he questions the analogy to laborers. Neither passage sets a rate for a teacher known to prefer rest.','בתשובה הוא דן במוהל הלהוט אחר המצווה. בחידושיו לבבא מציעא הוא מקשה על ההשוואה לפועלים. בשני המקומות אין קביעה של שיעור השכר למלמד שידוע כי הוא מעדיף בטלה.')}</p>
     <button data-teacher="0">${t('Usual preference','ההעדפה הרגילה')}</button>
     <button data-teacher="1">${t('Prefers rest','מעדיף בטלה')}</button>
+    <button data-teacher="4">${t('Same class continues','השיעור נמשך')}</button>
+    <button data-teacher="5">${t('Prefers rest, class continues','מעדיף בטלה והשיעור נמשך')}</button>
     <p id="mk-rate" aria-live="polite"></p>
    </section>`:''}
    ${reviewedSettings(m)}
@@ -241,25 +251,25 @@ const machloket=(()=>{
     for(const b of app.querySelectorAll('[data-teacher]'))b.setAttribute('aria-pressed',Number(b.dataset.teacher)===mask)
     $('#mk-rate').textContent=mask===0?
      t('R. Yoel awards full pay. Riva calls for an idle-worker assessment. They differ over how to calculate the wage, even if the sums coincide.','רבנו יואל מחייב בשכר מלא. ריב״א מצריך שומת פועל בטל. המחלוקת היא בדרך החישוב גם אם הסכומים שווים.'):
-     mask===1?t('Rema calls for an idle-worker assessment here. Lean checks that either answer for Chatam Sofer would preserve all his recorded answers in this model.','כאן הרמ״א מצריך שומת פועל בטל. Lean בודק כי כל אחת משתי התשובות האפשריות לחתם סופר מתיישבת עם כל תשובותיו הידועות במודל זה.'):
-     t('Choose either example to isolate preference, with only the parent aware of the risk and no continuing lesson.','בחרו באחת הדוגמאות כדי לבודד את שאלת ההעדפה כשאין שיעור נוסף ורק ההורה ידע על הסיכון.')
+     mask===1?t('The teacher actually rests. Reading §176 through Sema 334:13 and Rema 335:1, we infer an assessment. Chatam Sofer gives no express ruling on this preference.','המלמד נח בפועל. בקריאת סימן קעו דרך הסמ״ע שלד יג והרמ״א שלה א הסקנו שומה. החתם סופר לא הכריע במפורש בהעדפה הזאת.'):
+     mask===4?t('With the usual preference and the same shared lesson, the cross-reference supports full pay. Riva’s method still calls for assessment.','בהעדפה הרגילה וכשאותו שיעור משותף נמשך ההפניה תומכת בתשלום מלא. לפי קריאתנו בריב״א עדיין נדרשת שומה.'):
+     mask===5?t('The teacher prefers rest but continues working. Lean checks that either answer here preserves the other recorded outcomes for Chatam Sofer.','המלמד מעדיף בטלה אך ממשיך לעבוד. Lean בודק שכל אחת משתי האפשרויות כאן משמרת את שאר התוצאות במודל החתם סופר.'):
+     t('The examples isolate preference and the continuing class when only the parent knew of the risk.','הדוגמאות מבודדות את ההעדפה והמשך השיעור כשרק ההורה ידע על הסיכון.')
    }
    if(m.audit){
     for(const b of app.querySelectorAll('[data-setting]'))b.setAttribute('aria-pressed',Number(b.dataset.setting)===mask)
-    const latest=m.third&&finding(m,mask,m.third)
-    if(m.third){
-     $('.mk-third').innerHTML=latest
-     $('#mk-third-title').hidden=!latest
+    let past=false
+    for(const r of rounds){
+     if(!m[r.key])continue
+     const panel=$('.'+r.panel),heading=$('#'+r.heading)
+     const content=finding(m,mask,m[r.key])
+     panel.innerHTML=content
+     panel.classList.toggle('mk-history',past)
+     heading.classList.toggle('mk-history',past)
+     heading.hidden=!content||(!past&&r.key==='audit')
+     heading.textContent=past?t(...(r.past||r.label))+' · '+t('answers at that stage','התשובות באותו שלב'):t(...r.label)
+     if(content)past=true
     }
-    if(m.deeper){
-     const second=finding(m,mask,m.deeper)
-     $('.mk-followup').innerHTML=second
-     $('.mk-followup').classList.toggle('mk-history',!!latest)
-     $('#mk-latest').textContent=latest?t('Second review · answers at that stage','עיון שני · התשובות באותו שלב'):further()
-     $('#mk-latest').hidden=!second
-     $('#mk-earlier').hidden=!second&&!latest
-    }
-    $('.mk-findings').innerHTML=finding(m,mask,m.audit)
    }
    const target=m.nearest[mask]
    const changes=m.facts.flatMap((f,j)=>((mask^target)&(1<<j))?[`<li>${tr(f)} · <strong>${answer(target&(1<<j)?'y':'n')}</strong></li>`]:[])

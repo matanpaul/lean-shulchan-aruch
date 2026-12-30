@@ -172,6 +172,27 @@ theorem thirdReview :
     (run 5)[0]? = some .unknown ∧
     (run 4)[2]? = some .yes := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- Maharshal singles out a greater risk with poultry. Yad Avraham extends the beef precaution to similar-looking game. That argues for a sign where appearances coincide, yet gives no reason to transfer the exact placement from chicken to beef.
+-- המהרש״ל מייחד חשש יתר לעוף. יד אברהם מרחיב את הזהירות בבשר בהמה לחיה מפני הדמיון. יש בכך יסוד להיכר כשיש דמיון במראה, אך אין יסוד להעתקת מיקום השקדים דווקא מתרנגולת לבהמה.
+-- Arukh HaShulchan distinguishes serving from cooking. Be’er Sheva warns that a diner may mistake one for the other. Neither specifies Maharshal’s placement for beef.
+-- ערוך השולחן מבחין בין הגשה לבישול ובאר שבע חושש שהרואה יחליף ביניהם. שניהם אינם מפרשים היכן מניחים את השקדים בבהמה למהרש״ל.
+-- Yad Avraham on Shulchan Arukh, Yoreh Deah 87:5
+-- Be'er Sheva 17:5
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right, closing rationale
+-- Arukh HaShulchan · YD 87:16, I, p. 55, left, preparation · PDF 405
+-- R. Nissim rejects a label on a container left behind when the drink is served. Visible almonds in the milk survive that test. Peri Megadim still recommends placing almonds alongside at a banquet. Neither test resolves whether Taz’s report preserves both placements in Maharshal’s chicken passage.
+-- רבי יצחק נסים דוחה כיתוב על אריזה שאינה מוגשת עם המשקה. שקדים גלויים בחלב עוברים מבחן זה. הפרי מגדים עדיין ממליץ בסעודה גדולה להניח שקדים אצלו. לא נתברר אם לשון הט״ז משמרת את שני המקומות שבגוף דברי המהרש״ל בתרנגולת.
+-- Yad Ephraim reports distinctive serving dishes as an even stronger sign in another setting. That tests visibility without deciding whether Maharshal requires a second sign.
+-- יד אפרים מביא כלים מיוחדים כהיכר חזק יותר בהגשה אחרת. זה מבחן לנראות שאינו מכריע אם המהרש״ל מצריך סימן נוסף.
+-- Yad Ephraim on Shulchan Arukh, Yoreh De'ah 87:4
+-- LaKelal VeLaPerat, Volume II, 16 Kashrut 13:9
+-- Peri Megadim on Yoreh De'ah, Siftei Da'at 87:6:1
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right, closing rationale
+theorem fourthReview :
+    (run 4)[0]? = some .unknown ∧
+    (run 5)[0]? = some .unknown := by decide
+
 theorem checked : certificate 3 run
     [[.no, .no, .yes, .no, .no],
      [.no, .yes, .yes, .no, .no],

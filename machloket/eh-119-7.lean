@@ -88,6 +88,19 @@ theorem furtherReview :
 theorem thirdReview :
     (run 3)[0]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- In §222 Terumat HaDeshen seeks another authority’s assent before permitting a wife to remain with her husband after serious allegations. In §209 he treats established misconduct as relevant to intent. Neither case specifies what mere suspicion changes for two distant households. Ba’er Hetev reports Chelkat Mechokek’s caution.
+-- בפסקים וכתבים רכב תרומת הדשן מתנה את הסכמתו להתיר אישה לבעלה אחרי האשמות חמורות בהסכמת חכם נוסף. בסימן רט הוא מתחשב בפריצות מוכחת בבירור הכוונה. אין משם שיעור להשפעת חשד בלבד על מגורים בשני בתים רחוקים. באר היטב מביא את הסתייגות החלקת מחוקק.
+-- The printed Arukh HaShulchan resists extending the restriction to a marriage between their children, where the concern is future contact. That leaves prior suspicion untested.
+-- ערוך השולחן בדפוס אינו מרחיב את הגזרה לנישואי ילדיהם מחשש לקשר עתידי. שאלת החשד הקודם נשארת פתוחה.
+-- Terumat HaDeshen, Part II 222:1
+-- Terumat HaDeshen, Part I 209:2
+-- Ba'er Hetev on Shulchan Arukh, Even HaEzer 119:14
+-- Arukh HaShulchan, Even HaEzer 119:29
+-- Arukh HaShulchan · EH 119:29, p. 7, top left · PDF 380
+theorem fourthReview :
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no],
      [.yes, .no],

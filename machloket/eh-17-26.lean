@@ -111,6 +111,19 @@ theorem furtherReview :
 theorem thirdReview :
     (run 3)[0]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- The printed Beit Shmuel §79 accepts an unchanged appearance after long immersion, citing Bach. Bach’s presumption holds while the body is in water. Tosafot Rid and Ramban address the separate danger of change upon removal. Beit Shmuel does not say that the next morning’s frozen state rules out a change during that interval.
+-- בית שמואל בדפוס בס״ק עט מקבל מראה שלא השתנה גם אחרי שהייה ממושכת במים ומפנה לב״ח. הב״ח מניח שלא חל שינוי כל עוד הגוף במים. תוספות רי״ד והרמב״ן דנים בחשש לשינוי אחרי ההוצאה. בית שמואל אינו אומר שקפיאה הניכרת בבוקר שוללת שינוי בפרק הזמן הזה.
+-- Even the stronger protection of ice in §78 helps only if it began before the face changed. Continuous frost does not date the freezing of this body.
+-- אפילו מעלת הקפיאה שבס״ק עח מועילה רק אם קדמה לשינוי הפנים. קור עז רצוף אינו קובע מתי קפא הגוף הזה.
+-- Beit Shmuel 17:79
+-- Teshuvot Bayit Chadash, HaYeshanot 75:4
+-- Tosafot Rid on Yevamot 121a:1
+-- Chiddushei Ramban on Yevamot 121a:1
+-- Jerusalem 5720 · Beit Shmuel EH 17:79, 41a, upper left · PDF 87
+theorem fourthReview :
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no, .no],
      [.yes, .yes, .no],

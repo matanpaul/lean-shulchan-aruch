@@ -127,6 +127,40 @@ theorem thirdReview :
     (run 2)[1]? = some .unknown ∧
     (run 3)[1]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- Ohalei Zeraim 156 reads Sirilio as putting the picker outside the courtyard when the canopy rises above the walls. That favors exemption on a height test. His example still has the picker in the tree. The printed cluster rule shows why combining fruit matters if the rung remains in the courtyard. R. Akiva Eiger’s comparison of tree and ladder for climbing does not settle their status for eating.
+-- אהלי זרעים קנו מפרש שלשיריליו הקוטף מחוץ לחצר כשהנוף מעל לחומות. לפי מבחן גובה יש כאן צד לפטור. בדוגמה שלו הקוטף עדיין באילן. דין האשכול שבדפוס מבהיר את חשיבות הצירוף אם השלב נחשב בתוך החצר. ההשוואה של רבי עקיבא איגר בין עץ לסולם לעניין טיפוס אינה מכריעה את מעמדם לעניין אכילה.
+-- The Tosefta exempts a roof, but R. Yehosef in Melekhet Shelomoh asks how the figs reached it. Elevation alone cannot supply a ruling for a rung.
+-- התוספתא פוטרת גג אך רבי יהוסף במלאכת שלמה מברר כיצד הועלו התאנים. מגובה בלבד אין לפסוק בשלב.
+-- Tosefta Maasrot 2:21
+-- Melekhet Shelomoh on Mishnah Maasrot 3:6:2
+-- Mishnat Eretz Yisrael on Mishnah Maasrot 3:9:3
+-- Teshuvot Rabbi Akiva Eiger 14:10
+-- Amsterdam 1746 · YD 331:91, lower center, cluster, NLI image 508
+-- Ohalei Zeraim 156 · p. 17, upper left, on Sirilio
+-- Above low walls, one argument for exemption is that even a large meal in the tree is casual. Derekh Emunah’s reported test instead asks whether this spot is a separate domain. Schmidt doubts that for a ladder and expressly leaves the fixed case open.
+-- מעל כתלים נמוכים אפשר לצדד בפטור משום שגם סעודה גדולה באילן היא עראי. המבחן המובא בשם דרך אמונה הוא אם המקום רשות אחרת. שמידט מפקפק בזה בסולם ומשאיר במפורש את הסולם הקבוע בספק.
+-- R. Akiva Eiger tests a tree used as a ladder for an eruv. Functional equivalence for climbing does not establish a place for eating.
+-- רבי עקיבא איגר בוחן אילן המשמש סולם לעניין עירוב. שוויון בתפקיד הטיפוס אינו מכריע מהו מקום האכילה.
+-- Mishnat Eretz Yisrael on Mishnah Maasrot 3:8:6
+-- Teshuvot Rabbi Akiva Eiger 14:10
+-- Amsterdam 1746 · YD 331:87, center, gathering grain, NLI image 508
+-- Ohalei Zeraim 148 · p. 30, upper right, Schmidt §2
+-- Inside high walls, Schreiber’s chair question isolates whether standing on a support differs from standing on the ground. Rav Pealim discusses a chair as a domain with width and height for Shabbat. Derekh Emunah supplies no such dimensions here for a fixed rung.
+-- בין כתלים גבוהים שאלת הכיסא של שרייבר מבודדת את ההבדל בין עמידה על חפץ לעמידה על הקרקע. רב פעלים דן בכיסא כרשות לפי רוחב וגובה לעניין שבת. אין כאן שיעורים כאלה בדרך אמונה לגבי שלב קבוע.
+-- Schreiber asks about the chair and expressly extends the tree rule to high walls. He does not expressly give the chair or a fixed rung the tree’s status.
+-- שרייבר שואל על הכיסא ומחיל בפירוש את דין האילן גם בכתלים גבוהים. אין אצלו קביעה מפורשת שכיסא או שלב קבוע דינם כאילן.
+-- Mishnat Eretz Yisrael on Mishnah Maasrot 3:8:6
+-- Responsa Rav Pealim, Volume I, Orach Chayim 25:19
+-- Mishnat Eretz Yisrael on Mishnah Maasrot 3:9:3
+-- Amsterdam 1746 · YD 331:91, lower center, cluster, NLI image 508
+-- Amsterdam 1746 · YD 331:87, center, gathering grain, NLI image 508
+-- Ohalei Zeraim 158 · p. 14, upper right, Schreiber’s chair question
+theorem fourthReview :
+    (run 2)[0]? = some .unknown ∧
+    (run 2)[1]? = some .unknown ∧
+    (run 3)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.no, .yes],

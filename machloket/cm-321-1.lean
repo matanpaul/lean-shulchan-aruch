@@ -93,6 +93,20 @@ theorem furtherReview :
 theorem thirdReview :
     (run 0)[1]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- Shakh points to a two-cistern dispute. Maharashdam lets the buyer use the nearer, familiar cistern despite the shared alternative. The deed expressly conveys courtyard uses including a cistern. Sema likewise considers permanent dedication to the field. Neither establishes which water rights Ra’anach would imply in a silent lease.
+-- הש״ך מפנה לדין שני בורות. המהרשד״ם מזכה את הקונה בשימוש בבור הקרוב והרגיל אף שיש בור משותף אחר. בשטר נמכרו במפורש תשמישי החצר ובכללם בור. גם הסמ״ע מתחשב בייחוד הקבוע לשדה. לא התברר אילו זכויות מים יכלול הראנ״ח בחכירה סתם.
+-- Maharshakh II §198, cited by Chatam Sofer, considers a district-wide relocation of trading stalls. Its rent question cannot establish which facilities a lease includes.
+-- במהרש״ך ב קצ״ח שציין החתם סופר נידונה העתקת כל החנויות ממקומן. מדין השכר שם אין הוכחה אילו מתקנים נכללו בשכירות.
+-- Siftei Kohen on Shulchan Arukh, Choshen Mishpat 215:2:1
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 215:26
+-- Responsa Maharashdam, Choshen Mishpat 298:1
+-- Responsa Maharashdam, Choshen Mishpat 298:3
+-- Responsa Maharashdam, Choshen Mishpat 298:4
+-- Maharshakh II §198 · 141b, right, relocation of shops · HebrewBooks 1130, p. 280
+theorem fourthReview :
+    (run 0)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .unknown],
      [.no, .yes],

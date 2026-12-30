@@ -50,7 +50,7 @@ def position0 (f0 f1 f2 : Bool) : Answer :=
 -- Chatam Sofer · CM 176 / חתם סופר · חו״מ קעו (direct) · Responsa Chatam Sofer, Choshen Mishpat 176:4
 -- דנותן לו שכרו משלם דיותר נח
 def position1 (f0 f1 f2 : Bool) : Answer :=
-  (if f0 then (if f1 then .no else .unknown) else (if f1 then .no else (if f2 then .unknown else .yes)))
+  (if f0 then (if f1 then .no else (if f2 then .unknown else .no)) else (if f1 then .no else .yes))
 
 -- Rema · CM 335:1 / רמ״א · של״ה א (direct) · Shulchan Arukh, Choshen Mishpat 335:1
 -- שנוח לו בבטול אינו נותן לו אלא כשאר פועל בטל
@@ -64,8 +64,8 @@ def position3 (f0 f1 f2 : Bool) : Answer :=
 
 -- Riva via Maharam / ריב״א במהר״ם (reported) · Teshuvot Maharam, Lemberg Edition 470:1
 -- שהיה יכול אביו להודיע למלמד שכן דרכו יתן לו כפועל בטל
-def position4 (_f0 f1 f2 : Bool) : Answer :=
-  (if f1 then .no else (if f2 then .unknown else .no))
+def position4 (_f0 _f1 _f2 : Bool) : Answer :=
+  .no
 
 -- R. Yoel via Rosh / רבנו יואל ברא״ש (reported) · Rosh on Bava Metzia 6:3:1
 -- ויהיב ליה שכרו משלם ולא כפועל בטל
@@ -113,14 +113,14 @@ def run (mask : Nat) : List Answer :=
 theorem reviewedAnswers :
     (run 5)[2]? = some .yes ∧
     (run 1)[4]? = some .no ∧
-    (run 1)[1]? = some .unknown ∧
+    (run 1)[1]? = some .no ∧
     (run 1)[5]? = some .no ∧
     (run 4)[0]? = some .yes ∧
     (run 5)[0]? = some .yes ∧
-    (run 4)[1]? = some .unknown ∧
+    (run 4)[1]? = some .yes ∧
     (run 5)[1]? = some .unknown ∧
-    (run 4)[4]? = some .unknown ∧
-    (run 5)[4]? = some .unknown ∧
+    (run 4)[4]? = some .no ∧
+    (run 5)[4]? = some .no ∧
     (run 4)[5]? = some .yes ∧
     (run 5)[5]? = some .yes := by decide
 
@@ -168,10 +168,10 @@ theorem furtherReview :
     (run 1)[5]? = some .no ∧
     (run 4)[5]? = some .yes ∧
     (run 5)[5]? = some .yes ∧
-    (run 4)[4]? = some .unknown ∧
-    (run 5)[4]? = some .unknown ∧
-    (run 1)[1]? = some .unknown ∧
-    (run 4)[1]? = some .unknown ∧
+    (run 4)[4]? = some .no ∧
+    (run 5)[4]? = some .no ∧
+    (run 1)[1]? = some .no ∧
+    (run 4)[1]? = some .yes ∧
     (run 5)[1]? = some .unknown := by decide
 
 -- Third review. Checks use current answers. Inferences for study only.
@@ -222,24 +222,86 @@ theorem furtherReview :
 -- Rosh · Bava Metzia 6:3, Nehardea edition, p. 55, lower left · PDF 308
 -- Tashbetz I §64 · Lemberg 5651, right column, before the teacher’s illness · HebrewBooks 1381, PDF 54
 theorem thirdReview :
-    (run 1)[1]? = some .unknown ∧
-    (run 4)[1]? = some .unknown ∧
+    (run 1)[1]? = some .no ∧
+    (run 4)[1]? = some .yes ∧
     (run 5)[1]? = some .unknown ∧
-    (run 4)[4]? = some .unknown ∧
-    (run 5)[4]? = some .unknown ∧
+    (run 4)[4]? = some .no ∧
+    (run 5)[4]? = some .no ∧
     (run 4)[5]? = some .yes ∧
     (run 5)[5]? = some .yes := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- Chatam Sofer §176 expressly takes the teacher’s preference from the end of CM 334. In print Rema points forward and Sema §13 identifies the next gloss as the details of this very rule. Reading the cited premise with CM 335:1, we infer an assessment when the teacher demonstrably prefers rest and actually rests. Chatam Sofer himself discusses an eager mohel.
+-- החתם סופר בקעו מפנה במפורש לסוף שלד בטעם העדפת המלמד. בדפוס הרמ״א מפנה להמשך והסמ״ע בס״ק יג מציין שפרטי דין זה בהגהה הבאה. מקריאת הנימוק עם של״ה א הסקנו שומה כשהמלמד מעדיף בטלה בבירור ואף נח בפועל. החתם סופר עצמו דן במוהל הלהוט למול.
+-- Section 91 distinguishes an agreed fee from valuation. A fixed fee by itself does not settle a cancelled hour. If §176 uses only a general presumption, the earlier open answer stands.
+-- בסימן צא מובחן שכר מוסכם משומה. קציבת השכר לבדה אינה מכריעה בשעה שבוטלה. אם בקעו מדובר רק בחזקה כללית, השאלה נשארת פתוחה כבעיון הקודם.
+-- Responsa Chatam Sofer, Choshen Mishpat 91:11
+-- B'Mareh HaBazak Volume IV 138:21
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 334:13
+-- Shulchan Arukh, Choshen Mishpat 334:4
+-- Jerusalem 5720 · CM III, Rema 334:4, 27a, center · PDF 433
+-- Sema 334:13 · Jerusalem 5720, CM III, 27a, below the main text · PDF 433
+-- Assume the parent bought a share of the same lesson and the teacher has the usual preference. Sema 334:13 sends this very case to Rema 335:1, which expressly includes teaching other pupils. Taking the rule cited in Chatam Sofer §176 with that detail, we infer full pay. The group extension is our reading through Rema.
+-- מניחים שההורה שכר חלק באותו שיעור ושלמלמד ההעדפה הרגילה. הסמ״ע שלד יג מפנה את פרטי הדין לרמ״א של״ה א הכולל במפורש הוראת תלמידים אחרים. בקריאת הדין המצוטט בחתם סופר קעו עם פרט זה הסקנו שכר מלא. ההרחבה לכיתה היא קריאתנו על פי הרמ״א.
+-- Section 108 distinguishes the promise to each scholar from a shared sum. A contract for personal supervision, as discussed in §161, would require a separate inquiry.
+-- בסימן קח מובחנת ההבטחה לכל לומד מסכום משותף. הסכם לשימור אישי מן הסוג הנידון בקסא טעון בירור נפרד.
+-- Responsa Chatam Sofer, Choshen Mishpat 108:2
+-- Responsa Chatam Sofer, Choshen Mishpat 108:4
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 336:2
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 334:13
+-- Shulchan Arukh, Choshen Mishpat 334:4
+-- Chatam Sofer CM · Vienna 5622, §108, 43a, lower left
+-- Jerusalem 5720 · CM III, Rema 334:4, 27a, center · PDF 433
+-- Sema 334:13 · Jerusalem 5720, CM III, 27a, below the main text · PDF 433
+-- A preferred break never occurred. The group rule points to full pay, but the reason Chatam Sofer quotes from CM 334 assumes teaching is preferred. Sections 108 and 135 distinguish the terms of hiring and protect compensation for services delivered. Neither decides whether the individual preference or the uninterrupted class controls.
+-- המנוחה הרצויה לא התקיימה. מדין הקבוצה עולה שכר מלא, אך הנימוק שהחתם סופר מצטט משלד מניח שהמלמד מעדיף ללמד. בסימנים קח וקלה נבחנת לשון השכירות ונשמר השכר על שירות שניתן. לא הוכרע מה גובר, ההעדפה האישית או רציפות השיעור.
+-- Treating the exception as limited to actual rest would answer yes. Applying that reconciliation to Chatam Sofer requires a further inference beyond his citation.
+-- אם החריג מוגבל למנוחה בפועל התשובה חיובית. ייחוס יישוב זה לחתם סופר מצריך הסקה נוספת מעבר להפניה שבדבריו.
+-- Responsa Chatam Sofer, Choshen Mishpat 108:4
+-- Responsa Chatam Sofer, Choshen Mishpat 135:3
+-- Responsa Chatam Sofer, Choshen Mishpat 135:6
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 336:2
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 334:13
+-- Shulchan Arukh, Choshen Mishpat 334:4
+-- Chatam Sofer CM · Vienna 5622, §108, 43a, lower left
+-- Chatam Sofer CM · Vienna 5622, §135, 53a, right
+-- Sema 334:13 · Jerusalem 5720, CM III, 27a, below the main text · PDF 433
+-- Both Lemberg §470 and Berlin §521 make the pupil the subject of “is prevented” and then address the father’s opportunity to warn. We read the assessment as attached to the lost instruction for this child. Rashi distinguishes assessment from automatic full pay. Shakh also applies assessment after commencement even without a lost alternative job. We therefore infer no entitlement to skip assessment.
+-- בדפוס לבוב תע ובברלין תקכא הנושא של ״יתבטל״ הוא התינוק ואחר כך נזכרת יכולת האב להודיע. אנו מייחסים את השומה להפסד ההוראה לילד זה. רש״י מבחין בין שומה לשכר מלא מאליו. גם הש״ך מחיל שומה לאחר התחלה אף כשלא הפסיד עבודה חלופית. לכן הסקנו שאין זכות לדלג על השומה.
+-- The counterexample is Tashbetz’s class of nine instead of ten. Equal effort may make the deduction zero. That still permits Riva’s valuation method.
+-- כנגד זה עומדים תשעה במקום עשרה בתשב״ץ. ייתכן שטורח שווה יאפס את הניכוי ועדיין יש מקום לדרך השומה של ריב״א.
+-- Siftei Kohen on Shulchan Arukh, Choshen Mishpat 333:7:1
+-- Meiri on Bava Metzia 76b:1
+-- Rashi on Bava Metzia 76b:10:4
+-- B'Mareh HaBazak Volume IV 138:21
+-- Maharam §470 · reprint of Lemberg 1860, 49a, upper left · HebrewBooks 1137, PDF 108
+-- Maharam · Berlin 1891, I §521, p. 70, middle · Riva
+-- The two printings attach the warning clause to the pupil’s interruption. They do not ask whether the teacher would have welcomed a break. Applying that wording to this pupil’s share, we retain Riva’s assessment even when the teacher prefers rest. Meiri measures the amount saved. B’Mareh HaBazak likewise distinguishes the assessment from replacement earnings.
+-- בשני הדפוסים ההודעה נוגעת לביטול התינוק ואין שאלה אם המלמד היה שמח לנוח. בהחלת הלשון על חלקו של ילד זה השארנו את שומת ריב״א אף כשהמלמד מעדיף בטלה. המאירי דן בשיעור החיסכון ובמראה הבזק מבדילים בין השומה לשכר חלופי.
+-- No break occurred. The answer concerns the need to assess, and never establishes a positive deduction. Neither printing expressly addresses a continuing class.
+-- בפועל לא נח. התשובה נוגעת לצורך בשומה ואין בה הוכחה שיש לנכות סכום כלשהו. בשני הדפוסים אין דיון מפורש בכיתה שממשיכה ללמוד.
+-- Siftei Kohen on Shulchan Arukh, Choshen Mishpat 333:7:1
+-- Meiri on Bava Metzia 76b:1
+-- B'Mareh HaBazak Volume IV 138:21
+-- Maharam §470 · reprint of Lemberg 1860, 49a, upper left · HebrewBooks 1137, PDF 108
+-- Maharam · Berlin 1891, I §521, p. 70, middle · Riva
+theorem fourthReview :
+    (run 1)[1]? = some .no ∧
+    (run 4)[1]? = some .yes ∧
+    (run 5)[1]? = some .unknown ∧
+    (run 4)[4]? = some .no ∧
+    (run 5)[4]? = some .no := by decide
+
 theorem checked : certificate 3 run
     [[.yes, .yes, .yes, .yes, .no, .yes],
-     [.no, .unknown, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no],
-     [.yes, .unknown, .yes, .yes, .unknown, .yes],
-     [.yes, .unknown, .yes, .yes, .unknown, .yes],
+     [.no, .no, .no, .no, .no, .no],
+     [.yes, .yes, .yes, .yes, .no, .yes],
+     [.yes, .unknown, .yes, .yes, .no, .yes],
      [.no, .no, .no, .no, .no, .no],
      [.no, .no, .no, .no, .no, .no]]
-    true [0, 0, 0, 0, 0, 0, 0, 0] = true := by decide
+    true [0, 0, 0, 0, 4, 5, 4, 5] = true := by decide
 
 end Machloket.cm_334_4
 
@@ -250,7 +312,10 @@ namespace Machloket.cm_334_4
    below test only what follows from the encoded constraints. Neither
    completion is an attribution or an additional vote. -/
 
-def recorded (i : Nat) := position1 (i.testBit 0) (i.testBit 1) (i.testBit 2)
+def current (i : Nat) := position1 (i.testBit 0) (i.testBit 1) (i.testBit 2)
+
+/-- Prior to the Sema cross-reference, masks 1 and 4 were also open. -/
+def recorded (i : Nat) := if i = 1 ∨ i = 4 then .unknown else current i
 
 def compatible (candidate : Nat → Answer) : Prop :=
   ∀ i, recorded i ≠ .unknown → candidate i = recorded i
@@ -278,11 +343,28 @@ theorem ordinaryRate :
 
 /-- Test our extension of R. Yoel via Tashbetz I §64. On a continuing
     lesson of unchanged effort, only prior knowledge changes this rate.
-    The two unresolved comparisons stay open when the risk was unknown. -/
+    We read Riva's assessment as following the individual pupil’s loss
+    of instruction. The amount deducted could be zero. Chatam Sofer’s
+    combined case remains open when work continues despite a wish to rest. -/
 theorem continuingClass (prefersRest knewRisk : Bool) :
     position5 prefersRest knewRisk true = (if knewRisk then .no else .yes) ∧
-    position1 prefersRest false true = .unknown ∧
-    position4 prefersRest false true = .unknown := by
+    position1 prefersRest false true = (if prefersRest then .unknown else .yes) ∧
+    position4 prefersRest false true = .no := by
   cases prefersRest <;> cases knewRisk <;> decide
+
+/-- The two conditional inferences leave the combined setting undecided.
+    These are possible completions, not additional attributed positions. -/
+def groupReading (a : Answer) (i : Nat) := if i = 5 then a else current i
+
+theorem preservesCurrent (a : Answer) (i : Nat) (known : current i ≠ .unknown) :
+    groupReading a i = current i := by
+  by_cases h : i = 5
+  · subst i
+    exact (known rfl).elim
+  · simp [groupReading, h]
+
+theorem combinedPreference :
+    current 1 = .no ∧ current 4 = .yes ∧ current 5 = .unknown ∧
+    groupReading .yes 5 ≠ groupReading .no 5 := by decide
 
 end Machloket.cm_334_4

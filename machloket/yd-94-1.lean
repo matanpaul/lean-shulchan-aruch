@@ -104,6 +104,20 @@ theorem furtherReview :
 theorem thirdReview :
     (run 2)[0]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- R. Akiva Eiger raises the precise objection that a pinned handle might count as a second utensil even when hot. Yad Avraham argues for release throughout one spoon under certain conditions. Meshiv Davar considers absorption throughout a long knife. Neither identifies the joint as continuous metal for the strict opinion.
+-- רבי עקיבא איגר מעלה במפורש אפשרות שיד המחוברת ביתדות נחשבת לכלי שני אף כשהיא חמה. יד אברהם מצדד בתנאים מסוימים בפליטה מכל הכף. משיב דבר דן בבליעה בכל סכין ארוכה. אין בדבריהם קביעה שלשיטה המחמירה החיבור נחשב גוש מתכת אחד.
+-- Even the requirement to purge handles can follow from direct spills, as Taz explains, so it cannot establish release across a dry rivet.
+-- גם חיוב הגעלת ידות יכול לנבוע ממגע ישיר בחמץ כהסבר הט״ז, ולכן אינו מוכיח פליטה דרך מסמר יבש.
+-- Rabbi Akiva Eiger on Shulchan Arukh, Orach Chayim 451:8
+-- Yad Avraham on Shulchan Arukh, Yoreh Deah 94:3
+-- Teshuvot Meshiv Davar, Volume II, Chiddushei Yoreh De'ah 33
+-- Turei Zahav on Shulchan Arukh, Orach Chayim 451:17
+-- Arukh HaShulchan · YD 94:6, I, p. 88, left, distinction about release · PDF 438
+-- Arukh HaShulchan · YD 94:1, I, p. 88, upper right, whole-spoon view · PDF 438
+theorem fourthReview :
+    (run 2)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .no, .no, .yes],
      [.yes, .yes, .yes, .yes],

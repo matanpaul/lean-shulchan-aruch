@@ -91,6 +91,20 @@ theorem furtherReview :
 theorem thirdReview :
     (run 1)[0]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- Tosafot Shantz and R. Akiva Eiger distinguish ordinary seclusion when the husband is in town from seclusion after a warning. The printed Be’er HaGolah records the stricter reading. Sefer Puah cites disagreement about an unknown location, but assigns neither result to Tosafot on Kiddushin.
+-- תוספות שאנץ ורבי עקיבא איגר מבחינים בין ייחוד רגיל כשבעלה בעיר לבין סתירה אחרי קינוי. באר הגולה בדפוס מביא את השיטה המחמירה. ספר פוע״ה מביא מחלוקת כשהבעל אינו יודע את מקומה בלי לייחס אחת מן הדעות לתוספות בקידושין.
+-- Petach Einayim distinguishes versions of Tosafot on Sotah. Even the parallel that permits ordinary seclusion never says whether the husband knew where to find her.
+-- פתח עינים מבחין בין קובצי תוספות לסוטה. גם במקבילה המתירה ייחוד רגיל לא נאמר אם ידע הבעל היכן למצוא אותה.
+-- Tosafot Shantz on Sotah 25a:2
+-- Petach Einayim on Sotah 25a:2
+-- Teshuvot Rabbi Akiva Eiger 99:2
+-- Be'er HaGolah on Shulchan Arukh, Even HaEzer 22:15
+-- Sefer Puah, First Volume; Family and Purity, IV Laws of Medical Examination 21:21
+-- Jerusalem 5720 · Be’er HaGolah EH 22:15, upper right · PDF 120
+theorem fourthReview :
+    (run 1)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .no],
      [.unknown, .no],

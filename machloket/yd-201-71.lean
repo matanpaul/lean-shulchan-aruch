@@ -37,14 +37,14 @@ end Machloket
 namespace Machloket.yd_201_71
 
 -- After definite immersion in an unidentified pool, does the presumption of prior impurity control? / לאחר טבילה ודאית במקווה שאין זוכרים את זהותו, האם חזקת הטומאה מכריעה?
--- The leniency concerns light derivative impurity. Majority and the status of a fixed location pose separate questions. Each inference states which premise it uses. / הקולא עוסקת בטומאה קלה. רוב ודין קבוע מעוררים שאלות שונות. בכל הסקה מפורש על איזו הנחה היא מבוססת.
+-- For the two full pools, our reading of Taz assumes the deficient pool was identifiable at the time. Only the choice of pool is forgotten. For light impurity it also follows R. Yose. / כשיש שני מקוואות שלמים, קריאתנו בט״ז מניחה שהמקווה החסר היה ניכר בשעת הטבילה. נשכח רק באיזה מקווה טבל. בטומאה קלה קריאה זו הולכת גם כרבי יוסי.
 -- f0 = Light derivative rabbinic impurity instead of Torah-level impurity / ולד הטומאה מדרבנן במקום טומאה מן התורה
 -- f1 = Two full pools instead of one beside the single deficient pool / שני מקוואות שלמים במקום אחד לצד מקווה חסר אחד
 
 -- Taz / ט״ז (reported) · Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 201:44
 -- לפי שכאן מיירי אפילו בטמא טומאה דרבנן
-def position0 (_f0 f1 : Bool) : Answer :=
-  (if f1 then .unknown else .yes)
+def position0 (_f0 _f1 : Bool) : Answer :=
+  .yes
 
 -- Mishneh LaMelekh / משנה למלך (reported) · Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 201:44
 -- וגם המחבר שהעתיק לשונו מיירי דוקא בטומאה דאורייתא
@@ -75,9 +75,9 @@ def run (mask : Nat) : List Answer :=
 -- Jerusalem reprint · YD III, Pitchei Teshuva 201:44, lower left · PDF 361
 theorem reviewedAnswers :
     (run 3)[1]? = some .no ∧
-    (run 2)[0]? = some .unknown ∧
+    (run 2)[0]? = some .yes ∧
     (run 2)[1]? = some .unknown ∧
-    (run 3)[0]? = some .unknown := by decide
+    (run 3)[0]? = some .yes := by decide
 
 -- Further review. Checks use current answers. Inferences for study only.
 -- Taz’s printed test is whether the forbidden source is recognizable in place. The deficient pool is identifiable. Rashash distinguishes touching one of ten creatures in place from one that moved away. Yaavetz likewise ties the rule to the site. If immersion counts as contact at a fixed source, the majority cannot defeat the presumption. Taz does not here classify permanently immovable pools.
@@ -98,8 +98,8 @@ theorem reviewedAnswers :
 -- Teshuvot HaRadbaz Volume 6 2171:2
 -- Jerusalem reprint · YD III, 201:71, center, closing words · PDF 361
 theorem furtherReview :
-    (run 2)[0]? = some .unknown ∧
-    (run 3)[0]? = some .unknown ∧
+    (run 2)[0]? = some .yes ∧
+    (run 3)[0]? = some .yes ∧
     (run 2)[1]? = some .unknown := by decide
 
 -- Third review. Checks use current answers. Inferences for study only.
@@ -122,15 +122,52 @@ theorem furtherReview :
 -- Mishneh LaMelech on Mishneh Torah, Marriage 9:6:1
 -- Jerusalem 5718 · YD II, p. 508, 110:3, center, fixed shops · PDF 242
 theorem thirdReview :
-    (run 2)[0]? = some .unknown ∧
-    (run 3)[0]? = some .unknown ∧
+    (run 2)[0]? = some .yes ∧
+    (run 3)[0]? = some .yes ∧
+    (run 2)[1]? = some .unknown := by decide
+
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- Taz treats a person certainly going to the group as a fixed choice in Even HaEzer 6:15. Assume the deficient pool was already known and marked out at immersion. Applying his test to entry into one of the three pools neutralizes the majority. We infer that prior Torah impurity stands, though Taz says Torah doubt alone would suffice.
+-- הט״ז באבן העזר ו טו מחשיב הליכה ודאית למקום הקבוצה לקבוע. בהנחה שכבר בשעת הטבילה נודע והוכר איזה מקווה חסר, החלת מבחן זה על הכניסה לאחד משלושה מקוואות מבטלת את יתרון הרוב. מכאן אנו מסיקים שחזקת הטומאה מן התורה נשארת, אף שלדברי הט״ז די בספק תורה עצמו.
+-- The bather went to the water in place. Rav Pealim’s objection about a mixture identified only later would require different facts.
+-- הטובל בא אל המים במקומם. טענת רב פעלים על תערובת שנודעה רק אחר כך שייכת לנתונים אחרים.
+-- Turei Zahav on Shulchan Arukh, Even HaEzer 6:15
+-- Turei Zahav on Shulchan Arukh, Even HaEzer 4:17
+-- Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:4
+-- Responsa Rav Pealim, Volume I, Yoreh Deah 23:41
+-- Noda BiYehudah II, Even HaEzer 28:5
+-- Jerusalem 5718 · YD II, Taz 110:4, upper left, recognizable source · PDF 244
+-- Jerusalem reprint · YD III, Taz 201:86, lower right, Torah doubt · PDF 361
+-- On the same assumption of a known deficiency and certain entry, the fixed choice leaves a doubt. Ordinary rabbinic doubt favors leniency. Here Taz explicitly invokes R. Yose, whom Rash reads as retaining the person’s prior impurity even in the light case. We infer yes on that reading of Taz. Rav Pealim’s case of later identification explains why the timing matters here too.
+-- גם כאן, כשהחסרון ידוע והכניסה ודאית, דין קבוע משאיר ספק. בספק דרבנן רגיל מקילים. כאן הט״ז מפנה בפירוש לרבי יוסי, שלפירוש הר״ש משאיר את האדם בחזקת טומאתו גם בטומאה קלה. לפי קריאה זו בט״ז אנו מסיקים שכן. גם כאן חשובה שעת ההכרה בחסרון, כפי שעולה מההשוואה למקרה של זיהוי מאוחר ברב פעלים.
+-- Arukh HaShulchan defends Taz by distinguishing impurity wholly of rabbinic origin. That narrower reading would exclude this case.
+-- ערוך השולחן מיישב את הט״ז בחילוק לגבי טומאה שעיקרה מדרבנן. בקריאה המצמצמת המקרה הזה יוצא מן הכלל.
+-- Turei Zahav on Shulchan Arukh, Even HaEzer 6:15
+-- Turei Zahav on Shulchan Arukh, Yoreh De'ah 110:4
+-- Rash MiShantz on Mishnah Mikvaot 2:2:5
+-- Arukh HaShulchan, Yoreh De'ah 110:10
+-- Responsa Rav Pealim, Volume I, Yoreh Deah 23:41
+-- Jerusalem 5718 · YD II, Taz 110:4, upper left, recognizable source · PDF 244
+-- Arukh HaShulchan · YD 201:211, II, p. 187, lower left, exception · PDF 189
+-- Arukh HaShulchan · YD 201:211, II, p. 188, upper right, rebuttal · PDF 190
+-- Mishneh LaMelekh explains the two-path problem through the impossibility of clearing both people in one decision. He also questions moving a rule of public-domain impurity into the leaven laws. Neither comparison tells us how he counts a sole bather choosing among three identifiable pools.
+-- המשנה למלך מסביר את דין שני שבילין בכך שאי אפשר לטהר את שני האנשים בהוראה אחת. הוא גם תמה על העתקת דין טומאה ברשות הרבים לדיני חמץ. אין מכאן הכרעה כיצד ישקול טובל יחיד באחד משלושה מקוואות ניכרים.
+-- Noda BiYehudah tests fixed members of a household. A ruling by Mishneh LaMelekh extending fixed selection to bodily entry would bridge the gap.
+-- הנודע ביהודה בוחן בני בית קבועים. דרושה ראיה שהמשנה למלך מחיל דין קבוע גם על כניסה בגוף.
+-- Mishneh LaMelech on Mishneh Torah, Other Sources of Defilement 19:2:1
+-- Mishneh LaMelech on Mishneh Torah, Leavened and Unleavened Bread 2:11:1
+-- Noda BiYehudah II, Even HaEzer 28:5
+-- Arukh HaShulchan · YD 201:211, II, p. 187, lower left, exception · PDF 189
+theorem fourthReview :
+    (run 2)[0]? = some .yes ∧
+    (run 3)[0]? = some .yes ∧
     (run 2)[1]? = some .unknown := by decide
 
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.yes, .no],
-     [.unknown, .unknown],
-     [.unknown, .no]]
-    true [1, 1, 1, 1] = true := by decide
+     [.yes, .unknown],
+     [.yes, .no]]
+    true [1, 1, 3, 3] = true := by decide
 
 end Machloket.yd_201_71

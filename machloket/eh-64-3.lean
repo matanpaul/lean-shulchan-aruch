@@ -92,6 +92,19 @@ theorem furtherReview :
 theorem thirdReview :
     (run 3)[0]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- Ramban offers a case where the wedding and meal already took place. Shita Mekubetzet on 7a includes a meal in the Shabbat permission. Bach distinguishes meals before and after first intercourse. A Saturday-night meal prepared on Friday still awaits serving, and the students never specify whether an individual couple can remove the decree by preparing early.
+-- הרמב״ן מציע שהנישואין והסעודה כבר התקיימו. שיטה מקובצת בדף ז כולל גם סעודה בהיתר של שבת. הב״ח מבחין בין סעודות שלפני בעילת מצווה ולאחריה. סעודה שהוכנה ביום שישי למוצאי שבת עדיין לא נערכה, והתלמידים אינם מפרשים אם הכנה מוקדמת של זוג מסוים מוציאה אותו מן הגזרה.
+-- The printed Arukh HaShulchan relies on the bride taking charge of the feast. Finishing early does not imply that change.
+-- ערוך השולחן בדפוס תולה את ההיתר בכך שהכלה מכינה את הסעודה. הכנה מוקדמת לבדה אינה מעידה על כך.
+-- Chiddushei Ramban on Ketubot 7a:1
+-- Shita Mekubetzet on Ketubot 7a:13
+-- Teshuvot Bayit Chadash, HaChadashot 55:2
+-- Arukh HaShulchan, Even HaEzer 64:11
+-- Arukh HaShulchan · EH 64:11, p. 209, upper right · PDF 372
+theorem fourthReview :
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.no, .yes],

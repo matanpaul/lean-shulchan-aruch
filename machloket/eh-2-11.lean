@@ -87,6 +87,19 @@ theorem furtherReview :
 theorem thirdReview :
     (run 2)[1]? = some .unknown := by decide
 
+-- Fourth review. Checks use current answers. Inferences for study only.
+-- Rashi’s son and daughter cannot both be born to this father in the two regions if the second wife cannot conceive. She’ilat Yaavetz invokes local recognition in a different relationship. The printed Arukh HaShulchan challenges Beit Meir’s assumption that the children move with their father after divorce. None tells us whether Beit Meir also exempts a concurrent marriage on grounds of age.
+-- הבן והבת שמתאר רש״י אינם יכולים להיוולד לאב זה בשתי המדינות אם השנייה אינה יכולה ללדת. שאילת יעב״ץ דן בהיכרות מקומית בפילגש. ערוך השולחן בדפוס מקשה על הנחת בית מאיר שהילדים עוברים עם אביהם אחרי גירושין. אין כאן הכרעה אם בית מאיר מחריג גם נישואין במקביל משום גיל השנייה.
+-- In EH 13 Beit Meir considers extending a nursing safeguard uniformly to pregnant women. Loss of one risk alone does not secure an exception.
+-- בסימן יג בית מאיר דן בהחלה אחידה של גזרת ההנקה על מעוברות. ביטול טעם אחד אינו מבטיח חריג.
+-- Rashi on Yoma 18b:3:1
+-- Sheilat Yaavetz, Volume II 15:4
+-- Arukh HaShulchan, Even HaEzer 1:24
+-- Beit Meir on Shulchan Arukh, Even HaEzer 13:9
+-- Arukh HaShulchan · EH 1:24, p. 9, upper left · PDF 8
+theorem fourthReview :
+    (run 2)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.yes, .no],
