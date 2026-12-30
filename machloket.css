@@ -143,3 +143,10 @@
 .mk-homes .mk-reviewed h2{margin-top:.65rem;color:var(--brass)}
 .mk-homes .mk-proof{margin-top:1.1rem}
 .mk-homes .mk-check{color:var(--ink)}
+.mk-threshold .mk-desk>div{min-width:0}
+.mk-threshold .mk-desk label{display:block;font:1.45rem var(--serif);min-height:0}
+.mk-threshold .mk-head{margin-top:.6rem}
+.mk-threshold .mk-head span{font:1rem var(--mono);direction:ltr}
+.mk-threshold .mk-path strong{display:block;line-height:1.45}
+.mk-threshold .mk-path p+p,.mk-threshold .mk-path strong+p+strong{margin-top:1rem}
+.mk-threshold .bx-compare:has(>:only-child){grid-template-columns:1fr}

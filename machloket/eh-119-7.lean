@@ -272,6 +272,51 @@ def displacement : Tenancy → Answer
 theorem leaseBoundary :
     displacement .unexpired = .no ∧ displacement .renewal = .yes := by decide
 
+/- First question: does this precedent direct separate neighborhoods?
+   Second question: a different, narrower proposition in each example.
+   The complaint rows assume EH 178:20. Its application to former spouses
+   is an analogy. No row supplies a new answer for §243. -/
+inductive EvidenceCase where
+  | pursuit | neighbors | reputation | eyewitness | stigma | retelling | entry
+  | lock | bypass | warning | familiarity | meals
+  deriving DecidableEq
+
+namespace EvidenceCase
+
+def separation : EvidenceCase → Answer
+  | .pursuit | .neighbors | .reputation | .eyewitness => .yes
+  | _ => .unknown
+
+def localQuestion : EvidenceCase → Answer
+  | .pursuit => .no       -- punish on her statement alone
+  | .neighbors => .no     -- compel him to leave on the denied report alone
+  | .reputation => .yes   -- compel him when already established as suspect
+  | .eyewitness => .yes   -- court acted on one witness in the reported Be’i Chayei case
+  | .stigma => .no        -- disputed report suffices for the order in Mayim HaChayim
+  | .retelling => .no     -- independent second source
+  | .entry => .no         -- compromising on Eiger’s proposed distinction
+  | .lock => .no          -- consensus on the lock alone
+  | .bypass => .no        -- all crossings must be public
+  | .warning => .yes      -- private warning to the husband in OC §35
+  | .familiarity => .no   -- new evidence after full marriage
+  | .meals => .no         -- meals alone under Maharam Lublin’s reported view
+
+def outcomes (e : EvidenceCase) : List Answer := [e.separation, e.localQuestion]
+
+theorem scopeOfSeparation (e : EvidenceCase) :
+    (e.separation = .yes ↔ e = .pursuit ∨ e = .neighbors ∨ e = .reputation ∨ e = .eyewitness) ∧
+    e.separation ≠ .no ∧
+    homes true true .independentConcern = .unknown := by
+  cases e <;> decide
+
+theorem changeInBurden :
+    neighbors.separation = reputation.separation ∧
+    neighbors.localQuestion = .no ∧ reputation.localQuestion = .yes ∧
+    eyewitness.separation = .yes ∧ stigma.separation = .unknown ∧
+    warning.localQuestion = .yes ∧ warning.separation = .unknown := by decide
+
+end EvidenceCase
+
 end Machloket.eh_119_7
 
 
@@ -372,3 +417,223 @@ namespace Machloket.eh_119_7
 theorem publishedDistance :
     distances = [.unknown, .unknown, .unknown, .unknown, .no, .yes, .unknown, .no, .yes] := by decide
 end Machloket.eh_119_7
+
+
+-- EH 119:7 · Evidence and precautions. Research inferences only.
+-- Does the cited precedent call for separate neighborhoods on these facts?
+-- האם לפי המקור הנדון יש להפריד בין השכונות בנסיבות אלו?
+-- She reports pursuit. He denies it.
+-- היא טוענת שהוא רודף אחריה והוא מכחיש
+-- In Rivash §265 the woman refused the invitation. He described their exchanges as joking. The sworn witness knew only what she had told him. EH 178:20 nevertheless directs separate neighborhoods and no conversation. That direction precedes the clause about an established reputation.
+-- בריב״ש רסה האישה סירבה לעלות. האיש תיאר את השיחות כדברי צחות. העד נשבע שידוע לו רק מה שסיפרה לו. בכל זאת אה״ע קעח, כ מורה שלא ידורו בשכונה אחת ושלא ידבר עמה. הוראה זו קודמת לדיון במי שהוחזק כחשוד.
+-- Mayim HaChayim EH §5 stresses that she herself complained. Protection from the man pursuing her does not imply mutual misconduct. Applying this to an allegation against a former husband is our analogy.
+-- מים החיים אה״ע ה מדגיש שהאישה עצמה קובלת עליו. הצורך להגן עליה מפני הרודף אינו מעיד על עבירה משותפת. החלת הדברים על תלונה נגד גרוש היא בדרך ההשוואה.
+-- Does her statement alone warrant punishment under EH 178:20?
+-- האם די בדבריה כדי לייסרו לפי אה״ע קעח, כ?
+-- Complaint of pursuit
+-- תלונה על רדיפה
+-- Teshuvot HaRivash 265:2 · והיא הבינה כונתו כי היתה לרעה ולא רצתה לעלות
+-- Teshuvot HaRivash 265:3 · וכן שלא ידורו בשכונה אחת וכן אם מוחזק בעיניכם בחשוד על העריות
+-- Beur HaGra on Shulchan Arukh, Even HaEzer 178:25 · והא ההיא דהוה חליף כו' מידם כו'
+-- Rashi on Kiddushin 12b:9:2 · מידם הות דיימא חמתיה מיניה - חשדוה ממנו
+-- Rashi on Ketubot 28a:6:3 · דגייסי בהדדי - מכירין זה את זה ברמיזות וקריצות
+-- Shulchan Arukh, Even HaEzer 178:20 · שלא ידבר עמה כלל ושלא ידורו בשכונה אחת
+-- Rivash · Constantinople 1546–47, §265, left column, refused invitation · HebrewBooks 25011, p. 244 · ולא רצתה לעלות
+-- Rivash · Constantinople 1546–47, §265, left column, his explanation · HebrewBooks 25011, p. 244 · היו משחקים דרך צחות
+-- Rivash · Constantinople 1546–47, §265, left column, two clauses · HebrewBooks 25011, p. 244 · וכן שלא ידורו בשכונה אחת … וכן אם מוחזק בעיניכם
+-- Mayim HaChayim · Salonika 1846, EH §5, 41a, upper left, discussion of Rivash · HebrewBooks 1680, p. 87 · שהרי היא קובלת עליו
+-- They already live in the same neighborhood
+-- הם כבר גרים באותה שכונה
+-- Keep the complaint and denial. Arukh HaShulchan EH 178:32 bars him from moving into her neighborhood. If both live there already, he places the burden of leaving on her in this case. He asks how the court could compel the man when he denies the report.
+-- התלונה וההכחשה נשארות בעינן. ערוך השולחן אה״ע קעח, לב מונע ממנו להיכנס לגור בשכונתה. אם שניהם כבר גרים שם הוא מטיל עליה את ההרחקה במקרה זה ושואל כיצד אפשר לכפות עליו להתרחק כשהוא מכחיש.
+-- Change one fact. If he is already regarded as suspect in sexual matters, the same paragraph directs his removal. A repeated story alone does not establish that status. Compare the separate lease dispute in the distance study.
+-- שנו פרט אחד. אם הוא מוחזק בעיני הבריות כחשוד בעריות, אותו סעיף מורה להרחיקו. חזרה על הסיפור לבדה אינה קובעת מעמד זה. ראו בנפרד את המחלוקת על השכירות בבדיקת המרחק.
+-- Does Arukh HaShulchan require him to leave on the denied complaint alone?
+-- האם ערוך השולחן מחייב אותו לעזוב על סמך התלונה המוכחשת לבדה?
+-- Existing neighbors
+-- שכנים בהווה
+-- Arukh HaShulchan, Even HaEzer 178:32 · ואם עתה דרים בשכונה אחת תרחיק היא משכונה זה
+-- Arukh HaShulchan, Even HaEzer 178:32 · ואיך נכופו להרחיק והרי מכחישה
+-- Arukh HaShulchan · EH 178:32, lower left, prospective home · PDF 770 · אלא שלא יכנס לדור בשכונתה
+-- Arukh HaShulchan · EH 178:32, lower left, existing neighbors · PDF 770 · ואם עתה דרים בשכונה אחת תרחיק היא
+-- An established reputation as well
+-- כשהוא גם מוחזק כחשוד
+-- Keep the existing homes and the complaint. Now assume an independently established reputation of the kind specified by Arukh HaShulchan EH 178:32. He expressly adds removal of the man from her neighborhood. Rivash himself mentions rebuke and warning in the corresponding clause.
+-- אותם בתים ואותה תלונה. כעת מניחים שהוא כבר מוחזק כחשוד בעריות כמבואר בערוך השולחן אה״ע קעח, לב. ערוך השולחן מוסיף במפורש שיש להרחיקו משכונתה. הריב״ש עצמו מזכיר בפסקה המקבילה גערה ואיום.
+-- The requirements about a persistent report and known enemies occur in Rivash’s quotation about sanctions. We do not import them as a witness count for a precaution, or infer guilt from a reputation.
+-- התנאים של קול שאינו פוסק והעדר אויבים ידועים נאמרו בציטוט שמביא הריב״ש לעניין ענישה. אין ללמוד מהם מספר עדים הדרוש להרחקה או לקבוע אשמה לפי שמועה.
+-- Does Arukh HaShulchan now require him to leave?
+-- האם כעת ערוך השולחן מחייב אותו להתרחק?
+-- Known reputation
+-- מוחזק כחשוד
+-- Arukh HaShulchan, Even HaEzer 178:32 · ראוי לגעור בו בנזיפה ולאיים עליו ולהרחיקו משכונתה
+-- Teshuvot HaRivash 265:3 · ראוי לגעור בו בנזיפה ולאיים עליו
+-- Rivash · Constantinople 1546–47, §265, left column, Rambam on punishment · HebrewBooks 25011, p. 244 · קול שאינו פוסק … ולא יהיו לו אויבים ידועים
+-- Arukh HaShulchan · EH 178:32, lower left, established suspicion · PDF 770 · ולאיים עליו ולהרחיקו משכונתה
+-- A witness describes physical intimacy
+-- עד מתאר חיבוק ונישוק
+-- Sdei Chemed reports that in Be’i Chayei, CM I, end of §20, one witness described embracing and kissing a neighbor’s wife. The court ordered the man to move as a precaution. Sdei Chemed sees support in Rivash §265 even where the man has no established reputation, and leaves a difficulty for further study.
+-- השדי חמד מביא שבעי חיי, חו״מ א סוף סימן כ, דן בעד אחד שתיאר חיבוק ונישוק עם אשת השכן. בית הדין הורה לאיש לעקור את דירתו לשם הפרשה מאיסור. השדי חמד רואה לכך סיוע בריב״ש רסה גם כשאין האיש מוחזק כחשוד, ומסיים בצריך יישוב.
+-- Sdei Chemed preserves an objection to this ruling. The reported act goes beyond entering a house together. A sighting at the door cannot answer the same question.
+-- השדי חמד מביא גם השגה על פסק זה. המעשה המתואר חורג מכניסה משותפת לבית. ראיית השניים בפתח אינה מספיקה להסקה דומה.
+-- Did this court act on one witness according to Sdei Chemed?
+-- האם לפי השדי חמד בית דין זה פעל על פי עד אחד?
+-- Observed intimacy
+-- חיבוק ונישוק
+-- Sdei Chemed · Divrei Chachamim, digital excerpt 49
+-- שדי חמד · דברי חכמים, קטע דיגיטלי מט
+-- https://bereshitpress.com/sefer/dicta-sdeichemeddivreichachamimresponsa/49
+-- Teshuvot HaRivash 265:3 · אבל כדי להפרישם מאסור ראוי לצוות עליו בכח נדוי
+-- Rivash · Constantinople 1546–47, §265, left column, preventive order · HebrewBooks 25011, p. 244 · וכן שלא ידורו בשכונה אחת
+-- When removal would bring public disgrace
+-- כשהרחקה גורמת בושת ופגם
+-- In the case Sdei Chemed reports from Mayim HaChayim EH §5, a woman reported embracing and kissing involving a married woman and her father-in-law. Her account was disputed. The author objects to requiring her to stay away from his home. Such an order carries stigma and can amount to punishment.
+-- במקרה שמביא השדי חמד ממים החיים אה״ע ה, אישה אחת העידה על חיבוק ונישוק בין אישה נשואה לחמיה והדבר הוכחש. המחבר מתנגד לחיובה להתרחק מבית חמיה. יש בצו כזה בושת ופגם והוא עלול להיחשב לעונש.
+-- The gloss on the printed page distinguishes an order against the alleged pursuer from forcing the woman out of the home, which could increase gossip. The description of the testimony comes from Sdei Chemed. This case concerns the home, leaving the neighborhood boundary open.
+-- ההגהה שבדף מבחינה בין גזירה על הנטען לכפיית האישה לצאת מהבית, שעלולה להרבות לעז. תיאור העדות מובא מהשדי חמד. הדיון הוא בבית ואין בו הכרעה בשאלת גבולות השכונה.
+-- Did the author permit this stigmatizing order on the disputed account alone?
+-- האם המחבר התיר את הצו שיש בו בושת ופגם על סמך הדיווח השנוי במחלוקת לבדו?
+-- Disputed order
+-- צו שנוי במחלוקת
+-- Sdei Chemed · Divrei Chachamim, digital excerpt 62
+-- שדי חמד · דברי חכמים, קטע דיגיטלי סב
+-- https://bereshitpress.com/sefer/dicta-sdeichemeddivreichachamimresponsa/62
+-- Shulchan Arukh, Choshen Mishpat 28:15 · אין מקבלין עדות שלא בפני בע"ד
+-- Arukh HaShulchan, Choshen Mishpat 28:22 · אבל כשרוצים לענוש ולדון אחד מהם כפי הדין
+-- Mayim HaChayim · Salonika 1846, EH §5, 41a, lower left, gloss on the order · HebrewBooks 1680, p. 87 · אבל לאשה הנחשדת לא גזר כן
+-- Mayim HaChayim · Salonika 1846, EH §5, 41a, lower left, gloss on leaving the home · HebrewBooks 1680, p. 87 · על האשה להכריחה שתלך מן הבית
+-- Several people repeat one report
+-- רבים חוזרים על אותו מעשה
+-- A neighbor reports seeing the pair enter a house. Everyone else learned of it from that observer. Beit Shmuel 11:9 and Arukh HaShulchan 11:5 count an allegation derived from the witnesses’ own observation only once. A rumor spread by enemies presents a further problem.
+-- שכן סיפר שראה את השניים נכנסים לבית. כל השאר שמעו ממנו. בית שמואל יא, ט וערוך השולחן יא, ה מונים קול שנוצר מעדות עדי הכיעור עצמה כעניין אחד בלבד. קול שמקורו באויבים מעורר קושי נוסף.
+-- EH 11 addresses a marriage and its consequences. We borrow its test of independence only. A truly separate source clears that one hurdle. Its content still needs examination.
+-- אה״ע יא עוסק בדיני נישואין ותוצאותיהם. שאלנו משם רק את מבחן העצמאות. מקור נפרד באמת עובר את המבחן הזה בלבד. עדיין צריך לבחון את תוכנו.
+-- Does the resulting rumor count as a second independent source?
+-- האם הקול שנוצר כך נחשב למקור עצמאי שני?
+-- One story repeated
+-- סיפור שחוזר
+-- Beit Shmuel 11:9 · הקול צריך להיות מצד אחר ולא מחמת ע"כ
+-- Arukh HaShulchan, Even HaEzer 11:5 · צריך שיצא הקול שלא מחמת העידי כיעור
+-- Beit Shmuel 11:12 · וקול מחמת אויבים אפי' לכתחל' מותרת לנחשד
+-- Jerusalem 5720 · Beit Shmuel EH 11:9, just above Be’er Hetev · PDF 52 · הקול צריך להיות מצד אחר ולא מחמת ע״כ
+-- Arukh HaShulchan · EH 11:5, lower left, continued on next page · PDF 68 · צריך שיצא הקול שלא מחמת
+-- Arukh HaShulchan · EH 11:5, first line at right · PDF 69 · העידי כיעור דאל״כ חדא מלתא היא
+-- Arukh HaShulchan · EH 11:5, lower left, hostile source · PDF 68 · אמנם קול שמחמת אויבים אין זה כלום
+-- Entry without evidence of a plan
+-- כניסה בלי ראיה לתיאום
+-- One person was already inside on ordinary business. Another entered later. R. Akiva Eiger §99 distinguishes this from coordinated entry that reveals an improper plan. He expresses hesitation. Arukh HaShulchan 11:7 leaves the classification to the court.
+-- אחד כבר היה בפנים לצרכיו ואחר כך נכנס השני. רבי עקיבא איגר בסימן צט מבחין בין מקרה זה לכניסה מתואמת שניכרת בה עצת זימה, ואף מביע היסוס. ערוך השולחן יא, ז מוסר את הערכת הכיעור לבית הדין.
+-- Chelkat Mechokek 11:3 questions the inference of earlier misconduct without an opportunity for privacy. Pitchei Teshuva cites the example of a dark but patrolled street. Opportunity, actual privacy and compromising conduct are three different findings. The absence of the last two does not rule out precautions on other grounds.
+-- חלקת מחוקק יא, ג מסתפק אם חוששים לעבירה קודמת בלי אפשרות להיסתר. פתחי תשובה מביא דוגמה של רחוב חשוך שעוברים בו שומרים. הזדמנות, ייחוד בפועל ודבר מכוער הם שלושה בירורים שונים. גם בהיעדר שני האחרונים ייתכן יסוד אחר להרחקה.
+-- On R. Akiva Eiger’s proposed distinction, does this entry alone constitute compromising conduct?
+-- לפי ההבחנה שמציע רעק״א, האם עצם הכניסה הזאת היא דבר מכוער?
+-- Separate arrivals
+-- כניסה בנפרד
+-- Teshuvot Rabbi Akiva Eiger 99:2 · משא"כ אם א' כבר היה שם לעשות צרכיו
+-- Chelkat Mechokek 11:3 · או דילמ' לא חיישינן רק במקום סתירה
+-- Pitchei Teshuva on Shulchan Arukh, Even HaEzer 11:6 · ועוברים ושבים מצויים בעיר הגדולה כולה ושומריה של העיר סובבים תמיד
+-- Pitchei Teshuva on Shulchan Arukh, Even HaEzer 11:8 · ונועדו יחדיו לכנוס למקום הזה וניכר דעצת זימה ביניהם
+-- Arukh HaShulchan, Even HaEzer 11:7 · דענין הכיעור הוא לפי ראות עיני ב"ד
+-- Chelkat Mechokek · Kraków 1669, EH 11:3, upper left · HebrewBooks 43206, p. 24 · חיישינן רק במקום סתירה
+-- Jerusalem 5720 · Pitchei Teshuva EH 11:6, right column, citing Maharshal §33 · PDF 52 · ושומריה של העיר סובבים תמיד אין זה סתר כלל
+-- Jerusalem 5720 · Pitchei Teshuva EH 11:8, left column, R. Akiva Eiger §99 · PDF 52 · ונועדו יחדיו לכנוס למקום הזה
+-- Arukh HaShulchan · EH 11:7, lower left · PDF 69 · דענין הכיעור הוא לפי ראות עיני ב״ד
+-- A locked door without coordinated entry
+-- נעילה בלי כניסה מתואמת
+-- Compare the replies in R. Akiva Eiger’s collection. Beit Meir in §100 treats locking the door as compromising conduct. R. Akiva Eiger in §101 questions whether locking alone suffices. In §102 Beit Meir presses the wording of Sefer Mitzvot Gadol.
+-- בתשובות רעק״א, הבית מאיר בסימן ק מחשיב נעילה במנעול לדבר מכוער. רעק״א בסימן קא מפקפק אם די בנעילה לבדה. בסימן קב הבית מאיר חוזר ומדגיש את לשון הסמ״ג.
+-- The dispute concerns how to classify the act. EH 11:11 restricts the alley for specified pairs who may not marry initially. The earlier marriage of our couple does not by itself put them in that group. A court finding of seclusion has its own test in EH 22:4.
+-- המחלוקת נוגעת לסיווג המעשה. אה״ע יא, יא בערוך השולחן מגביל מגורים במבוי למי שאסרו חכמים לכונסה לכתחילה. עצם נישואיהם הקודמים אינו משייך את הגרושים לקבוצה זו. להתרשמות בית הדין מייחוד יש מבחן נפרד באה״ע כב, ד.
+-- Do the two writers agree that the lock alone establishes compromising conduct?
+-- האם שניהם מסכימים שדי בנעילה לבדה כדי לקבוע כיעור?
+-- Locked door
+-- דלת נעולה
+-- Teshuvot Rabbi Akiva Eiger 100:2 · אלא כל שסגרו במנעול הוי כיעור
+-- Teshuvot Rabbi Akiva Eiger 101:21 · ולא מצינו דסגירה לחוד משוי לכיעור
+-- Teshuvot Rabbi Akiva Eiger 102:1 · העתקתי לו הסמ"ג ששינה לפרש לשון הרמב"ם דסגירת מנעול
+-- Arukh HaShulchan, Even HaEzer 11:11 · לא ידורו ביחד אפילו במבוי אחד
+-- Jerusalem 5720 · Pitchei Teshuva EH 11:8, left column, Beit Meir’s reply in §100 · PDF 52 · ואם סגרו במנעול הוי כיעור
+-- Arukh HaShulchan · EH 11:11, lower right · PDF 70 · לא ידורו ביחד אפילו במבוי אחד
+-- A private route bypasses the road
+-- דרך פרטית עוקפת את הכביש
+-- Chelkat Mechokek 119:20–21 discusses access, an absent second husband and even slight suspicion. A path between the houses that avoids public view undermines the premise that crossing must be noticed. The path supplies evidence about access. It tells us nothing about an actual meeting.
+-- חלקת מחוקק קיט, כ–כא דן בדרך המעבר, בהיעדר הבעל השני ואפילו ברינון קל. שביל בין הבתים העוקף את רשות הרבים מחליש את ההנחה שהמעבר גלוי לעין. הוא מלמד על אפשרות המעבר בלבד ואין בו ראיה לפגישה בפועל.
+-- In Be’er Sheva file 1086905/2, pp. 7, 13 and 15, R. Gauftman distinguishes a through road from internal access on a farm. He allowed the divorce to proceed on the combined facts, including that she had not yet remarried. That outcome cannot settle our remarriage case.
+-- בתיק באר שבע 1086905/2, עמ׳ 7, 13 ו־15, הרב גופטמן מבחין בין כביש מפולש למעבר פנימי במשק. הוא התיר לסדר את הגט מצירוף טעמים, ובהם שעדיין לא נישאה לאחר. אין בכך הכרעה במקרנו לאחר נישואיה.
+-- Must everyone crossing between the homes be visible on the road?
+-- האם כל העובר בין הבתים מוכרח להיראות בכביש?
+-- Private path
+-- מעבר פרטי
+-- Be’er Sheva Regional Rabbinical Court, 1086905/2, pp. 7, 13, 15
+-- בית הדין הרבני האזורי באר שבע, תיק 1086905/2, עמ׳ 7, 13, 15
+-- https://www.dintora.org/assets/files/28781480518077.pdf#page=7
+-- Chelkat Mechokek 119:20 · שאין יכולין לילך דרך חצר אחר אלא דרך המבוי
+-- Chelkat Mechokek 119:21 · ובפרט לפרקים כשבעלה השני הולך לדרכו
+-- Ba'er Hetev on Shulchan Arukh, Even HaEzer 119:14 · הח"מ כ' דאין להקל ע"ש
+-- Chelkat Mechokek · Kraków 1669, EH 119:20, left column · HebrewBooks 43206, p. 208 · שאין יכולין לילך דרך חצר אחר אלא דרך המבוי
+-- Chelkat Mechokek · Kraków 1669, EH 119:21, left column, second husband away · HebrewBooks 43206, p. 208 · ובפרט לפרקים כשבעלה השני הולך לדרכו
+-- Chelkat Mechokek · Kraków 1669, EH 119:21, left column, slight suspicion · HebrewBooks 43206, p. 208 · דאין להקל בפשיטות בזה ובפרט היכא דאיכא קצת רינון לעז חשד
+-- One person with firsthand knowledge
+-- עד אחד בעל ידיעה אישית
+-- Rema CM 28:1 distinguishes helping prevent an ongoing prohibition from simply discrediting someone for a past act. Pitchei Teshuva cites Noda BiYehudah I OC §35. In that case the participant could inform the husband privately even though the husband might doubt him.
+-- הרמ״א בחו״מ כח, א מבחין בין הפרשה מאיסור ובין הוצאת שם רע על מעשה שכבר נעשה. פתחי תשובה מפנה לנודע ביהודה קמא או״ח לה. במקרה ההוא הורה לבעל המעשה להודיע לבעל האישה בצנעה גם אם ספק אם יאמין לו.
+-- A report can serve a protective purpose even when its recipient might doubt it. The authority to deliver it leaves open what a court may order. Arukh HaShulchan CM 28:22 also distinguishes calming a quarrel from imposing a penalty.
+-- לדיווח עשויה להיות תועלת במניעת איסור גם אם יפקפקו בו. ההיתר למסור אותו אינו מכריע מה בית דין רשאי לכפות. גם ערוך השולחן חו״מ כח, כב מבחין בין השקטת מריבה לענישה.
+-- Can a private warning still be justified in Noda BiYehudah’s case?
+-- האם עדיין יש מקום להודעה בצנעה במקרה של הנודע ביהודה?
+-- One witness
+-- עד אחד
+-- Shulchan Arukh, Choshen Mishpat 28:1 · או בדבר איסור ואפרושי מאיסורא
+-- Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 28:7 · אפי' אם יש ספק אם יאמינו דבריו
+-- Noda BiYehudah I, Orach Chaim 35:14 · והיינו אפילו אם יש ספק אם יאמינו דבריו
+-- Noda BiYehudah I, Orach Chaim 35:16 · שהנואף יגיד רק לבעל האשה בהצנע
+-- Arukh HaShulchan, Choshen Mishpat 28:22 · אלא להשקיט הריב ולהורות כפי צורך הענין
+-- Familiarity after a full marriage
+-- קרבה לאחר נישואין
+-- EH 119:10 treats demonstrated familiarity as significant even when the first relationship ended after betrothal alone. Rashi describes communication by signals. Arukh HaShulchan 119:34 speaks of known association and ease with each other.
+-- לפי אה״ע קיט, י, קרבה ידועה נוגעת לדין גם כשהקשר הסתיים לאחר אירוסין בלבד. רש״י מתאר תקשורת ברמיזות. ערוך השולחן קיט, לד מדבר על כך שידוע שהיו רגילים זה בזה ולבו גס בה.
+-- In §243 they were married. The ordinary concern about familiarity is already present. To overturn the public road argument we still need to know what the new observation adds.
+-- בסימן רמג השניים היו נשואים. החשש הרגיל של קרבה כבר הובא בחשבון. כדי לערער את נימוק רשות הרבים צריך לברר מה מוסיפה התצפית החדשה.
+-- Is ordinary familiarity a new factor in the case of former spouses who were married?
+-- האם עצם ההיכרות היא נתון חדש אצל גרושים מן הנישואין?
+-- Familiarity
+-- היכרות קודמת
+-- Shulchan Arukh, Even HaEzer 119:10 · ואם היה לבו גס בה אף מן האירוסין אסור
+-- Rashi on Ketubot 28a:6:3 · מכירין זה את זה ברמיזות וקריצות
+-- Shita Mekubetzet on Ketubot 28a:4 · שאנו מכירין בהן שאין מתביישין זה מזה
+-- Arukh HaShulchan, Even HaEzer 119:34 · אם ידוע שהיו רגילין ביחד ולבו גס בה
+-- Shulchan Arukh · Kraków 1669, EH 119:10, right column · HebrewBooks 43206, p. 208 · ואם היה לבו גס בה אף מן האירוסין אסור
+-- Arukh HaShulchan · EH 119:34, upper right · PDF 381 · אם ידוע שהיו רגילין ביחד ולבו גס בה
+-- They often ate together
+-- אכלו יחד בקביעות
+-- Beit Yosef EH 119 reports Rashba §209 about a widow who ate at her uncle’s table. The relationship matters. In a related case after chalitzah, Ba’er Hetev 157:10 cites Maharam Lublin §131 on affection beyond sharing meals. Compare Maharam of Padua §16 and the distinction between separate entrances and a shared courtyard.
+-- בית יוסף אה״ע קיט מביא את הרשב״א רט על אלמנה שאכלה על שולחן דודה. טיב הקשר חשוב. במקרה מקביל לאחר חליצה, באר היטב קנז, י מביא את מהר״ם לובלין קלא על חיבה מעבר לסעודות משותפות. השוו מהר״ם פדואה טז ואת ההבחנה בין פתחים נפרדים לחצר משותפת.
+-- The son’s gloss in Noda BiYehudah II EH §157 requires known familiarity in that setting. Arukh HaShulchan 157:27 speaks specifically about a courtyard. The Metz printing of Mas’at Binyamin §112 opens with two floors and a single exit. This page verifies the question only. None of these comparisons provides a blanket neighborhood rule for former spouses.
+-- בהגהת בן המחבר בנודע ביהודה תניינא אה״ע קנז נדרשת שם קרבה ידועה. ערוך השולחן קנז, כז דן בחצר דווקא. במשאת בנימין קיב בדפוס מיץ מתוארות שתי קומות ויציאה אחת. הדף המצורף מאמת את השאלה בלבד. אין ללמוד מן ההשוואה הזאת חיוב אוטומטי להפריד בין שכונותיהם של גרושים.
+-- In the reading attributed to Maharam Lublin, do shared meals alone establish the required closeness?
+-- לפי השיטה המובאת בשם מהר״ם לובלין, האם די בסעודות משותפות לקביעת הקרבה?
+-- Shared meals
+-- סעודות משותפות
+-- Beit Yosef, Even HaEzer 119:18:1 · מחמת שהיתה אוכלת על שלחנו בעוד בעלה חי וכן לאחר מיתתו
+-- Ba'er Hetev on Shulchan Arukh, Even HaEzer 157:10 · אפ' היו אוכלים זה עם זה מותר לדור זה עם זה
+-- Pitchei Teshuva on Shulchan Arukh, Even HaEzer 157:16 · דוקא דגייסי אהדדי בקירוב דעת וחבה
+-- Arukh HaShulchan, Even HaEzer 157:27 · ולכן אם לבו גס בה אסורים לדור בחצר אחד
+-- Responsa Maharam of Padua 16:1 · אכן היכא דלא גייסי אהדדי מקודם מודה גם הוא
+-- Ba'er Hetev on Shulchan Arukh, Even HaEzer 157:10 · ויש להם לכל א' פתח פתוח לר"ה לא אסר
+-- Noda BiYehudah II, Even HaEzer 157:3 · כי אם שידעינן שלבו גס בה אבל בסתמא לא חיישינן
+-- Arukh HaShulchan · EH 157:27, upper left, after chalitzah · PDF 682 · ולכן אם לבו גס בה אסורים לדור בחצר אחד
+-- Mas’at Binyamin · Metz 1776, §112, bottom left, question · HebrewBooks 19553, p. 180 · זה בבית התחתון וזו בעליה
+namespace Machloket.eh_119_7.EvidenceCase
+theorem published_pursuit : outcomes .pursuit = [.yes, .no] := by decide
+theorem published_neighbors : outcomes .neighbors = [.yes, .no] := by decide
+theorem published_reputation : outcomes .reputation = [.yes, .yes] := by decide
+theorem published_eyewitness : outcomes .eyewitness = [.yes, .yes] := by decide
+theorem published_stigma : outcomes .stigma = [.unknown, .no] := by decide
+theorem published_retelling : outcomes .retelling = [.unknown, .no] := by decide
+theorem published_entry : outcomes .entry = [.unknown, .no] := by decide
+theorem published_lock : outcomes .lock = [.unknown, .no] := by decide
+theorem published_bypass : outcomes .bypass = [.unknown, .no] := by decide
+theorem published_warning : outcomes .warning = [.unknown, .yes] := by decide
+theorem published_familiarity : outcomes .familiarity = [.unknown, .no] := by decide
+theorem published_meals : outcomes .meals = [.unknown, .no] := by decide
+end Machloket.eh_119_7.EvidenceCase

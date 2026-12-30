@@ -49,7 +49,7 @@ const machloket=(()=>{
  }
  function reviewTerms(layer){
   return layer?[...Object.values(layer.supplement||{}),...layer.sources.flatMap(s=>[s.ref,s.he,s.quote]),
-   ...layer.scans.flatMap(s=>[s.en,s.he,s.quote]),...layer.notes.flatMap(n=>[n.en,n.he,...(n.test||[]),...(n.comparison||[]).flat()])]:[]
+   ...layer.scans.flatMap(s=>[s.en,s.he,s.quote]),...layer.notes.flatMap(n=>[n.en,n.he,...(n.title||[]),...(n.question||[]),...(n.test||[]),...(n.comparison||[]).flat()])]:[]
  }
  function reviewTally(items,models,round){
   let total=0,inferred=0,remaining=0
@@ -73,7 +73,7 @@ const machloket=(()=>{
   chrome()
   const plates=beyond.plates(),openCount=all.filter(d=>hasOpen(models[d.id])).length
   const search=all.map(d=>normal([d.id,cite(d),cite(d,true),plates[d.id][0],...models[d.id].ask,...(d.review.recheck?.scans||[]).flatMap(s=>[s.en,s.he]),models[d.id].extra?.he,
-   ...rounds.flatMap(r=>reviewTerms(models[d.id][r.key])),...reviewTerms(models[d.id].residence),
+   ...rounds.flatMap(r=>reviewTerms(models[d.id][r.key])),...reviewTerms(models[d.id].residence),...reviewTerms(models[d.id].threshold),
    ...models[d.id].rules.flatMap(r=>r.slice(0,2)),...d.review.sources.map(s=>s.ref+' '+s.he),models[d.id].extra?.ref].join(' ')))
   const prior=library.beyond.filter(d=>d.review?.views.length&&!models[d.id])
   app.innerHTML=`<div class="mk">
@@ -197,11 +197,11 @@ const machloket=(()=>{
   return `<details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length+(supplement?1:0)} + ${n.pages.length}</summary>
      <div class="bx-compare">
       ${beyondReview.excerpts(n.texts.map(j=>sources[j]).concat(supplement?[{...supplement,ref:supplement.en}]:[]),t('Digital texts','נוסחים דיגיטליים'))}
-      <div class="bx-excerpts"><div class="micro">${scans.some(s=>s.en.includes('digital transcription'))?t('Print and transcription','דפוס ותעתיק'):t('Printed witnesses','עדי דפוס')}</div>
+      ${n.pages.length?`<div class="bx-excerpts"><div class="micro">${scans.some(s=>s.en.includes('digital transcription'))?t('Print and transcription','דפוס ותעתיק'):t('Printed witnesses','עדי דפוס')}</div>
        <small>${t('These scans cover the indicated passages. Other sources here were checked digitally.','הסריקות הן של הקטעים המצוינים. שאר המקורות נבדקו בנוסח דיגיטלי.')}</small>
        ${n.pages.map(j=>{const s=scans[j];return `<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
         <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`}).join('')}
-      </div></div>
+      </div>`:''}</div>
     </details>`
  }
  function finding(m,mask,layer){
@@ -219,6 +219,54 @@ const machloket=(()=>{
   }).join('')
  }
  // A separate comparison keeps §243's attribution and earlier truth table intact.
+ function thresholdLink(id){
+  return `<a class="mk-threshold-link" href="${link(id,3)}/threshold/pursuit">${t('What evidence justifies separation?','אילו ראיות מצדיקות הרחקה?')} ${icon('arrow',18)}</a>`
+ }
+ function thresholdStudy(d,study,key){
+  const notes=study.notes,base=path(d.id,3)+'/threshold/'
+  const selected=Math.max(0,notes.findIndex(n=>n.id===key))
+  const options=notes.map((n,i)=>`<option value="${n.id}">${i+1} · ${tr(n.label)}</option>`).join('')
+  route=base+notes[selected].id
+  chrome()
+  app.innerHTML=`<div class="mk mk-homes mk-threshold">
+   <div class="mk-nav"><a href="${link(d.id,3)}">${t('Back to EH 119:7','חזרה לאה״ע קיט, ז')}</a>
+    <a href="${link(d.id,3)}/residence/0">${t('Test the distance rule','בדיקת ההרחקה')}</a></div>
+   <div class="micro">${cite(d)} · ${t('Evidence before a finding of seclusion','ראיות לפני קביעה של ייחוד')}</div>
+   <h1>${t('What evidence justifies separation?','אילו ראיות מצדיקות הרחקה?')}</h1>
+   <p class="mk-limit">${t('The woman has remarried. A public road separates her home from her former husband’s. Each answer concerns the named precedent. Terumat HaDeshen §243 does not decide these added facts.','האישה נישאה לאחר. רשות הרבים מפרידה בין ביתה לבית גרושה. כל תשובה מתייחסת למקרה הנדון במקור המצוין. בתרומת הדשן רמג אין הכרעה בנסיבות הנוספות האלה.')}</p>
+   <div class="mk-desk">
+    <div><label for="mk-evidence-case">${t('Choose the evidence','בחירת הראיות')}</label>
+     <select id="mk-evidence-case">${options}</select>
+     <div class="mk-head"><button id="mk-prior">${t('Previous','הקודם')}</button><span id="mk-index"></span>
+     <button id="mk-next">${t('Next','הבא')}</button></div></div>
+    <div class="mk-path" aria-live="polite" id="mk-conclusions"></div>
+   </div>
+   <section class="mk-reviewed" id="mk-authorities"></section>
+   <div class="mk-proof"><a href="eh-119-evidence.pdf" target="_blank" rel="noopener noreferrer">${tr(study.notes[0].facsimile)} ${icon('open',15)}</a>
+    <a href="${href(readPath(d.part,d.s,d.k))}">${t('Read the seif','עיון בסעיף')}</a>
+    <a download href="machloket/${d.id}.lean">${t('Download Lean checks','הורדת בדיקות Lean')} ↓</a></div>
+  </div>`
+  const select=$('#mk-evidence-case')
+  function show(i){
+   const n=notes[i]
+   select.selectedIndex=i
+   $('#mk-index').textContent=(i+1)+' / '+notes.length
+   $('#mk-conclusions').innerHTML=[study.question,n.question].map((q,j)=>
+    `<strong>${tr(q)}</strong><p>${badge(n.results[j])}</p>`).join('')
+   $('#mk-authorities').innerHTML=`<article><h2>${tr(n.title)}</h2><p>${tr([n.en,n.he])}</p>
+     <div class="mk-check">${tr(n.test)}</div>
+     ${n.reading?`<p>${external(n.reading.url,t(...n.reading.label))} ${icon('open',15)}</p>`:''}
+     ${comparisonExcerpts(n,study)}
+    </article>`
+   route=base+n.id
+   history.replaceState(null,'',href(route))
+   chrome()
+  }
+  select.onchange=()=>show(select.selectedIndex)
+  $('#mk-prior').onclick=()=>show((select.selectedIndex+notes.length-1)%notes.length)
+  $('#mk-next').onclick=()=>show((select.selectedIndex+1)%notes.length)
+  show(selected)
+ }
  function residenceStudy(d,study,index){
   const selected=Number.isInteger(index)&&index>=0&&index<9?index:0
   const base=path(d.id,3)+'/residence'
@@ -241,6 +289,7 @@ const machloket=(()=>{
     </div>
    </div>
    <p class="mk-note">${t('These are our applications of separate sources. Terumat HaDeshen leaves this variant open. A result about distance alone determines neither guilt nor who must move.','אלו הסקות שלנו ממקורות שונים. בדעת תרומת הדשן המקרה הזה נשאר פתוח. תשובה על המרחק לבדו אינה קובעת אשמה או מי חייב לעבור דירה.')}</p>
+   <p class="mk-study-link">${thresholdLink(d.id)}</p>
    <div class="mk-proof"><a class="mk-facsimile" href="eh-119-witnesses.pdf" target="_blank" rel="noopener noreferrer">${tr(study.notes[0].facsimile)} ${icon('open',15)}</a>
     <a download href="machloket/${d.id}.lean">${t('Download Lean checks','הורדת בדיקות Lean')} ↓</a></div>
    <section class="mk-reviewed">${study.notes.map(n=>`<article>
@@ -279,6 +328,7 @@ const machloket=(()=>{
     <div><a href="${step(-1)}">${t('Previous','הקודם')}</a> <bdi>${index+1} / ${all.length}</bdi> <a href="${step(1)}">${t('Next','הבא')}</a></div></div>
    <div class="micro"><a href="${href(readPath(d.part,d.s,d.k))}">${cite(d)}</a> · ${esc(beyond.plates()[id][0])}</div>
    <h1>${tr(m.ask)}</h1><p class="mk-limit">${tr(m.limit)}</p>
+   ${m.threshold?`<p class="mk-study-link">${thresholdLink(id)}</p>`:''}
    ${m.residence?`<p class="mk-study-link"><a href="${link(id,3)}/residence/0">${t('What if there is independent evidence?','מה הדין כשיש ראיות נוספות?')} ${icon('arrow',18)}</a></p>`:''}
    <div class="mk-desk"><fieldset><legend>${t('Set the facts','פרטי המקרה')}</legend>
     ${m.facts.map((f,j)=>`<label><input type="checkbox" data-fact="${j}"><span>${tr(f)}</span></label>`).join('')}
@@ -400,6 +450,7 @@ const machloket=(()=>{
    return gallery(all,models)
   }
   const m=models[d.id],i=Number(parts[2])
+  if(m.threshold&&i===3&&parts[3]==='threshold')return thresholdStudy(d,m.threshold,parts[4])
   if(m.residence&&i===3&&parts[3]==='residence')return residenceStudy(d,m.residence,Number(parts[4]))
   detail(all,d,m,Number.isInteger(i)&&i>=0&&i<m.nearest.length?i:0)
  }
