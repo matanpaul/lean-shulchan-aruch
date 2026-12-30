@@ -18,6 +18,7 @@ const machloket=(()=>{
  const link=(id,i)=>href(path(id,i))
  const filters={q:'',p:'',mode:''}
  const rounds=[
+  {mode:'seventh',key:'seventh',label:['Seventh review','עיון שביעי'],panel:'mk-seventh',heading:'mk-seventh-title',marker:'seventh'},
   {mode:'sixth',key:'sixth',label:['Sixth review','עיון שישי'],panel:'mk-sixth',heading:'mk-sixth-title',marker:'sixth'},
   {mode:'fifth',key:'fifth',label:['Fifth review','עיון חמישי'],panel:'mk-fifth',heading:'mk-fifth-title',marker:'fifth'},
   {mode:'fourth',key:'fourth',label:['Fourth review','עיון רביעי'],panel:'mk-fourth',heading:'mk-fourth-title',marker:'fourth'},
@@ -48,7 +49,7 @@ const machloket=(()=>{
  }
  function reviewTerms(layer){
   return layer?[...Object.values(layer.supplement||{}),...layer.sources.flatMap(s=>[s.ref,s.he,s.quote]),
-   ...layer.scans.flatMap(s=>[s.en,s.he,s.quote]),...layer.notes.flatMap(n=>[n.en,n.he,...(n.test||[])])]:[]
+   ...layer.scans.flatMap(s=>[s.en,s.he,s.quote]),...layer.notes.flatMap(n=>[n.en,n.he,...(n.test||[]),...(n.comparison||[]).flat()])]:[]
  }
  function reviewTally(items,models,round){
   let total=0,inferred=0,remaining=0
@@ -110,7 +111,9 @@ const machloket=(()=>{
     const m=models[d.id]
     return `<a href="${link(d.id,firstSetting(m))}"><div class="micro">${cite(d,true)} · ${tag(m)}</div><h2>${esc(plates[d.id][0])}</h2>
      <p>${tr(m.ask)}</p><small>${m.rules.map(tr).join(' · ')}</small></a>`
-   }).join('')||`<p>${t('No cases match. Try another search.','אין תוצאות. נסו חיפוש אחר.')}</p>`
+   }).join('')||(filters.mode==='open'&&!openCount?
+    `<p>${t('Every answer has a reading under the model’s assumptions.','לכל התשובות יש פירוש לפי הנחות המודל.')} <a href="${link('eh-119-7',3)}">${t('See the limits of the last inference','לגבולות ההסקה האחרונה')} →</a></p>`:
+    `<p>${t('No cases match. Try another search.','אין תוצאות. נסו חיפוש אחר.')}</p>`)
   }
   for(const [k,id] of Object.entries({q:'query',p:'book',mode:'mode'})){
    const input=$('#mk-'+id)
@@ -178,6 +181,18 @@ const machloket=(()=>{
    t('Neither answer alone establishes disagreement.','אף תשובה לבדה אינה יוצרת מחלוקת.')
   return `<p class="mk-effect"><strong>Lean · ${t('What would change?','מה ישתנה?')}</strong> ${result}</p>`
  }
+ // These are scope tests for EH 119:7, separate from the two attributed rows.
+ function residenceScope(n){
+  return `<details class="mk-check mk-residence">
+   <summary>${t('What prompted the suspicion?','מה מקור החשד?')}</summary>
+   <p>${t('Keep the distant houses and public road fixed. Only the first example supplies the inference above.','בכל הדוגמאות הבתים מרוחקים ורשות הרבים מפרידה ביניהם. רק הדוגמה הראשונה משמשת להסקה שלמעלה.')}</p>
+   <p>${badge('y')} ${t('Someone saw the former husband repeatedly visit the new husband for business. The report adds nothing to §243.','ראו את הגרוש בא פעמים רבות לעסקיו עם הבעל השני. אין בדיווח פרט נוסף על המתואר בסימן רמג.')}</p>
+   <p>${badge('?')} ${t('The basis is unknown or there is independent evidence of risk. The inference no longer decides residence.','מקור החשד לא ידוע או שיש ראיות עצמאיות לסיכון. אין להסיק מכאן מה דין המגורים.')}</p>
+   <p><strong>${t('A separate question about direct dealings','שאלה נפרדת על משא ומתן ישיר')}</strong></p>
+   <p>${badge('n')} ${t('The former spouses conduct business directly. §243 excludes those dealings from its permission. The residence question alone remains separate.','הגרוש והגרושה נושאים ונותנים ישירות. ההיתר בסימן רמג אינו כולל את העסק הזה. דין המגורים כשלעצמו הוא שאלה נפרדת.')}</p>
+   ${n.comparison.map(pair=>`<p>${tr(pair)}</p>`).join('')}
+  </details>`
+ }
  function finding(m,mask,layer){
   const {notes,sources,scans,supplement}=layer
   return notes.filter(n=>n.cells.some(c=>c[1]===mask)).map(n=>{
@@ -187,7 +202,8 @@ const machloket=(()=>{
     ${n.test?`<div class="mk-check"><strong>${t('Second test','בדיקה נוספת')}</strong>
      <p class="mk-test">${esc(tr(n.test))}</p></div>`:''}
     ${layer===m[rounds[0].key]&&!n.answer?openEffect(m,mask,n.cells[0][0]):''}
-    ${n.facsimile?`<p><a class="mk-facsimile" href="beit-ephraim-1818.pdf" target="_blank" rel="noopener noreferrer">${tr(n.facsimile)} ${icon('open',15)}</a></p>`:''}
+    ${layer===m.seventh?residenceScope(n):''}
+    ${n.facsimile?`<p><a class="mk-facsimile" href="${layer===m.seventh?'terumat-hadeshen-venice.pdf':'beit-ephraim-1818.pdf'}" target="_blank" rel="noopener noreferrer">${tr(n.facsimile)} ${icon('open',15)}</a></p>`:''}
     <details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length+(supplement?1:0)} + ${n.pages.length}</summary>
      <div class="bx-compare">
       ${beyondReview.excerpts(n.texts.map(j=>sources[j]).concat(supplement?[{...supplement,ref:supplement.en}]:[]),t('Digital texts','נוסחים דיגיטליים'))}
