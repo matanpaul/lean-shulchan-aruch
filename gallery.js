@@ -5,6 +5,7 @@ function playgroundNav(){
   ['gallery','play',t('Guided cases','ניסויים מודרכים'),Object.keys(cases).length],
   ['beyond','beyond',t('Beyond the Example','מעבר לדוגמה'),library.meta.beyond.length],
   ['machloket','machloket',t('Machloket Engine','מנוע המחלוקות'),library.meta.machloket.length],
+  ['cross','cross',t('Across books','בין החלקים'),library.meta.cross.count],
   ['trace','trace',t('Discoveries','תגליות'),library.meta.traces.length],
   ['studies','study',t('Commentators','מפרשים'),studyList().length],
   ['comparisons','compare',t('Compare readings','השוואת קריאות'),comparisons.length+Object.values(books).reduce((n,b)=>n+(b.pairs||0),0)],

@@ -53,6 +53,12 @@ function homePage(start,compare=false){
   <p>${t('Change one fact at a time. Compare the answers and read the passages behind them.','שנו פרט אחד בכל פעם. השוו בין התוצאות ועיינו במקורות לכל דעה.')}</p></div>
   ${icon('arrow',26)}
  </a>
+ <a class="trace-invite cb-invite" href="${href('cross')}">
+  <span class="micro">${t('Across books','בין החלקים')} · ${library.meta.cross.count}</span>
+  <div><h2>${t('When must intent be spoken?','מתי צריך לבטא את הכוונה?')}</h2>
+  <p>${t('Compare a fast, a vow, a betrothal and a sale. Test the same question in all four books.','השוו תענית, נדר, קידושין ומכר. בדקו אותה שאלה בכל ארבעת החלקים.')}</p></div>
+  ${icon('arrow',26)}
+ </a>
  <section class="book-shelf" aria-label="${t('Explore by book','עיון לפי חלק')}">
   ${['oc','yd','eh','cm'].map(p=>`<article>
    <a href="${href(readPath(p,1,1))}"><h2>${book(p)}</h2><small>${books[p].count.toLocaleString('en')} ${t('passages','סעיפים')}</small></a>
