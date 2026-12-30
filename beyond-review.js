@@ -138,16 +138,28 @@ const beyondReview=(()=>{
  function recheck(r){
   const x=r.recheck
   if(!x)return ''
+  const scans=items=>`<div class="bx-excerpts"><div class="micro">${t('Scanned pages','עמודים סרוקים')}</div>
+    ${items.map(s=>`<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
+     <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
+   </div>`
+  if(x.sections)return `<section class="bx-recheck bx-study">
+   <h3>${t('The teacher’s pay in the sources','שכר המלמד במקורות')}</h3>
+   <p>${esc(t(x.en,x.he))}</p>
+   <small>${t('Short excerpts use normalized punctuation. Some links open a full volume. Chatam Sofer’s Bava Metzia commentary was checked in digital text only.','המובאות קצרות ובפיסוק אחיד. חלק מהקישורים פותחים כרך שלם. חידושי החתם סופר לבבא מציעא נבדקו בנוסח דיגיטלי בלבד.')}</small>
+   ${x.sections.map((part,i)=>`<details${i===0?' open':''}>
+    <summary>${i+1} · ${esc(t(part.title.en,part.title.he))}</summary>
+    <div class="bx-compare"><div><p>${esc(t(part.en,part.he))}</p>
+     ${excerpts(part.texts.map(j=>r.sources[x.start+j]),t('Texts','מקורות'))}</div>
+     ${scans(part.pages.map(j=>x.scans[j]))}</div>
+   </details>`).join('')}
+  </section>`
   return `<section class="bx-compare bx-print bx-recheck">
    <div><div class="micro">${t('Further study','עיון נוסף')}</div>
     <h3>${t('What the printed sources clarify','מה מתברר מן הדפוסים')}</h3>
     <p>${esc(t(x.en,x.he))}</p>
     <small>${t('Short transcriptions with normalized punctuation. Some links open a full volume.','מובאות קצרות בפיסוק אחיד. חלק מהקישורים פותחים כרך שלם.')}</small>
    </div>
-   <div class="bx-excerpts"><div class="micro">${t('Scanned pages','עמודים סרוקים')}</div>
-    ${x.scans.map(s=>`<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
-     <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`).join('')}
-   </div>
+   ${scans(x.scans)}
   </section>`
  }
  function printComparison(r){
@@ -256,7 +268,7 @@ const beyondReview=(()=>{
       <p>${esc(t(r.en,r.he))}</p>
       ${courtyard?`<a class="bx-link" href="${href('play/courts/5/readings')}">${t('Compare the two courtyard readings','השוואת שתי הקריאות בחצרות')}${icon('arrow',18)}</a><small>${t('The one-person limit is a hypothesis about the wording.','ההגבלה ליחיד היא השערה על משמעות הנוסח.')}</small><small>${t('Question raised by ','השאלה הועלתה בידי ')}${external(projectRepo+'/issues/1',t('Ohav Ben Yanai','אוהב בן ינאי')+' (@ohavben)')}</small>`:''}
      </div>
-     ${excerpts(r.sources.slice(prior?.sourceCount,r.focus?.start),prior?t('Additional sources','מקורות נוספים'):t('Commentary excerpts','מובאות מהמקורות'))}
+     ${excerpts(r.sources.slice(prior?.sourceCount,r.recheck?.sections?r.recheck.start:r.focus?.start),prior?t('Additional sources','מקורות נוספים'):t('Commentary excerpts','מובאות מהמקורות'))}
     </div>
     ${printComparison(r)}
     ${earlierReadings(r)}

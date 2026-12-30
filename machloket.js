@@ -11,7 +11,8 @@ const machloket=(()=>{
   if(row.includes('?'))return t('Partial evidence','ראיות חלקיות')
   return t('Same answer','תשובה זהה')
  }
- const tag=m=>m.split?t('Opposite answers','תשובות מנוגדות'):t('Evidence gap','פער בראיות')
+ const hasOpen=m=>m.rules.some(r=>r[2].includes('?'))
+ const tag=m=>hasOpen(m)?t('Includes open answers','יש תשובות פתוחות'):t('No open answers','כל התשובות ידועות במודל')
  const badge=v=>`<b class="mk-badge" data-answer="${v}">${answer(v)}</b>`
  const path=(id,i=0)=>'machloket/'+id+'/'+i
  const link=(id,i)=>href(path(id,i))
@@ -19,7 +20,7 @@ const machloket=(()=>{
  function gallery(all,models){
   route='machloket'
   chrome()
-  const plates=beyond.plates(),first=all[0],opposed=all.filter(d=>models[d.id].split).length
+  const plates=beyond.plates(),first=all[0],openCount=all.filter(d=>hasOpen(models[d.id])).length
   const search=all.map(d=>normal([d.id,cite(d),cite(d,true),plates[d.id][0],...models[d.id].ask,...(d.review.recheck?.scans||[]).flatMap(s=>[s.en,s.he]),models[d.id].extra?.he,
    ...models[d.id].rules.flatMap(r=>r.slice(0,2)),...d.review.sources.map(s=>s.ref+' '+s.he),models[d.id].extra?.ref].join(' ')))
   const prior=library.beyond.filter(d=>d.review?.views.length&&!models[d.id])
@@ -34,8 +35,8 @@ const machloket=(()=>{
     <input type="search" id="mk-query" aria-label="${t('Search cases','חיפוש מקרים')}" placeholder="${t('Topic, source or seif','נושא, מקור או סעיף')}">
     <select id="mk-book" aria-label="${t('Book','חלק')}"><option value="">${t('All four books','כל החלקים')}</option>
      ${['oc','yd','eh','cm'].map(p=>`<option value="${p}">${book(p)} · ${all.filter(d=>d.part===p).length}</option>`).join('')}</select>
-    <select id="mk-mode" aria-label="${t('Difference','סוג ההבדל')}"><option value="">${t('All cases','כל המקרים')}</option>
-     <option value="split">${tag({split:true})} · ${opposed}</option><option value="gap">${tag({split:false})} · ${all.length-opposed}</option></select>
+    <select id="mk-mode" aria-label="${t('Open answers','תשובות פתוחות')}"><option value="">${t('All cases','כל המקרים')}</option>
+     <option value="open">${t('Includes open answers','יש תשובות פתוחות')} · ${openCount}</option><option value="complete">${t('No open answers','כל התשובות ידועות במודל')} · ${all.length-openCount}</option></select>
     <output id="mk-count" dir="ltr"></output>
    </div><div class="mk-grid"></div>
     <details class="mk-prior"><summary>${t('Other questions with existing Lean experiments','שאלות נוספות עם ניסויי Lean קודמים')} · ${prior.length}</summary>
@@ -45,7 +46,7 @@ const machloket=(()=>{
   function draw(){
    const q=normal(filters.q)
    const items=all.filter((d,i)=>(!filters.p||filters.p===d.part)&&search[i].includes(q)&&
-    (!filters.mode||models[d.id].split===(filters.mode==='split')))
+    (!filters.mode||hasOpen(models[d.id])===(filters.mode==='open')))
    $('#mk-count').textContent=items.length+' / '+all.length
    $('.mk-grid').innerHTML=items.map(d=>{
     const m=models[d.id]
@@ -62,8 +63,9 @@ const machloket=(()=>{
  }
  function evidence(d,m){
   const r=d.review
-  const books=r.sources.filter(s=>s.category==='Responsa')
-  const other=r.sources.filter(s=>s.category!=='Responsa')
+  const earlier=r.recheck?.sections?r.sources.slice(0,r.recheck.start):r.sources
+  const books=earlier.filter(s=>s.category==='Responsa')
+  const other=earlier.filter(s=>s.category!=='Responsa')
   const extra=m.extra
   return `<details class="mk-evidence"><summary>${t('Commentaries, responsa and scans','מפרשים, תשובות וסריקות')}</summary>
    <div class="bx-review">
@@ -93,6 +95,13 @@ const machloket=(()=>{
     <button id="mk-reset">${t('Clear all facts','איפוס הבחירה')}</button></fieldset>
     <div class="mk-path" aria-live="polite"></div></div>
    <p class="mk-note">${t('Answers are our inferences for the selected facts. “Open” means this model lacks a conclusion. Labels below identify who states or reports each view.','התשובות הן הסקות שלנו לפי הפרטים שנבחרו. ״לא הוכרע״ מציין שהמודל אינו מסיק מסקנה. הייחוס מציין מי כתב את הדברים ומי הביאם בשם אחרים.')}</p>
+   ${id==='cm-334-4'?`<section class="mk-teacher">
+    <h2>${t('What remains open in Chatam Sofer?','מה נותר פתוח בדברי החתם סופר?')}</h2>
+    <p>${t('His responsum concerns an eager mohel. In his Bava Metzia commentary he questions the analogy to laborers. Neither passage sets a rate for a teacher known to prefer rest.','בתשובה הוא דן במוהל הלהוט אחר המצווה. בחידושיו לבבא מציעא הוא מקשה על ההשוואה לפועלים. בשני המקומות אין קביעה של שיעור השכר למלמד שידוע כי הוא מעדיף בטלה.')}</p>
+    <button data-teacher="0">${t('Usual preference','ההעדפה הרגילה')}</button>
+    <button data-teacher="1">${t('Prefers rest','מעדיף בטלה')}</button>
+    <p id="mk-rate" aria-live="polite"></p>
+   </section>`:''}
    ${d.review.recheck?`<div class="mk-study"><strong>${t('Further study','עיון נוסף')}</strong>
     <button id="mk-sources">${t('Read the findings and inspect the scans','לממצאים ולעיון בסריקות')} ↓</button></div>`:''}
    <div class="mk-positions">${m.rules.map((rule,j)=>{
@@ -130,6 +139,13 @@ const machloket=(()=>{
    renderCase()
   }
   function renderCase(){
+   if(id==='cm-334-4'){
+    for(const b of app.querySelectorAll('[data-teacher]'))b.setAttribute('aria-pressed',Number(b.dataset.teacher)===mask)
+    $('#mk-rate').textContent=mask===0?
+     t('R. Yoel awards full pay. Riva calls for an idle-worker assessment. They differ over how to calculate the wage, even if the sums coincide.','רבנו יואל מחייב בשכר מלא. ריב״א מצריך שומת פועל בטל. המחלוקת היא בדרך החישוב גם אם הסכומים שווים.'):
+     mask===1?t('Rema calls for an idle-worker assessment here. Lean checks that either answer for Chatam Sofer would preserve all his recorded answers in this model.','כאן הרמ״א מצריך שומת פועל בטל. Lean בודק כי כל אחת משתי התשובות האפשריות לחתם סופר מתיישבת עם כל תשובותיו הידועות במודל זה.'):
+     t('Choose either example to isolate preference, with only the parent aware of the risk and no continuing lesson.','בחרו באחת הדוגמאות כדי לבודד את שאלת ההעדפה כשאין שיעור נוסף ורק ההורה ידע על הסיכון.')
+   }
    const target=m.nearest[mask]
    const changes=m.facts.flatMap((f,j)=>((mask^target)&(1<<j))?[`<li>${tr(f)} · <strong>${answer(target&(1<<j)?'y':'n')}</strong></li>`]:[])
    const goal=m.split?t('Nearest opposing answers','התשובות המנוגדות הקרובות ביותר'):t('Nearest evidence gap','פער הראיות הקרוב ביותר')
@@ -159,6 +175,7 @@ const machloket=(()=>{
   }
   for(const field of app.querySelectorAll('[data-fact]'))field.onchange=()=>change(mask^(1<<Number(field.dataset.fact)))
   for(const button of app.querySelectorAll('[data-row]'))button.onclick=()=>change(Number(button.dataset.row))
+  for(const b of app.querySelectorAll('[data-teacher]'))b.onclick=()=>change(Number(b.dataset.teacher))
   $('#mk-reset').onclick=()=>change(0)
   renderCase()
  }
