@@ -1,0 +1,47 @@
+.cg-heading,.cg-edge,.cg-sources,.cg-effect,.cg-read,.cg-path,#dp-references [data-node],.cg-arrow{
+ display:flex;align-items:center;gap:.65rem;flex-wrap:wrap
+}
+.cg-heading,.cg-sources{justify-content:space-between}
+.cg-heading{margin-top:1.4rem}
+.cg-heading h2{margin:0}
+.cg-heading a,.cg-sources a,.cg-effect,.cg-index,#cg-reset,.cg-arrow{color:var(--brass)}
+.cg-effect,.cg-index{display:inline-flex;margin-top:.75rem}
+#dp-references :is(a:not([data-node]),button):hover{text-decoration:underline;text-underline-offset:.2em}
+#cg-map,#cg-list{display:grid;gap:.85rem}
+#cg-map{margin-bottom:1.25rem}
+@media(min-width:741px){
+ #cg-map:has(.cg-path + .cg-path){grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cg-path:has(.cg-arrow ~ .cg-arrow){grid-column:1/-1}
+}
+@media(min-width:1130px){
+ #cg-map:has(.cg-path + .cg-path){grid-template-columns:1fr 1fr 1.4fr}
+ .cg-path:has(.cg-arrow ~ .cg-arrow){grid-column:auto}
+}
+.cg-path,#cg-list article{background:#12262b88;border:1px solid var(--hair);padding:1.15rem}
+.cg-path{justify-content:center;background:linear-gradient(115deg,#193635,#112227);gap:.42rem}
+.cg-stack{display:grid;gap:.35rem}
+#dp-references [data-node]{
+ justify-content:center;background:var(--panel);border:1px solid var(--rule);padding:.4rem .65rem;min-height:42px;line-height:1.2
+}
+#dp-references [data-node]:is(:hover,[aria-current]){color:var(--brass);border-color:currentColor;background:var(--tint)}
+[dir=rtl] :is(.cg-arrow,.cg-effect) .icon{transform:scaleX(-1)}
+#cg-count{direction:ltr}
+#cg-reset{min-height:44px}
+#cg-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,450px),1fr))}
+#cg-list article{display:flex;flex-direction:column;gap:.85rem}
+#cg-list blockquote{font:1.25rem/1.5 var(--he);padding-block:.3rem}
+.cg-edge .micro{margin-inline-start:auto}
+[data-kind=parallel] .micro{color:#93e0c1}
+[data-kind=uncertain] .micro{color:#ffb8a2}
+.cg-sources{margin-top:auto;padding-top:.65rem;border-top:1px solid var(--hair);gap:.3rem .75rem;font-size:.96rem}
+.cg-read{min-height:35px}
+@media(max-width:740px){
+ #cg-map{grid-template-columns:minmax(0,1fr)}
+ #cg-list article,.cg-path{padding:.75rem}
+ #dp-references [data-node]{font-size:.9rem;padding:.42rem}
+ .cg-path,.cg-edge{gap:.32rem}
+ .cg-edge .micro{flex-basis:100%;margin-top:.35rem}
+ .cg-path:has(.cg-arrow ~ .cg-arrow){flex-direction:column}
+ .cg-path:has(.cg-arrow ~ .cg-arrow) .cg-arrow .icon{transform:rotate(90deg)}
+ #cg-reset{justify-self:start}
+}

@@ -147,6 +147,7 @@ const ruleLab=(()=>{
   return `<section class="wb wb-editor">
    <div class="wb-line">${link('lab',heading(),'list')}${link(readPath(c.part,c.s,c.k),t('Open in Explorer','פתיחה בעיון'),'book')}</div>
    <h1>${cite(c)}</h1>
+   ${link('dependencies/inputs/'+[c.part,c.s,c.k].join('-'),t('Trace input dependencies','מעקב אחר תלויות הנתונים'))}
    ${reviewLinks(c.part,c.page)}
    ${traceCommunity.lab(c)}
    <p class="wb-intro">${t('Change a fact or load an example to replace all facts. Matching readings appear in gold.','שנו נתון או טענו דוגמה להחלפת כל הנתונים. קריאות מתאימות מסומנות בזהב.')}</p>

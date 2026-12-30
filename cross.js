@@ -63,6 +63,7 @@ const crossBook=(()=>{
      <div>${pairs.map(p=>`<button data-pair="${p}" title="${p.split('-').map(book).join(' · ')}"><bdi>${p.split('-').map(short).join(' · ')}</bdi><strong>${rows.filter(r=>r.pair===p).length}</strong></button>`).join('')}</div></div>
    </div>
    <div class="cb-tabs">${levels.map(k=>`<a data-mode="${k}" href="${href(base(k))}" ${k===mode?'aria-current="page"':''}>${heading(k)} <bdi>${counts[k]}</bdi></a>`).join('')}</div>
+   <a class="dp-link" href="${href(mode==='refs'?'dependencies/references':mode==='matches'?'dependencies/inputs':'dependencies')}">${t('Explore the dependency graph','עיון במפת התלויות')} ${icon('arrow',16)}</a>
    <div class="cb-controls">
     <input type="search" dir="auto" id="cb-query" aria-label="${caption}" placeholder="${t('Search by text or seif, e.g. OC 640:4','חיפוש לפי לשון או סעיף, למשל או״ח תר״מ ד׳')}">
     <select id="cb-filter" aria-label="${t('Filter results','סינון תוצאות')}">${filters.map(([v,name])=>`<option value="${v}">${name}</option>`).join('')}</select>
@@ -138,6 +139,7 @@ const crossBook=(()=>{
     </fieldset>
     <div class="mk-path"><div aria-live="polite" id="cb-result"></div><button id="cb-change"></button></div>
    </div>
+   <a class="dp-link" id="dp-cross"></a>
    <section class="mk-positions">${d.sides.map((s,i)=>`<article>
      <div class="micro">${tr(s.voice)}</div><h2>${label(s.ref,false)}</h2>
      <p>${tr(s.setting)}</p><div class="mk-effect">${tr(s.reason)}</div>
@@ -154,6 +156,9 @@ const crossBook=(()=>{
   const boxes=app.querySelectorAll('[data-bit]'),change=$('#cb-change')
   function update(i){
    mask=i
+   const graph=$('#dp-cross')
+   graph.href=href('dependencies/'+(d.group==='four'?'private-intent':d.id)+'/'+d.id+'/'+i+'/1')
+   graph.textContent=t('Change a principle with these facts','שינוי עיקרון עם העובדות האלה')
    const row=d.rows[i],target=d.nearest[i]
    boxes.forEach((b,j)=>b.checked=!!(i&(1<<j)))
    app.querySelectorAll('[data-mask]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.mask===i))

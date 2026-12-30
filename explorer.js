@@ -4,7 +4,7 @@ function loadBook(key){
  if(library[key])return Promise.resolve(library[key])
  if(!loading.has(key))loading.set(key,new Promise((resolve,reject)=>{
   const script=document.createElement('script')
-  script.src='data/'+key+'.js?v='+(key==='cross'?'cross1':key==='machloket'?'threshold1':key==='beyond'?'teacher1':key==='traces'?'well1':'traces1')
+  script.src='data/'+key+'.js?v='+(['dependencies','premises'].includes(key)?'graph1':key==='cross'?'cross1':key==='machloket'?'threshold1':key==='beyond'?'teacher1':key==='traces'?'well1':'traces1')
   script.onload=()=>resolve(library[key])
   script.onerror=()=>{loading.delete(key);reject(new Error(key))}
   document.head.appendChild(script)
@@ -169,6 +169,7 @@ async function explorer(parts,turn){
  const pairs=comparisons.filter(c=>c.part===p&&c.s===s&&c.k===k)
  const study=passageStudy(p,s,k,parts[8])
  const question=[p,s,k].join('-')
+ const inGraph=library.meta.citationNodes.includes(question)
  const crossTests=library.meta.cross.byRef[question]||[]
  const hasQuestion=library.meta.beyond.includes(question)
  const labLink=library.meta.rules[p]?.some(([i,j])=>s===i&&k===j)
@@ -218,8 +219,9 @@ async function explorer(parts,turn){
  <div id="lean-margin"><h2 class="micro">${icon('list',19)}${t('Lean readings','קריאות ב־Lean')} ${page.rows?'· '+page.rows.length:''}</h2>
  <p>${t('Select a reading to see its conditions and the corresponding Hebrew words.','בחרו קריאה כדי לראות את התנאים ואת מילות המקור שלה.')}</p>
  ${p!=='oc'?`<p class="warning">${t('Provisional readings, edited with AI assistance.','קריאות ראשוניות שנערכו בסיוע בינה מלאכותית.')}</p>`:''}
- ${crossTests.length||labLink||hasQuestion||library.meta.traces.includes(question)||page.beyondReview||pairs.length||page.reviews?`<div class="reader-labs">
+ ${inGraph||crossTests.length||labLink||hasQuestion||library.meta.traces.includes(question)||page.beyondReview||pairs.length||page.reviews?`<div class="reader-labs">
  ${reviewLinks(p,page)}
+ ${inGraph?`<a class="dp-citations" href="${href('dependencies/references/'+question)}">${icon('book',17)}${t('Trace citations','מעקב אחר הפניות')}</a>`:''}
  ${crossTests.map(key=>`<a class="cb-backlink" href="${href('cross/'+key+'/0')}">${icon('book',17)}${t('Across books','בין החלקים')} · ${esc(t(...library.meta.cross.titles[key]))}</a>`).join('')}
  ${library.meta.traces.includes(question)?`<a href="${href('trace/'+question)}">${icon('book',17)}${t('Biblical roots & sources','שורשים במקרא ומקורות')}</a>`:''}
  ${page.beyondReview&&!hasQuestion?`<a href="${href('beyond/'+page.beyondReview)}">${t('Reason review','סקירת הטעם')}</a>`:''}
