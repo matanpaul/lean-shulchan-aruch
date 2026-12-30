@@ -55,6 +55,17 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- The Vienna text gives dependence on the river as a reason for inclusion. Inferring exclusion whenever dependence is absent would reverse that implication. Sema distinguishes a field’s condition from the parties’ words. Bach uses the wording “this vineyard” by analogy in a dispute over hides. Neither settles Ra’anach’s reading for a silent lease with another water supply.
+-- בדפוס וינה תלות השדה בנהר היא טעם לכלול אותו בחכירה. אין להסיק מכאן את ההפך כשאין תלות. הסמ״ע מבחין בין מצב השדה ללשון הצדדים. הב״ח משווה את הלשון ״כרם זה״ למקרה של מכירת עורות. אין בכך הכרעה בדעת ראנ״ח כשיש מקור מים אחר ולא פירשו בחוזה.
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 321:1
+-- Me'irat Einayim on Shulchan Arukh, Choshen Mishpat 321:11
+-- Teshuvot Bayit Chadash, HaYeshanot 47:4
+-- Jerusalem 5720 · CM III, Sema 321:1, 17b, below the seif · PDF 414
+-- Chatam Sofer CM §161 quoting Ra’anach · Vienna 5622, 61a, left
+theorem reviewedAnswers :
+    (run 0)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .unknown],
      [.no, .yes],

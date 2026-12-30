@@ -55,6 +55,17 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Tosafot argues from Rav Bibi’s visit to the couple’s home that the usual exemption reaches the prohibition itself. Taz discusses the same incident. In Rema’s responsum the husband was even in the house. The printed Pitchei Teshuva gives Binat Adam’s objection at an unknown address. Tosafot does not test that fact.
+-- תוספות מוכיחים ממעשה רב ביבי בבית בני הזוג שההיתר הרגיל נוגע גם לעצם האיסור. הט״ז דן באותו מעשה. בתשובת הרמ״א הבעל היה אף בבית. בפתחי תשובה הנדפס מובאת הסתייגות הבינת אדם כשהבעל אינו יודע היכן היא. תוספות אינם דנים בפרט זה.
+-- Tosafot on Kiddushin 81a:7:1
+-- Responsa of Rema 12:5
+-- Turei Zahav on Shulchan Arukh, Even HaEzer 22:7
+-- Jerusalem 5720 · Pitchei Teshuva 22:7, center, opening lines · PDF 121
+-- Jerusalem 5720 · Beit Shmuel 22:12, upper left · PDF 121
+theorem reviewedAnswers :
+    (run 1)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .no],
      [.unknown, .no],

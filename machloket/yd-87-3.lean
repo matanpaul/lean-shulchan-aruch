@@ -37,12 +37,12 @@ end Machloket
 namespace Machloket.yd_87_3
 
 -- For meat in almond milk, does this arrangement meet the reading’s standard for avoiding a misleading appearance? / בבשר בחלב שקדים, האם הסידור עומד בדרישת השיטה למניעת מראית עין?
--- With no display, assume almonds are unavailable. Taz still prefers a cue. We read Be’er Sheva’s rim and LaKelal VeLaPerat’s tentative inside placement literally. Neither identifies oats as a recognizable cue. / בהיעדר סימן מניחים שאין שקדים בהישג יד. הט״ז עדיין מעדיף היכר. קראנו כפשוטן את דרישת השפה בבאר שבע ואת ההצעה בלכלל ולפרט להניח בפנים. אין בהם זיהוי של שיבולת שועל כהיכר.
+-- With no display, assume almonds are unavailable. In LaKelal VeLaPerat we use R. Nissim’s tentative reading of Rema for beef and his reading of Maharshal for poultry. The rim counts as alongside. / כשאין היכר מניחים שחסרים שקדים. בכלל ופרט אנו בודקים את הצעת ר׳ נסים ברמ״א בבשר בהמה ואת קריאתו במהרש״ל בעוף. השפה נחשבת בצד.
 -- f0 = Poultry instead of beef / עוף במקום בשר בהמה
 -- f1 = Visible almonds on the rim / שקדים גלויים על שפת הקערה
 -- f2 = Visible almonds in the milk / שקדים גלויים בתוך החלב
 
--- Maharshal / מהרש״ל (reported) · Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:4
+-- Maharshal via Taz / מהרש״ל בט״ז (reported) · Turei Zahav on Shulchan Arukh, Yoreh De'ah 87:4
 -- לאסור לאכול בשר עוף בחלב של שקדים אא"כ הניחו משקדים אצלו
 def position0 (_f0 f1 f2 : Bool) : Answer :=
   (if f1 then .yes else (if f2 then .unknown else .no))
@@ -64,8 +64,8 @@ def position3 (_f0 f1 _f2 : Bool) : Answer :=
 
 -- LaKelal VeLaPerat / לכלל ולפרט (direct) · LaKelal VeLaPerat, Volume II, 16 Kashrut 13:6
 -- שר"ל בתוכו
-def position4 (f0 _f1 f2 : Bool) : Answer :=
-  (if f0 then .unknown else (if f2 then .yes else .no))
+def position4 (f0 f1 f2 : Bool) : Answer :=
+  (if f0 then (if f1 then (if f2 then .yes else .no) else .no) else (if f2 then .yes else .no))
 
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2),
@@ -74,15 +74,83 @@ def run (mask : Nat) : List Answer :=
    position3 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2),
    position4 (mask.testBit 0) (mask.testBit 1) (mask.testBit 2)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Taz reports Maharshal’s requirement as “beside it”. Both the heading and the body in Yam Shel Shlomo refer specifically to chicken. We found no instruction here from Maharshal for beef with visible almonds inside alone.
+-- הט״ז כותב בשם המהרש״ל ״אצלו״. בים של שלמה הן הכותרת והן גוף הסימן עוסקים בתרנגולת. לא מצאנו כאן הוראה של המהרש״ל לבשר בהמה כשהשקדים נראים בפנים בלבד.
+-- Siftei Kohen on Shulchan Arukh, Yoreh De'ah 87:6:1
+-- LaKelal VeLaPerat, Volume II, 16 Kashrut 13:7
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right · heading
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right · body
+-- For chicken with almonds only inside, the printed heading gives a yes. It says “inside or alongside”. The body says “inside and alongside”, also quoted by Shakh. R. Yitzchak Nissim reads that as requiring both, giving a no. The page alone cannot establish who wrote the heading. Taz’s shorter report leaves the choice between readings open.
+-- בתרנגולת עם שקדים בפנים בלבד התשובה לפי הכותרת בדפוס היא כן, שכן נאמר ״בתוכן או בצידן״. בגוף הסימן נאמר ״בתוכן ובצידן״, וכך גם בש״ך. ר׳ יצחק נסים קורא זאת כדרישה לשני המקומות ולכן תשובתו לא. מן הדף לבדו אי אפשר לקבוע מי חיבר את הכותרת. הנוסח המקוצר שבט״ז משאיר את הבחירה בין הקריאות פתוחה.
+-- Siftei Kohen on Shulchan Arukh, Yoreh De'ah 87:6:1
+-- LaKelal VeLaPerat, Volume II, 16 Kashrut 13:7
+-- LaKelal VeLaPerat, Volume II, 16 Kashrut 13:8
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right · heading
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right · body
+-- Jerusalem 5718 · YD II, p. 378, Shakh 87:6, right · PDF 112
+-- For beef, the printed Rema says “beside the milk”. R. Akiva Eiger tests this wording against fish scales. Rav Pealim stresses recognizability. Taz’s concession, reported in Kaf HaChayim, concerns unavailable almonds or inability to place them. None settles whether visible almonds inside alone meet both authors’ own wording when rim placement is possible.
+-- בבשר בהמה לשון הרמ״א בדפוס היא ״אצל החלב״. רעק״א בוחן את הלשון ביחס לקשקשי דגים. רב פעלים מדגיש את ההיכר. ההקלה של הט״ז המובאת בכף החיים עוסקת במי שחסרים לו שקדים או שאינו יכול להניחם. אין כאן הכרעה לשיטת הרמ״א והט״ז אם די בשקדים נראים בפנים כשאפשר להניחם בשפה.
+-- Rabbi Akiva Eiger on Shulchan Arukh, Yoreh De'ah 66:6
+-- Responsa Rav Pealim, Volume III, Orach Chayim 11:2
+-- Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 87:26:1
+-- Jerusalem 5718 · YD II, p. 378, Rema 87:3, upper center · PDF 112
+-- In §7 R. Nissim returns to Maharshal’s chicken example and prefers the conjunctive reading. Applying that argument to poultry rules out no almonds, rim alone and inside alone. Section 8 reports Brit Melach allowing the side alone. We model R. Nissim’s preferred reading of §7 separately from that report.
+-- באות ז ר׳ נסים חוזר לדוגמת התרנגולת של המהרש״ל ומעדיף את הקריאה המחייבת את שני המקומות. לפי קריאה זו בעוף אין די בהיעדר שקדים, בשפה לבדה או בפנים לבדם. באות ח הוא מביא את ברית מלח המתיר מן הצד בלבד. אנו מדגימים את ההעדפה שבאות ז בנפרד מן הדעה המובאת באות ח.
+-- Siftei Kohen on Shulchan Arukh, Yoreh De'ah 87:6:1
+-- LaKelal VeLaPerat, Volume II, 16 Kashrut 13:7
+-- LaKelal VeLaPerat, Volume II, 16 Kashrut 13:8
+-- Jerusalem 5718 · YD II, p. 378, Shakh 87:6, right · PDF 112
+-- Jerusalem 5718 · YD II, p. 378, Rema 87:3, upper center · PDF 112
+-- With visible almonds both inside and on the rim, the chicken dish satisfies both parts of R. Nissim’s preferred reading of Maharshal. This inference assumes the rim serves as “alongside”.
+-- כשהשקדים נראים גם בפנים וגם על השפה מתקיימים בעוף שני חלקי הקריאה שר׳ נסים מעדיף בדברי המהרש״ל. ההסקה מניחה שהשפה נחשבת ״בצידן״.
+-- Siftei Kohen on Shulchan Arukh, Yoreh De'ah 87:6:1
+-- LaKelal VeLaPerat, Volume II, 16 Kashrut 13:7
+-- Jerusalem 5718 · YD II, p. 378, Shakh 87:6, right · PDF 112
+-- Yam Shel Shlomo, Fürth · Chullin 8:52, 73a, upper right · body
+theorem reviewedAnswers :
+    (run 4)[0]? = some .unknown ∧
+    (run 5)[0]? = some .unknown ∧
+    (run 4)[1]? = some .unknown ∧
+    (run 4)[2]? = some .unknown ∧
+    (run 1)[4]? = some .no ∧
+    (run 3)[4]? = some .no ∧
+    (run 5)[4]? = some .no ∧
+    (run 7)[4]? = some .yes := by decide
+
 theorem checked : certificate 3 run
     [[.no, .no, .yes, .no, .no],
-     [.no, .yes, .yes, .no, .unknown],
+     [.no, .yes, .yes, .no, .no],
      [.yes, .yes, .yes, .yes, .no],
-     [.yes, .yes, .yes, .yes, .unknown],
+     [.yes, .yes, .yes, .yes, .no],
      [.unknown, .unknown, .unknown, .no, .yes],
-     [.unknown, .yes, .yes, .no, .unknown],
+     [.unknown, .yes, .yes, .no, .no],
      [.yes, .yes, .yes, .yes, .yes],
-     [.yes, .yes, .yes, .yes, .unknown]]
-    true [0, 1, 2, 1, 4, 5, 2, 5] = true := by decide
+     [.yes, .yes, .yes, .yes, .yes]]
+    true [0, 1, 2, 3, 4, 5, 2, 3] = true := by decide
+
+end Machloket.yd_87_3
+
+namespace Machloket.yd_87_3
+
+/- Yam Shel Shlomo, Chullin 8:52, fol. 73a. Compare the printed heading
+   (בתוכן או בצידן) with the conjunction in the body (בתוכן ובצידן).
+   These are two readings of a poultry example. They do not decide who
+   supplied the heading or what Taz intended by his shorter report. -/
+
+def heading (rim inside : Bool) : Answer :=
+  if rim || inside then .yes else .no
+
+def conjunction (rim inside : Bool) : Answer :=
+  if rim && inside then .yes else .no
+
+theorem onePlacementSeparates (rim inside : Bool) :
+    (heading rim inside ≠ conjunction rim inside ↔ rim ≠ inside) ∧
+    position4 true rim inside = conjunction rim inside := by
+  cases rim <;> cases inside <;> decide
+
+theorem insideOnly :
+    position0 true false true = .unknown ∧
+    heading false true = .yes ∧ conjunction false true = .no := by decide
 
 end Machloket.yd_87_3

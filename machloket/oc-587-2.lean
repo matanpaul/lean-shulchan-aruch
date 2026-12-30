@@ -37,14 +37,14 @@ end Machloket
 namespace Machloket.oc_587_2
 
 -- When the blower exits the pit mid-blast, does the listener have reason to repeat because of possible echo? / כשהתוקע יוצא מן הבור באמצע התקיעה, האם יש לשומע טעם לחזור ולשמוע מחשש הברה?
--- The leniency concerns sound traveling into the pit. Mishnah Berurah recommends repetition without a blessing for the listener remaining below in doubt. Doubt while following and the reverse walk are separate questions. / הקולא נוגעת לקול הנכנס לבור. המשנה ברורה מציע לשומע הנשאר למטה ומסופק לחזור בלי ברכה. ספק אצל היוצא עם התוקע והליכה בכיוון ההפוך טעונים בירור נפרד.
+-- When following, the listener never emerges ahead of the shofar. The precaution for listeners who stay below concerns doubt about direct sound. Entering the pit raises a different question. / ביציאה בעקבות התוקע אוזני השומע אינן מקדימות את השופר. החומרא בנשארים למטה נוגעת לספק אם שמעו קול שופר. כניסה לבור היא שאלה אחרת.
 -- f0 = The listener stays inside instead of following the blower out / השומע נשאר בבור במקום לצאת עם התוקע
 -- f1 = Direct sound is uncertain instead of confirmed throughout / יש ספק אם נשמע קול שופר ממש במקום ודאות לאורך כל התקיעה
 
 -- Lenient view / דעת המקילים (reported) · Mishnah Berurah 587:10
 -- דדוקא מבפנים לחוץ נשמע קול הברה אבל לא מבחוץ לפנים
-def position0 (f0 f1 : Bool) : Answer :=
-  (if f0 then .no else (if f1 then .unknown else .no))
+def position0 (_f0 _f1 : Bool) : Answer :=
+  .no
 
 -- Mishnah Berurah · precaution / משנה ברורה · לחומרא (direct) · Mishnah Berurah 587:10
 -- לתקוע שנית בלי ברכה אם אינו ברור להם שקול שופר שמעו
@@ -55,10 +55,27 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- On the lenient reading, following means the listener’s ears never emerge ahead of the shofar. Bach allows sound to travel down into the pit. The printed Magen Avraham puts the shofar first. We infer no new echo concern from following in that order, even without independent confirmation. A listener who gets ahead is outside this inference.
+-- בקריאה המקילה אוזני השומע היוצא בעקבות התוקע אינן מקדימות את השופר. הב״ח מכשיר קול הבא מבחוץ לבור, ובדפוס המגן אברהם השופר יוצא תחילה. מכאן הסקנו שאין חשש הברה נוסף בסדר זה גם בלי אימות עצמאי. מי שהקדים לצאת אינו בכלל ההסקה.
+-- Bach, Orach Chayim 587:1:1
+-- Magen Avraham 587:3
+-- Magen Avraham 587:3 · Jerusalem 5721, OC III, PDF 265, upper left
+-- Arukh HaShulchan OC 587:8 · HB 9102, PDF 294, left
+-- Mishnah Berurah §9 distinguishes simultaneous exit from the shofar emerging first. Kaf HaChayim’s account of leaving together assumes direct sound. The instruction to repeat concerns those who stayed below. Uziel’s amplified sound tests the source of the sound, without deciding uncertainty during a moving listener’s exit.
+-- המשנה ברורה בס״ק ט מבחין בין יציאה יחד לבין הקדמת השופר. כף החיים מניח שביציאה יחד נשמע קול שופר. ההוראה לחזור נאמרה בנשארים למטה. הרב עוזיאל בודק את מקור הקול בהגברה ואינו מכריע בספק בשעת יציאת השומע.
+-- Mishnah Berurah 587:9
+-- Kaf HaChayim on Shulchan Arukh, Orach Chayim 587:14:1
+-- Mishpetei Uziel, Volume I, Orach Chayim 21:8
+-- Arukh HaShulchan OC 587:8 · HB 9102, PDF 294, left
+theorem reviewedAnswers :
+    (run 2)[0]? = some .no ∧
+    (run 2)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no],
      [.no, .no],
-     [.unknown, .unknown],
+     [.no, .unknown],
      [.no, .yes]]
     true [3, 3, 3, 3] = true := by decide
 

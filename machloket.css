@@ -103,3 +103,16 @@
 .bx-study .bx-compare{padding-top:0}
 .bx-study .bx-compare p{margin-top:0}
 .bx-study .bx-compare>div:first-child .bx-excerpts{border:0;padding:0}
+.mk-audit{margin:1.4rem 0;padding:clamp(1rem,2.4vw,1.6rem);border:1px solid var(--rule);background:#102326}
+.mk-audit h2{margin-top:0}
+.mk-audit p{max-width:85ch;line-height:1.55}
+.mk-settings{display:flex;flex-wrap:wrap;gap:.6rem}
+.mk-settings button{flex:1 1 15rem;padding:.7rem 1rem;min-height:44px;text-align:start;border:1px solid var(--hair);color:var(--ink);line-height:1.45}
+.mk-settings button:hover{border-color:var(--brass)}
+.mk-settings button[aria-pressed=true]{background:var(--brass);color:#0b1519}
+.mk-findings article{margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--hair)}
+.mk-findings .bx-compare{padding:.5rem 0 1rem}
+.mk-findings .bx-excerpts:first-child{padding:0;border:none}
+.mk-findings .mk-head{margin:0}
+.mk-findings article>p{color:var(--ink)}
+.mk-findings summary{cursor:pointer;padding:.85rem 0}

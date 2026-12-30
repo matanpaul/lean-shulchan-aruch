@@ -55,6 +55,17 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Chelkat Mechokek questions the residence arrangement at §21 yet accepts the proof for occasional visits at §24. Taz worries about private signals during visits. The printed Arukh HaShulchan distinguishes occasional entry from lingering. In another case Rivash separately weighs public access and actual familiarity. None extends Terumat HaDeshen’s permission for distant homes to a couple already under suspicion.
+-- החלקת מחוקק מפקפק בהיתר המגורים בס״ק כא אך מקבל את הראיה לביקור אקראי בס״ק כד. הט״ז חושש לרמיזות בביקור. ערוך השולחן הנדפס מבחין בין כניסה אקראית לשהייה. במקרה אחר הריב״ש שוקל בנפרד מעבר רבים וקרבה בפועל. אין מכאן ראיה שתרומת הדשן התיר מגורים בבתים רחוקים כשכבר יצא חשד על בני הזוג.
+-- Chelkat Mechokek 119:24
+-- Turei Zahav on Shulchan Arukh, Even HaEzer 119:19
+-- Teshuvot HaRivash 360:3
+-- Teshuvot HaRivash 360:4
+-- Arukh HaShulchan · EH 119:31, p. 7, left · PDF 380
+theorem reviewedAnswers :
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no],
      [.yes, .no],

@@ -18,10 +18,11 @@ const machloket=(()=>{
  const link=(id,i)=>href(path(id,i))
  const filters={q:'',p:'',mode:''}
  function gallery(all,models){
-  route='machloket'
+  route=filters.mode==='review'?'machloket/review':'machloket'
   chrome()
   const plates=beyond.plates(),first=all[0],openCount=all.filter(d=>hasOpen(models[d.id])).length
   const search=all.map(d=>normal([d.id,cite(d),cite(d,true),plates[d.id][0],...models[d.id].ask,...(d.review.recheck?.scans||[]).flatMap(s=>[s.en,s.he]),models[d.id].extra?.he,
+   ...(models[d.id].audit?.sources||[]).flatMap(s=>[s.ref,s.he]),
    ...models[d.id].rules.flatMap(r=>r.slice(0,2)),...d.review.sources.map(s=>s.ref+' '+s.he),models[d.id].extra?.ref].join(' ')))
   const prior=library.beyond.filter(d=>d.review?.views.length&&!models[d.id])
   app.innerHTML=`<div class="mk">
@@ -36,6 +37,7 @@ const machloket=(()=>{
     <select id="mk-book" aria-label="${t('Book','חלק')}"><option value="">${t('All four books','כל החלקים')}</option>
      ${['oc','yd','eh','cm'].map(p=>`<option value="${p}">${book(p)} · ${all.filter(d=>d.part===p).length}</option>`).join('')}</select>
     <select id="mk-mode" aria-label="${t('Open answers','תשובות פתוחות')}"><option value="">${t('All cases','כל המקרים')}</option>
+     <option value="review">${t('Open answers revisited','עיון חוזר בתשובות פתוחות')} · ${all.filter(d=>models[d.id].audit).length}</option>
      <option value="open">${t('Includes open answers','יש תשובות פתוחות')} · ${openCount}</option><option value="complete">${t('No open answers','כל התשובות ידועות במודל')} · ${all.length-openCount}</option></select>
     <output id="mk-count" dir="ltr"></output>
    </div><div class="mk-grid"></div>
@@ -46,18 +48,28 @@ const machloket=(()=>{
   function draw(){
    const q=normal(filters.q)
    const items=all.filter((d,i)=>(!filters.p||filters.p===d.part)&&search[i].includes(q)&&
-    (!filters.mode||hasOpen(models[d.id])===(filters.mode==='open')))
+    (!filters.mode||(filters.mode==='review'?models[d.id].audit:hasOpen(models[d.id])===(filters.mode==='open'))))
    $('#mk-count').textContent=items.length+' / '+all.length
    $('.mk-grid').innerHTML=items.map(d=>{
     const m=models[d.id]
-    return `<a href="${link(d.id)}"><div class="micro">${cite(d,true)} · ${tag(m)}</div><h2>${esc(plates[d.id][0])}</h2>
+    const start=filters.mode==='review'?m.audit.notes[0].cells[0][1]:
+     filters.mode==='open'?m.audit.notes.find(n=>!n.answer).cells[0][1]:0
+    return `<a href="${link(d.id,start)}"><div class="micro">${cite(d,true)} · ${tag(m)}</div><h2>${esc(plates[d.id][0])}</h2>
      <p>${tr(m.ask)}</p><small>${m.rules.map(tr).join(' · ')}</small></a>`
    }).join('')||`<p>${t('No cases match. Try another search.','אין תוצאות. נסו חיפוש אחר.')}</p>`
   }
   for(const [k,id] of Object.entries({q:'query',p:'book',mode:'mode'})){
    const input=$('#mk-'+id)
    input.value=filters[k]
-   input.oninput=()=>{filters[k]=input.value;draw()}
+   input.oninput=()=>{
+    filters[k]=input.value
+    if(k==='mode'){
+     route=filters.mode==='review'?'machloket/review':'machloket'
+     history.replaceState(null,'',href(route))
+     chrome()
+    }
+    draw()
+   }
   }
   draw()
  }
@@ -79,6 +91,36 @@ const machloket=(()=>{
      ${beyondReview.excerpts(other,t('Other sources','מקורות נוספים'))}</section>
     ${beyondReview.focused(r)}${beyondReview.arukh(d)}${beyondReview.printComparison(r)}
    </div></details>`
+ }
+ function reviewedSettings(m){
+  if(!m.audit)return ''
+  const cells=m.audit.notes.flatMap(n=>n.cells)
+  const masks=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>a-b)
+  const changed=m.audit.notes.filter(n=>n.answer).reduce((sum,n)=>sum+n.cells.length,0)
+  return `<section class="mk-audit">
+   <h2>${t('Open answers revisited','עיון חוזר בתשובות פתוחות')}</h2>
+   <div class="micro">${t('Reviewed','נבדקו')} · ${cells.length}　${t('New inferences','הסקות חדשות')} · ${changed}　${t('Still open','עדיין פתוחות')} · ${cells.length-changed}</div>
+   <p>${t('Select a combination to see what the additional sources establish. Each yes or no below follows from our stated assumptions.','בחרו צירוף כדי לראות מה עולה מהמקורות הנוספים. תשובה חיובית או שלילית להלן היא הסקה לפי ההנחות שבמודל.')}</p>
+   <div class="mk-settings">${masks.map(i=>`<button data-setting="${i}">${m.facts.filter((_,j)=>i&(1<<j)).map(tr).join(' · ')||t('All facts cleared','כל האפשרויות כבויות')}</button>`).join('')}</div>
+   <div class="mk-findings" aria-live="polite"></div>
+  </section>`
+ }
+ function finding(m,mask){
+  const {notes,sources,scans}=m.audit
+  return notes.filter(n=>n.cells.some(c=>c[1]===mask)).map(n=>{
+   const names=n.cells.filter(c=>c[1]===mask).map(([j])=>tr(m.rules[j])).join(' · ')
+   return `<article><div class="mk-head"><strong>${names}</strong>${badge(n.answer||'?')}</div>
+    <p>${esc(t(n.en,n.he))}</p>
+    <details class="bx-review"><summary>${t('Compare texts and scans','השוואת מקורות וסריקות')} · ${n.texts.length} + ${n.pages.length}</summary>
+     <div class="bx-compare">
+      ${beyondReview.excerpts(n.texts.map(j=>sources[j]),t('Digital texts','נוסחים דיגיטליים'))}
+      <div class="bx-excerpts"><div class="micro">${t('Printed witnesses','עדי דפוס')}</div>
+       <small>${t('These scans cover the indicated passages. Other sources here were checked digitally.','הסריקות הן של הקטעים המצוינים. שאר המקורות נבדקו בנוסח דיגיטלי.')}</small>
+       ${n.pages.map(j=>{const s=scans[j];return `<div><span class="bx-cite">${external(s.url,t(s.en,s.he))}${icon('open',15)}</span>
+        <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote></div>`}).join('')}
+      </div></div>
+    </details></article>`
+  }).join('')
  }
  function detail(all,d,m,start){
   const id=d.id,index=all.indexOf(d),size=m.nearest.length
@@ -102,13 +144,14 @@ const machloket=(()=>{
     <button data-teacher="1">${t('Prefers rest','מעדיף בטלה')}</button>
     <p id="mk-rate" aria-live="polite"></p>
    </section>`:''}
+   ${reviewedSettings(m)}
    ${d.review.recheck?`<div class="mk-study"><strong>${t('Further study','עיון נוסף')}</strong>
     <button id="mk-sources">${t('Read the findings and inspect the scans','לממצאים ולעיון בסריקות')} ↓</button></div>`:''}
    <div class="mk-positions">${m.rules.map((rule,j)=>{
     const v=d.review.views[j]
     return `<article><div class="mk-head"><h2>${tr(rule)}</h2><span id="mk-answer-${j}"></span></div>
      <div class="mk-effect" id="mk-effect-${j}"></div>
-     <div class="micro">${v.kind==='direct'?t('Author’s view','דעת המחבר'):t('Reported view','דעה המובאת בשם אחרים')}</div>
+     <div class="micro">${m.audit?t('Earlier reading','קריאה קודמת')+' · ':''}${v.kind==='direct'?t('Author’s view','דעת המחבר'):t('Reported view','דעה המובאת בשם אחרים')}</div>
      <p>${esc(t(v.en,v.he))}</p><blockquote lang="he" dir="rtl">${esc(v.quote)}</blockquote>
      <div>${beyondReview.citation(d.review.sources[v.source])}</div></article>`
    }).join('')}</div>
@@ -146,6 +189,10 @@ const machloket=(()=>{
      mask===1?t('Rema calls for an idle-worker assessment here. Lean checks that either answer for Chatam Sofer would preserve all his recorded answers in this model.','כאן הרמ״א מצריך שומת פועל בטל. Lean בודק כי כל אחת משתי התשובות האפשריות לחתם סופר מתיישבת עם כל תשובותיו הידועות במודל זה.'):
      t('Choose either example to isolate preference, with only the parent aware of the risk and no continuing lesson.','בחרו באחת הדוגמאות כדי לבודד את שאלת ההעדפה כשאין שיעור נוסף ורק ההורה ידע על הסיכון.')
    }
+   if(m.audit){
+    for(const b of app.querySelectorAll('[data-setting]'))b.setAttribute('aria-pressed',Number(b.dataset.setting)===mask)
+    $('.mk-findings').innerHTML=finding(m,mask)
+   }
    const target=m.nearest[mask]
    const changes=m.facts.flatMap((f,j)=>((mask^target)&(1<<j))?[`<li>${tr(f)} · <strong>${answer(target&(1<<j)?'y':'n')}</strong></li>`]:[])
    const goal=m.split?t('Nearest opposing answers','התשובות המנוגדות הקרובות ביותר'):t('Nearest evidence gap','פער הראיות הקרוב ביותר')
@@ -176,6 +223,7 @@ const machloket=(()=>{
   for(const field of app.querySelectorAll('[data-fact]'))field.onchange=()=>change(mask^(1<<Number(field.dataset.fact)))
   for(const button of app.querySelectorAll('[data-row]'))button.onclick=()=>change(Number(button.dataset.row))
   for(const b of app.querySelectorAll('[data-teacher]'))b.onclick=()=>change(Number(b.dataset.teacher))
+  for(const b of app.querySelectorAll('[data-setting]'))b.onclick=()=>change(Number(b.dataset.setting))
   $('#mk-reset').onclick=()=>change(0)
   renderCase()
  }
@@ -183,7 +231,10 @@ const machloket=(()=>{
   const [models,survey]=await Promise.all([loadBook('machloket'),loadBook('beyond')])
   if(turn!==token)return
   const all=survey.filter(d=>Object.hasOwn(models,d.id)),d=all.find(d=>d.id===parts[1])
-  if(!d)return gallery(all,models)
+  if(!d){
+   if(parts[1]==='review')Object.assign(filters,{p:'',q:'',mode:'review'})
+   return gallery(all,models)
+  }
   const m=models[d.id],i=Number(parts[2])
   detail(all,d,m,Number.isInteger(i)&&i>=0&&i<m.nearest.length?i:0)
  }

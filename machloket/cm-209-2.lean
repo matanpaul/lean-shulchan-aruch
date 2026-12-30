@@ -55,6 +55,18 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Pitchei Teshuva quotes Be’er Yitzchak’s safeguard of three appraisers. His own closing line still says “after the fact”. In print, Kessef HaKodashim worries about unspecified kinds. Shoel uMeshiv questions relying on possession alone in a sealed-vinegar case. Neither supplies advance permission or a prohibition in Be’er Yitzchak’s name.
+-- פתחי תשובה מביא את נימוק באר יצחק ששמים את המחיר בשלושה. באר יצחק עצמו מסיים בלשון ״בדיעבד״. בדפוס כסף הקדשים חושש כשאין פירוט המינים. שואל ומשיב דן בחבית חומץ סגורה ומפקפק בהסתמכות על החזקה לבדה. אין מכאן היתר או איסור לכתחילה בשם באר יצחק.
+-- Be'er Yitzchak, Orach Chayim 6:2
+-- Pitchei Teshuva on Shulchan Arukh, Choshen Mishpat 209:1
+-- Kessef HaKodashim on Shulchan Arukh, Choshen Mishpat 209:1
+-- Shoel uMeshiv Mahadura III 2:148:2
+-- Jerusalem 5720 · CM III, 209:2, 114b, center · PDF 132
+-- Jerusalem 5720 · CM III, Kessef HaKodashim on 209:2, 115a, middle left · PDF 133
+theorem reviewedAnswers :
+    (run 0)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.no, .unknown],
      [.yes, .yes],

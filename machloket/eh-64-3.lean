@@ -55,6 +55,18 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Rashba considers a feast already held. Rosh allows a feast on either night. Chatam Sofer distinguishes a feast on a different day from the chuppah, and Shoel uMeshiv discusses distraction. A feast fully prepared but still to be served is a separate test. The students’ reason for fearing delay weakens, yet they give no explicit waiver of the decree.
+-- הרשב״א דן גם בסעודה שכבר התקיימה. הרא״ש מתיר סעודה בשני הלילות. החתם סופר מבחין בין יום החופה ליום אחר, והשואל ומשיב דן בטרדה. סעודה שהוכנה במלואה ועדיין לא הוגשה היא מקרה נפרד. החשש לדחיית ההכנות נחלש אך תלמידי רבנו יונה לא קבעו חריג מפורש לגזירה.
+-- Rashba on Ketubot 7a:1
+-- Rosh on Ketubot 1:10:1
+-- Shoel uMeshiv Mahadura II 1:41:2
+-- Chidushei Chatam Sofer on Ketubot, Mahadurah Tanina 7a:6
+-- Jerusalem 5720 · EH 64:3, 104b, center · PDF 214
+-- Jerusalem 5720 · Beit Shmuel 64:4, 104b, lower center · PDF 214
+theorem reviewedAnswers :
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.no, .yes],

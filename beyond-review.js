@@ -98,7 +98,7 @@ const beyondReview=(()=>{
  }
  function citation(s){
   const via=s.url.startsWith('https://www.sefaria.org/')?t(' · Sefaria',' · ספריא'):''
-  const type=s.category==='Halakhah'?t('Halakhah','הלכה'):s.category==='Responsa'?t('Responsum','תשובה'):t('Commentary','פירוש')
+  const type=['Mishnah','Tosefta','Talmud'].includes(s.category)?t('Text','מקור'):s.category==='Halakhah'?t('Halakhah','הלכה'):s.category==='Responsa'?t('Responsum','תשובה'):t('Commentary','פירוש')
   const edition=s.edition?`<small>${type} · <bdi dir="auto">${esc(s.edition)}</bdi>${['unknown','-'].includes(s.license)?'':' · '+esc(s.license)}</small>`:s.sha256?`<small>${type} · ${t('Printed page','עמוד בדפוס')}</small>`:''
   return `${edition}<span class="bx-cite">${external(s.url,t(s.ref,s.he)+via)}${icon('open',15)}</span>`
  }

@@ -43,23 +43,49 @@ namespace Machloket.yd_84_12
 
 -- Broad view in Kaf HaChayim / הדעה המרחיבה בכף החיים (reported) · Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 84:129:1
 -- דלאו דוקא דבש אלא ה"ה מים וכל דבר לח
-def position0 (_f0 f1 : Bool) : Answer :=
-  (if f1 then .unknown else .yes)
+def position0 (f0 f1 : Bool) : Answer :=
+  (if f0 then (if f1 then .unknown else .yes) else (if f1 then .no else .yes))
 
 -- Kenesset HaGedolah / כנסת הגדולה (reported) · Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 84:129:1
 -- ואין נראה לי כן. כנה"ג
 def position1 (f0 f1 : Bool) : Answer :=
-  (if f0 then (if f1 then .unknown else .no) else (if f1 then .unknown else .yes))
+  (if f0 then .no else (if f1 then .no else .yes))
 
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Both readings concern the preservation of intact ants. Kaf HaChayim §125 cites Kenesset HaGedolah among those distinguishing cut pieces. Shakh reports the distinction from Rashba. We therefore infer no preservation doubt from honey alone for detached fragments. The printed Arukh HaShulchan leaves the time needed for dissolution uncertain. A slight break during cooking can still leave a whole creature in law.
+-- שתי הקריאות עוסקות בשימור נמלים שלמות. כף החיים באות קכה מונה את כנסת הגדולה בין המבחינים בדברים חתוכים. הש״ך מביא את ההבחנה בשם הרשב״א. לפיכך אנו מסיקים שבחלקים שנפרדו אין ספק שימור מחמת הדבש לבדו. בדפוס ערוך השולחן נותר ספק כמה זמן דרוש למיחוי. בהתפוררות מועטה בבישול עדיין ייתכן דין ברייה.
+-- Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 84:125:1
+-- Siftei Kohen on Shulchan Arukh, Yoreh De'ah 84:37:1
+-- Peri Megadim on Yoreh De'ah, Siftei Da'at 84:37:1
+-- Jerusalem 5718 · YD II, Shakh 84:37, left · PDF 99
+-- Arukh HaShulchan YD 84:83 · I, PDF 387, right
+-- Kenesset HaGedolah rejects extending the honey concern to water as a class. Together with his distinction for cut pieces, that yields no such doubt for detached fragments in plain water. Teshuva MeAhava discusses insects in fruit with vinegar and honey, a different mixture.
+-- כנסת הגדולה דוחה את ההכללה מדבש למים. בצירוף הבחנתו בדברים חתוכים אנו מסיקים שאין חשש שימור כזה בחלקים נפרדים במים רגילים. תשובה מאהבה דן בשרצים בפירות עם חומץ ודבש, תערובת אחרת.
+-- Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 84:125:1
+-- Teshuva MeAhava Part I 94:3
+-- Jerusalem 5718 · YD II, Shakh 84:37, left · PDF 99
+-- Arukh HaShulchan YD 84:83 · I, PDF 387, right
+-- The broad report extends the doubt to liquids. The printed distinction between whole bodies and pieces concerns honey’s own action. Neither that distinction nor the vinegar and honey case establishes how plain water acts on fragments.
+-- הדעה המרחיבה מחילה את הספק על משקים. ההבחנה בדפוס בין שלמים לחתוכים מתייחסת לפעולת הדבש. אין ללמוד ממנה או מן הדיון בתערובת חומץ ודבש מה פעולת מים רגילים על החלקים.
+-- Kaf HaChayim on Shulchan Arukh, Yoreh De'ah 84:125:1
+-- Teshuva MeAhava Part I 94:3
+-- Jerusalem 5718 · YD II, Shakh 84:37, left · PDF 99
+-- Arukh HaShulchan YD 84:83 · I, PDF 387, right
+theorem reviewedAnswers :
+    (run 2)[0]? = some .no ∧
+    (run 2)[1]? = some .no ∧
+    (run 3)[1]? = some .no ∧
+    (run 3)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.yes, .no],
-     [.unknown, .unknown],
-     [.unknown, .unknown]]
+     [.no, .no],
+     [.unknown, .no]]
     true [1, 1, 1, 1] = true := by decide
 
 end Machloket.yd_84_12

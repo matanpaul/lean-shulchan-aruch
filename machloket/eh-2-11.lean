@@ -55,6 +55,15 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Beit Meir’s printed reason for excluding divorce is that the children usually move with their father. Tosafot similarly discusses taking a pregnant wife home. Chatam Sofer explains the preventive aim in a waiting-period case. None says whether Beit Meir would exempt a concurrent marriage to a woman past childbearing age. Tashbetz’s explicit exception remains his own.
+-- בית מאיר מנמק את ההקלה לאחר גירושין בכך שלרוב הילדים עוברים עם האב. גם תוספות דנים בהולכת האישה ההרה לעירו. החתם סופר מסביר את מטרת המניעה בדין הבחנה. אין כאן תשובה לשאלה אם בית מאיר יקל בנישואין לאישה שפסקה מללדת כשעודנו נשוי לראשונה. ההיתר המפורש הוא של התשב״ץ.
+-- Tosafot on Yevamot 37b:9:1
+-- Responsa Chatam Sofer, Even HaEzer 1:5:13
+-- Jerusalem 5720 · Beit Meir EH 2:11, 2a, left, before §3 · PDF 345
+theorem reviewedAnswers :
+    (run 2)[1]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .yes],
      [.yes, .no],

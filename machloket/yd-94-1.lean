@@ -67,6 +67,18 @@ def run (mask : Nat) : List Answer :=
    position2 (mask.testBit 0) (mask.testBit 1),
    position3 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Tur and Be’er HaGolah trace the whole-spoon rule to R. Peretz. Pitchei Teshuva quotes Panim Meirot distinguishing actual heat throughout. Meshiv Davar discusses absorption separately from release. A rivet tests both whether the handle counts as part of one utensil and whether flavor travels through the joint. Radbaz reports a custom on rivets. We found no such statement from R. Peretz for release during this dip.
+-- הטור ובאר הגולה מייחסים את השיעור כנגד הכף כולה לר׳ פרץ. פתחי תשובה מביא מפנים מאירות הבחנה לפי החום בפועל בכל הכלי. משיב דבר דן בבליעה בנפרד מפליטה. בחיבור במסמר נדרשת הכרעה אם הידית נחשבת חלק מכלי אחד ואם הטעם עובר בחיבור. הרדב״ז מעיד על מנהג במסמרים. לא מצאנו קביעה כזאת של ר׳ פרץ לעניין פליטה בתחיבה זו.
+-- Tur, Yoreh De'ah 94:1
+-- Be'er HaGolah on Shulchan Arukh, Yoreh De'ah 94:2
+-- Pitchei Teshuva on Shulchan Arukh, Yoreh De'ah 94:3
+-- Teshuvot Meshiv Davar, Volume II 23:2
+-- Jerusalem 5718 · YD II, Pitchei Teshuva 94:3, left · PDF 149
+-- Jerusalem 5718 · YD II, p. 414, YD 94:1, center · PDF 148
+theorem reviewedAnswers :
+    (run 2)[0]? = some .unknown := by decide
+
 theorem checked : certificate 2 run
     [[.yes, .no, .no, .yes],
      [.yes, .yes, .yes, .yes],

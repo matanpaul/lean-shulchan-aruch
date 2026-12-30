@@ -49,23 +49,50 @@ def position0 (f0 f1 : Bool) : Answer :=
 -- Pitchei Teshuva · possible explanation / פתחי תשובה · הסבר אפשרי (direct) · Pitchei Teshuva on Shulchan Arukh, Even HaEzer 17:113
 -- אולי בעת שהוציאוהו לא היה נקרש
 def position1 (f0 f1 : Bool) : Answer :=
-  (if f0 then (if f1 then .no else .unknown) else .no)
+  (if f0 then (if f1 then .no else .yes) else .no)
 
 -- Land objection via Mishpetei Uziel / הקושיה ביבשה במשפטי עוזיאל (reported) · Mishpetei Uziel, Volume I, Yoreh De'ah 6:20
 -- אבל ביבשה אע"ג דצפדתו צינה אין מעידין אחר שלשה ימים
-def position2 (f0 f1 : Bool) : Answer :=
-  (if f0 then (if f1 then .unknown else .no) else .no)
+def position2 (_f0 _f1 : Bool) : Answer :=
+  .no
 
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1),
    position2 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Beit Shmuel §78 assumes freezing prevented change. At §§80 and 82 he worries about delay after removal from water, even an uncertain delay. Ran and Rivash discuss the first hour. A body frozen the next morning leaves the onset unknown. Beit Shmuel does not say which premise governs that combination.
+-- בית שמואל בס״ק עח מניח שהקפיאה מנעה שינוי. בס״ק פ ופב הוא חושש לשיהוי אחרי העלייה מן המים, אף בספק. הר״ן והריב״ש דנים בשעה הראשונה. מציאת הגוף קפוא בבוקר אינה קובעת מתי קפא. בית שמואל אינו מכריע איזה שיקול קובע בצירוף הזה.
+-- Beit Shmuel 17:80
+-- Beit Shmuel 17:82
+-- Teshuvot HaRan 71:5
+-- Teshuvot HaRivash 378:2
+-- Jerusalem 5720 · Beit Shmuel 17:78, 41a, left · PDF 87
+-- Jerusalem 5720 · Beit Shmuel 17:80, 41b, upper right · PDF 88
+-- Pitchei Teshuva proposes that Chelkat Mechokek accepts Mas’at Binyamin and hesitated because freezing might have begun late after removal. On that hypothesis alone, uninterrupted freezing on land from death removes the timing objection and gives a conditional yes. Pitchei Teshuva leaves the explanation tentative.
+-- פתחי תשובה מציע שהחלקת מחוקק מסכים למשאת בנימין וחשש שהקפיאה החלה באיחור לאחר ההוצאה מן המים. לפי השערה זו בלבד, קפיאה רצופה ביבשה משעת המיתה מסירה את חשש האיחור ומכאן הסקנו תשובה חיובית מותנית. פתחי תשובה משאיר את ההסבר בצריך עיון.
+-- Beit Shmuel 17:80
+-- Teshuvot HaRan 71:5
+-- Jerusalem 5720 · Beit Shmuel 17:78, 41a, left · PDF 87
+-- Jerusalem 5720 · Pitchei Teshuva 17:113, 41a, left margin · PDF 87
+-- On the next printed page, Teshuvot LaShoel explains that Etzei Arazim credits the water alone for preservation in the Jordan. Ritva likewise distinguishes immersion from delay on land. We infer that frost alone cannot cover an overnight gap after removal on that reading. The proposed defense based on freezing on land belongs to LaShoel’s alternative.
+-- בעמוד הבא בתשובות לשואל מתבאר שלפי עצי ארזים ההיתר במעשה הירדן נשען על שימור המים בלבד. גם הריטב״א מבחין בין שהייה במים לשיהוי ביבשה. לפי קריאה זו הסקנו שאין די בכפור לבדו לאחר לילה מחוץ למים. ההסבר המסתמך על קפיאה ביבשה שייך להצעה החלופית של בעל תשובות לשואל.
+-- Ritva on Yevamot 121a:3
+-- Ritva on Yevamot 121a:4
+-- Teshuvot HaRivash 378:2
+-- Teshuvot LaShoel §9 · Vilna 1929, 16b, right, Etzei Arazim reading · HebrewBooks 474, p. 38
+-- Teshuvot LaShoel §9 · Vilna 1929, 16b, right, alternative reading · HebrewBooks 474, p. 38
+theorem reviewedAnswers :
+    (run 3)[0]? = some .unknown ∧
+    (run 1)[1]? = some .yes ∧
+    (run 3)[2]? = some .no := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no, .no],
-     [.yes, .unknown, .no],
+     [.yes, .yes, .no],
      [.no, .no, .no],
-     [.unknown, .no, .unknown]]
+     [.unknown, .no, .no]]
     true [1, 1, 1, 1] = true := by decide
 
 end Machloket.eh_17_26

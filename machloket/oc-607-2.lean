@@ -37,7 +37,7 @@ end Machloket
 namespace Machloket.oc_607_2
 
 -- Does this reading explain the public list of sins by treating common wording as a prayer formula? / האם קריאה זו מנמקת את אמירת רשימת החטאים בקול בכך שהנוסח המשותף נחשב לתפילה?
--- Arukh HaShulchan’s reason is extended to another list only by analogy. Torah Temimah explains the practice through permission to give details. These are explanations, with no conclusion about changing the liturgy. / טעם ערוך השולחן הורחב לרשימה אחרת בהיקש בלבד. תורה תמימה מסביר את המנהג ברשות לפרט. המבחן עוסק בנימוק ואין בו הכרעה בשינוי נוסח התפילה.
+-- Applying either explanation to another fixed list is an inference. This model compares reasons for a practice. It gives no permission to change the liturgy. / החלת כל אחד מהטעמים על רשימה אחרת היא הסקה. המודל משווה בין טעמי המנהג ואין בו היתר לשינוי נוסח התפילה.
 -- f0 = Everyone recites the same words regardless of conduct / כולם אומרים את אותן מילים בלי קשר למעשיהם
 -- f1 = Another fixed list instead of Al Chet / רשימה קבועה אחרת במקום על חטא
 
@@ -48,18 +48,28 @@ def position0 (f0 _f1 : Bool) : Answer :=
 
 -- Torah Temimah / תורה תמימה (direct) · Torah Temimah on Torah, Exodus 32:31:2
 -- שרק אין חיוב בזה אבל בודאי רשאי לומר
-def position1 (f0 f1 : Bool) : Answer :=
-  (if f0 then (if f1 then .unknown else .no) else .no)
+def position1 (_f0 _f1 : Bool) : Answer :=
+  .no
 
 def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Torah Temimah tests the formula argument against the fixed first-fruits declaration and offers permission to specify sins as a different explanation. We infer that merely swapping one common list for another does not supply that argument in his account. Gra distinguishes private detail from publication. Maharit addresses disclosure of a particular act. This comparison gives no permission to change the liturgy.
+-- התורה תמימה מקשה מנוסח מקרא ביכורים ומציע טעם אחר, הרשות לפרט את החטא. מכאן הסקנו שגם ברשימה אחידה אחרת אין די באחידות להסבר לשיטתו. הגר״א מבחין בין פירוט בלחש לפרסום, והמהרי״ט דן בגילוי מעשה מסוים. אין בהשוואה היתר לשנות את התפילה.
+-- Beur HaGra on Shulchan Arukh, Orach Chayim 607:2:3
+-- Teshuvot Maharit, II, Orach Chayim 8:6
+-- Magen Avraham 607:2
+-- Arukh HaShulchan OC 607:4 · HB 9102, PDF 318, left
+theorem reviewedAnswers :
+    (run 3)[1]? = some .no := by decide
+
 theorem checked : certificate 2 run
     [[.no, .no],
      [.yes, .no],
      [.no, .no],
-     [.yes, .unknown]]
-    true [1, 1, 1, 1] = true := by decide
+     [.yes, .no]]
+    true [1, 1, 3, 3] = true := by decide
 
 end Machloket.oc_607_2

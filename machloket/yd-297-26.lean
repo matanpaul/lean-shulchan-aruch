@@ -37,14 +37,14 @@ end Machloket
 namespace Machloket.yd_297_26
 
 -- With separating furrows and a single row of gourds, does the reading allow this layout? / כשיש תלמים מפרידים ושורה אחת של דילועין, האם לפי השיטה מותר לסדר כך את השורות?
--- Arukh HaShulchan also applies the entanglement concern to two species. We leave Tosafot Yom Tov’s position on just two single rows open. An unnamed crop requires comparable leaf growth. / ערוך השולחן מחיל את חשש ההסתבכות גם בשני מינים. דעת תוספות יום טוב בשתי שורות יחידות נשארת פתוחה. גידול שלא נזכר מצריך דמיון באופן צמיחת העלים.
+-- Where there are only two single rows, assume their leaves appear mixed despite the furrow. The extension of Tosafot Yom Tov’s reasoning to that pair is conditional. / בשתי שורות יחידות מניחים שהעלים נראים מעורבים למרות התלם. החלת טעמו של תוספות יום טוב על צמד זה היא הסקה מותנית.
 -- f0 = Two adjacent cucumber rows instead of one / שתי שורות קישואים צמודות במקום אחת
 -- f1 = Also one row of Egyptian beans / נוספת שורה אחת של פול המצרי
 
 -- Tosafot Yom Tov / תוספות יום טוב (reported) · Arukh HaShulchan, Yoreh De'ah 297:42
 -- מותר לסמוך אפילו שורה אחת של דלועים ושורה אחת של פול המצרי
-def position0 (f0 f1 : Bool) : Answer :=
-  (if f0 then .yes else (if f1 then .no else .unknown))
+def position0 (f0 _f1 : Bool) : Answer :=
+  (if f0 then .yes else .no)
 
 -- Arukh HaShulchan / ערוך השולחן (direct) · Arukh HaShulchan, Yoreh De'ah 297:42
 -- דרק שורה אחת מותר לסמוך ולא שתי שורות של שני מינים
@@ -55,8 +55,21 @@ def run (mask : Nat) : List Answer :=
   [position0 (mask.testBit 0) (mask.testBit 1),
    position1 (mask.testBit 0) (mask.testBit 1)]
 
+-- Follow-up on previously open answers. Inferences for study only.
+-- Tosafot Yom Tov invokes apparent mixture and allows a furrow beside a field formed by paired rows. Rambam describes leaves mixing across two rows. If a cucumber row and a gourd row appear mixed, neither forms a field and we infer no permission under that reading. Only Arukh HaShulchan explicitly extends the rule to two species here. Rash of Sens instead describes two combining against a third. Halakhot Ketanot treats root uptake in a planting hole, a different concern.
+-- תוספות יום טוב תולה את האיסור במראה ערבוב ומתיר תלם ליד שדה הנוצר מצמד שורות. הרמב״ם מתאר עלים המתערבים בין שתי שורות. אם שורת קישואים ושורת דלועים נראות מעורבות, אין כאן שדה, ולקריאה זו אנו מסיקים שאין היתר. כאן רק ערוך השולחן מרחיב בפירוש לשני מינים. הר״ש מתאר צירוף של שתיים לאסור שלישית. הלכות קטנות דן בחשש אחר, יניקה בגומה.
+-- Tosafot Yom Tov on Mishnah Kilayim 3:4:2
+-- Tosafot Yom Tov on Mishnah Kilayim 3:4:3
+-- Tosafot Yom Tov on Mishnah Kilayim 2:7:2
+-- Rambam on Mishnah Kilayim 3:4:1
+-- Rash MiShantz on Mishnah Kilayim 3:4:2
+-- Halakhot Ketanot, Part II 21:2
+-- Arukh HaShulchan YD 297:42 · II, PDF 427, upper right
+theorem reviewedAnswers :
+    (run 0)[0]? = some .no := by decide
+
 theorem checked : certificate 2 run
-    [[.unknown, .no],
+    [[.no, .no],
      [.yes, .yes],
      [.no, .no],
      [.yes, .no]]
