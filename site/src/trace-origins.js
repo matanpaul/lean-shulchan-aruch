@@ -43,7 +43,24 @@ const traceOrigins=(()=>{
  }
  function buttons(bible,d,selected){
   return `<div class="tt-era or-era"><b>${t('Tanakh','תנ״ך')}</b><small>${t('Biblical sources','מקרא')}</small></div>`+bible.map(({book,paths,y})=>
-   `<button data-book="${book}" class="tt-node or-book ${paths.includes(d)?'tt-in':''}" style="top:${y/4}%" aria-pressed="${selected?.book===book}" title="${name(book)} · ${paths.length} ${t('of 17 studies','מתוך 17 עיונים')}"><i></i><span>${name(book)} <bdi>${paths.length}</bdi></span></button>`).join('')
+   `<button data-book="${book}" class="tt-node or-book ${paths.includes(d)?'tt-in':''}" style="top:${y/4}%" aria-pressed="${selected?.book===book}" title="${name(book)} · ${paths.length} ${t('of '+library.meta.traces.length+' studies','מתוך '+library.meta.traces.length+' עיונים')}"><i></i><span>${name(book)} <bdi>${paths.length}</bdi></span></button>`).join('')
+ }
+ // A study with a ledger names, under each excerpt, the edition it was read
+ // in and that edition's license. The local Shulchan Aruch edition has no
+ // ledger row. A heading that opens another site is a separate reading link.
+ const licenses={
+  'CC-BY-NC':['CC BY-NC','https://creativecommons.org/licenses/by-nc/4.0/'],
+  'CC-BY-SA':['CC BY-SA','https://creativecommons.org/licenses/by-sa/4.0/'],
+  'Public Domain':['Public domain','נחלת הכלל']
+ }
+ function credit(d,group,i){
+  if(!d.credits)return ''
+  const s=(group==='origin'?d.origin:d).sources[i]
+  const [part,siman,seif]=(s.passage||d.id).split('-')
+  const [url,edition,license]=d.credits[group][i]||[sefaria(part,+siman,+seif,'he'),library.meta.books[part].edition,'Public Domain']
+  const [label,terms]=licenses[license]
+  const alternate=new URL(s.url).hostname!=='www.sefaria.org'
+  return `<small class="tr-credit">${t('Excerpt from','המובאה מתוך')} <bdi dir="ltr" lang="en">${external(url,edition)}</bdi> ${t('on Sefaria','בספריא')} · ${/^http/.test(terms)?`<bdi>${external(terms,label)}</bdi>`:t(label,terms)}${alternate?' · '+t('The heading opens Wikisource, an alternate reading link.','הכותרת מפנה לוויקיטקסט, קישור חלופי לקריאה.'):''}</small>`
  }
  function sourceKey(d,k){return /^root\d+$/.test(k)&&d.origin.sources[+k.slice(4)]?+k.slice(4):-1}
  function sources(studies,d,n,topic){
@@ -79,7 +96,7 @@ const traceOrigins=(()=>{
    <div class="or-stops">${row}</div>
    ${s?`<div class="or-excerpt"><div aria-live="polite">
     <div class="micro">${tr(relation[s.relation])}</div><h3>${external(s.url,tr(s.ref))} ↗</h3>
-    <blockquote dir="rtl" lang="he">${esc(s.quote)}</blockquote>
+    <blockquote dir="rtl" lang="he">${esc(s.quote)}</blockquote>${credit(d,'origin',n)}
     <p>${tr(s.note)}</p>${heritage}
     ${d.id==='cm-7-11'?`<div class="jt-steps"><a class="js-enter" href="${href('jethro/well')}">${t('Open the Jethro study','לעיון המלא על יתרו')} ${icon('arrow',16)}</a><a href="${href('trace/cm-7-11/1/7/test')}">${t('Try the two cases in Lean','לשני המקרים ב־Lean')} ${icon('arrow',14)}</a><a href="${href('trace/cm-7-11/1/5/town')}">${t('Test a town’s choice','לבדיקת בחירת הציבור')} ${icon('arrow',14)}</a></div>`:''}
     <button class="or-continue" ${next?'data-origin="'+(n+1)+'"':'data-source="0"'}>${t('Continue to','להמשך')} ${tr((next||d.sources[0]).ref).split(' ·')[0]} ${icon('arrow',14)}</button>
@@ -87,5 +104,5 @@ const traceOrigins=(()=>{
     `<div class="micro">${t('Follow this question','בעקבות השאלה')}</div><p>${tr(d.question)}</p><a href="${href('trace/'+d.id+'/0/0/lean')}">${t('Try the Lean comparison','לבדיקה ב־Lean')} ${icon('arrow',14)}</a>`}</aside></div>`:''}
   </section>`
  }
- return {features,books,lines,buttons,sourceKey,sources}
+ return {features,books,lines,buttons,sourceKey,sources,credit}
 })()

@@ -6,6 +6,7 @@ const traceTime=(()=>{
   'cm-190-7':['Abraham’s field','שדה אברהם'],
   'eh-31-3':['Kiddushin','קידושין'],
   'cm-7-11':['Jethro’s judges','דייני יתרו'],
+  'oc-47-2':['Torah blessings','ברכות התורה'],
   'oc-55-1':['Ten scouts','עשרת המרגלים'],
   'oc-55-6':['Silent in prayer','מי שאינם עונים'],
   'oc-55-16':['Two courtyards','שתי חצרות'],
@@ -31,6 +32,17 @@ const traceTime=(()=>{
    ['Can someone asleep still listen?','האם הישן יכול להקשיב?'],
    ['What if three or four cannot answer?','מה אם שלושה או ארבעה אינם עונים?'],
    ['One sleeper or up to four still praying.','ישן אחד או עד ארבעה שעוד מתפללים.']],
+  'oc-47-2':[
+   ['Which study needs the blessing?','איזה לימוד טעון ברכה?'],
+   ['Midrash stands close to Scripture.','המדרש קרוב למקרא.'],
+   ['Each genre expounds the verses.','כל סוג לימוד מפרש את הפסוקים.'],
+   ['Four genres, and a thought of Sinai.','ארבעה סוגי לימוד, וכוונה על מעמד הר סיני.'],
+   ['Three genres are named. No reason is given.','נמנים שלושה סוגים. הטעם אינו מפורש.'],
+   ['The gloss adds Midrash.','ההגהה מוסיפה מדרש.'],
+   ['What if the words stay in thought?','ומה אם הדברים נשארים בהרהור?'],
+   ['A reason is stated. All of it was given at Sinai.','הטעם מפורש. הכול ניתן מסיני.'],
+   ['Does the reason stop at law?','האם הטעם מוגבל לדינים?'],
+   ['Under the other reasons aggadah counts too.','לפי הטעמים האחרים גם אגדה בכלל.']],
   'oc-640-4':[
    ['What spoiled Rav Yosef’s meal?','מה קלקל לרב יוסף את הסעודה?'],
    ['Bits of roofing fell into the food.','פיסות סכך נפלו לתוך האוכל.'],
@@ -145,6 +157,7 @@ const traceTime=(()=>{
  const citations={
   'cm-7-11':{later:10,targets:[9],label:['Shakh challenges Sema','הש״ך חולק על הסמ״ע']},
   'oc-640-4':{later:4,targets:[2],label:['Rema cites the Tur','הרמ״א מביא את הטור']},
+  'oc-47-2':{later:9,targets:[7],label:['Arukh HaShulchan cites Shulchan Arukh HaRav','ערוך השולחן מביא את שולחן ערוך הרב']},
   'oc-671-2':{later:3,targets:[2],label:['Beit Yosef reads Rambam','בית יוסף מפרש את הרמב״ם']},
   'eh-31-3':{later:2,targets:[1],label:['Tur cites Rambam','הטור מביא את הרמב״ם']},
   'cm-363-7':{later:4,targets:[3],label:['Beit Yosef cites Rashba','בית יוסף מביא את הרשב״א']},
@@ -153,13 +166,15 @@ const traceTime=(()=>{
  const names={
   Tosafot:['Tosafot','תוספות'], Rashi:['Rashi','רש״י'], Rambam:['Rambam','רמב״ם'],
   Rashbam:['Rashbam','רשב״ם'], Rashba:['Rashba','רשב״א'],
+  'Rabbeinu Yonah':['Rabbeinu Yonah','רבינו יונה'],
   Tur:['Tur','טור'], 'Beit Yosef':['Beit Yosef','בית יוסף'],
   'Shulchan Aruch':['Shulchan Aruch','שולחן ערוך'], Rema:['Rema','רמ״א'],
   Taz:['Taz','ט״ז'], 'Magen Avraham':['Magen Avraham','מגן אברהם'],
   'Mishnah Berurah':['Mishnah Berurah','משנה ברורה'],
   'Arukh HaShulchan':['Arukh HaShulchan','ערוך השולחן'],
   'Machatzit HaShekel':['Machatzit HaShekel','מחצית השקל'],
-  'Beit Shmuel':['Beit Shmuel','בית שמואל'], Sema:['Sema','סמ״ע'], Shakh:['Shakh','ש״ך']
+  'Beit Shmuel':['Beit Shmuel','בית שמואל'], Sema:['Sema','סמ״ע'], Shakh:['Shakh','ש״ך'],
+  'Shulchan Arukh HaRav':['Shulchan Arukh HaRav','שולחן ערוך הרב']
  }
  const stages=['gemara','rishon','bridge','code','later']
  const periods=[
@@ -224,12 +239,12 @@ const traceTime=(()=>{
   const current=key(d,d.sources[index]), node=nodes.get(current)
   const hubs=[...nodes.values()].filter(n=>n.studies.length>1&&n.studies.includes(d))
   const shared=node.studies.length>1?node:hubs[0]
-  const ids=library.traces.principles[principle].ids
+  const ids=principle?library.traces.principles[principle].ids:[]
   const citation=citations[d.id]
   const count=n=>t(n+' studies',n+' עיונים')
   const evidence=(q,i)=>`<div class="ti-excerpt">
     <a href="${href(url(q.id,i))}" data-other="${q.id}" data-index="${i}">${topic(q)} · ${esc(tr(q.sources[i].ref))} ${icon('arrow',13)}</a>
-    <blockquote dir="rtl" lang="he">${esc(q.sources[i].quote)}</blockquote>
+    <blockquote dir="rtl" lang="he">${esc(q.sources[i].quote)}</blockquote>${traceOrigins.credit(q,'sources',i)}
     <p>${esc(tr(q.sources[i].note))}</p></div>`
   function sharedPanel(){
    const name=tr(names[shared.k])
@@ -263,7 +278,8 @@ const traceTime=(()=>{
   const options=[
    ['shared',t('Shared author or work','מחבר או חיבור משותף'),tr(names[shared.k])+' · '+count(shared.studies.length),sharedPanel],
    ['citation',t('Explicit reference','אזכור מפורש'),citation?tr(citation.label):t('See examples in other studies','לדוגמאות מעיונים אחרים'),sourcePanel],
-   ['principle',t('Shared principle · Lean','עיקרון משותף · Lean'),tr(tracePrinciples.copy[principle].title),modelPanel]
+   // A study outside every shared comparison shows no third option.
+   ...(principle?[['principle',t('Shared principle · Lean','עיקרון משותף · Lean'),tr(tracePrinciples.copy[principle].title),modelPanel]]:[])
   ]
   return {options,shared,principle}
  }
@@ -290,9 +306,9 @@ const traceTime=(()=>{
  }
  function diagram(net,d,s,origin,principle){
   const current=key(d,s)
-  const ids=library.traces.principles[principle].ids
+  const ids=principle?library.traces.principles[principle].ids:[]
   const ys=net.columns[0].filter(n=>ids.includes(n.k)).map(n=>n.y)
-  const spine=`<path class="ti-spine" d="M10 ${ys[0]} V${ys.at(-1)}"/>${ys.map(y=>`<path class="ti-diamond" data-panel="principle" d="M10 ${y-5} l5 5 -5 5 -5 -5 Z"/>`).join('')}`
+  const spine=!ys.length?'':`<path class="ti-spine" d="M10 ${ys[0]} V${ys.at(-1)}"/>${ys.map(y=>`<path class="ti-diamond" data-panel="principle" d="M10 ${y-5} l5 5 -5 5 -5 -5 Z"/>`).join('')}`
   return `<div class="tt-network">
    <svg aria-hidden="true" viewBox="0 0 1190 400" preserveAspectRatio="none">${traceOrigins.lines(net.bible,net.columns[0],d,origin)}<g transform="translate(190 0)">${branches(net.edges,d)}${spine}</g></svg>
    ${traceOrigins.buttons(net.bible,d,origin)}<div class="or-later">
@@ -313,7 +329,7 @@ const traceTime=(()=>{
   const nodes=new Map(net.columns.flat().map(n=>[n.k,n]))
   let [panel,preferred,settings]=initial.slice(1).split('-')
   const suffix=(q,choice)=>{
-   if(!panel)return ''
+   if(!panel||(panel==='principle'&&!tracePrinciples.groups(q.id).length))return ''
    const extra=panel==='principle'&&tracePrinciples.group(q.id,choice)!==tracePrinciples.group(q.id)
    const state=panel==='principle'&&settings&&choice===preferred&&tracePrinciples.groups(q.id).includes(choice)
    return '/'+panel+(state?'-'+choice+'-'+settings:extra?'-'+choice:'')
@@ -325,7 +341,7 @@ const traceTime=(()=>{
    const button=root.querySelector('.tt-toggle')
    button.setAttribute('aria-expanded',full)
    button.textContent=full?t('Show one path','למסלול יחיד'):t('Show flow graph','הצגת תרשים הזרימה')
-   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · 17 questions','תרשים זרימה · 17 שאלות'):t('Source timeline','ציר הזמן של המקורות')
+   root.querySelector('.tt-mode-title').textContent=full?t('Flow graph · '+studies.length+' questions','תרשים זרימה · '+studies.length+' שאלות'):t('Source timeline','ציר הזמן של המקורות')
   }
   function render(focus){
    const x=root.querySelector('.tt-pan')?.scrollLeft||0
@@ -340,6 +356,7 @@ const traceTime=(()=>{
    const example=d.results.findIndex(([a,b])=>a!==b)
    const peers=nodes.get(current).studies.filter(x=>x!==d)
    const principle=tracePrinciples.group(d.id,preferred)
+   if(!principle&&panel==='principle')panel=''
    const info=connectionInfo(studies,nodes,d,index,jump,principle)
    function jump(other,i,label=topic(other),choice=principle){
     const target=(detail?'trace/'+other.id+'/0/'+i:url(other.id,i))+(origin?'':suffix(other,choice))
@@ -355,7 +372,7 @@ const traceTime=(()=>{
       `<select aria-label="${t('Follow a question','בעקבות שאלה')}">${studies.map(q=>`<option value="${q.id}" ${q===d?'selected':''}>${esc(tr(q.title))}</option>`).join('')}</select>`}
     <div class="tt-voice" aria-live="polite" aria-atomic="true"><b>${origin?esc(tr(origin.ref)):s.kind==='gemara'?esc(tr(s.ref).split(' ·')[0]):tr(names[current])}</b>${origin?'<bdi dir="rtl" lang="he">'+esc(origin.quote)+'</bdi>':esc(tr(changes[d.id][index]))}</div>
     ${controls}</div>
-    <div class="ti-legend"><button class="ti-shared" data-panel="shared">${t('Studies per source','מספר עיונים למקור')}</button><button class="ti-citation" data-panel="citation">${t('Earlier voice → later writer','דעה מוקדמת ← כותב מאוחר')}</button><button class="ti-principle" data-panel="principle">${t('Questions compared in Lean','שאלות שהשווינו ב־Lean')}</button></div>
+    <div class="ti-legend"><button class="ti-shared" data-panel="shared">${t('Studies per source','מספר עיונים למקור')}</button><button class="ti-citation" data-panel="citation">${t('Earlier voice → later writer','דעה מוקדמת ← כותב מאוחר')}</button>${principle?`<button class="ti-principle" data-panel="principle">${t('Questions compared in Lean','שאלות שהשווינו ב־Lean')}</button>`:''}</div>
     ${d.id==='cm-7-11'?jethroStudy.invite():''}
     <div class="tt-mode"><span class="tt-mode-title"></span><button class="tt-toggle" aria-controls="tt-pan"></button></div>
     <div class="tt-pan" id="tt-pan">${diagram(net,d,s,origin,principle)}</div>
@@ -370,7 +387,7 @@ const traceTime=(()=>{
     <div class="ti-bar">${ribbon(info,origin?'':panel)}</div>
     <div class="tt-read">
      <div aria-live="polite" aria-atomic="true">${passages(d,current,index)}<h3>${external(s.url,tr(s.ref))} ↗</h3>
-      <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote><p>${esc(tr(s.note))}</p>${citation}
+      <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote>${traceOrigins.credit(d,'sources',index)}<p>${esc(tr(s.note))}</p>${citation}
       ${last?`<div class="tt-today">
        <div class="micro">${t('Today · Our experiment','היום · הניסוי שלנו')}</div>
        <p>${esc(tr(d.predicate))}</p>
@@ -383,13 +400,13 @@ const traceTime=(()=>{
      <aside>
       ${peers.length?`<div class="micro">${t('Also in these studies','גם בעיונים האלה')} · ${tr(names[current])}</div>
        <div class="tt-links">${peers.map(q=>jump(q,q.sources.findIndex(a=>key(q,a)===current))).join('')}</div>`:''}
-      <div class="micro">${t('Same principle · other questions','אותו עיקרון · שאלות נוספות')}</div>
+      ${info.principle?`<div class="micro">${t('Same principle · other questions','אותו עיקרון · שאלות נוספות')}</div>
       <p>${tr(tracePrinciples.copy[info.principle].title)}</p>
       <div class="tt-links">${library.traces.principles[info.principle].ids.filter(id=>id!==d.id).map(id=>jump(studies.find(q=>q.id===id),0)).join('')}</div>
-      <button class="ti-see" data-panel="principle">${t('See the proof and its limits','להוכחה ולגבולות ההשוואה')} ${icon('arrow',14)}</button>
+      <button class="ti-see" data-panel="principle">${t('See the proof and its limits','להוכחה ולגבולות ההשוואה')} ${icon('arrow',14)}</button>`:''}
      </aside>
     </div>`
-   traceCommunity.wire(root,preferred===principle?settings:'',bits=>{
+   traceCommunity.wire(root,principle&&preferred===principle?settings:'',bits=>{
     preferred=principle
     settings=bits
     save()

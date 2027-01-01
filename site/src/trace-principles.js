@@ -114,11 +114,11 @@ const tracePrinciples=(()=>{
    return `<a href="${url}">${tr(d.scenarios[i])} ${icon('arrow',13)}</a>`
   }
   return `<details class="ti-census"><summary>
-   <span class="micro">${t('Across all 17 · Lean','כל 17 העיונים · Lean')}</span>
+   <span class="micro">${t('Across all '+studies.length+' · Lean','כל '+studies.length+' העיונים · Lean')}</span>
    <span>${t('Only '+both+' questions can reverse the direction of disagreement','רק ב־'+both+' שאלות המחלוקת יכולה להתהפך')}</span>
    </summary>
-   <p>${t('In Free lodging and Doorposts, each test can say yes while the other says no. In the other fifteen studies, one test always implies the other. Lean checks every input to these models. Each link opens a case that witnesses the difference.',
-   'במגורים בחינם ובמזוזה כל אחת מהבדיקות יכולה לענות כן כשהאחרת עונה לא. ב־15 העיונים האחרים תשובה חיובית בבדיקה אחת גוררת תמיד תשובה חיובית בשנייה. Lean בודק את כל הקלטים במודלים. כל קישור פותח מקרה שמדגים את הפער.')}</p>
+   <p>${t('In Free lodging and Doorposts, each test can say yes while the other says no. In the other '+(studies.length-both)+' studies, one test always implies the other. Lean checks every input to these models. Each link opens a case that witnesses the difference.',
+   'במגורים בחינם ובמזוזה כל אחת מהבדיקות יכולה לענות כן כשהאחרת עונה לא. ב־'+(studies.length-both)+' העיונים האחרים תשובה חיובית בבדיקה אחת גוררת תמיד תשובה חיובית בשנייה. Lean בודק את כל הקלטים במודלים. כל קישור פותח מקרה שמדגים את הפער.')}</p>
    <div class="ti-grid"><table class="ti-table">
     <thead><tr><th scope="col">${t('Study','עיון')}</th><th scope="col">${t('Only the first says yes','רק הראשונה עונה כן')}</th><th scope="col">${t('Only the second says yes','רק השנייה עונה כן')}</th></tr></thead>
     <tbody>${studies.map((d,i)=>`<tr class="${rows[i].every(Boolean)?'ti-both':''}"><th scope="row">${topic(d)}<small>${d.models.map(tr).join(' / ')}</small></th>${rows[i].map((yes,j)=>`<td>${yes?witness(d,j):t('Impossible','בלתי אפשרי')}</td>`).join('')}</tr>`).join('')}</tbody>

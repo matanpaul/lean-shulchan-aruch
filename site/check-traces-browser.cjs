@@ -24,11 +24,18 @@ const base=process.env.TRACE_BASE||require('node:url').pathToFileURL(path.join(_
    await page.goto(new URL('discoveries-'+language+'.html',base).href)
    await page.waitForSelector('html[lang="'+language+'"] #tr-six')
    await go('home','.trace-invite')
+   // Every count of studies comes from the study list.
+   const total=await page.evaluate(()=>library.meta.traces.length)
+   assert.equal(total,18)
+   assert.ok((await page.locator('.trace-invite p').first().textContent()).includes(language==='he'?'אחרי '+total+' שאלות':'Follow '+total+' questions'))
    await page.click('.trace-invite')
    await page.waitForSelector('#tr-six')
    await wide()
-   assert.equal(await page.locator('.tr-index .plate').count(),17)
-   assert.equal(await page.locator('.tr-index .plate-art svg').count(),17)
+   assert.ok((await page.locator('.tr-index > .micro').textContent()).includes(language==='he'?total+' עיונים':total+' studies'))
+   assert.ok((await page.locator('.or-book').first().getAttribute('title')).endsWith(language==='he'?'מתוך '+total+' עיונים':'of '+total+' studies'))
+   assert.ok((await page.locator('.tt-mode-title').textContent()).includes(language==='he'?total+' שאלות':total+' questions'))
+   assert.equal(await page.locator('.tr-index .plate').count(),total)
+   assert.equal(await page.locator('.tr-index .plate-art svg').count(),18)
    if(process.env.TRACE_SCREENSHOTS)await page.screenshot({path:process.env.TRACE_SCREENSHOTS+'/trace'+width+'.png'})
    // Follow an explicit reference, then change studies at the same commentator.
    assert.ok(await page.locator('.tt-network').isVisible())
@@ -75,9 +82,12 @@ const base=process.env.TRACE_BASE||require('node:url').pathToFileURL(path.join(_
     assert.equal(await page.locator('h1').textContent(),d.title[language==='he'?1:0])
     assert.equal(await page.locator('.tr-source').count(),d.sources.length)
     await wide()
+    // Only a study with a ledger credits its excerpts one by one.
+    assert.equal(await page.locator('.tr-chain .tr-credit').count(),d.credits?d.sources.length:0)
+    assert.equal((await page.locator('.tr-case > .tr-note').innerText()).includes('CC BY-SA'),!d.credits)
     // A direct study URL must show its own graph before any interaction.
     assert.ok(await page.locator('.tt-one .tt-network').isVisible(),d.id)
-    assert.equal(await page.locator('.tt-root').count(),17)
+    assert.equal(await page.locator('.tt-root').count(),18)
     assert.equal(await page.locator('.tt-root[aria-pressed=true]').getAttribute('data-hub'),d.id)
     await page.click('.tr-graph')
     await page.click('.tt-toggle')
@@ -86,6 +96,7 @@ const base=process.env.TRACE_BASE||require('node:url').pathToFileURL(path.join(_
      await page.click('.or-stops [data-origin="'+j+'"]')
      assert.equal(await page.locator('.or-excerpt h3 a').getAttribute('href'),source.url)
      assert.equal(await page.locator('.or-excerpt blockquote').textContent(),source.quote)
+     assert.equal(await page.locator('.or-excerpt .tr-credit').count(),d.credits?1:0)
      assert.equal(await page.locator('.or-excerpt > div > p').first().textContent(),source.note[Number(language==='he')])
      await wide()
     }
@@ -97,6 +108,7 @@ const base=process.env.TRACE_BASE||require('node:url').pathToFileURL(path.join(_
      await page.click('.tt-line [data-source="'+j+'"]')
      assert.equal(await page.locator('.tt-read h3 a').getAttribute('href'),source.url)
      assert.equal(await page.locator('.tt-read blockquote').textContent(),source.quote)
+     assert.equal(await page.locator('.tt-read .tr-credit').count(),d.credits?1:0)
      assert.equal(await page.locator('.tt-read > div > p').textContent(),source.note[Number(language==='he')])
      await wide()
     }
@@ -132,6 +144,44 @@ const base=process.env.TRACE_BASE||require('node:url').pathToFileURL(path.join(_
      await page.waitForSelector('.reader-labs a[href*="/trace/"]')
     }
    }
+   // OC 47:2 stands outside the shared comparisons. Its legend offers two
+   // options, and each excerpt names its own edition and license.
+   const blessing=data.studies.find(q=>q.id==='oc-47-2')
+   await page.goto(new URL('blessing-'+language+'.html',base).href)
+   await page.waitForSelector('.tt-one .ti-legend')
+   assert.ok(page.url().endsWith(language+'/trace/oc-47-2/1/8'))
+   assert.equal(await page.locator('.ti-legend button').count(),2)
+   assert.equal(await page.locator('.ti-options button').count(),2)
+   assert.equal(await page.locator('.ti-principle,.ti-diamond,.ti-see').count(),0)
+   const credits=await page.locator('.tr-chain .tr-credit').allInnerTexts()
+   for(const [i,line] of credits.entries()){
+    const credit=blessing.credits.sources[i]
+    assert.ok(line.includes(credit?credit[1]:await page.evaluate(()=>books.oc.edition)),line)
+    assert.ok(line.includes(language==='he'?'בספריא':'on Sefaria'),line)
+    assert.equal(line.includes('CC BY-NC'),credit?.[2]==='CC-BY-NC',line)
+    assert.equal(line.includes(language==='he'?'נחלת הכלל':'Public domain'),!credit||credit[2]==='Public Domain',line)
+    assert.equal(line.includes(language==='he'?'ויקיטקסט':'Wikisource, an alternate'),new URL(blessing.sources[i].url).hostname!=='www.sefaria.org',line)
+   }
+   assert.equal(credits.filter(line=>line.includes('CC BY-NC')).length,2)
+   await page.click('.ti-legend .ti-citation')
+   await page.waitForSelector('.ti-excerpt')
+   assert.ok(page.url().endsWith('/citation'))
+   assert.equal(await page.locator('.ti-excerpt .tr-credit').count(),2)
+   await wide()
+   if(process.env.TRACE_SCREENSHOTS)await page.screenshot({path:process.env.TRACE_SCREENSHOTS+'/blessing'+width+'.png',fullPage:true})
+   // A stale link to a comparison opens no panel. Another study brings the option back.
+   await go('trace/map/oc-47-2/0/principle','.tt-all .ti-legend')
+   assert.equal(await page.locator('.ti-legend button').count(),2)
+   assert.ok(await page.locator('#ti-evidence').isHidden())
+   for(const n of blessing.origin.sources.keys()){
+    await page.click('.or-stops [data-origin="'+n+'"]')
+    assert.equal((await page.locator('.or-excerpt .tr-credit').innerText()).includes('CC BY-NC'),blessing.credits.origin[n][2]==='CC-BY-NC')
+   }
+   await page.selectOption('.tt select','oc-55-6')
+   assert.equal(await page.locator('.ti-legend button').count(),3)
+   await page.click('.ti-legend .ti-principle')
+   await page.waitForSelector('.ti-finding')
+   await wide()
    for(const [slug,id,i] of [['jethro','cm-7-11',1],['field','cm-190-7',0],['scouts','oc-55-1',2],['daughters','cm-276-2',0]]){
     await page.goto(new URL(slug+'-'+language+'.html',base).href)
     if(slug==='jethro'){
@@ -236,9 +286,9 @@ const base=process.env.TRACE_BASE||require('node:url').pathToFileURL(path.join(_
    assert.equal(await page.locator('.tr-proof a[download]').getAttribute('download'),'oc-55-16.lean')
    await go('trace','.ti-census')
    await page.click('.ti-census summary')
-   assert.equal(await page.locator('.ti-census tbody tr').count(),17)
+   assert.equal(await page.locator('.ti-census tbody tr').count(),18)
    assert.equal(await page.locator('.ti-both').count(),2)
-   assert.equal(await page.locator('.ti-census tbody a').count(),19)
+   assert.equal(await page.locator('.ti-census tbody a').count(),20)
    await page.click('.ti-census .ti-proof summary')
    await wide()
    await page.click('.ti-census .ti-both a >> nth=0')

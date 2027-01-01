@@ -1,0 +1,99 @@
+{
+  "id": "oc-47-2",
+  "summary": [
+    "Where does a blessing over study come from, and what counts as the Torah that was given? One verse grounds the blessing. Another is read as listing Mishnah and Talmud among what Moses received. Shabbat 23a uses a third verse for what the sages command. Applying that to this blessing is our inference.",
+    "מהיכן נלמדת ברכה על הלימוד, ומה נכלל בתורה שניתנה? מפסוק אחד נלמדת הברכה. פסוק אחר נדרש כמונה גם משנה ותלמוד בין מה שקיבל משה. בשבת כג ע״א נסמכות מצוות חכמים על פסוק שלישי. החלת הדבר על הברכה הזאת היא הסקה שלנו."
+  ],
+  "sources": [
+    {
+      "kind": "torah",
+      "book": "Deuteronomy",
+      "chapter": 32,
+      "relation": "foundation",
+      "ref": [
+        "Deuteronomy 32:3",
+        "דברים לב, ג"
+      ],
+      "url": "https://he.wikisource.org/wiki/דברים_לב_ג",
+      "quote": "הבו גדל לאלהינו",
+      "note": [
+        "Moses opens his song by calling on the listeners to give greatness to God when he proclaims the Name. The verse does not mention study or a blessing.",
+        "משה פותח את שירתו בקריאה לשומעים לתת גודל לאלוהים כשהוא קורא בשם ה׳. בפסוק לא נזכרים לימוד או ברכה."
+      ]
+    },
+    {
+      "kind": "gemara",
+      "relation": "derivation",
+      "ref": [
+        "Berakhot 21a",
+        "ברכות כא ע״א"
+      ],
+      "url": "https://he.wikisource.org/wiki/ברכות_כא_א",
+      "quote": "מנין לברכת התורה לפניה מן התורה",
+      "note": [
+        "The Gemara derives the blessing before Torah from this verse. Which study counts as Torah for this purpose is a separate question.",
+        "הגמרא לומדת מן הפסוק הזה ברכה על התורה לפניה. השאלה איזה לימוד נחשב תורה לעניין זה היא שאלה נפרדת."
+      ]
+    },
+    {
+      "kind": "torah",
+      "book": "Exodus",
+      "chapter": 24,
+      "relation": "derivation",
+      "ref": [
+        "Exodus 24:12",
+        "שמות כד, יב"
+      ],
+      "url": "https://he.wikisource.org/wiki/שמות_כד_יב",
+      "quote": "ואתנה לך את לחת האבן והתורה והמצוה אשר כתבתי להורתם",
+      "note": [
+        "God calls Moses up the mountain to receive the tablets, the Torah and the commandment. The verse names no later books.",
+        "ה׳ קורא למשה לעלות אל ההר ולקבל את הלוחות, התורה והמצווה. הפסוק אינו מזכיר חיבורים מאוחרים."
+      ]
+    },
+    {
+      "kind": "gemara",
+      "relation": "discussion",
+      "ref": [
+        "Berakhot 5a · Rabbi Shimon ben Lakish",
+        "ברכות ה ע״א · רבי שמעון בן לקיש"
+      ],
+      "url": "https://he.wikisource.org/wiki/ברכות_ה_א",
+      "quote": "מלמד שכולם נתנו למשה מסיני",
+      "note": [
+        "The verse is read phrase by phrase as Scripture, Mishnah, Prophets and Writings, and Talmud. All were given to Moses at Sinai. Compare the reason in Shulchan Arukh HaRav.",
+        "הפסוק נדרש מילה במילה על מקרא, משנה, נביאים וכתובים ותלמוד. כולם ניתנו למשה מסיני. השוו לטעם שבשולחן ערוך הרב."
+      ]
+    },
+    {
+      "kind": "torah",
+      "book": "Deuteronomy",
+      "chapter": 17,
+      "relation": "context",
+      "ref": [
+        "Deuteronomy 17:11",
+        "דברים יז, יא"
+      ],
+      "url": "https://he.wikisource.org/wiki/דברים_יז_יא",
+      "quote": "לא תסור מן הדבר אשר יגידו לך ימין ושמאל",
+      "note": [
+        "Act on what they tell you from the place God chooses, and do not turn aside from it. The verse does not mention blessings or study.",
+        "יש לעשות כפי שיגידו מן המקום אשר יבחר ה׳, ואין לסור מדבריהם. בפסוק לא נזכרים ברכה או לימוד."
+      ]
+    },
+    {
+      "kind": "gemara",
+      "relation": "context",
+      "ref": [
+        "Shabbat 23a · Where did He command us?",
+        "שבת כג ע״א · והיכן צונו"
+      ],
+      "url": "https://www.sefaria.org/Shabbat.23a.7?lang=he",
+      "quote": "והיכן צונו רב אויא אמר מלא תסור",
+      "note": [
+        "The blessing over the Hanukkah lamp says “commanded us”, though the sages enacted the lamp. Rav Avya grounds it in this verse and Rav Nehemiah in Deuteronomy 32:7. The passage speaks of commandments. Applying it to “His Torah” in this blessing is our inference. No source we read makes that step.",
+        "בברכת נר חנוכה אומרים ״וציוונו״, אף שחכמים תיקנו את ההדלקה. רב אויא סומך זאת על הפסוק הזה, ורב נחמיה על דברים לב, ז. הסוגיה עוסקת במצוות. החלתה על ״תורתו״ שבברכה הזאת היא הסקה שלנו, ולא מצאנו מקור שעושה זאת."
+      ]
+    }
+  ]
+}

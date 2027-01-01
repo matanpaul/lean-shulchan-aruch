@@ -19,6 +19,9 @@ check:
 	lake env lean --run Compare.lean 90 12 'כשיוצא מבית הכנסת=כן' 'לדבר מצווה=כן' 'הולך לבית המדרש ללמוד=כן'
 	lake env lean --run Details.lean yd 98 2 --matches 'מין במינו=כן' 'נשפך=כן' 'אפשר לשער=לא' 'נודע שרובו היתר=כן'
 	lake env lean Checks.lean
+	lake env lean ShulchanAruch/Research/Distress.lean
+	lake env lean ShulchanAruch/Research/TorahBlessing.lean
+	python3 tools/research_sources.py --check
 	python3 tools/check.py
 	python3 tools/consistency.py --check
 	python3 tools/review.py --check

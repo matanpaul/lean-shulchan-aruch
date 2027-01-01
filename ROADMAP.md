@@ -38,7 +38,7 @@ The Rule Lab index covers each of 30,138 conditional readings. It keeps the effe
 
 ### 3. Map the history of each reading · תולדות השיטות
 
-Extend the [17 Discoveries studies](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace) with dated witnesses. Follow Tanakh, Mishnah, Gemara, Rishonim, Tur, Beit Yosef, Shulchan Aruch, Acharonim and responsa where the evidence permits. Mark direct citations, reported readings, historical hypotheses and modern analogies separately.
+Extend the [18 Discoveries studies](https://matanpaul.github.io/lean-shulchan-aruch/#en/trace) with dated witnesses. Follow Tanakh, Mishnah, Gemara, Rishonim, Tur, Beit Yosef, Shulchan Aruch, Acharonim and responsa where the evidence permits. Mark direct citations, reported readings, historical hypotheses and modern analogies separately.
 
 Pilot a question with two competing transmission paths. Let readers filter by period, inspect the scanned passage and identify the first attested change in a condition. Record missing links and uncertain dates explicitly.
 

@@ -88,10 +88,14 @@ theorem mournerCoverage (c k l s h : Bool) :
     covered Mourner.results (Mourner.comparison c k l s h) := by
   cases c <;> cases k <;> cases l <;> cases s <;> cases h <;> decide
 
+theorem blessingCoverage (l s : Bool) :
+    covered Blessing.results (Blessing.comparison l s) := by
+  cases l <;> cases s <;> decide
+
 def directions (xs : List Answers) := [xs.contains (true,false), xs.contains (false,true)]
 def census := [Court.results, Table.results, Lights.results, Wall.results, Shops.results,
   Posts.results, Markets.results, Count.results, Price.results, Lodging.results,
   Bench.results, Quorum.results, Heirs.results, Field.results,
-  SilentCase.results, Hut.results, Mourner.results].map directions
+  SilentCase.results, Hut.results, Mourner.results, Blessing.results].map directions
 theorem reversible : (census.filter (· == [true,true])).length = 2 := by decide
 #eval census

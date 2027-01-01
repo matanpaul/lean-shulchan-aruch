@@ -4,14 +4,17 @@ from pathlib import Path
 import re
 import subprocess
 import unicodedata
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
+
+from book_review import table
+import research_sources
 
 HERE = Path(__file__).resolve().parent
 TRACES = HERE / "traces"
 ORIGINAL = ("oc-55-16", "oc-197-2", "oc-671-2", "oc-630-9", "yd-110-3",
          "yd-286-6", "eh-31-3", "cm-232-1", "cm-227-12", "cm-363-7")
 ORDER = ORIGINAL + ("cm-7-11", "oc-55-1", "cm-276-2", "cm-190-7",
-                    "oc-55-6", "oc-640-4", "yd-381-3")
+                    "oc-55-6", "oc-640-4", "yd-381-3", "oc-47-2")
 KINDS = ("gemara", "rishon", "bridge", "code", "later")
 
 
@@ -45,6 +48,35 @@ def origin(key):
     return data
 
 
+def credits(key, case, roots):
+    """Edition and license of each excerpt, from the ledger that pins its passage.
+
+    Only a study with a ledger carries them. An entry is the pinned passage on
+    Sefaria, its edition and its license. None marks the local edition of the
+    Shulchan Aruch. A link to another site stays a separate reading link.
+    """
+    if key not in research_sources.MODULES:
+        return {}
+    research_sources.check(key)
+    rows = {r["name"]: r for r in table(research_sources.ledger(key), research_sources.fields(key))}
+
+    def entry(name, source):
+        if urlsplit(source["url"]).hostname not in ("www.sefaria.org", "he.wikisource.org"):
+            raise ValueError(f"Name the site of the reading link for {name} in {key}")
+        if source["kind"] == "code":
+            return None
+        row = rows[name]
+        title, place = row["ref"].rsplit(" ", 1)
+        if row["license"] not in ("CC-BY-NC", "CC-BY-SA", "Public Domain"):
+            raise ValueError(f"Add the license of {name} in {key} to the page credits")
+        return ["https://www.sefaria.org/" + quote(title.replace(" ", "_")) + "."
+                + place.replace(":", ".") + "?lang=he", row["edition"], row["license"]]
+
+    return dict(credits={group: [entry(f"{label}{n}", s) for n, s in enumerate(sources, 1)]
+                         for group, label, sources in (("sources", "trace", case["sources"]),
+                                                       ("origin", "origin", roots["sources"]))})
+
+
 def passage_text(books, address):
     part, s, k = address.split("-")
     if int(s) < 1 or int(k) < 1:
@@ -60,6 +92,9 @@ def compile_case(key, books):
         check_text(case[name], f"{key}.{name}")
     for pair in case["models"] + case["scenarios"]:
         check_text(pair, key)
+    if "addendum" in case:  # an optional labelled extension after the limits
+        for name in ("title", "text"):
+            check_text(case["addendum"][name], f"{key}.addendum")
     kinds = [s["kind"] for s in case["sources"]]
     if (not set(kinds) <= set(KINDS) or not {"gemara", "rishon", "code"} <= set(kinds)
             or not kinds.index("gemara") < kinds.index("rishon") < kinds.index("code")):
@@ -103,7 +138,8 @@ def compile_case(key, books):
     results = [[a == "true", b == "true"] for a, b in re.findall(pair, output)]
     if len(results) != len(case["scenarios"]) or not any(a != b for a, b in results):
         raise ValueError(f"Missing comparison or separating case for {key}")
-    return dict(case, results=results, lean=code, origin=origin(key), **extra)
+    roots = origin(key)
+    return dict(case, results=results, lean=code, origin=roots, **credits(key, case, roots), **extra)
 
 
 GROUPS = {
@@ -116,6 +152,8 @@ GROUPS = {
     "distress": {"Hut": "oc-640-4", "Mourner": "yd-381-3"},
     "overlap": {"Bench": "cm-7-11", "Quorum": "oc-55-1", "Markets": "eh-31-3"},
 }
+# A study that stands on its own. It joins the all-study table and no shared comparison.
+ALONE = {"Blessing": "oc-47-2"}
 
 
 def compose(studies, inputs, path):
@@ -163,9 +201,10 @@ def export(books, questions):
     studies = [compile_case(key, books) for key in ORDER]
     print(f"{len(studies)} source traces, {sum(len(c['results']) for c in studies)} Lean comparisons")
     principles = {name: compile_principle(studies, name) for name in GROUPS}
-    if {k for entry in principles.values() for k in entry["ids"]} != set(ORDER):
+    grouped = {k for entry in principles.values() for k in entry["ids"]}
+    if grouped & set(ALONE.values()) or grouped | set(ALONE.values()) != set(ORDER):
         raise ValueError("Check cross-study coverage")
-    aliases = {key: alias for group in GROUPS.values() for alias, key in group.items()}
+    aliases = {key: alias for group in [*GROUPS.values(), ALONE] for alias, key in group.items()}
     code, rows = compose(studies, {aliases[k]: k for k in ORDER},
                          TRACES / "principles/directions.lean")
     expected = [[[True, False] in d["results"], [False, True] in d["results"]] for d in studies]

@@ -1,0 +1,140 @@
+{
+  "id": "oc-47-2",
+  "title": ["Why bless over the words of the sages?", "מדוע מברכים על דברי חכמים?"],
+  "question": [
+    "The blessing thanks God “who gave us His Torah.” Mishnah, Talmud and Midrash carry the names of sages, and the se’if requires the blessing for them. A student now opens Midrash Rabbah. Does the reason for the list reach aggadah?",
+    "בברכה מודים למי ש״נתן לנו את תורתו״. המשנה, התלמוד והמדרש נמסרו בשם חכמים, והסעיף מצריך ברכה גם עליהם. תלמיד פותח כעת מדרש רבה. האם הטעם של הרשימה חל גם על אגדה?"
+  ],
+  "predicate": [
+    "Does this study need the Torah blessings in the model? Start with Mishnah recited aloud. Each variation changes the kind of text or whether it is spoken.",
+    "האם לפי המודל הלימוד הזה טעון ברכת התורה? במקרה הבסיס לומדים משנה בפה. בכל חלופה משתנה סוג הלימוד או האמירה בפה."
+  ],
+  "models": [
+    ["Only what explains the Torah’s laws", "רק מה שמפרש את דיני התורה"],
+    ["All of it is Torah given at Sinai", "הכול תורה שניתנה מסיני"]
+  ],
+  "scenarios": [
+    ["Base case · Mishnah recited aloud", "מקרה הבסיס · משנה בפה"],
+    ["Midrash Rabbah recited aloud", "מדרש רבה בפה"],
+    ["The same Mishnah in thought alone", "אותה משנה בהרהור בלבד"],
+    ["Midrash Rabbah in thought alone", "מדרש רבה בהרהור בלבד"]
+  ],
+  "discovery": [
+    "Of the four combinations, only aggadah recited aloud separates the two reasons. Lean proves that for every genre named in the se’if and its gloss the tests give the same answer, so the list cannot show which reason is at work. The narrower reason never requires a blessing that the broader one omits.",
+    "מתוך ארבעת הצירופים, רק אגדה הנאמרת בפה מפרידה בין שני הטעמים. Lean מוכיח שבכל סוג לימוד הנזכר בסעיף ובהגהה שתי הבדיקות נותנות אותה תשובה, ולכן הרשימה אינה מגלה איזה טעם עומד מאחוריה. הטעם הצר לעולם אינו מצריך ברכה שהטעם הרחב פוטר ממנה."
+  ],
+  "limit": [
+    "The first test is Arukh HaShulchan’s reading of Rabbeinu Yonah, who does not mention aggadah. The second follows Shulchan Arukh HaRav. Arukh HaShulchan leaves the law open and also cites the Levush, whom we did not read directly. We assume the text is Torah of some kind and leave writing aside. The research module tests, as separate inferences of ours, a teaching first said today and the command to heed the sages in Shabbat 23a.",
+    "הבדיקה הראשונה היא קריאת ערוך השולחן בדברי תלמידי רבינו יונה, שאינם מזכירים אגדה. השנייה הולכת בעקבות שולחן ערוך הרב. ערוך השולחן משאיר את הדין בצריך עיון ומביא גם את הלבוש, שלא עיינו בו במקורו. מניחים שמדובר בדברי תורה, והכתיבה נשארת מחוץ למודל. במודול המחקר נבדקים בנפרד, כהסקות שלנו, חידוש שנאמר היום לראשונה והציווי לשמוע לחכמים שבשבת כג ע״א."
+  ],
+  "addendum": {
+    "title": ["A second route · our inference", "דרך שנייה · הסקה שלנו"],
+    "text": [
+      "Shabbat 23a grounds what the sages command in Deuteronomy 17:11 and 32:7. Suppose this authority also makes all that they teach “His Torah”. Then no genre needs a reason of its own. Lean proves that this route gives the same four answers as the Sinai reason, aggadah included, without the premise that the content was given at Sinai. Lean also shows that it fits Rava alone in Berakhot 11b. The three earlier speakers each exempt a genre that the sages teach, so their dispute did not rest on authority alone. No source we read applies Shabbat 23a to this blessing.",
+      "בשבת כג ע״א נסמכות מצוות חכמים על דברים יז, יא ועל דברים לב, ז. נניח שסמכות זו עושה גם את כל מה שהם מלמדים ל״תורתו״. אז אין צורך בטעם נפרד לכל סוג לימוד. Lean מוכיח שהדרך הזאת נותנת את אותן ארבע תשובות כמו טעם מעמד הר סיני, גם באגדה, בלי להניח שהתוכן עצמו ניתן מסיני. Lean מראה גם שהיא מתאימה רק לדעת רבא בברכות יא ע״ב. שלושת הקודמים לו פוטרים כל אחד סוג לימוד שחכמים מלמדים, ולכן מחלוקתם לא נשענה על הסמכות לבדה. לא מצאנו מקור שמחיל את שבת כג ע״א על הברכה הזאת."
+    ]
+  },
+  "sources": [
+    {
+      "kind": "gemara",
+      "ref": ["Berakhot 11b · Four positions", "ברכות יא ע״ב · ארבע שיטות"],
+      "url": "https://he.wikisource.org/wiki/ברכות_יא_ב",
+      "quote": "למקרא צריך לברך",
+      "note": [
+        "Rav Huna requires the blessing for Scripture alone. Each later speaker adds a genre, and Rava includes Talmud. The passage gives no reasons.",
+        "רב הונא מצריך ברכה למקרא בלבד. כל אחד מהבאים אחריו מוסיף סוג לימוד, ורבא כולל גם תלמוד. הגמרא אינה מפרשת את הטעמים."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rashi on Berakhot 11b · Midrash", "רש״י ברכות יא ע״ב · ד״ה מדרש"],
+      "url": "https://www.sefaria.org/Rashi_on_Berakhot.11b.11.1?lang=he",
+      "quote": "הוא קרוב למקרא כגון מכילתא וספרא וספרי שהם מדרשי מקראות",
+      "note": [
+        "Rashi identifies Midrash as the legal midrashim on the verses and calls it close to Scripture. In this order of the passage Midrash is the first genre added.",
+        "רש״י מזהה את המדרש עם מדרשי ההלכה על הפסוקים ומגדיר אותו קרוב למקרא. בסדר הזה של הסוגיה המדרש הוא הסוג הראשון שמתווסף."
+      ]
+    },
+    {
+      "kind": "rishon",
+      "ref": ["Rabbeinu Yonah on the Rif · Berakhot 5b", "רבינו יונה על הרי״ף · ברכות ה ע״ב"],
+      "url": "https://www.sefaria.org/Rabbeinu_Yonah_on_Berakhot.5b.2?lang=he",
+      "quote": "למשנה צריך לברך שבמשנה ג\"כ מפרש הפסוקים ומשם לומד טעמי המצות",
+      "note": [
+        "The Rif’s text orders the positions differently, with Midrash added last. Rabbeinu Yonah gives each step a reason. Mishnah, Talmud and Midrash each expound the verses.",
+        "בגרסת הרי״ף סדר השיטות שונה, והמדרש מתווסף אחרון. רבינו יונה נותן טעם לכל שלב. המשנה, התלמוד והמדרש מפרשים כל אחד את הפסוקים."
+      ]
+    },
+    {
+      "kind": "bridge",
+      "ref": ["Tur, Orach Chayim 47", "טור אורח חיים מ״ז"],
+      "url": "https://he.wikisource.org/wiki/טור_אורח_חיים_מז",
+      "quote": "וצריך לברך למקרא למדרש ולמשנה ולתלמוד",
+      "note": [
+        "The Tur lists four genres. For “who gave us His Torah” he directs the mind to the stand at Sinai. Is that event the reason for the whole list?",
+        "הטור מונה ארבעה סוגי לימוד. בברכת ״ונתן לנו את תורתו״ הוא מורה לכוון על מעמד הר סיני. האם המעמד הזה הוא הטעם לכל הרשימה?"
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch, OC 47:2", "שולחן ערוך, או״ח מ״ז ב"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_מז_ב",
+      "quote": "צריך לברך בין למקרא בין למשנה בין לגמרא",
+      "note": [
+        "The main text names Scripture, Mishnah and Gemara. It gives no reason and does not mention Midrash.",
+        "גוף הסעיף מונה מקרא, משנה וגמרא. הוא אינו נותן טעם ואינו מזכיר מדרש."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": ["Rema, OC 47:2 · Citing the Tur", "רמ״א, או״ח מ״ז ב · בשם הטור"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_מז_ב",
+      "quote": "בין למדרש [טור]",
+      "note": [
+        "The gloss adds Midrash and names the Tur. Mishnah Berurah reads the main text as already including Midrash under Scripture.",
+        "ההגהה מוסיפה מדרש ומציינת לטור. לפי המשנה ברורה גם המחבר מודה בכך, אלא שלדעתו המדרש בכלל מקרא."
+      ]
+    },
+    {
+      "kind": "code",
+      "ref": ["Shulchan Aruch, OC 47:4", "שולחן ערוך, או״ח מ״ז ד"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_אורח_חיים_מז_ד",
+      "passage": "oc-47-4",
+      "quote": "המהרהר בדברי תורה א\"צ לברך",
+      "note": [
+        "Thought alone needs no blessing. The gloss treats a ruling given without its reason the same way. Try the same Mishnah unspoken.",
+        "הרהור לבדו אינו צריך ברכה. לפי ההגהה כך גם פסיקת דין בלי נתינת טעם. נסו את אותה משנה בלי להוציא בפה."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": ["Shulchan Arukh HaRav, OC 47:2", "שולחן ערוך הרב (הגר״ז), או״ח מ״ז ב"],
+      "url": "https://he.wikisource.org/wiki/שולחן_ערוך_הרב_אורח_חיים_מז",
+      "quote": "שהכל תורה היא ונתנה למשה מסיני",
+      "note": [
+        "He lists the four genres and states a reason. All of it is Torah and was given to Moses at Sinai.",
+        "הוא מונה את ארבעת הסוגים ומפרש טעם. הכול תורה, וניתנה למשה מסיני."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": ["Arukh HaShulchan, OC 47:8 · Reading Rabbeinu Yonah", "ערוך השולחן, או״ח מ״ז ח · בדעת תלמידי רבינו יונה"],
+      "url": "https://he.wikisource.org/wiki/ערוך_השולחן_אורח_חיים_מז",
+      "quote": "ולפי זה משמע שאין החיוב רק בדברים שמפרשים דיני התורה",
+      "note": [
+        "He reads Rabbeinu Yonah’s reasons as a limit. Only what explains the Torah’s laws needs the blessing, so aggadah and kabbalah would not. Compare Midrash Rabbah in the experiment.",
+        "הוא לומד מטעמי תלמידי רבינו יונה גבול. רק מה שמפרש את דיני התורה טעון ברכה, ולפי זה אגדה וקבלה אינן צריכות ברכה. בדקו בניסוי את מדרש רבה."
+      ]
+    },
+    {
+      "kind": "later",
+      "ref": ["Arukh HaShulchan, OC 47:8 · The other reasons", "ערוך השולחן, או״ח מ״ז ח · הטעמים האחרים"],
+      "url": "https://he.wikisource.org/wiki/ערוך_השולחן_אורח_חיים_מז",
+      "quote": "אבל אם נאמר הטעם משום שהכל ניתנה למשה מסיני (הגר\"ז), או משום דכולהו תורה מקרי (לבוש) – פשיטא שגם אגדה וקבלה ניתנה למשה מסיני",
+      "note": [
+        "Under the reason of Shulchan Arukh HaRav, or the Levush’s as he cites it, aggadah and kabbalah plainly count. He adds that Rabbeinu Yonah’s wording points the other way and leaves the law open.",
+        "לפי טעמו של הגר״ז, או לפי טעם הלבוש כפי שהוא מביאו, פשוט שגם אגדה וקבלה בכלל. הוא מוסיף שמלשון תלמידי רבינו יונה לא משמע כן, ומשאיר את הדין בצריך עיון."
+      ]
+    }
+  ]
+}
