@@ -37,6 +37,8 @@ body[data-view=trace] main{max-width:1210px}
 .tr-source h3 span{font:1rem var(--sans)}
 .tr-source blockquote{font:1.32rem/1.52 var(--he);margin-top:.7rem;color:var(--brass);text-wrap:pretty}
 .tr-source p,.tr-check p{margin-top:.5rem}
+.tr-credit{display:block;margin-top:.45rem;font:.8rem/1.45 var(--sans);color:var(--muted);overflow-wrap:anywhere}
+.tr-credit a{color:var(--brass)}
 .tr-check{padding:clamp(1rem,2.2vw,2rem);background:#08171aa1;border:1px solid var(--hair);overflow-wrap:anywhere}
 .tr-heading figcaption a{margin:.3rem auto 0}
 .tr-heading .tr-jump{color:var(--brass);padding:0}

@@ -181,8 +181,26 @@ function originArt(id,variant=''){
    p('M514 323L685 337L734 317L725 353L681 373L523 358Z',jade,light,3)+
    p('M681 373L685 337M539 318L680 330L709 318Z',mint,light)
  }
+ // An open scroll on two rollers. Bound volumes rest beside it.
+ function scroll(){
+  const roller=p('M207 78H233V342H207Z',metal,light,2.5)+p('M213 78V342','none','#775337',1.4)+
+   p('M214 60V34M226 60V34M214 360V386M226 360V386','none',gold,3)+
+   oval(220,69,25,11,shade,light,2.2)+oval(220,351,25,11,shade,light,2.2)+
+   oval(220,29,10,10,metal,light,1.6)+oval(220,391,10,10,metal,light,1.6)
+  const volume=(y,w,fill)=>p(`M${-w} ${y}H${w}V${y+19}H${-w}Z`,fill,light,2)+
+   p(`M${-w+11} ${y}V${y+19}M${w-11} ${y}V${y+19}`,'none',gold,1.6)
+  const sheet=p('M233 92Q400 74 567 92V328Q400 346 233 328Z','#e6cc98',light,3)+
+   p('M254 109Q400 93 546 109V311Q400 327 254 311Z','none','#775337',2)+
+   many(3,c=>many(9,i=>{
+    const x=273+c*91,y=132+i*19
+    return p(`M${x} ${y+(c-1)**2*5}h${i===8?44:(i+c)%4?72:63}`,'none','#654330',3.2)
+   }))
+  return p('M94 142Q400 -39 706 142','none',mint,2)+sheet+pair(roller)+
+   g(662,301,volume(0,58,jade)+volume(-19,50,shade)+volume(-38,54,'#274a45')+medallion(0,-28,9))+
+   g(128,320,volume(0,52,shade)+volume(-19,46,jade)+medallion(0,-9,9))
+ }
  const draw={well,'cm-7-11':bench,'cm-276-2':sisters,'cm-190-7':field,'oc-55-1':cluster,
-  'oc-55-6':siddur,'oc-640-4':shelter,'yd-381-3':basin}
+  'oc-55-6':siddur,'oc-640-4':shelter,'yd-381-3':basin,'oc-47-2':scroll}
  if(!Object.hasOwn(draw,id))return ''
  const defs=`<linearGradient id="metal"><stop stop-color="#795c31"/><stop offset=".37" stop-color="#ffe4ac"/><stop offset=".82" stop-color="#8d6a38"/><stop offset="1" stop-color="#deba7e"/></linearGradient>
  <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#57533e"/><stop offset="1" stop-color="#17292a"/></linearGradient>

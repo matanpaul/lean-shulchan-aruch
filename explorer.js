@@ -4,7 +4,7 @@ function loadBook(key){
  if(library[key])return Promise.resolve(library[key])
  if(!loading.has(key))loading.set(key,new Promise((resolve,reject)=>{
   const script=document.createElement('script')
-  script.src='data/'+key+'.js?v='+(['dependencies','premises'].includes(key)?'graph1':key==='cross'?'cross1':key==='machloket'?'threshold1':key==='beyond'?'teacher1':key==='traces'?'well1':'traces1')
+  script.src='data/'+key+'.js?v='+(['dependencies','premises'].includes(key)?'graph1':key==='cross'?'cross1':key==='machloket'?'threshold1':key==='beyond'?'teacher1':key==='traces'?'blessing1':'traces1')
   script.onload=()=>resolve(library[key])
   script.onerror=()=>{loading.delete(key);reject(new Error(key))}
   document.head.appendChild(script)

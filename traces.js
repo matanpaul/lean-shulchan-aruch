@@ -16,8 +16,10 @@ const sourceTraces=(()=>{
   <pre dir="ltr" lang="en">${esc(code)}</pre></details>`
  const art=d=>originArt(d.id)||beyondArt(locationOf(d.id),d.id==='oc-55-16'?6:d.id==='oc-197-2'?8:1)
  const label=d=>cite(locationOf(d.id),true)
- const note=()=>`<p class="tr-note">${t('These AI-assisted studies are open for review. Lean checks deductions from our assumptions. Follow the links to check those assumptions against the texts.','העיונים הוכנו בסיוע בינה מלאכותית ופתוחים לביקורת. Lean בודק מה נובע מן ההנחות שלנו. בקישורים תוכלו לבדוק את ההנחות מול המקורות.')}
-  ${t('Wikisource excerpts, including the Bavli and Mishneh Torah via Sefaria','מובאות מוויקיטקסט, לרבות הבבלי ומשנה תורה דרך ספריא')} · ${external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA')}</p>`
+ // A study with a ledger credits each excerpt where it stands. The shared line covers the rest.
+ const note=d=>`<p class="tr-note">${t('These AI-assisted studies are open for review. Lean checks deductions from our assumptions. Follow the links to check those assumptions against the texts.','העיונים הוכנו בסיוע בינה מלאכותית ופתוחים לביקורת. Lean בודק מה נובע מן ההנחות שלנו. בקישורים תוכלו לבדוק את ההנחות מול המקורות.')}
+  ${d?.credits?t('Under each excerpt is the edition it was read in, with that edition’s license. Vowels and cantillation marks are omitted, and in places punctuation. A heading that opens Wikisource is an alternate reading link.','מתחת לכל מובאה מצוינות המהדורה שממנה נקראה והרישיון שלה. הניקוד והטעמים הושמטו, ולעיתים גם הפיסוק. כותרת שמפנה לוויקיטקסט היא קישור חלופי לקריאה.'):
+   t('Wikisource excerpts, including the Bavli and Mishneh Torah via Sefaria','מובאות מוויקיטקסט, לרבות הבבלי ומשנה תורה דרך ספריא')+' · '+external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA')+'. '+t('Where an edition is named under an excerpt, that edition’s license applies.','כשמתחת למובאה מצוינת מהדורה, חל הרישיון של אותה מהדורה.')}</p>`
  function share(path){
   route=path
   history.replaceState(null,'',href(route))
@@ -36,12 +38,12 @@ const sourceTraces=(()=>{
  function gallery({studies,comparison},addSix,d,j,panel){
   document.title=title()+' · '+t('Discoveries','תגליות')
   app.innerHTML=`<section class="tr-index gallery">
-   <div class="micro">${t('Discoveries · Seventeen studies','תגליות · שבעה עשר עיונים')}</div>
+   <div class="micro">${t('Discoveries · '+studies.length+' studies','תגליות · '+studies.length+' עיונים')}</div>
    <h1>${title()}</h1>
    <p class="tt-guide">${t('Start with a story, a book or a question. Follow the gold path. Open each passage to see what it contributes and what later readers added.','התחילו בסיפור, בספר או בשאלה. עקבו אחרי הקו הזהוב ופתחו את המקורות כדי לראות מה נלמד מכל אחד ומה הוסיפו הדורות הבאים.')}</p>
    ${traceCommunity.invites()}
    ${traceOrigins.features()}
-   <section class="tt tt-all" aria-label="${t('Timeline of seventeen questions','ציר הזמן של שבע עשרה השאלות')}"></section>
+   <section class="tt tt-all" aria-label="${t('Timeline of '+studies.length+' questions','ציר הזמן של '+studies.length+' השאלות')}"></section>
    <p class="tt-key">${t('The lines follow our reading order. A connection need not imply direct influence. Periods are approximate and spacing is schematic.','הקווים מציינים את סדר הקריאה שהצענו. חיבור בין מקורות אינו מעיד בהכרח על השפעה ישירה. התקופות משוערות והמרווחים אינם לפי קנה מידה.')}</p>
    ${traceTime.census(studies)}
    <section class="tr-feature">
@@ -68,11 +70,11 @@ const sourceTraces=(()=>{
    $('#tr-joint').innerHTML=spotlight(comparison,e.target.checked)
   }
  }
- function source(s){
+ function source(d,s,i){
   return `<li class="tr-source">
     <div class="micro">${text(kinds[s.kind])}</div>
     <h3>${external(s.url,t(...s.ref))} <span aria-hidden="true">↗</span></h3>
-    <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote>
+    <blockquote lang="he" dir="rtl">${esc(s.quote)}</blockquote>${traceOrigins.credit(d,'sources',i)}
     <p>${text(s.note)}</p></li>`
  }
  function verdict(d,i){
@@ -107,7 +109,7 @@ const sourceTraces=(()=>{
    <div class="tr-study${jethro?' jt-study':''}">
     ${jethro?traceJethro.town():''}
     <section class="tr-chain"><h2>${t('Follow the sources','בעקבות המקורות')}</h2>
-     <ol>${d.sources.map(source).join('')}</ol>
+     <ol>${d.sources.map((s,i)=>source(d,s,i)).join('')}</ol>
      <a class="tr-original" href="${href(readPath(part,s,k))}">${icon('book',17)}${t('Read the complete se’if','לסעיף המלא')}</a>
     </section>
     <section class="tr-check tr-private">
@@ -126,10 +128,12 @@ const sourceTraces=(()=>{
       <button class="tr-original jt-back">${t('Compare both judges above','להשוואת שני הדיינים למעלה')} ${icon('arrow',14)}</button>`:`<div class="tr-finding"><h3>${t('What Lean shows','מה מצאנו בעזרת Lean')}</h3>
       <p>${text(d.discovery)}</p></div>
      <h3>${t('Limits of the comparison','גבולות ההשוואה')}</h3>
-     <p>${text(d.limit)}</p>`}
+     <p>${text(d.limit)}</p>${d.addendum?`
+     <h3>${text(d.addendum.title)}</h3>
+     <p>${text(d.addendum.text)}</p>`:''}`}
      ${proof(d.lean,d.id)}
     </section>
-   </div>${note()}</article>`
+   </div>${note(d)}</article>`
   function sync(){
    const board=custom?'/p'+custom:''
    share(panel||board?'trace/'+d.id+'/'+i+'/'+j+board+panel:link(d.id,i,j))
